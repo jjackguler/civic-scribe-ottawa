@@ -1,5 +1,25 @@
 [
   {
+    "id": "vj1s53",
+    "at": "2026-11-28T22:48:56.710Z",
+    "stage": "translator",
+    "headline": "L'auteur Giuliano da Empoli analyse le tournant militaire de la tech",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Le résumé évoque des sujets qui inquiètent bien des gens, soit IA, la surveillan\", denial not in the sources: \"Aucun détail technique ni aucun chiffre est fourni.\". Too close to ici.radio-canada.ca's wording (\"inspire de figures bien reelles de la silicon valley…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"Le résumé touche à IA, à la surveillance de masse et au rôle des entreprises pri\". Too close to ici.radio-canada.ca's wording (\"reelles de la silicon valley comme peter thiel et…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "wz84hx",
+    "at": "2026-11-28T22:48:05.488Z",
+    "stage": "translator",
+    "headline": "Les psychiatres face aux dérives de l’IA et des influenceurs",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Pour les personnes qui cherchent de aide en santé mentale, les reportages signal\". Too close to ici.radio-canada.ca's wording (\"au risque de s attribuer de faux diagnostics ou…\") in \"claimed\": say it in our own words, or quote and attribute it. Too close to lechodelaval.ca's wording (\"veulent etre plus actifs sur les medias sociaux pour…\") in \"news\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"Pour les personnes qui cherchent de aide en santé mentale, les reportages signal\". Too close to ici.radio-canada.ca's wording (\"pierre chue professeur au departement de psychiatrie de l…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "jckj91",
     "at": "2026-11-28T16:53:26.672Z",
     "stage": "standards",
