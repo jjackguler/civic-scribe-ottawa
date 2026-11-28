@@ -1,6 +1,68 @@
 {
-  "updatedAt": "2026-11-27T05:22:06.619Z",
+  "updatedAt": "2026-11-28T16:52:42.390Z",
   "items": [
+    {
+      "id": "g53r38",
+      "slug": {
+        "en": "canada-tech-leaders-data-centres-letter",
+        "fr": "leaders-techno-canadiens-centres-donnees-lettre"
+      },
+      "createdAt": "2026-11-27T05:23:17.011Z",
+      "updatedAt": "2026-11-27T05:23:17.011Z",
+      "topic": "infrastructure",
+      "format": "standard",
+      "outlets": [
+        "bnnbloomberg.ca",
+        "ctvnews.ca",
+        "cp24.com",
+        "Canadian Manufacturing",
+        "beloud.com",
+        "The Globe and Mail"
+      ],
+      "times": [
+        "2026-11-26T15:57:38.000Z",
+        "2026-11-26T15:57:38.000Z",
+        "2026-11-26T15:57:38.000Z",
+        "2026-11-26T15:57:38.000Z",
+        "2026-11-26T15:57:38.000Z",
+        "2026-11-26T15:57:38.000Z"
+      ],
+      "storyIds": [
+        "web-15qd6k4",
+        "web-15dvw44",
+        "web-1jatl4y",
+        "web-1firxe3",
+        "web-1ukmyu4",
+        "g53r38"
+      ],
+      "cover": {
+        "color": "lake",
+        "motif": "grid",
+        "en": {
+          "kicker": "Data centres",
+          "big": "Canada",
+          "small": "Tech leaders urge more domestic capacity"
+        },
+        "fr": {
+          "kicker": "Centres de données",
+          "big": "Canada",
+          "small": "Des leaders urgent à bâtir plus au pays"
+        }
+      },
+      "words": 167,
+      "en": {
+        "headline": "Canadian tech leaders sign open letter urging more data centres built in Canada",
+        "dek": "Thirty-five signatories gathered by policy group Build Canada say Canada risks renting computing capacity from other countries if it does not build its own, according to CP24 and CTV News.",
+        "news": "Thirty-five Canadian tech leaders signed an open letter, gathered by Build Canada, urging the country to build more data centres at home or risk renting abroad.",
+        "matters": "The letter enters a debate over where data centres should be built in Canada [s1]. The sources do not say how it would change costs or services for people."
+      },
+      "fr": {
+        "headline": "Des leaders canadiens de la techno signent une lettre ouverte pour plus de centres de données au pays",
+        "dek": "Trente-cinq signataires réunis par Build Canada affirment que le Canada risque de louer de la capacité de calcul à l'étranger s'il ne construit pas la sienne, selon CP24 et CTV News.",
+        "news": "Trente-cinq leaders canadiens de la techno ont signé une lettre ouverte, réunie par Build Canada, qui presse le pays de construire plus de centres de données chez lui, sous peine de louer à l'étranger.",
+        "matters": "La lettre s'inscrit dans un débat sur l'endroit où construire des centres de données au Canada [s1]. Les sources ne précisent pas comment elle changerait les coûts ou les services pour la population."
+      }
+    },
     {
       "id": "1mkmuv5",
       "slug": {
