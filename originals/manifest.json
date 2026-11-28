@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-11-27T05:10:00.000Z",
+ "updatedAt": "2026-11-28T19:07:38.800Z",
  "items": [
+  {
+   "id": "202611281907-tech-leaders-urge-canada-to-build-its-own-data-centres",
+   "kind": "explainer",
+   "publishedAt": "2026-11-28T19:07:38.800Z",
+   "title": "Tech leaders urge Canada to build its own data centres",
+   "summary": "Thirty-five signatories gathered by Build Canada say Canada risks renting computing capacity from other countries if it does not build its own data centres.",
+   "durationSec": 68,
+   "sources": [
+    {
+     "name": "bnnbloomberg.ca",
+     "url": "https://www.bnnbloomberg.ca/business/technology/2026/11/26/tech-leaders-urge-canada-to-build-data-centres-here-or-risk-renting-abroad/"
+    },
+    {
+     "name": "ctvnews.ca",
+     "url": "https://www.ctvnews.ca/business/article/tech-leaders-urge-canada-to-build-data-centres-here-or-risk-renting-abroad/"
+    },
+    {
+     "name": "cp24.com",
+     "url": "https://www.cp24.com/news/money/2026/11/26/tech-leaders-urge-canada-to-build-data-centres-here-or-risk-renting-abroad/"
+    },
+    {
+     "name": "Canadian Manufacturing",
+     "url": "https://www.canadianmanufacturing.com/financing/tech-leaders-urge-canada-to-build-data-centres-here-or-risk-renting-abroad-323112/"
+    },
+    {
+     "name": "beloud.com",
+     "url": "https://www.beloud.com/news/149420355"
+    },
+    {
+     "name": "The Globe and Mail",
+     "url": "https://www.theglobeandmail.com/business/technology/article-tech-leaders-urge-canada-to-build-data-centres-here-or-risk-renting/"
+    }
+   ],
+   "transcript": "Canadian tech leaders have signed an open letter urging more data centres in Canada. They warn Canada could end up renting capacity abroad. The story ran at BNN Bloomberg and The Globe and Mail. Build Canada, a policy group, gathered 35 signatories. BNN Bloomberg reports a figure 16 times what Canada has now. CTV News reports the signatories say other countries will build if Canada does not. Canada would then rent capacity from them. Data centres face opposition in some places. According to BNN Bloomberg, the letter addresses water, noise and power bills directly. The announcement names no specific projects or locations. Whether the government will respond is unknown. The sources do not say what the letter would mean for households or workers. Treat its figures and comparisons as the signatories' claims. Build or rent abroad. Treat figures as claims. Sources: BNN Bloomberg, CTV News, CP24, Canadian Manufacturing, Beloud and The Globe and Mail.",
+   "voice": "ElevenLabs (George - Warm, Captivating Storyteller)",
+   "aiImages": false,
+   "credits": "Archive photos (public domain, via Wikimedia Commons): Two women operating ENIAC, 1946 (U.S. Army). Newspaper pages (public domain, via Wikimedia Commons): The Echo, Enniscorthy, 14 August 1920; Record and Chronicle, Denton, Texas, 4 August 1910. Music: “Lofi HipHop Melody Loop 99 BPM” by holizna (CC0, Freesound). Sound effects (CC0, Freesound): megashroom, CVLTIV8R, afleetingspeck, sramse, Veridiansunrise, buzzatsea, saturdaysoundguy, eddies2000, 15FPanska_KristynaHaupt, BennettFilmTeacher, PerMagnusLindborg, keweldog. Narration: AI voice, ElevenLabs (George - Warm, Captivating Storyteller).",
+   "origin": {
+    "kind": "newsroom",
+    "articleId": "g53r38"
+   },
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@a109f08633f8a03a54817927b90c018e62df6330/originals/files/202611281907-tech-leaders-urge-canada-to-build-its-own-data-centres.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@a109f08633f8a03a54817927b90c018e62df6330/originals/files/202611281907-tech-leaders-urge-canada-to-build-its-own-data-centres.jpg"
+  },
   {
    "id": "202611270502-new-york-bans-ai-companion-toys",
    "kind": "explainer",
