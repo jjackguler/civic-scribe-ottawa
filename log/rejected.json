@@ -1,5 +1,31 @@
 [
   {
+    "id": "17899lj",
+    "at": "2026-11-29T21:30:24.803Z",
+    "stage": "translator",
+    "headline": "CloudPe Launches New Cloud Region at Yotta's Noida Data Centre",
+    "reasons": [
+      "attempt 1: missing fields: matters (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+      "attempt 2: Not in the sources (names or numbers): Internet."
+    ]
+  },
+  {
+    "id": "1tkhmmm",
+    "at": "2026-11-29T21:29:07.099Z",
+    "stage": "copy",
+    "headline": "GPT-6.2 Astra Helps Solve a 200-Year-Old Mystery",
+    "reasons": [
+      "Not in the sources (names or numbers): Reports.",
+      "Too close to theneuron.ai's wording (\"gpt 6 2 astra a mystery he had investigated…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to khanlist.com's wording (\"humphries himself said that a human could do the…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to hddlawfirm.com's wording (\"humphries compares the moment to mathematics where ai models…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "Too close to Ideabro's wording (\"one anecdote from a pre release model written up…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to theneuron.ai's wording (\"early access to openai s gpt 6 2 astra…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to Ideabro's wording (\"written up by the person who ran the test…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "13qdbhx",
     "at": "2026-11-29T03:44:56.576Z",
     "stage": "reporter",
