@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-11-28T19:07:38.800Z",
+ "updatedAt": "2026-11-29T19:36:03.310Z",
  "items": [
+  {
+   "id": "202611291936-ai-generated-short-film-sends-three-kingdoms-heroes-to-pudon",
+   "kind": "explainer",
+   "publishedAt": "2026-11-29T19:36:03.310Z",
+   "title": "AI-generated short film sends Three Kingdoms heroes to Pudong",
+   "summary": "CNS describes an AI-generated short film in which Liu Bei, Guan Yu and Zhang Fei reach Pudong and start a business. The details come only from CNS's own report.",
+   "durationSec": 74,
+   "sources": [
+    {
+     "name": "newswire.ca",
+     "url": "https://www.newswire.ca/news-releases/where-are-you-strategist--843106289.html"
+    },
+    {
+     "name": "prnewswire.com",
+     "url": "https://www.prnewswire.com/news-releases/where-are-you-strategist-302952077.html"
+    },
+    {
+     "name": "PR Newswire APAC",
+     "url": "https://en.prnasia.com/releases/global/where-are-you-strategist--558441.shtml"
+    },
+    {
+     "name": "Newswire.ca",
+     "url": "https://www.newswire.ca/news-releases/where-are-you-strategist--843106289.html"
+    }
+   ],
+   "transcript": "A short film, Where Are You, Strategist?, is described as AI-generated. It places Three Kingdoms characters in Pudong. CNS issued a report dated Nov. 29, 2026, from Guiyang, China. It was carried on newswire.ca and PR Newswire. In the story, Liu Bei leaves with Guan Yu and Zhang Fei to find a strategist. CNS says the three reach Pudong and start shaping an idea into a business, including finding talent. The film is described as AI-generated. CNS says it uses a fictional adventure with Three Kingdoms characters. CNS says the aim is to present Pudong's pool of talent and its entrepreneurial spirit. Who made it and which AI tools were used is unknown. So are where and when the film can be watched. All of this comes from CNS's own report. It is the outlet's description, not independent confirmation. The sources do not say what it means for viewers, workers or filmmakers. An AI-generated film in CNS's own words. Sources: newswire.ca, prnewswire.com, PR Newswire APAC.",
+   "voice": "ElevenLabs (George - Warm, Captivating Storyteller)",
+   "aiImages": false,
+   "credits": "Archive photos (public domain, via Wikimedia Commons): Jules Beau, 1902. Newspaper pages (public domain, via Wikimedia Commons): The Echo, Enniscorthy, 14 August 1920; Record and Chronicle, Denton, Texas, 4 August 1910. Music: “Program Music Loop” by gerudobombshell (CC0, Freesound). Sound effects (CC0, Freesound): megashroom, CVLTIV8R, afleetingspeck, sramse, Veridiansunrise, buzzatsea, saturdaysoundguy, keweldog, Squidems, Spaghetto87, BennettFilmTeacher, PerMagnusLindborg. Narration: AI voice, ElevenLabs (George - Warm, Captivating Storyteller).",
+   "origin": {
+    "kind": "newsroom",
+    "articleId": "1ud50gx"
+   },
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@57e96900b793f76309568e1b0a391c364fc904fe/originals/files/202611291936-ai-generated-short-film-sends-three-kingdoms-heroes-to-pudon.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@57e96900b793f76309568e1b0a391c364fc904fe/originals/files/202611291936-ai-generated-short-film-sends-three-kingdoms-heroes-to-pudon.jpg"
+  },
   {
    "id": "202611281907-tech-leaders-urge-canada-to-build-its-own-data-centres",
    "kind": "explainer",
