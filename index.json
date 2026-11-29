@@ -1,6 +1,65 @@
 {
-  "updatedAt": "2026-11-28T16:52:42.390Z",
+  "updatedAt": "2026-11-29T03:45:57.944Z",
   "items": [
+    {
+      "id": "ij81j2",
+      "slug": {
+        "en": "samsung-recompose-photo-angle-test",
+        "fr": "samsung-recompose-angle-photo-essai"
+      },
+      "createdAt": "2026-11-29T03:45:57.942Z",
+      "updatedAt": "2026-11-29T03:45:57.942Z",
+      "topic": "agents",
+      "format": "explainer",
+      "outlets": [
+        "wfbnews.com",
+        "tbreak.com",
+        "Newsy Today",
+        "zerohour.day",
+        "The Verge"
+      ],
+      "times": [
+        "2026-11-28T18:54:58.000Z",
+        "2026-11-28T18:54:58.000Z",
+        "2026-11-28T18:54:58.000Z",
+        "2026-11-28T18:54:58.000Z",
+        "2026-11-28T18:54:58.000Z"
+      ],
+      "storyIds": [
+        "web-18cwuwd",
+        "web-14do2yh",
+        "web-j0xmce",
+        "web-1smteps",
+        "ij81j2"
+      ],
+      "cover": {
+        "color": "lake",
+        "motif": "grid",
+        "en": {
+          "kicker": "Beta test",
+          "big": "Recompose",
+          "small": "Viewpoint changed after the shot; not confirmed."
+        },
+        "fr": {
+          "kicker": "Essai bêta",
+          "big": "Recompose",
+          "small": "Point de vue modifié après la prise; non confirmé."
+        }
+      },
+      "words": 188,
+      "en": {
+        "headline": "Samsung tests Recompose, a tool to change a photo's angle after it is taken",
+        "dek": "Beta code for One UI 9.5 shows a feature that turns a saved photo into a 3D view, then uses cloud AI to fill gaps. Samsung has not announced it.",
+        "news": "Samsung is testing Recompose in beta software. The tool would let users shift the viewpoint of a photo after it is taken. The company has not announced or confirmed it.",
+        "matters": "Nothing changes for users yet, since the feature is only in beta and unannounced. If it ships, photos could be reworked after capture, with part of the edit handled in the cloud."
+      },
+      "fr": {
+        "headline": "Samsung met à l'essai Recompose, un outil pour changer l'angle d'une photo après la prise de vue",
+        "dek": "Le code d'une version bêta de One UI 9.5 révèle une fonction qui transforme une photo en vue 3D, puis fait appel à l'IA dans le nuage pour combler les vides. Samsung ne l'a pas annoncée.",
+        "news": "Samsung teste Recompose dans une version bêta de son logiciel. L'outil permettrait de modifier le point de vue d'une photo une fois celle-ci prise. L'entreprise ne l'a ni annoncé ni confirmé.",
+        "matters": "Rien ne change encore pour les utilisateurs, puisque la fonction n'existe qu'en version bêta et n'a pas été annoncée. Si elle est lancée, des photos pourraient être retravaillées après la prise de vue, une partie de la retouche étant traitée dans le nuage."
+      }
+    },
     {
       "id": "g53r38",
       "slug": {

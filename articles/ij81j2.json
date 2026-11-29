@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "id": "ij81j2",
+  "slug": {
+    "en": "samsung-recompose-photo-angle-test",
+    "fr": "samsung-recompose-angle-photo-essai"
+  },
+  "createdAt": "2026-11-29T03:45:57.942Z",
+  "updatedAt": "2026-11-29T03:45:57.942Z",
+  "topic": "agents",
+  "format": "explainer",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "wfbnews.com",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://wfbnews.com/samsung-is-testing-a-feature-that-changes-the-angle-of-photos-youve-already-taken/",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "storyId": "web-18cwuwd",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "tbreak.com",
+      "title": "Samsung Recompose could change a photo’s angle after shot",
+      "url": "https://tbreak.com/samsung-recompose-ai-photo-angle/",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "storyId": "web-14do2yh",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "Newsy Today",
+      "title": "Samsung Tests AI Recompose to Adjust Photo Perspective After Capture",
+      "url": "https://www.newsy-today.com/samsung-tests-ai-recompose-to-adjust-photo-perspective-after-capture/",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "storyId": "web-j0xmce",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "zerohour.day",
+      "title": "Samsung tests One UI Recompose to change a photo's angle · ZeroHour",
+      "url": "https://zerohour.day/item/7a8cc6af6d532241a1ae98b13f3187c79e37d6f2",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "storyId": "web-1smteps",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "The Verge",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "storyId": "ij81j2",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "grid",
+    "en": {
+      "kicker": "Beta test",
+      "big": "Recompose",
+      "small": "Viewpoint changed after the shot; not confirmed."
+    },
+    "fr": {
+      "kicker": "Essai bêta",
+      "big": "Recompose",
+      "small": "Point de vue modifié après la prise; non confirmé."
+    }
+  },
+  "en": {
+    "headline": "Samsung tests Recompose, a tool to change a photo's angle after it is taken",
+    "news": "Samsung is testing Recompose in beta software. The tool would let users shift the viewpoint of a photo after it is taken. The company has not announced or confirmed it.",
+    "thirty": [
+      "Samsung is testing a tool that changes a photo's angle after the shot.",
+      "It builds a 3D view, then cloud AI fills in missing parts.",
+      "Samsung has not announced it, and shipping is not confirmed."
+    ],
+    "confirmed": [
+      {
+        "text": "Samsung is testing a feature that lets users change the angle of photos they have already taken.",
+        "src": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "text": "The feature has not been announced by Samsung and is still in beta testing.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Android Authority says a separate app called Spatial Core converts the photo into a 3D model using a depth map. Users then adjust the view in 3D.",
+        "by": "Android Authority, as relayed by wfbnews.com",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether Samsung will release the feature at all.",
+      "Which Galaxy devices would support it, and how good the final images would be.",
+      "When One UI 9.5 will reach users."
+    ],
+    "matters": "Nothing changes for users yet, since the feature is only in beta and unannounced. If it ships, photos could be reworked after capture, with part of the edit handled in the cloud.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Samsung is testing a tool that would let you change the angle of a photo after you take it. The phone would build a 3D copy of the picture using a depth map, which is a record of how far away each part of the scene is. [s1]",
+        "Then AI in the cloud, meaning on remote computers, would fill in the parts the camera never saw. Samsung has not announced the tool, and it may never ship. [s1,s2,s4]"
+      ],
+      "standard": [
+        "Samsung is testing a way to change the angle of photos a person has already taken, according to wfbnews.com, tbreak.com, Newsy Today and zerohour.day. The Verge ran a story with the same headline. [s1,s2,s3,s4,s5]",
+        "The tool is called Recompose in the reporting. It appears in a beta of One UI 9.5, which has not been released to users. [s2,s4]",
+        "Wfbnews.com, citing Android Authority, says the user drags one finger to shift the perspective and uses two fingers for further adjustment. A slider makes background objects look closer or farther away. [s1]",
+        "Tbreak.com says SammyGuru's hands-on could preview a different perspective but could not finish the edit, because the beta restricted access. [s2] Samsung has not announced the tool. [s2] Newsy Today says Samsung has not confirmed final image quality or which Galaxy devices would support it. [s3] Zerohour.day says the report is based on beta code and that shipping is unconfirmed. [s4]",
+        "For now, this is a test seen in beta code, so nothing changes for people who use Galaxy phones. [s2,s4]",
+        "The reporting says the final step runs in the cloud with generative AI. It does not say what happens to the photos sent there. [s1]"
+      ],
+      "expert": [
+        "Per Android Authority as relayed by wfbnews.com, Recompose uses a Spatial Core app to build a 3D model from a depth map. Perspective edits happen in 3D, and Photo Editor then sends the image to the cloud for generative fill. [s1]",
+        "Tbreak.com puts Spatial Core at 153MB, available from the Galaxy Store. SammyGuru could preview a new perspective but not complete the edit in the restricted beta. [s2] Zerohour.day says the feature was inferred from beta code. [s4]"
+      ]
+    },
+    "seoTitle": "Samsung tests Recompose to change photo angles",
+    "dek": "Beta code for One UI 9.5 shows a feature that turns a saved photo into a 3D view, then uses cloud AI to fill gaps. Samsung has not announced it.",
+    "metaDescription": "Beta code in One UI 9.5 suggests Samsung is testing Recompose, which changes a photo's viewpoint after capture. Samsung has not announced it.",
+    "keywords": [
+      "samsung recompose",
+      "change photo angle after taking",
+      "one ui 9.5 beta",
+      "samsung photo editing ai",
+      "galaxy phone photo features"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Samsung is testing a way to change the angle of photos a person has already taken, according to wfbnews.com, tbreak.com, Newsy Today and zerohour.day. The Verge ran a story with the same headline. [s1,s2,s3,s4,s5]",
+          "The tool is called Recompose in the reporting. It appears in a beta of One UI 9.5, which has not been released to users. [s2,s4]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Wfbnews.com, citing Android Authority, says the user drags one finger to shift the perspective and uses two fingers for further adjustment. A slider makes background objects look closer or farther away. [s1]",
+          "Tbreak.com says SammyGuru's hands-on could preview a different perspective but could not finish the edit, because the beta restricted access. [s2] Samsung has not announced the tool. [s2] Newsy Today says Samsung has not confirmed final image quality or which Galaxy devices would support it. [s3] Zerohour.day says the report is based on beta code and that shipping is unconfirmed. [s4]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For now, this is a test seen in beta code, so nothing changes for people who use Galaxy phones. [s2,s4]",
+          "The reporting says the final step runs in the cloud with generative AI. It does not say what happens to the photos sent there. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Has Samsung announced Recompose?",
+        "a": "No. Samsung has not announced or confirmed the tool, and the reporting is based on beta code."
+      },
+      {
+        "q": "Which Galaxy phones would get it?",
+        "a": "Samsung has not confirmed which Galaxy devices would support the tool."
+      },
+      {
+        "q": "What happens to photos sent to the cloud?",
+        "a": "The reporting says the final step runs in the cloud with generative AI but does not say what happens to the photos sent there."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/learn/ai-in-everyday-life",
+        "label": "What AI can do for your everyday life"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Samsung met à l'essai Recompose, un outil pour changer l'angle d'une photo après la prise de vue",
+    "news": "Samsung teste Recompose dans une version bêta de son logiciel. L'outil permettrait de modifier le point de vue d'une photo une fois celle-ci prise. L'entreprise ne l'a ni annoncé ni confirmé.",
+    "thirty": [
+      "Samsung teste un outil qui change l'angle d'une photo après la prise de vue.",
+      "Il crée une vue 3D, puis l'IA dans le nuage comble les parties manquantes.",
+      "Samsung ne l'a pas annoncé, et sa commercialisation n'est pas confirmée."
+    ],
+    "confirmed": [
+      {
+        "text": "Samsung teste une fonction qui permet de changer l'angle de photos déjà prises.",
+        "src": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "text": "Samsung n'a pas annoncé la fonction, qui en est toujours à l'essai en version bêta.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Selon Android Authority, une application distincte appelée Spatial Core convertit la photo en modèle 3D à l'aide d'une carte de profondeur. L'utilisateur ajuste ensuite la vue en 3D.",
+        "by": "Android Authority, relayé par wfbnews.com",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si Samsung lancera la fonction un jour.",
+      "Quels appareils Galaxy la prendraient en charge, et quelle serait la qualité des images finales.",
+      "La date à laquelle One UI 9.5 sera offert aux utilisateurs."
+    ],
+    "matters": "Rien ne change encore pour les utilisateurs, puisque la fonction n'existe qu'en version bêta et n'a pas été annoncée. Si elle est lancée, des photos pourraient être retravaillées après la prise de vue, une partie de la retouche étant traitée dans le nuage.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Samsung teste un outil qui permettrait de changer l'angle d'une photo après l'avoir prise. Le téléphone créerait une copie 3D de l'image à l'aide d'une carte de profondeur, c'est-à-dire un relevé de la distance de chaque partie de la scène. [s1]",
+        "Ensuite, une IA dans le nuage, soit sur des ordinateurs distants, comblerait les parties que l'appareil photo n'a jamais vues. Samsung n'a pas annoncé l'outil, et il pourrait ne jamais être lancé. [s1,s2,s4]"
+      ],
+      "standard": [
+        "Samsung teste une façon de changer l'angle de photos déjà prises, selon wfbnews.com, tbreak.com, Newsy Today et zerohour.day. The Verge a publié un article portant le même titre. [s1,s2,s3,s4,s5]",
+        "L'outil s'appelle Recompose dans les reportages. Il figure dans une version bêta de One UI 9.5, qui n'a pas été mise à la disposition des utilisateurs. [s2,s4]",
+        "Wfbnews.com, citant Android Authority, indique que l'utilisateur fait glisser un doigt pour déplacer la perspective et utilise deux doigts pour d'autres ajustements. Un curseur fait paraître les objets d'arrière-plan plus proches ou plus éloignés. [s1]",
+        "Tbreak.com rapporte que l'essai pratique de SammyGuru a permis d'afficher un aperçu d'une autre perspective, mais pas de terminer la retouche, car la version bêta limitait l'accès. [s2] Samsung n'a pas annoncé l'outil. [s2] Selon Newsy Today, Samsung n'a pas confirmé la qualité finale des images ni les appareils Galaxy qui le prendraient en charge. [s3] Zerohour.day précise que le reportage repose sur du code bêta et que la commercialisation n'est pas confirmée. [s4]",
+        "Pour l'instant, il s'agit d'un essai repéré dans du code bêta; rien ne change donc pour les utilisateurs de téléphones Galaxy. [s2,s4]",
+        "Selon les reportages, l'étape finale s'exécute dans le nuage avec de l'IA générative. Ils ne disent pas ce qu'il advient des photos qui y sont envoyées. [s1]"
+      ],
+      "expert": [
+        "Selon Android Authority, relayé par wfbnews.com, Recompose utilise une application Spatial Core pour bâtir un modèle 3D à partir d'une carte de profondeur. Les changements de perspective se font en 3D, puis Photo Editor envoie l'image dans le nuage pour un remplissage génératif. [s1]",
+        "Tbreak.com indique que Spatial Core pèse 153MB et se télécharge depuis le Galaxy Store. SammyGuru a pu afficher un aperçu d'une nouvelle perspective, mais n'a pas pu terminer la retouche dans la version bêta restreinte. [s2] Zerohour.day affirme que la fonction a été déduite du code bêta. [s4]"
+      ]
+    },
+    "seoTitle": "Samsung teste Recompose pour changer l'angle des photos",
+    "dek": "Le code d'une version bêta de One UI 9.5 révèle une fonction qui transforme une photo en vue 3D, puis fait appel à l'IA dans le nuage pour combler les vides. Samsung ne l'a pas annoncée.",
+    "metaDescription": "Un code bêta de One UI 9.5 laisse voir que Samsung teste Recompose, qui modifie le point de vue d'une photo après la prise. Non annoncé.",
+    "keywords": [
+      "samsung recompose",
+      "changer angle photo après prise",
+      "one ui 9.5 bêta",
+      "retouche photo ia samsung",
+      "téléphones galaxy photo"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Samsung teste une façon de changer l'angle de photos déjà prises, selon wfbnews.com, tbreak.com, Newsy Today et zerohour.day. The Verge a publié un article portant le même titre. [s1,s2,s3,s4,s5]",
+          "L'outil s'appelle Recompose dans les reportages. Il figure dans une version bêta de One UI 9.5, qui n'a pas été mise à la disposition des utilisateurs. [s2,s4]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Wfbnews.com, citant Android Authority, indique que l'utilisateur fait glisser un doigt pour déplacer la perspective et utilise deux doigts pour d'autres ajustements. Un curseur fait paraître les objets d'arrière-plan plus proches ou plus éloignés. [s1]",
+          "Tbreak.com rapporte que l'essai pratique de SammyGuru a permis d'afficher un aperçu d'une autre perspective, mais pas de terminer la retouche, car la version bêta limitait l'accès. [s2] Samsung n'a pas annoncé l'outil. [s2] Selon Newsy Today, Samsung n'a pas confirmé la qualité finale des images ni les appareils Galaxy qui le prendraient en charge. [s3] Zerohour.day précise que le reportage repose sur du code bêta et que la commercialisation n'est pas confirmée. [s4]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour l'instant, il s'agit d'un essai repéré dans du code bêta; rien ne change donc pour les utilisateurs de téléphones Galaxy. [s2,s4]",
+          "Selon les reportages, l'étape finale s'exécute dans le nuage avec de l'IA générative. Ils ne disent pas ce qu'il advient des photos qui y sont envoyées. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Samsung a-t-elle annoncé Recompose?",
+        "a": "Non. Samsung n'a ni annoncé ni confirmé l'outil, et les reportages reposent sur du code bêta."
+      },
+      {
+        "q": "Quels téléphones Galaxy en profiteraient?",
+        "a": "Samsung n'a pas confirmé les appareils Galaxy qui prendraient en charge l'outil."
+      },
+      {
+        "q": "Que devient une photo envoyée dans le nuage?",
+        "a": "Les reportages indiquent que l'étape finale s'exécute dans le nuage avec de l'IA générative, mais ne disent pas ce qu'il advient des photos envoyées."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/learn/ai-in-everyday-life",
+        "label": "Ce que l'IA peut faire au quotidien"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 188,
+    "fr": 205
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-11-29T03:45:06.773Z",
+      "verdict": "done",
+      "notes": [
+        "239 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-11-29T03:45:25.013Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to wfbnews.com's wording (\"samsung is testing a feature that changes the angle…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "Too close to tbreak.com's wording (\"a 153mb add on downloaded from the galaxy store…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to zerohour.day's wording (\"the feature is inferred from beta code and is…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to The Verge's wording (\"samsung is testing a feature that changes the angle…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to wfbnews.com's wording (\"sends the image to the cloud where generative ai…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"Photo Editor next sends the image to the cloud, where generative AI would fill in missing areas.\"",
+        "cut: \"Photo Editor then sends the image to the cloud, where generative AI would fill in missing parts. [s1] Tbreak.com says Sp\"",
+        "cut: \"The same account says a separate Spatial Core app builds a 3D model from the photo using a depth map.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-11-29T03:45:31.364Z",
+      "verdict": "pass",
+      "notes": [
+        "In the 'plain' section, 'The phone would build a 3D copy' states a mechanism as fact. Attribute it to Android Authority, as the known and expert sections do.",
+        "Add to the unknowns that the sources do not say how photos sent to the cloud are handled. This is the privacy question that matters most to readers, and the article only mentions it in passing.",
+        "The Verge (s5) has an empty excerpt. Its support rests on the headline alone, so keep its citation limited to the fact that it ran a story with the same headline.",
+        "The article is about a beta test with no announced release, so keep the headline and dek clearly hedged. The current wording ('tests', 'has not announced') does this well; avoid any phrasing that implies the feature is coming."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-11-29T03:45:47.025Z",
+      "verdict": "pass",
+      "notes": [
+        "205 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-11-29T03:45:54.374Z",
+      "verdict": "done",
+      "notes": [
+        "en: Samsung tests Recompose to change photo angles (46)",
+        "fr: Samsung teste Recompose pour changer l'angle des photos (55)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-11-29T03:45:57.942Z",
+      "verdict": "done",
+      "notes": [
+        "format: explainer",
+        "cover: lake/grid \"Recompose\""
+      ]
+    }
+  ]
+}
