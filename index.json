@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-11-29T03:45:57.944Z",
+  "updatedAt": "2026-11-29T13:22:53.131Z",
   "items": [
+    {
+      "id": "1ud50gx",
+      "slug": {
+        "en": "cns-ai-three-kingdoms-pudong-film",
+        "fr": "cns-court-metrage-ia-pudong"
+      },
+      "createdAt": "2026-11-29T13:22:53.128Z",
+      "updatedAt": "2026-11-29T13:22:53.128Z",
+      "topic": "business",
+      "format": "standard",
+      "outlets": [
+        "newswire.ca",
+        "prnewswire.com",
+        "PR Newswire APAC",
+        "Newswire.ca"
+      ],
+      "times": [
+        "2026-11-29T05:42:00.000Z",
+        "2026-11-29T05:42:00.000Z",
+        "2026-11-29T05:42:00.000Z",
+        "2026-11-29T05:42:00.000Z"
+      ],
+      "storyIds": [
+        "web-1ud50gx",
+        "web-ocxvr5",
+        "web-tnb22n",
+        "1ud50gx"
+      ],
+      "cover": {
+        "color": "brass",
+        "motif": "rules",
+        "en": {
+          "kicker": "AI short film",
+          "big": "Pudong",
+          "small": "Report on AI-generated film in Pudong"
+        },
+        "fr": {
+          "kicker": "Court métrage IA",
+          "big": "Pudong",
+          "small": "Rapport sur un court métrage IA à Pudong"
+        }
+      },
+      "words": 173,
+      "en": {
+        "headline": "CNS report describes AI-generated short film set in Pudong with Three Kingdoms characters",
+        "dek": "A press-release report from CNS describes a short film, Where Are You, Strategist?, in which Liu Bei, Guan Yu and Zhang Fei arrive in Pudong and start a business.",
+        "news": "CNS distributed a report on an AI-generated short film in which Three Kingdoms characters reach Pudong and build a startup, according to newswire postings.",
+        "matters": "The sources say nothing about effects on people. What is new is a short film made with AI that is being promoted through newswire releases."
+      },
+      "fr": {
+        "headline": "Un court métrage généré par IA met en scène des personnages de Three Kingdoms à Pudong, selon CNS",
+        "dek": "Un rapport de CNS diffusé sur les fils de presse décrit un court métrage, Where Are You, Strategist?, où Liu Bei, Guan Yu et Zhang Fei arrivent à Pudong et lancent une entreprise.",
+        "news": "CNS a diffusé un rapport sur un court métrage généré par IA dans lequel des personnages de Three Kingdoms arrivent à Pudong et fondent une jeune entreprise, selon des publications sur les fils de presse.",
+        "matters": "Les sources ne disent rien des effets sur les gens. Ce qui est nouveau, c'est un court métrage réalisé avec l'IA et promu par des communiqués diffusés sur les fils de presse."
+      }
+    },
     {
       "id": "ij81j2",
       "slug": {

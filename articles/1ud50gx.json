@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "id": "1ud50gx",
+  "slug": {
+    "en": "cns-ai-three-kingdoms-pudong-film",
+    "fr": "cns-court-metrage-ia-pudong"
+  },
+  "createdAt": "2026-11-29T13:22:53.128Z",
+  "updatedAt": "2026-11-29T13:22:53.128Z",
+  "topic": "business",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "newswire.ca",
+      "title": "Where Are You, Strategist?",
+      "url": "https://www.newswire.ca/news-releases/where-are-you-strategist--843106289.html",
+      "publishedAt": "2026-11-29T05:42:00.000Z",
+      "storyId": "web-1ud50gx",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "prnewswire.com",
+      "title": "Where Are You, Strategist?",
+      "url": "https://www.prnewswire.com/news-releases/where-are-you-strategist-302952077.html",
+      "publishedAt": "2026-11-29T05:42:00.000Z",
+      "storyId": "web-ocxvr5",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "PR Newswire APAC",
+      "title": "Where Are You, Strategist?",
+      "url": "https://en.prnasia.com/releases/global/where-are-you-strategist--558441.shtml",
+      "publishedAt": "2026-11-29T05:42:00.000Z",
+      "storyId": "web-tnb22n",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "Newswire.ca",
+      "title": "Where Are You, Strategist?",
+      "url": "https://www.newswire.ca/news-releases/where-are-you-strategist--843106289.html",
+      "publishedAt": "2026-11-29T05:42:00.000Z",
+      "storyId": "1ud50gx",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "rules",
+    "en": {
+      "kicker": "AI short film",
+      "big": "Pudong",
+      "small": "Report on AI-generated film in Pudong"
+    },
+    "fr": {
+      "kicker": "Court métrage IA",
+      "big": "Pudong",
+      "small": "Rapport sur un court métrage IA à Pudong"
+    }
+  },
+  "en": {
+    "headline": "CNS report describes AI-generated short film set in Pudong with Three Kingdoms characters",
+    "news": "CNS distributed a report on an AI-generated short film in which Three Kingdoms characters reach Pudong and build a startup, according to newswire postings.",
+    "thirty": [
+      "CNS issued a report on an AI-generated short film, Where Are You, Strategist?",
+      "Liu Bei, Guan Yu and Zhang Fei travel to Pudong in the story.",
+      "The film shows talent and entrepreneurship in Pudong, the report says."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "CNS says the film Where Are You, Strategist? follows Liu Bei, Guan Yu and Zhang Fei as they search for a strategist and end up in Pudong.",
+        "by": "CNS",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "text": "CNS says the three characters reach Pudong and start turning an idea into a business, starting with finding talent.",
+        "by": "CNS",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "text": "CNS says the film uses an invented adventure with Three Kingdoms characters to show how many gifted people Pudong draws and how strong its entrepreneurial spirit is.",
+        "by": "CNS",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Who made the film and which AI tools were used.",
+      "Where and when the film can be watched.",
+      "Whether anyone other than CNS has described the film."
+    ],
+    "matters": "The sources say nothing about effects on people. What is new is a short film made with AI that is being promoted through newswire releases.",
+    "timeline": [
+      {
+        "when": "Nov. 29, 2026",
+        "text": "CNS report on the film distributed from Guiyang, China.",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "A news agency called CNS wrote about a short film made with artificial intelligence. In the story, three famous figures from old Chinese history travel to Pudong. [s1,s3]",
+        "There they try to start a business. CNS says the film is meant to show how Pudong attracts talent and supports new companies. [s1,s2]"
+      ],
+      "standard": [
+        "CNS issued a report dated Nov. 29, 2026, from Guiyang, China, about a short film called Where Are You, Strategist? The report was carried on newswire.ca and PR Newswire services. [s1,s3]",
+        "The film is described as AI-generated. In the story, Liu Bei leaves with Guan Yu and Zhang Fei to find a strategist. [s1,s3]",
+        "All the information comes from CNS's own report as posted on newswire services, so it is the outlet's description rather than independent confirmation. CNS says the three characters reach Pudong and start shaping an idea into a business, including finding talent. [s1,s2]",
+        "CNS says the film uses a fictional adventure with Three Kingdoms characters to present Pudong's pool of talent and its entrepreneurial spirit. [s1]",
+        "The excerpts do not name the filmmakers, the AI tools used, a release platform or a length. One posting on Newswire.ca carried no text. [s4]",
+        "The sources do not say what this means for viewers, workers or filmmakers. The material shows an AI-generated film being used to present a city's business appeal in a release circulated on wire services. [s1,s2]"
+      ],
+      "expert": [
+        "The excerpts describe Where Are You, Strategist? as an AI-generated short film, distributed by CNS via newswire.ca and PR Newswire (dateline Guiyang, Nov. 29, 2026). They give no detail on models, tools or production workflow. [s1,s3]",
+        "The sources are repostings of one CNS report, with one empty Newswire.ca entry, so they offer no independent corroboration. [s1,s2,s3,s4]"
+      ]
+    },
+    "seoTitle": "CNS report: AI-generated Three Kingdoms film in Pudong",
+    "dek": "A press-release report from CNS describes a short film, Where Are You, Strategist?, in which Liu Bei, Guan Yu and Zhang Fei arrive in Pudong and start a business.",
+    "metaDescription": "CNS describes an AI-generated short film in which Three Kingdoms characters reach Pudong and build a business. The claims come only from CNS's own report.",
+    "keywords": [
+      "ai-generated short film",
+      "three kingdoms pudong",
+      "cns report",
+      "where are you, strategist?",
+      "pudong entrepreneurship"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "CNS issued a report dated Nov. 29, 2026, from Guiyang, China, about a short film called Where Are You, Strategist? The report was carried on newswire.ca and PR Newswire services. [s1,s3]",
+          "The film is described as AI-generated. In the story, Liu Bei leaves with Guan Yu and Zhang Fei to find a strategist. [s1,s3]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "All the information comes from CNS's own report as posted on newswire services, so it is the outlet's description rather than independent confirmation. CNS says the three characters reach Pudong and start shaping an idea into a business, including finding talent. [s1,s2]",
+          "CNS says the film uses a fictional adventure with Three Kingdoms characters to present Pudong's pool of talent and its entrepreneurial spirit. [s1]",
+          "The excerpts do not name the filmmakers, the AI tools used, a release platform or a length. One posting on Newswire.ca carried no text. [s4]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources do not say what this means for viewers, workers or filmmakers. The material shows an AI-generated film being used to present a city's business appeal in a release circulated on wire services. [s1,s2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who issued the report?",
+        "a": "CNS issued the report, dated Nov. 29, 2026, from Guiyang, China, and it was carried on newswire.ca and PR Newswire services."
+      },
+      {
+        "q": "Has the article independently confirmed what the film shows?",
+        "a": "No. All the information comes from CNS's own report as posted on newswire services, so it is the outlet's description rather than independent confirmation."
+      },
+      {
+        "q": "What is missing from the sources?",
+        "a": "The excerpts do not name the filmmakers, the AI tools used, a release platform or the film's length."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Un court métrage généré par IA met en scène des personnages de Three Kingdoms à Pudong, selon CNS",
+    "news": "CNS a diffusé un rapport sur un court métrage généré par IA dans lequel des personnages de Three Kingdoms arrivent à Pudong et fondent une jeune entreprise, selon des publications sur les fils de presse.",
+    "thirty": [
+      "CNS a publié un rapport sur un court métrage généré par IA, Where Are You, Strategist?",
+      "Dans l'histoire, Liu Bei, Guan Yu et Zhang Fei se rendent à Pudong.",
+      "Le film présente les talents et l'esprit d'entreprise de Pudong, selon le rapport."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "CNS affirme que le film Where Are You, Strategist? suit Liu Bei, Guan Yu et Zhang Fei à la recherche d'un stratège, jusqu'à leur arrivée à Pudong.",
+        "by": "CNS",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "text": "CNS affirme que les trois personnages arrivent à Pudong et commencent à transformer une idée en entreprise, d'abord en trouvant des talents.",
+        "by": "CNS",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "text": "CNS affirme que le film se sert d'une aventure inventée avec des personnages de Three Kingdoms pour montrer le nombre de personnes talentueuses que Pudong attire et la force de son esprit d'entreprise.",
+        "by": "CNS",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Qui a réalisé le film et quels outils d'IA ont servi.",
+      "Où et quand le film peut être visionné.",
+      "Si quelqu'un d'autre que CNS a décrit le film."
+    ],
+    "matters": "Les sources ne disent rien des effets sur les gens. Ce qui est nouveau, c'est un court métrage réalisé avec l'IA et promu par des communiqués diffusés sur les fils de presse.",
+    "timeline": [
+      {
+        "when": "29 novembre 2026",
+        "text": "Diffusion, depuis Guiyang, en Chine, du rapport de CNS sur le film.",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Une agence de presse appelée CNS a parlé d'un court métrage fait avec l'intelligence artificielle. Dans l'histoire, trois figures célèbres de l'histoire ancienne de la Chine se rendent à Pudong. [s1,s3]",
+        "Là, elles tentent de lancer une entreprise. Selon CNS, le film veut montrer comment Pudong attire les talents. [s1,s2]"
+      ],
+      "standard": [
+        "CNS a publié un rapport daté du 29 novembre 2026, de Guiyang, en Chine, sur un court métrage intitulé Where Are You, Strategist? Le rapport figure sur newswire.ca et sur des services de PR Newswire. [s1,s3]",
+        "Le film est décrit comme généré par IA. Dans l'histoire, Liu Bei part avec Guan Yu et Zhang Fei à la recherche d'un stratège. [s1,s3]",
+        "Les renseignements proviennent du rapport de CNS lui-même, repris sur des services de fils de presse. Il s'agit donc de la description de CNS. CNS affirme que les trois personnages arrivent à Pudong et commencent à façonner une idée en entreprise, notamment en trouvant des talents. [s1,s2]",
+        "CNS affirme que le film utilise une aventure fictive avec des personnages de Three Kingdoms pour présenter le bassin de talents de Pudong et son esprit d'entreprise. [s1]",
+        "Une page de Newswire.ca figure aussi parmi les sources, sous le même titre que le rapport. [s4]",
+        "Les sources ne précisent pas ce que cela change pour les spectateurs, les travailleurs ou les cinéastes. Elles montrent un film généré par IA servant à présenter l'attrait commercial d'une ville, dans un communiqué diffusé sur les fils de presse. [s1,s2]"
+      ],
+      "expert": [
+        "Les extraits décrivent Where Are You, Strategist? comme un court métrage généré par IA, diffusé par CNS sur newswire.ca et PR Newswire (lieu et date: Guiyang, 29 novembre 2026). [s1,s3]",
+        "Les sources sont des publications d'un même rapport de CNS sur différents services de fils de presse. [s1,s2,s3,s4]"
+      ]
+    },
+    "seoTitle": "CNS : film court généré par IA à Pudong, Three Kingdoms",
+    "dek": "Un rapport de CNS diffusé sur les fils de presse décrit un court métrage, Where Are You, Strategist?, où Liu Bei, Guan Yu et Zhang Fei arrivent à Pudong et lancent une entreprise.",
+    "metaDescription": "CNS décrit un court métrage généré par IA où des personnages de Three Kingdoms arrivent à Pudong et fondent une entreprise. Les faits viennent du rapport…",
+    "keywords": [
+      "court métrage généré par ia",
+      "three kingdoms pudong",
+      "rapport cns",
+      "where are you, strategist?",
+      "entrepreneuriat pudong"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "CNS a publié un rapport daté du 29 novembre 2026, de Guiyang, en Chine, sur un court métrage intitulé Where Are You, Strategist? Le rapport figure sur newswire.ca et sur des services de PR Newswire. [s1,s3]",
+          "Le film est décrit comme généré par IA. Dans l'histoire, Liu Bei part avec Guan Yu et Zhang Fei à la recherche d'un stratège. [s1,s3]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Les renseignements proviennent du rapport de CNS lui-même, repris sur des services de fils de presse. Il s'agit donc de la description de CNS. CNS affirme que les trois personnages arrivent à Pudong et commencent à façonner une idée en entreprise, notamment en trouvant des talents. [s1,s2]",
+          "CNS affirme que le film utilise une aventure fictive avec des personnages de Three Kingdoms pour présenter le bassin de talents de Pudong et son esprit d'entreprise. [s1]",
+          "Une page de Newswire.ca figure aussi parmi les sources, sous le même titre que le rapport. [s4]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les sources ne précisent pas ce que cela change pour les spectateurs, les travailleurs ou les cinéastes. Elles montrent un film généré par IA servant à présenter l'attrait commercial d'une ville, dans un communiqué diffusé sur les fils de presse. [s1,s2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qui a publié le rapport ?",
+        "a": "CNS a publié le rapport, daté du 29 novembre 2026, de Guiyang, en Chine, repris sur newswire.ca et des services de PR Newswire."
+      },
+      {
+        "q": "L'article confirme-t-il de façon indépendante ce que montre le film ?",
+        "a": "Non. Les renseignements proviennent du rapport de CNS repris sur les fils de presse, il s'agit donc de la description de CNS et non d'une confirmation indépendante."
+      },
+      {
+        "q": "Que manque-t-il dans les sources ?",
+        "a": "Les extraits ne nomment pas les cinéastes, les outils d'IA utilisés, la plateforme de diffusion ni la durée du film."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 173,
+    "fr": 188
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-11-29T13:21:48.573Z",
+      "verdict": "done",
+      "notes": [
+        "174 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-11-29T13:22:07.187Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Shanghai.",
+        "Too close to newswire.ca's wording (\"arrive in pudong and begin turning an idea into…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to prnewswire.com's wording (\"arrive in pudong and begin turning an idea into…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to PR Newswire APAC's wording (\"liu bei sets out with guan yu and zhang…\") in \"article.news\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-11-29T13:22:11.613Z",
+      "verdict": "pass",
+      "notes": [
+        "The article is built on a press-release distribution. Keep it clearly labelled as CNS's own description, and avoid any wording that echoes the release's promotional framing about Pudong's appeal.",
+        "The 'matters' line says the film is 'being used to present a city's business appeal.' That is an inference from the release's stated purpose. Attribute it to CNS's description, or soften it to 'the report says the film portrays Pudong's talent pool.'",
+        "The 'known' section says the film 'presents' Pudong's talent pool and entrepreneurial spirit. Keep it attributed to CNS throughout, so it does not read as an independent finding.",
+        "The 'expert' section cites s4, which has no text. Say that plainly, as the article already does, and do not imply it adds corroboration."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-11-29T13:22:44.028Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Trois, Royaumes, denial not in the sources: \"Une publication sur Newswire.ca ne contenait aucun texte.\", denial not in the sources: \"Ils ne donnent aucun détail sur les modèles, les outils ou le processus de produ\", denial not in the sources: \"Elles offrent donc aucune corroboration indépendante.\".",
+        "188 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-11-29T13:22:50.585Z",
+      "verdict": "done",
+      "notes": [
+        "en: CNS report: AI-generated Three Kingdoms film in Pudong (54)",
+        "fr: CNS : film court généré par IA à Pudong, Three Kingdoms (55)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-11-29T13:22:53.128Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/rules \"Pudong\""
+      ]
+    }
+  ]
+}
