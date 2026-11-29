@@ -1,0 +1,431 @@
+{
+ "slug": "cases-that-never-existed-video",
+ "title": "The Case of the Cases That Never Existed",
+ "style": "Cinematic film-noir graphic illustration, like a screen-printed movie poster: flat layered shapes with fine grainy risograph texture, deep ink-navy and teal shadows, a single warm practical light source glowing amber-gold, sparing signal-red accents, fog, wet reflective ground, anonymous silhouetted figures seen from behind or far away with no visible faces, strong negative space, moody and cinematic, vertical 9:16 composition, highly detailed. No text, no letters, no readable signs, no logos, no watermark.",
+ "voiceStyle": "a weary film-noir detective narrating a case, low and unhurried",
+ "music": "Slow film-noir jazz underscore for a detective story: brushed drums, upright bass walking softly, muted trumpet and smoky tenor saxophone phrases, late-night rain mood, minor key, sparse and cinematic, no vocals.",
+ "ambience": "Steady rain falling on a city street at night, distant traffic hiss, water dripping from gutters, no music.",
+ "sources": [
+  {
+   "name": "Mata v. Avianca, sanctions opinion, S.D.N.Y., June 22, 2023",
+   "url": "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54"
+  },
+  {
+   "name": "Simon Willison, on the lawyer's affidavit (May 2023)",
+   "url": "https://simonwillison.net/2023/May/27/lawyer-chatgpt/"
+  },
+  {
+   "name": "ABA Journal",
+   "url": "https://abajournal.com/web/article/lawyers-who-doubled-down-and-defended-chatgpts-fake-cases-must-pay-5k-judge-says"
+  }
+ ],
+ "series": "The Sir Jack Files",
+ "shots": [
+  {
+   "id": "courthouse",
+   "say": "Spring, twenty twenty-three. A federal judge in Manhattan reads a legal brief. He can't find the cases in it.",
+   "image": "A monumental old courthouse with tall stone columns at night in the rain, seen from across a wet empty plaza; one high window glows warm amber; a lone man in a long coat and hat stands small under a streetlamp in the foreground, seen from behind; deep blue fog; dark open sky in the upper third.",
+   "cam": {
+    "from": [
+     1.18,
+     0,
+     0.06
+    ],
+    "to": [
+     1.04,
+     0,
+     -0.02
+    ]
+   },
+   "fx": {},
+   "ov": [
+    {
+     "t": "kicker",
+     "at": 0.3,
+     "text": "THE SIR JACK FILES"
+    },
+    {
+     "t": "title",
+     "at": 1.2,
+     "lines": [
+      "THE CASE OF THE",
+      "CASES THAT",
+      "NEVER EXISTED"
+     ]
+    }
+   ],
+   "sfx": [],
+   "clips": [
+    {
+     "id": "courthouse",
+     "at": 0
+    },
+    {
+     "id": "rain",
+     "at": 5.3
+    }
+   ]
+  },
+  {
+   "id": "desk",
+   "say": "So I pulled the file. Mata versus Avianca.",
+   "image": "Overhead view of a detective's wooden desk at night lit by one green-shaded banker's lamp: a thick closed manila case folder, an old typewriter, a cold cup of coffee, a fedora hat, rain-blurred window light on one side; deep shadows everywhere else.",
+   "cam": {
+    "from": [
+     1.25,
+     0.04,
+     0
+    ],
+    "to": [
+     1.08,
+     -0.02,
+     0.02
+    ]
+   },
+   "fx": {},
+   "trans": "dip",
+   "ov": [
+    {
+     "t": "type",
+     "at": 0.4,
+     "text": "CASE NO. 22-CV-1461\nMATA v. AVIANCA",
+     "y": 0.2
+    }
+   ],
+   "sfx": [],
+   "clips": [
+    {
+     "id": "desk",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "cabin",
+   "say": "It started with a knee. A metal serving cart, on a flight to New York in twenty nineteen. The passenger sued the airline.",
+   "image": "Inside a dim passenger airplane cabin at night, seen down the long aisle: rows of seats with anonymous silhouetted passengers, a metal serving cart in the aisle catching a warm amber reading light, one passenger's knee in the aisle beside the cart, small oval windows showing a deep blue night sky.",
+   "cam": {
+    "from": [
+     1.04,
+     0,
+     0.04
+    ],
+    "to": [
+     1.2,
+     0,
+     -0.03
+    ]
+   },
+   "fx": {},
+   "ov": [
+    {
+     "t": "label",
+     "at": 0.4,
+     "text": "THE CLAIM",
+     "sub": "A serving cart, a knee, a flight to New York \u00b7 2019"
+    }
+   ],
+   "sfx": [],
+   "clips": [
+    {
+     "id": "cabin",
+     "at": 0,
+     "rate": 0.95
+    }
+   ]
+  },
+  {
+   "id": "lawyer",
+   "say": "His lawyer had thirty years in practice. He had never used ChatGPT for legal research. This time, he did.",
+   "image": "A lawyer seen from behind in silhouette, white shirt and loosened tie, alone at a desk late at night in a cramped office lined with law books, lit by the cold blue glow of a computer monitor; a warm amber desk lamp on one side; city lights through window blinds cast striped shadows on the wall.",
+   "cam": {
+    "from": [
+     1.2,
+     0.03,
+     0.02
+    ],
+    "to": [
+     1.05,
+     -0.02,
+     0
+    ]
+   },
+   "fx": {},
+   "ov": [
+    {
+     "t": "counter",
+     "at": -0.2,
+     "from": 0,
+     "to": 30,
+     "suffix": " YEARS",
+     "label": "in practice",
+     "w": "thirty"
+    },
+    {
+     "t": "type",
+     "at": 0,
+     "text": "FIRST TIME USING CHATGPT\nFOR LEGAL RESEARCH",
+     "y": 0.2,
+     "w": "never"
+    }
+   ],
+   "sfx": [],
+   "clips": [
+    {
+     "id": "lawyer",
+     "at": 0
+    },
+    {
+     "id": "typing",
+     "at": 4.6
+    }
+   ]
+  },
+  {
+   "id": "screen",
+   "say": "It delivered. Varghese versus China Southern Airlines. Shaboon versus Egyptair. Citations. Quotes. Page numbers.",
+   "image": "A single computer monitor glowing in a dark office at night, a stream of loose paper pages lifting out of the light and drifting through the air toward the viewer like falling leaves, the pages blank except for faint grey lines, warm amber light from the screen, deep ink-navy shadows around.",
+   "cam": {
+    "from": [
+     1.05,
+     0,
+     0.02
+    ],
+    "to": [
+     1.2,
+     0,
+     -0.03
+    ]
+   },
+   "fx": {},
+   "trans": "flash",
+   "ov": [
+    {
+     "t": "type",
+     "at": 0.2,
+     "text": "VARGHESE v. CHINA SOUTHERN AIRLINES\nSHABOON v. EGYPTAIR\nPETERSEN v. IRAN AIR\nMARTINEZ v. DELTA AIR LINES\nESTATE OF DURDEN v. KLM\nMILLER v. UNITED AIRLINES",
+     "y": 0.16,
+     "w": "Varghese"
+    }
+   ],
+   "sfx": [],
+   "clips": [
+    {
+     "id": "screen",
+     "at": 0,
+     "rate": 0.8
+    }
+   ]
+  },
+  {
+   "id": "library",
+   "say": "The airline's lawyers went looking. They found nothing. Neither did the judge.",
+   "image": "Two small silhouetted figures with flashlights searching a vast dark law library at night, endless tall shelves of old books, the flashlight beams cutting through dusty air and landing on an empty gap on a shelf; cool blue darkness with warm amber beams.",
+   "cam": {
+    "from": [
+     1.06,
+     0,
+     -0.04
+    ],
+    "to": [
+     1.18,
+     0,
+     0.04
+    ]
+   },
+   "fx": {},
+   "ov": [
+    {
+     "t": "type",
+     "at": 0.2,
+     "text": "NOT ONE.",
+     "w": "nothing"
+    }
+   ],
+   "sfx": [],
+   "clips": [
+    {
+     "id": "library",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "say": "So he asked the chatbot. Is Varghese a real case? It said yes. You can find it on Westlaw and LexisNexis.",
+   "image": "A man's silhouette in profile leaning close to a glowing computer screen in a dark room at night, the screen showing a bright rounded chat speech bubble shape with no text, warm amber light on the edge of his face, a long red shadow stretching on the wall behind him.",
+   "cam": {
+    "from": [
+     1.04,
+     -0.03,
+     0
+    ],
+    "to": [
+     1.2,
+     0.03,
+     -0.03
+    ]
+   },
+   "fx": {},
+   "ov": [
+    {
+     "t": "quote",
+     "at": -0.2,
+     "text": "\u201cYes, Varghese v. China Southern Airlines\u2026 is a real case.\u201d",
+     "by": "ChatGPT, as shown in the lawyer's affidavit \u00b7 2023",
+     "w": "said"
+    }
+   ],
+   "sfx": [],
+   "clips": [
+    {
+     "id": "chat",
+     "at": 0,
+     "rate": 0.9
+    }
+   ]
+  },
+  {
+   "id": "gavel",
+   "say": "Six cases. All invented. In June twenty twenty-three, the judge fined the two lawyers and their firm five thousand dollars.",
+   "image": "A dark federal courtroom at night seen from a low angle: the high wooden judge's bench with a silhouetted judge, no visible face, warm amber wall lamps, empty benches, a wooden gavel resting on the bench in the foreground catching the light, a few loose papers on the floor.",
+   "cam": {
+    "from": [
+     1.22,
+     0,
+     0
+    ],
+    "to": [
+     1.05,
+     0,
+     0.02
+    ]
+   },
+   "fx": {},
+   "ov": [
+    {
+     "t": "counter",
+     "at": -0.2,
+     "from": 0,
+     "to": 6,
+     "suffix": " CASES",
+     "label": "cited in the brief, none of them real",
+     "w": "Six"
+    },
+    {
+     "t": "label",
+     "at": 0,
+     "text": "$5,000 FINE",
+     "sub": "Mata v. Avianca, S.D.N.Y. \u00b7 June 22, 2023",
+     "y": 0.82,
+     "w": "five"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "gavel",
+     "at": 0,
+     "dur": 1.5,
+     "gain": -8,
+     "prompt": "Single wooden gavel strike in a large echoing courtroom",
+     "w": "fined"
+    }
+   ],
+   "clips": [
+    {
+     "id": "gavel",
+     "at": 0
+    },
+    {
+     "id": "gavelhit",
+     "at": 4.15
+    }
+   ]
+  },
+  {
+   "id": "machine",
+   "say": "The machine didn't lie on purpose. It predicted words that sound like law. Confidence is not proof.",
+   "image": "A glowing machine brain made of fine circuitry sealed inside a glass jar on a dark desk, a long ribbon of paper tape curling out of its base across the desk, the tape blank except for faint grey marks, cold blue glow from the jar and a warm amber lamp; a silhouetted man in a hat watches from the shadows far behind.",
+   "cam": {
+    "from": [
+     1.04,
+     0,
+     0.06
+    ],
+    "to": [
+     1.2,
+     0,
+     -0.04
+    ]
+   },
+   "fx": {},
+   "ov": [
+    {
+     "t": "label",
+     "at": 0,
+     "text": "CONFIDENCE IS NOT PROOF",
+     "sub": "A chatbot predicts likely words. It does not look things up unless it is built to.",
+     "w": "Confidence"
+    }
+   ],
+   "sfx": [],
+   "clips": [
+    {
+     "id": "machine",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "say": "So the question isn't whether AI can write. It's whether you checked. Case closed.",
+   "image": "A lone figure in a long coat and hat walks away down a rain-soaked city street at dawn, a case folder under his arm, the wet street reflects a pale amber sunrise breaking through deep teal clouds between tall dark buildings, steam rising from a manhole, huge empty sky above.",
+   "cam": {
+    "from": [
+     1.2,
+     0,
+     0.1
+    ],
+    "to": [
+     1.04,
+     0,
+     0
+    ]
+   },
+   "fx": {},
+   "ov": [
+    {
+     "t": "stamp",
+     "at": -0.05,
+     "text": "CASE CLOSED",
+     "w": "closed"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "stamp",
+     "at": -0.05,
+     "dur": 1.0,
+     "gain": -8,
+     "prompt": "Single heavy rubber stamp thud on paper on a wooden desk",
+     "w": "closed"
+    }
+   ],
+   "clips": [
+    {
+     "id": "street",
+     "at": 0
+    },
+    {
+     "id": "folder",
+     "at": 3.6
+    },
+    {
+     "id": "dawn",
+     "at": 8.3,
+     "rate": 0.78
+    }
+   ]
+  }
+ ]
+}
