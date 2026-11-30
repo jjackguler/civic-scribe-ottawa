@@ -85,6 +85,8 @@ import { Route as OgQuizDotpngRouteImport } from './routes/og.quiz[.]png'
 import { Route as StoryIdRouteImport } from './routes/story.$id'
 import { Route as VideoSlugRouteImport } from './routes/video.$slug'
 import { Route as ApiDispatchAudioIdRouteImport } from './routes/api.dispatch-audio.$id'
+import { Route as LabsBodyIndexRouteImport } from './routes/labs.body.index'
+import { Route as LabsBodyOrganRouteImport } from './routes/labs.body.$organ'
 import { Route as LabsFieldTripsIndexRouteImport } from './routes/labs.field-trips.index'
 import { Route as LabsFieldTripsTripRouteImport } from './routes/labs.field-trips.$trip'
 import { Route as LabsHistoryIndexRouteImport } from './routes/labs.history.index'
@@ -479,6 +481,16 @@ const ApiDispatchAudioIdRoute = ApiDispatchAudioIdRouteImport.update({
   path: '/api/dispatch-audio/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LabsBodyIndexRoute = LabsBodyIndexRouteImport.update({
+  id: '/labs/body/',
+  path: '/labs/body/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LabsBodyOrganRoute = LabsBodyOrganRouteImport.update({
+  id: '/labs/body/$organ',
+  path: '/labs/body/$organ',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LabsFieldTripsIndexRoute = LabsFieldTripsIndexRouteImport.update({
   id: '/labs/field-trips/',
   path: '/labs/field-trips/',
@@ -622,6 +634,7 @@ export interface FileRoutesByFullPath {
   '/learn/': typeof LearnIndexRoute
   '/ledger/': typeof LedgerIndexRoute
   '/api/dispatch-audio/$id': typeof ApiDispatchAudioIdRoute
+  '/labs/body/$organ': typeof LabsBodyOrganRoute
   '/labs/field-trips/$trip': typeof LabsFieldTripsTripRoute
   '/labs/history/$episode': typeof LabsHistoryEpisodeRoute
   '/labs/young/$activity': typeof LabsYoungActivityRoute
@@ -632,6 +645,7 @@ export interface FileRoutesByFullPath {
   '/labs/young/passport': typeof LabsYoungPassportRoute
   '/og/article/$id': typeof OgArticleIdRoute
   '/og/section/$name': typeof OgSectionNameRoute
+  '/labs/body/': typeof LabsBodyIndexRoute
   '/labs/field-trips/': typeof LabsFieldTripsIndexRoute
   '/labs/history/': typeof LabsHistoryIndexRoute
   '/labs/young/': typeof LabsYoungIndexRoute
@@ -713,6 +727,7 @@ export interface FileRoutesByTo {
   '/learn': typeof LearnIndexRoute
   '/ledger': typeof LedgerIndexRoute
   '/api/dispatch-audio/$id': typeof ApiDispatchAudioIdRoute
+  '/labs/body/$organ': typeof LabsBodyOrganRoute
   '/labs/field-trips/$trip': typeof LabsFieldTripsTripRoute
   '/labs/history/$episode': typeof LabsHistoryEpisodeRoute
   '/labs/young/$activity': typeof LabsYoungActivityRoute
@@ -723,6 +738,7 @@ export interface FileRoutesByTo {
   '/labs/young/passport': typeof LabsYoungPassportRoute
   '/og/article/$id': typeof OgArticleIdRoute
   '/og/section/$name': typeof OgSectionNameRoute
+  '/labs/body': typeof LabsBodyIndexRoute
   '/labs/field-trips': typeof LabsFieldTripsIndexRoute
   '/labs/history': typeof LabsHistoryIndexRoute
   '/labs/young': typeof LabsYoungIndexRoute
@@ -805,6 +821,7 @@ export interface FileRoutesById {
   '/learn/': typeof LearnIndexRoute
   '/ledger/': typeof LedgerIndexRoute
   '/api/dispatch-audio/$id': typeof ApiDispatchAudioIdRoute
+  '/labs/body/$organ': typeof LabsBodyOrganRoute
   '/labs/field-trips/$trip': typeof LabsFieldTripsTripRoute
   '/labs/history/$episode': typeof LabsHistoryEpisodeRoute
   '/labs/young/$activity': typeof LabsYoungActivityRoute
@@ -815,6 +832,7 @@ export interface FileRoutesById {
   '/labs/young/passport': typeof LabsYoungPassportRoute
   '/og/article/$id': typeof OgArticleIdRoute
   '/og/section/$name': typeof OgSectionNameRoute
+  '/labs/body/': typeof LabsBodyIndexRoute
   '/labs/field-trips/': typeof LabsFieldTripsIndexRoute
   '/labs/history/': typeof LabsHistoryIndexRoute
   '/labs/young/': typeof LabsYoungIndexRoute
@@ -898,6 +916,7 @@ export interface FileRouteTypes {
     | '/learn/'
     | '/ledger/'
     | '/api/dispatch-audio/$id'
+    | '/labs/body/$organ'
     | '/labs/field-trips/$trip'
     | '/labs/history/$episode'
     | '/labs/young/$activity'
@@ -908,6 +927,7 @@ export interface FileRouteTypes {
     | '/labs/young/passport'
     | '/og/article/$id'
     | '/og/section/$name'
+    | '/labs/body/'
     | '/labs/field-trips/'
     | '/labs/history/'
     | '/labs/young/'
@@ -989,6 +1009,7 @@ export interface FileRouteTypes {
     | '/learn'
     | '/ledger'
     | '/api/dispatch-audio/$id'
+    | '/labs/body/$organ'
     | '/labs/field-trips/$trip'
     | '/labs/history/$episode'
     | '/labs/young/$activity'
@@ -999,6 +1020,7 @@ export interface FileRouteTypes {
     | '/labs/young/passport'
     | '/og/article/$id'
     | '/og/section/$name'
+    | '/labs/body'
     | '/labs/field-trips'
     | '/labs/history'
     | '/labs/young'
@@ -1080,6 +1102,7 @@ export interface FileRouteTypes {
     | '/learn/'
     | '/ledger/'
     | '/api/dispatch-audio/$id'
+    | '/labs/body/$organ'
     | '/labs/field-trips/$trip'
     | '/labs/history/$episode'
     | '/labs/young/$activity'
@@ -1090,6 +1113,7 @@ export interface FileRouteTypes {
     | '/labs/young/passport'
     | '/og/article/$id'
     | '/og/section/$name'
+    | '/labs/body/'
     | '/labs/field-trips/'
     | '/labs/history/'
     | '/labs/young/'
@@ -1172,6 +1196,7 @@ export interface RootRouteChildren {
   LearnIndexRoute: typeof LearnIndexRoute
   LedgerIndexRoute: typeof LedgerIndexRoute
   ApiDispatchAudioIdRoute: typeof ApiDispatchAudioIdRoute
+  LabsBodyOrganRoute: typeof LabsBodyOrganRoute
   LabsFieldTripsTripRoute: typeof LabsFieldTripsTripRoute
   LabsHistoryEpisodeRoute: typeof LabsHistoryEpisodeRoute
   LabsYoungActivityRoute: typeof LabsYoungActivityRoute
@@ -1182,6 +1207,7 @@ export interface RootRouteChildren {
   LabsYoungPassportRoute: typeof LabsYoungPassportRoute
   OgArticleIdRoute: typeof OgArticleIdRoute
   OgSectionNameRoute: typeof OgSectionNameRoute
+  LabsBodyIndexRoute: typeof LabsBodyIndexRoute
   LabsFieldTripsIndexRoute: typeof LabsFieldTripsIndexRoute
   LabsHistoryIndexRoute: typeof LabsHistoryIndexRoute
   LabsYoungIndexRoute: typeof LabsYoungIndexRoute
@@ -1721,6 +1747,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiDispatchAudioIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/labs/body/': {
+      id: '/labs/body/'
+      path: '/labs/body'
+      fullPath: '/labs/body/'
+      preLoaderRoute: typeof LabsBodyIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/labs/body/$organ': {
+      id: '/labs/body/$organ'
+      path: '/labs/body/$organ'
+      fullPath: '/labs/body/$organ'
+      preLoaderRoute: typeof LabsBodyOrganRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/labs/field-trips/': {
       id: '/labs/field-trips/'
       path: '/labs/field-trips'
@@ -1892,6 +1932,7 @@ const rootRouteChildren: RootRouteChildren = {
   LearnIndexRoute: LearnIndexRoute,
   LedgerIndexRoute: LedgerIndexRoute,
   ApiDispatchAudioIdRoute: ApiDispatchAudioIdRoute,
+  LabsBodyOrganRoute: LabsBodyOrganRoute,
   LabsFieldTripsTripRoute: LabsFieldTripsTripRoute,
   LabsHistoryEpisodeRoute: LabsHistoryEpisodeRoute,
   LabsYoungActivityRoute: LabsYoungActivityRoute,
@@ -1902,6 +1943,7 @@ const rootRouteChildren: RootRouteChildren = {
   LabsYoungPassportRoute: LabsYoungPassportRoute,
   OgArticleIdRoute: OgArticleIdRoute,
   OgSectionNameRoute: OgSectionNameRoute,
+  LabsBodyIndexRoute: LabsBodyIndexRoute,
   LabsFieldTripsIndexRoute: LabsFieldTripsIndexRoute,
   LabsHistoryIndexRoute: LabsHistoryIndexRoute,
   LabsYoungIndexRoute: LabsYoungIndexRoute,

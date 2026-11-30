@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inside the Tongue · Body Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;700&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bodylab.css">
+</head>
+<body>
+<script src="bodylab.js"></script>
+<script>
+{
+const U=BodyLabUtil,{clamp,lerp,sm,txt,wrap,box,hexA,K,SANS,MONO,SERIF}=U;
+const TASTES=[
+ {id:'sweet',col:'#ff8fc8',n:{en:'Sweet',fr:'Sucré',tr:'Tatlı'},r:'T1R2 + T1R3',food:{en:'sugar, fruit',fr:'sucre, fruits',tr:'şeker, meyve'},why:{en:'energy',fr:'énergie',tr:'enerji'}},
+ {id:'salty',col:'#9fd8ff',n:{en:'Salty',fr:'Salé',tr:'Tuzlu'},r:'ENaC',food:{en:'salt',fr:'sel',tr:'tuz'},why:{en:'minerals',fr:'minéraux',tr:'mineraller'}},
+ {id:'sour',col:'#d4ff6b',n:{en:'Sour',fr:'Acide',tr:'Ekşi'},r:'OTOP1',food:{en:'lemon, vinegar',fr:'citron, vinaigre',tr:'limon, sirke'},why:{en:'acid, spoiled food',fr:'acide, aliment gâté',tr:'asit, bozuk yiyecek'}},
+ {id:'bitter',col:'#ffb547',n:{en:'Bitter',fr:'Amer',tr:'Acı'},r:'T2Rs (~25 types)',food:{en:'coffee, greens',fr:'café, légumes verts',tr:'kahve, yeşillikler'},why:{en:'possible poison',fr:'poison possible',tr:'olası zehir'}},
+ {id:'umami',col:'#c9a4ff',n:{en:'Umami',fr:'Umami',tr:'Umami'},r:'T1R1 + T1R3',food:{en:'broth, tomato, cheese',fr:'bouillon, tomate, fromage',tr:'et suyu, domates, peynir'},why:{en:'protein',fr:'protéines',tr:'protein'}}];
+const S={taste:'sweet',conc:0.6,nose:1,spikes:[[],[],[],[],[]],t:0};
+const BUDS=[[.385,.48],[.41,.485],[.455,.49],[.57,.46],[.595,.47],[.705,.435],[.68,.53],[.535,.61],[.565,.61],[.70,.62],[.30,.46],[.21,.36]];
+const ti=()=>TASTES.findIndex(x=>x.id===S.taste);
+const rate=k=>(k===ti()?8+90*S.conc:2+ (k===3&&ti()===4?6:0));
+const drops=[];for(let i=0;i<40;i++)drops.push({x:.50+Math.random()*.18,y:Math.random()*.4,v:.08+Math.random()*.08});
+function tasteStage(c,A,t){
+  A.drawPlate(c,1);const T_=TASTES[ti()],z=A.z;
+  c.save();c.globalCompositeOperation='lighter';
+  drops.forEach(d=>{const [x,y]=A.P(d.x,0.02+d.y);const r=7*z;const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,hexA(T_.col,.9*S.conc+.1));g.addColorStop(1,hexA(T_.col,0));c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);});
+  const act=S.spikes[ti()].filter(s=>s>S.t-0.12).length;
+  BUDS.forEach(([bx,by],i)=>{const [x,y]=A.P(bx,by);const fl=clamp(0.25+0.5*S.conc+0.15*Math.sin(t*9+i)+act*0.04);const r=(16+10*S.conc)*z;const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,hexA(T_.col,fl));g.addColorStop(1,hexA(T_.col,0));c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);});
+  c.restore();
+  // nerve signal pulses toward bottom
+  const [nx,ny]=A.P(.44,.57),[mx,my]=A.P(.40,.88);const k=(t*1.5)%1;c.fillStyle=hexA(T_.col,.9);c.beginPath();c.arc(lerp(nx,mx,k),lerp(ny,my,k),6*z,0,7);c.fill();
+  txt(c,A.T(T_.n).toUpperCase(),A.SW-36,100,{font:SERIF,size:54,weight:700,col:T_.col,align:'right'});
+  if(!S.nose)txt(c,A.T({en:'NOSE PINCHED',fr:'NEZ PINCÉ',tr:'BURUN KAPALI'}),A.SW-36,140,{font:MONO,size:22,weight:700,col:K.red,align:'right'});
+}
+function tasteInst(c,A){
+  box(c,20,20,640,380,A.T({en:'TASTE CELLS FIRING',fr:'CELLULES GUSTATIVES ACTIVES',tr:'ATEŞLEYEN TAT HÜCRELERİ'}),A.T({en:'SIMULATED',fr:'SIMULÉ',tr:'SİMÜLASYON'}));
+  const gx=220,gw=320,span=2.5;
+  TASTES.forEach((T_,k)=>{const y=70+k*64;txt(c,A.T(T_.n),44,y+20,{size:18,weight:700,col:T_.col});txt(c,T_.r,44,y+40,{font:MONO,size:12,col:K.mute});
+    c.strokeStyle=hexA(T_.col,.95);c.lineWidth=2;c.beginPath();S.spikes[k].forEach(s=>{if(s<S.t-span)return;const x=gx+gw*(1-(S.t-s)/span);c.moveTo(x,y+4);c.lineTo(x,y+44);});c.stroke();
+    const n=S.spikes[k].filter(s=>s>S.t-0.5).length*2;txt(c,String(n),640,y+30,{size:24,weight:700,align:'right'});});
+  box(c,680,20,460,380,A.T({en:'FLAVOUR = TASTE + SMELL',fr:'SAVEUR = GOÛT + ODORAT',tr:'LEZZET = TAT + KOKU'}));
+  const tv=S.conc, sv=S.nose?0.85:0.05;
+  [[{en:'Taste (tongue)',fr:'Goût (langue)',tr:'Tat (dil)'},tv,TASTES[ti()].col],[{en:'Smell (nose, from behind)',fr:'Odorat (par l’arrière du nez)',tr:'Koku (burnun arkasından)'},sv,'#7CFC9A']].forEach(([n,v,col],i)=>{const y=96+i*86;txt(c,A.T(n),710,y,{size:18,weight:600,col});c.fillStyle='#24272b';c.fillRect(710,y+14,400,18);c.fillStyle=col;c.fillRect(710,y+14,400*v,18);});
+  wrap(c,A.T(S.nose?{en:'With your nose open, smell tells you it is strawberry, not just “sweet”.',fr:'Nez ouvert, l’odorat vous dit que c’est de la fraise, pas seulement « sucré ».',tr:'Burnun açıkken koku sana bunun sadece “tatlı” değil, çilek olduğunu söyler.'}:{en:'Pinch your nose and a jelly bean is just “sweet”. You lose which fruit it is.',fr:'Pincez le nez : un bonbon n’est plus que « sucré ». Vous perdez le fruit.',tr:'Burnunu tıka: şekerleme sadece “tatlı” olur. Hangi meyve olduğunu kaybedersin.'}),710,290,410,24,{size:17,col:K.paper},4);
+  box(c,1160,20,420,380,A.T({en:'WHY THIS TASTE?',fr:'POURQUOI CE GOÛT ?',tr:'BU TAT NEDEN VAR?'}));const T_=TASTES[ti()];
+  txt(c,A.T(T_.n),1190,110,{font:SERIF,size:44,weight:700,col:T_.col});txt(c,A.T({en:'signals',fr:'signale',tr:'işaret eder'})+': '+A.T(T_.why),1190,152,{size:19,col:K.paper});txt(c,A.T({en:'in',fr:'dans',tr:'bulunur'})+': '+A.T(T_.food),1190,184,{size:17,col:'#d6cfbf'});txt(c,A.T({en:'receptor',fr:'récepteur',tr:'reseptör'})+': '+T_.r,1190,216,{font:MONO,size:15,col:K.mute});
+  if(T_.id==='bitter')wrap(c,A.T({en:'You can detect bitter (quinine) at about a thousandth of the concentration you need to taste sugar.',fr:'On détecte l’amer (quinine) à environ un millième de la concentration nécessaire pour le sucre.',tr:'Acıyı (kinin), şekeri tatmak için gereken yoğunluğun yaklaşık binde birinde algılarsın.'}),1190,262,370,22,{size:16,col:K.gold},5);
+  else wrap(c,A.T({en:'Every part of the tongue can sense all five tastes. The old “tongue map” is a myth.',fr:'Toutes les zones de la langue perçoivent les cinq goûts. La « carte de la langue » est un mythe.',tr:'Dilin her bölgesi beş tadı da algılar. Eski “dil haritası” bir efsanedir.'}),1190,262,370,22,{size:16,col:K.gold},5);
+}
+BodyLab({
+ title:{en:'Inside the Tongue',fr:'Au cœur de la langue',tr:'Dilin İçi'},
+ plate:'plate.jpg',aspect:2400/1792,state:S,
+ cams:{anatomy:{z:1,fx:.5,fy:.47},taste:{z:1.25,fx:.53,fy:.42}},
+ update(dt,A){S.t+=0;const now=A.S.t;for(let k=0;k<5;k++){if(Math.random()<rate(k)*dt)S.spikes[k].push(now);while(S.spikes[k].length&&S.spikes[k][0]<now-3)S.spikes[k].shift();}drops.forEach(d=>{d.y+=d.v*dt;if(d.y>0.42){d.y=0;d.x=.50+Math.random()*.18;}});},
+ sources:[{t:'Chandrashekar et al. 2006, Nature (receptors and cells for mammalian taste)',short:'Chandrashekar 2006'},{t:'Zhang et al. 2019, Cell (OTOP1 is the sour receptor)',short:'Zhang 2019'},{t:'Roper & Chaudhari 2017, Nat Rev Neurosci (taste buds: cells, signals and synapses)',short:'Roper & Chaudhari 2017'},{t:'Small et al. 2005, Neuron (retronasal smell and flavour)',short:'Small 2005'}],
+ spots:[
+  {id:'filiform',n:[.33,.17],t:{en:'Filiform papillae',fr:'Papilles filiformes',tr:'İplik papillalar'},s:{en:'grip, not taste',fr:'adhérence, pas de goût',tr:'tutuş, tat değil'},p:{en:'The tiny spikes that cover most of the tongue. They have no taste buds; they give the tongue its rough grip and sense texture.',fr:'Les minuscules pointes qui couvrent l’essentiel de la langue. Elles n’ont pas de bourgeons du goût : elles donnent l’adhérence et sentent la texture.',tr:'Dilin çoğunu kaplayan minik dikenler. Tat tomurcukları yoktur; dile pürüzlü tutuşunu verir ve dokuyu hisseder.'},f:{en:'A cat’s tongue feels like sandpaper because its version of these spikes is hard and hooked.',fr:'La langue d’un chat râpe parce que ses pointes sont dures et en crochet.',tr:'Kedinin dili zımpara gibidir, çünkü bu dikenleri sert ve kancalıdır.'}},
+  {id:'fungiform',n:[.555,.11],t:{en:'Fungiform papillae',fr:'Papilles fongiformes',tr:'Mantar papillalar'},s:{en:'the red dots',fr:'les points rouges',tr:'kırmızı noktalar'},p:{en:'Mushroom-shaped bumps, mostly at the tip and sides. Each carries a few taste buds on top.',fr:'Petites bosses en forme de champignon, surtout à la pointe et sur les côtés. Chacune porte quelques bourgeons du goût.',tr:'Çoğunlukla uçta ve kenarlarda bulunan mantar biçimli kabarcıklar. Her birinin üstünde birkaç tat tomurcuğu vardır.'}},
+  {id:'circum',n:[.58,.34],t:{en:'Circumvallate papilla',fr:'Papille caliciforme',tr:'Çanak papilla'},s:{en:'≈ 8–12 in a V at the back',fr:'≈ 8 à 12 en V au fond',tr:'arkada V şeklinde ≈ 8–12 tane'},p:{en:'Large round papillae at the back of the tongue, each in its own moat. Hundreds of taste buds line the moat walls.',fr:'Grosses papilles rondes à l’arrière de la langue, chacune dans sa douve. Des centaines de bourgeons tapissent les parois.',tr:'Dilin arkasındaki büyük yuvarlak papillalar; her biri kendi hendeğinde. Hendeğin duvarlarını yüzlerce tat tomurcuğu kaplar.'}},
+  {id:'trench',n:[.505,.44],t:{en:'The moat',fr:'Le sillon',tr:'Hendek'},s:{en:'where saliva pools',fr:'où se loge la salive',tr:'tükürüğün biriktiği yer'},p:{en:'Dissolved food collects in this trench. Small glands at its base flush it out so the next taste can come in.',fr:'Les aliments dissous s’y accumulent. De petites glandes au fond le rincent pour laisser venir le goût suivant.',tr:'Çözünmüş yiyecek bu hendekte toplanır. Dibindeki küçük bezler onu yıkar ki sıradaki tat gelebilsin.'}},
+  {id:'bud',n:[.41,.485],t:{en:'Taste bud',fr:'Bourgeon du goût',tr:'Tat tomurcuğu'},s:{en:'50–150 cells · onion-shaped',fr:'50 à 150 cellules · en oignon',tr:'50–150 hücre · soğan biçimli'},p:{en:'A cluster of taste receptor cells with a tiny pore at the top. Molecules dissolved in saliva enter the pore and touch the receptors.',fr:'Un groupe de cellules réceptrices avec un minuscule pore au sommet. Les molécules dissoutes dans la salive y entrent et touchent les récepteurs.',tr:'Tepesinde minik bir gözenek olan tat reseptör hücreleri kümesi. Tükürükte çözünen moleküller gözenekten girip reseptörlere dokunur.'},f:{en:'Taste cells only live about one to two weeks, then are replaced.',fr:'Les cellules du goût ne vivent qu’une à deux semaines, puis sont remplacées.',tr:'Tat hücreleri yalnızca bir iki hafta yaşar, sonra yenilenir.'}},
+  {id:'mucosa',n:[.22,.35],t:{en:'Mucosa',fr:'Muqueuse',tr:'Mukoza'},s:{en:'the wet surface',fr:'la surface humide',tr:'nemli yüzey'},p:{en:'A tough, constantly renewed surface layer that survives hot drinks, sharp crisps and chewing.',fr:'Une couche de surface résistante, renouvelée en permanence, qui supporte boissons chaudes, chips et mastication.',tr:'Sıcak içeceklere, sert cipslere ve çiğnemeye dayanan, sürekli yenilenen sağlam yüzey tabakası.'}},
+  {id:'muscle',n:[.45,.70],t:{en:'Tongue muscles',fr:'Muscles de la langue',tr:'Dil kasları'},s:{en:'fibres in three directions',fr:'fibres dans trois directions',tr:'üç yönde lifler'},p:{en:'Bundles run lengthwise, across and up-down. Like an elephant’s trunk, the tongue has no bone and moves by squeezing its own volume.',fr:'Des faisceaux dans le sens de la longueur, de la largeur et de la hauteur. Comme une trompe d’éléphant, la langue n’a pas d’os et bouge en déplaçant son propre volume.',tr:'Lif demetleri boyuna, enine ve yukarı-aşağı uzanır. Fil hortumu gibi dilin kemiği yoktur; kendi hacmini sıkıştırarak hareket eder.'}},
+  {id:'nerve',n:[.44,.57],t:{en:'Taste nerves',fr:'Nerfs du goût',tr:'Tat sinirleri'},s:{en:'three cranial nerves',fr:'trois nerfs crâniens',tr:'üç kafa siniri'},p:{en:'Signals leave through three different cranial nerves depending on the part of the tongue, and meet in the brainstem.',fr:'Les signaux partent par trois nerfs crâniens différents selon la zone de la langue et se rejoignent dans le tronc cérébral.',tr:'Sinyaller dilin bölgesine göre üç farklı kafa siniriyle çıkar ve beyin sapında buluşur.'}},
+  {id:'vessel',n:[.30,.68],t:{en:'Blood vessels',fr:'Vaisseaux sanguins',tr:'Kan damarları'},s:{en:'a very busy muscle',fr:'un muscle très actif',tr:'çok çalışkan bir kas'},p:{en:'A rich blood supply keeps the muscle working through hours of talking and eating, and helps cuts in the mouth heal fast.',fr:'Une riche irrigation permet au muscle de travailler des heures pour parler et manger, et aide les plaies de la bouche à guérir vite.',tr:'Zengin kan desteği, kası saatlerce konuşma ve yemek boyunca çalışır tutar ve ağızdaki yaraların çabuk iyileşmesine yardım eder.'}}
+ ],
+ modes:[
+  {id:'anatomy',label:{en:'Anatomy',fr:'Anatomie',tr:'Anatomi'},spots:true,
+   intro:{s:{en:'A BLOCK OF TONGUE',fr:'UN BLOC DE LANGUE',tr:'BİR PARÇA DİL'},t:{en:'A muscle covered in sensors',fr:'Un muscle couvert de capteurs',tr:'Sensörlerle kaplı bir kas'},p:{en:'A small cube cut from the back of the tongue. The surface carries papillae; the sides show muscle, nerves and the taste buds in the moat. Click a glowing point.',fr:'Un petit cube prélevé à l’arrière de la langue. La surface porte les papilles ; les côtés montrent les muscles, les nerfs et les bourgeons du goût. Cliquez sur un point lumineux.',tr:'Dilin arkasından kesilmiş küçük bir küp. Yüzeyde papillalar, yanlarda kas, sinirler ve hendekteki tat tomurcukları görünüyor. Parlayan bir noktaya tıkla.'},f:{en:'An adult has a few thousand taste buds.',fr:'Un adulte a quelques milliers de bourgeons du goût.',tr:'Bir yetişkinin birkaç bin tat tomurcuğu vardır.'}},
+   drawInst(c,A){box(c,20,20,1560,380,A.T({en:'BY THE NUMBERS',fr:'EN CHIFFRES',tr:'RAKAMLARLA'}));[['5',{en:'basic tastes',fr:'goûts de base',tr:'temel tat'}],['50–150',{en:'cells per taste bud',fr:'cellules par bourgeon',tr:'tomurcuk başına hücre'}],['1–2 wk',{en:'life of a taste cell',fr:'vie d’une cellule du goût',tr:'tat hücresinin ömrü'}],['≈25',{en:'kinds of bitter receptor',fr:'types de récepteurs de l’amer',tr:'acı reseptörü türü'}],['3',{en:'nerves carry taste',fr:'nerfs transmettent le goût',tr:'sinir tadı taşır'}],['0',{en:'taste buds on filiform papillae',fr:'bourgeons sur les papilles filiformes',tr:'iplik papillalarda tomurcuk'}]].forEach(([v,l],i)=>{const x=50+(i%3)*510,y=120+Math.floor(i/3)*140;txt(c,v,x,y,{font:SERIF,size:52,weight:700,col:K.gold});txt(c,A.T(l),x,y+34,{size:19,col:'#d6cfbf'});});}},
+  {id:'taste',label:{en:'Five tastes',fr:'Cinq goûts',tr:'Beş tat'},
+   intro:{s:{en:'TRY IT',fr:'ESSAYEZ',tr:'DENE'},t:{en:'Pick a taste, then pinch your nose',fr:'Choisissez un goût, puis pincez le nez',tr:'Bir tat seç, sonra burnunu tıka'},p:{en:'Each taste has its own receptor. Choose one and raise the strength to watch its cells fire. Then pinch the nose: taste stays, but much of the flavour disappears.',fr:'Chaque goût a son récepteur. Choisissez-en un et augmentez l’intensité pour voir ses cellules s’activer. Puis pincez le nez : le goût reste, mais une grande partie de la saveur disparaît.',tr:'Her tadın kendi reseptörü var. Birini seç ve yoğunluğu artırıp hücrelerinin ateşlemesini izle. Sonra burnunu tıka: tat kalır ama lezzetin büyük kısmı kaybolur.'}},
+   controls:[
+    {type:'chips',key:'taste',items:TASTES.map(T_=>({v:T_.id,label:T_.n,col:T_.col}))},
+    {type:'slider',key:'conc',label:{en:'Strength',fr:'Intensité',tr:'Yoğunluk'},min:0,max:1,step:0.01,fmt:v=>Math.round(v*100)+'%'},
+    {type:'chips',key:'nose',items:[{v:1,label:{en:'Nose open',fr:'Nez ouvert',tr:'Burun açık'}},{v:0,label:{en:'Nose pinched',fr:'Nez pincé',tr:'Burun kapalı'}}],onChange:A=>{A.S.nose=+A.S.nose;}}],
+   drawStage:tasteStage,drawInst:tasteInst}
+ ],
+ film:{duration:30,
+  events:[{at:0,mode:'anatomy',snap:true},{at:4.4,spot:'filiform'},{at:5.8,spot:'fungiform'},{at:7.2,spot:'circum'},{at:8.6,spot:'bud'},{at:10,spot:'muscle'},
+   {at:11.4,mode:'taste',set:{taste:'sweet',conc:.8,nose:1}},{at:13,set:{taste:'salty'}},{at:14.4,set:{taste:'sour'}},{at:15.8,set:{taste:'bitter'}},{at:17.2,set:{taste:'umami'}},{at:19,set:{taste:'sweet',nose:1}},{at:21.8,set:{nose:0}},{at:26.2,mode:'anatomy',spot:'bud'}],
+  heads:[
+   {a:0,b:4.2,tag:{en:'00 / HOOK',fr:'00 / ACCROCHE',tr:'00 / KANCA'},h:{en:['THE “TONGUE MAP”','IS A MYTH'],fr:['LA « CARTE DE LA LANGUE »','EST UN MYTHE'],tr:['“DİL HARİTASI”','BİR EFSANE']},sub:{en:'Every part of your tongue tastes all five.',fr:'Chaque zone de la langue perçoit les cinq goûts.',tr:'Dilinin her yeri beş tadı da alır.'}},
+   {a:4.2,b:11.3,tag:{en:'01 / ANATOMY',fr:'01 / ANATOMIE',tr:'01 / ANATOMİ'},h:{en:['A MUSCLE','COVERED IN SENSORS'],fr:['UN MUSCLE','COUVERT DE CAPTEURS'],tr:['SENSÖRLERLE KAPLI','BİR KAS']},sub:{en:'Most bumps are for grip. Taste hides in the moats.',fr:'La plupart des bosses servent à l’adhérence. Le goût se cache dans les sillons.',tr:'Kabarcıkların çoğu tutuş için. Tat hendeklerde saklı.'}},
+   {a:11.3,b:18.9,tag:{en:'02 / FIVE TASTES',fr:'02 / CINQ GOÛTS',tr:'02 / BEŞ TAT'},h:{en:['FIVE TASTES,','FIVE RECEPTORS'],fr:['CINQ GOÛTS,','CINQ RÉCEPTEURS'],tr:['BEŞ TAT,','BEŞ REŞEPTÖR']},sub:{en:'Each one is a message: energy, minerals, spoilage, poison, protein.',fr:'Chacun est un message : énergie, minéraux, aliment gâté, poison, protéines.',tr:'Her biri bir mesaj: enerji, mineral, bozulma, zehir, protein.'}},
+   {a:18.9,b:26.1,tag:{en:'03 / FLAVOUR',fr:'03 / SAVEUR',tr:'03 / LEZZET'},h:{en:['PINCH YOUR NOSE.','THE FRUIT IS GONE.'],fr:['PINCEZ LE NEZ.','LE FRUIT A DISPARU.'],tr:['BURNUNU TIKA.','MEYVE KAYBOLDU.']},sub:{en:'Much of what you call taste is smell, from the back of the mouth.',fr:'Une grande partie de ce qu’on appelle le goût est de l’odorat, par l’arrière de la bouche.',tr:'Tat dediğin şeyin büyük kısmı, ağzın arkasından gelen kokudur.'}},
+   {a:26.1,b:30,tag:{en:'04 / RENEWAL',fr:'04 / RENOUVEAU',tr:'04 / YENİLENME'},h:{en:['NEW TASTE CELLS','EVERY 1–2 WEEKS'],fr:['DE NOUVELLES CELLULES','TOUTES LES 1 À 2 SEMAINES'],tr:['1–2 HAFTADA BİR','YENİ TAT HÜCRELERİ']},sub:{en:'Burnt your tongue? The damage does not last.',fr:'Langue brûlée ? Les dégâts ne durent pas.',tr:'Dilini mi yaktın? Hasar kalıcı değil.'}}],
+  caps:[
+   {a:4.4,b:5.7,k:{en:'FILIFORM',fr:'FILIFORMES',tr:'İPLİK PAPİLLA'},v:{en:'Grip and texture. No taste buds at all.',fr:'Adhérence et texture. Aucun bourgeon du goût.',tr:'Tutuş ve doku. Hiç tat tomurcuğu yok.'}},
+   {a:5.8,b:7.1,k:{en:'FUNGIFORM',fr:'FONGIFORMES',tr:'MANTAR PAPİLLA'},v:{en:'The red dots. A few taste buds on each.',fr:'Les points rouges. Quelques bourgeons chacun.',tr:'Kırmızı noktalar. Her birinde birkaç tomurcuk.'}},
+   {a:7.2,b:8.5,k:{en:'CIRCUMVALLATE',fr:'CALICIFORME',tr:'ÇANAK PAPİLLA'},v:{en:'A papilla in a moat. Hundreds of buds line the walls.',fr:'Une papille dans une douve. Des centaines de bourgeons sur les parois.',tr:'Hendekteki papilla. Duvarlarda yüzlerce tomurcuk.'}},
+   {a:8.6,b:9.9,k:{en:'TASTE BUD',fr:'BOURGEON',tr:'TAT TOMURCUĞU'},v:{en:'50–150 cells around one tiny pore.',fr:'50 à 150 cellules autour d’un pore.',tr:'Tek bir minik gözenek çevresinde 50–150 hücre.'}},
+   {a:10,b:11.3,k:{en:'MUSCLE',fr:'MUSCLE',tr:'KAS'},v:{en:'No bone. Fibres in three directions.',fr:'Pas d’os. Des fibres dans trois directions.',tr:'Kemik yok. Üç yönde lifler.'}},
+   {a:11.6,b:13,k:{en:'SWEET',fr:'SUCRÉ',tr:'TATLI'},v:{en:'T1R2 + T1R3 → energy.',fr:'T1R2 + T1R3 → énergie.',tr:'T1R2 + T1R3 → enerji.'}},
+   {a:13,b:14.4,k:{en:'SALTY',fr:'SALÉ',tr:'TUZLU'},v:{en:'A sodium channel → minerals.',fr:'Un canal sodium → minéraux.',tr:'Sodyum kanalı → mineraller.'}},
+   {a:14.4,b:15.8,k:{en:'SOUR',fr:'ACIDE',tr:'EKŞİ'},v:{en:'A proton channel, OTOP1 → acid.',fr:'Un canal à protons, OTOP1 → acide.',tr:'Proton kanalı OTOP1 → asit.'}},
+   {a:15.8,b:17.2,k:{en:'BITTER',fr:'AMER',tr:'ACI'},v:{en:'About 25 receptor types → possible poison.',fr:'Environ 25 types de récepteurs → poison possible.',tr:'Yaklaşık 25 reseptör türü → olası zehir.'}},
+   {a:17.2,b:18.8,k:{en:'UMAMI',fr:'UMAMI',tr:'UMAMİ'},v:{en:'T1R1 + T1R3 → protein.',fr:'T1R1 + T1R3 → protéines.',tr:'T1R1 + T1R3 → protein.'}},
+   {a:19.2,b:21.7,k:{en:'NOSE OPEN',fr:'NEZ OUVERT',tr:'BURUN AÇIK'},v:{en:'Sweet + smell = “strawberry”.',fr:'Sucré + odorat = « fraise ».',tr:'Tatlı + koku = “çilek”.'}},
+   {a:21.9,b:26,k:{en:'NOSE PINCHED',fr:'NEZ PINCÉ',tr:'BURUN KAPALI'},v:{en:'Still sweet. But which fruit? Gone.',fr:'Toujours sucré. Mais quel fruit ? Disparu.',tr:'Hâlâ tatlı. Ama hangi meyve? Kayboldu.'}}],
+  end:{en:'AI news. Humans in charge.',fr:'L’actualité de l’IA. Des humains aux commandes.',tr:'AI news. Humans in charge.'}}
+});
+}
+</script>
+</body>
+</html>

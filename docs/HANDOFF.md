@@ -3,7 +3,7 @@
 Read this first. It is the shared memory between Claude sessions (cloud, this computer, the
 AI News project) and Codex. Update it at the end of any session that changes how things run.
 Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR open, not merged).
-Last updated: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
+Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
 ## Ground rules from the owner
@@ -386,6 +386,23 @@ Spotify or Apple Podcasts yet; the owner does that.
 - "From the editor's shelf" (`src/components/BookShelf.tsx`, The New Cave) now appears on `/labs` and on
   this page at the owner's request; `src/lib/books.ts` notes the change. Same rules as /books: says the
   editor wrote it, no ratings or superlatives, no commission.
+
+## Labs "Body Lab" (30 Nov 2026, branch `claude/labs-body-lab`)
+- **Owner decision (30 Nov 2026):** the generated-imagery exception for Labs also covers Body Lab, with the same rules
+  (always labelled AI-generated, no real person's face). Pictures: Google Gemini (eye, ear, tongue, knee; free web app),
+  Higgsfield GPT Image (fingertip, 2 credits); the heart is a 3D model made in Meshy (owner's plan, 35 credits) from a Gemini
+  picture, simplified from 1.3 M to 145 k triangles (meshopt + WebP) and shipped as base64 in `heartmodel.js`.
+- `/labs/body` + `/labs/body/<slug>` (`fingertip`, `eye`, `heart`, `ear`, `tongue`, `knee`), data in `src/lib/body-lab.ts`
+  (EN/FR). Each page embeds a self-contained lab from `public/lab-apps/body/<slug>/` (`?embed=1&lang=`; the lab posts its
+  height to the page). Shared engine `bodylab.js`/`bodylab.css` is copied into every lab folder; the heart also needs
+  `heart3d.js`, `lib/` (three.js r170, GLTFLoader, meshopt decoder) and `heartmodel.js`. Labs run EN/FR/TR in the browser.
+- Labs: hotspots with explanations, live simulations (touch receptors and fingerprint ridges, focus/pupil/rods and cones,
+  3D heart with cutaway, valves, flow, ECG and conduction, cochlea place map with a playable tone, five tastes and smell,
+  knee forces from instrumented implants). Every number is from the sources listed on its page; simulations are labelled
+  simplified teaching models.
+- 30-second vertical films (EN), rendered from the labs themselves (`?film=1`), and posters are on the `media` branch,
+  `labs/body-lab/`, pinned via jsDelivr (`MEDIA_SHA` in the data file, commit `b11dfaf1`). Not posted on social; ask first.
+- Source of the labs (engine, film renderer scripts) lives in the cloud session; the published copy is what is in `public/`.
 
 ## Labs: Field Trips, world model, Teach the Machine (27 Nov 2026, branch `claude/labs-field-trips`)
 - Owner asked for meaningful edutainment in the Lab: Genie Interactive-Story-style lessons on space
