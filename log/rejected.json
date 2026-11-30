@@ -1,5 +1,34 @@
 [
   {
+    "id": "jx8ciy",
+    "at": "2026-11-30T13:35:31.517Z",
+    "stage": "copy",
+    "headline": "Amazon is the latest to build its own Docs, Sheets, and Slides to take on Microsoft and Google",
+    "reasons": [
+      "Not in the sources (names or numbers): Web, Services.",
+      "Too close to Digital Trends's wording (\"announced quick docs quick sheets and quick slides ai…\") in \"news\": say it in our own words, or quote and attribute it.",
+      "Too close to implicator.ai's wording (\"replace microsoft 365 or google workspace with quick anytime…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "Too close to Notebookcheck News's wording (\"quick sheets runs on an in memory columnar engine…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to BigGo Finance's wording (\"are priced between 3 and 40 per user per…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): Web, Services.",
+      "Too close to Digital Trends's wording (\"can update data respond to comments and make tracked…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "4p1d5d",
+    "at": "2026-11-30T13:34:49.597Z",
+    "stage": "copy",
+    "headline": "Edge AI in wonderland",
+    "reasons": [
+      "Not in the sources (names or numbers): 31 million.",
+      "Paragraph 2 of \"matters\" has no [sN] source marker.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 31 million.",
+      "Paragraph 2 of \"matters\" has no [sN] source marker."
+    ]
+  },
+  {
     "id": "9j75qe",
     "at": "2026-11-30T03:00:07.474Z",
     "stage": "translator",
