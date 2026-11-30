@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inside the Heart · Body Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;700&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bodylab.css">
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+</head>
+<body>
+<div class="bl-loading" id="loading">LOADING 3D HEART…</div>
+<script src="bodylab.js"></script>
+<script type="module">
+import {createHeart3D} from './heart3d.js';
+const H=await createHeart3D({url:'./heartmodel.js'});
+
+const U=BodyLabUtil,{clamp,lerp,sm,txt,wrap,box,hexA,K,SANS,MONO,SERIF}=U;
+const S={hr:70,age:30,flow:1,elec:1,phase:0,beats:0,demo:0};
+const BLUE='#6fb7ff',RED='#ff5a4f';
+function cyc(){const RR=60/S.hr,QT=0.40*Math.sqrt(RR),ph=S.phase*RR;return {RR,QT,t:ph,qtEnd:0.16+QT};}
+function ecg(t,RR){const QT=0.40*Math.sqrt(RR);const g=(m,s,a)=>a*Math.exp(-((t-m)**2)/(2*s*s));
+  return g(0.06,0.022,0.14)+g(0.168,0.008,-0.10)+g(0.19,0.009,1.0)+g(0.212,0.009,-0.26)+g(0.16+QT-0.09,0.045,0.30);}
+function state(){const c=cyc(),t=c.t,end=c.qtEnd;
+  const vSys=t>0.18&&t<end+0.02, eject=t>0.22&&t<end-0.01, aSys=t>0.04&&t<0.16;
+  const k=clamp((t-0.22)/(end-0.23)), lvEnd=80+42*Math.sin(Math.PI*0.85);
+  const lv= eject?80+42*Math.sin(Math.PI*k*0.85): (t>0.18&&t<=0.22? lerp(10,80,(t-0.18)/0.04): (t>=end-0.01&&t<end+0.05? lerp(lvEnd,8,(t-(end-0.01))/0.06):(aSys?8+4*Math.sin(Math.PI*(t-0.04)/0.12):8)));
+  const since=t>=end-0.01?t-(end-0.01):t+c.RR-(end-0.01);
+  const ao= eject?Math.max(80,lv):80+(lvEnd-80)*Math.exp(-since/0.35)-(since<0.06?5*Math.sin(Math.PI*since/0.06):0);
+  const la= aSys?6+6*Math.sin(Math.PI*(t-0.04)/0.12):(vSys?5+8*(t-0.18)/(end-0.18):Math.max(5,13-20*(t-end)));
+  return {c,vSys,eject,aSys,avOpen:!vSys,slOpen:eject,lv,ao,la,lub:t>0.18&&t<0.26,dub:t>end-0.01&&t<end+0.07};}
+const SV=()=>70+28*clamp((S.hr-70)/90), CO=()=>S.hr*SV()/1000, HRMAX=()=>Math.round(208-0.7*S.age);
+
+
+S.cut=0;S.az=-0.25;S.el=0.08;S.dist=4.1;S.cond=0;
+function ecgPanel(c,A,x,y,w,h,labels){
+  box(c,x,y,w,h,A.T({en:'ECG',fr:'ECG',tr:'EKG'}),`${S.hr} bpm`);
+  const gx=x+18,gy=y+50,gw=w-36,gh=h-80,mid=gy+gh*0.62,span=3,RR=60/S.hr;
+  c.strokeStyle='rgba(215,181,74,.10)';for(let i=0;i<=30;i++){c.beginPath();c.moveTo(gx+gw*i/30,gy);c.lineTo(gx+gw*i/30,gy+gh);c.stroke();}for(let i=0;i<=8;i++){c.beginPath();c.moveTo(gx,gy+gh*i/8);c.lineTo(gx+gw,gy+gh*i/8);c.stroke();}
+  const now=S.beats*RR+S.phase*RR;
+  c.save();c.strokeStyle='#7CFC9A';c.lineWidth=2.6;c.shadowColor='#7CFC9A';c.shadowBlur=8;c.beginPath();
+  for(let i=0;i<=gw;i+=2){const tt=now-span*(1-i/gw);const tm=((tt%RR)+RR)%RR;const v=ecg(tm,RR);const py=mid-v*gh*0.55;i?c.lineTo(gx+i,py):c.moveTo(gx+i,py);}c.stroke();c.restore();
+  if(labels){const tm=S.phase*RR;const lab=tm<0.12?'P':tm<0.24?'QRS':(tm<0.16+0.4*Math.sqrt(RR)?'T':'');if(lab)txt(c,lab,x+w-24,y+80,{font:SERIF,size:40,weight:700,col:K.gold,align:'right'});}
+}
+function pressurePanel(c,A,x,y,w,h){
+  box(c,x,y,w,h,A.T({en:'PRESSURE IN ONE BEAT',fr:'PRESSION SUR UN BATTEMENT',tr:'BİR ATIMDA BASINÇ'}),'mmHg');
+  const gx=x+56,gy=y+52,gw=w-80,gh=h-100,RR=60/S.hr,FY=p=>gy+gh*(1-p/140);
+  c.strokeStyle=K.line;[0,40,80,120].forEach(p=>{c.beginPath();c.moveTo(gx,FY(p));c.lineTo(gx+gw,FY(p));c.stroke();txt(c,String(p),gx-8,FY(p)+4,{font:MONO,size:12,col:K.dim,align:'right'});});
+  const save=S.phase;const curves={lv:[],ao:[],la:[]};
+  for(let i=0;i<=120;i++){S.phase=i/120;const st=state();curves.lv.push(st.lv);curves.ao.push(st.ao);curves.la.push(st.la);}S.phase=save;
+  [['ao','#ffb0a8',{en:'aorta',fr:'aorte',tr:'aort'}],['lv',RED,{en:'left ventricle',fr:'ventricule gauche',tr:'sol karıncık'}],['la','#c9a4ff',{en:'left atrium',fr:'oreillette gauche',tr:'sol kulakçık'}]].forEach(([k,col,n],j)=>{c.strokeStyle=col;c.lineWidth=2.4;c.beginPath();curves[k].forEach((p,i)=>{const X=gx+gw*i/120,Y=FY(p);i?c.lineTo(X,Y):c.moveTo(X,Y);});c.stroke();txt(c,A.T(n),gx+10+j*150,y+h-18,{size:13.5,col});});
+  const X=gx+gw*S.phase;c.save();c.setLineDash([4,4]);c.strokeStyle='#fff';c.beginPath();c.moveTo(X,gy);c.lineTo(X,gy+gh);c.stroke();c.restore();
+}
+function valvePanel(c,A,x,y,w,h){const st=state();
+  box(c,x,y,w,h,A.T({en:'VALVES & SOUNDS',fr:'VALVES ET BRUITS',tr:'KAPAKLAR VE SESLER'}));
+  const V=[[{en:'Tricuspid',fr:'Tricuspide',tr:'Triküspit'},st.avOpen],[{en:'Mitral',fr:'Mitrale',tr:'Mitral'},st.avOpen],[{en:'Aortic',fr:'Aortique',tr:'Aort'},st.slOpen],[{en:'Pulmonary',fr:'Pulmonaire',tr:'Pulmoner'},st.slOpen]];
+  V.forEach(([n,o],i)=>{const yy=y+82+i*42;c.fillStyle=o?'#7CFC9A':K.red;c.beginPath();c.arc(x+30,yy-6,9,0,7);c.fill();txt(c,A.T(n),x+50,yy,{size:18,weight:600});txt(c,A.T(o?{en:'open',fr:'ouverte',tr:'açık'}:{en:'closed',fr:'fermée',tr:'kapalı'}),x+w-20,yy,{font:MONO,size:14,col:o?'#7CFC9A':K.red,align:'right'});});
+  txt(c,'LUB',x+40,y+h-30,{font:SERIF,size:40,weight:700,col:st.lub?K.gold:'#3a3a3a'});txt(c,'DUB',x+w-40,y+h-30,{font:SERIF,size:40,weight:700,col:st.dub?K.gold:'#3a3a3a',align:'right'});
+}
+
+
+// ---------- 3D stage ----------
+const SP3={ra:[-0.38,0.14,1],rv:[-0.23,-0.28,1],la:[0.17,0.17,1],lv:[0.20,-0.36,1],septum:[-0.02,-0.32,1],tric:[-0.27,-0.02,1],mitral:[0.17,0.02,1],aortic:[0.02,0.16,1],
+  aorta:[0.02,0.66,0.12,0],pulm:[0.16,0.33,0.33,0],vc:[-0.40,0.62,0.06,0],coronary:[0.08,-0.20,0.47,0]};
+function placeSpots(A){const zc=0.62-H.st.cut*0.66;A.cfg.spots.forEach(s=>{const p=SP3[s.id];if(!p){s.n=[-9,-9];return;}
+  let pos;if(p[2]===1&&p.length===3){if(H.st.cut<0.45){s.n=[-9,-9];return;}pos=[p[0],p[1],zc-0.004];}else{if(p[2]>zc){s.n=[-9,-9];return;}pos=[p[0],p[1],p[2]];}
+  const [x,y,zz]=H.project(pos);s.n=zz>1?[-9,-9]:[x,y];});}
+function stage3d(c,A,t){H.render();c.drawImage(H.canvas,0,0,1600,1000);placeSpots(A);}
+function cycObj(){const st=state();return {t:st.c.t,RR:st.c.RR,qtEnd:st.c.qtEnd,vSys:st.vSys,eject:st.eject,aSys:st.aSys,avOpen:st.avOpen,slOpen:st.slOpen};}
+const VIEWS=[{label:{en:'Front',fr:'Face',tr:'Ön'},act:A=>{A.S.az=0;A.S.el=0.08;}},{label:{en:'Left side',fr:'Côté gauche',tr:'Sol yan'},ghost:1,act:A=>{A.S.az=0.95;A.S.el=0.1;}},{label:{en:'Right side',fr:'Côté droit',tr:'Sağ yan'},ghost:1,act:A=>{A.S.az=-0.95;A.S.el=0.1;}}];
+const CUT={type:'slider',key:'cut',label:{en:'Cut open',fr:'Ouvrir la coupe',tr:'Kesiti aç'},min:0,max:1,step:0.01,fmt:v=>Math.round(v*100)+'%'};
+BodyLab({
+ title:{en:'Inside the Heart',fr:'Au cœur du cœur',tr:'Kalbin İçi'},
+ plate:'thumb.jpg',aspect:1.6,state:S,
+ cams:{anatomy:{z:1,fx:.5,fy:.5},beat:{z:1,fx:.5,fy:.5},electric:{z:1,fx:.5,fy:.5}},
+ drag(A,dx,dy){S.az=clamp(S.az+dx*0.006,-1.15,1.15);S.el=clamp(S.el+dy*0.004,-0.35,0.6);},
+ wheel(A,dy){S.dist=clamp(S.dist*Math.exp(dy*0.001),2.6,5.6);},
+ update(dt,A){const RR=60/S.hr;S.phase+=dt/RR;if(S.phase>=1){S.phase-=1;S.beats++;}H.st.az=S.az;H.st.el=S.el;H.st.dist=S.dist;H.st.cutTarget=S.cut;H.st.showFlow=!!S.flow;H.st.showCond=true;H.st.condStrong=!!S.cond;H.update(dt,cycObj());},
+ sources:[{t:'3D model: generated with Meshy from a Google Gemini image; interior built in code (simplified)',short:'Meshy + code'},{t:'Guyton & Hall, Textbook of Medical Physiology (cardiac cycle, pressures, output)',short:'Guyton & Hall'},{t:'Tanaka et al. 2001, J Am Coll Cardiol: HRmax = 208 − 0.7 × age',short:'Tanaka 2001'},{t:'Bazett 1920 (QT vs heart rate)',short:'Bazett 1920'},{t:'American Heart Association: How the heart works',short:'AHA',url:'https://www.heart.org/en/health-topics/congenital-heart-defects/about-congenital-heart-defects/how-the-healthy-heart-works'}],
+ spots:[
+  {id:'ra',n:[.37,.40],t:{en:'Right atrium',fr:'Oreillette droite',tr:'Sağ kulakçık'},s:{en:'receives blood from the body',fr:'reçoit le sang du corps',tr:'vücuttan gelen kanı alır'},p:{en:'Oxygen-poor blood from the whole body arrives here through the two venae cavae. Its wall holds the heart’s natural pacemaker, the sinoatrial node.',fr:'Le sang pauvre en oxygène de tout le corps arrive ici par les deux veines caves. Sa paroi abrite le stimulateur naturel du cœur, le nœud sinusal.',tr:'Tüm vücuttan gelen oksijeni az kan iki ana toplardamarla buraya ulaşır. Duvarında kalbin doğal kalp pili, sinüs düğümü bulunur.'}},
+  {id:'rv',n:[.42,.70],t:{en:'Right ventricle',fr:'Ventricule droit',tr:'Sağ karıncık'},s:{en:'pumps to the lungs · ≈25 mmHg',fr:'pompe vers les poumons · ≈25 mmHg',tr:'akciğere pompalar · ≈25 mmHg'},p:{en:'Pushes blood a short way, to the lungs, so its wall is thin: about 3–5 mm.',fr:'Pousse le sang sur une courte distance, vers les poumons : sa paroi est donc fine, environ 3 à 5 mm.',tr:'Kanı kısa bir mesafeye, akciğerlere iter; bu yüzden duvarı incedir: yaklaşık 3–5 mm.'}},
+  {id:'la',n:[.62,.38],t:{en:'Left atrium',fr:'Oreillette gauche',tr:'Sol kulakçık'},s:{en:'receives blood from the lungs',fr:'reçoit le sang des poumons',tr:'akciğerden gelen kanı alır'},p:{en:'Fresh, oxygen-rich blood returns from the lungs through four pulmonary veins and waits here.',fr:'Le sang riche en oxygène revient des poumons par quatre veines pulmonaires et attend ici.',tr:'Oksijenle zenginleşmiş kan dört akciğer toplardamarıyla geri döner ve burada bekler.'}},
+  {id:'lv',n:[.63,.70],t:{en:'Left ventricle',fr:'Ventricule gauche',tr:'Sol karıncık'},s:{en:'the main pump · ≈120 mmHg',fr:'la pompe principale · ≈120 mmHg',tr:'ana pompa · ≈120 mmHg'},p:{en:'Sends blood to the entire body, so it is the strongest chamber, with a wall about 1 cm thick. Each beat ejects about 70 ml at rest.',fr:'Envoie le sang dans tout le corps : c’est la cavité la plus puissante, avec une paroi d’environ 1 cm. Chaque battement éjecte environ 70 ml au repos.',tr:'Kanı tüm vücuda gönderir; bu yüzden en güçlü odadır, duvarı yaklaşık 1 cm kalınlıktadır. Dinlenirken her atımda yaklaşık 70 ml kan pompalar.'},f:{en:'At rest that is about 5 litres a minute: your whole blood supply, every minute.',fr:'Au repos, cela fait environ 5 litres par minute : tout votre sang, chaque minute.',tr:'Dinlenirken bu dakikada yaklaşık 5 litre eder: bütün kanın, her dakika.'}},
+  {id:'septum',n:[.52,.72],t:{en:'Septum',fr:'Septum',tr:'Septum'},s:{en:'the dividing wall',fr:'la cloison',tr:'ara duvar'},p:{en:'A thick muscular wall that keeps oxygen-poor and oxygen-rich blood apart. The electrical wiring runs down inside it.',fr:'Une épaisse paroi musculaire qui sépare le sang pauvre et riche en oxygène. Le câblage électrique y descend.',tr:'Oksijeni az ve çok kanı ayıran kalın kas duvar. Elektrik kabloları içinden aşağı iner.'}},
+  {id:'tric',n:[.385,.53],t:{en:'Tricuspid valve',fr:'Valve tricuspide',tr:'Triküspit kapak'},s:{en:'three leaflets',fr:'trois feuillets',tr:'üç yaprakçık'},p:{en:'A one-way door between the right atrium and ventricle. It snaps shut when the ventricle squeezes, making the first heart sound, “lub”.',fr:'Une porte à sens unique entre l’oreillette et le ventricule droits. Elle se ferme quand le ventricule se contracte : c’est le premier bruit, « poum ».',tr:'Sağ kulakçık ile karıncık arasındaki tek yönlü kapı. Karıncık sıkışınca kapanır ve ilk kalp sesini, “lup”u çıkarır.'}},
+  {id:'mitral',n:[.60,.51],t:{en:'Mitral valve & chordae',fr:'Valve mitrale et cordages',tr:'Mitral kapak ve kirişler'},s:{en:'the “heart strings”',fr:'les « cordes » du cœur',tr:'“kalp telleri”'},p:{en:'Two leaflets tied by white cords (chordae tendineae) to papillary muscles, like a parachute. The cords stop the valve from flipping inside out under 120 mmHg.',fr:'Deux feuillets reliés par des cordages blancs à des muscles papillaires, comme un parachute. Ils empêchent la valve de se retourner sous 120 mmHg.',tr:'Paraşüt gibi, beyaz kirişlerle (korda tendinea) papiller kaslara bağlı iki yaprakçık. Kirişler, 120 mmHg basınç altında kapağın ters dönmesini engeller.'}},
+  {id:'aortic',n:[.495,.385],t:{en:'Aortic valve',fr:'Valve aortique',tr:'Aort kapağı'},s:{en:'gate to the body',fr:'porte vers le corps',tr:'vücuda açılan kapı'},p:{en:'Three half-moon cusps. They open as the left ventricle ejects and close with the second heart sound, “dub”.',fr:'Trois valvules en demi-lune. Elles s’ouvrent quand le ventricule gauche éjecte et se ferment avec le second bruit, « tac ».',tr:'Üç yarımay yaprakçık. Sol karıncık kanı atarken açılır, ikinci kalp sesi “dup” ile kapanır.'}},
+  {id:'aorta',n:[.47,.16],t:{en:'Aorta',fr:'Aorte',tr:'Aort'},s:{en:'largest artery · ≈2.5 cm',fr:'plus grande artère · ≈2,5 cm',tr:'en büyük atardamar · ≈2,5 cm'},p:{en:'Arches over the heart and carries oxygen-rich blood to every organ. Its elastic wall stretches with each beat and recoils between beats.',fr:'Elle passe en arc au-dessus du cœur et porte le sang oxygéné à chaque organe. Sa paroi élastique s’étire à chaque battement et se rétracte entre deux.',tr:'Kalbin üzerinden kemer yaparak oksijenli kanı her organa taşır. Esnek duvarı her atımda gerilir, aralarda geri toplanır.'}},
+  {id:'pulm',n:[.62,.27],t:{en:'Pulmonary artery',fr:'Artère pulmonaire',tr:'Akciğer atardamarı'},s:{en:'to the lungs',fr:'vers les poumons',tr:'akciğerlere'},p:{en:'The only artery that carries oxygen-poor blood. It takes it from the right ventricle to the lungs to pick up oxygen.',fr:'La seule artère qui transporte du sang pauvre en oxygène, du ventricule droit vers les poumons.',tr:'Oksijeni az kan taşıyan tek atardamar. Kanı sağ karıncıktan oksijen almak üzere akciğerlere götürür.'}},
+  {id:'vc',n:[.36,.17],t:{en:'Vena cava',fr:'Veine cave',tr:'Ana toplardamar'},s:{en:'return from the body',fr:'retour du corps',tr:'vücuttan dönüş'},p:{en:'The superior and inferior venae cavae bring blood back from the upper and lower body into the right atrium.',fr:'Les veines caves supérieure et inférieure ramènent le sang du haut et du bas du corps vers l’oreillette droite.',tr:'Üst ve alt ana toplardamarlar, vücudun üst ve alt kısmından gelen kanı sağ kulakçığa getirir.'}},
+  {id:'coronary',n:[.29,.60],t:{en:'Coronary artery & fat',fr:'Artère coronaire et graisse',tr:'Koroner atardamar ve yağ'},s:{en:'the heart’s own supply',fr:'l’irrigation du cœur',tr:'kalbin kendi kanı'},p:{en:'The heart muscle cannot use the blood inside its chambers. It is fed by coronary arteries running over its surface, cushioned in yellow fat.',fr:'Le muscle cardiaque ne peut pas utiliser le sang de ses cavités. Il est nourri par les artères coronaires qui courent à sa surface, dans de la graisse jaune.',tr:'Kalp kası odalarındaki kanı kullanamaz. Yüzeyinde sarı yağ içinde uzanan koroner atardamarlarla beslenir.'},f:{en:'A blocked coronary artery is what causes a heart attack.',fr:'Une coronaire bouchée provoque l’infarctus.',tr:'Kalp krizine tıkanan bir koroner atardamar yol açar.'}}
+ ],
+ modes:[
+  {id:'anatomy',label:{en:'Anatomy',fr:'Anatomie',tr:'Anatomi'},spots:true,
+   intro:{s:{en:'INSIDE YOUR HEART',fr:'DANS VOTRE CŒUR',tr:'KALBİNİN İÇİ'},t:{en:'Two pumps, four rooms, four doors',fr:'Deux pompes, quatre cavités, quatre portes',tr:'İki pompa, dört oda, dört kapı'},p:{en:'Drag to turn the heart, scroll to zoom, and use “Cut open” to slice it from the front. The right side (on your left) pumps to the lungs; the left side pumps to the body.',fr:'Faites glisser pour tourner le cœur, utilisez la molette pour zoomer et « Ouvrir la coupe » pour le trancher par l’avant. Le côté droit (à votre gauche) pompe vers les poumons ; le gauche vers le corps.',tr:'Kalbi döndürmek için sürükle, yakınlaştırmak için tekerleği kullan, önden kesmek için “Kesiti aç”ı kaydır. Sağ taraf (senin solun) akciğerlere, sol taraf vücuda pompalar.'},f:{en:'About the size of your fist, about 300 g.',fr:'À peu près la taille du poing, environ 300 g.',tr:'Aşağı yukarı yumruğun büyüklüğünde, yaklaşık 300 g.'}},
+   enter(A){A.S.cut=0;A.S.cond=0;},drawStage:stage3d,
+   controls:[CUT,{type:'buttons',items:VIEWS}],
+   drawInst(c,A){ecgPanel(c,A,20,20,760,380,false);box(c,800,20,780,380,A.T({en:'BY THE NUMBERS',fr:'EN CHIFFRES',tr:'RAKAMLARLA'}));
+     [['≈100,000',{en:'beats a day',fr:'battements par jour',tr:'günde atım'}],['≈70 ml',{en:'per beat at rest',fr:'par battement au repos',tr:'dinlenirken atım başına'}],['≈5 L',{en:'per minute at rest',fr:'par minute au repos',tr:'dinlenirken dakikada'}],['4',{en:'valves',fr:'valves',tr:'kapak'}]].forEach(([v,l],i)=>{const x=830+(i%2)*380,y=130+Math.floor(i/2)*140;txt(c,v,x,y,{font:SERIF,size:54,weight:700,col:K.gold});txt(c,A.T(l),x,y+34,{size:19,col:'#d6cfbf'});});}},
+  {id:'beat',label:{en:'Heartbeat',fr:'Battement',tr:'Kalp atışı'},
+   intro:{s:{en:'TRY IT',fr:'ESSAYEZ',tr:'DENE'},t:{en:'Watch one beat, then exercise',fr:'Regardez un battement, puis faites du sport',tr:'Bir atımı izle, sonra egzersiz yap'},p:{en:'Blue blood loops through the right side to the lungs, red through the left side to the body. Valve lights turn green when a door is open. Raise the heart rate to see output climb.',fr:'Le sang bleu passe par le côté droit vers les poumons, le rouge par le côté gauche vers le corps. Les voyants des valves passent au vert quand elles s’ouvrent. Augmentez la fréquence et voyez le débit grimper.',tr:'Mavi kan sağ taraftan akciğerlere, kırmızı kan sol taraftan vücuda döner. Kapak açıkken ışığı yeşile döner. Kalp hızını artır, debinin yükselişini izle.'},f:{en:'Each side pumps the same volume; the left just pushes about five times harder.',fr:'Chaque côté pompe le même volume ; le gauche pousse simplement environ cinq fois plus fort.',tr:'İki taraf da aynı hacmi pompalar; sol taraf yalnızca yaklaşık beş kat daha güçlü iter.'}},
+   controls:[
+    {type:'slider',key:'hr',label:{en:'Heart rate',fr:'Fréquence cardiaque',tr:'Kalp hızı'},min:40,max:190,step:1,fmt:v=>v+' bpm'},
+    {type:'slider',key:'age',label:{en:'Age (for max heart rate)',fr:'Âge (fréquence max.)',tr:'Yaş (maksimum kalp hızı için)'},min:10,max:80,step:1,fmt:v=>v+''},
+    {type:'buttons',items:[{label:{en:'Rest',fr:'Repos',tr:'Dinlenme'},act:A=>{A.S.hr=65;}},{label:{en:'Walk',fr:'Marche',tr:'Yürüyüş'},ghost:1,act:A=>{A.S.hr=100;}},{label:{en:'Sprint',fr:'Sprint',tr:'Koşu'},ghost:1,act:A=>{A.S.hr=Math.min(190,208-Math.round(0.7*A.S.age));}}]},
+    CUT,{type:'buttons',items:VIEWS},
+    {type:'chips',key:'flow',items:[{v:1,label:{en:'Blood flow on',fr:'Flux sanguin',tr:'Kan akışı açık'}},{v:0,label:{en:'off',fr:'masqué',tr:'kapalı'}}],onChange:A=>{A.S.flow=+A.S.flow;}},
+    {type:'stats',items:[{key:'sv',label:{en:'PER BEAT',fr:'PAR BATTEMENT',tr:'ATIM BAŞINA'},get:()=>Math.round(SV())+'<small>ml</small>'},{key:'co',label:{en:'OUTPUT',fr:'DÉBIT',tr:'DEBİ'},get:()=>CO().toFixed(1)+'<small>L/min</small>'},{key:'day',label:{en:'BEATS / DAY',fr:'BATTEMENTS / JOUR',tr:'GÜNLÜK ATIM'},get:()=>Math.round(S.hr*1440).toLocaleString()},{key:'max',label:{en:'YOUR MAX',fr:'VOTRE MAX.',tr:'MAKSİMUMUN'},get:()=>HRMAX()+'<small>bpm</small>'}]}],
+   enter(A){A.S.cut=1;A.S.cond=0;},drawStage:stage3d,
+   drawInst(c,A){ecgPanel(c,A,20,20,560,380,false);pressurePanel(c,A,600,20,560,380);valvePanel(c,A,1180,20,400,380);}},
+  {id:'electric',label:{en:'Electrical system',fr:'Système électrique',tr:'Elektrik sistemi'},
+   intro:{s:{en:'THE SPARK',fr:'L’ÉTINCELLE',tr:'KIVILCIM'},t:{en:'A heart that starts itself',fr:'Un cœur qui se lance tout seul',tr:'Kendi kendini çalıştıran kalp'},p:{en:'Each beat starts in the sinoatrial (SA) node. The signal spreads over the atria (P wave), waits about a tenth of a second in the AV node so the ventricles can fill, then races down the septum and up the walls (QRS). The T wave is the ventricles resetting.',fr:'Chaque battement naît dans le nœud sinusal. Le signal parcourt les oreillettes (onde P), attend environ un dixième de seconde dans le nœud auriculo-ventriculaire pour laisser les ventricules se remplir, puis descend le septum et remonte les parois (QRS). L’onde T est la réinitialisation des ventricules.',tr:'Her atım sinüs (SA) düğümünde başlar. Sinyal kulakçıklara yayılır (P dalgası), karıncıklar dolsun diye AV düğümünde saniyenin onda biri kadar bekler, sonra septumdan aşağı iner ve duvarlardan yukarı tırmanır (QRS). T dalgası karıncıkların sıfırlanmasıdır.'},f:{en:'That is why a transplanted heart, with every nerve cut, still beats.',fr:'C’est pourquoi un cœur greffé, dont tous les nerfs sont coupés, bat quand même.',tr:'Bu yüzden tüm sinirleri kesilmiş nakil kalp bile atmaya devam eder.'}},
+   controls:[{type:'slider',key:'hr',label:{en:'Heart rate',fr:'Fréquence cardiaque',tr:'Kalp hızı'},min:40,max:190,step:1,fmt:v=>v+' bpm'},CUT,{type:'buttons',items:VIEWS},
+    {type:'stats',items:[{key:'pr',label:{en:'AV DELAY',fr:'DÉLAI AV',tr:'AV GECİKMESİ'},get:()=>'0.16<small>s</small>'},{key:'qt',label:{en:'QT',fr:'QT',tr:'QT'},get:()=>(0.40*Math.sqrt(60/S.hr)).toFixed(2)+'<small>s</small>'}]}],
+   enter(A){A.S.cut=1;A.S.cond=1;},drawStage:stage3d,
+   drawInst(c,A){ecgPanel(c,A,20,20,1100,380,true);box(c,1140,20,440,380,A.T({en:'THE ORDER',fr:'L’ORDRE',tr:'SIRA'}));
+     const tm=cyc().t;[[{en:'SA node fires',fr:'Le nœud sinusal s’active',tr:'SA düğümü ateşler'},0,.06],[{en:'Atria contract (P)',fr:'Les oreillettes se contractent (P)',tr:'Kulakçıklar kasılır (P)'},.04,.12],[{en:'AV node waits',fr:'Le nœud AV attend',tr:'AV düğümü bekler'},.08,.16],[{en:'Ventricles fire (QRS)',fr:'Les ventricules s’activent (QRS)',tr:'Karıncıklar ateşler (QRS)'},.16,.24],[{en:'Reset (T)',fr:'Réinitialisation (T)',tr:'Sıfırlanma (T)'},.24,cyc().qtEnd]].forEach(([n,a,b],i)=>{const on=tm>=a&&tm<=b;txt(c,(i+1)+'. '+A.T(n),1170,96+i*58,{size:19,weight:on?700:500,col:on?K.gold:'#8d8a82'});});}}
+ ],
+ film:{duration:30,
+  events:[{at:0,mode:'anatomy',snap:true,set:{hr:62,cut:0,az:-0.6,el:0.1,dist:3.35}},{at:4.4,spot:'aorta'},{at:5.8,spot:'coronary'},{at:6.6,spot:null},{at:8.6,spot:'lv'},{at:10,spot:'mitral'},{at:11.4,mode:'beat',set:{hr:62,dist:3.3}},{at:19,mode:'electric',set:{hr:70}},{at:26.2,mode:'beat'}],
+  ramps:[{key:'az',a:0,b:6.4,from:-0.6,to:0.35},{key:'cut',a:6.6,b:8.3,from:0,to:1},{key:'az',a:6.6,b:8.3,from:0.35,to:0},{key:'az',a:11.6,b:18.8,from:0,to:-0.3},{key:'hr',a:15,b:18.4,from:62,to:150},{key:'hr',a:18.9,b:19.0,from:150,to:70},{key:'az',a:19.2,b:25.8,from:-0.3,to:0.25},{key:'cut',a:26.4,b:28,from:1,to:0},{key:'az',a:26.2,b:29.5,from:0.25,to:-0.4}],
+  heads:[
+   {a:0,b:4.2,tag:{en:'00 / HOOK',fr:'00 / ACCROCHE',tr:'00 / KANCA'},h:{en:['YOUR HEART WILL BEAT','100,000 TIMES TODAY'],fr:['VOTRE CŒUR BATTRA','100 000 FOIS AUJOURD’HUI'],tr:['KALBİN BUGÜN','100.000 KEZ ATACAK']},sub:{en:'Without you ever asking it to.',fr:'Sans que vous le lui demandiez.',tr:'Sen hiç istemeden.'}},
+   {a:4.2,b:11.3,tag:{en:'01 / ANATOMY',fr:'01 / ANATOMIE',tr:'01 / ANATOMİ'},h:{en:['TWO PUMPS,','FOUR ONE-WAY DOORS'],fr:['DEUX POMPES,','QUATRE PORTES À SENS UNIQUE'],tr:['İKİ POMPA,','DÖRT TEK YÖNLÜ KAPI']},sub:{en:'Right side to the lungs. Left side to the body.',fr:'Le côté droit vers les poumons, le gauche vers le corps.',tr:'Sağ taraf akciğerlere, sol taraf vücuda.'}},
+   {a:11.3,b:18.9,tag:{en:'02 / THE BEAT',fr:'02 / LE BATTEMENT',tr:'02 / ATIŞ'},h:{en:['LUB: THE INLETS SHUT.','DUB: THE OUTLETS SHUT.'],fr:['POUM : LES ENTRÉES SE FERMENT.','TAC : LES SORTIES SE FERMENT.'],tr:['LUP: GİRİŞLER KAPANIR.','DUP: ÇIKIŞLAR KAPANIR.']},sub:{en:'That sound is valves closing, not muscle.',fr:'Ce bruit, ce sont des valves qui se ferment, pas le muscle.',tr:'O ses kası değil, kapanan kapakları duyuyorsun.'}},
+   {a:18.9,b:26.1,tag:{en:'03 / THE SPARK',fr:'03 / L’ÉTINCELLE',tr:'03 / KIVILCIM'},h:{en:['IT HAS ITS OWN','SPARK PLUG'],fr:['IL A SA PROPRE','BOUGIE D’ALLUMAGE'],tr:['KENDİ','ATEŞLEYİCİSİ VAR']},sub:{en:'The SA node starts every beat. No brain needed.',fr:'Le nœud sinusal lance chaque battement, sans le cerveau.',tr:'Her atımı SA düğümü başlatır. Beyin gerekmez.'}},
+   {a:26.1,b:30,tag:{en:'04 / KEEP IT GOING',fr:'04 / ENTRETENIR',tr:'04 / ÇALIŞIR TUT'},h:{en:['5 LITRES A MINUTE.','EVERY MINUTE.'],fr:['5 LITRES PAR MINUTE.','CHAQUE MINUTE.'],tr:['DAKİKADA 5 LİTRE.','HER DAKİKA.']},sub:{en:'Your whole blood supply, around once a minute.',fr:'Tout votre sang, environ une fois par minute.',tr:'Bütün kanın, yaklaşık dakikada bir tur.'}}],
+  caps:[
+   {a:4.4,b:5.7,k:{en:'AORTA',fr:'AORTE',tr:'AORT'},v:{en:'The largest artery, arching over the top.',fr:'La plus grande artère, en arc au sommet.',tr:'En büyük atardamar, tepede kemer yapar.'}},
+   {a:5.8,b:6.5,k:{en:'CORONARY ARTERIES',fr:'CORONAIRES',tr:'KORONERLER'},v:{en:'The heart feeds itself from the outside.',fr:'Le cœur se nourrit par l’extérieur.',tr:'Kalp kendini dışarıdan besler.'}},
+   {a:6.6,b:8.4,k:{en:'CUT OPEN',fr:'COUPE',tr:'KESİT'},v:{en:'Sliced from the front: four chambers, four valves.',fr:'Tranché par l’avant : quatre cavités, quatre valves.',tr:'Önden kesildi: dört oda, dört kapak.'}},
+   {a:8.6,b:9.9,k:{en:'LEFT VENTRICLE',fr:'VENTRICULE GAUCHE',tr:'SOL KARINCIK'},v:{en:'The main pump. Wall about 1 cm thick.',fr:'La pompe principale. Paroi d’environ 1 cm.',tr:'Ana pompa. Duvarı yaklaşık 1 cm.'}},
+   {a:10,b:11.3,k:{en:'MITRAL VALVE',fr:'VALVE MITRALE',tr:'MİTRAL KAPAK'},v:{en:'Tied down by cords so it can’t flip inside out.',fr:'Retenue par des cordages pour ne pas se retourner.',tr:'Ters dönmesin diye kirişlerle bağlı.'}},
+   {a:12,b:14.8,k:{en:'62 BPM · REST',fr:'62 BPM · REPOS',tr:'62 BPM · DİNLENME'},v:{en:'≈70 ml per beat, ≈4.3 litres a minute.',fr:'≈70 ml par battement, ≈4,3 litres par minute.',tr:'Atım başına ≈70 ml, dakikada ≈4,3 litre.'}},
+   {a:15,b:18.8,k:{en:'150 BPM · SPRINT',fr:'150 BPM · SPRINT',tr:'150 BPM · KOŞU'},v:{en:'More beats and bigger beats: output rises past 14 L/min.',fr:'Plus de battements, plus amples : le débit dépasse 14 L/min.',tr:'Daha çok ve daha güçlü atım: debi 14 L/dk’yı aşar.'}},
+   {a:19.4,b:22.5,k:{en:'SA → AV',fr:'SINUSAL → AV',tr:'SA → AV'},v:{en:'The signal pauses about 0.1 s so the ventricles can fill.',fr:'Le signal marque une pause d’environ 0,1 s pour laisser les ventricules se remplir.',tr:'Sinyal, karıncıklar dolsun diye yaklaşık 0,1 sn bekler.'}},
+   {a:22.7,b:26,k:{en:'QRS',fr:'QRS',tr:'QRS'},v:{en:'Then it races down the septum and up the walls in under 0.1 s.',fr:'Puis il descend le septum et remonte les parois en moins de 0,1 s.',tr:'Sonra 0,1 sn’den kısa sürede septumdan iner, duvarlardan çıkar.'}}],
+  end:{en:'AI news. Humans in charge.',fr:'L’actualité de l’IA. Des humains aux commandes.',tr:'AI news. Humans in charge.'}}
+});
+
+document.getElementById('loading').remove();
+</script>
+</body>
+</html>

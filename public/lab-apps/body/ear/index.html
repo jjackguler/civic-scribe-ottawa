@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inside the Ear · Body Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;700&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bodylab.css">
+</head>
+<body>
+<script src="bodylab.js"></script>
+<script>
+{
+const U=BodyLabUtil,{clamp,lerp,sm,txt,wrap,box,hexA,K,SANS,MONO,SERIF}=U;
+const S={lf:3,db:60,age:25,play:0};          // lf = log10(freq)
+const F=()=>Math.pow(10,S.lf);
+const place=f=>clamp(Math.log10(f/165.4+0.88)/2.1);         // Greenwood (human): 0 = apex, 1 = base
+const thr=f=>{const k=f/1000;return 3.64*Math.pow(k,-0.8)-6.5*Math.exp(-0.6*(k-3.3)**2)+1e-3*Math.pow(k,4);}; // Terhardt threshold, dB SPL
+const ageLoss=f=>clamp((S.age-25)/50)*65*clamp(Math.log2(f/1000)/4.3);
+const audible=()=>S.db>thr(F())+ageLoss(F());
+const C0=[.765,.505], CR=.072;   // cochlea centre & outer radius (plate units, x)
+function spiral(x){const th=Math.PI+(1-x)*2.6*2*Math.PI;const r=CR*(1-0.82*(1-x));return [C0[0]+Math.cos(th)*r*-1*0+Math.cos(-th)*r, C0[1]+Math.sin(-th)*r*1.34];}
+let ac=null,osc=null,gain=null;
+function tone(on){try{if(on){ac=ac||new (window.AudioContext||window.webkitAudioContext)();osc=ac.createOscillator();gain=ac.createGain();osc.frequency.value=F();gain.gain.value=Math.min(0.25,Math.pow(10,(S.db-90)/20));osc.connect(gain).connect(ac.destination);osc.start();S.play=1;}else{osc&&osc.stop();osc=null;S.play=0;}}catch(e){S.play=0;}}
+function fmtF(v){const f=Math.pow(10,v);return f>=1000?(f/1000).toFixed(f>=10000?0:1)+' kHz':Math.round(f)+' Hz';}
+
+function soundStage(c,A,t){
+  A.drawPlate(c,0.95);const z=A.z,f=F(),aud=audible(),amp=clamp((S.db-0)/110);
+  // incoming wavefronts in ear canal
+  const [x0,y0]=A.P(0.02,.52),[x1]=A.P(.49,.52);const wl=clamp(260/Math.log10(f+10),40,140)*z*0.6;const off=(t*120*z)%wl;
+  c.save();c.globalCompositeOperation='lighter';
+  for(let x=x0-wl+off;x<x1;x+=wl){const a=0.25+0.6*amp;c.strokeStyle=hexA(K.gold,a*clamp((x-x0)/80));c.lineWidth=3;c.beginPath();c.arc(x-80*z,y0,90*z,-0.5,0.5);c.stroke();}
+  // eardrum + ossicles vibration
+  const vib=Math.sin(t*2*Math.PI*6)*amp;
+  [[.505,.50,26],[.51,.41,18],[.555,.44,16],[.615,.47,14]].forEach(([nx,ny,r],i)=>{const [x,y]=A.P(nx,ny);const rr=r*z*(1+0.25*Math.abs(vib));const g=c.createRadialGradient(x,y,0,x,y,rr*2);g.addColorStop(0,hexA('#fff2c0',.55*amp+.1));g.addColorStop(1,hexA(K.gold,0));c.fillStyle=g;c.fillRect(x-rr*2,y-rr*2,rr*4,rr*4);});
+  // cochlea place
+  const x=place(f);for(let k=0;k<=60;k++){const xx=k/60;const w=Math.exp(-((xx-x)**2)/(2*0.035**2));if(w<0.02)continue;const [px,py]=A.P(...spiral(xx));const r=(8+16*w)*z;const g=c.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,hexA(aud?'#7CFC9A':'#888',0.7*w*(0.5+0.5*Math.abs(Math.sin(t*20)))));g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.fillRect(px-r,py-r,2*r,2*r);}
+  c.restore();
+  const [px,py]=A.P(...spiral(x));c.strokeStyle=aud?'#7CFC9A':K.mute;c.lineWidth=2;c.beginPath();c.arc(px,py,14*z,0,7);c.stroke();
+  txt(c,fmtF(S.lf),px+20*z,py-20*z,{font:MONO,size:20,weight:700,col:aud?'#7CFC9A':K.mute});
+  [[0,'apex · low'],[1,'base · high']].forEach(([xx,l])=>{const [qx,qy]=A.P(...spiral(xx));c.fillStyle=K.gold;c.beginPath();c.arc(qx,qy,4,0,7);c.fill();});
+  if(!aud)txt(c,A.T({en:'TOO QUIET TO HEAR',fr:'TROP FAIBLE POUR ÊTRE ENTENDU',tr:'DUYULAMAYACAK KADAR SESSİZ'}),A.SW-40,A.SH-40,{font:MONO,size:22,weight:700,col:K.red,align:'right'});
+}
+function soundInst(c,A){
+  const f=F(),x=place(f),aud=audible();
+  box(c,20,20,620,380,A.T({en:'COCHLEA, UNROLLED (≈35 mm)',fr:'COCHLÉE DÉROULÉE (≈35 mm)',tr:'AÇILMIŞ KOKLEA (≈35 mm)'}),'Greenwood');
+  const gx=60,gw=540,gy=210;
+  c.fillStyle='#2a2620';c.beginPath();c.moveTo(gx,gy-30);c.lineTo(gx+gw,gy-12);c.lineTo(gx+gw,gy+12);c.lineTo(gx,gy+30);c.fill();
+  c.strokeStyle=aud?'#7CFC9A':K.mute;c.lineWidth=3;c.beginPath();
+  for(let i=0;i<=gw;i++){const xx=1-i/gw;const env=Math.exp(-((xx-x)**2)/(2*0.05**2))*(xx>x?1:Math.exp(-(x-xx)*30));const y=gy+env*60*Math.sin(i*0.25-performance.now()/40)*(S.db/90);i?c.lineTo(gx+i,y):c.moveTo(gx+i,y);}c.stroke();
+  [20,100,500,2000,8000,20000].forEach(q=>{const X=gx+gw*(1-place(q));c.strokeStyle=K.line;c.beginPath();c.moveTo(X,gy+70);c.lineTo(X,gy+80);c.stroke();txt(c,q>=1000?q/1000+'k':String(q),X,gy+100,{font:MONO,size:12.5,col:K.dim,align:'center'});});
+  txt(c,A.T({en:'base (oval window)',fr:'base (fenêtre ovale)',tr:'taban (oval pencere)'}),gx,gy-60,{size:14,col:K.mute});txt(c,A.T({en:'apex',fr:'apex',tr:'tepe'}),gx+gw,gy-60,{size:14,col:K.mute,align:'right'});
+  txt(c,'Hz',gx+gw,gy+124,{font:MONO,size:12,col:K.dim,align:'right'});
+  box(c,660,20,560,380,A.T({en:'HEARING THRESHOLD',fr:'SEUIL D’AUDITION',tr:'İŞİTME EŞİĞİ'}),'dB SPL');
+  const hx=720,hy=64,hw=470,hh=270,FX=q=>hx+hw*(Math.log10(q)-Math.log10(20))/3,FY=d=>hy+hh*(1-clamp((d+10)/130));
+  c.strokeStyle=K.line;[0,40,80,120].forEach(d=>{c.beginPath();c.moveTo(hx,FY(d));c.lineTo(hx+hw,FY(d));c.stroke();txt(c,String(d),hx-8,FY(d)+4,{font:MONO,size:12,col:K.dim,align:'right'});});
+  [20,100,1000,10000,20000].forEach(q=>txt(c,q>=1000?q/1000+'k':String(q),FX(q),hy+hh+18,{font:MONO,size:12,col:K.dim,align:'center'}));
+  c.fillStyle='rgba(124,252,154,.08)';c.beginPath();for(let i=0;i<=200;i++){const q=20*Math.pow(1000,i/200);const y=FY(Math.min(120,thr(q)+ageLoss(q)));i?c.lineTo(FX(q),y):c.moveTo(FX(q),y);}c.lineTo(FX(20000),FY(120));c.lineTo(FX(20),FY(120));c.fill();
+  const cur=(fn,col,w)=>{c.strokeStyle=col;c.lineWidth=w;c.beginPath();for(let i=0;i<=200;i++){const q=20*Math.pow(1000,i/200);const y=FY(Math.min(125,fn(q)));i?c.lineTo(FX(q),y):c.moveTo(FX(q),y);}c.stroke();};
+  cur(thr,hexA(K.gold,.45),1.6); if(S.age>25)cur(q=>thr(q)+ageLoss(q),K.gold,2.6); else cur(thr,K.gold,2.6);
+  c.fillStyle=aud?'#7CFC9A':K.red;c.beginPath();c.arc(FX(clamp(f,20,20000)),FY(S.db),8,0,7);c.fill();
+  txt(c,A.T({en:'audible above the line',fr:'audible au-dessus de la courbe',tr:'çizginin üstü duyulur'}),hx+hw,hy+14,{size:13,col:K.mute,align:'right'});
+  box(c,1240,20,340,380,A.T({en:'MIDDLE-EAR BOOST',fr:'AMPLI DE L’OREILLE MOYENNE',tr:'ORTA KULAK GÜÇLENDİRİCİSİ'}));
+  c.fillStyle='rgba(215,181,74,.25)';c.beginPath();c.ellipse(1320,190,48,60,0,0,7);c.fill();c.fillStyle=K.gold;c.beginPath();c.ellipse(1480,190,10,13,0,0,7);c.fill();
+  txt(c,A.T({en:'eardrum',fr:'tympan',tr:'kulak zarı'}),1320,280,{size:14,col:'#d6cfbf',align:'center'});txt(c,A.T({en:'oval window',fr:'fenêtre ovale',tr:'oval pencere'}),1480,280,{size:14,col:'#d6cfbf',align:'center'});
+  txt(c,'≈17× '+A.T({en:'area',fr:'surface',tr:'alan'}),1270,326,{font:MONO,size:14,col:K.mute});txt(c,'× 1.3 '+A.T({en:'lever',fr:'levier',tr:'kaldıraç'}),1270,346,{font:MONO,size:14,col:K.mute});
+  txt(c,'≈22×',1270,384,{font:SERIF,size:30,weight:700,col:K.gold});txt(c,A.T({en:'pressure',fr:'pression',tr:'basınç'}),1370,384,{size:15,col:'#d6cfbf'});
+}
+
+BodyLab({
+ title:{en:'Inside the Ear',fr:'Au cœur de l’oreille',tr:'Kulağın İçi'},
+ plate:'plate.jpg',aspect:2400/1792,state:S,
+ cams:{anatomy:{z:1,fx:.5,fy:.47},sound:{z:1,fx:.5,fy:.47}},
+ sources:[{t:'Greenwood 1990, J Acoust Soc Am (frequency–position function)',short:'Greenwood 1990'},{t:'Terhardt 1979 (threshold-in-quiet approximation)',short:'Terhardt 1979'},{t:'ISO 7029 (age-related hearing thresholds; loss here is a simplified illustration)',short:'ISO 7029'},{t:'Pickles, An Introduction to the Physiology of Hearing (2012)',short:'Pickles 2012'}],
+ spots:[
+  {id:'pinna',n:[.09,.45],t:{en:'Outer ear (pinna)',fr:'Pavillon',tr:'Kulak kepçesi'},s:{en:'the sound funnel',fr:'l’entonnoir à sons',tr:'ses hunisi'},p:{en:'Its folds catch sound and change it slightly depending on where it comes from, which helps you tell whether a sound is in front, behind, above or below.',fr:'Ses replis captent le son et le modifient légèrement selon sa provenance, ce qui aide à savoir s’il vient de devant, derrière, dessus ou dessous.',tr:'Kıvrımları sesi yakalar ve geldiği yöne göre biraz değiştirir; bu da sesin önden mi arkadan mı, yukarıdan mı aşağıdan mı geldiğini anlamana yardım eder.'}},
+  {id:'canal',n:[.30,.53],t:{en:'Ear canal',fr:'Conduit auditif',tr:'Kulak kanalı'},s:{en:'≈2.5 cm · resonates near 3 kHz',fr:'≈2,5 cm · résonne vers 3 kHz',tr:'≈2,5 cm · ~3 kHz’de rezonans'},p:{en:'A tube about 2.5 cm long. Like a bottle you blow across, it resonates, boosting sounds around 3,000 Hz, the range of many speech sounds.',fr:'Un tube d’environ 2,5 cm. Comme une bouteille dans laquelle on souffle, il résonne et amplifie les sons vers 3 000 Hz, la zone de nombreux sons de la parole.',tr:'Yaklaşık 2,5 cm’lik bir tüp. Üflenen bir şişe gibi rezonansa girer ve konuşma seslerinin çoğunun bulunduğu 3.000 Hz civarını güçlendirir.'}},
+  {id:'drum',n:[.505,.50],t:{en:'Eardrum',fr:'Tympan',tr:'Kulak zarı'},s:{en:'≈0.1 mm thick',fr:'≈0,1 mm d’épaisseur',tr:'≈0,1 mm kalınlık'},p:{en:'A thin membrane that vibrates with the air. At the quietest sounds you can hear, it moves less than the width of an atom.',fr:'Une fine membrane qui vibre avec l’air. Pour les sons les plus faibles, elle bouge de moins que la largeur d’un atome.',tr:'Havayla birlikte titreşen ince bir zar. Duyabildiğin en sessiz seslerde bir atomun genişliğinden daha az hareket eder.'}},
+  {id:'ossicles',n:[.53,.42],t:{en:'Ossicles',fr:'Osselets',tr:'Kemikçikler'},s:{en:'hammer, anvil, stirrup',fr:'marteau, enclume, étrier',tr:'çekiç, örs, üzengi'},p:{en:'Three tiny bones in a chain. They pass the eardrum’s vibration to the inner ear and boost its pressure about 22 times, because the eardrum is about 17 times larger than the oval window.',fr:'Trois minuscules os en chaîne. Ils transmettent la vibration du tympan à l’oreille interne et multiplient la pression par environ 22, car le tympan est environ 17 fois plus grand que la fenêtre ovale.',tr:'Zincir halinde üç minik kemik. Kulak zarının titreşimini iç kulağa aktarır ve basıncı yaklaşık 22 kat artırır, çünkü kulak zarı oval pencereden yaklaşık 17 kat büyüktür.'},f:{en:'The stirrup (stapes) is the smallest bone in your body, about 3 mm.',fr:'L’étrier est le plus petit os du corps, environ 3 mm.',tr:'Üzengi (stapes) vücudundaki en küçük kemik, yaklaşık 3 mm.'}},
+  {id:'eust',n:[.70,.72],t:{en:'Eustachian tube',fr:'Trompe d’Eustache',tr:'Östaki borusu'},s:{en:'pressure valve',fr:'soupape de pression',tr:'basınç vanası'},p:{en:'Links the middle ear to the back of the throat. Swallowing or yawning opens it and equalises pressure, the “pop” on a plane.',fr:'Relie l’oreille moyenne au fond de la gorge. Avaler ou bâiller l’ouvre et égalise la pression : le « pop » en avion.',tr:'Orta kulağı boğazın arkasına bağlar. Yutkunmak ya da esnemek onu açar ve basıncı eşitler: uçaktaki “pıt” sesi.'}},
+  {id:'canals',n:[.64,.26],t:{en:'Semicircular canals',fr:'Canaux semi-circulaires',tr:'Yarım daire kanalları'},s:{en:'balance · 3 axes',fr:'équilibre · 3 axes',tr:'denge · 3 eksen'},p:{en:'Three fluid-filled loops at right angles to each other. When your head turns, the fluid lags behind and bends tiny hair cells, telling the brain which way you rotated.',fr:'Trois boucles remplies de liquide, perpendiculaires entre elles. Quand la tête tourne, le liquide prend du retard et plie de minuscules cellules ciliées : le cerveau sait dans quel sens vous avez tourné.',tr:'Birbirine dik, sıvı dolu üç halka. Başın dönünce sıvı geride kalır ve minik tüylü hücreleri büker; beyin hangi yöne döndüğünü böyle anlar.'},f:{en:'Spin, then stop: the fluid keeps moving for a moment. That is why the room seems to spin.',fr:'Tournez puis arrêtez : le liquide continue un instant. C’est pourquoi la pièce semble tourner.',tr:'Dön ve dur: sıvı bir an hareket etmeye devam eder. Odanın dönüyor gibi gelmesinin sebebi bu.'}},
+  {id:'cochlea',n:[.77,.53],t:{en:'Cochlea',fr:'Cochlée',tr:'Koklea (salyangoz)'},s:{en:'the frequency analyser',fr:'l’analyseur de fréquences',tr:'frekans çözümleyici'},p:{en:'A snail-shaped tube of about 2.5 turns, 35 mm long if unrolled. Inside, the basilar membrane is stiff at the base and floppy at the tip, so each frequency peaks at its own place.',fr:'Un tube en colimaçon d’environ 2,5 tours, 35 mm une fois déroulé. À l’intérieur, la membrane basilaire est raide à la base et souple au sommet : chaque fréquence culmine à son propre endroit.',tr:'Yaklaşık 2,5 tur dönen, açılınca 35 mm olan salyangoz biçimli bir tüp. İçindeki baziler zar tabanda sert, tepede gevşektir; böylece her frekans kendi yerinde zirve yapar.'},f:{en:'About 3,500 inner hair cells do the hearing; about 12,000 outer hair cells amplify.',fr:'Environ 3 500 cellules ciliées internes entendent ; environ 12 000 externes amplifient.',tr:'Yaklaşık 3.500 iç tüylü hücre işitir; yaklaşık 12.000 dış tüylü hücre güçlendirir.'}},
+  {id:'nerve',n:[.87,.39],t:{en:'Auditory & balance nerve',fr:'Nerf auditif et vestibulaire',tr:'İşitme ve denge siniri'},s:{en:'to the brainstem',fr:'vers le tronc cérébral',tr:'beyin sapına'},p:{en:'About 30,000 fibres carry sound and balance signals to the brain.',fr:'Environ 30 000 fibres portent les signaux du son et de l’équilibre au cerveau.',tr:'Yaklaşık 30.000 lif, ses ve denge sinyallerini beyne taşır.'}},
+  {id:'bone',n:[.40,.31],t:{en:'Temporal bone',fr:'Os temporal',tr:'Şakak kemiği'},s:{en:'the hardest bone in the skull',fr:'l’os le plus dur du crâne',tr:'kafatasının en sert kemiği'},p:{en:'The inner ear sits inside its densest part, the petrous bone, well protected from knocks.',fr:'L’oreille interne loge dans sa partie la plus dense, le rocher, bien protégée des chocs.',tr:'İç kulak, onun en yoğun kısmının (kayalık kemik) içinde, darbelere karşı iyi korunmuş halde durur.'}}
+ ],
+ modes:[
+  {id:'anatomy',label:{en:'Anatomy',fr:'Anatomie',tr:'Anatomi'},spots:true,
+   intro:{s:{en:'INSIDE YOUR EAR',fr:'DANS VOTRE OREILLE',tr:'KULAĞININ İÇİ'},t:{en:'From air, to bone, to fluid, to nerve',fr:'De l’air à l’os, au liquide, au nerf',tr:'Havadan kemiğe, sıvıya, sinire'},p:{en:'A cut through the outer, middle and inner ear. Sound travels left to right. Click a glowing point.',fr:'Une coupe de l’oreille externe, moyenne et interne. Le son voyage de gauche à droite. Cliquez sur un point lumineux.',tr:'Dış, orta ve iç kulağın kesiti. Ses soldan sağa ilerler. Parlayan bir noktaya tıkla.'}},
+   drawInst(c,A){box(c,20,20,1560,380,A.T({en:'BY THE NUMBERS',fr:'EN CHIFFRES',tr:'RAKAMLARLA'}));[['20 Hz–20 kHz',{en:'young human hearing range',fr:'plage d’audition (jeune adulte)',tr:'genç insan işitme aralığı'}],['≈3 mm',{en:'stirrup bone',fr:'étrier',tr:'üzengi kemiği'}],['≈22×',{en:'middle-ear pressure gain',fr:'gain de pression',tr:'orta kulak basınç kazancı'}],['≈3,500',{en:'inner hair cells per ear',fr:'cellules ciliées internes',tr:'iç tüylü hücre (kulak başına)'}],['2.5',{en:'turns of the cochlea',fr:'tours de cochlée',tr:'koklea turu'}],['3',{en:'balance canals',fr:'canaux de l’équilibre',tr:'denge kanalı'}]].forEach(([v,l],i)=>{const x=50+(i%3)*510,y=120+Math.floor(i/3)*140;txt(c,v,x,y,{font:SERIF,size:50,weight:700,col:K.gold});txt(c,A.T(l),x,y+34,{size:19,col:'#d6cfbf'});});}},
+  {id:'sound',label:{en:'Sound & pitch',fr:'Son et hauteur',tr:'Ses ve perde'},noPan:false,
+   intro:{s:{en:'TRY IT',fr:'ESSAYEZ',tr:'DENE'},t:{en:'Each pitch has its own place',fr:'Chaque hauteur a sa place',tr:'Her perdenin kendi yeri var'},p:{en:'Move the frequency: high notes peak near the base of the cochlea, low notes near the tip. Lower the volume until the dot drops below the line. Then raise the age: high pitches go first.',fr:'Changez la fréquence : les aigus culminent près de la base de la cochlée, les graves près du sommet. Baissez le volume jusqu’à passer sous la courbe. Puis augmentez l’âge : les aigus disparaissent en premier.',tr:'Frekansı değiştir: tiz sesler koklea tabanında, pes sesler tepesinde zirve yapar. Nokta çizginin altına düşene kadar sesi kıs. Sonra yaşı artır: önce tiz sesler kaybolur.'},f:{en:'Press “Play tone” to hear it (keep your volume low).',fr:'Appuyez sur « Jouer le son » pour l’entendre (volume bas).',tr:'Duymak için “Sesi çal”a bas (ses düzeyini düşük tut).'}},
+   controls:[
+    {type:'slider',key:'lf',label:{en:'Frequency',fr:'Fréquence',tr:'Frekans'},min:1.3,max:4.3,step:0.01,fmt:fmtF,onChange:()=>{if(osc)osc.frequency.value=F();}},
+    {type:'slider',key:'db',label:{en:'Loudness',fr:'Intensité',tr:'Ses şiddeti'},min:0,max:110,step:1,fmt:v=>v+' dB SPL',onChange:()=>{if(gain)gain.gain.value=Math.min(0.25,Math.pow(10,(S.db-90)/20));}},
+    {type:'slider',key:'age',label:{en:'Listener age',fr:'Âge de l’auditeur',tr:'Dinleyicinin yaşı'},min:10,max:80,step:1,fmt:v=>v+''},
+    {type:'buttons',items:[{label:{en:'Play tone',fr:'Jouer le son',tr:'Sesi çal'},act:()=>tone(!osc)},{label:{en:'Bass 100 Hz',fr:'Grave 100 Hz',tr:'Bas 100 Hz'},ghost:1,act:A=>{A.S.lf=2;if(osc)osc.frequency.value=100;}},{label:{en:'Voice 1 kHz',fr:'Voix 1 kHz',tr:'Ses 1 kHz'},ghost:1,act:A=>{A.S.lf=3;if(osc)osc.frequency.value=1000;}},{label:{en:'Mosquito 15 kHz',fr:'Moustique 15 kHz',tr:'Sivrisinek 15 kHz'},ghost:1,act:A=>{A.S.lf=Math.log10(15000);if(osc)osc.frequency.value=15000;}}]},
+    {type:'stats',items:[{key:'p',label:{en:'PLACE FROM BASE',fr:'POSITION DEPUIS LA BASE',tr:'TABANDAN UZAKLIK'},get:()=>((1-place(F()))*35).toFixed(1)+'<small>mm</small>'},{key:'h',label:{en:'YOU HEAR IT?',fr:'L’ENTENDEZ-VOUS ?',tr:'DUYUYOR MUSUN?'},get:()=>audible()?'✓':'✕'}]}],
+   drawStage:soundStage, drawInst:soundInst}
+ ],
+ film:{duration:30,
+  events:[{at:0,mode:'anatomy',snap:true},{at:4.4,spot:'canal'},{at:5.8,spot:'drum'},{at:7.2,spot:'ossicles'},{at:8.6,spot:'cochlea'},{at:10,spot:'canals'},{at:11.4,mode:'sound',set:{lf:2,db:70,age:20}},{at:26.2,mode:'anatomy',spot:'cochlea'}],
+  ramps:[{key:'lf',a:14.6,b:18.6,from:2,to:4.2},{key:'age',a:20,b:24.5,from:20,to:70}],
+  heads:[
+   {a:0,b:4.2,tag:{en:'00 / HOOK',fr:'00 / ACCROCHE',tr:'00 / KANCA'},h:{en:['YOUR EARDRUM MOVES','LESS THAN AN ATOM'],fr:['VOTRE TYMPAN BOUGE','DE MOINS QU’UN ATOME'],tr:['KULAK ZARIN BİR ATOMDAN','DAHA AZ HAREKET EDER']},sub:{en:'At the quietest sound you can hear.',fr:'Pour le son le plus faible que vous entendez.',tr:'Duyabildiğin en sessiz seste.'}},
+   {a:4.2,b:11.3,tag:{en:'01 / ANATOMY',fr:'01 / ANATOMIE',tr:'01 / ANATOMİ'},h:{en:['AIR, BONE, FLUID,','THEN NERVE'],fr:['AIR, OS, LIQUIDE,','PUIS NERF'],tr:['HAVA, KEMİK, SIVI,','SONRA SİNİR']},sub:{en:'Sound changes medium three times on its way in.',fr:'Le son change trois fois de milieu en entrant.',tr:'Ses içeri girerken üç kez ortam değiştirir.'}},
+   {a:11.3,b:19.3,tag:{en:'02 / PITCH',fr:'02 / HAUTEUR',tr:'02 / PERDE'},h:{en:['EVERY PITCH HAS','ITS OWN ADDRESS'],fr:['CHAQUE HAUTEUR A','SA PROPRE ADRESSE'],tr:['HER PERDENİN','KENDİ ADRESİ VAR']},sub:{en:'Low notes peak at the tip of the cochlea, high notes at its base.',fr:'Les graves culminent au sommet de la cochlée, les aigus à sa base.',tr:'Pes sesler kokleanın tepesinde, tiz sesler tabanında zirve yapar.'}},
+   {a:19.3,b:26.1,tag:{en:'03 / AGE',fr:'03 / L’ÂGE',tr:'03 / YAŞ'},h:{en:['HIGH NOTES','FADE FIRST'],fr:['LES AIGUS','DISPARAISSENT D’ABORD'],tr:['ÖNCE TİZ SESLER','KAYBOLUR']},sub:{en:'Base hair cells take every sound’s first hit.',fr:'Les cellules de la base encaissent le premier choc de chaque son.',tr:'Taban hücreleri her sesin ilk darbesini alır.'}},
+   {a:26.1,b:30,tag:{en:'04 / PROTECT IT',fr:'04 / PROTÉGEZ-LA',tr:'04 / KORU'},h:{en:['HAIR CELLS','DON’T GROW BACK'],fr:['LES CELLULES CILIÉES','NE REPOUSSENT PAS'],tr:['TÜYLÜ HÜCRELER','YENİDEN ÇIKMAZ']},sub:{en:'Turn it down. Your future self is listening.',fr:'Baissez le son. Votre futur vous écoute.',tr:'Sesi kıs. Gelecekteki sen dinliyor.'}}],
+  caps:[
+   {a:4.4,b:5.7,k:{en:'EAR CANAL',fr:'CONDUIT',tr:'KULAK KANALI'},v:{en:'Resonates near 3 kHz, where speech lives.',fr:'Résonne vers 3 kHz, là où vit la parole.',tr:'Konuşma seslerinin olduğu 3 kHz civarında rezonansa girer.'}},
+   {a:5.8,b:7.1,k:{en:'EARDRUM',fr:'TYMPAN',tr:'KULAK ZARI'},v:{en:'About 0.1 mm thick. Air becomes motion.',fr:'Environ 0,1 mm. L’air devient mouvement.',tr:'Yaklaşık 0,1 mm. Hava harekete dönüşür.'}},
+   {a:7.2,b:8.5,k:{en:'OSSICLES',fr:'OSSELETS',tr:'KEMİKÇİKLER'},v:{en:'Three tiny bones boost the pressure about 22×.',fr:'Trois os minuscules multiplient la pression par 22.',tr:'Üç minik kemik basıncı yaklaşık 22 kat artırır.'}},
+   {a:8.6,b:9.9,k:{en:'COCHLEA',fr:'COCHLÉE',tr:'KOKLEA'},v:{en:'A fluid-filled spiral that sorts sound by pitch.',fr:'Une spirale de liquide qui trie le son par hauteur.',tr:'Sesi perdesine göre ayıran sıvı dolu bir sarmal.'}},
+   {a:10,b:11.3,k:{en:'BALANCE',fr:'ÉQUILIBRE',tr:'DENGE'},v:{en:'Three loops sense rotation in three axes.',fr:'Trois boucles sentent la rotation sur trois axes.',tr:'Üç halka üç eksende dönüşü algılar.'}},
+   {a:12,b:14.5,k:{en:'100 Hz',fr:'100 Hz',tr:'100 Hz'},v:{en:'Bass peaks deep in the spiral, near the tip.',fr:'Les graves culminent au fond de la spirale.',tr:'Bas sesler sarmalın derininde, tepeye yakın zirve yapar.'}},
+   {a:14.7,b:19,k:{en:'→ 16 kHz',fr:'→ 16 kHz',tr:'→ 16 kHz'},v:{en:'Higher pitch, the peak slides to the base.',fr:'Plus aigu, le pic glisse vers la base.',tr:'Perde yükseldikçe zirve tabana kayar.'}},
+   {a:20,b:25.9,k:{en:'AGE 20 → 70',fr:'ÂGE 20 → 70',tr:'YAŞ 20 → 70'},v:{en:'The threshold rises at high frequencies. 16 kHz drops out of reach.',fr:'Le seuil monte dans les aigus. 16 kHz devient inaudible.',tr:'Eşik tiz frekanslarda yükselir. 16 kHz duyulamaz hale gelir.'}}],
+  end:{en:'AI news. Humans in charge.',fr:'L’actualité de l’IA. Des humains aux commandes.',tr:'AI news. Humans in charge.'}}
+});
+}
+</script>
+</body>
+</html>

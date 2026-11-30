@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inside the Eye · Body Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;700&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bodylab.css">
+</head>
+<body>
+<script src="bodylab.js"></script>
+<script>
+{
+const U=BodyLabUtil, {clamp,lerp,sm,txt,wrap,box,hexA,K,SANS,MONO,SERIF}=U;
+const AXIS=0.50, X0=0.205, XR=0.695, LENS=[0.347,0.50], MM=(XR-X0)/24;
+const S={dist:600,age:25,err:0,glasses:0,lum:2,ecc:0,demo:0};
+const amax=a=>Math.max(0.5,18.5-0.3*a);                      // Hofstetter average amplitude (D)
+const pupil=l=>4.9-3*Math.tanh(0.4*l);                        // Moon & Spencer (mm), l = log10 cd/m2
+function optics(){
+  const d=S.dist>=590?Infinity:S.dist/100, R=S.glasses?0:S.err, need=(d===Infinity?0:1/d)+R;
+  const A=clamp(need,0,amax(S.age)), P0=1336/24, V=-(d===Infinity?0:1/d)+P0-R+A, img=1336/V;
+  const p=pupil(S.lum), blur=p*Math.abs(24-img)/img;
+  return {d,need,A,amax:amax(S.age),img,p,blur,defocus:Math.abs(V-P0)};
+}
+const cones=e=>{const a=Math.abs(e);if(e>13&&e<18.5)return 0;return 5000+164000*Math.exp(-a/0.35)+30000*Math.exp(-a/2.5);};
+const rods=e=>{const a=Math.abs(e);if(e>13&&e<18.5)return 0;return 150000*(1-Math.exp(-Math.max(0,a-0.8)/4))*Math.exp(-Math.max(0,a-18)/45);};
+const coneAct=l=>clamp((l+2.2)/2), rodAct=l=>clamp((2.3-l)/2.5);
+const eccX=e=>0.565+e*0.0090, eccY=e=>0.49+e*0.0013;
+
+const CH='EFPTOZLD';
+function chart(c,x,y,w,h,blurPx,flip){
+  c.save();c.beginPath();c.roundRect(x,y,w,h,8);c.clip();c.fillStyle='#f4efe3';c.fillRect(x,y,w,h);
+  if(flip){c.translate(x+w/2,y+h/2);c.rotate(Math.PI);c.translate(-(x+w/2),-(y+h/2));}
+  c.filter=`blur(${Math.min(28,blurPx).toFixed(2)}px)`;c.fillStyle='#111';c.textAlign='center';
+  [[62,'E'],[40,'F P'],[28,'T O Z'],[19,'L P E D'],[13,'P E C F D']].forEach(([s,t],i)=>{c.font=`700 ${s*h/190}px ${SANS}`;c.fillText(t,x+w/2,y+h*(0.24+i*0.17));});
+  c.restore();
+}
+function iris(c,cx,cy,R,p){
+  const g=c.createRadialGradient(cx,cy,R*0.2,cx,cy,R);g.addColorStop(0,'#5b6e78');g.addColorStop(.6,'#3d5663');g.addColorStop(1,'#1d2a31');
+  c.fillStyle='#e9e3d8';c.beginPath();c.ellipse(cx,cy,R*1.6,R*1.15,0,0,7);c.fill();
+  c.fillStyle=g;c.beginPath();c.arc(cx,cy,R,0,7);c.fill();
+  c.strokeStyle='rgba(200,170,110,.35)';c.lineWidth=1.2;for(let i=0;i<90;i++){const a=i/90*6.283;c.beginPath();c.moveTo(cx+Math.cos(a)*R*.25,cy+Math.sin(a)*R*.25);c.lineTo(cx+Math.cos(a+.15)*R*.95,cy+Math.sin(a+.15)*R*.95);c.stroke();}
+  const pr=R*p/11.5;c.fillStyle='#050505';c.beginPath();c.arc(cx,cy,pr,0,7);c.fill();
+  c.fillStyle='rgba(255,255,255,.7)';c.beginPath();c.arc(cx-pr*.35,cy-pr*.4,Math.max(2,pr*.18),0,7);c.fill();
+}
+
+// photoreceptor mosaic (cached per ecc)
+let mosKey='',mos=[];
+function mosaic(e){const k=e.toFixed(1);if(k===mosKey)return mos;mosKey=k;const R=U.mulberry(Math.round(e*10)+99);
+  const area=0.0025, nc=Math.min(700,Math.round(cones(e)*area)), nr=Math.min(900,Math.round(rods(e)*area));
+  const pts=[];const place=(n,r,type)=>{let tries=0;while(n>0&&tries<20000){tries++;const x=R(),y=R();if(pts.every(p=>(p[0]-x)**2+(p[1]-y)**2>(r+p[2])**2)){pts.push([x,y,r,type]);n--;}}};
+  const cr=nc>0?Math.min(0.06,0.42/Math.sqrt(nc+1)):0.03, rr=nr>0?Math.min(0.02,0.3/Math.sqrt(nr+nc+1)):0.01;
+  place(nc,cr,'c');place(nr,rr,'r');mos=pts;return mos;}
+
+BodyLab({
+ title:{en:'Inside the Eye',fr:'Au cœur de l’œil',tr:'Gözün İçi'},
+ plate:'plate.jpg', aspect:2400/1792,
+ state:S,
+ cams:{anatomy:{z:1,fx:.48,fy:.5},focus:{z:1,fx:.42,fy:.5},retina:{z:1.7,fx:.60,fy:.5}},
+ sources:[
+  {t:'Hofstetter 1950, accommodation amplitude vs age',short:'Hofstetter 1950'},
+  {t:'Watson & Yellott 2012, J Vision (pupil size formulas, incl. Moon & Spencer 1944)',short:'Watson & Yellott 2012',url:'https://jov.arvojournals.org/article.aspx?articleid=2279420'},
+  {t:'Curcio et al. 1990, J Comp Neurol (rod and cone topography)',short:'Curcio et al. 1990'},
+  {t:'Atchison & Smith, Optics of the Human Eye (2000)',short:'Atchison & Smith 2000'}],
+ spots:[
+  {id:'cornea',n:[.212,.47],t:{en:'Cornea',fr:'Cornée',tr:'Kornea'},s:{en:'≈ two-thirds of focusing power',fr:'≈ deux tiers de la puissance',tr:'odaklama gücünün ≈ üçte ikisi'},p:{en:'The clear dome at the front. Its curve does most of the focusing: about 43 of the eye’s roughly 60 dioptres. It has no blood vessels and takes oxygen straight from the air and tears.',fr:'Le dôme transparent à l’avant. Sa courbure fait l’essentiel de la mise au point : environ 43 des quelque 60 dioptries de l’œil. Elle n’a aucun vaisseau sanguin et prend son oxygène directement dans l’air et les larmes.',tr:'Öndeki şeffaf kubbe. Odaklamanın çoğunu eğriliği yapar: gözün yaklaşık 60 diyoptrisinin 43’ü. Kan damarı yoktur; oksijeni doğrudan havadan ve gözyaşından alır.'},f:{en:'That is why it can be reshaped with a laser to correct vision.',fr:'C’est pourquoi on peut la remodeler au laser pour corriger la vue.',tr:'Lazerle yeniden şekillendirilip görme bozukluğu düzeltilebilmesinin sebebi bu.'}},
+  {id:'aqueous',n:[.248,.44],t:{en:'Aqueous humour',fr:'Humeur aqueuse',tr:'Ön kamara sıvısı'},s:{en:'clear fluid, front chamber',fr:'liquide clair, chambre antérieure',tr:'berrak sıvı, ön oda'},p:{en:'A watery fluid that feeds the cornea and lens and keeps the front of the eye inflated. It is made and drained continuously.',fr:'Un liquide qui nourrit la cornée et le cristallin et maintient la forme de l’avant de l’œil. Il est produit et évacué en continu.',tr:'Kornea ve lensi besleyen, gözün ön kısmını şişkin tutan sulu sıvı. Sürekli üretilir ve boşaltılır.'},f:{en:'If it drains too slowly, pressure rises: that is glaucoma.',fr:'S’il s’évacue trop lentement, la pression monte : c’est le glaucome.',tr:'Çok yavaş boşalırsa basınç yükselir: buna glokom denir.'}},
+  {id:'iris',n:[.272,.38],t:{en:'Iris & pupil',fr:'Iris et pupille',tr:'İris ve göz bebeği'},s:{en:'the aperture · 2–8 mm',fr:'le diaphragme · 2–8 mm',tr:'diyafram · 2–8 mm'},p:{en:'Two tiny muscles in the iris open and close the pupil, from about 2 mm in bright sun to about 8 mm in the dark. A smaller pupil also gives sharper focus, like a camera stopped down.',fr:'Deux minuscules muscles de l’iris ouvrent et ferment la pupille, d’environ 2 mm en plein soleil à 8 mm dans le noir. Une pupille plus petite donne aussi une image plus nette, comme un appareil photo diaphragmé.',tr:'İristeki iki minik kas göz bebeğini açıp kapatır: güneşte yaklaşık 2 mm, karanlıkta 8 mm. Küçük göz bebeği, diyaframı kısılmış bir fotoğraf makinesi gibi daha net görüntü de verir.'}},
+  {id:'lens',n:[.347,.50],t:{en:'Lens',fr:'Cristallin',tr:'Lens'},s:{en:'the auto-focus',fr:'l’autofocus',tr:'otomatik odak'},p:{en:'A flexible, transparent disc made of long cells packed with proteins. To see something close, a ring muscle contracts, the fibres holding the lens slacken and the lens bulges, adding focusing power.',fr:'Un disque souple et transparent fait de longues cellules remplies de protéines. Pour voir de près, un muscle en anneau se contracte, les fibres qui tiennent le cristallin se relâchent et il se bombe, ce qui ajoute de la puissance.',tr:'Proteinle dolu uzun hücrelerden oluşan esnek, şeffaf bir disk. Yakına bakarken halka bir kas kasılır, lensi tutan lifler gevşer ve lens bombeleşerek odak gücü ekler.'},f:{en:'With age it stiffens. Most people need reading glasses somewhere in their 40s.',fr:'Avec l’âge il se rigidifie. La plupart des gens ont besoin de lunettes de lecture vers la quarantaine.',tr:'Yaşla sertleşir. Çoğu insan 40’lı yaşlarda okuma gözlüğüne ihtiyaç duyar.'}},
+  {id:'ciliary',n:[.335,.31],t:{en:'Ciliary body & zonules',fr:'Corps ciliaire et zonules',tr:'Siliyer cisim ve zonüller'},s:{en:'the focus muscle',fr:'le muscle de la mise au point',tr:'odak kası'},p:{en:'A ring of muscle around the lens, linked to it by hundreds of fine fibres (zonules). It also produces the aqueous humour.',fr:'Un anneau musculaire autour du cristallin, relié à lui par des centaines de fines fibres (zonules). Il produit aussi l’humeur aqueuse.',tr:'Lensin etrafındaki kas halkası; lense yüzlerce ince lifle (zonül) bağlıdır. Ön kamara sıvısını da o üretir.'}},
+  {id:'vitreous',n:[.46,.40],t:{en:'Vitreous body',fr:'Corps vitré',tr:'Vitröz cisim'},s:{en:'≈ 80% of the eye’s volume',fr:'≈ 80 % du volume de l’œil',tr:'göz hacminin ≈ %80’i'},p:{en:'A clear gel that fills the eyeball and keeps it round. Light crosses about 16 mm of it to reach the retina.',fr:'Un gel transparent qui remplit le globe et lui garde sa forme. La lumière en traverse environ 16 mm pour atteindre la rétine.',tr:'Göz küresini dolduran ve yuvarlak tutan berrak jel. Işık retinaya ulaşmak için yaklaşık 16 mm’sini geçer.'},f:{en:'The little “floaters” you sometimes see are clumps in this gel casting shadows.',fr:'Les petits « corps flottants » que l’on voit parfois sont des amas dans ce gel qui projettent une ombre.',tr:'Bazen gördüğün küçük “uçuşan cisimler”, bu jeldeki kümelerin gölgesidir.'}},
+  {id:'retina',n:[.63,.30],t:{en:'Retina',fr:'Rétine',tr:'Retina'},s:{en:'the sensor · ≈ 0.25 mm thick',fr:'le capteur · ≈ 0,25 mm',tr:'sensör · ≈ 0,25 mm kalınlık'},p:{en:'A thin sheet of nerve tissue lining the back of the eye. About 92 million rods and 4.6 million cones turn light into electrical signals.',fr:'Une fine couche de tissu nerveux qui tapisse le fond de l’œil. Environ 92 millions de bâtonnets et 4,6 millions de cônes transforment la lumière en signaux électriques.',tr:'Gözün arka duvarını kaplayan ince sinir dokusu. Yaklaşık 92 milyon çubuk ve 4,6 milyon koni hücresi ışığı elektrik sinyaline çevirir.'},f:{en:'The image that lands on it is upside down. Your brain turns it the right way up.',fr:'L’image qui s’y forme est à l’envers. Le cerveau la remet à l’endroit.',tr:'Üzerine düşen görüntü baş aşağıdır. Beynin onu düzeltir.'}},
+  {id:'macula',n:[.565,.49],t:{en:'Macula & fovea',fr:'Macula et fovéa',tr:'Makula ve fovea'},s:{en:'sharpest vision',fr:'vision la plus nette',tr:'en keskin görme'},p:{en:'A small yellow spot in the centre of the retina. In its pit, the fovea, cones are packed up to about 200,000 per mm² and there are no rods at all.',fr:'Une petite tache jaune au centre de la rétine. Dans son creux, la fovéa, les cônes atteignent environ 200 000 par mm² et il n’y a aucun bâtonnet.',tr:'Retinanın ortasındaki küçük sarı leke. Çukurunda, foveada, koniler mm² başına yaklaşık 200.000’e kadar sıkışır ve hiç çubuk hücre yoktur.'},f:{en:'You move your eyes so that whatever you look at lands here.',fr:'Vous bougez les yeux pour que ce que vous regardez tombe ici.',tr:'Baktığın şey buraya düşsün diye gözlerini hareket ettirirsin.'}},
+  {id:'disc',n:[.70,.51],t:{en:'Optic disc (blind spot)',fr:'Papille (tache aveugle)',tr:'Optik disk (kör nokta)'},s:{en:'no rods, no cones',fr:'ni bâtonnets ni cônes',tr:'ne çubuk ne koni'},p:{en:'Where about a million nerve fibres and the blood vessels leave the eye. There are no photoreceptors here, so each eye has a blind spot about 15° to the side of where you look.',fr:'Là où environ un million de fibres nerveuses et les vaisseaux quittent l’œil. Il n’y a pas de photorécepteurs : chaque œil a donc une tache aveugle à environ 15° du point fixé.',tr:'Yaklaşık bir milyon sinir lifinin ve damarların gözden çıktığı yer. Burada fotoreseptör yoktur; bu yüzden her gözde, baktığın noktanın yaklaşık 15° yanında bir kör nokta vardır.'},f:{en:'You never notice it: the brain fills the gap using the other eye and the surrounding image.',fr:'On ne la remarque jamais : le cerveau comble le trou avec l’autre œil et l’image autour.',tr:'Hiç fark etmezsin: beyin boşluğu öbür gözle ve çevredeki görüntüyle doldurur.'}},
+  {id:'nerve',n:[.80,.50],t:{en:'Optic nerve',fr:'Nerf optique',tr:'Optik sinir'},s:{en:'≈ 1 million fibres',fr:'≈ 1 million de fibres',tr:'≈ 1 milyon lif'},p:{en:'The cable to the brain. Around 100 million photoreceptors report through roughly a million fibres, so the retina already compresses the image before sending it.',fr:'Le câble vers le cerveau. Environ 100 millions de photorécepteurs passent par à peu près un million de fibres : la rétine compresse donc déjà l’image avant de l’envoyer.',tr:'Beyne giden kablo. Yaklaşık 100 milyon fotoreseptör, bir milyon kadar lif üzerinden rapor verir; yani retina görüntüyü göndermeden önce sıkıştırır.'}},
+  {id:'choroid',n:[.66,.21],t:{en:'Choroid',fr:'Choroïde',tr:'Koroid'},s:{en:'blood supply',fr:'irrigation sanguine',tr:'kan desteği'},p:{en:'A dark, blood-rich layer behind the retina that feeds the photoreceptors and soaks up stray light.',fr:'Une couche sombre et très vascularisée derrière la rétine, qui nourrit les photorécepteurs et absorbe la lumière parasite.',tr:'Retinanın arkasında, fotoreseptörleri besleyen ve dağınık ışığı emen koyu, kanlı tabaka.'}},
+  {id:'sclera',n:[.52,.16],t:{en:'Sclera & eye muscles',fr:'Sclère et muscles',tr:'Sklera ve göz kasları'},s:{en:'the white wall',fr:'la paroi blanche',tr:'beyaz duvar'},p:{en:'The tough white outer wall. Six muscles attach to it and turn the eye up to three times a second when you read.',fr:'La paroi externe, blanche et résistante. Six muscles s’y attachent et font tourner l’œil jusqu’à trois fois par seconde quand on lit.',tr:'Sert, beyaz dış duvar. Altı kas ona tutunur ve okurken gözü saniyede üç kereye kadar çevirir.'}}
+ ],
+ modes:[
+  {id:'anatomy',label:{en:'Anatomy',fr:'Anatomie',tr:'Anatomi'},spots:true,
+   intro:{s:{en:'INSIDE YOUR EYE',fr:'DANS VOTRE ŒIL',tr:'GÖZÜNÜN İÇİ'},t:{en:'A camera made of living tissue',fr:'Un appareil photo en tissu vivant',tr:'Canlı dokudan bir kamera'},p:{en:'This is a cut through the middle of a human eyeball. Click a glowing point to see what each part does.',fr:'Voici une coupe au centre d’un globe oculaire humain. Cliquez sur un point lumineux pour voir le rôle de chaque partie.',tr:'Bu, bir insan göz küresinin tam ortasından alınmış bir kesit. Her parçanın ne yaptığını görmek için parlayan bir noktaya tıkla.'},f:{en:'Your eye is about 24 mm long, smaller than a ping-pong ball.',fr:'Votre œil mesure environ 24 mm, moins qu’une balle de ping-pong.',tr:'Gözün yaklaşık 24 mm uzunluğunda; bir pinpon topundan küçük.'}},
+   drawInst(c,A){ // overview numbers
+     box(c,20,20,1560,380,{en:'BY THE NUMBERS',fr:'EN CHIFFRES',tr:'RAKAMLARLA'}[A.LANG]);
+     const items=[['24 mm',{en:'eye length',fr:'longueur de l’œil',tr:'göz uzunluğu'}],['≈60 D',{en:'focusing power',fr:'puissance optique',tr:'odak gücü'}],['92 M',{en:'rods',fr:'bâtonnets',tr:'çubuk hücre'}],['4.6 M',{en:'cones',fr:'cônes',tr:'koni hücre'}],['≈1 M',{en:'optic nerve fibres',fr:'fibres du nerf optique',tr:'optik sinir lifi'}],['2–8 mm',{en:'pupil range',fr:'taille de la pupille',tr:'göz bebeği aralığı'}]];
+     items.forEach(([v,l],i)=>{const x=50+(i%3)*510,y=120+Math.floor(i/3)*140;txt(c,v,x,y,{font:SERIF,size:56,weight:700,col:K.gold});txt(c,A.T(l),x,y+36,{size:20,col:'#d6cfbf'});});
+   }},
+  {id:'focus',label:{en:'Focus & age',fr:'Mise au point et âge',tr:'Odak ve yaş'},noPan:false,
+   hint:{en:'Move the sliders: distance, age, light, glasses',fr:'Bougez les curseurs : distance, âge, lumière, lunettes',tr:'Kaydırıcıları oynat: mesafe, yaş, ışık, gözlük'},
+   intro:{s:{en:'TRY IT',fr:'ESSAYEZ',tr:'DENE'},t:{en:'Bring the object closer',fr:'Rapprochez l’objet',tr:'Nesneyi yaklaştır'},p:{en:'Drag the distance down and watch the lens bulge to keep the image sharp. Then raise the age: the lens stiffens, the near point moves away and close text blurs.',fr:'Réduisez la distance et regardez le cristallin se bomber pour garder l’image nette. Puis augmentez l’âge : le cristallin se rigidifie, le point proche s’éloigne et le texte de près devient flou.',tr:'Mesafeyi azalt ve görüntüyü net tutmak için lensin nasıl bombeleştiğini izle. Sonra yaşı artır: lens sertleşir, yakın nokta uzaklaşır ve yakındaki yazı bulanıklaşır.'},f:{en:'Try −3 D (short-sighted) with and without glasses.',fr:'Essayez −3 D (myopie) avec et sans lunettes.',tr:'−3 D (miyop) değerini gözlüklü ve gözlüksüz dene.'}},
+   controls:[
+    {type:'slider',key:'dist',label:{en:'Object distance',fr:'Distance de l’objet',tr:'Nesne mesafesi'},min:10,max:600,step:1,fmt:v=>v>=590?'∞':(v>=100?(v/100).toFixed(1)+' m':Math.round(v)+' cm')},
+    {type:'slider',key:'age',label:{en:'Age',fr:'Âge',tr:'Yaş'},min:5,max:75,step:1,fmt:v=>v+''},
+    {type:'slider',key:'err',label:{en:'Refractive error',fr:'Défaut visuel',tr:'Kırma kusuru'},min:-6,max:4,step:0.25,fmt:v=>(v>0?'+':'')+v.toFixed(2)+' D'},
+    {type:'slider',key:'lum',label:{en:'Light level',fr:'Luminosité',tr:'Işık düzeyi'},min:-3,max:4,step:0.1,fmt:v=>{const l=Math.pow(10,v);return (l<1?l.toFixed(3):Math.round(l))+' cd/m²';}},
+    {type:'chips',key:'glasses',items:[{v:0,label:{en:'No glasses',fr:'Sans lunettes',tr:'Gözlüksüz'}},{v:1,label:{en:'Glasses on',fr:'Avec lunettes',tr:'Gözlüklü'}}],onChange:A=>{A.S.glasses=+A.S.glasses;}},
+    {type:'stats',items:[{key:'need',label:{en:'FOCUS NEEDED',fr:'MISE AU POINT REQUISE',tr:'GEREKEN ODAK'},get:A=>{const o=optics();return o.need.toFixed(1)+'<small>D</small>';}},{key:'max',label:{en:'LENS CAN ADD',fr:'LE CRISTALLIN AJOUTE',tr:'LENS EKLEYEBİLİR'},get:A=>optics().amax.toFixed(1)+'<small>D</small>'},{key:'np',label:{en:'NEAR POINT',fr:'POINT PROCHE',tr:'YAKIN NOKTA'},get:A=>Math.round(100/optics().amax)+'<small>cm</small>'},{key:'pup',label:{en:'PUPIL',fr:'PUPILLE',tr:'GÖZ BEBEĞİ'},get:A=>optics().p.toFixed(1)+'<small>mm</small>'}]}
+   ],
+   drawStage(c,A,t){
+     A.drawPlate(c,0.92);const o=optics(),z=A.z;
+     // lens bulge outline
+     const [lx,ly]=A.P(LENS[0],LENS[1]);const hw=0.036*A.PW*z*(1+o.A/9),hh=0.128*A.PH*z;
+     c.save();c.strokeStyle=hexA(K.gold,.9);c.lineWidth=3;c.shadowColor=K.gold;c.shadowBlur=14;c.beginPath();c.ellipse(lx,ly,hw,hh,0,0,7);c.stroke();c.restore();
+     // object
+     const objX=o.d===Infinity?-1:clamp(X0-0.03-o.d*0.1,-0.2,X0-0.03);
+     const ph=clamp(o.p/8,0.2,1)*0.048; // half aperture in plate units
+     const xf=X0+o.img*MM; const [cx0]=A.P(X0,0),[xfP]=A.P(xf,0),[xrP]=A.P(XR,0),[lxP]=A.P(LENS[0],0);
+     const yA=A.P(0,AXIS)[1], pxH=ph*A.PH*z;
+     const ys=[-1,-.5,0,.5,1].map(k=>k*pxH);
+     c.save();c.globalCompositeOperation='lighter';
+     ys.forEach((dy,i)=>{
+       let sx0,sy0; if(objX<0){sx0=0;sy0=yA+dy;} else {const [ox,oy]=A.P(objX,AXIS-0.06);sx0=ox;sy0=oy;}
+       const cyy=yA+dy*0.95; const ly2=yA+dy*0.8;
+       // to cornea, to lens, to focus, extend to retina
+       const slope=(yA-ly2)/(xfP-lxP); const yr=ly2+slope*(xrP-lxP);
+       c.strokeStyle=hexA(i===2?'#ffffff':K.gold,0.75);c.lineWidth=2.2;c.beginPath();c.moveTo(sx0,sy0);c.lineTo(cx0,cyy);c.lineTo(lxP,ly2);c.lineTo(xrP,yr);c.stroke();
+     });
+     c.restore();
+     // object icon
+     if(objX>=-0.19){const [ox,oy]=A.P(objX,AXIS-0.06);c.save();c.fillStyle=K.paper;c.font=`700 ${44*z}px ${SERIF}`;c.textAlign='center';c.fillText('A',ox,oy+16*z);c.strokeStyle=K.paper;c.beginPath();c.moveTo(ox,oy+22*z);c.lineTo(ox,yA);c.stroke();c.restore();}
+     else {txt(c,'∞',30,yA-20,{font:SERIF,size:46,col:K.paper});}
+     // focus marker and retina blur bracket
+     c.fillStyle=o.blur<0.02?'#7CFC9A':K.red;c.beginPath();c.arc(clamp(xfP,0,A.SW),yA,8,0,7);c.fill();
+     const bh=Math.max(3,o.blur/24*0.49*A.PW*z*0.5);c.strokeStyle=o.blur<0.02?'#7CFC9A':K.red;c.lineWidth=4;c.beginPath();c.moveTo(xrP+6,yA-bh);c.lineTo(xrP+6,yA+bh);c.stroke();
+     const lab=o.blur<0.02?{en:'SHARP',fr:'NET',tr:'NET'}:(o.img<24?{en:'FOCUS IN FRONT OF RETINA',fr:'FOYER DEVANT LA RÉTINE',tr:'ODAK RETİNANIN ÖNÜNDE'}:{en:'FOCUS BEHIND RETINA',fr:'FOYER DERRIÈRE LA RÉTINE',tr:'ODAK RETİNANIN ARKASINDA'});
+     txt(c,A.T(lab),xrP+18,yA-14,{font:MONO,size:18,weight:700,col:o.blur<0.02?'#7CFC9A':K.red});
+     txt(c,`${A.T({en:'lens adds',fr:'cristallin +',tr:'lens ekliyor'})} ${o.A.toFixed(1)} D`,lx-80,ly-hh-16,{font:MONO,size:18,weight:700,col:K.gold});
+   },
+   drawInst(c,A){
+     const o=optics();
+     box(c,20,20,520,380,A.T({en:'WHAT YOU SEE',fr:'CE QUE VOUS VOYEZ',tr:'GÖRDÜĞÜN'}),`${o.defocus.toFixed(2)} D ${A.T({en:'off',fr:'d’écart',tr:'sapma'})}`);
+     const bp=o.blur*22; chart(c,40,62,300,320,bp,false);
+     txt(c,A.T({en:'ON THE RETINA',fr:'SUR LA RÉTINE',tr:'RETİNADA'}),360,84,{font:MONO,size:12.5,col:K.mute,ls:1});chart(c,360,94,160,170,bp*0.55,true);
+     wrap(c,A.T({en:'Upside down. The brain flips it.',fr:'À l’envers. Le cerveau la retourne.',tr:'Baş aşağı. Beyin çevirir.'}),360,290,160,18,{size:13.5,col:'#bdb6a6'},4);
+     // accommodation vs age
+     box(c,560,20,520,380,A.T({en:'FOCUSING RANGE BY AGE',fr:'AMPLITUDE SELON L’ÂGE',tr:'YAŞA GÖRE ODAK ARALIĞI'}),'Hofstetter');
+     const gx=610,gy=70,gw=440,gh=250,FX=a=>gx+gw*(a-5)/70,FY=d=>gy+gh*(1-clamp(d/18));
+     c.strokeStyle=K.line;c.lineWidth=1;[0,5,10,15].forEach(d=>{c.beginPath();c.moveTo(gx,FY(d));c.lineTo(gx+gw,FY(d));c.stroke();txt(c,d+' D',gx-8,FY(d)+4,{font:MONO,size:12,col:K.dim,align:'right'});});
+     [10,20,30,40,50,60,70].forEach(a=>txt(c,String(a),FX(a),gy+gh+20,{font:MONO,size:12,col:K.dim,align:'center'}));
+     c.fillStyle='rgba(215,181,74,.14)';c.beginPath();c.moveTo(FX(5),FY(0));for(let a=5;a<=75;a++)c.lineTo(FX(a),FY(amax(a)));c.lineTo(FX(75),FY(0));c.fill();
+     c.strokeStyle=K.gold;c.lineWidth=2.6;c.beginPath();for(let a=5;a<=75;a++){a===5?c.moveTo(FX(a),FY(amax(a))):c.lineTo(FX(a),FY(amax(a)));}c.stroke();
+     const nd=Math.max(0,o.need);c.save();c.setLineDash([6,5]);c.strokeStyle=K.paper;c.beginPath();c.moveTo(gx,FY(nd));c.lineTo(gx+gw,FY(nd));c.stroke();c.restore();
+     txt(c,`${A.T({en:'needed',fr:'requis',tr:'gereken'})} ${nd.toFixed(1)} D`,gx+gw,FY(nd)-8,{font:MONO,size:13,col:K.paper,align:'right'});
+     c.fillStyle=nd<=o.amax?'#7CFC9A':K.red;c.beginPath();c.arc(FX(S.age),FY(o.amax),8,0,7);c.fill();
+     txt(c,A.T({en:'age',fr:'âge',tr:'yaş'}),gx+gw,gy+gh+40,{font:MONO,size:12,col:K.dim,align:'right'});
+     // pupil
+     box(c,1100,20,480,380,A.T({en:'PUPIL',fr:'PUPILLE',tr:'GÖZ BEBEĞİ'}),'Moon & Spencer');
+     iris(c,1250,210,110,o.p);
+     txt(c,o.p.toFixed(1)+' mm',1395,190,{font:SERIF,size:42,weight:700,col:K.gold});
+     const l=Math.pow(10,S.lum);const lab=S.lum<-1.5?{en:'starlight',fr:'clair d’étoiles',tr:'yıldız ışığı'}:S.lum<0.5?{en:'dusk',fr:'crépuscule',tr:'alacakaranlık'}:S.lum<2.5?{en:'indoor light',fr:'lumière intérieure',tr:'iç mekân ışığı'}:{en:'daylight',fr:'plein jour',tr:'gün ışığı'};
+     txt(c,A.T(lab),1395,226,{size:20,col:'#d6cfbf'});
+     wrap(c,A.T({en:'Smaller pupil = less blur when out of focus.',fr:'Pupille plus petite = moins de flou.',tr:'Küçük göz bebeği = daha az bulanıklık.'}),1395,262,170,20,{size:14,col:K.mute},4);
+   }},
+  {id:'retina',label:{en:'Rods & cones',fr:'Bâtonnets et cônes',tr:'Çubuk ve koni'},
+   hint:{en:'Move along the retina and change the light',fr:'Parcourez la rétine et changez la lumière',tr:'Retina boyunca ilerle ve ışığı değiştir'},
+   intro:{s:{en:'TRY IT',fr:'ESSAYEZ',tr:'DENE'},t:{en:'Walk across the retina',fr:'Traversez la rétine',tr:'Retinada yürü'},p:{en:'Slide from the fovea outwards. Cones crowd the centre; rods take over around 20°. At about 15° there is nothing at all: the blind spot. Then dim the light and watch which cells still work.',fr:'Glissez de la fovéa vers l’extérieur. Les cônes se serrent au centre ; les bâtonnets dominent vers 20°. Vers 15°, il n’y a rien : la tache aveugle. Puis baissez la lumière et voyez quelles cellules fonctionnent encore.',tr:'Foveadan dışarı doğru kaydır. Koniler merkezde sıkışır; çubuklar 20° civarında baskın olur. Yaklaşık 15°’de hiçbir şey yoktur: kör nokta. Sonra ışığı kıs ve hangi hücrelerin hâlâ çalıştığını izle.'},f:{en:'At night, look slightly beside a faint star to see it better: its light lands on rods, not on the rod-free fovea.',fr:'La nuit, regardez un peu à côté d’une étoile pâle pour mieux la voir : sa lumière tombe sur les bâtonnets, pas sur la fovéa.',tr:'Gece sönük bir yıldızı daha iyi görmek için biraz yanına bak: ışığı, çubuk hücresi olmayan foveaya değil, çubuklara düşer.'}},
+   controls:[
+    {type:'slider',key:'ecc',label:{en:'Position on retina',fr:'Position sur la rétine',tr:'Retinadaki konum'},min:-20,max:60,step:0.5,fmt:v=>(v===0?'fovea 0°':(v>0?v+'° '+'→':'← '+(-v)+'°'))},
+    {type:'slider',key:'lum',label:{en:'Light level',fr:'Luminosité',tr:'Işık düzeyi'},min:-4,max:4,step:0.1,fmt:v=>{const l=Math.pow(10,v);return (l<1?l.toPrecision(2):Math.round(l))+' cd/m²';}},
+    {type:'stats',items:[{key:'c',label:{en:'CONES / mm²',fr:'CÔNES / mm²',tr:'KONİ / mm²'},get:()=>Math.round(cones(S.ecc)).toLocaleString()},{key:'r',label:{en:'RODS / mm²',fr:'BÂTONNETS / mm²',tr:'ÇUBUK / mm²'},get:()=>Math.round(rods(S.ecc)).toLocaleString()}]}
+   ],
+   drawStage(c,A,t){
+     A.drawPlate(c,0.55);const z=A.z;
+     const [mx,my]=A.P(eccX(S.ecc),eccY(S.ecc));
+     // track
+     c.save();c.strokeStyle=hexA(K.gold,.5);c.setLineDash([5,6]);c.lineWidth=2;c.beginPath();const [ax,ay]=A.P(eccX(-20),eccY(-20)),[bx,by]=A.P(eccX(40),eccY(40));c.moveTo(ax,ay);c.lineTo(bx,by);c.stroke();c.restore();
+     c.fillStyle=K.gold;c.beginPath();c.arc(mx,my,7,0,7);c.fill();
+     // magnifier
+     const R=230,cx=clamp(mx,R+20,A.SW-R-20),cy=clamp(my-330,R+70,A.SH-R-20);
+     c.save();c.strokeStyle=hexA(K.gold,.8);c.lineWidth=2;c.beginPath();c.moveTo(mx,my);c.lineTo(cx,cy+R);c.stroke();c.restore();
+     c.save();c.beginPath();c.arc(cx,cy,R,0,7);c.clip();c.fillStyle='#120809';c.fillRect(cx-R,cy-R,2*R,2*R);
+     const pts=mosaic(S.ecc), ca=coneAct(S.lum), ra=rodAct(S.lum);
+     pts.forEach(([u,v,r,ty],i)=>{const x=cx-R+u*2*R,y=cy-R+v*2*R,rad=r*2*R;const tw=0.85+0.15*Math.sin(t*6+i);
+       if(ty==='c'){const g=c.createRadialGradient(x,y,0,x,y,rad);g.addColorStop(0,hexA(K.gold,0.25+0.75*ca*tw));g.addColorStop(1,hexA('#7a5a12',0.2+0.3*ca));c.fillStyle=g;}
+       else{c.fillStyle=hexA('#9fd8ff',0.15+0.8*ra*tw);}
+       c.beginPath();c.arc(x,y,Math.max(1.2,rad*0.92),0,7);c.fill();});
+     if(!pts.length){txt(c,A.T({en:'BLIND SPOT',fr:'TACHE AVEUGLE',tr:'KÖR NOKTA'}),cx,cy-6,{font:MONO,size:26,weight:700,col:K.red,align:'center'});txt(c,A.T({en:'no photoreceptors',fr:'aucun photorécepteur',tr:'fotoreseptör yok'}),cx,cy+26,{size:18,col:'#d6cfbf',align:'center'});}
+     c.restore();c.strokeStyle=K.gold;c.lineWidth=3;c.beginPath();c.arc(cx,cy,R,0,7);c.stroke();
+     txt(c,A.T({en:'50 × 50 µm patch',fr:'zone de 50 × 50 µm',tr:'50 × 50 µm alan'}),cx,cy+R+28,{font:MONO,size:15,col:K.gold,align:'center'});
+     // legend
+     txt(c,'● '+A.T({en:'cones (colour, detail)',fr:'cônes (couleur, détail)',tr:'koniler (renk, ayrıntı)'}),30,A.SH-60,{size:18,col:K.gold});
+     txt(c,'● '+A.T({en:'rods (dim light)',fr:'bâtonnets (faible lumière)',tr:'çubuklar (loş ışık)'}),30,A.SH-30,{size:18,col:'#9fd8ff'});
+   },
+   drawInst(c,A){
+     box(c,20,20,1040,380,A.T({en:'PHOTORECEPTORS ACROSS THE RETINA',fr:'PHOTORÉCEPTEURS SUR LA RÉTINE',tr:'RETİNA BOYUNCA FOTORESEPTÖRLER'}),'per mm² · Curcio 1990');
+     const gx=90,gy=64,gw=940,gh=270,FX=e=>gx+gw*(e+20)/80,FY=d=>gy+gh*(1-d/200000);
+     c.strokeStyle=K.line;[0,50000,100000,150000,200000].forEach(d=>{c.beginPath();c.moveTo(gx,FY(d));c.lineTo(gx+gw,FY(d));c.stroke();txt(c,(d/1000)+'k',gx-8,FY(d)+4,{font:MONO,size:12,col:K.dim,align:'right'});});
+     [-20,0,20,40,60].forEach(e=>txt(c,e+'°',FX(e),gy+gh+20,{font:MONO,size:12,col:K.dim,align:'center'}));
+     c.fillStyle='rgba(217,65,43,.18)';c.fillRect(FX(13),gy,FX(18.5)-FX(13),gh);txt(c,A.T({en:'blind spot',fr:'tache aveugle',tr:'kör nokta'}),FX(15.7),gy+16,{font:MONO,size:12,col:K.red,align:'center'});
+     const curve=(f,col)=>{c.strokeStyle=col;c.lineWidth=2.6;c.beginPath();for(let e=-20;e<=60;e+=0.1){const y=FY(Math.min(200000,f(e)));e===-20?c.moveTo(FX(e),y):c.lineTo(FX(e),y);}c.stroke();};
+     curve(cones,K.gold);curve(rods,'#9fd8ff');
+     c.save();c.setLineDash([4,4]);c.strokeStyle=K.paper;c.beginPath();c.moveTo(FX(S.ecc),gy);c.lineTo(FX(S.ecc),gy+gh);c.stroke();c.restore();
+     txt(c,A.T({en:'cones',fr:'cônes',tr:'koniler'}),FX(1.5),FY(180000),{size:15,col:K.gold});txt(c,A.T({en:'rods',fr:'bâtonnets',tr:'çubuklar'}),FX(24),FY(160000),{size:15,col:'#9fd8ff'});
+     box(c,1080,20,500,380,A.T({en:'WHO IS WORKING?',fr:'QUI TRAVAILLE ?',tr:'KİM ÇALIŞIYOR?'}));
+     [[{en:'Cones',fr:'Cônes',tr:'Koniler'},coneAct(S.lum),K.gold],[{en:'Rods',fr:'Bâtonnets',tr:'Çubuklar'},rodAct(S.lum),'#9fd8ff']].forEach(([n,v,col],i)=>{const y=110+i*90;txt(c,A.T(n),1110,y,{size:22,weight:700,col});c.fillStyle='#24272b';c.fillRect(1110,y+14,440,18);c.fillStyle=col;c.fillRect(1110,y+14,440*v,18);txt(c,Math.round(v*100)+'%',1550,y,{font:MONO,size:15,col:'#d6cfbf',align:'right'});});
+     const lab=S.lum<-2?{en:'Night vision: rods only. No colour, and the fovea is blind.',fr:'Vision de nuit : seulement les bâtonnets. Pas de couleur, la fovéa est aveugle.',tr:'Gece görüşü: sadece çubuklar. Renk yok, fovea kör.'}:S.lum<1?{en:'Twilight: rods and cones share the work.',fr:'Crépuscule : bâtonnets et cônes se partagent le travail.',tr:'Alacakaranlık: çubuklar ve koniler işi paylaşır.'}:S.lum<2.3?{en:'Indoor light: mostly cones.',fr:'Lumière intérieure : surtout les cônes.',tr:'İç mekân ışığı: çoğunlukla koniler.'}:{en:'Daylight: cones only. Rods are saturated.',fr:'Plein jour : seulement les cônes. Les bâtonnets saturent.',tr:'Gün ışığı: sadece koniler. Çubuklar doymuş.'};
+     wrap(c,A.T(lab),1110,320,440,24,{size:18,col:K.paper},3);
+   }}
+ ],
+ film:{duration:30,
+  events:[{at:0,mode:'anatomy',snap:true},{at:4.4,spot:'cornea'},{at:5.8,spot:'lens'},{at:7.2,spot:'retina'},{at:8.6,spot:'macula'},{at:10,spot:'disc'},
+   {at:11.4,mode:'focus',set:{dist:590,age:25,err:0,glasses:0,lum:2}},{at:19,mode:'retina',set:{ecc:0,lum:2}},{at:26.2,mode:'anatomy',spot:'disc'}],
+  ramps:[{key:'dist',a:12,b:14.8,from:590,to:15},{key:'age',a:15.4,b:18,from:25,to:62},{key:'ecc',a:19.6,b:23.2,from:0,to:16},{key:'ecc',a:23.6,b:24.3,from:16,to:22},{key:'lum',a:24.5,b:25.7,from:2,to:-3}],
+  heads:[
+   {a:0,b:4.2,tag:{en:'00 / HOOK',fr:'00 / ACCROCHE',tr:'00 / KANCA'},h:{en:['EACH EYE HAS A BLIND SPOT.','YOU HAVE NEVER SEEN IT.'],fr:['CHAQUE ŒIL A UNE TACHE AVEUGLE.','VOUS NE L’AVEZ JAMAIS VUE.'],tr:['HER GÖZDE BİR KÖR NOKTA VAR.','ONU HİÇ GÖRMEDİN.']},sub:{en:'Here is the hardware that hides it.',fr:'Voici le matériel qui la cache.',tr:'İşte onu saklayan donanım.'}},
+   {a:4.2,b:11.3,tag:{en:'01 / ANATOMY',fr:'01 / ANATOMIE',tr:'01 / ANATOMİ'},h:{en:['A CAMERA','MADE OF LIVING TISSUE'],fr:['UN APPAREIL PHOTO','EN TISSU VIVANT'],tr:['CANLI DOKUDAN','BİR KAMERA']},sub:{en:'Cornea and lens focus. The retina records.',fr:'La cornée et le cristallin focalisent. La rétine enregistre.',tr:'Kornea ve lens odaklar. Retina kaydeder.'}},
+   {a:11.3,b:18.9,tag:{en:'02 / FOCUS',fr:'02 / MISE AU POINT',tr:'02 / ODAK'},h:{en:['THE LENS CHANGES SHAPE','TO FOCUS'],fr:['LE CRISTALLIN CHANGE','DE FORME POUR VOIR NET'],tr:['LENS ODAKLAMAK İÇİN','ŞEKİL DEĞİŞTİRİR']},sub:{en:'With age it stiffens, and close text blurs.',fr:'Avec l’âge il se rigidifie et le texte proche devient flou.',tr:'Yaşla sertleşir ve yakındaki yazı bulanıklaşır.'}},
+   {a:18.9,b:26.1,tag:{en:'03 / RETINA',fr:'03 / RÉTINE',tr:'03 / RETİNA'},h:{en:['NO RODS. NO CONES.','A HOLE IN YOUR VIEW.'],fr:['NI BÂTONNETS NI CÔNES.','UN TROU DANS LA VUE.'],tr:['NE ÇUBUK NE KONİ.','GÖRÜŞÜNDE BİR DELİK.']},sub:{en:'Where the optic nerve leaves, nothing can see.',fr:'Là où sort le nerf optique, rien ne voit.',tr:'Optik sinirin çıktığı yerde hiçbir şey görmez.'}},
+   {a:26.1,b:30,tag:{en:'04 / THE BRAIN',fr:'04 / LE CERVEAU',tr:'04 / BEYİN'},h:{en:['YOUR BRAIN','FILLS IT IN'],fr:['LE CERVEAU','COMBLE LE TROU'],tr:['BEYNİN','BOŞLUĞU DOLDURUR']},sub:{en:'Using the other eye and the image around the gap.',fr:'Avec l’autre œil et l’image autour du trou.',tr:'Öbür gözü ve boşluğun çevresini kullanarak.'}}],
+  caps:[
+   {a:4.4,b:5.7,k:{en:'CORNEA',fr:'CORNÉE',tr:'KORNEA'},v:{en:'Does about two-thirds of the focusing. No blood vessels.',fr:'Fait environ deux tiers de la mise au point. Aucun vaisseau.',tr:'Odaklamanın yaklaşık üçte ikisini yapar. Damarı yok.'}},
+   {a:5.8,b:7.1,k:{en:'LENS',fr:'CRISTALLIN',tr:'LENS'},v:{en:'Flexible. It bulges to focus on near things.',fr:'Souple. Il se bombe pour voir de près.',tr:'Esnek. Yakını görmek için bombeleşir.'}},
+   {a:7.2,b:8.5,k:{en:'RETINA',fr:'RÉTINE',tr:'RETİNA'},v:{en:'92 million rods and 4.6 million cones.',fr:'92 millions de bâtonnets et 4,6 millions de cônes.',tr:'92 milyon çubuk ve 4,6 milyon koni.'}},
+   {a:8.6,b:9.9,k:{en:'FOVEA',fr:'FOVÉA',tr:'FOVEA'},v:{en:'Up to 200,000 cones per mm². Your sharpest vision.',fr:'Jusqu’à 200 000 cônes par mm². La vision la plus nette.',tr:'mm² başına 200.000’e kadar koni. En keskin görüşün.'}},
+   {a:10,b:11.3,k:{en:'OPTIC DISC',fr:'PAPILLE',tr:'OPTİK DİSK'},v:{en:'About a million nerve fibres leave here.',fr:'Environ un million de fibres nerveuses sortent ici.',tr:'Yaklaşık bir milyon sinir lifi buradan çıkar.'}},
+   {a:12,b:15,k:{en:'CLOSER',fr:'PLUS PRÈS',tr:'DAHA YAKIN'},v:{en:'Object moves in: the lens adds power to stay sharp.',fr:'L’objet approche : le cristallin ajoute de la puissance.',tr:'Nesne yaklaşıyor: lens net kalmak için güç ekliyor.'}},
+   {a:15.3,b:18.8,k:{en:'AGE 25 → 62',fr:'ÂGE 25 → 62',tr:'YAŞ 25 → 62'},v:{en:'The lens stiffens. The near point moves out past arm’s length.',fr:'Le cristallin se rigidifie. Le point proche dépasse la longueur du bras.',tr:'Lens sertleşir. Yakın nokta kol mesafesinin ötesine kayar.'}},
+   {a:19.4,b:22,k:{en:'FOVEA → 16°',fr:'FOVÉA → 16°',tr:'FOVEA → 16°'},v:{en:'Cones thin out, rods take over.',fr:'Les cônes se raréfient, les bâtonnets dominent.',tr:'Koniler seyrekleşir, çubuklar baskınlaşır.'}},
+   {a:22.2,b:24.3,k:{en:'15°',fr:'15°',tr:'15°'},v:{en:'Blind spot: no photoreceptors at all.',fr:'Tache aveugle : aucun photorécepteur.',tr:'Kör nokta: hiç fotoreseptör yok.'}},
+   {a:24.4,b:26,k:{en:'LIGHTS DOWN',fr:'LUMIÈRE BAISSÉE',tr:'IŞIK KISILDI'},v:{en:'Cones switch off. Only rods still respond.',fr:'Les cônes s’éteignent. Seuls les bâtonnets répondent.',tr:'Koniler kapanır. Sadece çubuklar tepki verir.'}}],
+  end:{en:'AI news. Humans in charge.',fr:'L’actualité de l’IA. Des humains aux commandes.',tr:'AI news. Humans in charge.'}}
+});
+}
+</script>
+</body>
+</html>

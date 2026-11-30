@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inside the Knee · Body Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;700&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bodylab.css">
+</head>
+<body>
+<script src="bodylab.js"></script>
+<script>
+{
+const U=BodyLabUtil,{clamp,lerp,sm,txt,wrap,box,hexA,K,SANS,MONO,SERIF}=U;
+// peak tibiofemoral force, % body weight, instrumented knee implants (Kutzner et al. 2010, J Biomech)
+const ACT=[{id:'stand2',bw:1.07,n:{en:'Standing',fr:'Debout',tr:'Ayakta'}},{id:'walk',bw:2.61,n:{en:'Walking',fr:'Marche',tr:'Yürüme'}},{id:'bend',bw:2.53,n:{en:'Knee bend',fr:'Flexion',tr:'Diz bükme'}},{id:'stand1',bw:2.59,n:{en:'One leg',fr:'Sur une jambe',tr:'Tek ayak'}},{id:'up',bw:3.16,n:{en:'Stairs up',fr:'Monter',tr:'Merdiven çıkma'}},{id:'down',bw:3.46,n:{en:'Stairs down',fr:'Descendre',tr:'Merdiven inme'}}];
+const S={act:'walk',kg:75,steps:7000,loss:5,ph:0};
+const A_=()=>ACT.find(a=>a.id===S.act);
+function gait(p){ // normalised walking force over one gait cycle (0..1): double hump in stance (≈60%)
+  if(p>0.62)return 0.12;const g=(m,s,a)=>a*Math.exp(-((p-m)**2)/(2*s*s));return Math.min(1,0.15+g(0.14,0.05,0.85)+g(0.46,0.06,0.78)+g(0.3,0.1,0.35));}
+function loadNow(){const a=A_();if(a.id==='walk')return gait(S.ph)*a.bw;if(a.id==='up'||a.id==='down')return (0.35+0.65*Math.abs(Math.sin(Math.PI*S.ph)))*a.bw;if(a.id==='bend')return (0.4+0.6*Math.sin(Math.PI*S.ph))*a.bw;return a.bw;}
+function loadStage(c,A,t){
+  A.drawPlate(c,1);const z=A.z,L=loadNow(),k=clamp(L/3.5);
+  // force arrow down the femur
+  const [fx,fy]=A.P(.48,.10),[jx,jy]=A.P(.50,.50);c.save();c.strokeStyle=hexA(K.gold,.9);c.lineWidth=(6+26*k)*z*0.6;c.lineCap='round';c.beginPath();c.moveTo(fx,fy);c.lineTo(jx,jy-30*z);c.stroke();
+  c.fillStyle=K.gold;c.beginPath();c.moveTo(jx-30*z*(0.6+k),jy-34*z);c.lineTo(jx+30*z*(0.6+k),jy-34*z);c.lineTo(jx,jy+4*z);c.fill();c.restore();
+  // joint-line heat
+  c.save();c.globalCompositeOperation='screen';
+  for(let x=.40;x<=.64;x+=.004){const u=(x-.52)/.12,prof=Math.max(0,1-u*u);const men=(Math.abs(x-.45)<.05||Math.abs(x-.59)<.05)?1:0.7;const v=clamp(prof*k*men);const col=U.turbo(.15+.8*v);const [px,py]=A.P(x,.565);const r=(18+16*v)*z;const g=c.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,`rgba(${col},${.35*v+.05})`);g.addColorStop(1,`rgba(${col},0)`);c.fillStyle=g;c.fillRect(px-r,py-r,2*r,2*r);}
+  c.restore();
+  const N=Math.round(L*S.kg*9.81);txt(c,`${N.toLocaleString()} N`,jx+60*z,jy-80*z,{font:SERIF,size:44,weight:700,col:K.gold});txt(c,`≈ ${Math.round(L*S.kg)} kg`,jx+60*z,jy-46*z,{font:MONO,size:20,col:K.paper});
+  txt(c,A.T(A_().n).toUpperCase(),A.SW-36,100,{font:SERIF,size:48,weight:700,col:K.paper,align:'right'});
+}
+function loadInst(c,A){
+  box(c,20,20,560,380,A.T({en:'PEAK KNEE FORCE',fr:'FORCE MAXIMALE AU GENOU',tr:'DİZDEKİ EN YÜKSEK KUVVET'}),'× body weight · Kutzner 2010');
+  ACT.forEach((a,i)=>{const y=78+i*50,on=a.id===S.act;txt(c,A.T(a.n),44,y+16,{size:17,weight:on?700:500,col:on?K.gold:'#d6cfbf'});c.fillStyle='#24272b';c.fillRect(220,y,300,22);c.fillStyle=on?K.gold:'#6b5a26';c.fillRect(220,y,300*a.bw/3.6,22);txt(c,a.bw.toFixed(2)+'×',560,y+17,{font:MONO,size:14,col:K.paper,align:'right'});});
+  box(c,600,20,520,380,A.T({en:'ONE STEP (WALKING)',fr:'UN PAS (MARCHE)',tr:'BİR ADIM (YÜRÜME)'}),'× BW');
+  const gx=650,gy=70,gw=440,gh=250,FY=v=>gy+gh*(1-v/3);
+  c.strokeStyle=K.line;[0,1,2,3].forEach(v=>{c.beginPath();c.moveTo(gx,FY(v));c.lineTo(gx+gw,FY(v));c.stroke();txt(c,v+'×',gx-8,FY(v)+4,{font:MONO,size:12,col:K.dim,align:'right'});});
+  c.strokeStyle=K.gold;c.lineWidth=2.6;c.beginPath();for(let i=0;i<=200;i++){const p=i/200,y=FY(gait(p)*2.61);i?c.lineTo(gx+gw*p,y):c.moveTo(gx+gw*p,y);}c.stroke();
+  txt(c,A.T({en:'heel strike',fr:'attaque du talon',tr:'topuk vuruşu'}),gx+gw*0.14,gy+gh+20,{font:MONO,size:12,col:K.dim,align:'center'});txt(c,A.T({en:'push-off',fr:'poussée',tr:'itme'}),gx+gw*0.46,gy+gh+20,{font:MONO,size:12,col:K.dim,align:'center'});txt(c,A.T({en:'swing',fr:'oscillation',tr:'salınım'}),gx+gw*0.8,gy+gh+20,{font:MONO,size:12,col:K.dim,align:'center'});
+  if(S.act==='walk'){const X=gx+gw*S.ph;c.save();c.setLineDash([4,4]);c.strokeStyle='#fff';c.beginPath();c.moveTo(X,gy);c.lineTo(X,gy+gh);c.stroke();c.restore();}
+  box(c,1140,20,440,380,A.T({en:'LIGHTER = EASIER',fr:'PLUS LÉGER = PLUS FACILE',tr:'HAFİF = KOLAY'}),'Messier 2005');
+  const per=S.loss*4, day=per*S.steps/1000;
+  txt(c,`−${S.loss} kg`,1170,112,{font:SERIF,size:40,weight:700,col:K.paper});txt(c,A.T({en:'body weight',fr:'de poids',tr:'vücut ağırlığı'}),1330,112,{size:17,col:K.mute});
+  txt(c,`≈ −${per} kg`,1170,190,{font:SERIF,size:46,weight:700,col:K.gold});txt(c,A.T({en:'on the knee, every step',fr:'sur le genou, à chaque pas',tr:'dize, her adımda'}),1170,220,{size:17,col:'#d6cfbf'});
+  txt(c,`≈ ${day.toFixed(1)} t`,1170,300,{font:SERIF,size:46,weight:700,col:K.gold});txt(c,A.T({en:`less per day at ${S.steps.toLocaleString()} steps`,fr:`de moins par jour à ${S.steps.toLocaleString()} pas`,tr:`günde ${S.steps.toLocaleString()} adımda daha az`}),1170,330,{size:17,col:'#d6cfbf'});
+  txt(c,A.T({en:'1 kg lost ≈ 4 kg less knee load per step',fr:'1 kg perdu ≈ 4 kg de moins par pas',tr:'1 kg kayıp ≈ adım başına 4 kg daha az yük'}),1170,372,{font:MONO,size:12.5,col:K.dim});
+}
+BodyLab({
+ title:{en:'Inside the Knee',fr:'Au cœur du genou',tr:'Dizin İçi'},
+ plate:'plate.jpg',aspect:2400/1792,state:S,
+ cams:{anatomy:{z:1.15,fx:.52,fy:.5},load:{z:1.15,fx:.52,fy:.5}},
+ update(dt){const per=S.act==='walk'?1.1:(S.act==='up'||S.act==='down'?1.4:(S.act==='bend'?2.5:1));S.ph=(S.ph+dt/per)%1;},
+ sources:[{t:'Kutzner et al. 2010, J Biomech: loads on the knee joint during activities of daily living, measured in instrumented implants',short:'Kutzner 2010'},{t:'Messier et al. 2005, Arthritis & Rheumatism: weight loss reduces knee-joint loads',short:'Messier 2005'},{t:'Walker & Erkman 1975 (meniscus load sharing)',short:'Walker & Erkman 1975'},{t:'Mow & Huiskes, Basic Orthopaedic Biomechanics (cartilage)',short:'Mow & Huiskes'}],
+ spots:[
+  {id:'femur',n:[.48,.24],t:{en:'Femur',fr:'Fémur',tr:'Uyluk kemiği'},s:{en:'the longest bone',fr:'l’os le plus long',tr:'en uzun kemik'},p:{en:'The thigh bone. Its centre holds red marrow, where blood cells are made; its lower end widens into two rounded condyles that roll on the tibia.',fr:'L’os de la cuisse. Son centre contient de la moelle rouge, où naissent les cellules sanguines ; son extrémité s’élargit en deux condyles qui roulent sur le tibia.',tr:'Uyluk kemiği. Ortasında kan hücrelerinin yapıldığı kırmızı ilik var; alt ucu tibianın üzerinde yuvarlanan iki yuvarlak çıkıntıya (kondil) genişler.'}},
+  {id:'patella',n:[.355,.42],t:{en:'Patella (kneecap)',fr:'Rotule',tr:'Diz kapağı'},s:{en:'a pulley inside a tendon',fr:'une poulie dans un tendon',tr:'tendon içinde bir makara'},p:{en:'A bone that grows inside the quadriceps tendon. It lifts the tendon away from the joint, giving the thigh muscle more leverage to straighten the leg.',fr:'Un os qui se forme dans le tendon du quadriceps. Il écarte le tendon de l’articulation et donne au muscle de la cuisse plus de levier pour tendre la jambe.',tr:'Kuadriseps tendonunun içinde gelişen bir kemik. Tendonu eklemden uzaklaştırarak uyluk kasına bacağı düzeltmek için daha fazla kaldıraç verir.'},f:{en:'Its cartilage is among the thickest in the body.',fr:'Son cartilage est parmi les plus épais du corps.',tr:'Kıkırdağı vücuttaki en kalınlar arasındadır.'}},
+  {id:'quad',n:[.40,.28],t:{en:'Quadriceps tendon',fr:'Tendon du quadriceps',tr:'Kuadriseps tendonu'},s:{en:'thigh muscle to kneecap',fr:'du muscle de la cuisse à la rotule',tr:'uyluk kasından diz kapağına'},p:{en:'Connects the big front thigh muscle to the kneecap. Every time you stand up, it carries several times your body weight.',fr:'Relie le gros muscle de l’avant de la cuisse à la rotule. Chaque fois que vous vous levez, il supporte plusieurs fois votre poids.',tr:'Uyluğun önündeki büyük kası diz kapağına bağlar. Her ayağa kalktığında vücut ağırlığının birkaç katını taşır.'}},
+  {id:'fat',n:[.385,.53],t:{en:'Fat pad',fr:'Coussinet graisseux',tr:'Yağ yastığı'},s:{en:'cushion behind the tendon',fr:'coussin derrière le tendon',tr:'tendon arkasında yastık'},p:{en:'A soft pad of fat behind the patellar tendon that fills space as the knee bends. It is full of nerve endings, which is why it can hurt when irritated.',fr:'Un coussin de graisse derrière le tendon rotulien qui comble l’espace quand le genou plie. Riche en terminaisons nerveuses, il peut faire mal quand il est irrité.',tr:'Patellar tendonun arkasında, diz büküldükçe boşluğu dolduran yumuşak yağ yastığı. Sinir uçlarıyla doludur; tahriş olunca acıyabilir.'}},
+  {id:'cart',n:[.55,.50],t:{en:'Articular cartilage',fr:'Cartilage articulaire',tr:'Eklem kıkırdağı'},s:{en:'2–4 mm · no blood vessels',fr:'2–4 mm · sans vaisseaux',tr:'2–4 mm · damarsız'},p:{en:'A glossy, slippery layer on the bone ends. Lubricated by synovial fluid, it slides with less friction than ice on ice.',fr:'Une couche lisse et glissante sur les extrémités osseuses. Lubrifiée par le liquide synovial, elle glisse avec moins de frottement que la glace sur la glace.',tr:'Kemik uçlarındaki parlak, kaygan tabaka. Eklem sıvısıyla yağlanır ve buz üstünde buzdan daha az sürtünmeyle kayar.'},f:{en:'It has no blood supply, so it heals very poorly. Movement pumps nutrients into it.',fr:'Sans vaisseaux, il cicatrise très mal. Le mouvement y fait entrer les nutriments.',tr:'Kan desteği yoktur; bu yüzden çok zor iyileşir. Hareket, besinleri içine pompalar.'}},
+  {id:'men',n:[.47,.575],t:{en:'Menisci',fr:'Ménisques',tr:'Menisküsler'},s:{en:'two C-shaped shock absorbers',fr:'deux amortisseurs en C',tr:'C biçimli iki amortisör'},p:{en:'Rubbery wedges between femur and tibia. They turn round bone on flat bone into a snug fit and carry a large share of the load, roughly half or more when the leg is straight.',fr:'Des coins caoutchouteux entre fémur et tibia. Ils ajustent l’os rond sur l’os plat et portent une grande part de la charge, environ la moitié ou plus jambe tendue.',tr:'Femur ile tibia arasındaki lastiğimsi kamalar. Yuvarlak kemiği düz kemiğe oturtur ve yükün büyük kısmını, bacak düzken yaklaşık yarısını ya da fazlasını taşır.'}},
+  {id:'acl',n:[.53,.535],t:{en:'Cruciate ligaments',fr:'Ligaments croisés',tr:'Çapraz bağlar'},s:{en:'ACL & PCL, crossed',fr:'LCA et LCP, croisés',tr:'ÖÇB ve AÇB, çapraz'},p:{en:'Two strong cords crossing inside the joint like an X. The ACL stops the shin sliding forward, the PCL stops it sliding back.',fr:'Deux cordons solides qui se croisent en X dans l’articulation. Le LCA empêche le tibia de glisser vers l’avant, le LCP vers l’arrière.',tr:'Eklemin içinde X gibi çaprazlanan iki güçlü bağ. Ön çapraz bağ kaval kemiğinin öne, arka çapraz bağ arkaya kaymasını önler.'},f:{en:'ACL tears often happen without contact, on a sudden twist or landing.',fr:'Les ruptures du LCA arrivent souvent sans contact, sur une torsion ou une réception.',tr:'Ön çapraz bağ yırtıkları çoğu zaman temas olmadan, ani bir dönüş ya da iniş sırasında olur.'}},
+  {id:'tibia',n:[.51,.74],t:{en:'Tibia',fr:'Tibia',tr:'Kaval kemiği'},s:{en:'the shin bone',fr:'l’os de la jambe',tr:'kaval kemiği'},p:{en:'Takes the full load of the body. Its flat top, the tibial plateau, is where the femur rolls and glides.',fr:'Supporte tout le poids du corps. Son sommet plat, le plateau tibial, est l’endroit où le fémur roule et glisse.',tr:'Vücudun tüm yükünü alır. Düz üst yüzeyi (tibia platosu), femurun yuvarlanıp kaydığı yerdir.'}},
+  {id:'art',n:[.61,.63],t:{en:'Popliteal artery & vein',fr:'Artère et veine poplitées',tr:'Diz arkası atardamar ve toplardamarı'},s:{en:'behind the knee',fr:'derrière le genou',tr:'dizin arkasında'},p:{en:'The main vessels to the lower leg run through the hollow at the back of the knee, protected by fat and muscle.',fr:'Les vaisseaux principaux de la jambe passent dans le creux derrière le genou, protégés par la graisse et les muscles.',tr:'Bacağın alt kısmına giden ana damarlar, yağ ve kasla korunarak dizin arkasındaki çukurdan geçer.'}},
+  {id:'ham',n:[.68,.30],t:{en:'Hamstrings & calf',fr:'Ischio-jambiers et mollet',tr:'Arka uyluk ve baldır'},s:{en:'the benders',fr:'les fléchisseurs',tr:'bükücüler'},p:{en:'Muscles at the back that bend the knee. They work against the quadriceps to keep the joint steady.',fr:'Les muscles de l’arrière qui plient le genou. Ils travaillent contre le quadriceps pour stabiliser l’articulation.',tr:'Dizi büken arka kaslar. Eklemi dengede tutmak için kuadrisepse karşı çalışır.'}}
+ ],
+ modes:[
+  {id:'anatomy',label:{en:'Anatomy',fr:'Anatomie',tr:'Anatomi'},spots:true,
+   intro:{s:{en:'INSIDE YOUR KNEE',fr:'DANS VOTRE GENOU',tr:'DİZİNİN İÇİ'},t:{en:'The joint that carries you',fr:'L’articulation qui vous porte',tr:'Seni taşıyan eklem'},p:{en:'The front of the knee is on the left. Bones, cartilage, two menisci and four main ligaments share every step. Click a glowing point.',fr:'L’avant du genou est à gauche. Os, cartilage, deux ménisques et quatre ligaments principaux se partagent chaque pas. Cliquez sur un point lumineux.',tr:'Dizin önü solda. Kemikler, kıkırdak, iki menisküs ve dört ana bağ her adımı paylaşır. Parlayan bir noktaya tıkla.'},f:{en:'The knee is the largest joint in the body.',fr:'Le genou est la plus grande articulation du corps.',tr:'Diz, vücudun en büyük eklemidir.'}},
+   drawInst(c,A){box(c,20,20,1560,380,A.T({en:'BY THE NUMBERS',fr:'EN CHIFFRES',tr:'RAKAMLARLA'}));[['2.6×',{en:'body weight per walking step',fr:'le poids du corps à chaque pas',tr:'yürürken adım başına vücut ağırlığı'}],['3.5×',{en:'going down stairs',fr:'en descendant un escalier',tr:'merdiven inerken'}],['2–4 mm',{en:'cartilage thickness',fr:'épaisseur du cartilage',tr:'kıkırdak kalınlığı'}],['0',{en:'blood vessels in cartilage',fr:'vaisseaux dans le cartilage',tr:'kıkırdaktaki damar'}],['4',{en:'main ligaments',fr:'ligaments principaux',tr:'ana bağ'}],['2',{en:'menisci',fr:'ménisques',tr:'menisküs'}]].forEach(([v,l],i)=>{const x=50+(i%3)*510,y=120+Math.floor(i/3)*140;txt(c,v,x,y,{font:SERIF,size:52,weight:700,col:K.gold});txt(c,A.T(l),x,y+34,{size:19,col:'#d6cfbf'});});}},
+  {id:'load',label:{en:'Load',fr:'Charge',tr:'Yük'},
+   intro:{s:{en:'TRY IT',fr:'ESSAYEZ',tr:'DENE'},t:{en:'How hard does your knee work?',fr:'Quel effort pour votre genou ?',tr:'Dizin ne kadar çalışıyor?'},p:{en:'These forces were measured directly, with sensors built into knee implants. Pick an activity and set a body weight. Then try the weight-loss slider.',fr:'Ces forces ont été mesurées directement, grâce à des capteurs intégrés à des prothèses de genou. Choisissez une activité et un poids. Puis essayez le curseur de perte de poids.',tr:'Bu kuvvetler, diz protezlerine yerleştirilmiş sensörlerle doğrudan ölçüldü. Bir etkinlik seç ve vücut ağırlığını ayarla. Sonra kilo verme kaydırıcısını dene.'},f:{en:'Going down stairs loads the knee more than going up.',fr:'Descendre un escalier charge davantage le genou que monter.',tr:'Merdiven inmek dizi çıkmaktan daha çok yükler.'}},
+   controls:[
+    {type:'chips',key:'act',items:ACT.map(a=>({v:a.id,label:a.n}))},
+    {type:'slider',key:'kg',label:{en:'Body weight',fr:'Poids',tr:'Vücut ağırlığı'},min:40,max:150,step:1,fmt:v=>v+' kg'},
+    {type:'slider',key:'loss',label:{en:'Weight loss',fr:'Perte de poids',tr:'Verilen kilo'},min:0,max:20,step:1,fmt:v=>v+' kg'},
+    {type:'slider',key:'steps',label:{en:'Steps per day',fr:'Pas par jour',tr:'Günlük adım'},min:1000,max:15000,step:500,fmt:v=>v.toLocaleString()},
+    {type:'stats',items:[{key:'pk',label:{en:'PEAK FORCE',fr:'FORCE MAX.',tr:'EN YÜKSEK KUVVET'},get:()=>Math.round(A_().bw*S.kg*9.81).toLocaleString()+'<small>N</small>'},{key:'eq',label:{en:'LIKE CARRYING',fr:'COMME PORTER',tr:'TAŞIMAK GİBİ'},get:()=>Math.round(A_().bw*S.kg)+'<small>kg</small>'}]}],
+   drawStage:loadStage,drawInst:loadInst}
+ ],
+ film:{duration:30,
+  events:[{at:0,mode:'anatomy',snap:true},{at:4.4,spot:'patella'},{at:5.8,spot:'cart'},{at:7.2,spot:'men'},{at:8.6,spot:'acl'},{at:10,spot:'tibia'},
+   {at:11.4,mode:'load',set:{act:'stand2',kg:75,loss:0,steps:7000}},{at:13,set:{act:'walk'}},{at:16,set:{act:'up'}},{at:17.5,set:{act:'down'}},{at:19,set:{act:'walk'}},{at:26.2,mode:'anatomy',spot:'cart'}],
+  ramps:[{key:'loss',a:19.6,b:21.4,from:0,to:10}],
+  heads:[
+   {a:0,b:4.2,tag:{en:'00 / HOOK',fr:'00 / ACCROCHE',tr:'00 / KANCA'},h:{en:['EVERY STEP PUTS','2.6× YOUR WEIGHT HERE'],fr:['CHAQUE PAS MET ICI','2,6× VOTRE POIDS'],tr:['HER ADIM BURAYA','AĞIRLIĞININ 2,6 KATINI BİNDİRİR']},sub:{en:'Measured inside real knees, with sensor implants.',fr:'Mesuré dans de vrais genoux, avec des implants à capteurs.',tr:'Gerçek dizlerde, sensörlü protezlerle ölçüldü.'}},
+   {a:4.2,b:11.3,tag:{en:'01 / ANATOMY',fr:'01 / ANATOMIE',tr:'01 / ANATOMİ'},h:{en:['A ROUND BONE','ON A FLAT ONE'],fr:['UN OS ROND','SUR UN OS PLAT'],tr:['DÜZ KEMİK ÜSTÜNDE','YUVARLAK KEMİK']},sub:{en:'Cartilage, menisci and ligaments make it work.',fr:'Cartilage, ménisques et ligaments le font fonctionner.',tr:'Onu kıkırdak, menisküs ve bağlar çalıştırır.'}},
+   {a:11.3,b:19.3,tag:{en:'02 / LOAD',fr:'02 / CHARGE',tr:'02 / YÜK'},h:{en:['STAIRS DOWN','IS THE HARDEST'],fr:['DESCENDRE','EST LE PLUS DUR'],tr:['EN ZORU','MERDİVEN İNMEK']},sub:{en:'About 3.5× body weight, more than going up.',fr:'Environ 3,5 fois le poids du corps, plus qu’en montant.',tr:'Vücut ağırlığının yaklaşık 3,5 katı; çıkmaktan fazla.'}},
+   {a:19.3,b:26.1,tag:{en:'03 / LIGHTER',fr:'03 / PLUS LÉGER',tr:'03 / DAHA HAFİF'},h:{en:['1 KG OFF THE BODY,','4 KG OFF THE KNEE'],fr:['1 KG EN MOINS,','4 KG DE MOINS AU GENOU'],tr:['VÜCUTTAN 1 KG,','DİZDEN 4 KG']},sub:{en:'Per step. Thousands of steps a day.',fr:'À chaque pas. Des milliers de pas par jour.',tr:'Her adımda. Günde binlerce adım.'}},
+   {a:26.1,b:30,tag:{en:'04 / KEEP MOVING',fr:'04 / BOUGEZ',tr:'04 / HAREKET ET'},h:{en:['CARTILAGE HAS','NO BLOOD SUPPLY'],fr:['LE CARTILAGE','N’EST PAS IRRIGUÉ'],tr:['KIKIRDAĞIN','KAN DESTEĞİ YOK']},sub:{en:'Movement is what pumps nutrients into it.',fr:'C’est le mouvement qui le nourrit.',tr:'Onu besleyen şey hareket.'}}],
+  caps:[
+   {a:4.4,b:5.7,k:{en:'PATELLA',fr:'ROTULE',tr:'DİZ KAPAĞI'},v:{en:'A bone inside a tendon, acting as a pulley.',fr:'Un os dans un tendon, qui sert de poulie.',tr:'Tendon içinde makara görevi gören bir kemik.'}},
+   {a:5.8,b:7.1,k:{en:'CARTILAGE',fr:'CARTILAGE',tr:'KIKIRDAK'},v:{en:'Slicker than ice on ice. 2–4 mm thick.',fr:'Plus glissant que la glace sur la glace. 2 à 4 mm.',tr:'Buz üstünde buzdan kaygan. 2–4 mm.'}},
+   {a:7.2,b:8.5,k:{en:'MENISCI',fr:'MÉNISQUES',tr:'MENİSKÜSLER'},v:{en:'Two C-shaped cushions carry much of the load.',fr:'Deux coussins en C portent une grande part de la charge.',tr:'C biçimli iki yastık yükün büyük kısmını taşır.'}},
+   {a:8.6,b:9.9,k:{en:'CRUCIATES',fr:'CROISÉS',tr:'ÇAPRAZ BAĞLAR'},v:{en:'An X of ligaments stops the shin sliding.',fr:'Un X de ligaments empêche le tibia de glisser.',tr:'X biçimli bağlar kaval kemiğinin kaymasını önler.'}},
+   {a:10,b:11.3,k:{en:'TIBIA',fr:'TIBIA',tr:'KAVAL KEMİĞİ'},v:{en:'Takes the full weight of the body.',fr:'Porte tout le poids du corps.',tr:'Vücudun tüm ağırlığını alır.'}},
+   {a:11.6,b:12.9,k:{en:'STANDING',fr:'DEBOUT',tr:'AYAKTA'},v:{en:'About 1× body weight.',fr:'Environ 1 fois le poids.',tr:'Yaklaşık 1 vücut ağırlığı.'}},
+   {a:13,b:15.9,k:{en:'WALKING',fr:'MARCHE',tr:'YÜRÜME'},v:{en:'Two peaks per step, up to 2.6× body weight.',fr:'Deux pics par pas, jusqu’à 2,6 fois le poids.',tr:'Adım başına iki zirve, vücut ağırlığının 2,6 katına kadar.'}},
+   {a:16,b:17.4,k:{en:'STAIRS UP',fr:'MONTER',tr:'MERDİVEN ÇIKMA'},v:{en:'About 3.2× body weight.',fr:'Environ 3,2 fois le poids.',tr:'Vücut ağırlığının yaklaşık 3,2 katı.'}},
+   {a:17.5,b:19.2,k:{en:'STAIRS DOWN',fr:'DESCENDRE',tr:'MERDİVEN İNME'},v:{en:'About 3.5× body weight. The highest of daily life.',fr:'Environ 3,5 fois le poids. Le plus élevé au quotidien.',tr:'Yaklaşık 3,5 kat. Günlük hayattaki en yüksek yük.'}},
+   {a:20,b:26,k:{en:'−10 KG',fr:'−10 KG',tr:'−10 KG'},v:{en:'≈ 40 kg less on the knee each step: about 280 tonnes less a day at 7,000 steps.',fr:'≈ 40 kg de moins à chaque pas : environ 280 tonnes de moins par jour à 7 000 pas.',tr:'Her adımda ≈ 40 kg daha az: 7.000 adımda günde yaklaşık 280 ton daha az.'}}],
+  end:{en:'AI news. Humans in charge.',fr:'L’actualité de l’IA. Des humains aux commandes.',tr:'AI news. Humans in charge.'}}
+});
+}
+</script>
+</body>
+</html>

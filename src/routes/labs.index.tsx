@@ -7,6 +7,7 @@ import { YoungLabCard } from "@/components/YoungLab";
 import { EPISODES, SERIES } from "@/lib/history-series";
 import { FIELD_GUIDE } from "@/lib/canada-field-guide";
 import { FIELD_TRIPS } from "@/lib/field-trips";
+import { BODY_LAB, ORGANS } from "@/lib/body-lab";
 import { BookShelf } from "@/components/BookShelf";
 import { useLocale } from "@/lib/locale-context";
 import { SITE } from "@/lib/site";
@@ -125,6 +126,19 @@ function LabsPage() {
             <span className="block mt-2 text-[1.02rem] leading-relaxed text-white/80">{fr ? `Épisode 1 : ${EPISODES[0].title.fr}.` : `Episode 1: ${EPISODES[0].title.en}.`}</span>
           </span>
           <span className="justify-self-start inline-flex items-center gap-2 rounded-[5px] bg-signal text-signal-ink font-bold px-4 py-2.5">{fr ? "Voir la série" : "See the series"} <ArrowRight className="h-5 w-5" aria-hidden="true" /></span>
+        </Link>
+      </section>
+
+      {/* Series: Body Lab */}
+      <section className="container-mw mt-6" aria-label={pick(BODY_LAB.title)}>
+        <Link to="/labs/body" className="group grid gap-5 rounded-[10px] bg-night text-white p-5 sm:p-7 sm:grid-cols-[220px_1fr_auto] sm:items-center">
+          <img src={ORGANS[2].thumb} alt="" className="w-full sm:w-[220px] aspect-video object-cover rounded-[6px]" />
+          <span className="min-w-0">
+            <span className="block text-[0.9rem] font-semibold text-brass">{fr ? "Nouveau · six labos interactifs" : "New · six interactive labs"}</span>
+            <span className="block masthead-serif text-[1.8rem] sm:text-[2.1rem] leading-[1.05] mt-1">{pick(BODY_LAB.title)}</span>
+            <span className="block mt-2 text-[1.02rem] leading-relaxed text-white/80">{fr ? "Le bout du doigt, l'œil, le cœur en 3D, l'oreille, la langue et le genou : ouvrez-les, faites bouger les curseurs." : "The fingertip, the eye, a 3D heart, the ear, the tongue and the knee: open them up and move the sliders."}</span>
+          </span>
+          <span className="justify-self-start inline-flex items-center gap-2 rounded-[5px] bg-signal text-signal-ink font-bold px-4 py-2.5">{fr ? "Ouvrir" : "Open"} <ArrowRight className="h-5 w-5" aria-hidden="true" /></span>
         </Link>
       </section>
 
