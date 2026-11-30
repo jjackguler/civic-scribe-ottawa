@@ -16,6 +16,8 @@ import {
  * sending Global Privacy Control. Reading never waits on it, and until the reader
  * says yes nothing loads from Google. See src/lib/analytics.ts.
  */
+const SHOW_BAR = false;
+
 export default function StatsConsent() {
   const path = useRouterState({ select: (s) => s.location.pathname });
   const stats = useStats();
@@ -27,6 +29,10 @@ export default function StatsConsent() {
     if (stats.ready && onPage && statsAllowed(stats)) startStats();
   }, [stats, onPage]);
 
+  // Owner (29 Nov 2026): no measurement prompt on the pages. Readers who already said yes are still
+  // counted (the effect above); anyone else can opt in on /privacy#statistics (StatsControls).
+  // Cloudflare Web Analytics (cookieless) still gives the totals. Remove this line to bring the bar back.
+  if (!SHOW_BAR) return null;
   if (!SITE.gaMeasurementId || !stats.ready || !onPage || !statsHost()) return null;
   if (stats.gpc || stats.choice) return null;
 
