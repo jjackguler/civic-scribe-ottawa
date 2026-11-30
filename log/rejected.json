@@ -1,5 +1,25 @@
 [
   {
+    "id": "9j75qe",
+    "at": "2026-11-30T03:00:07.474Z",
+    "stage": "translator",
+    "headline": "L’IA, de plus en plus présente, même pour le magasinage du Vendredi fou",
+    "reasons": [
+      "attempt 1: Too close to ici.radio-canada.ca's wording (\"au centre commercial cf champlain de dieppe au nouveau…\") in \"thirty\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"Le second élément de la liste porte le même titre et ne contient aucun texte.\". Too close to ici.radio-canada.ca's wording (\"une etude de caddle et du conseil canadien du…\") in \"dek\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "1w5ivvy",
+    "at": "2026-11-30T02:59:08.205Z",
+    "stage": "translator",
+    "headline": "Hydro-Québec utilise l’IA pour renforcer ses capacités de cybersécurité — Radio-Canada",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Elle a donné aucun détail sur les outils ni sur les stratégies.\". Too close to kiosknews.app's wording (\"hydro quebec se tourne vers l intelligence artificielle ia…\") in \"article.news\": say it in our own words, or quote and attribute it. Too close to beloud.com's wording (\"le centre canadien pour la cybersecurite avertit que ces…\") in \"article.matters\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Too close to beloud.com's wording (\"que ces activites pourraient devenir plus ciblees plus discretes…\") in \"article.matters\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "17899lj",
     "at": "2026-11-29T21:30:24.803Z",
     "stage": "translator",
