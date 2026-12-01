@@ -1,5 +1,38 @@
 [
   {
+    "id": "13bkyav",
+    "at": "2026-12-01T04:15:59.126Z",
+    "stage": "standards",
+    "headline": "How agents are reshaping software engineering",
+    "reasons": [
+      "The plain-language and 'thirty' lines state Antigravity's capabilities as fact (for example, that the tool lets several models work together and coordinates planning, execution and testing). The only source is Google's own promotional interview, so these are company claims and should be attributed a",
+      "The 'matters' section repeats Google's invitation for readers to visit the Antigravity website and try the features. That reads as product promotion rather than independent reporting."
+    ]
+  },
+  {
+    "id": "o53v92",
+    "at": "2026-12-01T04:15:28.692Z",
+    "stage": "standards",
+    "headline": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+    "reasons": [
+      "The background line about privacy settings ('Settings → Data controls or Privacy') cites [b2], which is not among the supplied sources, so the claim has no verifiable basis.",
+      "The headline says 'AI models that forget facts still reveal them', but the study tested one model (Llama-3.2-3B-Instruct) and the sources say it is unknown whether the results hold for other models. This presents a generalised finding as fact."
+    ]
+  },
+  {
+    "id": "1w2ul3a",
+    "at": "2026-12-01T04:14:50.315Z",
+    "stage": "copy",
+    "headline": "State of Open Source on Hugging Face: Fall 2026",
+    "reasons": [
+      "Not in the sources (names or numbers): denial not in the sources: \"Independent checks of these figures are not part of the material given.\".",
+      "Paragraph 2 of \"matters\" has no [sN] source marker.",
+      "Too close to Hugging Face's wording (\"likes in its first month the fastest uptake of any model release…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to Hugging Face's wording (\"trail the proprietary frontier by only a few months at roughly a…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "jx8ciy",
     "at": "2026-11-30T13:35:31.517Z",
     "stage": "copy",
