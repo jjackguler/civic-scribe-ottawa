@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "id": "j9xb77",
+  "slug": {
+    "en": "hugging-face-open-ai-models-report",
+    "fr": "hugging-face-modeles-ia-ouverts-rapport"
+  },
+  "createdAt": "2026-12-01T23:15:34.069Z",
+  "updatedAt": "2026-12-01T23:15:34.069Z",
+  "topic": "research",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Hugging Face",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "storyId": "1w2ul3a",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "The Decoder",
+      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "publishedAt": "2026-12-01T21:12:55.000Z",
+      "storyId": "j9xb77",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "bars",
+    "en": {
+      "kicker": "Open AI models",
+      "big": "two to five",
+      "small": "Figures are Hugging Face's own"
+    },
+    "fr": {
+      "kicker": "Modèles ouverts",
+      "big": "quelques mois",
+      "small": "Chiffres propres à Hugging Face"
+    }
+  },
+  "en": {
+    "headline": "Hugging Face says open AI models trail proprietary leaders by a few months",
+    "news": "Hugging Face's Fall 2026 report says open models trail proprietary leaders by a few months at lower cost, and that its platform keeps growing quickly.",
+    "thirty": [
+      "Hugging Face published its Fall 2026 look at the open source AI landscape.",
+      "It says open models trail proprietary leaders by about two to five months.",
+      "It also says open models cost far less per token; the figures are its own."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Hugging Face says robotics datasets and evaluations datasets on its platform each grew fifteen-fold in a year.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder reports that Mistral released its first open multimodal embedding model, which it says rivals systems six times its size.",
+        "by": "The Decoder",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "How the report's figures would hold up under independent review.",
+      "Whether the cost and speed gaps apply beyond the benchmarks cited.",
+      "What the Mistral embedding model's performance looks like beyond The Decoder's headline."
+    ],
+    "matters": "The sources say open models now offer capable AI at much lower token prices, which could make more applications fit the same budget. They say nothing specific about Canada.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Hugging Face runs a large website where people share AI models. In its autumn 2026 report, it says freely available (\"open\") models are now only a few months behind the best paid, closed ones. [s1]",
+        "It also says they cost much less to run. Prices are quoted per \"token\", a small chunk of text the AI reads or writes. These are the company's own claims. [s1]"
+      ],
+      "standard": [
+        "Hugging Face, the platform that hosts shared AI models, published \"State of Open Source on Hugging Face: Fall 2026\" on 30 November 2026. The post covers changes since Summer 2026 and follows earlier editions from Spring 2026 and 2025. [s1]",
+        "Separately, The Decoder reported on 1 December 2026 that Mistral released its first open multimodal embedding model. According to the headline, it rivals systems six times its size. [s2]",
+        "Hugging Face is describing its own platform, so these figures are its claims. It says Qwen's Qwen3.8-27B drew more than 13,000 likes in its first month, which it calls the quickest uptake for any model release, and passed 18,000 within three months. [s1]",
+        "It says labs based in China, including Qwen, Kimi and DeepSeek, now make most of the open models that users like best. It also lists Western releases from Thinking Machines, Mistral, Meta, NVIDIA and Reflection. [s1]",
+        "It estimates about two million repositories were added in ten months. [s1]",
+        "The Decoder's excerpt contained only a headline, so the details of Mistral's model are not available here. [s2]",
+        "The report argues that falling prices make more AI uses affordable within the same budget. That is Hugging Face's reading, and the sources give no figures specific to Canadian users or businesses. [s1]"
+      ],
+      "expert": [
+        "Hugging Face cites AI World's Composite Leaderboard, which it says puts leading open releases two to five months behind proprietary models, depending on the benchmark. [s1]",
+        "It reports fifteen-fold growth in robotics and evaluations datasets in a year. The Decoder's coverage of Mistral's multimodal embedding model comes from a headline only. [s1] [s2]"
+      ]
+    },
+    "seoTitle": "Hugging Face: open AI models trail proprietary leaders",
+    "dek": "In its Fall 2026 report, Hugging Face says open models trail proprietary ones by a few months at lower cost. It estimates about two million repositories were added in ten months.",
+    "metaDescription": "Hugging Face's Fall 2026 report says open AI models trail proprietary leaders by a few months, at lower cost. These are the platform's own figures.",
+    "keywords": [
+      "hugging face report",
+      "open source ai models",
+      "open vs proprietary ai",
+      "hugging face hub",
+      "open ai model cost"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Hugging Face, the platform that hosts shared AI models, published \"State of Open Source on Hugging Face: Fall 2026\" on 30 November 2026. The post covers changes since Summer 2026 and follows earlier editions from Spring 2026 and 2025. [s1]",
+          "Separately, The Decoder reported on 1 December 2026 that Mistral released its first open multimodal embedding model. According to the headline, it rivals systems six times its size. [s2]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Hugging Face is describing its own platform, so these figures are its claims. It says Qwen's Qwen3.8-27B drew more than 13,000 likes in its first month, which it calls the quickest uptake for any model release, and passed 18,000 within three months. [s1]",
+          "It says labs based in China, including Qwen, Kimi and DeepSeek, now make most of the open models that users like best. It also lists Western releases from Thinking Machines, Mistral, Meta, NVIDIA and Reflection. [s1]",
+          "It estimates about two million repositories were added in ten months. [s1]",
+          "The Decoder's excerpt contained only a headline, so the details of Mistral's model are not available here. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The report argues that falling prices make more AI uses affordable within the same budget. That is Hugging Face's reading, and the sources give no figures specific to Canadian users or businesses. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When was the report published?",
+        "a": "Hugging Face published \"State of Open Source on Hugging Face: Fall 2026\" on 30 November 2026."
+      },
+      {
+        "q": "Which labs does the report say make the most-liked open models?",
+        "a": "Hugging Face says labs based in China, including Qwen, Kimi and DeepSeek, now make most of the open models users like best."
+      },
+      {
+        "q": "How popular was Qwen3.8-27B according to the report?",
+        "a": "Hugging Face says it drew more than 13,000 likes in its first month and passed 18,000 within three months. These are the platform's own claims."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Hugging Face affirme que les modèles d'IA ouverts n'accusent plus que quelques mois de retard",
+    "news": "Selon le rapport de l'automne 2026 de Hugging Face, les modèles ouverts tirent de l'arrière de quelques mois sur les chefs de file propriétaires, mais coûtent moins cher. La plateforme continue de croître rapidement.",
+    "thirty": [
+      "Hugging Face a publié son bilan de l'automne 2026 sur l'IA à code source ouvert.",
+      "L'entreprise affirme que les modèles ouverts accusent un retard d'environ deux à cinq mois sur les chefs de file propriétaires.",
+      "Elle ajoute qu'ils coûtent beaucoup moins cher par jeton; ces chiffres sont les siens."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Hugging Face affirme que les jeux de données de robotique et d'évaluation sur sa plateforme ont chacun été multipliés par quinze en un an.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder rapporte que Mistral a lancé son premier modèle ouvert de plongement multimodal, qui, selon le média, rivalise avec des systèmes six fois plus gros.",
+        "by": "The Decoder",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Comment les chiffres du rapport résisteraient à un examen indépendant.",
+      "Si les écarts de coût et de vitesse valent au-delà des tests de performance cités.",
+      "Ce que le modèle de plongement de Mistral donne en pratique, au-delà du titre de The Decoder."
+    ],
+    "matters": "Selon les sources, les modèles ouverts offrent maintenant une IA capable à des prix par jeton bien plus bas, ce qui pourrait rendre plus d'applications abordables avec le même budget. Les sources ne disent rien de précis sur le Canada.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Hugging Face exploite un grand site où l'on partage des modèles d'IA. Dans son rapport de l'automne 2026, elle affirme que les modèles librement accessibles (« ouverts ») ne sont plus qu'à quelques mois derrière les meilleurs modèles fermés et payants. [s1]",
+        "Elle dit aussi qu'ils coûtent beaucoup moins cher à utiliser. Les prix sont établis par « jeton », un petit morceau de texte que l'IA lit ou écrit. Il s'agit d'affirmations de l'entreprise. [s1]"
+      ],
+      "standard": [
+        "Hugging Face, plateforme qui héberge des modèles d'IA partagés, a publié le 30 novembre 2026 « State of Open Source on Hugging Face: Fall 2026 ». Le texte décrit les changements depuis l'été 2026 et fait suite à des éditions du printemps 2026 et de 2025. [s1]",
+        "Par ailleurs, The Decoder a rapporté le 1er décembre 2026 que Mistral avait lancé son premier modèle ouvert de plongement multimodal. Selon le titre, il rivalise avec des systèmes six fois plus gros. [s2]",
+        "Hugging Face décrit sa propre plateforme: ces chiffres relèvent donc de ses affirmations. Elle indique que le Qwen3.8-27B de Qwen a récolté plus de 13 000 mentions « j'aime » en un mois, ce qu'elle présente comme l'adoption la plus rapide pour un modèle, puis a dépassé 18 000 en trois mois. [s1]",
+        "Elle affirme que des laboratoires établis en Chine, dont Qwen, Kimi et DeepSeek, produisent maintenant la majorité des modèles ouverts les plus appréciés. Elle cite aussi des lancements occidentaux de Thinking Machines, Mistral, Meta, NVIDIA et Reflection. [s1]",
+        "Elle estime qu'environ deux millions de dépôts se sont ajoutés en dix mois. [s1]",
+        "L'extrait de The Decoder ne contenait qu'un titre; les détails du modèle de Mistral ne sont donc pas connus ici. [s2]",
+        "Le rapport soutient que la baisse des prix rend plus d'usages de l'IA abordables avec un même budget. C'est l'interprétation de Hugging Face, et les sources ne donnent aucun chiffre propre aux utilisateurs ou aux entreprises du Canada. [s1]"
+      ],
+      "expert": [
+        "Hugging Face cite le Composite Leaderboard d'AI World, qui place selon elle les principaux modèles ouverts de deux à cinq mois derrière les modèles propriétaires, selon le test. [s1]",
+        "Elle rapporte une croissance par quinze des jeux de données de robotique et d'évaluation en un an. Ce que l'on sait du modèle de plongement multimodal de Mistral, chez The Decoder, provient d'un simple titre. [s1] [s2]"
+      ]
+    },
+    "seoTitle": "Hugging Face : l'écart des modèles d'IA ouverts",
+    "dek": "Dans son rapport de l'automne 2026, Hugging Face affirme que les modèles ouverts suivent les modèles propriétaires à quelques mois d'écart, à moindre coût. Elle estime qu'environ deux millions de dépôts se sont ajoutés en dix mois.",
+    "metaDescription": "Selon le rapport de l'automne 2026 de Hugging Face, les modèles d'IA ouverts ne sont qu'à quelques mois des chefs de file propriétaires. Chiffres…",
+    "keywords": [
+      "rapport hugging face",
+      "modèles d'ia ouverts",
+      "ia ouverte ou propriétaire",
+      "hub hugging face",
+      "coût modèles d'ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Hugging Face, plateforme qui héberge des modèles d'IA partagés, a publié le 30 novembre 2026 « State of Open Source on Hugging Face: Fall 2026 ». Le texte décrit les changements depuis l'été 2026 et fait suite à des éditions du printemps 2026 et de 2025. [s1]",
+          "Par ailleurs, The Decoder a rapporté le 1er décembre 2026 que Mistral avait lancé son premier modèle ouvert de plongement multimodal. Selon le titre, il rivalise avec des systèmes six fois plus gros. [s2]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Hugging Face décrit sa propre plateforme: ces chiffres relèvent donc de ses affirmations. Elle indique que le Qwen3.8-27B de Qwen a récolté plus de 13 000 mentions « j'aime » en un mois, ce qu'elle présente comme l'adoption la plus rapide pour un modèle, puis a dépassé 18 000 en trois mois. [s1]",
+          "Elle affirme que des laboratoires établis en Chine, dont Qwen, Kimi et DeepSeek, produisent maintenant la majorité des modèles ouverts les plus appréciés. Elle cite aussi des lancements occidentaux de Thinking Machines, Mistral, Meta, NVIDIA et Reflection. [s1]",
+          "Elle estime qu'environ deux millions de dépôts se sont ajoutés en dix mois. [s1]",
+          "L'extrait de The Decoder ne contenait qu'un titre; les détails du modèle de Mistral ne sont donc pas connus ici. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Le rapport soutient que la baisse des prix rend plus d'usages de l'IA abordables avec un même budget. C'est l'interprétation de Hugging Face, et les sources ne donnent aucun chiffre propre aux utilisateurs ou aux entreprises du Canada. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quand le rapport a-t-il été publié?",
+        "a": "Hugging Face a publié « State of Open Source on Hugging Face: Fall 2026 » le 30 novembre 2026."
+      },
+      {
+        "q": "Quels laboratoires produisent, selon le rapport, les modèles ouverts les plus appréciés?",
+        "a": "Hugging Face affirme que des laboratoires établis en Chine, dont Qwen, Kimi et DeepSeek, produisent maintenant la majorité des modèles ouverts les plus appréciés."
+      },
+      {
+        "q": "Quel succès le rapport attribue-t-il au Qwen3.8-27B?",
+        "a": "Hugging Face affirme qu'il a récolté plus de 13 000 mentions « j'aime » en un mois et dépassé 18 000 en trois mois. Ce sont les affirmations de la plateforme."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 204,
+    "fr": 235
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-01T23:14:24.288Z",
+      "verdict": "done",
+      "notes": [
+        "291 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-01T23:14:45.548Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): 15x.",
+        "Too close to Hugging Face's wording (\"likes in its first month the fastest uptake of any model release…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to Hugging Face's wording (\"now trail the proprietary frontier by only a few months at roughly…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 7 sentence(s) that still failed:",
+        "cut: \"Hugging Face says open models now trail the proprietary frontier by only a few months at roughly a tenth of the cost.\"",
+        "cut: \"Hugging Face says the Hub hosts over three million public models, one million datasets and one and half million spaces.\"",
+        "cut: \"It reports GLM-5.2 ahead of Claude Fable 5 on Design Arena's single-turn HTML web design evaluation, with listed output-\"",
+        "cut: \"On capability and price, Hugging Face cites AI World's Composite Leaderboard, which it says places leading open releases\"",
+        "cut: \"It says GLM-5.2 overtook Claude Fable 5 on one web design evaluation, with listed output-token prices of $4.40 per milli\"",
+        "cut: \"Hugging Face says the Hub hosts over three million public models, one million datasets and one and half million spaces.\"",
+        "cut: \"It also says sovereignty and open source have become default partners, citing releases from Mistral in France, Apertus i\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-01T23:14:50.808Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline and dek drop the qualifiers in the source. The 'two to five months' figure comes from one leaderboard (AI World's Composite Leaderboard) and 'depending on the benchmark', and the source says 'a few months' overall. Consider adding 'according to one leaderboard' or 'depending on the benc",
+        "'Far lower prices' in the dek generalises a source figure of 'roughly a tenth of the cost' and a single example (GLM-5.2 against Claude Fable 5). Say 'about a tenth of the cost in one comparison' or attribute the example.",
+        "The headline's 'only months' leans toward reassurance. Consider 'a few months' to match the source's wording.",
+        "The Mistral item rests only on The Decoder's headline. The article already flags this, which is good; keep that caveat visible in any later version."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-01T23:15:20.659Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: missing fields: matters (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+        "235 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-01T23:15:29.427Z",
+      "verdict": "done",
+      "notes": [
+        "en: Hugging Face: open AI models trail proprietary leaders (54)",
+        "fr: Hugging Face : l'écart des modèles d'IA ouverts (47)",
+        "fr headline dropped (not in the sources: denial not in the sources: \"Hugging Face affirme que les modèles IA ouverts ne sont plus à quelques mois\")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-01T23:15:34.069Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/bars \"two to five\""
+      ]
+    }
+  ]
+}

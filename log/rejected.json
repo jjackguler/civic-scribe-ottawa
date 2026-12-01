@@ -1,5 +1,34 @@
 [
   {
+    "id": "7ctaqy",
+    "at": "2026-12-01T23:15:37.576Z",
+    "stage": "reporter",
+    "headline": "How agents are reshaping software engineering",
+    "reasons": [
+      "skip: The two sources cover different events. Google AI describes new Antigravity features in an interview, and TechCrunch reports independent tests of agent cheating. The TechCrunch excerpt is too thin to "
+    ]
+  },
+  {
+    "id": "191b40f",
+    "at": "2026-12-01T23:14:13.190Z",
+    "stage": "translator",
+    "headline": "OpenAI and AWS expand partnership at re:Invent",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): 31, 2027, denial not in the sources: \"Il décrit des offres pour des clients affaires AWS et ne présente aucun test ind\". The headline must be 40 to 110 characters (it is 113).",
+      "attempt 2: Not in the sources (names or numbers): 31, 2027."
+    ]
+  },
+  {
+    "id": "gu10cd",
+    "at": "2026-12-01T23:13:02.868Z",
+    "stage": "translator",
+    "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Google DeepMind affirme elle aide à repérer des références potentiellement « hal\".",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"Selon Google DeepMind, il aide à repérer des références potentiellement hallucin\"."
+    ]
+  },
+  {
     "id": "13bkyav",
     "at": "2026-12-01T04:15:59.126Z",
     "stage": "standards",

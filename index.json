@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-11-29T13:22:53.131Z",
+  "updatedAt": "2026-12-01T23:15:34.072Z",
   "items": [
+    {
+      "id": "j9xb77",
+      "slug": {
+        "en": "hugging-face-open-ai-models-report",
+        "fr": "hugging-face-modeles-ia-ouverts-rapport"
+      },
+      "createdAt": "2026-12-01T23:15:34.069Z",
+      "updatedAt": "2026-12-01T23:15:34.069Z",
+      "topic": "research",
+      "format": "numbers",
+      "outlets": [
+        "Hugging Face",
+        "The Decoder"
+      ],
+      "times": [
+        "2026-11-30T22:15:02.000Z",
+        "2026-12-01T21:12:55.000Z"
+      ],
+      "storyIds": [
+        "1w2ul3a",
+        "j9xb77"
+      ],
+      "cover": {
+        "color": "signal",
+        "motif": "bars",
+        "en": {
+          "kicker": "Open AI models",
+          "big": "two to five",
+          "small": "Figures are Hugging Face's own"
+        },
+        "fr": {
+          "kicker": "Modèles ouverts",
+          "big": "quelques mois",
+          "small": "Chiffres propres à Hugging Face"
+        }
+      },
+      "words": 204,
+      "en": {
+        "headline": "Hugging Face says open AI models trail proprietary leaders by a few months",
+        "dek": "In its Fall 2026 report, Hugging Face says open models trail proprietary ones by a few months at lower cost. It estimates about two million repositories were added in ten months.",
+        "news": "Hugging Face's Fall 2026 report says open models trail proprietary leaders by a few months at lower cost, and that its platform keeps growing quickly.",
+        "matters": "The sources say open models now offer capable AI at much lower token prices, which could make more applications fit the same budget. They say nothing specific about Canada."
+      },
+      "fr": {
+        "headline": "Hugging Face affirme que les modèles d'IA ouverts n'accusent plus que quelques mois de retard",
+        "dek": "Dans son rapport de l'automne 2026, Hugging Face affirme que les modèles ouverts suivent les modèles propriétaires à quelques mois d'écart, à moindre coût. Elle estime qu'environ deux millions de dépôts se sont ajoutés en dix mois.",
+        "news": "Selon le rapport de l'automne 2026 de Hugging Face, les modèles ouverts tirent de l'arrière de quelques mois sur les chefs de file propriétaires, mais coûtent moins cher. La plateforme continue de croître rapidement.",
+        "matters": "Selon les sources, les modèles ouverts offrent maintenant une IA capable à des prix par jeton bien plus bas, ce qui pourrait rendre plus d'applications abordables avec le même budget. Les sources ne disent rien de précis sur le Canada."
+      }
+    },
     {
       "id": "1ud50gx",
       "slug": {
