@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "id": "uvdx5q",
+  "slug": {
+    "en": "hugging-face-eva-multilingual-voice-agents",
+    "fr": "hugging-face-eva-multilingual-agents-vocaux"
+  },
+  "createdAt": "2026-12-02T18:36:14.472Z",
+  "updatedAt": "2026-12-02T18:36:14.472Z",
+  "topic": "applications",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Hugging Face",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "publishedAt": "2026-12-02T15:06:47.000Z",
+      "storyId": "uvdx5q",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "bars",
+    "en": {
+      "kicker": "Voice agents",
+      "big": "213",
+      "small": "enterprise scenarios across nine languages"
+    },
+    "fr": {
+      "kicker": "Agents vocaux",
+      "big": "213",
+      "small": "scénarios d'entreprise en neuf langues"
+    }
+  },
+  "en": {
+    "headline": "Hugging Face releases EVA-Multilingual to test voice agents in 9 languages",
+    "news": "Hugging Face released EVA-Multilingual, an extension of its EVA-Bench benchmark that tests voice agents on 213 enterprise scenarios in 9 languages, and reports results for six systems.",
+    "thirty": [
+      "Hugging Face says most voice agent benchmarks only test English.",
+      "It released EVA-Multilingual: 213 enterprise scenarios in nine languages.",
+      "The tests target spelled-out entities, grammar and formality, and mixed-language speech."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Hugging Face says EVA-Multilingual applies its 213 enterprise scenarios to nine languages: English and eight others.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face says most existing voice agent benchmarks, including the original EVA-Bench, evaluate agents in English only.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face says an English-only evaluation cannot measure how an agent handles language-specific problems such as letter and digit confusion or wrong verb forms.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face says it reports results for six voice agent systems.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "How each of the six voice agent systems scored.",
+      "Which eight languages besides English are included.",
+      "Whether other groups will adopt the benchmark."
+    ],
+    "matters": "The sources say enterprise voice agents often serve callers in many languages. Hugging Face argues errors such as misgendering a caller or using the wrong level of formality can reduce trust in a service.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A voice agent is a program that talks with customers on the phone. Hugging Face says most tests for these programs only use English. [s1]",
+        "It has now released a test set covering nine languages. The tests check things like whether the agent mixes up a spoken letter and a number, or uses polite forms correctly. [s1]"
+      ],
+      "standard": [
+        "Hugging Face has released EVA-Multilingual, a multilingual extension of its EVA-Bench benchmark for voice agents, according to the company's own post. [s1]",
+        "Hugging Face says the extension applies all 213 enterprise scenarios to 9 languages, English and 8 others. The post also describes the changes made to the data and metrics, examples of errors the tests surface, and results for six voice agent systems. [s1]",
+        "This account comes only from Hugging Face, which is announcing its own work, so none of it is independently confirmed in the material provided. [s1]",
+        "Hugging Face says most existing voice agent benchmarks, including the original EVA-Bench, test agents in English. It says enterprise voice agents often serve callers in many languages and face problems that never arise in English. [s1]",
+        "It names three groups of challenges. The first is entity recognition: letters, digits, dates and phone numbers sound different in each language and sometimes overlap. The agent must turn what it hears into the exact characters a tool expects. [s1]",
+        "The second is grammatical agreement and formality. Hugging Face says verb forms that contradict an agent's configured gender, or that switch mid-call, sound unnatural to native speakers. In Hindi, it says, a similar error can misgender the caller. It also points to the tu/vous distinction in French and keigo in Japanese. The third group is cross-language boundaries, such as callers using English product names; the excerpt is cut off there. [s1]",
+        "The scores of the six systems, and the list of the eight other languages, are not in the excerpt provided. [s1]",
+        "For people who call a service line in a language other than English, the post suggests an agent can finish a task yet still use forms a native speaker finds wrong or inappropriate. Hugging Face says such errors can undermine callers' trust. [s1]",
+        "The release gives developers a way to test for these gaps before deployment. Whether it changes how products are built is not stated in the sources. [s1]"
+      ],
+      "expert": [
+        "EVA-Multilingual extends EVA-Bench to all 213 enterprise scenarios across 9 languages, and Hugging Face reports results for six voice agent systems. [s1]",
+        "Its three categories are entity recognition (for example Japanese kyū for both Q and 9, and romanized stored names), grammatical agreement and formality (gendered verb forms, tu/vous, keigo), and cross-language boundaries. Language-agnostic issues such as tool calling and turn-taking are treated separately. [s1]"
+      ]
+    },
+    "seoTitle": "Hugging Face EVA-Multilingual voice agent benchmark",
+    "dek": "The extension of EVA-Bench spans 213 enterprise scenarios in English and 8 other languages. Hugging Face says English-only tests miss errors that callers in other languages would meet.",
+    "metaDescription": "Hugging Face releases EVA-Multilingual, testing voice agents on 213 enterprise scenarios in 9 languages, and says English-only tests miss errors.",
+    "keywords": [
+      "eva-bench",
+      "voice agent benchmark",
+      "multilingual voice agents",
+      "hugging face",
+      "enterprise voice ai testing"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Hugging Face has released EVA-Multilingual, a multilingual extension of its EVA-Bench benchmark for voice agents, according to the company's own post. [s1]",
+          "Hugging Face says the extension applies all 213 enterprise scenarios to 9 languages, English and 8 others. The post also describes the changes made to the data and metrics, examples of errors the tests surface, and results for six voice agent systems. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "This account comes only from Hugging Face, which is announcing its own work, so none of it is independently confirmed in the material provided. [s1]",
+          "Hugging Face says most existing voice agent benchmarks, including the original EVA-Bench, test agents in English. It says enterprise voice agents often serve callers in many languages and face problems that never arise in English. [s1]",
+          "It names three groups of challenges. The first is entity recognition: letters, digits, dates and phone numbers sound different in each language and sometimes overlap. The agent must turn what it hears into the exact characters a tool expects. [s1]",
+          "The second is grammatical agreement and formality. Hugging Face says verb forms that contradict an agent's configured gender, or that switch mid-call, sound unnatural to native speakers. In Hindi, it says, a similar error can misgender the caller. It also points to the tu/vous distinction in French and keigo in Japanese. The third group is cross-language boundaries, such as callers using English product names; the excerpt is cut off there. [s1]",
+          "The scores of the six systems, and the list of the eight other languages, are not in the excerpt provided. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who call a service line in a language other than English, the post suggests an agent can finish a task yet still use forms a native speaker finds wrong or inappropriate. Hugging Face says such errors can undermine callers' trust. [s1]",
+          "The release gives developers a way to test for these gaps before deployment. Whether it changes how products are built is not stated in the sources. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many scenarios and languages does EVA-Multilingual cover?",
+        "a": "According to Hugging Face, it applies all 213 enterprise scenarios to 9 languages, English and 8 others."
+      },
+      {
+        "q": "Why does Hugging Face say English-only tests are not enough?",
+        "a": "It says enterprise voice agents often serve callers in many languages and face problems that never arise in English."
+      },
+      {
+        "q": "Has the benchmark's claims been independently confirmed?",
+        "a": "No. The account comes only from Hugging Face, and none of it is independently confirmed in the material provided."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Hugging Face lance EVA-Multilingual pour tester des agents vocaux en 9 langues",
+    "news": "Hugging Face a lancé EVA-Multilingual, une extension de son banc d'essai EVA-Bench qui teste des agents vocaux sur 213 scénarios d'entreprise en 9 langues, et présente les résultats de six systèmes.",
+    "thirty": [
+      "Hugging Face affirme que la plupart des tests d'agents vocaux n'utilisent que l'anglais.",
+      "Elle a lancé EVA-Multilingual : 213 scénarios d'entreprise en neuf langues.",
+      "Les tests ciblent les entités épelées, la grammaire et le niveau de langue, ainsi que les propos mêlant plusieurs langues."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Hugging Face affirme qu'EVA-Multilingual applique ses 213 scénarios d'entreprise à neuf langues : l'anglais et huit autres.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face affirme que la plupart des tests existants d'agents vocaux, dont la version originale d'EVA-Bench, évaluent les agents en anglais seulement.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face affirme qu'une évaluation en anglais seulement ne peut pas mesurer la façon dont un agent règle des problèmes propres à une langue, comme la confusion entre lettres et chiffres ou les formes verbales fautives.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face affirme présenter les résultats de six systèmes d'agents vocaux.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Les résultats obtenus par chacun des six systèmes d'agents vocaux.",
+      "Les huit langues incluses en plus de l'anglais.",
+      "L'adoption éventuelle de ce banc d'essai par d'autres groupes."
+    ],
+    "matters": "Selon les sources, les agents vocaux d'entreprise servent souvent des appelants dans de nombreuses langues. Hugging Face soutient que des erreurs, comme attribuer le mauvais genre à un appelant ou employer un niveau de langue inadéquat, peuvent miner la confiance envers un service.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un agent vocal est un programme qui parle au téléphone avec des clients. Hugging Face affirme que la plupart des tests de ces programmes n'utilisent que l'anglais. [s1]",
+        "Elle vient de publier un ensemble de tests couvrant neuf langues. Ils vérifient, par exemple, si l'agent confond une lettre et un chiffre prononcés à voix haute, ou s'il emploie correctement les formes de politesse. [s1]"
+      ],
+      "standard": [
+        "Hugging Face a lancé EVA-Multilingual, une extension multilingue de son banc d'essai EVA-Bench pour les agents vocaux, selon le billet de l'entreprise. [s1]",
+        "Hugging Face affirme que l'extension applique les 213 scénarios d'entreprise à 9 langues, soit l'anglais et 8 autres. Le billet décrit aussi les changements apportés aux données et aux mesures, des exemples d'erreurs que les tests font ressortir, et les résultats de six systèmes d'agents vocaux. [s1]",
+        "Ce récit provient uniquement de Hugging Face, qui présente son propre travail. Rien n'est donc confirmé de façon indépendante dans les documents fournis. [s1]",
+        "Hugging Face affirme que la plupart des tests existants d'agents vocaux, dont l'EVA-Bench original, évaluent les agents en anglais. Elle ajoute que les agents vocaux d'entreprise servent souvent des appelants dans de nombreuses langues et font face à des problèmes qui ne se posent jamais en anglais. [s1]",
+        "Elle nomme trois groupes de défis. Le premier est la reconnaissance d'entités: les lettres, les chiffres, les dates et les numéros de téléphone se prononcent différemment selon la langue, et certaines prononciations se recoupent. L'agent doit transformer ce qu'il entend en caractères exacts, ceux qu'attend un outil. [s1]",
+        "Le deuxième est l'accord grammatical et le niveau de langue. Hugging Face affirme que des formes verbales contredisant le genre configuré d'un agent, ou changeant en cours d'appel, paraissent peu naturelles aux locuteurs natifs. En hindi, dit-elle, une erreur semblable peut attribuer le mauvais genre à l'appelant. Elle évoque aussi la distinction tu/vous en français et le keigo en japonais. Le troisième groupe touche les frontières entre langues, par exemple des appelants qui emploient des noms de produits anglais; l'extrait s'interrompt à ce point. [s1]",
+        "Les scores des six systèmes et la liste des huit autres langues ne figurent pas dans l'extrait fourni. [s1]",
+        "Pour les personnes qui appellent un service dans une langue autre que l'anglais, le billet laisse entendre qu'un agent peut mener une tâche à terme tout en employant des formes qu'un locuteur natif juge fautives ou inappropriées. Hugging Face affirme que de telles erreurs peuvent miner la confiance des appelants. [s1]",
+        "Ce lancement donne aux développeurs un moyen de repérer ces lacunes avant le déploiement. Les sources n'indiquent pas s'il changera la façon de concevoir les produits. [s1]"
+      ],
+      "expert": [
+        "EVA-Multilingual étend EVA-Bench aux 213 scénarios d'entreprise dans 9 langues, et Hugging Face présente les résultats de six systèmes d'agents vocaux. [s1]",
+        "Ses trois catégories sont la reconnaissance d'entités (par exemple le kyū japonais pour Q comme pour 9, et les noms stockés en caractères romanisés), l'accord grammatical et le niveau de langue (verbes marqués selon le genre, tu/vous, keigo) et les frontières entre langues. Les enjeux indépendants de la langue, comme l'appel d'outils et la gestion des tours de parole, sont traités à part. [s1]"
+      ]
+    },
+    "seoTitle": "Hugging Face EVA-Multilingual: tests d'agents vocaux",
+    "dek": "Cette extension couvre 213 scénarios d'entreprise en anglais et 8 autres langues. Hugging Face affirme que les tests en anglais seuls laissent passer des erreurs que rencontreraient d'autres appelants.",
+    "metaDescription": "Hugging Face lance EVA-Multilingual, qui teste des agents vocaux sur 213 scénarios d'entreprise en 9 langues et présente six systèmes.",
+    "keywords": [
+      "eva-bench",
+      "agents vocaux multilingues",
+      "banc d'essai agents vocaux",
+      "hugging face",
+      "tests agents vocaux entreprise"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Hugging Face a lancé EVA-Multilingual, une extension multilingue de son banc d'essai EVA-Bench pour les agents vocaux, selon le billet de l'entreprise. [s1]",
+          "Hugging Face affirme que l'extension applique les 213 scénarios d'entreprise à 9 langues, soit l'anglais et 8 autres. Le billet décrit aussi les changements apportés aux données et aux mesures, des exemples d'erreurs que les tests font ressortir, et les résultats de six systèmes d'agents vocaux. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Ce récit provient uniquement de Hugging Face, qui présente son propre travail. Rien n'est donc confirmé de façon indépendante dans les documents fournis. [s1]",
+          "Hugging Face affirme que la plupart des tests existants d'agents vocaux, dont l'EVA-Bench original, évaluent les agents en anglais. Elle ajoute que les agents vocaux d'entreprise servent souvent des appelants dans de nombreuses langues et font face à des problèmes qui ne se posent jamais en anglais. [s1]",
+          "Elle nomme trois groupes de défis. Le premier est la reconnaissance d'entités: les lettres, les chiffres, les dates et les numéros de téléphone se prononcent différemment selon la langue, et certaines prononciations se recoupent. L'agent doit transformer ce qu'il entend en caractères exacts, ceux qu'attend un outil. [s1]",
+          "Le deuxième est l'accord grammatical et le niveau de langue. Hugging Face affirme que des formes verbales contredisant le genre configuré d'un agent, ou changeant en cours d'appel, paraissent peu naturelles aux locuteurs natifs. En hindi, dit-elle, une erreur semblable peut attribuer le mauvais genre à l'appelant. Elle évoque aussi la distinction tu/vous en français et le keigo en japonais. Le troisième groupe touche les frontières entre langues, par exemple des appelants qui emploient des noms de produits anglais; l'extrait s'interrompt à ce point. [s1]",
+          "Les scores des six systèmes et la liste des huit autres langues ne figurent pas dans l'extrait fourni. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les personnes qui appellent un service dans une langue autre que l'anglais, le billet laisse entendre qu'un agent peut mener une tâche à terme tout en employant des formes qu'un locuteur natif juge fautives ou inappropriées. Hugging Face affirme que de telles erreurs peuvent miner la confiance des appelants. [s1]",
+          "Ce lancement donne aux développeurs un moyen de repérer ces lacunes avant le déploiement. Les sources n'indiquent pas s'il changera la façon de concevoir les produits. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de scénarios et de langues EVA-Multilingual couvre-t-il ?",
+        "a": "Selon Hugging Face, il applique les 213 scénarios d'entreprise à 9 langues, soit l'anglais et 8 autres."
+      },
+      {
+        "q": "Pourquoi Hugging Face juge-t-elle les tests en anglais seulement insuffisants ?",
+        "a": "Elle affirme que les agents vocaux d'entreprise servent souvent des appelants dans de nombreuses langues et font face à des problèmes qui ne se posent jamais en anglais."
+      },
+      {
+        "q": "Les affirmations du banc d'essai ont-elles été confirmées de façon indépendante ?",
+        "a": "Non. Le récit provient uniquement de Hugging Face, et rien n'est confirmé de façon indépendante dans les documents fournis."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 319,
+    "fr": 363
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-02T18:35:28.856Z",
+      "verdict": "done",
+      "notes": [
+        "336 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-02T18:35:40.804Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to Hugging Face's wording (\"covers all 213 enterprise scenarios in 9 languages english and 8 others…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to Hugging Face's wording (\"the letter q and the digit 9 can both be read as…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 1 sentence(s) that still failed:",
+        "cut: \"In Japanese, it says, the letter Q and the digit 9 can both be read as kyū.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-02T18:35:46.114Z",
+      "verdict": "pass",
+      "notes": [
+        "The matters section says the release \"gives developers a way to test for these gaps before deployment.\" The source describes a benchmark but does not say it is meant for pre-deployment testing. Attribute this to Hugging Face or cut it.",
+        "The plain-language section says the tests \"check things like whether the agent mixes up a spoken letter and a number.\" The source frames these as error types the benchmark surfaces, so attribute them to Hugging Face's description of the benchmark.",
+        "The dek says English-only tests \"miss errors that callers in other languages would meet.\" Keep the attribution to Hugging Face in the dek as well, since the claim comes from its post."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-02T18:36:02.951Z",
+      "verdict": "pass",
+      "notes": [
+        "363 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-02T18:36:12.359Z",
+      "verdict": "done",
+      "notes": [
+        "en: Hugging Face EVA-Multilingual voice agent benchmark (51)",
+        "fr: Hugging Face EVA-Multilingual: tests d'agents vocaux (52)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-02T18:36:14.472Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/bars \"213\""
+      ]
+    }
+  ]
+}

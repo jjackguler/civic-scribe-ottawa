@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "id": "13rc5i1",
+  "slug": {
+    "en": "geotab-on-the-road-commercial-vehicle-series",
+    "fr": "geotab-on-the-road-vehicules-commerciaux"
+  },
+  "createdAt": "2026-12-02T18:32:33.496Z",
+  "updatedAt": "2026-12-02T18:32:33.496Z",
+  "topic": "data",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "lifestyle.capitolhilltimes.com",
+      "title": "Geotab launches Geotab on the Road, a look at how commercial vehicles moved in 2026",
+      "url": "https://lifestyle.capitolhilltimes.com/story/1046336/geotab-launches-geotab-on-the-road-a-look-at-how-commercial-vehicles-moved-in-2026/",
+      "publishedAt": "2026-12-02T16:24:00.000Z",
+      "storyId": "web-9mid2b",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "prnewswire.com",
+      "title": "Geotab launches Geotab on the Road, a look at how commercial vehicles moved in 2026",
+      "url": "https://www.prnewswire.com/news-releases/geotab-launches-geotab-on-the-road-a-look-at-how-commercial-vehicles-moved-in-2026-302955704.html",
+      "publishedAt": "2026-12-02T16:24:00.000Z",
+      "storyId": "web-wvlh7f",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "newswire.ca",
+      "title": "Geotab launches Geotab on the Road, a look at how commercial vehicles moved in 2026",
+      "url": "https://www.newswire.ca/news-releases/geotab-launches-geotab-on-the-road-a-look-at-how-commercial-vehicles-moved-in-2026-804688053.html",
+      "publishedAt": "2026-12-02T16:24:00.000Z",
+      "storyId": "web-13rc5i1",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "wisevoter.com",
+      "title": "Geotab Launches Year-in-Review Video Series",
+      "url": "https://wisevoter.com/world/us/2026/12/02/geotab-launches-fleet-data-video-series",
+      "publishedAt": "2026-12-02T16:24:00.000Z",
+      "storyId": "web-1nd7l1n",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "Newswire.ca",
+      "title": "Geotab launches Geotab on the Road, a look at how commercial vehicles moved in 2026",
+      "url": "https://www.newswire.ca/news-releases/geotab-launches-geotab-on-the-road-a-look-at-how-commercial-vehicles-moved-in-2026-804688053.html",
+      "publishedAt": "2026-12-02T16:24:00.000Z",
+      "storyId": "13rc5i1",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "bars",
+    "en": {
+      "kicker": "Vehicle data",
+      "big": "70.10",
+      "small": "billion miles in Geotab's dataset"
+    },
+    "fr": {
+      "kicker": "Données routières",
+      "big": "70.10",
+      "small": "milliards de miles dans leur jeu de données"
+    }
+  },
+  "en": {
+    "headline": "Geotab launches video series on how commercial vehicles moved in 2026",
+    "news": "Geotab Inc. launched a video series called Geotab on the Road, which uses combined connected-vehicle data to review how commercial vehicles moved in 2026.",
+    "thirty": [
+      "Geotab launched a video series called Geotab on the Road.",
+      "Its first episode uses data from about 6 million connected vehicles and assets.",
+      "The company reports 10.64 billion trips and 70.10 billion miles in its dataset."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Geotab says vehicles in its aggregated dataset travelled 70.10 billion miles (112.82 billion kilometres) and started 10.64 billion trips, about 377 every second.",
+        "by": "Geotab",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Geotab says the busiest hour was 1 p.m. local time on a Wednesday, with 150.5 million trips started, and that Nov. 18 was the busiest day so far, with 46.1 million trips.",
+        "by": "Geotab",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Geotab says the first episode draws on data from about 6 million connected vehicles and assets.",
+        "by": "Geotab",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "unknown": [
+      "How the data was collected, filtered and aggregated.",
+      "Whether the figures are broken out by country or region.",
+      "When later episodes of the series will be released."
+    ],
+    "matters": "The sources describe a company data review, not a change for individuals. They give no direct impact on people, only a picture of commercial vehicle activity as Geotab reports it.",
+    "timeline": [
+      {
+        "when": "Dec. 2, 2026",
+        "text": "Geotab launched Geotab on the Road, according to its release.",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Geotab is a company that collects data from vehicles with connected devices. It has started a video series called Geotab on the Road. [s3]",
+        "The first episode uses combined data from about 6 million vehicles and assets. Geotab says they made 10.64 billion trips. [s4] [s1]"
+      ],
+      "standard": [
+        "Geotab Inc. launched Geotab on the Road, a video series that looks at how commercial vehicles moved in 2026, according to a news release dated Dec. 2, 2026 from Atlanta. [s3]",
+        "A separate outlet reports that the first episode relies on aggregated data from about 6 million connected vehicles and assets. [s4]",
+        "All the figures in the sources come from Geotab's own release, so they are the company's claims. Geotab says vehicles in its dataset travelled 70.10 billion miles (112.82 billion kilometres) across 10.64 billion trips, an average of 377 trips started every second. [s1]",
+        "The company also says the busiest hour was 1 p.m. local time on a Wednesday, with 150.5 million trips started. It says Nov. 18 was the busiest day so far, with 46.1 million trips. [s2]",
+        "The excerpts do not say how the data was gathered. [s4]",
+        "The sources do not describe any effect on drivers, workers or consumers. What is new is a public summary of commercial vehicle activity in 2026, published by the company that holds the data. [s2]",
+        "Readers should treat the totals as Geotab's own figures, since the sources show no independent check. [s1]"
+      ],
+      "expert": [
+        "Geotab reports an aggregated dataset of 70.10 billion miles (112.82 billion kilometres) and 10.64 billion trips, about 377 trip starts per second. [s1]",
+        "Geotab names Wednesday at 1 p.m. local time as the peak hour, with 150.5 million trips started. It names Nov. 18 as the peak day so far, with 46.1 million trips. [s2]",
+        "Geotab puts electric vehicles, plug-in hybrids included, at 3.33% of active devices, or 131,358 devices, for November to date. [s2]"
+      ]
+    },
+    "seoTitle": "Geotab on the Road: commercial vehicle activity in 2026",
+    "dek": "Geotab's first episode draws on data from about 6 million connected vehicles and assets. The company says vehicles travelled 70.10 billion miles across 10.64 billion trips; these are its own figures.",
+    "metaDescription": "Geotab's new video series reviews 2026 commercial vehicle activity using connected-vehicle data. The totals are the company's own figures.",
+    "keywords": [
+      "geotab",
+      "geotab on the road",
+      "commercial vehicles 2026",
+      "connected vehicle data"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Geotab Inc. launched Geotab on the Road, a video series that looks at how commercial vehicles moved in 2026, according to a news release dated Dec. 2, 2026 from Atlanta. [s3]",
+          "A separate outlet reports that the first episode relies on aggregated data from about 6 million connected vehicles and assets. [s4]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "All the figures in the sources come from Geotab's own release, so they are the company's claims. Geotab says vehicles in its dataset travelled 70.10 billion miles (112.82 billion kilometres) across 10.64 billion trips, an average of 377 trips started every second. [s1]",
+          "The company also says the busiest hour was 1 p.m. local time on a Wednesday, with 150.5 million trips started. It says Nov. 18 was the busiest day so far, with 46.1 million trips. [s2]",
+          "The excerpts do not say how the data was gathered. [s4]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources do not describe any effect on drivers, workers or consumers. What is new is a public summary of commercial vehicle activity in 2026, published by the company that holds the data. [s2]",
+          "Readers should treat the totals as Geotab's own figures, since the sources show no independent check. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What did Geotab report about vehicle travel?",
+        "a": "Geotab says vehicles in its dataset travelled 70.10 billion miles (112.82 billion kilometres) across 10.64 billion trips."
+      },
+      {
+        "q": "How many vehicles does the first episode draw on?",
+        "a": "A separate outlet reports that the first episode relies on aggregated data from about 6 million connected vehicles and assets."
+      },
+      {
+        "q": "Are the figures independently verified?",
+        "a": "The figures come from Geotab's own release, and the sources show no independent check, so they are the company's claims."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Geotab lance la série vidéo « Geotab on the Road » sur les véhicules commerciaux en 2026",
+    "news": "Geotab Inc. a lancé une série vidéo intitulée Geotab on the Road, qui s'appuie sur des données combinées de véhicules connectés pour revenir sur les déplacements des véhicules commerciaux en 2026.",
+    "thirty": [
+      "Geotab a lancé une série vidéo intitulée Geotab on the Road.",
+      "Le premier épisode utilise des données d'environ 6 millions de véhicules et d'actifs connectés.",
+      "L'entreprise fait état de 10,64 milliards de trajets et de 70,10 milliards de milles dans son jeu de données."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Geotab affirme que les véhicules de son jeu de données agrégé ont parcouru 70,10 milliards de milles (112,82 milliards de kilomètres) et amorcé 10,64 milliards de trajets, soit environ 377 par seconde.",
+        "by": "Geotab",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Geotab affirme que l'heure la plus occupée a été 1 p.m., heure locale, un mercredi, avec 150,5 millions de trajets amorcés, et que le 18 novembre est la journée la plus occupée jusqu'ici, avec 46,1 millions de trajets.",
+        "by": "Geotab",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Geotab affirme que le premier épisode s'appuie sur les données d'environ 6 millions de véhicules et d'actifs connectés.",
+        "by": "Geotab",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "unknown": [
+      "La manière dont les données ont été recueillies, filtrées et agrégées.",
+      "Si les chiffres sont ventilés par pays ou par région.",
+      "La date de diffusion des prochains épisodes de la série."
+    ],
+    "matters": "Les sources décrivent un bilan de données publié par une entreprise, non un changement pour les particuliers. Elles n'indiquent aucune incidence directe sur les gens, seulement un portrait de l'activité des véhicules commerciaux tel que Geotab le présente.",
+    "timeline": [
+      {
+        "when": "2 décembre 2026",
+        "text": "Geotab a lancé Geotab on the Road, selon son communiqué.",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Geotab est une entreprise qui recueille des données auprès de véhicules munis d'appareils connectés. Elle a lancé une série vidéo intitulée Geotab on the Road. [s3]",
+        "Le premier épisode utilise des données combinées d'environ 6 millions de véhicules et d'actifs. Geotab affirme qu'ils ont effectué 10,64 milliards de trajets. [s4] [s1]"
+      ],
+      "standard": [
+        "Geotab Inc. a lancé Geotab on the Road, une série vidéo qui revient sur les déplacements des véhicules commerciaux en 2026, selon un communiqué daté du 2 décembre 2026, publié d'Atlanta. [s3]",
+        "Un autre média rapporte que le premier épisode repose sur des données agrégées provenant d'environ 6 millions de véhicules et d'actifs connectés. [s4]",
+        "Tous les chiffres des sources proviennent du communiqué de Geotab; ce sont donc les affirmations de l'entreprise. Geotab dit que les véhicules de son jeu de données ont parcouru 70,10 milliards de milles (112,82 milliards de kilomètres) en 10,64 milliards de trajets, soit en moyenne 377 trajets amorcés chaque seconde. [s1]",
+        "L'entreprise ajoute que l'heure la plus occupée a été 1 p.m., heure locale, un mercredi, avec 150,5 millions de trajets amorcés. Elle indique que le 18 novembre est la journée la plus occupée jusqu'ici, avec 46,1 millions de trajets. [s2]",
+        "Les extraits ne précisent pas comment les données ont été recueillies. [s4]",
+        "Les sources ne décrivent aucun effet sur les conducteurs, les travailleurs ou les consommateurs. Le fait nouveau est un résumé public de l'activité des véhicules commerciaux en 2026, publié par l'entreprise qui détient les données. [s2]",
+        "Il faut considérer les totaux comme les chiffres de Geotab, puisque les sources ne montrent aucune vérification indépendante. [s1]"
+      ],
+      "expert": [
+        "Geotab fait état d'un jeu de données agrégé de 70,10 milliards de milles (112,82 milliards de kilomètres) et de 10,64 milliards de trajets, soit environ 377 départs de trajet par seconde. [s1]",
+        "Geotab désigne le mercredi à 1 p.m., heure locale, comme l'heure de pointe, avec 150,5 millions de trajets amorcés. Elle désigne le 18 novembre comme la journée de pointe jusqu'ici, avec 46,1 millions de trajets. [s2]",
+        "Geotab établit la part des véhicules électriques, hybrides rechargeables compris, à 3,33 % des appareils actifs, soit 131,358 appareils, pour novembre jusqu'à maintenant. [s2]"
+      ]
+    },
+    "seoTitle": "Geotab on the Road: véhicules commerciaux en 2026",
+    "dek": "Le premier épisode s'appuie, selon Geotab, sur des données d'environ 6 millions de véhicules et d'actifs connectés. L'entreprise fait état de 70,10 milliards de milles et de 10,64 milliards de trajets.",
+    "metaDescription": "Geotab lance une série vidéo sur l'activité des véhicules commerciaux en 2026…",
+    "keywords": [
+      "geotab",
+      "geotab on the road",
+      "véhicules commerciaux 2026",
+      "données véhicules connectés"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Geotab Inc. a lancé Geotab on the Road, une série vidéo qui revient sur les déplacements des véhicules commerciaux en 2026, selon un communiqué daté du 2 décembre 2026, publié d'Atlanta. [s3]",
+          "Un autre média rapporte que le premier épisode repose sur des données agrégées provenant d'environ 6 millions de véhicules et d'actifs connectés. [s4]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Tous les chiffres des sources proviennent du communiqué de Geotab; ce sont donc les affirmations de l'entreprise. Geotab dit que les véhicules de son jeu de données ont parcouru 70,10 milliards de milles (112,82 milliards de kilomètres) en 10,64 milliards de trajets, soit en moyenne 377 trajets amorcés chaque seconde. [s1]",
+          "L'entreprise ajoute que l'heure la plus occupée a été 1 p.m., heure locale, un mercredi, avec 150,5 millions de trajets amorcés. Elle indique que le 18 novembre est la journée la plus occupée jusqu'ici, avec 46,1 millions de trajets. [s2]",
+          "Les extraits ne précisent pas comment les données ont été recueillies. [s4]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les sources ne décrivent aucun effet sur les conducteurs, les travailleurs ou les consommateurs. Le fait nouveau est un résumé public de l'activité des véhicules commerciaux en 2026, publié par l'entreprise qui détient les données. [s2]",
+          "Il faut considérer les totaux comme les chiffres de Geotab, puisque les sources ne montrent aucune vérification indépendante. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que rapporte Geotab sur les déplacements des véhicules ?",
+        "a": "Geotab affirme que les véhicules de son jeu de données ont parcouru 70,10 milliards de milles (112,82 milliards de kilomètres) en 10,64 milliards de trajets."
+      },
+      {
+        "q": "Sur combien de véhicules repose le premier épisode ?",
+        "a": "Un autre média rapporte que le premier épisode repose sur des données agrégées provenant d'environ 6 millions de véhicules et d'actifs connectés."
+      },
+      {
+        "q": "Les chiffres ont-ils été vérifiés de façon indépendante ?",
+        "a": "Les chiffres proviennent du communiqué de Geotab, et les sources ne montrent aucune vérification indépendante ; ce sont donc les affirmations de l'entreprise."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 185,
+    "fr": 206
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-02T18:31:19.849Z",
+      "verdict": "done",
+      "notes": [
+        "225 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-02T18:31:42.902Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canada, denial not in the sources: \"They also do not give a release schedule for further episodes.\", denial not in the sources: \"Combined data means many vehicles are counted together, not tracked one by one.\".",
+        "Paragraph 4 of \"known\" has no [sN] source marker.",
+        "Too close to prnewswire.com's wording (\"wednesday at 1 p m local time was the…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "Too close to wisevoter.com's wording (\"first episode uses aggregated data from roughly 6 million…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to prnewswire.com's wording (\"3 33 of active devices in november to date…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 2 sentence(s) that still failed:",
+        "cut: \"Geotab says electric vehicles, including plug-in hybrids, made up 3.33% of active devices in November to date, or 131,35\"",
+        "cut: \"On electrification, Geotab says electric vehicles, including plug-in hybrids, were 3.33% of active devices in November t\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-02T18:31:48.056Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'news' paragraph states the series' purpose ('uses combined connected-vehicle data to review how commercial vehicles moved in 2026') as fact. Attribute it to Geotab, as the rest of the piece does.",
+        "Four of the five sources are syndicated copies of the same Geotab release. Say so, rather than presenting them as independent corroboration.",
+        "The 6-million-vehicle figure rests on wisevoter.com (s4), a weaker outlet. Attribute it to Geotab's own statement, which the claimed list already does, and avoid implying independent confirmation.",
+        "The EV share (3.33%, 131,358 devices) appears only in the expert section. Either attribute it to Geotab in the body or leave it out, since it is not in the headline, dek or news section.",
+        "Keep the tone flat. Phrases like 'a picture of commercial vehicle activity' are fine, but avoid adding scale words such as 'record' or 'massive' that the sources do not use."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-02T18:32:21.982Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): 13.",
+        "206 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-02T18:32:31.167Z",
+      "verdict": "done",
+      "notes": [
+        "en: Geotab on the Road: commercial vehicle activity in 2026 (55)",
+        "fr: Geotab on the Road: véhicules commerciaux en 2026 (49)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-02T18:32:33.496Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/bars \"70.10\""
+      ]
+    }
+  ]
+}

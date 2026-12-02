@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "id": "168x5d1",
+  "slug": {
+    "en": "openai-dots-assistant-chatgpt-plus",
+    "fr": "openai-dots-assistant-chatgpt-plus-2"
+  },
+  "createdAt": "2026-12-02T18:35:17.732Z",
+  "updatedAt": "2026-12-02T18:35:17.732Z",
+  "topic": "agents",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "OpenAI",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "storyId": "1yng4it",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "TechCrunch",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "publishedAt": "2026-12-02T14:35:00.000Z",
+      "storyId": "168x5d1",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b3",
+      "path": "/labs/assistants",
+      "title": {
+        "en": "Use AI assistants well",
+        "fr": "Bien utiliser les assistants IA"
+      }
+    }
+  ],
+  "cover": {
+    "color": "night",
+    "motif": "grid",
+    "en": {
+      "kicker": "AI assistants",
+      "big": "Dots",
+      "small": "Proactive assistants reach ChatGPT Plus worldwide."
+    },
+    "fr": {
+      "kicker": "Assistants IA",
+      "big": "Dots",
+      "small": "Assistants proactifs pour ChatGPT Plus."
+    }
+  },
+  "en": {
+    "headline": "OpenAI brings its proactive Dots assistant to ChatGPT Plus users worldwide",
+    "news": "OpenAI says it is expanding dots, its proactive personal assistants, to ChatGPT Plus worldwide and to more plans in Europe; TechCrunch reports a mobile redesign.",
+    "thirty": [
+      "OpenAI is bringing dots, its proactive assistants, to ChatGPT Plus worldwide.",
+      "Availability also widens to the EEA, the UK and Switzerland.",
+      "The mobile app gets a new layout with quicker access to dots."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI says dots now cover Plus, Pro, Business Standard and Business Premium plans around the world, and come switched on by default for ChatGPT Enterprise.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says dots learn what matters to a user, take on ongoing responsibilities and look for ways to help before being asked.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says dots are better at following instructions, remembering how users like to work, and checking in before important actions.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "ChatGPT's mobile app is being updated with a tab for dots, and dots are reaching ChatGPT Plus.",
+        "by": "OpenAI",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "How well dots perform outside OpenAI's own examples.",
+      "Whether and when dots will reach free ChatGPT plans.",
+      "What data dots keep about users to remember their preferences."
+    ],
+    "matters": "For ChatGPT Plus subscribers, dots are now available, according to OpenAI. OpenAI says dots check with users before important actions.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI makes ChatGPT. It says it is now offering \"dots\" to more people. A dot is an AI helper that keeps working on tasks over time and can suggest help before you ask [s1].",
+        "OpenAI says a dot might spot a cheaper price on something you bought and start a refund request after you say yes. Paying Plus users now get dots, and the mobile app has a new layout [s1] [s2]."
+      ],
+      "standard": [
+        "OpenAI says it is bringing dots to ChatGPT Plus worldwide. It says the assistants also reach more plans in the European Economic Area (EEA), the UK and Switzerland [s1].",
+        "TechCrunch reports that OpenAI is rolling out its Dots agent to ChatGPT Plus. The outlet adds that the ChatGPT mobile app gets a new look, including a tab for dots [s2].",
+        "According to OpenAI, dots now cover Plus, Pro, Business Standard and Business Premium plans worldwide. They come switched on by default for ChatGPT Enterprise [s1]. OpenAI describes dots as proactive personal assistants that take on ongoing responsibilities, learn what matters to a user and look for ways to help before being asked [s1].",
+        "OpenAI gives everyday examples. A dot could catch a rise in an internet bill and look for a better deal. It could also watch for apartments that match a budget [s1]. For work, OpenAI says a dot could find a sales lead overnight, flag a bug before a launch, or draft follow-ups to prospects [s1].",
+        "Users can pin favourite features to the tab bar and use a new More tab [s1]. Since dots were introduced in September, OpenAI says it has expanded the family of models behind them and made them faster and more reliable. It says dots are less likely to ask for permission already given, while still checking before important actions [s1]. The sources do not say how dots handle user data, or when free-plan users might get access.",
+        "For people who pay for ChatGPT Plus, the assistant is now on their plan, and users in the EEA, the UK and Switzerland gain wider access, according to OpenAI [s1]. OpenAI says dots ask before important actions, so users stay in control of tasks such as refunds [s1].",
+        "The sources give no independent evaluation of how reliable dots are, so the examples remain OpenAI's claims [s1].",
+        "Our guide says to pick one assistant, learn its features and keep private information out of it [b3]."
+      ],
+      "expert": [
+        "OpenAI says dots are available on Plus, Pro, Business Standard and Business Premium plans globally, with expansion to the EEA, the UK and Switzerland. They are enabled by default on ChatGPT Enterprise [s1].",
+        "TechCrunch's excerpt confirms the Plus rollout and the mobile tab but gives no further detail [s2]."
+      ]
+    },
+    "seoTitle": "OpenAI expands Dots assistant to ChatGPT Plus",
+    "dek": "OpenAI says dots now cover Plus, Pro, Business Standard and Business Premium plans. TechCrunch reports a redesigned mobile app with a tab for dots.",
+    "metaDescription": "OpenAI says its proactive dots assistants now cover ChatGPT Plus and more plans, and that dots ask before important actions.",
+    "keywords": [
+      "openai dots",
+      "chatgpt plus",
+      "proactive ai assistant",
+      "chatgpt mobile app",
+      "chatgpt enterprise"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI says it is bringing dots to ChatGPT Plus worldwide. It says the assistants also reach more plans in the European Economic Area (EEA), the UK and Switzerland [s1].",
+          "TechCrunch reports that OpenAI is rolling out its Dots agent to ChatGPT Plus. The outlet adds that the ChatGPT mobile app gets a new look, including a tab for dots [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "According to OpenAI, dots now cover Plus, Pro, Business Standard and Business Premium plans worldwide. They come switched on by default for ChatGPT Enterprise [s1]. OpenAI describes dots as proactive personal assistants that take on ongoing responsibilities, learn what matters to a user and look for ways to help before being asked [s1].",
+          "OpenAI gives everyday examples. A dot could catch a rise in an internet bill and look for a better deal. It could also watch for apartments that match a budget [s1]. For work, OpenAI says a dot could find a sales lead overnight, flag a bug before a launch, or draft follow-ups to prospects [s1].",
+          "Users can pin favourite features to the tab bar and use a new More tab [s1]. Since dots were introduced in September, OpenAI says it has expanded the family of models behind them and made them faster and more reliable. It says dots are less likely to ask for permission already given, while still checking before important actions [s1]. The sources do not say how dots handle user data, or when free-plan users might get access."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who pay for ChatGPT Plus, the assistant is now on their plan, and users in the EEA, the UK and Switzerland gain wider access, according to OpenAI [s1]. OpenAI says dots ask before important actions, so users stay in control of tasks such as refunds [s1].",
+          "The sources give no independent evaluation of how reliable dots are, so the examples remain OpenAI's claims [s1]."
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Our guide says to pick one assistant, learn its features and keep private information out of it [b3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which plans include dots?",
+        "a": "According to OpenAI, dots now cover Plus, Pro, Business Standard and Business Premium plans worldwide."
+      },
+      {
+        "q": "Do dots ask before important actions?",
+        "a": "OpenAI says dots ask before important actions, such as refunds, so users stay in control of those tasks."
+      },
+      {
+        "q": "Has anyone independently tested how reliable dots are?",
+        "a": "The sources give no independent evaluation of how reliable dots are, so the examples remain OpenAI's claims."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      },
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI étend son assistant proactif Dots aux abonnés de ChatGPT Plus à l'échelle mondiale",
+    "news": "OpenAI affirme étendre les dots, ses assistants personnels proactifs, à ChatGPT Plus dans le monde et à d'autres forfaits en Europe; TechCrunch rapporte une refonte de l'application mobile.",
+    "thirty": [
+      "OpenAI offre ses dots, des assistants proactifs, aux abonnés de ChatGPT Plus partout dans le monde.",
+      "L'offre s'élargit aussi à l'EEA, au UK et à Switzerland.",
+      "L'application mobile adopte une nouvelle disposition qui donne un accès plus rapide aux dots."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI affirme que les dots couvrent désormais les forfaits Plus, Pro, Business Standard et Business Premium dans le monde, et qu'ils sont activés par défaut pour ChatGPT Enterprise.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que les dots apprennent ce qui compte pour l'utilisateur, assument des responsabilités continues et cherchent des façons d'aider avant qu'on le leur demande.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que les dots suivent mieux les directives, retiennent mieux la façon de travailler des utilisateurs et demandent confirmation avant les gestes importants.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "L'application mobile de ChatGPT reçoit une mise à jour avec un onglet pour les dots, et les dots arrivent dans ChatGPT Plus.",
+        "by": "OpenAI",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Le rendement des dots en dehors des exemples fournis par OpenAI.",
+      "Si les dots seront offerts un jour dans les forfaits gratuits de ChatGPT, et quand.",
+      "Les données que conservent les dots sur les utilisateurs pour mémoriser leurs préférences."
+    ],
+    "matters": "Selon OpenAI, les abonnés de ChatGPT Plus ont maintenant accès aux dots. OpenAI affirme que les dots demandent l'accord de l'utilisateur avant les gestes importants.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI est l'entreprise derrière ChatGPT. Elle affirme offrir maintenant des « dots » à plus de gens. Un dot est un assistant IA qui travaille sur des tâches dans la durée et peut proposer son aide avant qu'on la demande [s1].",
+        "OpenAI dit qu'un dot pourrait repérer un meilleur prix sur un article acheté et lancer une demande de remboursement après votre accord. Les abonnés de Plus ont maintenant accès aux dots, et l'application mobile a une nouvelle disposition [s1] [s2]."
+      ],
+      "standard": [
+        "OpenAI affirme offrir les dots aux abonnés de ChatGPT Plus partout dans le monde. Selon l'entreprise, les assistants arrivent aussi dans d'autres forfaits de l'European Economic Area (EEA), du UK et de Switzerland [s1].",
+        "TechCrunch rapporte qu'OpenAI déploie son agent Dots auprès des abonnés de ChatGPT Plus. Le média ajoute que l'application mobile de ChatGPT change d'apparence, avec notamment un onglet pour les dots [s2].",
+        "Selon OpenAI, les dots couvrent désormais les forfaits Plus, Pro, Business Standard et Business Premium dans le monde. Ils sont activés par défaut pour ChatGPT Enterprise [s1]. OpenAI décrit les dots comme des assistants personnels proactifs qui assument des responsabilités continues, apprennent ce qui compte pour l'utilisateur et cherchent des façons d'aider avant qu'on le leur demande [s1].",
+        "OpenAI donne des exemples du quotidien. Un dot pourrait repérer une hausse de la facture d'Internet et chercher une meilleure offre. Il pourrait aussi surveiller les appartements qui correspondent à un budget [s1]. Au travail, OpenAI dit qu'un dot pourrait trouver un client potentiel pendant la nuit, signaler un bogue avant un lancement ou rédiger des relances à des prospects [s1].",
+        "Les utilisateurs peuvent épingler leurs fonctions préférées dans la barre d'onglets et ouvrir un nouvel onglet Plus [s1]. Depuis la présentation des dots en septembre, OpenAI affirme avoir élargi la famille de modèles qui les alimentent et les avoir rendus plus rapides et plus fiables. Selon l'entreprise, les dots demandent moins souvent une permission déjà accordée, tout en confirmant avant les gestes importants [s1]. Les sources ne précisent pas comment les dots traitent les données des utilisateurs, ni quand les abonnés des forfaits gratuits y auront accès.",
+        "Pour les gens qui paient pour ChatGPT Plus, l'assistant fait maintenant partie de leur forfait, et les utilisateurs de l'EEA, du UK et de Switzerland y ont un accès élargi, selon OpenAI [s1]. L'entreprise dit que les dots demandent l'accord avant les gestes importants, de sorte que les utilisateurs gardent la main sur des tâches comme les remboursements [s1].",
+        "Les sources ne contiennent aucune évaluation indépendante de la fiabilité des dots; les exemples restent donc des affirmations d'OpenAI [s1].",
+        "Notre guide conseille de choisir un assistant, d'apprendre ses fonctions et de garder ses données privées pour soi [b3]."
+      ],
+      "expert": [
+        "OpenAI indique que les dots sont offerts sur les forfaits Plus, Pro, Business Standard et Business Premium à l'échelle mondiale, avec une extension à l'EEA, au UK et à Switzerland. Ils sont activés par défaut sur ChatGPT Enterprise [s1].",
+        "L'extrait de TechCrunch confirme le déploiement pour Plus et l'onglet mobile, sans plus de détails [s2]."
+      ]
+    },
+    "seoTitle": "OpenAI étend l'assistant Dots à ChatGPT Plus",
+    "dek": "OpenAI affirme que les dots sont offerts sur les forfaits Plus, Pro, Business Standard et Business Premium. TechCrunch rapporte une refonte de l'application mobile, avec un onglet pour les dots.",
+    "metaDescription": "OpenAI affirme que ses assistants proactifs dots arrivent sur ChatGPT Plus et d'autres forfaits, et qu'ils demandent l'accord avant les gestes importants.",
+    "keywords": [
+      "openai dots",
+      "chatgpt plus",
+      "assistant ia proactif",
+      "application mobile chatgpt",
+      "chatgpt enterprise"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI affirme offrir les dots aux abonnés de ChatGPT Plus partout dans le monde. Selon l'entreprise, les assistants arrivent aussi dans d'autres forfaits de l'European Economic Area (EEA), du UK et de Switzerland [s1].",
+          "TechCrunch rapporte qu'OpenAI déploie son agent Dots auprès des abonnés de ChatGPT Plus. Le média ajoute que l'application mobile de ChatGPT change d'apparence, avec notamment un onglet pour les dots [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Selon OpenAI, les dots couvrent désormais les forfaits Plus, Pro, Business Standard et Business Premium dans le monde. Ils sont activés par défaut pour ChatGPT Enterprise [s1]. OpenAI décrit les dots comme des assistants personnels proactifs qui assument des responsabilités continues, apprennent ce qui compte pour l'utilisateur et cherchent des façons d'aider avant qu'on le leur demande [s1].",
+          "OpenAI donne des exemples du quotidien. Un dot pourrait repérer une hausse de la facture d'Internet et chercher une meilleure offre. Il pourrait aussi surveiller les appartements qui correspondent à un budget [s1]. Au travail, OpenAI dit qu'un dot pourrait trouver un client potentiel pendant la nuit, signaler un bogue avant un lancement ou rédiger des relances à des prospects [s1].",
+          "Les utilisateurs peuvent épingler leurs fonctions préférées dans la barre d'onglets et ouvrir un nouvel onglet Plus [s1]. Depuis la présentation des dots en septembre, OpenAI affirme avoir élargi la famille de modèles qui les alimentent et les avoir rendus plus rapides et plus fiables. Selon l'entreprise, les dots demandent moins souvent une permission déjà accordée, tout en confirmant avant les gestes importants [s1]. Les sources ne précisent pas comment les dots traitent les données des utilisateurs, ni quand les abonnés des forfaits gratuits y auront accès."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les gens qui paient pour ChatGPT Plus, l'assistant fait maintenant partie de leur forfait, et les utilisateurs de l'EEA, du UK et de Switzerland y ont un accès élargi, selon OpenAI [s1]. L'entreprise dit que les dots demandent l'accord avant les gestes importants, de sorte que les utilisateurs gardent la main sur des tâches comme les remboursements [s1].",
+          "Les sources ne contiennent aucune évaluation indépendante de la fiabilité des dots; les exemples restent donc des affirmations d'OpenAI [s1]."
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Notre guide conseille de choisir un assistant, d'apprendre ses fonctions et de garder ses données privées pour soi [b3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels forfaits incluent les dots ?",
+        "a": "Selon OpenAI, les dots couvrent désormais les forfaits Plus, Pro, Business Standard et Business Premium dans le monde."
+      },
+      {
+        "q": "Les dots demandent-ils l'accord avant d'agir ?",
+        "a": "OpenAI affirme que les dots demandent l'accord avant les gestes importants, comme les remboursements, de sorte que les utilisateurs gardent la main."
+      },
+      {
+        "q": "La fiabilité des dots a-t-elle été évaluée de façon indépendante ?",
+        "a": "Les sources ne contiennent aucune évaluation indépendante de la fiabilité des dots; les exemples restent donc des affirmations d'OpenAI."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      },
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 316,
+    "fr": 357
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-02T18:34:01.017Z",
+      "verdict": "done",
+      "notes": [
+        "362 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-02T18:34:23.726Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"These are OpenAI's own illustrations, not tested results.\".",
+        "Paragraph 2 of \"matters\" has no [sN] source marker.",
+        "Too close to OpenAI's wording (\"expanding availability across plans to the european economic area eea the uk…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "Too close to TechCrunch's wording (\"chatgpt mobile app s design with a tab for…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to OpenAI's wording (\"on sale for 300 cheaper check the store s price match policy…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"OpenAI says it has expanded the family of models that power dots since September, and that dots are better at knowing wh\"",
+        "cut: \"It could notice a TV on sale for $300 cheaper, check the store's price-match policy and start a refund request once the \"",
+        "cut: \"OpenAI also says it is rolling out an updated mobile experience for all Plus, Pro and Business users.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-02T18:34:29.759Z",
+      "verdict": "pass",
+      "notes": [
+        "Most of the piece relays OpenAI's own claims about dots. Attribution is present, but the examples (finding leads overnight, flagging bugs, saving money) are OpenAI's marketing illustrations. Say so explicitly in the body, not only in the closing line.",
+        "The phrase 'so users stay in control of tasks such as refunds' goes beyond the source. The source says dots check before important actions and that a refund starts once the user approves. Attribute the control claim to OpenAI or reword it to match the source.",
+        "Privacy is the main human-rights question here, and the sources say nothing about how dots handle user data or what they remember. Give that gap more prominence, and note that the 'remembering how you like to work' feature raises data questions the sources leave open.",
+        "The 'plain' paragraph and the 'thirty' bullets are a little promotional in tone ('Save you money', 'quicker access'). Use neutral verbs such as 'OpenAI says' or 'the update lets users'.",
+        "Mention that the reliability and performance improvements are OpenAI's own description and have not been independently tested, as the 'matters' section does."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-02T18:35:06.496Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): EEE, Suisse, Espace.",
+        "357 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-02T18:35:15.085Z",
+      "verdict": "done",
+      "notes": [
+        "en: OpenAI expands Dots assistant to ChatGPT Plus (45)",
+        "fr: OpenAI étend l'assistant Dots à ChatGPT Plus (44)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-02T18:35:17.732Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/grid \"Dots\""
+      ]
+    }
+  ]
+}

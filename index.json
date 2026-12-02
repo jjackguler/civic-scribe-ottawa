@@ -1,6 +1,162 @@
 {
-  "updatedAt": "2026-12-01T23:15:34.072Z",
+  "updatedAt": "2026-12-02T18:36:14.473Z",
   "items": [
+    {
+      "id": "uvdx5q",
+      "slug": {
+        "en": "hugging-face-eva-multilingual-voice-agents",
+        "fr": "hugging-face-eva-multilingual-agents-vocaux"
+      },
+      "createdAt": "2026-12-02T18:36:14.472Z",
+      "updatedAt": "2026-12-02T18:36:14.472Z",
+      "topic": "applications",
+      "format": "numbers",
+      "outlets": [
+        "Hugging Face"
+      ],
+      "times": [
+        "2026-12-02T15:06:47.000Z"
+      ],
+      "storyIds": [
+        "uvdx5q"
+      ],
+      "cover": {
+        "color": "signal",
+        "motif": "bars",
+        "en": {
+          "kicker": "Voice agents",
+          "big": "213",
+          "small": "enterprise scenarios across nine languages"
+        },
+        "fr": {
+          "kicker": "Agents vocaux",
+          "big": "213",
+          "small": "scénarios d'entreprise en neuf langues"
+        }
+      },
+      "words": 319,
+      "en": {
+        "headline": "Hugging Face releases EVA-Multilingual to test voice agents in 9 languages",
+        "dek": "The extension of EVA-Bench spans 213 enterprise scenarios in English and 8 other languages. Hugging Face says English-only tests miss errors that callers in other languages would meet.",
+        "news": "Hugging Face released EVA-Multilingual, an extension of its EVA-Bench benchmark that tests voice agents on 213 enterprise scenarios in 9 languages, and reports results for six systems.",
+        "matters": "The sources say enterprise voice agents often serve callers in many languages. Hugging Face argues errors such as misgendering a caller or using the wrong level of formality can reduce trust in a service."
+      },
+      "fr": {
+        "headline": "Hugging Face lance EVA-Multilingual pour tester des agents vocaux en 9 langues",
+        "dek": "Cette extension couvre 213 scénarios d'entreprise en anglais et 8 autres langues. Hugging Face affirme que les tests en anglais seuls laissent passer des erreurs que rencontreraient d'autres appelants.",
+        "news": "Hugging Face a lancé EVA-Multilingual, une extension de son banc d'essai EVA-Bench qui teste des agents vocaux sur 213 scénarios d'entreprise en 9 langues, et présente les résultats de six systèmes.",
+        "matters": "Selon les sources, les agents vocaux d'entreprise servent souvent des appelants dans de nombreuses langues. Hugging Face soutient que des erreurs, comme attribuer le mauvais genre à un appelant ou employer un niveau de langue inadéquat, peuvent miner la confiance envers un service."
+      }
+    },
+    {
+      "id": "168x5d1",
+      "slug": {
+        "en": "openai-dots-assistant-chatgpt-plus",
+        "fr": "openai-dots-assistant-chatgpt-plus-2"
+      },
+      "createdAt": "2026-12-02T18:35:17.732Z",
+      "updatedAt": "2026-12-02T18:35:17.732Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "OpenAI",
+        "TechCrunch"
+      ],
+      "times": [
+        "2026-12-02T00:00:00.000Z",
+        "2026-12-02T14:35:00.000Z"
+      ],
+      "storyIds": [
+        "1yng4it",
+        "168x5d1"
+      ],
+      "cover": {
+        "color": "night",
+        "motif": "grid",
+        "en": {
+          "kicker": "AI assistants",
+          "big": "Dots",
+          "small": "Proactive assistants reach ChatGPT Plus worldwide."
+        },
+        "fr": {
+          "kicker": "Assistants IA",
+          "big": "Dots",
+          "small": "Assistants proactifs pour ChatGPT Plus."
+        }
+      },
+      "words": 316,
+      "en": {
+        "headline": "OpenAI brings its proactive Dots assistant to ChatGPT Plus users worldwide",
+        "dek": "OpenAI says dots now cover Plus, Pro, Business Standard and Business Premium plans. TechCrunch reports a redesigned mobile app with a tab for dots.",
+        "news": "OpenAI says it is expanding dots, its proactive personal assistants, to ChatGPT Plus worldwide and to more plans in Europe; TechCrunch reports a mobile redesign.",
+        "matters": "For ChatGPT Plus subscribers, dots are now available, according to OpenAI. OpenAI says dots check with users before important actions."
+      },
+      "fr": {
+        "headline": "OpenAI étend son assistant proactif Dots aux abonnés de ChatGPT Plus à l'échelle mondiale",
+        "dek": "OpenAI affirme que les dots sont offerts sur les forfaits Plus, Pro, Business Standard et Business Premium. TechCrunch rapporte une refonte de l'application mobile, avec un onglet pour les dots.",
+        "news": "OpenAI affirme étendre les dots, ses assistants personnels proactifs, à ChatGPT Plus dans le monde et à d'autres forfaits en Europe; TechCrunch rapporte une refonte de l'application mobile.",
+        "matters": "Selon OpenAI, les abonnés de ChatGPT Plus ont maintenant accès aux dots. OpenAI affirme que les dots demandent l'accord de l'utilisateur avant les gestes importants."
+      }
+    },
+    {
+      "id": "13rc5i1",
+      "slug": {
+        "en": "geotab-on-the-road-commercial-vehicle-series",
+        "fr": "geotab-on-the-road-vehicules-commerciaux"
+      },
+      "createdAt": "2026-12-02T18:32:33.496Z",
+      "updatedAt": "2026-12-02T18:32:33.496Z",
+      "topic": "data",
+      "format": "numbers",
+      "outlets": [
+        "lifestyle.capitolhilltimes.com",
+        "prnewswire.com",
+        "newswire.ca",
+        "wisevoter.com",
+        "Newswire.ca"
+      ],
+      "times": [
+        "2026-12-02T16:24:00.000Z",
+        "2026-12-02T16:24:00.000Z",
+        "2026-12-02T16:24:00.000Z",
+        "2026-12-02T16:24:00.000Z",
+        "2026-12-02T16:24:00.000Z"
+      ],
+      "storyIds": [
+        "web-9mid2b",
+        "web-wvlh7f",
+        "web-13rc5i1",
+        "web-1nd7l1n",
+        "13rc5i1"
+      ],
+      "cover": {
+        "color": "signal",
+        "motif": "bars",
+        "en": {
+          "kicker": "Vehicle data",
+          "big": "70.10",
+          "small": "billion miles in Geotab's dataset"
+        },
+        "fr": {
+          "kicker": "Données routières",
+          "big": "70.10",
+          "small": "milliards de miles dans leur jeu de données"
+        }
+      },
+      "words": 185,
+      "en": {
+        "headline": "Geotab launches video series on how commercial vehicles moved in 2026",
+        "dek": "Geotab's first episode draws on data from about 6 million connected vehicles and assets. The company says vehicles travelled 70.10 billion miles across 10.64 billion trips; these are its own figures.",
+        "news": "Geotab Inc. launched a video series called Geotab on the Road, which uses combined connected-vehicle data to review how commercial vehicles moved in 2026.",
+        "matters": "The sources describe a company data review, not a change for individuals. They give no direct impact on people, only a picture of commercial vehicle activity as Geotab reports it."
+      },
+      "fr": {
+        "headline": "Geotab lance la série vidéo « Geotab on the Road » sur les véhicules commerciaux en 2026",
+        "dek": "Le premier épisode s'appuie, selon Geotab, sur des données d'environ 6 millions de véhicules et d'actifs connectés. L'entreprise fait état de 70,10 milliards de milles et de 10,64 milliards de trajets.",
+        "news": "Geotab Inc. a lancé une série vidéo intitulée Geotab on the Road, qui s'appuie sur des données combinées de véhicules connectés pour revenir sur les déplacements des véhicules commerciaux en 2026.",
+        "matters": "Les sources décrivent un bilan de données publié par une entreprise, non un changement pour les particuliers. Elles n'indiquent aucune incidence directe sur les gens, seulement un portrait de l'activité des véhicules commerciaux tel que Geotab le présente."
+      }
+    },
     {
       "id": "j9xb77",
       "slug": {
