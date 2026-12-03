@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "id": "1omhf7a",
+  "slug": {
+    "en": "gemini-api-mid-conversation-instruction-changes",
+    "fr": "api-gemini-consignes-en-cours-conversation"
+  },
+  "createdAt": "2026-12-03T20:01:26.387Z",
+  "updatedAt": "2026-12-03T20:01:26.387Z",
+  "topic": "agents",
+  "format": "explainer",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Google AI",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "storyId": "1omhf7a",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b2",
+      "path": "/labs/build",
+      "title": {
+        "en": "Build with AI APIs",
+        "fr": "Créer avec les API d'IA"
+      }
+    }
+  ],
+  "cover": {
+    "color": "night",
+    "motif": "grid",
+    "en": {
+      "kicker": "Developer update",
+      "big": "Gemini",
+      "small": "Instructions can change mid-conversation, in preview."
+    },
+    "fr": {
+      "kicker": "Mise à jour",
+      "big": "Gemini",
+      "small": "Consignes modifiables en cours de conversation."
+    }
+  },
+  "en": {
+    "headline": "Google lets developers change Gemini API instructions mid-conversation in preview",
+    "news": "Google AI says developers can now update system instructions or tools mid-conversation in the Gemini API preview, keeping earlier turns cached.",
+    "thirty": [
+      "Google AI announced mid-conversation instruction changes in the Gemini API, in preview.",
+      "Developers add a system_input step at any turn through the Interactions API.",
+      "Google AI says earlier turns stay cached, avoiding reprocessing cost and delay."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google AI says developers using the Interactions API in the Gemini API preview can now change system instructions and tools partway through a conversation.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "When the feature will leave preview.",
+      "How much cost and delay developers will actually save.",
+      "Whether any limit applies to system_input steps per turn, as the excerpt is cut off."
+    ],
+    "matters": "The sources only describe a developer tool. Agents built on the Gemini API can, according to Google AI, change rules and tools mid-session without re-reading the whole conversation. [s1]",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google has added a feature for people who build AI helpers with its Gemini service. These helpers, called agents, can carry on long chats and tasks. [s1]",
+        "Now a developer can change the helper's rules or tools partway through a chat. Google says the system does not have to re-read everything said so far, which it says saves cost and time. [s1]"
+      ],
+      "standard": [
+        "Google AI says mid-conversation changes to system instructions and tools are now available in preview in the Gemini API, through the Interactions API. [s1]",
+        "The company describes the feature as a way for agents to adapt to new rules and tools during a session without re-reading the whole conversation or raising costs. [s1]",
+        "Only Google AI, the announcing party, is the source here, so everything below is its own account. It says long-running agents often work across dozens or hundreds of turns, and that rules, permissions and tools change along the way. Until now, it says, a new system instruction or tool update invalidated the cache. [s1]",
+        "Google AI names two workarounds developers used. One was to put new instructions in a user message, which it says carries less weight and lets users try to imitate them. The other was to rewrite the system instruction or tools, which it says makes the model reprocess the full history, adding cost and latency. [s1]",
+        "Under the new approach, developers send a system_input step at any turn, placed directly before user_input, and pass the previous turn's ID in previous_interaction_id. Google AI says the top-level system_instruction should stay unchanged so the prompt prefix remains valid. Each system_input stays active for the rest of the session, and rules on different topics apply together. [s1]",
+        "Google AI also says each step appears in order when an interaction is retrieved, which it says makes multi-turn agent traces easier to audit and debug. [s1] The excerpt ends before explaining any limit on how many steps can be sent per turn. [s1]",
+        "For people building agents, Google AI says the change cuts the need to choose between instruction weight and cache savings. [s1]",
+        "AI Broadsheet's build page points readers to calling models from their own code, including Gemini, with some Python helpful. [b2]"
+      ],
+      "expert": [
+        "Google AI says system_input steps in the Interactions API, in preview, let developers change system instructions or tools mid-session. The step goes before user_input, with previous_interaction_id set to the prior turn's ID. [s1]",
+        "Google AI says the step has the same authority as the top-level system_instruction and outranks user messages. It says the top-level instruction should stay unchanged so the prefix remains cached. Newer conflicting instructions are favored. [s1]"
+      ]
+    },
+    "seoTitle": "Gemini API lets developers update instructions mid-chat",
+    "dek": "Google AI says the Interactions API now accepts new system instructions or tool changes at any turn without invalidating the prompt cache. The feature is in preview.",
+    "metaDescription": "Google AI says developers can change system instructions and tools mid-conversation in the Gemini API preview, keeping earlier turns cached.",
+    "keywords": [
+      "gemini api",
+      "interactions api",
+      "system instructions",
+      "prompt caching",
+      "ai agents"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google AI says mid-conversation changes to system instructions and tools are now available in preview in the Gemini API, through the Interactions API. [s1]",
+          "The company describes the feature as a way for agents to adapt to new rules and tools during a session without re-reading the whole conversation or raising costs. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only Google AI, the announcing party, is the source here, so everything below is its own account. It says long-running agents often work across dozens or hundreds of turns, and that rules, permissions and tools change along the way. Until now, it says, a new system instruction or tool update invalidated the cache. [s1]",
+          "Google AI names two workarounds developers used. One was to put new instructions in a user message, which it says carries less weight and lets users try to imitate them. The other was to rewrite the system instruction or tools, which it says makes the model reprocess the full history, adding cost and latency. [s1]",
+          "Under the new approach, developers send a system_input step at any turn, placed directly before user_input, and pass the previous turn's ID in previous_interaction_id. Google AI says the top-level system_instruction should stay unchanged so the prompt prefix remains valid. Each system_input stays active for the rest of the session, and rules on different topics apply together. [s1]",
+          "Google AI also says each step appears in order when an interaction is retrieved, which it says makes multi-turn agent traces easier to audit and debug. [s1] The excerpt ends before explaining any limit on how many steps can be sent per turn. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people building agents, Google AI says the change cuts the need to choose between instruction weight and cache savings. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "AI Broadsheet's build page points readers to calling models from their own code, including Gemini, with some Python helpful. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is this feature generally available?",
+        "a": "No. According to Google AI, the feature is in preview in the Gemini API."
+      },
+      {
+        "q": "Why do developers want this change?",
+        "a": "Google AI says rules, permissions and tools change during long-running agent sessions, and until now a new system instruction or tool update invalidated the cache."
+      },
+      {
+        "q": "Which API carries the feature?",
+        "a": "Google AI says the change is available through the Interactions API in the Gemini API."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Google permet de modifier les consignes de l'API Gemini en cours de conversation, en préversion",
+    "news": "Google AI affirme que les développeurs peuvent maintenant modifier les consignes système ou les outils en pleine conversation dans la préversion de l'API Gemini, tout en gardant les tours précédents en cache.",
+    "thirty": [
+      "Google AI a annoncé la modification des consignes en cours de conversation dans l'API Gemini, en préversion.",
+      "Les développeurs ajoutent une étape system_input à n'importe quel tour par l'API Interactions.",
+      "Google AI affirme que les tours précédents restent en cache, ce qui évite des coûts et des délais de retraitement."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google AI affirme que les développeurs qui utilisent l'API Interactions dans la préversion de l'API Gemini peuvent maintenant changer les consignes système et les outils en cours de conversation.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "La date à laquelle la fonction quittera la préversion.",
+      "L'ampleur réelle des économies de coûts et de délais pour les développeurs.",
+      "L'existence d'une limite quant au nombre d'étapes system_input par tour, l'extrait étant tronqué."
+    ],
+    "matters": "Les sources décrivent seulement un outil pour développeurs. Selon Google AI, les agents conçus avec l'API Gemini peuvent changer de règles et d'outils en cours de session sans relire toute la conversation. [s1]",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google a ajouté une fonction pour les gens qui conçoivent des assistants d'IA avec son service Gemini. Ces assistants, appelés agents, peuvent mener de longues conversations et tâches. [s1]",
+        "Un développeur peut maintenant changer les règles ou les outils de l'assistant en cours de route. Google affirme que le système n'a pas à relire tout ce qui a été dit jusque-là, ce qui, selon elle, réduit les coûts et le temps. [s1]"
+      ],
+      "standard": [
+        "Google AI affirme que la modification des consignes système et des outils en cours de conversation est maintenant offerte en préversion dans l'API Gemini, par l'API Interactions. [s1]",
+        "L'entreprise présente cette fonction comme un moyen pour les agents de s'adapter à de nouvelles règles et à de nouveaux outils durant une session, sans relire toute la conversation ni faire grimper les coûts. [s1]",
+        "Google AI, qui fait l'annonce, est la seule source ici; tout ce qui suit relève donc de sa propre version. Elle explique que les agents de longue durée travaillent souvent sur des dizaines, voire des centaines de tours, et que les règles, les permissions et les outils changent en cours de route. Jusqu'ici, dit-elle, une nouvelle consigne système ou une mise à jour des outils invalidait le cache. [s1]",
+        "Google AI nomme deux solutions de contournement employées par les développeurs. La première consistait à placer les nouvelles consignes dans un message d'utilisateur, ce qui, selon elle, leur donne moins de poids et permet aux utilisateurs d'essayer de les imiter. La seconde consistait à réécrire la consigne système ou les outils, ce qui oblige le modèle, dit-elle, à retraiter tout l'historique et ajoute des coûts et de la latence. [s1]",
+        "Avec la nouvelle approche, les développeurs envoient une étape system_input à n'importe quel tour, placée juste avant user_input, et indiquent l'identifiant du tour précédent dans previous_interaction_id. Google AI précise que la system_instruction de premier niveau doit rester inchangée pour que le préfixe de la requête demeure valide. Chaque system_input reste actif pour le reste de la session, et les règles portant sur des sujets différents s'appliquent ensemble. [s1]",
+        "Google AI ajoute que chaque étape apparaît dans l'ordre lorsqu'on récupère une interaction, ce qui, selon elle, facilite la vérification et le débogage des traces d'agents sur plusieurs tours. [s1] L'extrait s'arrête avant d'expliquer toute limite sur le nombre d'étapes pouvant être envoyées par tour. [s1]",
+        "Pour les personnes qui conçoivent des agents, Google AI affirme que ce changement réduit la nécessité de choisir entre le poids des consignes et les économies liées au cache. [s1]",
+        "La page « Créer avec les API d'IA » d'AI Broadsheet invite les lecteurs à appeler des modèles, dont Gemini, depuis leur propre code, un peu de Python étant utile. [b2]"
+      ],
+      "expert": [
+        "Google AI affirme que les étapes system_input de l'API Interactions, en préversion, permettent aux développeurs de modifier les consignes système ou les outils en pleine session. L'étape se place avant user_input, avec previous_interaction_id réglé sur l'identifiant du tour précédent. [s1]",
+        "Google AI affirme que l'étape a la même autorité que la system_instruction de premier niveau et qu'elle l'emporte sur les messages d'utilisateur. Elle précise que la consigne de premier niveau doit rester inchangée pour que le préfixe demeure en cache. Les consignes plus récentes en cas de conflit sont privilégiées. [s1]"
+      ]
+    },
+    "seoTitle": "L'API Gemini permet de modifier les consignes en cours",
+    "dek": "Google AI affirme que l'API Interactions accepte désormais de nouvelles consignes système ou des changements d'outils à chaque tour, sans invalider le cache des requêtes. La fonction est en préversion.",
+    "metaDescription": "Google AI affirme que les développeurs peuvent modifier consignes et outils en cours de conversation dans la préversion de l'API Gemini.",
+    "keywords": [
+      "api gemini",
+      "api interactions",
+      "consignes système",
+      "cache des requêtes",
+      "agents ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google AI affirme que la modification des consignes système et des outils en cours de conversation est maintenant offerte en préversion dans l'API Gemini, par l'API Interactions. [s1]",
+          "L'entreprise présente cette fonction comme un moyen pour les agents de s'adapter à de nouvelles règles et à de nouveaux outils durant une session, sans relire toute la conversation ni faire grimper les coûts. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Google AI, qui fait l'annonce, est la seule source ici; tout ce qui suit relève donc de sa propre version. Elle explique que les agents de longue durée travaillent souvent sur des dizaines, voire des centaines de tours, et que les règles, les permissions et les outils changent en cours de route. Jusqu'ici, dit-elle, une nouvelle consigne système ou une mise à jour des outils invalidait le cache. [s1]",
+          "Google AI nomme deux solutions de contournement employées par les développeurs. La première consistait à placer les nouvelles consignes dans un message d'utilisateur, ce qui, selon elle, leur donne moins de poids et permet aux utilisateurs d'essayer de les imiter. La seconde consistait à réécrire la consigne système ou les outils, ce qui oblige le modèle, dit-elle, à retraiter tout l'historique et ajoute des coûts et de la latence. [s1]",
+          "Avec la nouvelle approche, les développeurs envoient une étape system_input à n'importe quel tour, placée juste avant user_input, et indiquent l'identifiant du tour précédent dans previous_interaction_id. Google AI précise que la system_instruction de premier niveau doit rester inchangée pour que le préfixe de la requête demeure valide. Chaque system_input reste actif pour le reste de la session, et les règles portant sur des sujets différents s'appliquent ensemble. [s1]",
+          "Google AI ajoute que chaque étape apparaît dans l'ordre lorsqu'on récupère une interaction, ce qui, selon elle, facilite la vérification et le débogage des traces d'agents sur plusieurs tours. [s1] L'extrait s'arrête avant d'expliquer toute limite sur le nombre d'étapes pouvant être envoyées par tour. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les personnes qui conçoivent des agents, Google AI affirme que ce changement réduit la nécessité de choisir entre le poids des consignes et les économies liées au cache. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "La page « Créer avec les API d'IA » d'AI Broadsheet invite les lecteurs à appeler des modèles, dont Gemini, depuis leur propre code, un peu de Python étant utile. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Cette fonction est-elle disponible pour tous ?",
+        "a": "Non. Selon Google AI, la fonction est en préversion dans l'API Gemini."
+      },
+      {
+        "q": "Pourquoi les développeurs veulent-ils ce changement ?",
+        "a": "Google AI indique que les règles, les permissions et les outils changent au cours de longues sessions d'agents, et que jusqu'ici une nouvelle consigne système ou une mise à jour des outils invalidait le cache."
+      },
+      {
+        "q": "Quelle API porte cette fonction ?",
+        "a": "Google AI indique que le changement est offert par l'API Interactions, dans l'API Gemini."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 295,
+    "fr": 366
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-03T20:00:47.248Z",
+      "verdict": "done",
+      "notes": [
+        "315 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-03T20:00:59.371Z",
+      "verdict": "fixed",
+      "notes": [
+        "Paragraph 2 of \"matters\" has no [sN] source marker.",
+        "Too close to Google AI's wording (\"mid conversation system instruction and tool changes are available in preview in…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Paragraph 2 of \"matters\" has no [sN] source marker.",
+        "Too close to Google AI's wording (\"top level system instruction and takes precedence over user messages while earlier…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"Google AI says a system_input step carries the same authority as the top-level system instruction and takes precedence o\"",
+        "cut: \"Google AI says that when a newer system_input conflicts with an earlier instruction, the model favors the most recent on\"",
+        "cut: \"The sources say nothing about effects on end users or about pricing, so the practical impact is not yet measured.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-03T20:01:04.790Z",
+      "verdict": "pass",
+      "notes": [
+        "The background line cites [b2], an AI Broadsheet build page that is not among the supplied sources. Either verify it against that page or remove it, because the charter requires every story to name its source.",
+        "The 'matters' and 'plain' passages should keep the Google attribution on the cost and efficiency claims. The sources say Google claims these benefits, not that they are proven.",
+        "The sources are a single official vendor announcement, and the excerpt is cut off. Keep the note that the article relies only on Google's own account and that the per-turn limit is unknown.",
+        "Consider labelling the piece as written with AI assistance and checked against its sources, as the charter requires for work written with AI."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-03T20:01:16.175Z",
+      "verdict": "pass",
+      "notes": [
+        "366 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-03T20:01:22.985Z",
+      "verdict": "done",
+      "notes": [
+        "en: Gemini API lets developers update instructions mid-chat (55)",
+        "fr: L'API Gemini permet de modifier les consignes en cours (54)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-03T20:01:26.387Z",
+      "verdict": "done",
+      "notes": [
+        "format: explainer",
+        "cover: night/grid \"Gemini\""
+      ]
+    }
+  ]
+}

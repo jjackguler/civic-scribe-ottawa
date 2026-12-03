@@ -1,6 +1,100 @@
 {
-  "updatedAt": "2026-12-02T18:36:14.473Z",
+  "updatedAt": "2026-12-03T20:01:26.388Z",
   "items": [
+    {
+      "id": "1omhf7a",
+      "slug": {
+        "en": "gemini-api-mid-conversation-instruction-changes",
+        "fr": "api-gemini-consignes-en-cours-conversation"
+      },
+      "createdAt": "2026-12-03T20:01:26.387Z",
+      "updatedAt": "2026-12-03T20:01:26.387Z",
+      "topic": "agents",
+      "format": "explainer",
+      "outlets": [
+        "Google AI"
+      ],
+      "times": [
+        "2026-12-03T18:00:00.000Z"
+      ],
+      "storyIds": [
+        "1omhf7a"
+      ],
+      "cover": {
+        "color": "night",
+        "motif": "grid",
+        "en": {
+          "kicker": "Developer update",
+          "big": "Gemini",
+          "small": "Instructions can change mid-conversation, in preview."
+        },
+        "fr": {
+          "kicker": "Mise à jour",
+          "big": "Gemini",
+          "small": "Consignes modifiables en cours de conversation."
+        }
+      },
+      "words": 295,
+      "en": {
+        "headline": "Google lets developers change Gemini API instructions mid-conversation in preview",
+        "dek": "Google AI says the Interactions API now accepts new system instructions or tool changes at any turn without invalidating the prompt cache. The feature is in preview.",
+        "news": "Google AI says developers can now update system instructions or tools mid-conversation in the Gemini API preview, keeping earlier turns cached.",
+        "matters": "The sources only describe a developer tool. Agents built on the Gemini API can, according to Google AI, change rules and tools mid-session without re-reading the whole conversation. [s1]"
+      },
+      "fr": {
+        "headline": "Google permet de modifier les consignes de l'API Gemini en cours de conversation, en préversion",
+        "dek": "Google AI affirme que l'API Interactions accepte désormais de nouvelles consignes système ou des changements d'outils à chaque tour, sans invalider le cache des requêtes. La fonction est en préversion.",
+        "news": "Google AI affirme que les développeurs peuvent maintenant modifier les consignes système ou les outils en pleine conversation dans la préversion de l'API Gemini, tout en gardant les tours précédents en cache.",
+        "matters": "Les sources décrivent seulement un outil pour développeurs. Selon Google AI, les agents conçus avec l'API Gemini peuvent changer de règles et d'outils en cours de session sans relire toute la conversation. [s1]"
+      }
+    },
+    {
+      "id": "1fa5qo1",
+      "slug": {
+        "en": "noormohamed-budget-investments-vancouver",
+        "fr": "noormohamed-investissements-budget-vancouver"
+      },
+      "createdAt": "2026-12-03T20:00:36.412Z",
+      "updatedAt": "2026-12-03T20:00:36.412Z",
+      "topic": "policy",
+      "format": "standard",
+      "outlets": [
+        "Ministre de l'IA et de l'Innovation numérique"
+      ],
+      "times": [
+        "2026-12-03T19:00:01.000Z"
+      ],
+      "storyIds": [
+        "1fa5qo1"
+      ],
+      "cover": {
+        "color": "lake",
+        "motif": "rules",
+        "en": {
+          "kicker": "Budget 2026",
+          "big": "Vancouver",
+          "small": "Event to present Budget 2026 investments"
+        },
+        "fr": {
+          "kicker": "Budget 2026",
+          "big": "Vancouver",
+          "small": "Événement pour présenter les investissements"
+        }
+      },
+      "words": 123,
+      "en": {
+        "headline": "Parliamentary secretary Noormohamed to present budget 2026 investments in Vancouver",
+        "dek": "Taleeb Noormohamed, parliamentary secretary to the AI minister, will hold a media event in Vancouver. ISED says it will cover Budget 2026 investments for a healthy and safe future in Colombie-Britannique.",
+        "news": "ISED says Taleeb Noormohamed will hold a Vancouver event on 4 December 2026 to present Budget 2026 investments.",
+        "matters": "People in Colombie-Britannique are the stated focus of the investments, according to ISED. Journalists can register to attend and ask questions."
+      },
+      "fr": {
+        "headline": "Le secrétaire parlementaire Noormohamed présentera à Vancouver les investissements du budget 2026",
+        "dek": "Taleeb Noormohamed, secrétaire parlementaire du ministre de l'IA, tiendra un événement médiatique à Vancouver. ISDE affirme qu'il portera sur les investissements du budget 2026 pour la Colombie-Britannique.",
+        "news": "ISDE indique que Taleeb Noormohamed tiendra un événement à Vancouver le 4 décembre 2026 pour présenter des investissements du budget 2026.",
+        "matters": "Selon ISDE, les investissements visent d'abord les gens de la Colombie-Britannique. Les journalistes peuvent s'inscrire pour assister à l'événement et poser des questions."
+      }
+    },
     {
       "id": "uvdx5q",
       "slug": {

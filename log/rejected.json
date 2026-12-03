@@ -1,5 +1,25 @@
 [
   {
+    "id": "2kp9m0",
+    "at": "2026-12-03T20:01:48.930Z",
+    "stage": "copy",
+    "headline": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "reasons": [
+      "Too close to OpenAI's wording (\"uses a combination of openai models available through daybreak red and daybreak…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to OpenAI's wording (\"through daybreak red and daybreak blue it reviews how business rules and…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "vb81li",
+    "at": "2026-12-03T19:59:29.770Z",
+    "stage": "reporter",
+    "headline": "Parliamentary Secretary Noormohamed to highlight Budget 2026 federal support in Vancouver",
+    "reasons": [
+      "skip: Media advisory only: one official notice of an upcoming event with no announced policy, funding or figures. The sources do not support 120 words of real information."
+    ]
+  },
+  {
     "id": "1d7cib3",
     "at": "2026-12-02T18:33:49.209Z",
     "stage": "translator",

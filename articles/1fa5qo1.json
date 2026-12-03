@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "id": "1fa5qo1",
+  "slug": {
+    "en": "noormohamed-budget-investments-vancouver",
+    "fr": "noormohamed-investissements-budget-vancouver"
+  },
+  "createdAt": "2026-12-03T20:00:36.412Z",
+  "updatedAt": "2026-12-03T20:00:36.412Z",
+  "topic": "policy",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Ministre de l'IA et de l'Innovation numérique",
+      "title": "Le secrétaire parlementaire Noormohamed présentera à Vancouver les mesures de soutien prévues dans le budget fédéral de 2026",
+      "url": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-secretaire-parlementaire-noormohamed-presentera-a-vancouver-les-mesures-de-soutien-prevues-dans-le-budget-federal-de-2026.html",
+      "publishedAt": "2026-12-03T19:00:01.000Z",
+      "storyId": "1fa5qo1",
+      "official": true,
+      "lang": "fr"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "rules",
+    "en": {
+      "kicker": "Budget 2026",
+      "big": "Vancouver",
+      "small": "Event to present Budget 2026 investments"
+    },
+    "fr": {
+      "kicker": "Budget 2026",
+      "big": "Vancouver",
+      "small": "Événement pour présenter les investissements"
+    }
+  },
+  "en": {
+    "headline": "Parliamentary secretary Noormohamed to present budget 2026 investments in Vancouver",
+    "news": "ISED says Taleeb Noormohamed will hold a Vancouver event on 4 December 2026 to present Budget 2026 investments.",
+    "thirty": [
+      "Taleeb Noormohamed will hold an event in Vancouver on 4 december 2026.",
+      "ISED says he will present budget 2026 investments for colombie-Britannique.",
+      "A question period will follow. Media must register with ISED."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "ISED says Taleeb Noormohamed, parliamentary secretary to the AI minister, will hold an event in Vancouver.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The department says the event will present Budget 2026 investments meant to ensure a healthy and safe future in Colombie-Britannique.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The department says the event starts at 11 a.m. Pacific time on 4 December 2026, with a question period afterward.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which specific investments and amounts will be presented.",
+      "Whether any of the measures relate to AI.",
+      "Where exactly the event will take place in Vancouver."
+    ],
+    "matters": "People in Colombie-Britannique are the stated focus of the investments, according to ISED. Journalists can register to attend and ask questions.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "The federal innovation department says an official will speak in Vancouver on 4 December 2026. [s1]",
+        "He is Taleeb Noormohamed, who works with the AI minister. He will present money in the 2026 federal budget meant for Colombie-Britannique. [s1]"
+      ],
+      "standard": [
+        "ISED announced on 3 December 2026 that Taleeb Noormohamed will hold an event in Vancouver. He is the parliamentary secretary to the minister responsible for AI and innovation. [s1]",
+        "According to the notice, he will present Budget 2026 investments aimed at ensuring a healthy and safe future in Colombie-Britannique. The event starts at 11 a.m. Pacific time on 4 December 2026. [s1]",
+        "All the information comes from the department's own media advisory, so every detail is its claim. It says a question period will follow the event. [s1]",
+        "Journalists are asked to register with ISED Media Relations at media@ised-isde.gc.ca to confirm attendance and receive the exact location. [s1]",
+        "The advisory points to a public presentation for people in Colombie-Britannique, and media will be able to ask questions. [s1]"
+      ],
+      "expert": [
+        "The source is an ISED media advisory in French, dated 3 December 2026. It describes an event at 11 a.m. Pacific time, with a question period. [s1]",
+        "Attendance requires registration through ISED Media Relations. [s1]"
+      ]
+    },
+    "seoTitle": "Noormohamed to present Budget 2026 investments in Vancouver",
+    "dek": "Taleeb Noormohamed, parliamentary secretary to the AI minister, will hold a media event in Vancouver. ISED says it will cover Budget 2026 investments for a healthy and safe future in Colombie-Britannique.",
+    "metaDescription": "ISED says Taleeb Noormohamed will present Budget 2026 investments in Vancouver on 4 December, with a question period to follow.",
+    "keywords": [
+      "taleeb noormohamed",
+      "budget 2026 vancouver",
+      "ised media advisory",
+      "colombie-britannique budget investments",
+      "parliamentary secretary ai minister"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "ISED announced on 3 December 2026 that Taleeb Noormohamed will hold an event in Vancouver. He is the parliamentary secretary to the minister responsible for AI and innovation. [s1]",
+          "According to the notice, he will present Budget 2026 investments aimed at ensuring a healthy and safe future in Colombie-Britannique. The event starts at 11 a.m. Pacific time on 4 December 2026. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "All the information comes from the department's own media advisory, so every detail is its claim. It says a question period will follow the event. [s1]",
+          "Journalists are asked to register with ISED Media Relations at media@ised-isde.gc.ca to confirm attendance and receive the exact location. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The advisory points to a public presentation for people in Colombie-Britannique, and media will be able to ask questions. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When does the Vancouver event start?",
+        "a": "According to ISED's media advisory, the event starts at 11 a.m. Pacific time on 4 December 2026. The department says a question period will follow."
+      },
+      {
+        "q": "Who will present the Budget 2026 investments?",
+        "a": "ISED says Taleeb Noormohamed, parliamentary secretary to the minister responsible for AI and innovation, will hold the event and present the investments."
+      },
+      {
+        "q": "How can journalists attend?",
+        "a": "Journalists are asked to register with ISED Media Relations at media@ised-isde.gc.ca to confirm attendance and receive the exact location."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/find-ai-funding",
+        "label": "How to find AI funding in Canada"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Le secrétaire parlementaire Noormohamed présentera à Vancouver les investissements du budget 2026",
+    "news": "ISDE indique que Taleeb Noormohamed tiendra un événement à Vancouver le 4 décembre 2026 pour présenter des investissements du budget 2026.",
+    "thirty": [
+      "Taleeb Noormohamed tiendra un événement à Vancouver le 4 décembre 2026.",
+      "ISDE affirme qu'il y présentera des investissements du budget 2026 pour la colombie-Britannique.",
+      "Une période de questions suivra. Les médias doivent s'inscrire auprès d'ISDE."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "ISDE affirme que Taleeb Noormohamed, secrétaire parlementaire du ministre de l'IA, tiendra un événement à Vancouver.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Le Ministère affirme que l'événement portera sur des investissements du budget 2026 destinés à assurer un avenir sain et sécuritaire en Colombie-Britannique.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Le Ministère indique que l'événement débutera à 11 h, heure du Pacifique, le 4 décembre 2026, et qu'une période de questions suivra.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quels investissements précis et quels montants seront présentés.",
+      "Si certaines des mesures touchent l'IA.",
+      "L'endroit exact où l'événement aura lieu à Vancouver."
+    ],
+    "matters": "Selon ISDE, les investissements visent d'abord les gens de la Colombie-Britannique. Les journalistes peuvent s'inscrire pour assister à l'événement et poser des questions.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Le ministère fédéral de l'Innovation indique qu'un représentant du gouvernement prendra la parole à Vancouver le 4 décembre 2026. [s1]",
+        "Il s'agit de Taleeb Noormohamed, qui travaille auprès du ministre de l'IA. Il présentera des sommes prévues au budget fédéral 2026 pour la Colombie-Britannique. [s1]"
+      ],
+      "standard": [
+        "ISDE a annoncé le 3 décembre 2026 que Taleeb Noormohamed tiendra un événement à Vancouver. Il est secrétaire parlementaire du ministre responsable de l'IA et de l'innovation. [s1]",
+        "Selon l'avis, il y présentera des investissements du budget 2026 qui, d'après le Ministère, doivent contribuer à un avenir « sain et sécuritaire » en Colombie-Britannique. L'événement commencera à 11 h, heure du Pacifique, le 4 décembre 2026. [s1]",
+        "Toute l'information provient de l'avis aux médias du Ministère; chaque détail relève donc de sa version. Le Ministère précise qu'une période de questions suivra l'événement. [s1]",
+        "Les journalistes doivent s'inscrire auprès des Relations avec les médias d'ISDE, à media@ised-isde.gc.ca, pour confirmer leur présence et obtenir le lieu exact. [s1]",
+        "L'avis annonce une présentation publique destinée aux gens de la Colombie-Britannique, et les médias pourront poser des questions. [s1]"
+      ],
+      "expert": [
+        "La source est un avis aux médias d'ISDE, en français, daté du 3 décembre 2026. Il décrit un événement à 11 h, heure du Pacifique, suivi d'une période de questions. [s1]",
+        "La présence à l'événement exige une inscription auprès des Relations avec les médias d'ISDE. [s1]"
+      ]
+    },
+    "seoTitle": "Noormohamed présentera les investissements du budget 2026",
+    "dek": "Taleeb Noormohamed, secrétaire parlementaire du ministre de l'IA, tiendra un événement médiatique à Vancouver. ISDE affirme qu'il portera sur les investissements du budget 2026 pour la Colombie-Britannique.",
+    "metaDescription": "ISDE indique que Taleeb Noormohamed présentera à Vancouver les investissements du budget 2026 le 4 décembre, suivis d'une période de questions.",
+    "keywords": [
+      "taleeb noormohamed",
+      "budget 2026 colombie-britannique",
+      "avis aux médias isde",
+      "investissements budget 2026",
+      "secrétaire parlementaire ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "ISDE a annoncé le 3 décembre 2026 que Taleeb Noormohamed tiendra un événement à Vancouver. Il est secrétaire parlementaire du ministre responsable de l'IA et de l'innovation. [s1]",
+          "Selon l'avis, il y présentera des investissements du budget 2026 qui, d'après le Ministère, doivent contribuer à un avenir « sain et sécuritaire » en Colombie-Britannique. L'événement commencera à 11 h, heure du Pacifique, le 4 décembre 2026. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Toute l'information provient de l'avis aux médias du Ministère; chaque détail relève donc de sa version. Le Ministère précise qu'une période de questions suivra l'événement. [s1]",
+          "Les journalistes doivent s'inscrire auprès des Relations avec les médias d'ISDE, à media@ised-isde.gc.ca, pour confirmer leur présence et obtenir le lieu exact. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "L'avis annonce une présentation publique destinée aux gens de la Colombie-Britannique, et les médias pourront poser des questions. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "À quelle heure commence l'événement à Vancouver?",
+        "a": "Selon l'avis aux médias d'ISDE, l'événement commence à 11 h, heure du Pacifique, le 4 décembre 2026. Le Ministère précise qu'une période de questions suivra."
+      },
+      {
+        "q": "Qui présentera les investissements du budget 2026?",
+        "a": "ISDE indique que Taleeb Noormohamed, secrétaire parlementaire du ministre responsable de l'IA et de l'innovation, tiendra l'événement et présentera ces investissements."
+      },
+      {
+        "q": "Comment les journalistes peuvent-ils assister à l'événement?",
+        "a": "Les journalistes doivent s'inscrire auprès des Relations avec les médias d'ISDE, à media@ised-isde.gc.ca, pour confirmer leur présence et obtenir le lieu exact."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/find-ai-funding",
+        "label": "Trouver du financement en IA au Canada"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 123,
+    "fr": 128
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-03T19:59:39.031Z",
+      "verdict": "done",
+      "notes": [
+        "172 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-03T19:59:57.364Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): 4, 2026, British, Columbia, Economic, Development, Digital, Friday, Artificial, PT, denial not in the sources: \"The notice does not describe any measure or its effect on people.\"."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-03T20:00:02.131Z",
+      "verdict": "pass",
+      "notes": [
+        "Fix casing in the 'thirty' and 'claimed' lines: 'december' should be 'December', and 'colombie-Britannique' should read 'Colombie-Britannique' (or the English 'British Columbia').",
+        "The 'claimed' entries are attributed to 'Ministre de l'IA et de l'Innovation numérique', but the source is an ISED media advisory. Name ISED as the attributed body for consistency with the article text.",
+        "The story rests entirely on one department advisory. Keep the 'every detail is its claim' framing, and avoid implying the investments' content or any AI link beyond what the advisory states.",
+        "The advisory has no amounts or measures, so the piece should not describe what the investments will do for people. Its 'matters' section is reasonable as written because it limits itself to the stated focus.",
+        "Since the story is a short notice, consider adding a line that the exact location and investment details are unknown and will come from ISED registration, as the 'unknown' list already notes."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-03T20:00:24.394Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Too close to Ministre de l'IA et de l'Innovation numérique's wording (\"investissements du budget de 2026 visant a assurer un avenir sain et…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "128 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-03T20:00:34.337Z",
+      "verdict": "done",
+      "notes": [
+        "en: Noormohamed to present Budget 2026 investments in Vancouver (59)",
+        "fr: Noormohamed présentera les investissements du budget 2026 (57)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-03T20:00:36.412Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: lake/rules \"Vancouver\""
+      ]
+    }
+  ]
+}
