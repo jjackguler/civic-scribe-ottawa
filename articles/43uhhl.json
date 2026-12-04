@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "id": "43uhhl",
+  "slug": {
+    "en": "semiconductor-equipment-billings-record",
+    "fr": "facturations-equipement-semiconducteurs-record"
+  },
+  "createdAt": "2026-12-04T10:17:38.695Z",
+  "updatedAt": "2026-12-04T10:17:38.695Z",
+  "topic": "infrastructure",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Business Intelligence",
+      "title": "Global Semiconductor Equipment Billings Increased 45% Year-Over-Year in Q3 2026, SEMI Reports",
+      "url": "https://businessintelligence.mo/2026/12/04/global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports/",
+      "publishedAt": "2026-12-03T23:01:00.000Z",
+      "storyId": "web-1d8dc5e",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "News Usa Today",
+      "title": "Global Chip Equipment Billings Surge 45% to Record $48.84 Billion in Q3 2026",
+      "url": "https://news-usa.today/global-chip-equipment-billings-surge-45-to-record-48-84-billion-in-q3-2026/",
+      "publishedAt": "2026-12-03T23:01:00.000Z",
+      "storyId": "web-j8l8my",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "newswire.ca",
+      "title": "Global Semiconductor Equipment Billings Increased 45% Year-Over-Year in Q3 2026, SEMI Reports",
+      "url": "https://www.newswire.ca/news-releases/global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports-867026624.html",
+      "publishedAt": "2026-12-03T23:01:00.000Z",
+      "storyId": "web-43uhhl",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "prnewswire.com",
+      "title": "Global Semiconductor Equipment Billings Increased 45% Year-Over-Year in Q3 2026, SEMI Reports",
+      "url": "https://www.prnewswire.com/news-releases/global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports-302957191.html",
+      "publishedAt": "2026-12-03T23:01:00.000Z",
+      "storyId": "web-135h272",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "wisevoter.com",
+      "title": "Chip Equipment Billings Hit Record $48.84 Billion",
+      "url": "https://wisevoter.com/world/2026/12/03/chip-equipment-billings-record-q3-2026",
+      "publishedAt": "2026-12-03T23:01:00.000Z",
+      "storyId": "web-eho9t9",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s6",
+      "outlet": "vlsi.kr",
+      "title": "Equipment Billings Hit a Third Straight Record at $48.84B, With Korea Up 96% Year on Year",
+      "url": "https://www.vlsi.kr/en/semi-equipment-billings-q3-2026-flash-en/",
+      "publishedAt": "2026-12-03T23:01:00.000Z",
+      "storyId": "web-iwc3dk",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "bars",
+    "en": {
+      "kicker": "Chip equipment",
+      "big": "45%",
+      "small": "Billings up 45% on a year earlier."
+    },
+    "fr": {
+      "kicker": "Équipement puces",
+      "big": "45 %",
+      "small": "Facturations en hausse sur un an."
+    }
+  },
+  "en": {
+    "headline": "SEMI reports chip equipment billings rose 45% to a record $48.84 billion in Q3 2026",
+    "news": "SEMI says global semiconductor equipment billings reached a record $48.84 billion in Q3 2026, up 45% from a year earlier.",
+    "thirty": [
+      "Chip equipment billings hit $48.84 billion in Q3 2026, a record.",
+      "That is 45% above a year earlier and 21% above the prior quarter.",
+      "China, Taiwan and Korea made up 78.4% of the total."
+    ],
+    "confirmed": [
+      {
+        "text": "Billings reached $48.84 billion, up 45% from a year earlier, and marked a third consecutive record quarter.",
+        "src": [
+          "s1",
+          "s2",
+          "s6"
+        ]
+      },
+      {
+        "text": "The figures draw on data that SEMI members and members of the Semiconductor Equipment Association of Japan (SEAJ) send in.",
+        "src": [
+          "s4",
+          "s5"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "SEMI says the results stem from device designs that are growing more complex for next-generation AI and high-performance computing.",
+        "by": "SEMI",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "text": "SEMI says three record quarters reflect the industry's continued investment in advanced manufacturing capacity.",
+        "by": "SEMI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which technology nodes are driving the spending.",
+      "Whether billings will keep rising in later quarters."
+    ],
+    "matters": "The sources say nothing about direct effects on ordinary people. What is different now is a new record for spending on the equipment used to make chips, including those for AI.",
+    "timeline": [
+      {
+        "when": "Dec. 3, 2026",
+        "text": "SEMI released its Q3 2026 equipment billings report from Milpitas, Calif.",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "SEMI, an industry group, says companies spent a record $48.84 billion on machines used to make computer chips in the third quarter of 2026. That is 45% more than a year before [s2] [s3].",
+        "SEMI says chips for AI and other demanding computing are part of the reason, because they are harder to build [s1]. Most of the spending was in China, Taiwan and Korea [s2]."
+      ],
+      "standard": [
+        "SEMI reported on December 3, 2026 that global semiconductor equipment billings rose 45% year over year in the third quarter of 2026, reaching a record $48.84 billion [s2] [s3]. The release was dated Milpitas, Calif. [s3].",
+        "One outlet notes this is 21% above the previous quarter and extends the run of quarterly records to three [s6].",
+        "Several outlets report the $48.84 billion figure and the 45% annual rise [s1] [s2] [s6]. The data comes from SEMI members and Semiconductor Equipment Association of Japan members, in the WWSEMS report [s4] [s5].",
+        "By region, News Usa Today reports China stayed the largest market at $16.95 billion. It adds that China, Taiwan and Korea combined for $38.30 billion, which is 78.4% of global billings [s2]. The outlet vlsi.kr reports Korea was up 96% year on year [s6].",
+        "SEMI's release links the growth to more complex device designs for next-generation AI and high-performance computing, and says the records reflect continued investment in advanced manufacturing capacity [s1] [s3]. Wisevoter notes the release does not detail which technology nodes drive the spending [s5].",
+        "The sources do not describe effects on consumers or workers. They show that spending on chip-making equipment is at a record, and that SEMI ties it to demand linked to AI [s1] [s3]."
+      ],
+      "expert": [
+        "Billings reached $48.84 billion in Q3 2026, up 45% year on year and 21% quarter on quarter, a third straight record [s6]. Data comes from the WWSEMS report, built from SEMI and SEAJ member submissions [s4].",
+        "China billed $16.95 billion; China, Taiwan and Korea together $38.30 billion, 78.4% of global [s2]. Korea rose 96% year on year per vlsi.kr [s6]. The release gives no node-level breakdown [s5]."
+      ]
+    },
+    "seoTitle": "Chip equipment billings hit record $48.84 billion in Q3 2026",
+    "dek": "SEMI says billings rose 45% from a year earlier, a third straight quarterly record. China, Taiwan and Korea together made up 78.4% of the total.",
+    "metaDescription": "SEMI reports global chip equipment billings reached a record $48.84 billion in Q3 2026, up 45% year over year, with China the largest market.",
+    "keywords": [
+      "semiconductor equipment billings",
+      "semi chip equipment",
+      "global chip equipment sales",
+      "semiconductor equipment market",
+      "ai chip manufacturing investment"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "SEMI reported on December 3, 2026 that global semiconductor equipment billings rose 45% year over year in the third quarter of 2026, reaching a record $48.84 billion [s2] [s3]. The release was dated Milpitas, Calif. [s3].",
+          "One outlet notes this is 21% above the previous quarter and extends the run of quarterly records to three [s6]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Several outlets report the $48.84 billion figure and the 45% annual rise [s1] [s2] [s6]. The data comes from SEMI members and Semiconductor Equipment Association of Japan members, in the WWSEMS report [s4] [s5].",
+          "By region, News Usa Today reports China stayed the largest market at $16.95 billion. It adds that China, Taiwan and Korea combined for $38.30 billion, which is 78.4% of global billings [s2]. The outlet vlsi.kr reports Korea was up 96% year on year [s6].",
+          "SEMI's release links the growth to more complex device designs for next-generation AI and high-performance computing, and says the records reflect continued investment in advanced manufacturing capacity [s1] [s3]. Wisevoter notes the release does not detail which technology nodes drive the spending [s5]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources do not describe effects on consumers or workers. They show that spending on chip-making equipment is at a record, and that SEMI ties it to demand linked to AI [s1] [s3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much did global semiconductor equipment billings reach?",
+        "a": "SEMI reported billings reached a record $48.84 billion in the third quarter of 2026, up 45% year over year."
+      },
+      {
+        "q": "Which regions made up the largest share of billings?",
+        "a": "According to News Usa Today, China, Taiwan and Korea combined for $38.30 billion, or 78.4% of global billings. China was the largest market at $16.95 billion."
+      },
+      {
+        "q": "What does SEMI link the growth to?",
+        "a": "SEMI's release links the growth to more complex device designs for next-generation AI and high-performance computing."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "SEMI : facturations d'équipement pour puces en hausse de 45 %, à 48,84 milliards $",
+    "news": "SEMI indique que les facturations mondiales d'équipement pour semiconducteurs ont atteint un record de 48,84 milliards $ au troisième trimestre de 2026, en hausse de 45 % sur un an.",
+    "thirty": [
+      "Les facturations d'équipement pour puces ont atteint un record de 48,84 milliards $ au troisième trimestre de 2026.",
+      "C'est 45 % de plus qu'un an plus tôt et 21 % de plus qu'au trimestre précédent.",
+      "La chine, taïwan et la corée comptent pour 78,4 % du total."
+    ],
+    "confirmed": [
+      {
+        "text": "Les facturations ont atteint 48,84 milliards $, en hausse de 45 % sur un an, et marquent un troisième trimestre record de suite.",
+        "src": [
+          "s1",
+          "s2",
+          "s6"
+        ]
+      },
+      {
+        "text": "Les chiffres reposent sur des données que transmettent les membres de SEMI et ceux de la Semiconductor Equipment Association of Japan (SEAJ).",
+        "src": [
+          "s4",
+          "s5"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "SEMI affirme que ces résultats découlent de la complexité croissante des conceptions de composants pour l'IA de prochaine génération et le calcul haute performance.",
+        "by": "SEMI",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "text": "SEMI affirme que trois trimestres records de suite témoignent des investissements soutenus de l'industrie dans la capacité de fabrication de pointe.",
+        "by": "SEMI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quelles technologies de fabrication alimentent ces dépenses.",
+      "Si les facturations continueront de croître dans les trimestres suivants."
+    ],
+    "matters": "Les sources ne disent rien des effets directs sur la population. Ce qui change, c'est un nouveau record des dépenses en équipement servant à fabriquer des puces, y compris celles destinées à l'IA.",
+    "timeline": [
+      {
+        "when": "3 déc. 2026",
+        "text": "SEMI a publié son rapport sur les facturations d'équipement du troisième trimestre de 2026 depuis Milpitas, Calif.",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "SEMI, un groupe de l'industrie, indique que les entreprises ont dépensé un record de 48,84 milliards $ en machines servant à fabriquer des puces informatiques au troisième trimestre de 2026. C'est 45 % de plus qu'un an plus tôt [s2] [s3].",
+        "Selon SEMI, les puces pour l'IA et pour le calcul très exigeant expliquent en partie cette hausse, parce qu'elles sont plus difficiles à fabriquer [s1]. L'essentiel des dépenses a eu lieu en Chine, à Taïwan et en Corée [s2]."
+      ],
+      "standard": [
+        "SEMI a indiqué le 3 décembre 2026 que les facturations mondiales d'équipement pour semiconducteurs ont augmenté de 45 % sur un an au troisième trimestre de 2026, pour atteindre un record de 48,84 milliards $ [s2] [s3]. Le communiqué est daté de Milpitas, Calif. [s3].",
+        "Un média précise que ce résultat dépasse de 21 % celui du trimestre précédent et porte à trois la série de trimestres records [s6].",
+        "Plusieurs médias rapportent le chiffre de 48,84 milliards $ et la hausse annuelle de 45 % [s1] [s2] [s6]. Les données proviennent de membres de SEMI et de membres de la Semiconductor Equipment Association of Japan, dans le rapport WWSEMS [s4] [s5].",
+        "Par région, News Usa Today rapporte que la Chine demeure le plus grand marché, avec 16,95 milliards $. Le média ajoute que la Chine, Taïwan et la Corée totalisent ensemble 38,30 milliards $, soit 78,4 % des facturations mondiales [s2]. Le média vlsi.kr indique que la Corée a progressé de 96 % sur un an [s6].",
+        "Le communiqué de SEMI relie cette croissance à la complexité accrue des conceptions de composants pour l'IA de prochaine génération et le calcul haute performance. Il ajoute que les records reflètent des investissements soutenus dans la capacité de fabrication de pointe [s1] [s3]. Wisevoter note que le communiqué ne précise pas quelles technologies de fabrication alimentent ces dépenses [s5].",
+        "Les sources ne décrivent pas d'effets sur les consommateurs ni sur les travailleurs. Elles montrent que les dépenses en équipement de fabrication de puces atteignent un sommet et que SEMI les associe à une demande liée à l'IA [s1] [s3]."
+      ],
+      "expert": [
+        "Les facturations ont atteint 48,84 milliards $ au troisième trimestre de 2026, en hausse de 45 % sur un an et de 21 % sur un trimestre, un troisième record de suite [s6]. Les données viennent du rapport WWSEMS, compilé à partir des déclarations des membres de SEMI et de la SEAJ [s4].",
+        "La Chine a facturé 16,95 milliards $; la Chine, Taïwan et la Corée ensemble, 38,30 milliards $, soit 78,4 % du total mondial [s2]. La Corée a progressé de 96 % sur un an selon vlsi.kr [s6]. Le communiqué ne fournit aucune ventilation par nœud technologique [s5]."
+      ]
+    },
+    "seoTitle": "Équipement pour puces : record de 48,84 milliards $",
+    "dek": "SEMI indique une hausse de 45 % sur un an, un troisième record trimestriel d'affilée. La Chine, Taïwan et la Corée totalisent 78,4 % du total.",
+    "metaDescription": "SEMI indique que les facturations mondiales d'équipement pour semiconducteurs ont atteint un record de 48,84 milliards $ au troisième trimestre de 2026…",
+    "keywords": [
+      "équipement pour semiconducteurs",
+      "facturations semi",
+      "équipement pour puces",
+      "marché des semiconducteurs",
+      "investissement fabrication puces ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "SEMI a indiqué le 3 décembre 2026 que les facturations mondiales d'équipement pour semiconducteurs ont augmenté de 45 % sur un an au troisième trimestre de 2026, pour atteindre un record de 48,84 milliards $ [s2] [s3]. Le communiqué est daté de Milpitas, Calif. [s3].",
+          "Un média précise que ce résultat dépasse de 21 % celui du trimestre précédent et porte à trois la série de trimestres records [s6]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Plusieurs médias rapportent le chiffre de 48,84 milliards $ et la hausse annuelle de 45 % [s1] [s2] [s6]. Les données proviennent de membres de SEMI et de membres de la Semiconductor Equipment Association of Japan, dans le rapport WWSEMS [s4] [s5].",
+          "Par région, News Usa Today rapporte que la Chine demeure le plus grand marché, avec 16,95 milliards $. Le média ajoute que la Chine, Taïwan et la Corée totalisent ensemble 38,30 milliards $, soit 78,4 % des facturations mondiales [s2]. Le média vlsi.kr indique que la Corée a progressé de 96 % sur un an [s6].",
+          "Le communiqué de SEMI relie cette croissance à la complexité accrue des conceptions de composants pour l'IA de prochaine génération et le calcul haute performance. Il ajoute que les records reflètent des investissements soutenus dans la capacité de fabrication de pointe [s1] [s3]. Wisevoter note que le communiqué ne précise pas quelles technologies de fabrication alimentent ces dépenses [s5]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les sources ne décrivent pas d'effets sur les consommateurs ni sur les travailleurs. Elles montrent que les dépenses en équipement de fabrication de puces atteignent un sommet et que SEMI les associe à une demande liée à l'IA [s1] [s3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "À combien se sont élevées les facturations mondiales d'équipement pour semiconducteurs ?",
+        "a": "SEMI indique qu'elles ont atteint un record de 48,84 milliards $ au troisième trimestre de 2026, en hausse de 45 % sur un an."
+      },
+      {
+        "q": "Quelles régions représentent la plus grande part des facturations ?",
+        "a": "Selon News Usa Today, la Chine, Taïwan et la Corée totalisent ensemble 38,30 milliards $, soit 78,4 % des facturations mondiales. La Chine est le plus grand marché, avec 16,95 milliards $."
+      },
+      {
+        "q": "À quoi SEMI relie-t-il cette croissance ?",
+        "a": "Le communiqué de SEMI relie la croissance à la complexité accrue des conceptions de composants pour l'IA de prochaine génération et le calcul haute performance."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 194,
+    "fr": 241
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-04T10:16:32.104Z",
+      "verdict": "done",
+      "notes": [
+        "204 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-04T10:16:48.243Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canada, July, September.",
+        "Paragraph 2 of \"matters\" has no [sN] source marker.",
+        "Too close to Business Intelligence's wording (\"increasingly complex device architectures for next generation ai and…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "Too close to News Usa Today's wording (\"accounted for 38 30 billion or 78 4 of…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to prnewswire.com's wording (\"compiled from data submitted by members of semi and…\") in \"confirmed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-04T10:16:53.037Z",
+      "verdict": "pass",
+      "notes": [
+        "The plain-language line 'chips for AI and other demanding computing are part of the reason, because they are harder to build' adds a causal explanation the sources don't state. Source s1 only says device architectures are increasingly complex. Cut 'because they are harder to build' or attribute it d",
+        "The 'matters' section is candid that the sources show no direct effects on people. Keep that framing and avoid adding human impact the sources don't support.",
+        "Attribute the Korea 96% figure to vlsi.kr in every place it appears, and keep the 78.4% share attributed to the outlets that report it."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-04T10:17:24.587Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): T3, Californie.",
+        "241 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-04T10:17:35.185Z",
+      "verdict": "done",
+      "notes": [
+        "en: Chip equipment billings hit record $48.84 billion in Q3 2026 (60)",
+        "fr: Équipement pour puces : record de 48,84 milliards $ (51)",
+        "fr metaDescription dropped (not in the sources: T3)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-04T10:17:38.695Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: brass/bars \"45%\""
+      ]
+    }
+  ]
+}

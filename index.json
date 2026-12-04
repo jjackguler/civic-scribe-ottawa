@@ -1,6 +1,68 @@
 {
-  "updatedAt": "2026-12-03T20:01:26.388Z",
+  "updatedAt": "2026-12-04T10:17:38.697Z",
   "items": [
+    {
+      "id": "43uhhl",
+      "slug": {
+        "en": "semiconductor-equipment-billings-record",
+        "fr": "facturations-equipement-semiconducteurs-record"
+      },
+      "createdAt": "2026-12-04T10:17:38.695Z",
+      "updatedAt": "2026-12-04T10:17:38.695Z",
+      "topic": "infrastructure",
+      "format": "numbers",
+      "outlets": [
+        "Business Intelligence",
+        "News Usa Today",
+        "newswire.ca",
+        "prnewswire.com",
+        "wisevoter.com",
+        "vlsi.kr"
+      ],
+      "times": [
+        "2026-12-03T23:01:00.000Z",
+        "2026-12-03T23:01:00.000Z",
+        "2026-12-03T23:01:00.000Z",
+        "2026-12-03T23:01:00.000Z",
+        "2026-12-03T23:01:00.000Z",
+        "2026-12-03T23:01:00.000Z"
+      ],
+      "storyIds": [
+        "web-1d8dc5e",
+        "web-j8l8my",
+        "web-43uhhl",
+        "web-135h272",
+        "web-eho9t9",
+        "web-iwc3dk"
+      ],
+      "cover": {
+        "color": "brass",
+        "motif": "bars",
+        "en": {
+          "kicker": "Chip equipment",
+          "big": "45%",
+          "small": "Billings up 45% on a year earlier."
+        },
+        "fr": {
+          "kicker": "Équipement puces",
+          "big": "45 %",
+          "small": "Facturations en hausse sur un an."
+        }
+      },
+      "words": 194,
+      "en": {
+        "headline": "SEMI reports chip equipment billings rose 45% to a record $48.84 billion in Q3 2026",
+        "dek": "SEMI says billings rose 45% from a year earlier, a third straight quarterly record. China, Taiwan and Korea together made up 78.4% of the total.",
+        "news": "SEMI says global semiconductor equipment billings reached a record $48.84 billion in Q3 2026, up 45% from a year earlier.",
+        "matters": "The sources say nothing about direct effects on ordinary people. What is different now is a new record for spending on the equipment used to make chips, including those for AI."
+      },
+      "fr": {
+        "headline": "SEMI : facturations d'équipement pour puces en hausse de 45 %, à 48,84 milliards $",
+        "dek": "SEMI indique une hausse de 45 % sur un an, un troisième record trimestriel d'affilée. La Chine, Taïwan et la Corée totalisent 78,4 % du total.",
+        "news": "SEMI indique que les facturations mondiales d'équipement pour semiconducteurs ont atteint un record de 48,84 milliards $ au troisième trimestre de 2026, en hausse de 45 % sur un an.",
+        "matters": "Les sources ne disent rien des effets directs sur la population. Ce qui change, c'est un nouveau record des dépenses en équipement servant à fabriquer des puces, y compris celles destinées à l'IA."
+      }
+    },
     {
       "id": "1omhf7a",
       "slug": {

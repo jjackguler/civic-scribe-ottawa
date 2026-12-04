@@ -1,5 +1,19 @@
 [
   {
+    "id": "1spc2s6",
+    "at": "2026-12-04T10:18:12.746Z",
+    "stage": "copy",
+    "headline": "More Canadian founders are building at home. The next question is where they sell",
+    "reasons": [
+      "Not in the sources (names or numbers): 40 percent.",
+      "Paragraph 5 of \"known\" has no [sN] source marker.",
+      "Paragraph 2 of \"matters\" has no [sN] source marker.",
+      "Too close to betakit.com's wording (\"founder and ceo of vancouver based ai company caseway…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to betakit.com's wording (\"the share of high potential canadian founders who built…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "2kp9m0",
     "at": "2026-12-03T20:01:48.930Z",
     "stage": "copy",
