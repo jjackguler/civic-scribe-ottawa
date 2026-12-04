@@ -1,5 +1,10 @@
 [
   {
+    "key": "article:43uhhl",
+    "at": "2026-12-04T19:52:06.710Z",
+    "reason": "fact guard / layout check failed twice: scene 3 (clippings): needs 1-3 clips; not in the sources: 45 percent, 78.4 percent, 96 percent, 17, 38, 49. 78.4, Billions, 49"
+  },
+  {
     "key": "story:ki89oo",
     "at": "2026-11-27T03:46:21.024Z",
     "reason": "the writer declined: The sources give only two headlines and one short excerpt. They say Nvidia told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia, as the U.S. tightens export controls to keep AI chips out of China. They contain no numbers, quotes, scope, duration, company statements or details of the rules, so a fair 45-second explainer would need facts we cannot add."
