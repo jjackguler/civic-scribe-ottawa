@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-04T10:17:38.697Z",
+  "updatedAt": "2026-12-04T19:28:59.555Z",
   "items": [
+    {
+      "id": "mfsk3r",
+      "slug": {
+        "en": "noormohamed-budget-2026-vancouver",
+        "fr": "noormohamed-budget-2026-vancouver-2"
+      },
+      "createdAt": "2026-12-04T19:28:59.553Z",
+      "updatedAt": "2026-12-04T19:28:59.553Z",
+      "topic": "policy",
+      "format": "standard",
+      "outlets": [
+        "Minister of AI and Digital Innovation"
+      ],
+      "times": [
+        "2026-12-04T18:15:17.000Z"
+      ],
+      "storyIds": [
+        "mfsk3r"
+      ],
+      "cover": {
+        "color": "lake",
+        "motif": "rules",
+        "en": {
+          "kicker": "Budget 2026",
+          "big": "Noormohamed",
+          "small": "Health and tax measures highlighted in Vancouver"
+        },
+        "fr": {
+          "kicker": "Budget 2026",
+          "big": "Noormohamed",
+          "small": "Santé et fiscalité mises en avant à Vancouver"
+        }
+      },
+      "words": 245,
+      "en": {
+        "headline": "Ottawa says Noormohamed highlighted Budget 2026 health and tax measures in Vancouver",
+        "dek": "The government's release says the Parliamentary Secretary met community members in Vancouver on December 4, 2026. It lists proposed health and tax measures and names no AI measure.",
+        "news": "Ottawa says Parliamentary Secretary Taleeb Noormohamed highlighted proposed Budget 2026 health and tax measures with community members in Vancouver on December 4, 2026.",
+        "matters": "The release uses the word \"proposes\" for each measure. For people in Canada, it points to possible funding for health research, mental health and addictions services, and home care. [s1]"
+      },
+      "fr": {
+        "headline": "Noormohamed met en avant des mesures du budget 2026 à Vancouver, selon Ottawa",
+        "dek": "Selon le communiqué du gouvernement, le secrétaire parlementaire a rencontré la communauté à Vancouver le 4 décembre 2026. Il liste des mesures proposées en santé et en fiscalité, sans mesure d'IA.",
+        "news": "Ottawa affirme que le secrétaire parlementaire Taleeb Noormohamed a présenté, le 4 décembre 2026 à Vancouver, des mesures proposées du budget 2026 en santé et en fiscalité devant des membres de la communauté.",
+        "matters": "Le communiqué emploie le verbe « propose » pour chaque mesure. Pour la population du Canada, il évoque un financement possible pour la recherche en santé, les services de santé mentale et de lutte contre les dépendances, ainsi que les soins à domicile. [s1]"
+      }
+    },
     {
       "id": "43uhhl",
       "slug": {

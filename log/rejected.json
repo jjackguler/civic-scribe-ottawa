@@ -1,5 +1,35 @@
 [
   {
+    "id": "1xiwg61",
+    "at": "2026-12-04T19:31:58.492Z",
+    "stage": "translator",
+    "headline": "Need for quantum-safe encryption isn’t new, tech leaders say, but AI adds new urgency",
+    "reasons": [
+      "attempt 1: The headline must be 40 to 110 characters (it is 114).",
+      "attempt 2: The headline must be 40 to 110 characters (it is 114)."
+    ]
+  },
+  {
+    "id": "1eu1ba5",
+    "at": "2026-12-04T19:31:04.709Z",
+    "stage": "translator",
+    "headline": "Le Bureau de la concurrence se joint à ses homologues du G7 pour discuter de la concurrence dans les marchés liés à l’IA",
+    "reasons": [
+      "attempt 1: missing fields: matters (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+      "attempt 2: Too close to Gouvernement du Canada's wording (\"joint a ses homologues du g7 lors du sommet 2026 des autorites…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "1bdpm60",
+    "at": "2026-12-04T19:29:59.060Z",
+    "stage": "translator",
+    "headline": "Competition Bureau joins G7 counterparts in discussion of competition in AI-related markets",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): Sommet.",
+      "attempt 2: Not in the sources (names or numbers): Sommet."
+    ]
+  },
+  {
     "id": "1spc2s6",
     "at": "2026-12-04T10:18:12.746Z",
     "stage": "copy",

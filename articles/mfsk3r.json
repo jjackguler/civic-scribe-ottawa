@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "id": "mfsk3r",
+  "slug": {
+    "en": "noormohamed-budget-2026-vancouver",
+    "fr": "noormohamed-budget-2026-vancouver-2"
+  },
+  "createdAt": "2026-12-04T19:28:59.553Z",
+  "updatedAt": "2026-12-04T19:28:59.553Z",
+  "topic": "policy",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Minister of AI and Digital Innovation",
+      "title": "Parliamentary Secretary Noormohamed highlights Government of Canada investments from Budget 2026: Masters of our destiny to support a healthy and secure future",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/parliamentary-secretary-noormohamed-highlights-government-of-canada-investments-from-budget-2026-masters-of-our-destiny-to-support-a-healthy-and-se.html",
+      "publishedAt": "2026-12-04T18:15:17.000Z",
+      "storyId": "mfsk3r",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "rules",
+    "en": {
+      "kicker": "Budget 2026",
+      "big": "Noormohamed",
+      "small": "Health and tax measures highlighted in Vancouver"
+    },
+    "fr": {
+      "kicker": "Budget 2026",
+      "big": "Noormohamed",
+      "small": "Santé et fiscalité mises en avant à Vancouver"
+    }
+  },
+  "en": {
+    "headline": "Ottawa says Noormohamed highlighted Budget 2026 health and tax measures in Vancouver",
+    "news": "Ottawa says Parliamentary Secretary Taleeb Noormohamed highlighted proposed Budget 2026 health and tax measures with community members in Vancouver on December 4, 2026.",
+    "thirty": [
+      "Taleeb Noormohamed met community members in Vancouver on December 4, 2026.",
+      "He highlighted proposed Budget 2026 measures on health, mental health and investment.",
+      "The release is the government's own; no outside outlet is cited."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Innovation, Science and Economic Development Canada says Budget 2026 proposes $10 million over two years, starting in 2027–2028, for the Praxis Spinal Cord Institute to develop new treatments.",
+        "by": "Innovation, Science and Economic Development Canada",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The department says the budget proposes to renew Health Canada's Emergency Treatment Fund and extend federal agreements with provinces and territories on mental health, addictions, and home and community care.",
+        "by": "Innovation, Science and Economic Development Canada",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The department says the budget proposes a Productivity Mega Deduction and a Canada Strong Fund to attract global investors.",
+        "by": "Innovation, Science and Economic Development Canada",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The department says Budget 2026 keeps Canada on track to balance day-to-day operating spending with revenues by 2027–2028, a year ahead of schedule.",
+        "by": "Innovation, Science and Economic Development Canada",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether any Budget 2026 measure in this release targets artificial intelligence.",
+      "Whether Parliament will approve the proposed measures as written.",
+      "How much the Productivity Mega Deduction and the Canada Strong Fund would cost or return."
+    ],
+    "matters": "The release uses the word \"proposes\" for each measure. For people in Canada, it points to possible funding for health research, mental health and addictions services, and home care. [s1]",
+    "timeline": [
+      {
+        "when": "December 4, 2026",
+        "text": "Noormohamed meets community members in Vancouver to highlight Budget 2026 measures.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "2027–2028",
+        "text": "Proposed Praxis Spinal Cord Institute funding begins, and the government targets balancing operating spending with revenues.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Canada's government released a statement about its proposed 2026 budget. A junior official, Taleeb Noormohamed, spoke with people in Vancouver on December 4, 2026. [s1]",
+        "The statement lists plans for health research, mental health and addictions services, home care, and tax changes meant to attract investors. The release calls each of them a proposal. [s1]"
+      ],
+      "standard": [
+        "Innovation, Science and Economic Development Canada says Taleeb Noormohamed, who serves under the Minister of Artificial Intelligence and Digital Innovation as Parliamentary Secretary, met community members in Vancouver on December 4, 2026. [s1]",
+        "According to the department, the aim was to highlight key investments from Budget 2026, titled \"Masters of our destiny to support a healthy and secure future.\" [s1]",
+        "Only the government's own release is available, so every point below is its claim. The department says the budget would give the Praxis Spinal Cord Institute $10 million across two years, beginning in 2027–2028, to help develop new treatments. [s1]",
+        "It also says the budget proposes to renew Health Canada's Emergency Treatment Fund and to extend federal funding agreements with provinces and territories for mental health and addictions services, and for home and community care. [s1]",
+        "On the economy, the department says the budget proposes the Productivity Mega Deduction and the Canada Strong Fund to draw global investors. It says the budget keeps Canada on course to balance operating spending with revenues by 2027–2028, a full year early. [s1]",
+        "The excerpt does not name any AI-specific measure. It does not say whether the proposals have passed. [s1]",
+        "The release frames the measures as support for jobs, affordability and health. People who rely on mental health, addictions or home care services could be affected if the proposed agreements are extended. [s1]",
+        "The release is the department's own description. Readers should wait for independent reporting and the final budget text before judging the effects. [s1]"
+      ],
+      "expert": [
+        "The source is a departmental release from Innovation, Science and Economic Development Canada; no independent outlet is supplied. [s1]",
+        "Figures stated: $10 million over two years from 2027–2028 to the Praxis Spinal Cord Institute; operating balance by 2027–2028, a year ahead of schedule; a declining deficit-to-GDP ratio. Proposed tax items are the Productivity Mega Deduction and the Canada Strong Fund. [s1]"
+      ]
+    },
+    "seoTitle": "Noormohamed on Budget 2026 health and tax measures",
+    "dek": "The government's release says the Parliamentary Secretary met community members in Vancouver on December 4, 2026. It lists proposed health and tax measures and names no AI measure.",
+    "metaDescription": "Ottawa says Taleeb Noormohamed highlighted proposed Budget 2026 health and tax measures in Vancouver. The release names no AI measure.",
+    "keywords": [
+      "taleeb noormohamed",
+      "budget 2026 canada",
+      "praxis spinal cord institute",
+      "emergency treatment fund",
+      "canada strong fund"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Innovation, Science and Economic Development Canada says Taleeb Noormohamed, who serves under the Minister of Artificial Intelligence and Digital Innovation as Parliamentary Secretary, met community members in Vancouver on December 4, 2026. [s1]",
+          "According to the department, the aim was to highlight key investments from Budget 2026, titled \"Masters of our destiny to support a healthy and secure future.\" [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only the government's own release is available, so every point below is its claim. The department says the budget would give the Praxis Spinal Cord Institute $10 million across two years, beginning in 2027–2028, to help develop new treatments. [s1]",
+          "It also says the budget proposes to renew Health Canada's Emergency Treatment Fund and to extend federal funding agreements with provinces and territories for mental health and addictions services, and for home and community care. [s1]",
+          "On the economy, the department says the budget proposes the Productivity Mega Deduction and the Canada Strong Fund to draw global investors. It says the budget keeps Canada on course to balance operating spending with revenues by 2027–2028, a full year early. [s1]",
+          "The excerpt does not name any AI-specific measure. It does not say whether the proposals have passed. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The release frames the measures as support for jobs, affordability and health. People who rely on mental health, addictions or home care services could be affected if the proposed agreements are extended. [s1]",
+          "The release is the department's own description. Readers should wait for independent reporting and the final budget text before judging the effects. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What did Ottawa say Noormohamed highlighted?",
+        "a": "According to the government's release, he highlighted key investments from Budget 2026, including proposed health and tax measures, with community members in Vancouver on December 4, 2026."
+      },
+      {
+        "q": "Does the release name any AI measure?",
+        "a": "No. The excerpt does not name any AI-specific measure and does not say whether the proposals have passed."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      },
+      {
+        "path": "/values",
+        "label": "Our values"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Noormohamed met en avant des mesures du budget 2026 à Vancouver, selon Ottawa",
+    "news": "Ottawa affirme que le secrétaire parlementaire Taleeb Noormohamed a présenté, le 4 décembre 2026 à Vancouver, des mesures proposées du budget 2026 en santé et en fiscalité devant des membres de la communauté.",
+    "thirty": [
+      "Taleeb Noormohamed a rencontré des membres de la communauté à Vancouver le 4 décembre 2026.",
+      "Il a mis en avant des mesures proposées du budget 2026 en santé, en santé mentale et en investissement.",
+      "Le communiqué émane du gouvernement lui-même; aucun média externe n'est cité."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Innovation, Science and Economic Development Canada affirme que le budget 2026 propose 10 millions de dollars sur deux ans, à compter de 2027–2028, pour que le Praxis Spinal Cord Institute mette au point de nouveaux traitements.",
+        "by": "Innovation, Science and Economic Development Canada",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Le ministère affirme que le budget propose de renouveler l'Emergency Treatment Fund de Health Canada et de prolonger les ententes fédérales avec les provinces et territoires sur la santé mentale, les dépendances ainsi que les soins à domicile et en milieu comm",
+        "by": "Innovation, Science and Economic Development Canada",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Le ministère affirme que le budget propose une Productivity Mega Deduction et un Canada Strong Fund pour attirer les investisseurs étrangers.",
+        "by": "Innovation, Science and Economic Development Canada",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Le ministère affirme que le budget 2026 maintient le Canada sur la voie d'équilibrer les dépenses de fonctionnement courantes et les revenus d'ici 2027–2028, un an plus tôt que prévu.",
+        "by": "Innovation, Science and Economic Development Canada",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "L'extrait ne dit pas si une mesure du budget 2026 mentionnée dans ce communiqué vise l'intelligence artificielle.",
+      "L'extrait ne dit pas si les mesures proposées seront adoptées telles quelles.",
+      "L'extrait ne précise pas combien coûteraient ou rapporteraient la Productivity Mega Deduction et le Canada Strong Fund."
+    ],
+    "matters": "Le communiqué emploie le verbe « propose » pour chaque mesure. Pour la population du Canada, il évoque un financement possible pour la recherche en santé, les services de santé mentale et de lutte contre les dépendances, ainsi que les soins à domicile. [s1]",
+    "timeline": [
+      {
+        "when": "4 décembre 2026",
+        "text": "Noormohamed rencontre des membres de la communauté à Vancouver pour présenter des mesures du budget 2026.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "2027–2028",
+        "text": "Le financement proposé pour le Praxis Spinal Cord Institute débuterait, et le gouvernement vise l'équilibre entre dépenses de fonctionnement et revenus.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Le gouvernement du Canada a publié un communiqué sur son budget 2026 proposé. Un élu, Taleeb Noormohamed, a parlé avec des gens à Vancouver le 4 décembre 2026. [s1]",
+        "Le communiqué énumère des projets pour la recherche en santé, les services de santé mentale et de lutte contre les dépendances, les soins à domicile et des changements fiscaux destinés à attirer des investisseurs. Il présente chacun comme une proposition. [s1]"
+      ],
+      "standard": [
+        "Innovation, Science and Economic Development Canada affirme que Taleeb Noormohamed, secrétaire parlementaire de la ministre de l'Intelligence artificielle et de l'Innovation numérique, a rencontré des membres de la communauté à Vancouver le 4 décembre 2026. [s1]",
+        "Selon le ministère, l'objectif était de présenter les principaux investissements du budget 2026, intitulé « Masters of our destiny to support a healthy and secure future ». [s1]",
+        "Seul le communiqué du gouvernement est disponible; chacun des points ci-dessous est donc une affirmation de sa part. Le ministère dit que le budget accorderait 10 millions de dollars sur deux ans, à compter de 2027–2028, au Praxis Spinal Cord Institute pour l'aider à mettre au point de nouveaux traitements. [s1]",
+        "Il ajoute que le budget propose de renouveler l'Emergency Treatment Fund de Health Canada et de prolonger les ententes de financement fédérales avec les provinces et territoires pour les services de santé mentale et de lutte contre les dépendances, ainsi que pour les soins à domicile et en milieu communautaire. [s1]",
+        "Sur le plan économique, le ministère indique que le budget propose la Productivity Mega Deduction et le Canada Strong Fund pour attirer les investisseurs étrangers. Il affirme que le budget garde le Canada sur la voie d'équilibrer les dépenses de fonctionnement et les revenus d'ici 2027–2028, une année complète à l'avance. [s1]",
+        "L'extrait ne nomme aucune mesure propre à l'IA. Il ne dit pas si les propositions ont été adoptées. [s1]",
+        "Le communiqué présente les mesures comme un appui à l'emploi, à l'abordabilité et à la santé. Les personnes qui comptent sur des services de santé mentale, de lutte contre les dépendances ou de soins à domicile pourraient être touchées si les ententes proposées sont prolongées. [s1]",
+        "Le communiqué est la description du ministère lui-même. Il vaut mieux attendre des reportages indépendants et le texte final du budget avant de juger des effets. [s1]"
+      ],
+      "expert": [
+        "La source est un communiqué d'Innovation, Science and Economic Development Canada; aucun média indépendant n'est fourni. [s1]",
+        "Chiffres cités: 10 millions de dollars sur deux ans à compter de 2027–2028 pour le Praxis Spinal Cord Institute; équilibre des dépenses de fonctionnement d'ici 2027–2028, un an plus tôt que prévu; un ratio déficit-PIB en baisse. Les mesures fiscales proposées sont la Productivity Mega Deduction et le Canada Strong Fund. [s1]"
+      ]
+    },
+    "seoTitle": "Noormohamed et les mesures du budget 2026",
+    "dek": "Selon le communiqué du gouvernement, le secrétaire parlementaire a rencontré la communauté à Vancouver le 4 décembre 2026. Il liste des mesures proposées en santé et en fiscalité, sans mesure d'IA.",
+    "metaDescription": "Ottawa affirme que Taleeb Noormohamed a présenté des mesures proposées du budget 2026 à Vancouver. Le communiqué ne nomme aucune mesure d'IA.",
+    "keywords": [
+      "taleeb noormohamed",
+      "budget 2026 canada",
+      "praxis spinal cord institute",
+      "emergency treatment fund",
+      "canada strong fund"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Innovation, Science and Economic Development Canada affirme que Taleeb Noormohamed, secrétaire parlementaire de la ministre de l'Intelligence artificielle et de l'Innovation numérique, a rencontré des membres de la communauté à Vancouver le 4 décembre 2026. [s1]",
+          "Selon le ministère, l'objectif était de présenter les principaux investissements du budget 2026, intitulé « Masters of our destiny to support a healthy and secure future ». [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Seul le communiqué du gouvernement est disponible; chacun des points ci-dessous est donc une affirmation de sa part. Le ministère dit que le budget accorderait 10 millions de dollars sur deux ans, à compter de 2027–2028, au Praxis Spinal Cord Institute pour l'aider à mettre au point de nouveaux traitements. [s1]",
+          "Il ajoute que le budget propose de renouveler l'Emergency Treatment Fund de Health Canada et de prolonger les ententes de financement fédérales avec les provinces et territoires pour les services de santé mentale et de lutte contre les dépendances, ainsi que pour les soins à domicile et en milieu communautaire. [s1]",
+          "Sur le plan économique, le ministère indique que le budget propose la Productivity Mega Deduction et le Canada Strong Fund pour attirer les investisseurs étrangers. Il affirme que le budget garde le Canada sur la voie d'équilibrer les dépenses de fonctionnement et les revenus d'ici 2027–2028, une année complète à l'avance. [s1]",
+          "L'extrait ne nomme aucune mesure propre à l'IA. Il ne dit pas si les propositions ont été adoptées. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Le communiqué présente les mesures comme un appui à l'emploi, à l'abordabilité et à la santé. Les personnes qui comptent sur des services de santé mentale, de lutte contre les dépendances ou de soins à domicile pourraient être touchées si les ententes proposées sont prolongées. [s1]",
+          "Le communiqué est la description du ministère lui-même. Il vaut mieux attendre des reportages indépendants et le texte final du budget avant de juger des effets. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que dit Ottawa qu'a mis en avant Noormohamed?",
+        "a": "Selon le communiqué du gouvernement, il a présenté les principaux investissements du budget 2026, dont des mesures proposées en santé et en fiscalité, devant des membres de la communauté à Vancouver le 4 décembre 2026."
+      },
+      {
+        "q": "Le communiqué nomme-t-il une mesure d'IA?",
+        "a": "Non. L'extrait ne nomme aucune mesure propre à l'IA et ne dit pas si les propositions ont été adoptées."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      },
+      {
+        "path": "/values",
+        "label": "Nos valeurs"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 245,
+    "fr": 300
+  },
+  "lens": [
+    "health"
+  ],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-04T19:27:37.217Z",
+      "verdict": "done",
+      "notes": [
+        "241 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-04T19:27:58.310Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"The release describes proposals, not enacted law.\", denial not in the sources: \"These are proposals, not final decisions.\".",
+        "Paragraph 2 of \"matters\" has no [sN] source marker.",
+        "Too close to Minister of AI and Digital Innovation's wording (\"taleeb noormohamed parliamentary secretary to the minister of artificial intelligence and digital…\") in \"article.news\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-04T19:28:02.929Z",
+      "verdict": "pass",
+      "notes": [
+        "The expert section states the 'declining deficit-to-GDP ratio' as a plain fact. The release describes it as a path the budget is 'keeping' Canada on, so attribute it to the department and keep the 'proposes' framing.",
+        "The plain-language section calls Noormohamed a 'junior official'. Use his title, Parliamentary Secretary, instead; the phrase is mildly diminishing.",
+        "The headline ends in lowercase 'ottawa'. Capitalise it as 'Ottawa' to match house style.",
+        "The 'matters' paragraph says the measures are framed as support for 'jobs, affordability and health'. Make clear this is the release's framing, not an independent finding."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-04T19:28:46.815Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Parlement, Sciences, 2027-2028, Santé, denial not in the sources: \"On ne sait pas si une mesure du budget 2026 mentionnée dans ce communiqué vise i\", denial not in the sources: \"On ne sait pas si le Parlement adoptera les mesures proposées telles quelles.\".",
+        "300 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-04T19:28:56.401Z",
+      "verdict": "done",
+      "notes": [
+        "en: Noormohamed on Budget 2026 health and tax measures (50)",
+        "fr: Noormohamed et les mesures du budget 2026 (41)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-04T19:28:59.552Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: lake/rules \"Noormohamed\""
+      ]
+    }
+  ]
+}
