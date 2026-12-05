@@ -1,5 +1,16 @@
 [
   {
+    "id": "1t2qxs1",
+    "at": "2026-12-05T01:25:00.724Z",
+    "stage": "translator",
+    "headline": "Cybersécurité, IA et quantique",
+    "reasons": [
+      "attempt 1: missing fields: thirty (2 lines) (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+      "attempt 2: missing fields: thirty (2 lines) (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+      "attempt 3: missing fields: thirty (2 lines) (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)"
+    ]
+  },
+  {
     "id": "1xiwg61",
     "at": "2026-12-04T19:31:58.492Z",
     "stage": "translator",

@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-04T19:28:59.555Z",
+  "updatedAt": "2026-12-05T01:26:15.330Z",
   "items": [
+    {
+      "id": "7vhumq",
+      "slug": {
+        "en": "sierra-codex-pinecone-internal-ai-platform",
+        "fr": "sierra-codex-pinecone-plateforme-ia-interne"
+      },
+      "createdAt": "2026-12-05T01:26:15.328Z",
+      "updatedAt": "2026-12-05T01:26:15.328Z",
+      "topic": "people",
+      "format": "people",
+      "outlets": [
+        "OpenAI"
+      ],
+      "times": [
+        "2026-12-04T00:00:00.000Z"
+      ],
+      "storyIds": [
+        "7vhumq"
+      ],
+      "cover": {
+        "color": "spruce",
+        "motif": "rings",
+        "en": {
+          "kicker": "Internal AI platform",
+          "big": "90%",
+          "small": "of Sierra staff used it within three months"
+        },
+        "fr": {
+          "kicker": "Compétences",
+          "big": "90 %",
+          "small": "du personnel de Sierra l'utilisait en trois mois"
+        }
+      },
+      "words": 243,
+      "en": {
+        "headline": "OpenAI says Sierra used Codex to build internal AI platform Pinecone",
+        "dek": "OpenAI's customer story says Sierra had a cloud agent running in one week with Codex. It also says more than 90% of Sierra staff used Pinecone within three months of launch.",
+        "news": "OpenAI says Sierra used Codex to build Pinecone, an internal AI platform that more than 90% of Sierra staff used within three months.",
+        "matters": "The sources say nothing about wider effects on workers. What is different now is that OpenAI presents one company's account of using an AI agent for everyday tasks across HR, finance and sales teams."
+      },
+      "fr": {
+        "headline": "OpenAI affirme que Sierra a utilisé Codex pour bâtir la plateforme d'IA interne Pinecone",
+        "dek": "Selon le témoignage client d'OpenAI, Sierra a fait tourner un agent infonuagique en une semaine grâce à Codex. Plus de 90 % du personnel utilisait Pinecone trois mois après le lancement.",
+        "news": "OpenAI affirme que Sierra a utilisé Codex pour créer Pinecone, une plateforme d'IA interne que plus de 90 % du personnel de Sierra utilisait en trois mois.",
+        "matters": "Les sources ne disent rien des effets plus larges sur les travailleurs. Ce qui change, c'est qu'OpenAI présente le récit d'une entreprise qui confie à un agent d'IA des tâches courantes dans les équipes des ressources humaines, des finances et des ventes."
+      }
+    },
     {
       "id": "mfsk3r",
       "slug": {
