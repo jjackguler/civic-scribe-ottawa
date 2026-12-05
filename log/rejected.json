@@ -1,5 +1,14 @@
 [
   {
+    "id": "91t2q1",
+    "at": "2026-12-05T17:55:36.766Z",
+    "stage": "standards",
+    "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "reasons": [
+      "The plain-language section says the labs are upgrading to \"newer, stronger codes\", but the source only says the new standards \"rely on different math principles that do not share the same weaknesses\". Nothing in the sources says they are stronger, so this is an unsupported claim presented as fact."
+    ]
+  },
+  {
     "id": "1ek5jq4",
     "at": "2026-12-05T10:54:35.380Z",
     "stage": "reporter",
