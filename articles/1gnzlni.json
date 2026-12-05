@@ -1,0 +1,351 @@
+{
+  "version": 1,
+  "id": "1gnzlni",
+  "slug": {
+    "en": "apple-core-model-images-and-text",
+    "fr": "apple-core-modele-images-texte"
+  },
+  "createdAt": "2026-12-05T14:55:58.039Z",
+  "updatedAt": "2026-12-05T14:55:58.039Z",
+  "topic": "research",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Apple Machine Learning Research",
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "storyId": "1gnzlni",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "waves",
+    "en": {
+      "kicker": "AI research",
+      "big": "CoRe",
+      "small": "understands and generates images and text"
+    },
+    "fr": {
+      "kicker": "Recherche en IA",
+      "big": "CoRe",
+      "small": "comprend et génère images et texte"
+    }
+  },
+  "en": {
+    "headline": "Apple researchers describe CoRe, one model that learns to understand and generate images and text",
+    "news": "Apple Machine Learning Research describes CoRe, a model that learns shared representations for understanding and generating images and text, and reports a COCO-30K FID of 10.10.",
+    "thirty": [
+      "Apple researchers introduce CoRe, a model for understanding and generating images and text.",
+      "It has 383M parameters and was trained on CC12M from scratch.",
+      "The results are the authors' own claims; no outside check is given."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Apple Machine Learning Research says CoRe has one contextual representation for images and one for text, each shaped by both understanding and generation.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Apple Machine Learning Research says CoRe has 383M parameters, was trained on CC12M, and needs no pretrained language model, text encoder or VAE at inference.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Apple Machine Learning Research says CoRe scores a COCO-30K FID of 10.10, a result it puts on a par with far larger generators that rely on pretrained components.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Apple Machine Learning Research says CoRe generates better in both directions than a representation shaped by understanding alone and then frozen.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether independent researchers can reproduce the reported results.",
+      "Whether or when CoRe will appear in any Apple product."
+    ],
+    "matters": "The source describes research only and states no effect on users. What is different now is that Apple has published a method for building image and text models that need fewer pretrained parts at inference.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Apple researchers have described a new AI model called CoRe. It learns to understand pictures and words, and also to create them, using one shared way of representing each. [s1]",
+        "The team says it is fairly small, at 383M parameters (the adjustable numbers inside a model), and still scores well on an image quality test. These are the team's own results. [s1]"
+      ],
+      "standard": [
+        "Apple Machine Learning Research has published a paper titled \"CoRe: Jointly Learning Contextual Representations for Understanding and Generation.\" The authors are Hangke Sui, Chang Li, Yuyan Li, Mohammad Haris Baig and Daniel Ulbricht. [s1]",
+        "The page notes that Sui is affiliated with the University of Illinois Urbana-Champaign and did the work while at Apple. [s1]",
+        "Only Apple's own research page reports this work, so every result below is the authors' claim. The paper says understanding and generation together shape one representation for images and one for text, trained from scratch. [s1]",
+        "Apple Machine Learning Research says the model has 383M parameters and was trained on CC12M. It says no pretrained language model, text encoder or VAE is needed at inference. It reports that CoRe matches a contrastive-only baseline trained on the same data in global understanding, and reaches COCO-30K FID 10.10. [s1]",
+        "In controlled tests with equal data and architecture, the authors say CoRe produces better results for both text to image and image to text than a representation trained for understanding and then frozen. They say it surpasses the contrastive-only baseline on segmentation, monocular depth and when read by a frozen language model. [s1]",
+        "The paper adds that the model can rank its own samples without extra training, and that both modalities can be distilled to a few steps. It is not stated whether others have tested these results. [s1]",
+        "The excerpt describes a research method and says nothing about products or effects on users. [s1]",
+        "What changes is that a model trained without pretrained parts at inference is reported to compete on image quality. Those figures remain Apple's claims until others check them. [s1]"
+      ],
+      "expert": [
+        "CoRe jointly learns contextual representations for images and text, each read for understanding, conditioning the other modality, and serving as the space where that modality is generated by a continuous flow from Gaussian noise. It has 383M parameters and is trained on CC12M. [s1]",
+        "Reported results: parity with a same-data contrastive-only baseline in global understanding, COCO-30K FID 10.10, and gains over that baseline on an attentive segmentation probe, monocular depth and frozen-language-model readout. Both flows distill to a few steps. [s1]"
+      ]
+    },
+    "seoTitle": "Apple's CoRe model learns to understand and make images",
+    "dek": "Apple says CoRe has 383M parameters, was trained from scratch on CC12M, and reaches a COCO-30K FID of 10.10 without a pretrained language model or text encoder at inference.",
+    "metaDescription": "Apple researchers describe CoRe, a model that learns shared representations for images and text. The results are the authors' own claims…",
+    "keywords": [
+      "apple core model",
+      "image and text generation",
+      "core 383m parameters",
+      "coco-30k fid",
+      "multimodal ai research"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Apple Machine Learning Research has published a paper titled \"CoRe: Jointly Learning Contextual Representations for Understanding and Generation.\" The authors are Hangke Sui, Chang Li, Yuyan Li, Mohammad Haris Baig and Daniel Ulbricht. [s1]",
+          "The page notes that Sui is affiliated with the University of Illinois Urbana-Champaign and did the work while at Apple. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only Apple's own research page reports this work, so every result below is the authors' claim. The paper says understanding and generation together shape one representation for images and one for text, trained from scratch. [s1]",
+          "Apple Machine Learning Research says the model has 383M parameters and was trained on CC12M. It says no pretrained language model, text encoder or VAE is needed at inference. It reports that CoRe matches a contrastive-only baseline trained on the same data in global understanding, and reaches COCO-30K FID 10.10. [s1]",
+          "In controlled tests with equal data and architecture, the authors say CoRe produces better results for both text to image and image to text than a representation trained for understanding and then frozen. They say it surpasses the contrastive-only baseline on segmentation, monocular depth and when read by a frozen language model. [s1]",
+          "The paper adds that the model can rank its own samples without extra training, and that both modalities can be distilled to a few steps. It is not stated whether others have tested these results. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The excerpt describes a research method and says nothing about products or effects on users. [s1]",
+          "What changes is that a model trained without pretrained parts at inference is reported to compete on image quality. Those figures remain Apple's claims until others check them. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many parameters does CoRe have?",
+        "a": "Apple Machine Learning Research says the model has 383M parameters. It was trained on CC12M."
+      },
+      {
+        "q": "Has CoRe's performance been independently verified?",
+        "a": "Only Apple's own research page reports this work, so the results are the authors' claims. The excerpt does not say whether others have tested them."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Des chercheurs d'Apple décrivent CoRe, un modèle qui apprend à comprendre et à générer images et texte",
+    "news": "Apple Machine Learning Research décrit CoRe, un modèle qui apprend des représentations communes pour comprendre et générer des images et du texte, et rapporte un FID de 10,10 sur COCO-30K.",
+    "thirty": [
+      "Des chercheurs d'Apple présentent CoRe, un modèle pour comprendre et générer des images et du texte.",
+      "Il compte 383M paramètres et a été entraîné à partir de zéro sur CC12M.",
+      "Les résultats sont des affirmations des auteurs; aucune vérification externe n'est mentionnée."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Apple Machine Learning Research affirme que CoRe possède une représentation contextuelle pour les images et une pour le texte, chacune façonnée à la fois par la compréhension et par la génération.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Apple Machine Learning Research affirme que CoRe compte 383M paramètres, a été entraîné sur CC12M et n'exige ni modèle de langage préentraîné, ni encodeur de texte, ni VAE à l'inférence.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Apple Machine Learning Research affirme que CoRe obtient un FID de 10,10 sur COCO-30K, un résultat qu'elle juge comparable à celui de générateurs beaucoup plus grands qui s'appuient sur des composants préentraînés.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Apple Machine Learning Research affirme que CoRe génère mieux dans les deux sens qu'une représentation façonnée par la seule compréhension, puis figée.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Des chercheurs indépendants peuvent-ils reproduire les résultats rapportés?",
+      "CoRe sera-t-il intégré à un produit d'Apple, et quand?"
+    ],
+    "matters": "La source décrit uniquement une recherche et n'indique aucun effet pour les utilisateurs. Ce qui change, c'est qu'Apple a publié une méthode pour bâtir des modèles d'images et de texte qui demandent moins de composants préentraînés à l'inférence.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Des chercheurs d'Apple ont décrit un nouveau modèle d'IA appelé CoRe. Il apprend à comprendre les images et les mots, et aussi à les créer, grâce à une représentation commune pour chacun. [s1]",
+        "L'équipe affirme qu'il est assez petit, avec 383M paramètres (les valeurs réglables à l'intérieur d'un modèle), et qu'il obtient quand même un bon score à un test de qualité d'image. Ce sont les résultats de l'équipe elle-même. [s1]"
+      ],
+      "standard": [
+        "Apple Machine Learning Research a publié un article intitulé « CoRe: Jointly Learning Contextual Representations for Understanding and Generation ». Les auteurs sont Hangke Sui, Chang Li, Yuyan Li, Mohammad Haris Baig et Daniel Ulbricht. [s1]",
+        "La page précise que Hangke Sui est rattaché à l'University of Illinois Urbana-Champaign et a réalisé ces travaux pendant qu'il était chez Apple. [s1]",
+        "Seule la page de recherche d'Apple rapporte ces travaux; chaque résultat ci-dessous est donc une affirmation des auteurs. Selon l'article, la compréhension et la génération façonnent ensemble une représentation pour les images et une pour le texte, entraînées à partir de zéro. [s1]",
+        "Apple Machine Learning Research indique que le modèle compte 383M paramètres et a été entraîné sur CC12M. Elle dit qu'aucun modèle de langage préentraîné, encodeur de texte ou VAE n'est nécessaire à l'inférence. Elle rapporte que CoRe égale, en compréhension globale, une base de comparaison purement contrastive entraînée sur les mêmes données, et qu'il atteint un FID de 10,10 sur COCO-30K. [s1]",
+        "Dans des comparaisons contrôlées, à données et architecture égales, les auteurs affirment que CoRe donne de meilleurs résultats, du texte à l'image comme de l'image au texte, qu'une représentation entraînée pour la compréhension, puis figée. Ils disent qu'il dépasse la base purement contrastive en segmentation, en profondeur monoculaire et lorsqu'il est lu par un modèle de langage figé. [s1]",
+        "L'article ajoute que le modèle peut classer ses propres échantillons sans entraînement supplémentaire, et que les deux modalités peuvent être distillées en quelques étapes. Le texte ne dit pas si d'autres ont mis ces résultats à l'épreuve. [s1]",
+        "L'extrait décrit une méthode de recherche et ne dit rien des produits ni des effets pour les utilisateurs. [s1]",
+        "Selon les auteurs, un modèle entraîné sans composants préentraînés à l'inférence rivalise sur la qualité d'image. Ces chiffres demeurent des affirmations d'Apple; la source ne mentionne aucune vérification externe. [s1]"
+      ],
+      "expert": [
+        "CoRe apprend conjointement des représentations contextuelles pour les images et le texte, chacune lue pour la compréhension, conditionnant l'autre modalité et servant d'espace où cette modalité est générée par un flux continu à partir d'un bruit gaussien. Il compte 383M paramètres et est entraîné sur CC12M. [s1]",
+        "Résultats rapportés: parité avec une base purement contrastive entraînée sur les mêmes données en compréhension globale, FID de 10,10 sur COCO-30K, et gains sur cette base avec une sonde de segmentation attentive, en profondeur monoculaire et en lecture par un modèle de langage figé. Les deux flux se distillent en quelques étapes. [s1]"
+      ]
+    },
+    "seoTitle": "CoRe, modèle d'Apple pour comprendre et générer des images",
+    "dek": "Apple indique que CoRe compte 383M paramètres, a été entraîné à partir de zéro sur CC12M et atteint un FID de 10,10 sur COCO-30K, sans modèle de langage préentraîné à l'inférence.",
+    "metaDescription": "Des chercheurs d'Apple décrivent CoRe, un modèle à représentations communes pour images et texte. Ces résultats sont les affirmations des auteurs…",
+    "keywords": [
+      "modèle core apple",
+      "génération d'images et de texte",
+      "core 383m paramètres",
+      "fid coco-30k",
+      "recherche ia multimodale"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Apple Machine Learning Research a publié un article intitulé « CoRe: Jointly Learning Contextual Representations for Understanding and Generation ». Les auteurs sont Hangke Sui, Chang Li, Yuyan Li, Mohammad Haris Baig et Daniel Ulbricht. [s1]",
+          "La page précise que Hangke Sui est rattaché à l'University of Illinois Urbana-Champaign et a réalisé ces travaux pendant qu'il était chez Apple. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Seule la page de recherche d'Apple rapporte ces travaux; chaque résultat ci-dessous est donc une affirmation des auteurs. Selon l'article, la compréhension et la génération façonnent ensemble une représentation pour les images et une pour le texte, entraînées à partir de zéro. [s1]",
+          "Apple Machine Learning Research indique que le modèle compte 383M paramètres et a été entraîné sur CC12M. Elle dit qu'aucun modèle de langage préentraîné, encodeur de texte ou VAE n'est nécessaire à l'inférence. Elle rapporte que CoRe égale, en compréhension globale, une base de comparaison purement contrastive entraînée sur les mêmes données, et qu'il atteint un FID de 10,10 sur COCO-30K. [s1]",
+          "Dans des comparaisons contrôlées, à données et architecture égales, les auteurs affirment que CoRe donne de meilleurs résultats, du texte à l'image comme de l'image au texte, qu'une représentation entraînée pour la compréhension, puis figée. Ils disent qu'il dépasse la base purement contrastive en segmentation, en profondeur monoculaire et lorsqu'il est lu par un modèle de langage figé. [s1]",
+          "L'article ajoute que le modèle peut classer ses propres échantillons sans entraînement supplémentaire, et que les deux modalités peuvent être distillées en quelques étapes. Le texte ne dit pas si d'autres ont mis ces résultats à l'épreuve. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "L'extrait décrit une méthode de recherche et ne dit rien des produits ni des effets pour les utilisateurs. [s1]",
+          "Selon les auteurs, un modèle entraîné sans composants préentraînés à l'inférence rivalise sur la qualité d'image. Ces chiffres demeurent des affirmations d'Apple; la source ne mentionne aucune vérification externe. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de paramètres compte CoRe ?",
+        "a": "Apple Machine Learning Research indique que le modèle compte 383M paramètres. Il a été entraîné sur CC12M."
+      },
+      {
+        "q": "Les performances de CoRe ont-elles été vérifiées par des tiers ?",
+        "a": "Seule la page de recherche d'Apple rapporte ces travaux, donc les résultats sont des affirmations des auteurs. L'extrait ne dit pas si d'autres les ont testés."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 268,
+    "fr": 301
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-05T14:54:57.279Z",
+      "verdict": "done",
+      "notes": [
+        "272 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-05T14:55:20.468Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canada.",
+        "Too close to Apple Machine Learning Research's wording (\"reaches coco 30k fid 10 10 comparable to much larger generators built…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-05T14:55:24.761Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states the model's capabilities as settled fact. Consider attributing it, e.g. \"Apple researchers describe CoRe, a model they say learns to understand and generate images and text\", to match the claimed-results framing in the body.",
+        "The 'plain' summary says the model 'still scores well on an image quality test'. This is an evaluative phrase. Keep it tied to the reported COCO-30K FID figure and Apple's attribution.",
+        "'Puts on a par with far larger generators' is a looser paraphrase of the source's 'comparable to much larger generators built on pretrained components'. Use the source's wording, and keep the qualifier that the comparison rests on pretrained components.",
+        "The 'matters' line says Apple has published a method that needs 'fewer pretrained parts'. The source supports only that no pretrained parts are needed at inference. Say that precisely."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-05T14:55:48.684Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Ces chiffres restent des affirmations Apple tant que autres ne les ont pas vérif\".",
+        "301 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-05T14:55:55.344Z",
+      "verdict": "done",
+      "notes": [
+        "en: Apple's CoRe model learns to understand and make images (55)",
+        "fr: CoRe, modèle d'Apple pour comprendre et générer des images (58)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-05T14:55:58.038Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/waves \"CoRe\""
+      ]
+    }
+  ]
+}
