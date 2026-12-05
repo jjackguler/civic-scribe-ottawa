@@ -12,7 +12,7 @@ import { originalSection } from "../../src/lib/originals-types";
 import { mergeRewrite, shapeDraft, unwrapDraft, type Draft } from "./shape";
 import { editorialGate } from "../../src/lib/editorial";
 import { upsettingReasons } from "./upsetting";
-import { clip, publishedWords, sourceText, briefPrompt, trimDraft, copyProblems, type Event } from "./roles";
+import { clip, publishedWords, sourceText, briefPrompt, trimDraft, copyProblems, fitDraft, fallbackCover, type Event } from "./roles";
 import { DEFAULT_DIRECTIVES, parseDirectives, directivesPrompt, matchesTopic, bannedBy, targetRoom, torontoClock, loadDirectives } from "./directives";
 import { pickBrief, pickEvents, splitForReporting } from "./pick";
 import { parseJson } from "./models";
@@ -182,6 +182,28 @@ test("the trim gives up when the headline fails or too much would go", () => {
   // more than a third of the words
   const heavy = `${P} The model runs on a single laptop GPU with 16 GB of memory, the company said, and companies with more than 50 employees need a commercial licence to use it at work [s1].`;
   assert.equal(trimDraft(trimBase([heavy, heavy, heavy, heavy, P, P]), TRIM_EVENT), null);
+});
+
+test("fitDraft shortens a headline over 110 characters instead of losing the story", () => {
+  const long = "Need for quantum-safe encryption isn't new, tech leaders say, but AI adds new urgency to the work in Canada";
+  const d = fitDraft({ ...trimBase([P, P, P, P, P, P]), headline: long + " now" }, TRIM_EVENT);
+  assert.ok(d.headline.length <= 110 && d.headline.length >= 40, d.headline);
+  assert.ok(long.startsWith(d.headline));
+  assert.ok(!copyProblems(d, TRIM_EVENT, "en").style.some(x => x.includes("headline must be")));
+});
+test("fitDraft gives a lone outlet's marker back to a paragraph that lost it, never with several outlets", () => {
+  const one = { ...TRIM_EVENT, sources: TRIM_EVENT.sources.slice(0, 1) };
+  const d = fitDraft(trimBase([P, P, P, P, P, "This paragraph lost its marker."]), one);
+  assert.ok(d.sections[0].paras[5].endsWith(`[${one.sources[0].key}]`));
+  const two = { ...TRIM_EVENT, sources: [...TRIM_EVENT.sources, { ...TRIM_EVENT.sources[0], key: "s2", outlet: "Other outlet" }], excerpts: [...TRIM_EVENT.excerpts, ""] };
+  const many = fitDraft(trimBase([P, "No marker here."]), two);
+  assert.equal(many.sections[0].paras[1], "No marker here.");
+});
+test("the fallback cover has a topic motif and a short line under the big word", () => {
+  const d = trimBase([P, P, P, P, P, P]);
+  const c = fallbackCover({ ...TRIM_EVENT, topic: "agents" }, { ...d, thirty: ["Northwind Labs released Aurora-2 for Canadian schools [s1]."] }, d);
+  assert.equal(c.motif, "network");
+  assert.ok(c.en.small && !c.en.small.includes("[s1]") && c.en.small.length <= 64);
 });
 
 console.log("slugs");

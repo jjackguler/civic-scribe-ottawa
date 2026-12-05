@@ -1,0 +1,56 @@
+# Newsroom clock: starts the Newsroom every 30 minutes, because GitHub's own
+# schedule does not. The Newsroom's cron ("11,41 * * * *") should give 48 runs a
+# day; in practice GitHub dropped most of them (late Nov to early Dec 2026:
+# 1 to 3 runs a day), so most days had no news.
+#
+# How it works: one job stays awake for about 5 h 40 min and dispatches
+# newsroom.yml every 30 minutes (workflow_dispatch is one of the two events
+# GITHUB_TOKEN is allowed to start). Before it ends it dispatches the next clock,
+# so the chain never stops. The schedule below only restarts the chain if it
+# ever breaks; the concurrency group keeps a single clock running.
+# No secrets, no paid calls of its own: the Newsroom's own caps (daily target in
+# newsroom/DIRECTIVES.md, NEWSROOM_DAILY_CAP, per-run guard) still decide what is spent.
+# Stop it: Actions → Newsroom clock → "Disable workflow".
+name: Newsroom clock
+
+on:
+  schedule:
+    - cron: "7 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: newsroom-clock
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      # Minutes between Newsroom runs, and how many ticks one clock job makes (11 × 30 min ≈ 5 h 30 min).
+      EVERY_MIN: ${{ vars.NEWSROOM_CLOCK_MINUTES || '30' }}
+      TICKS: ${{ vars.NEWSROOM_CLOCK_TICKS || '11' }}
+    steps:
+      - name: Start the Newsroom every ${{ env.EVERY_MIN }} minutes
+        run: |
+          for i in $(seq 1 "$TICKS"); do
+            # Skip a tick when a Newsroom run is still going or waiting (it has its own concurrency group too).
+            busy=$(gh run list --workflow newsroom.yml --limit 5 --json status --jq '[.[] | select(.status != "completed")] | length' || echo 0)
+            if [ "$busy" = "0" ]; then
+              gh workflow run newsroom.yml --ref "${{ github.event.repository.default_branch }}" && echo "tick $i: Newsroom started $(date -u +%H:%MZ)"
+            else
+              echo "tick $i: Newsroom already running, skipped"
+            fi
+            if [ "$i" -lt "$TICKS" ]; then sleep $((EVERY_MIN * 60)); fi
+          done
+          sleep $((EVERY_MIN * 60))
+
+      - name: Hand over to the next clock
+        if: ${{ always() && !cancelled() }}
+        run: gh workflow run newsroom-clock.yml --ref "${{ github.event.repository.default_branch }}"
