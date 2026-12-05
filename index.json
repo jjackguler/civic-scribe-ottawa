@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-05T14:55:58.041Z",
+  "updatedAt": "2026-12-05T18:56:32.302Z",
   "items": [
+    {
+      "id": "18v8zan",
+      "slug": {
+        "en": "openai-anthropic-cryptography-weaknesses",
+        "fr": "openai-anthropic-failles-cryptographie"
+      },
+      "createdAt": "2026-12-05T18:56:32.299Z",
+      "updatedAt": "2026-12-05T18:56:32.299Z",
+      "topic": "applications",
+      "format": "standard",
+      "outlets": [
+        "OpenAI",
+        "The Globe and Mail"
+      ],
+      "times": [
+        "2026-12-05T09:00:00.000Z",
+        "2026-12-05T18:38:07.000Z"
+      ],
+      "storyIds": [
+        "azblcf",
+        "18v8zan"
+      ],
+      "cover": {
+        "color": "night",
+        "motif": "grid",
+        "en": {
+          "kicker": "Security research",
+          "big": "Cryptography",
+          "small": "weaknesses found in internet encryption"
+        },
+        "fr": {
+          "kicker": "Recherche en sécurité",
+          "big": "Cryptographie",
+          "small": "failles trouvées dans le chiffrement d'Internet"
+        }
+      },
+      "words": 246,
+      "en": {
+        "headline": "OpenAI and Anthropic say their models found weaknesses in internet cryptography",
+        "dek": "In a joint statement, the two labs say they found flaws in the math behind some encryption and reported them to the US government. They say NIST's post-quantum standards are not affected.",
+        "news": "OpenAI and Anthropic say researchers separately found cryptography weaknesses while testing unreleased models, and both will move their own systems to new standards by the first half of 2027.",
+        "matters": "The companies say the public is not under immediate threat and that the new post-quantum standards do not share the weaknesses. The sources do not say what ordinary people need to do."
+      },
+      "fr": {
+        "headline": "OpenAI et Anthropic disent que leurs modèles ont trouvé des failles dans la cryptographie d'Internet",
+        "dek": "Dans une déclaration commune, les deux laboratoires affirment avoir décelé des failles dans les mathématiques de certains chiffrements et les avoir signalées au gouvernement américain. Selon eux, les normes postquantiques du NIST ne sont pas touchées.",
+        "news": "OpenAI et Anthropic affirment que des chercheurs ont trouvé séparément des faiblesses en cryptographie en testant des modèles non publiés. Les deux entreprises migreront leurs propres systèmes vers de nouvelles normes d'ici le premier semestre de 2027.",
+        "matters": "Les entreprises affirment que le public ne court pas de danger immédiat et que les nouvelles normes postquantiques n'ont pas ces faiblesses. Les sources n'indiquent pas ce que les gens ordinaires doivent faire."
+      }
+    },
     {
       "id": "1gnzlni",
       "slug": {

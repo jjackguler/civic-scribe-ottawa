@@ -1,0 +1,420 @@
+{
+  "version": 1,
+  "id": "18v8zan",
+  "slug": {
+    "en": "openai-anthropic-cryptography-weaknesses",
+    "fr": "openai-anthropic-failles-cryptographie"
+  },
+  "createdAt": "2026-12-05T18:56:32.299Z",
+  "updatedAt": "2026-12-05T18:56:32.299Z",
+  "topic": "applications",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "OpenAI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "storyId": "azblcf",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "The Globe and Mail",
+      "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+      "url": "https://www.theglobeandmail.com/business/technology/article-openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks/",
+      "publishedAt": "2026-12-05T18:38:07.000Z",
+      "storyId": "18v8zan",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "grid",
+    "en": {
+      "kicker": "Security research",
+      "big": "Cryptography",
+      "small": "weaknesses found in internet encryption"
+    },
+    "fr": {
+      "kicker": "Recherche en sécurité",
+      "big": "Cryptographie",
+      "small": "failles trouvées dans le chiffrement d'Internet"
+    }
+  },
+  "en": {
+    "headline": "OpenAI and Anthropic say their models found weaknesses in internet cryptography",
+    "news": "OpenAI and Anthropic say researchers separately found cryptography weaknesses while testing unreleased models, and both will move their own systems to new standards by the first half of 2027.",
+    "thirty": [
+      "OpenAI and Anthropic found weaknesses in some internet cryptography while testing unreleased models.",
+      "They told the US government and say the public faces no immediate threat.",
+      "Both plan to migrate their own systems to post-quantum cryptography by early 2027."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI and Anthropic say that researchers at each company, working separately, found flaws in some of the encryption that protects the internet. They say the flaws sit in the underlying mathematics and have always existed.",
+        "by": "OpenAI and Anthropic (joint statement)",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The companies say the findings do not affect NIST's post-quantum standards and are not an immediate threat to the public.",
+        "by": "OpenAI and Anthropic (joint statement)",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The companies say they will bring their own migration forward to the first half of 2027, with critical systems finishing earlier.",
+        "by": "OpenAI and Anthropic (joint statement)",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The companies say they have restricted access to the findings, tightened security around their most capable models and will not publish their methods or exact discovery timelines.",
+        "by": "OpenAI and Anthropic (joint statement)",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI and Anthropic are speeding up efforts to prevent cryptography attacks.",
+        "by": "OpenAI",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which cryptographic systems are affected.",
+      "When the weaknesses were found, since the companies withhold exact timelines.",
+      "What the Globe and Mail's full report adds beyond its headline."
+    ],
+    "matters": "The companies say the public is not under immediate threat and that the new post-quantum standards do not share the weaknesses. The sources do not say what ordinary people need to do.",
+    "timeline": [
+      {
+        "when": "December 2",
+        "text": "The US government referred to the discoveries in its announcement, according to the companies.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "first half of 2027",
+        "text": "The companies say their own systems will have migrated by then.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Cryptography is the math that keeps online data private. OpenAI and Anthropic say that while testing AI models not yet released, their researchers found weaknesses in some of it [s1].",
+        "They say there is no immediate danger to the public. They told the US government, and say they will upgrade their own systems to newer protections by early 2027 [s1]."
+      ],
+      "standard": [
+        "They say the flaws turned up while testing unreleased models in recent months [s1].",
+        "The Globe and Mail reported that the two companies are speeding up efforts to prevent cryptography attacks [s2].",
+        "The statement comes from the companies themselves, so these points are their claims. They say the weaknesses are in the underlying mathematics and have always existed. They say the findings do not affect NIST's post-quantum standards and are not an immediate threat to the public [s1].",
+        "OpenAI and Anthropic say they reported the weaknesses promptly to the US government and have worked with it on what to disclose and when. They say the government referred to the discoveries in its December 2 announcement. They also say the findings are unrelated to Anthropic's recent papers on lattice cryptography [s1].",
+        "They say they have restricted access to the findings, tightened security around their most capable models and will not publish methods or exact discovery timelines. They add that they are increasing safeguards to stop their models from helping develop new attacks [s1].",
+        "The sources do not name the affected systems or give dates for the discoveries. The Globe and Mail excerpt supplied contains only a headline [s2].",
+        "The companies say the public faces no immediate threat and that the new post-quantum standards rely on different math that does not share these weaknesses [s1].",
+        "They say they test their models' cryptographic abilities so defenders have time to act, and they urge faster moves to post-quantum cryptography. The sources do not describe steps for individuals [s1]."
+      ],
+      "expert": [
+        "The statement says the weaknesses lie in underlying mathematics, do not affect NIST's post-quantum standards, and are unrelated to Anthropic's lattice cryptography papers [s1].",
+        "Both labs say they are moving their own migration to the first half of 2027, with critical systems earlier, and are withholding methods and exact discovery timelines [s1]. The Globe and Mail excerpt gives only a headline [s2]."
+      ]
+    },
+    "seoTitle": "OpenAI, Anthropic report internet cryptography weaknesses",
+    "dek": "In a joint statement, the two labs say they found flaws in the math behind some encryption and reported them to the US government. They say NIST's post-quantum standards are not affected.",
+    "metaDescription": "OpenAI and Anthropic say models found cryptography flaws, reported them to the US government. NIST post-quantum standards are not affected.",
+    "keywords": [
+      "openai anthropic cryptography",
+      "ai model encryption flaws",
+      "nist post-quantum standards",
+      "post-quantum cryptography",
+      "ai cybersecurity"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "They say the flaws turned up while testing unreleased models in recent months [s1].",
+          "The Globe and Mail reported that the two companies are speeding up efforts to prevent cryptography attacks [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The statement comes from the companies themselves, so these points are their claims. They say the weaknesses are in the underlying mathematics and have always existed. They say the findings do not affect NIST's post-quantum standards and are not an immediate threat to the public [s1].",
+          "OpenAI and Anthropic say they reported the weaknesses promptly to the US government and have worked with it on what to disclose and when. They say the government referred to the discoveries in its December 2 announcement. They also say the findings are unrelated to Anthropic's recent papers on lattice cryptography [s1].",
+          "They say they have restricted access to the findings, tightened security around their most capable models and will not publish methods or exact discovery timelines. They add that they are increasing safeguards to stop their models from helping develop new attacks [s1].",
+          "The sources do not name the affected systems or give dates for the discoveries. The Globe and Mail excerpt supplied contains only a headline [s2]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The companies say the public faces no immediate threat and that the new post-quantum standards rely on different math that does not share these weaknesses [s1].",
+          "They say they test their models' cryptographic abilities so defenders have time to act, and they urge faster moves to post-quantum cryptography. The sources do not describe steps for individuals [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which companies made the claim?",
+        "a": "OpenAI and Anthropic say researchers found cryptography weaknesses while testing unreleased models, and they reported them to the US government."
+      },
+      {
+        "q": "Do the findings affect NIST's post-quantum standards?",
+        "a": "The companies say they do not, and that the new standards rely on different math that does not share these weaknesses."
+      },
+      {
+        "q": "Is the public at immediate risk?",
+        "a": "The companies say the public faces no immediate threat, though these are their own claims and the sources do not name the affected systems."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI et Anthropic disent que leurs modèles ont trouvé des failles dans la cryptographie d'Internet",
+    "news": "OpenAI et Anthropic affirment que des chercheurs ont trouvé séparément des faiblesses en cryptographie en testant des modèles non publiés. Les deux entreprises migreront leurs propres systèmes vers de nouvelles normes d'ici le premier semestre de 2027.",
+    "thirty": [
+      "OpenAI et Anthropic ont décelé des faiblesses dans certaines cryptographies d'Internet en testant des modèles non publiés.",
+      "Elles ont informé le gouvernement américain et disent que le public ne court aucun danger immédiat.",
+      "Les deux entreprises prévoient migrer leurs propres systèmes vers la cryptographie postquantique d'ici le début de 2027."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI et Anthropic affirment que des chercheurs de chaque entreprise, travaillant séparément, ont trouvé des failles dans une partie du chiffrement qui protège Internet. Selon elles, ces failles se situent dans les mathématiques sous-jacentes et ont toujours ",
+        "by": "OpenAI et Anthropic (déclaration commune)",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Les entreprises affirment que ces constats ne touchent pas les normes postquantiques du NIST et ne représentent pas une menace immédiate pour le public.",
+        "by": "OpenAI et Anthropic (déclaration commune)",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Les entreprises disent qu'elles devancent leur propre migration au premier semestre de 2027, les systèmes critiques devant terminer plus tôt.",
+        "by": "OpenAI et Anthropic (déclaration commune)",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Les entreprises disent avoir restreint l'accès à ces constats, renforcé la sécurité autour de leurs modèles les plus performants, et ne pas publier leurs méthodes ni le calendrier exact des découvertes.",
+        "by": "OpenAI et Anthropic (déclaration commune)",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI et Anthropic accélèrent leurs efforts pour prévenir les attaques contre la cryptographie.",
+        "by": "OpenAI",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quels systèmes cryptographiques sont touchés.",
+      "Quand les faiblesses ont été découvertes, puisque les entreprises taisent le calendrier exact.",
+      "Ce que le reportage complet du Globe and Mail apporte au-delà de son titre."
+    ],
+    "matters": "Les entreprises affirment que le public ne court pas de danger immédiat et que les nouvelles normes postquantiques n'ont pas ces faiblesses. Les sources n'indiquent pas ce que les gens ordinaires doivent faire.",
+    "timeline": [
+      {
+        "when": "2 décembre",
+        "text": "Selon les entreprises, le gouvernement américain a fait référence à ces découvertes dans son annonce.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "premier semestre de 2027",
+        "text": "Les entreprises disent que leurs propres systèmes auront migré d'ici là.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "La cryptographie, ce sont les mathématiques qui gardent privées les données en ligne. OpenAI et Anthropic disent que, en testant des modèles d'IA non encore publiés, leurs chercheurs ont trouvé des faiblesses dans une partie de ces protections [s1].",
+        "Elles affirment qu'il n'y a aucun danger immédiat pour le public. Elles ont informé le gouvernement américain et disent qu'elles mettront à niveau leurs propres systèmes avec des protections plus récentes d'ici le début de 2027 [s1]."
+      ],
+      "standard": [
+        "Elles disent que les failles sont apparues lors de tests de modèles non publiés, ces derniers mois [s1].",
+        "Le Globe and Mail rapporte que les deux entreprises accélèrent leurs efforts pour prévenir les attaques contre la cryptographie [s2].",
+        "La déclaration provient des entreprises elles-mêmes; ces éléments sont donc leurs affirmations. Elles disent que les faiblesses se trouvent dans les mathématiques sous-jacentes et ont toujours existé. Elles affirment que les constats ne touchent pas les normes postquantiques du NIST et ne sont pas une menace immédiate pour le public [s1].",
+        "OpenAI et Anthropic disent avoir signalé rapidement les faiblesses au gouvernement américain et avoir collaboré avec lui sur ce qu'il fallait divulguer et à quel moment. Selon elles, le gouvernement a fait référence à ces découvertes dans son annonce du 2 décembre. Elles précisent aussi que ces constats n'ont aucun lien avec les récents articles d'Anthropic sur la cryptographie à base de réseaux (lattice cryptography) [s1].",
+        "Elles disent avoir restreint l'accès aux constats, renforcé la sécurité autour de leurs modèles les plus performants, et ne pas publier leurs méthodes ni le calendrier exact des découvertes. Elles ajoutent qu'elles renforcent les mesures pour empêcher leurs modèles d'aider à mettre au point de nouvelles attaques [s1].",
+        "Les sources ne nomment pas les systèmes touchés et ne donnent pas de dates pour les découvertes. L'extrait fourni du Globe and Mail ne contient qu'un titre [s2].",
+        "Les entreprises affirment que le public ne court pas de danger immédiat et que les nouvelles normes postquantiques reposent sur d'autres mathématiques, qui n'ont pas ces faiblesses [s1].",
+        "Elles disent tester les capacités cryptographiques de leurs modèles pour laisser aux défenseurs le temps d'agir, et elles appellent à passer plus vite à la cryptographie postquantique. Les sources ne décrivent aucune démarche pour les particuliers [s1]."
+      ],
+      "expert": [
+        "La déclaration indique que les faiblesses résident dans les mathématiques sous-jacentes, ne touchent pas les normes postquantiques du NIST et n'ont aucun lien avec les articles d'Anthropic sur la cryptographie à base de réseaux [s1].",
+        "Les deux laboratoires disent devancer leur propre migration au premier semestre de 2027, les systèmes critiques plus tôt, et taire leurs méthodes et le calendrier exact des découvertes [s1]. L'extrait du Globe and Mail ne donne qu'un titre [s2]."
+      ]
+    },
+    "seoTitle": "OpenAI et Anthropic signalent des failles en cryptographie",
+    "dek": "Dans une déclaration commune, les deux laboratoires affirment avoir décelé des failles dans les mathématiques de certains chiffrements et les avoir signalées au gouvernement américain. Selon eux, les normes postquantiques du NIST ne sont pas touchées.",
+    "metaDescription": "OpenAI et Anthropic disent avoir trouvé des failles cryptographiques et les avoir signalées aux États-Unis. Les normes du NIST ne sont pas touchées.",
+    "keywords": [
+      "openai anthropic cryptographie",
+      "failles cryptographie ia",
+      "normes postquantiques nist",
+      "cryptographie postquantique",
+      "cybersécurité ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Elles disent que les failles sont apparues lors de tests de modèles non publiés, ces derniers mois [s1].",
+          "Le Globe and Mail rapporte que les deux entreprises accélèrent leurs efforts pour prévenir les attaques contre la cryptographie [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "La déclaration provient des entreprises elles-mêmes; ces éléments sont donc leurs affirmations. Elles disent que les faiblesses se trouvent dans les mathématiques sous-jacentes et ont toujours existé. Elles affirment que les constats ne touchent pas les normes postquantiques du NIST et ne sont pas une menace immédiate pour le public [s1].",
+          "OpenAI et Anthropic disent avoir signalé rapidement les faiblesses au gouvernement américain et avoir collaboré avec lui sur ce qu'il fallait divulguer et à quel moment. Selon elles, le gouvernement a fait référence à ces découvertes dans son annonce du 2 décembre. Elles précisent aussi que ces constats n'ont aucun lien avec les récents articles d'Anthropic sur la cryptographie à base de réseaux (lattice cryptography) [s1].",
+          "Elles disent avoir restreint l'accès aux constats, renforcé la sécurité autour de leurs modèles les plus performants, et ne pas publier leurs méthodes ni le calendrier exact des découvertes. Elles ajoutent qu'elles renforcent les mesures pour empêcher leurs modèles d'aider à mettre au point de nouvelles attaques [s1].",
+          "Les sources ne nomment pas les systèmes touchés et ne donnent pas de dates pour les découvertes. L'extrait fourni du Globe and Mail ne contient qu'un titre [s2]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les entreprises affirment que le public ne court pas de danger immédiat et que les nouvelles normes postquantiques reposent sur d'autres mathématiques, qui n'ont pas ces faiblesses [s1].",
+          "Elles disent tester les capacités cryptographiques de leurs modèles pour laisser aux défenseurs le temps d'agir, et elles appellent à passer plus vite à la cryptographie postquantique. Les sources ne décrivent aucune démarche pour les particuliers [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quelles entreprises font cette affirmation ?",
+        "a": "OpenAI et Anthropic disent que des chercheurs ont trouvé des faiblesses en cryptographie en testant des modèles non publiés, et les avoir signalées au gouvernement américain."
+      },
+      {
+        "q": "Ces constats touchent-ils les normes postquantiques du NIST ?",
+        "a": "Les entreprises affirment que non, et que les nouvelles normes reposent sur d'autres mathématiques qui n'ont pas ces faiblesses."
+      },
+      {
+        "q": "Le public est-il en danger immédiat ?",
+        "a": "Les entreprises disent que le public ne court pas de danger immédiat, mais il s'agit de leurs propres affirmations, et les sources ne nomment pas les systèmes touchés."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 246,
+    "fr": 288
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-05T18:55:22.920Z",
+      "verdict": "done",
+      "notes": [
+        "298 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-05T18:55:31.452Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to OpenAI's wording (\"separately found weaknesses in some of the cryptography that protects the internet…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to OpenAI's wording (\"separately found weaknesses in some of the cryptography that protects the internet…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "trimmed 2 sentence(s) that still failed:",
+        "cut: \"OpenAI and Anthropic issued a joint statement saying researchers at each company separately found weaknesses in some of \"",
+        "cut: \"The companies say they are bringing forward the migration of their own systems from several years out to the first half \""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-05T18:55:37.012Z",
+      "verdict": "pass",
+      "notes": [
+        "The thirty-word summary says 'early 2027', but the source says 'first half of 2027'. Use the source's wording in every version.",
+        "Every technical claim (the flaws, the NIST standards being unaffected, the 'no immediate threat' finding) is attributed to the two companies. Keep that attribution in the headline and dek, and say plainly that no independent verification is in the sources.",
+        "The Globe and Mail source supplies only a headline. Say so wherever that outlet is cited, as the expert paragraph already does."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-05T18:56:16.938Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Elles affirment aussi que les constats ont aucun lien avec les récents articles \".",
+        "288 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-05T18:56:29.109Z",
+      "verdict": "done",
+      "notes": [
+        "en: OpenAI, Anthropic report internet cryptography weaknesses (57)",
+        "fr: OpenAI et Anthropic signalent des failles en cryptographie (58)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-05T18:56:32.299Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/grid \"Cryptography\""
+      ]
+    }
+  ]
+}
