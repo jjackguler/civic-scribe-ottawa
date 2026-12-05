@@ -6,6 +6,15 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Newsroom clock (5 Dec 2026)
+- GitHub dropped most of the Newsroom's scheduled runs (1–3 a day instead of 48), so many days had no
+  news. `.github/workflows/newsroom-clock.yml` now starts `newsroom.yml` every 30 minutes and hands over
+  to the next clock every ~5.5 h (its own cron only restarts a broken chain). Stop it from Actions →
+  Newsroom clock → Disable. Spending is still capped by DIRECTIVES.md (max 5 a day) and NEWSROOM_DAILY_CAP.
+- Desks: headlines over 110 characters are shortened instead of failing; single-outlet paragraphs get
+  their [s1] marker back; copy desk 3 rewrites, translator 3 tries. Covers: five new abstract motifs
+  (network, circuit, waves, contours, orbit), a topic default, and a required short line under the big word.
+
 ## Ground rules from the owner
 - Post only from AI Broadsheet's own accounts. Never touch other brands the owner is logged
   into (for example taksim.ca).

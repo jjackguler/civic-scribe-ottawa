@@ -12,7 +12,7 @@
 import { VALUES, editorialGate } from "../../src/lib/editorial";
 import type { DispatchSource } from "../../src/lib/dispatch-types";
 import {
-  COVER_COLORS, COVER_MOTIFS, FORMATS, TOPIC_KICKER, countWords, slugify, stripAllMarkers,
+  COVER_COLORS, COVER_MOTIFS, FORMATS, TOPIC_KICKER, TOPIC_MOTIF, countWords, slugify, stripAllMarkers,
   type ArticleFormat, type Cover, type CoverText, type Faq, type RoleName, type RoleNote,
 } from "../../src/lib/newsroom-types";
 import type { Models } from "./models";
@@ -156,6 +156,7 @@ export async function reporter(m: Models, e: Event): Promise<Outcome<Draft>> {
     d = shape(await m.json<RawDraft>("reporter", "writer", system, fix, { id: e.id, attempt: 1 }, 6000));
   }
   if (typeof d === "string") return { ok: false, note: note("reporter", m.model("writer"), "fail", [d]) };
+  d = fitDraft(d, e);
   return { ok: true, value: d, note: note("reporter", m.model("writer"), "done", [`${countWords(d.sections.flatMap(s => s.paras))} words`, `${d.sections.map(s => s.kind).join(" → ")}`]) };
 }
 
@@ -235,19 +236,21 @@ export function trimDraft(d: Draft, e: Event): { draft: Draft; cut: string[] } |
 }
 
 export async function copyEditor(m: Models, e: Event, d: Draft): Promise<Outcome<Draft>> {
+  d = fitDraft(d, e);
   const first = copyProblems(d, e, "en");
   if (!first.facts.length && !first.style.length) return { ok: true, value: d, note: note("copy", "mechanical", "pass", ["fact guard: every name and number found in the sources", "house style: clean"]) };
   const problems = describe(first);
-  // Up to two rewrites: the second only when the first left fewer problems than it was given (it is converging).
+  // Up to three rewrites: each one after the first only when the last left fewer problems than it was given (it is converging).
   let current = d, open = problems;
-  for (let attempt = 0; attempt < 2; attempt++) {
+  for (let attempt = 0; attempt < COPY_REWRITES; attempt++) {
     const raw = await m.json<RawDraft>("copy", "writer", COPY + directivesPrompt(DIRECTIVES, "copy"), JSON.stringify({ problems: open, article: toRaw(current), sources: sourcesFor(e), background: backgroundFor(e, "en") }), { id: e.id, attempt }, 6000);
-    const fixed = shapeDraft(mergeRewrite(raw, toRaw(current)), e.sources, e.background.map(b => b.key), e.sources.map((x, i) => `${x.title}. ${e.excerpts[i] ?? ""}`).join("\n"));
-    if (typeof fixed === "string") return trimmed(current, [...problems, `rewrite: ${fixed}`]);
+    const shaped = shapeDraft(mergeRewrite(raw, toRaw(current)), e.sources, e.background.map(b => b.key), e.sources.map((x, i) => `${x.title}. ${e.excerpts[i] ?? ""}`).join("\n"));
+    if (typeof shaped === "string") return trimmed(current, [...problems, `rewrite: ${shaped}`]);
+    const fixed = fitDraft(shaped, e);
     const again = copyProblems(fixed, e, "en");
     const left = describe(again);
     if (!again.facts.length && !again.style.length) return { ok: true, value: fixed, note: note("copy", m.model("writer"), "fixed", problems) };
-    if (attempt === 1 || left.length >= open.length || m.failure) return trimmed(fixed, [...problems, "after the rewrite:", ...left]);
+    if (attempt === COPY_REWRITES - 1 || left.length >= open.length || m.failure) return trimmed(fixed, [...problems, "after the rewrite:", ...left]);
     current = fixed; open = left;
   }
   return trimmed(current, problems);
@@ -304,11 +307,12 @@ ${HOUSE_VOICE}`;
 export async function translator(m: Models, e: Event, en: Draft): Promise<Outcome<Draft>> {
   let bad: string[] = [];
   const notes: string[] = [];
-  for (let attempt = 0; attempt < 2; attempt++) {
+  for (let attempt = 0; attempt < TRANSLATOR_TRIES; attempt++) {
     const retry = bad.length ? `\n\nA previous French version was rejected: ${bad.slice(0, 14).join("; ")}. Fix exactly that.` : "";
     const brief = e.brief ? `\n- This is the morning roundup: the French headline starts with "${e.brief.title.fr} : ".` : "";
     const raw = await m.json<RawDraft>("translator", "writer", TRANSLATOR + brief + directivesPrompt(DIRECTIVES, "translator"), JSON.stringify({ english: toRaw(en), sources: sourcesFor(e), background: backgroundFor(e, "fr") }) + retry, { id: e.id, attempt }, 7000);
-    const fr = shapeDraft(raw, e.sources, e.background.map(b => b.key), e.sources.map((x, i) => `${x.title}. ${e.excerpts[i] ?? ""}`).join("\n"));
+    const shapedFr = shapeDraft(raw, e.sources, e.background.map(b => b.key), e.sources.map((x, i) => `${x.title}. ${e.excerpts[i] ?? ""}`).join("\n"));
+    const fr = typeof shapedFr === "string" ? shapedFr : fitDraft(shapedFr, e);
     if (typeof fr === "string") { bad = [`shape: ${fr}`]; notes.push(`attempt ${attempt + 1}: ${fr}`); continue; }
     const misaligned = alignFrench(fr, en);
     if (misaligned) { bad = [misaligned]; notes.push(`attempt ${attempt + 1}: ${misaligned}`); continue; }
@@ -351,6 +355,34 @@ export const clip = (s: string, max: number) => {
   while (DANGLING.test(out)) out = out.replace(DANGLING, "");
   return out;
 };
+
+/** Rewrites before the copy desk trims what still fails, and French versions before the translator gives up (were 2 and 2). */
+export const COPY_REWRITES = 3;
+export const TRANSLATOR_TRIES = 3;
+/** The longest working headline the checks accept is 110 characters; clip to a little under it. */
+const HEADLINE_MAX = 106;
+
+/**
+ * Mechanical fixes that never change a fact, run on every draft before the checks, so a story
+ * is not lost to them (4 Dec 2026: a story was turned down only for a 114-character headline):
+ *  - a headline over 110 characters is shortened at a comma, colon or word (the SEO desk writes
+ *    the display headline later anyway);
+ *  - when the event has ONE outlet, every fact must already come from it (the fact guard checks),
+ *    so a news/known/matters paragraph that lost its marker gets that outlet's [s1] marker back.
+ *    With several outlets we can't tell which one a paragraph came from: the copy desk fixes it.
+ */
+export function fitDraft(d: Draft, e: Event): Draft {
+  let headline = d.headline;
+  if (headline.length > 110) headline = clip(headline, HEADLINE_MAX).replace(/[\s,;:–—-]+$/, "");
+  const only = e.sources.length === 1 ? e.sources[0].key : null;
+  const sections = only
+    ? d.sections.map(s => s.kind === "background" ? s : ({
+        ...s,
+        paras: s.paras.map(p => markerKeys(p).some(k => k.startsWith("s")) ? p : `${p.trim()} [${only}]`),
+      }))
+    : d.sections;
+  return { ...d, headline, sections };
+}
 
 export async function seoEditor(m: Models, e: Event, en: Draft, fr: Draft, links: LinkOption[]): Promise<Outcome<Seo>> {
   const view = (d: Draft) => ({ headline: d.headline, dek: d.dek, news: d.news, article: d.sections.flatMap(s => s.paras) });
@@ -399,8 +431,9 @@ const DESIGNER = `You are the page designer at the AI Broadsheet Newsroom. Our s
 Choose:
 - "format": "numbers" only if the article has a striking figure from the sources; "timeline" only if the article has 3 or more dated events; "people" when the story is mainly about what happens to people (workers, students, patients, voters); "explainer" when the news needs explaining how something works; otherwise "standard".
 - "color": one of ${COVER_COLORS.join(", ")} (night is the default; lake for government and policy; spruce for health, work and people; brass for money and business; signal for a number; paper for quiet stories).
-- "motif": one of ${COVER_MOTIFS.join(", ")}.
-- "en" and "fr": {"kicker": 1-3 words, "big": ONE word, name or number copied exactly from the article (at most 14 characters), "small": at most 8 words, optional}.
+- "motif": one of ${COVER_MOTIFS.join(", ")} (network for agents and connected systems; circuit for chips, power and robots; waves for research, sound and energy; contours for places, Canada and policy; orbit for tools and apps; bars for money and growth; rings for people and health; dots for data; grid for rules and standards; rules for quiet stories).
+- "en" and "fr": {"kicker": 1-3 words, "big": ONE word, name or number copied exactly from the article (at most 14 characters): the strongest one, a figure from the reporting beats a company name, "small": REQUIRED, 4-8 words that finish the thought of the big word, in plain words from the article (e.g. big "40%", small "of Canadian firms now use AI")}.
+A good cover makes a reader understand the story in two seconds: the big word is the subject or the number, the small line says what happened to it.
 - "illustration": null, or {"prompt": an abstract idea (shapes, flows, structures; never people, faces, hands, real products, logos or text), "alt_en", "alt_fr"} only for "explainer" or "standard" when an abstract picture would truly help.
 Return {"format", "color", "motif", "en": {...}, "fr": {...}, "illustration"}.
 
@@ -408,11 +441,14 @@ ${HOUSE_VOICE}`;
 
 const PEOPLE_RE = /\b(person|people|man|men|woman|women|child|children|kid|face|faces|portrait|crowd|worker|student|ceo|founder|minister|politician|hand|hands|figure|silhouette|personne|gens|homme|femme|enfant|visage|foule)\b/i;
 
+/** The line under the big word when the design desk gives none: the first 30-second line, already checked by the copy desk. */
+const smallLine = (d: Draft) => { const t = stripAllMarkers(d.thirty[0] ?? "").replace(/[.;:]+$/, "").trim(); return t ? clip(t, 64) : ""; };
+
 export function fallbackCover(e: Event, en: Draft, fr: Draft): Cover {
   const num = (d: Draft) => d.news.match(/\d[\d.,]*\s*(%|per cent|pour cent)?/)?.[0]?.trim();
   const name = (d: Draft) => d.headline.split(/\s+/).find((w, i) => i < 4 && /^\p{Lu}[\p{L}\p{N}-]{2,13}$/u.test(w)) ?? d.headline.split(/\s+/)[0];
-  const text = (d: Draft, lang: "en" | "fr"): CoverText => ({ kicker: e.topic ? topicKicker(e.topic, lang) : lang === "fr" ? "Nouvelle" : "News", big: num(d) ?? name(d) });
-  return { color: "night", motif: "rules", en: text(en, "en"), fr: text(fr, "fr") };
+  const text = (d: Draft, lang: "en" | "fr"): CoverText => ({ kicker: e.topic ? topicKicker(e.topic, lang) : lang === "fr" ? "Nouvelle" : "News", big: num(d) ?? name(d), ...(smallLine(d) ? { small: smallLine(d) } : {}) });
+  return { color: "night", motif: (e.topic && TOPIC_MOTIF[e.topic]) || "rules", en: text(en, "en"), fr: text(fr, "fr") };
 }
 
 const topicKicker = (t: string, lang: "en" | "fr") => TOPIC_KICKER[t]?.[lang] ?? (lang === "fr" ? "Nouvelle" : "News");
@@ -433,7 +469,8 @@ export async function pageDesigner(m: Models, e: Event, en: Draft, fr: Draft): P
     const small = s(raw?.small, 70);
     const pass = (v: string) => v && !factGuard([v], src).length;
     if (!pass(big)) notes.push(`${lang} big word not from the reporting: used "${fb[lang].big}"`);
-    return { kicker: pass(kicker) ? kicker : fb[lang].kicker, big: pass(big) ? big : fb[lang].big, ...(pass(small) ? { small } : {}) };
+    const line = pass(small) ? small : fb[lang].small;
+    return { kicker: pass(kicker) ? kicker : fb[lang].kicker, big: pass(big) ? big : fb[lang].big, ...(line ? { small: line } : {}) };
   };
   let format = (FORMATS as unknown[]).includes(r?.format) ? (r!.format as ArticleFormat) : "standard";
   if (format === "timeline" && en.timeline.length < 3) { notes.push("timeline needs 3 dated events: standard"); format = "standard"; }

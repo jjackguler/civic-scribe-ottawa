@@ -52,8 +52,14 @@ export const TOPIC_KICKER: Record<string, Bi> = {
 /** Our palette (src/styles.css). Covers are typographic: never a publisher's photo. */
 export type CoverColor = "night" | "lake" | "spruce" | "brass" | "signal" | "paper";
 export const COVER_COLORS: CoverColor[] = ["night", "lake", "spruce", "brass", "signal", "paper"];
-export type CoverMotif = "rules" | "grid" | "rings" | "bars" | "dots";
-export const COVER_MOTIFS: CoverMotif[] = ["rules", "grid", "rings", "bars", "dots"];
+export type CoverMotif = "rules" | "grid" | "rings" | "bars" | "dots" | "network" | "circuit" | "waves" | "contours" | "orbit";
+export const COVER_MOTIFS: CoverMotif[] = ["rules", "grid", "rings", "bars", "dots", "network", "circuit", "waves", "contours", "orbit"];
+/** The motif a topic gets when the design desk doesn't choose one (abstract, never people). */
+export const TOPIC_MOTIF: Record<string, CoverMotif> = {
+  agents: "network", applications: "orbit", immersive: "contours", data: "dots", infrastructure: "circuit",
+  research: "waves", people: "rings", responsible: "grid", policy: "contours", business: "bars",
+  sustainability: "waves", robotics: "circuit", health: "rings",
+};
 
 export type CoverText = {
   /** Two or three words above the big word, e.g. "Open models". */

@@ -46,6 +46,57 @@ function Motif({ motif, color }: { motif: CoverMotif; color: string }) {
           {Array.from({ length: 12 * 7 }, (_, i) => <circle key={i} cx={8 + (i % 12) * 13} cy={8 + Math.floor(i / 12) * 13} r={1.1} fill={color} />)}
         </svg>
       );
+    case "network": {
+      // Nodes and links: agents, models, systems that talk to each other.
+      const n: [number, number][] = [[18, 20], [46, 12], [40, 44], [74, 30], [70, 64], [104, 18], [110, 52], [138, 34], [132, 74], [96, 82], [24, 70], [150, 10]];
+      const links: [number, number][] = [[0, 1], [0, 2], [1, 3], [2, 3], [2, 4], [3, 5], [3, 6], [4, 6], [5, 7], [6, 7], [6, 8], [4, 9], [8, 9], [2, 10], [7, 11]];
+      return (
+        <svg {...common}>
+          {links.map(([a, b], i) => <line key={`l${i}`} x1={n[a][0]} y1={n[a][1]} x2={n[b][0]} y2={n[b][1]} stroke={color} strokeWidth={0.6} />)}
+          {n.map(([x, y], i) => <circle key={`n${i}`} cx={x} cy={y} r={i % 3 === 0 ? 2.6 : 1.7} fill={color} />)}
+        </svg>
+      );
+    }
+    case "circuit":
+      // Traces with right-angle turns and pads: chips, power, robots.
+      return (
+        <svg {...common}>
+          {[12, 26, 40, 54, 68, 82].map((y, i) => (
+            <g key={i}>
+              <path d={`M${70 + (i % 3) * 6} ${y} H${100 + i * 4} V${y + (i % 2 ? -6 : 6)} H160`} fill="none" stroke={color} strokeWidth={0.8} />
+              <circle cx={70 + (i % 3) * 6} cy={y} r={1.8} fill="none" stroke={color} strokeWidth={0.8} />
+            </g>
+          ))}
+          <rect x={118} y={30} width={24} height={30} fill="none" stroke={color} strokeWidth={1.2} />
+        </svg>
+      );
+    case "waves":
+      // Signal lines: research, sound, energy.
+      return (
+        <svg {...common}>
+          {Array.from({ length: 9 }, (_, i) => (
+            <path key={i} d={`M0 ${14 + i * 9} C 30 ${4 + i * 9}, 50 ${24 + i * 9}, 80 ${14 + i * 9} S 130 ${4 + i * 9}, 160 ${14 + i * 9}`} fill="none" stroke={color} strokeWidth={i % 3 === 0 ? 1 : 0.5} />
+          ))}
+        </svg>
+      );
+    case "contours":
+      // Map-like contour lines: places, policy, the country.
+      return (
+        <svg {...common}>
+          {Array.from({ length: 8 }, (_, i) => (
+            <ellipse key={i} cx={118} cy={46} rx={10 + i * 9} ry={6 + i * 6} transform={`rotate(${-12 + i * 3} 118 46)`} fill="none" stroke={color} strokeWidth={0.7} />
+          ))}
+        </svg>
+      );
+    case "orbit":
+      // Orbits around a centre: tools and products in use.
+      return (
+        <svg {...common}>
+          {[16, 28, 40, 52].map((r, i) => <ellipse key={i} cx={120} cy={45} rx={r * 1.4} ry={r * 0.55} transform={`rotate(-18 120 45)`} fill="none" stroke={color} strokeWidth={0.7} />)}
+          <circle cx={120} cy={45} r={5} fill={color} />
+          {[[95, 38], [146, 56], [104, 62], [142, 30]].map(([x, y], i) => <circle key={`p${i}`} cx={x} cy={y} r={1.8} fill={color} />)}
+        </svg>
+      );
     default:
       return (
         <svg {...common}>
