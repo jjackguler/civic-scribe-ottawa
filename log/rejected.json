@@ -1,5 +1,27 @@
 [
   {
+    "id": "gnulzy",
+    "at": "2026-12-05T02:06:31.023Z",
+    "stage": "standards",
+    "headline": "La NSA et les géants de la tech tirent la sonnette d'alarme face à la menace que représente l'IA pour le chiffrement - 03/12/2026 à 22:39",
+    "reasons": [
+      "The headline and the news paragraph present AI as the NSA's stated reason ('citing concern over AI's threat to encryption'). The sources only say that French-language outlets link the alarm to AI; they do not quote the NSA citing AI, and the reported discoveries and their authors are undisclosed.",
+      "The 'rare shared alarm' framing and the 'alarm' language are sensational. The source describes the joint statement as unusual, and the article's own unknowns say the alarm's practical basis is unsettled."
+    ]
+  },
+  {
+    "id": "z9e7og",
+    "at": "2026-12-05T02:06:12.585Z",
+    "stage": "copy",
+    "headline": "Why tech professionals are heading to the airport",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada.",
+      "Too close to betakit.com's wording (\"running a modern airport takes product managers data engineers…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to betakit.com's wording (\"a team stays responsible for an area of work…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1ym8z4l",
     "at": "2026-12-05T01:54:28.780Z",
     "stage": "standards",
