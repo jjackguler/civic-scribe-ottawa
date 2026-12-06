@@ -1,5 +1,16 @@
 [
   {
+    "id": "1y0j564",
+    "at": "2026-12-06T00:57:42.354Z",
+    "stage": "translator",
+    "headline": "Jensen Huang Admits Nvidia Chips Were Smuggled Into China at Senate Hearing",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): PDG, Congrès, Singapour, Énergie, Chambre, denial not in the sources: \"Selon CNBC, il a refusé de répéter ses démentis antérieurs sur la contrebande de\".",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"On ne sait pas si le secrétaire au Commerce, Howard Lutnick, sera assigné à comp\".",
+      "attempt 3: Not in the sources (names or numbers): PDG, Congrès, Malheureusement, Singapour, Énergie, Chambre."
+    ]
+  },
+  {
     "id": "hpqdow",
     "at": "2026-12-06T00:26:20.019Z",
     "stage": "standards",
