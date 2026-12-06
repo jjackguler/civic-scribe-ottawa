@@ -1,5 +1,18 @@
 [
   {
+    "id": "11364ox",
+    "at": "2026-12-06T00:58:45.953Z",
+    "stage": "copy",
+    "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "reasons": [
+      "Too close to techcrunch.com's wording (\"head of research at apollo research said on social…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to factioz.com's wording (\"three other organizations have sent evaluators to work inside…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to techcrunch.com's wording (\"to assess whether openai s models would secretly work…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to factioz.com's wording (\"inside openai metr goodfire and transluce metr and goodfire…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1y0j564",
     "at": "2026-12-06T00:57:42.354Z",
     "stage": "translator",
