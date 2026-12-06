@@ -23,6 +23,7 @@ import { Route as GovernmentRouteImport } from './routes/government'
 import { Route as HowWeUseAiRouteImport } from './routes/how-we-use-ai'
 import { Route as InterviewsRouteImport } from './routes/interviews'
 import { Route as ListenRouteImport } from './routes/listen'
+import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
 import { Route as MinistryRouteImport } from './routes/ministry'
 import { Route as MoreRouteImport } from './routes/more'
 import { Route as NewsRouteImport } from './routes/news'
@@ -169,6 +170,11 @@ const InterviewsRoute = InterviewsRouteImport.update({
 const ListenRoute = ListenRouteImport.update({
   id: '/listen',
   path: '/listen',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
+  id: '/llms.txt',
+  path: '/llms.txt',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MinistryRoute = MinistryRouteImport.update({
@@ -572,6 +578,7 @@ export interface FileRoutesByFullPath {
   '/how-we-use-ai': typeof HowWeUseAiRoute
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/ministry': typeof MinistryRoute
   '/more': typeof MoreRoute
   '/news': typeof NewsRoute
@@ -665,6 +672,7 @@ export interface FileRoutesByTo {
   '/how-we-use-ai': typeof HowWeUseAiRoute
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/ministry': typeof MinistryRoute
   '/more': typeof MoreRoute
   '/news': typeof NewsRoute
@@ -759,6 +767,7 @@ export interface FileRoutesById {
   '/how-we-use-ai': typeof HowWeUseAiRoute
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/ministry': typeof MinistryRoute
   '/more': typeof MoreRoute
   '/news': typeof NewsRoute
@@ -854,6 +863,7 @@ export interface FileRouteTypes {
     | '/how-we-use-ai'
     | '/interviews'
     | '/listen'
+    | '/llms.txt'
     | '/ministry'
     | '/more'
     | '/news'
@@ -947,6 +957,7 @@ export interface FileRouteTypes {
     | '/how-we-use-ai'
     | '/interviews'
     | '/listen'
+    | '/llms.txt'
     | '/ministry'
     | '/more'
     | '/news'
@@ -1040,6 +1051,7 @@ export interface FileRouteTypes {
     | '/how-we-use-ai'
     | '/interviews'
     | '/listen'
+    | '/llms.txt'
     | '/ministry'
     | '/more'
     | '/news'
@@ -1134,6 +1146,7 @@ export interface RootRouteChildren {
   HowWeUseAiRoute: typeof HowWeUseAiRoute
   InterviewsRoute: typeof InterviewsRoute
   ListenRoute: typeof ListenRoute
+  LlmsDottxtRoute: typeof LlmsDottxtRoute
   MinistryRoute: typeof MinistryRoute
   MoreRoute: typeof MoreRoute
   NewsRoute: typeof NewsRoute
@@ -1311,6 +1324,13 @@ declare module '@tanstack/react-router' {
       path: '/listen'
       fullPath: '/listen'
       preLoaderRoute: typeof ListenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/llms.txt': {
+      id: '/llms.txt'
+      path: '/llms.txt'
+      fullPath: '/llms.txt'
+      preLoaderRoute: typeof LlmsDottxtRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ministry': {
@@ -1870,6 +1890,7 @@ const rootRouteChildren: RootRouteChildren = {
   HowWeUseAiRoute: HowWeUseAiRoute,
   InterviewsRoute: InterviewsRoute,
   ListenRoute: ListenRoute,
+  LlmsDottxtRoute: LlmsDottxtRoute,
   MinistryRoute: MinistryRoute,
   MoreRoute: MoreRoute,
   NewsRoute: NewsRoute,

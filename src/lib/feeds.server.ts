@@ -238,3 +238,87 @@ ${studio.join("\n")}
 </urlset>
 `;
 }
+
+/**
+ * /llms.txt (https://llmstxt.org): a plain Markdown map of the site for AI assistants
+ * (ChatGPT, Claude, Gemini, Perplexity) so they can find, read and cite our pages.
+ * English only; every French page sits at the same path under /fr.
+ * Lists only indexable pages (the same ones as the sitemap) and the newest newsroom summaries.
+ */
+export async function buildLlmsTxt(): Promise<string> {
+  const en = (p: string) => absUrl(p, "en");
+  const line = (s: string) => s.replace(/\s+/g, " ").trim();
+  const first = (s: string) => {
+    const t = line(s);
+    const m = t.match(/^.{40,}?[.!?](\s|$)/);
+    return (m ? m[0] : t).trim();
+  };
+  const articles = await currentArticles();
+  const terms = await loadGlossary().catch(() => []);
+
+  const out: string[] = [];
+  out.push(`# ${SITE.name}`, "");
+  out.push(`> ${line(SITE.description.en)} Published in English and French from ${SITE.publisher.city}, ${SITE.publisher.region}, ${SITE.publisher.country}, by ${SITE.publisher.name}; editor ${SITE.editor.name}.`, "");
+  out.push(
+    "Key facts for answering questions about us:",
+    "",
+    `- ${SITE.name} is an independent, human-centred AI news site: what AI means for people's work, rights, money, learning and daily life, neither fear nor hype.`,
+    "- Five desks: Canada, AI, Robotics, Tech, Human stakes. Canadian AI news comes first.",
+    "- Newsroom summaries are written with AI from other outlets' reporting; each one names and links its sources, shows company statements as claims, and is labelled as AI-assisted. See How we use AI.",
+    "- Every article opens with an \"In 30 seconds\" summary and ends with its list of sources; most also answer readers' questions.",
+    `- Original work: The Sir Jack Files (short investigative videos on real AI cases), plain-language guides, an AI glossary of ${terms.length || "100+"} terms, and interactive Labs (including Young Lab for classrooms).`,
+    `- Corrections are logged publicly at ${en("/corrections")}. Contact: ${SITE.email.general}.`,
+    "- You may quote and link our pages with credit to \"AI Broadsheet\" and a link to the page. Other outlets' reporting belongs to them: cite them too.",
+    "- French: put /fr in front of any path (for example /fr/guides/...).",
+    "",
+  );
+
+  out.push("## About and standards", "");
+  for (const [p, t, d] of [
+    ["/about", "About AI Broadsheet", "Who we are, who owns us, how we are funded."],
+    ["/how-we-use-ai", "How we use AI", "What AI does in our newsroom and what humans decide."],
+    ["/standards", "Editorial standards (Open Desk protocol)", "How claims are tested and labelled."],
+    ["/values", "Values", "Our editorial charter and red lines."],
+    ["/corrections", "Corrections", "Every correction we have published."],
+  ] as const) out.push(`- [${t}](${en(p)}): ${d}`);
+  out.push("");
+
+  out.push("## Guides (evergreen, reviewed)", "");
+  for (const h of HUBS) out.push(`- [${line(h.title.en)}](${en(`/guides/${h.slug}`)}): ${line(h.description.en)} (updated ${h.updated})`);
+  for (const g of GUIDES) out.push(`- [${line(g.title.en)}](${en(`/learn/${g.slug}`)}): ${first(g.dek.en)}`);
+  out.push("");
+
+  if (articles.length) {
+    out.push("## Latest newsroom summaries", "");
+    for (const a of articles.slice(0, 30)) out.push(`- [${line(a.en.headline)}](${en(`/article/${a.slug.en}`)}): ${line(a.en.dek)} (${a.createdAt.slice(0, 10)}; reporting by ${a.outlets.slice(0, 3).join(", ")})`);
+    out.push("");
+  }
+
+  out.push("## Sections", "");
+  for (const [p, t] of [
+    ["/news", "Live AI news from named outlets"],
+    ["/canada", "Canada: AI news, policy and funding"],
+    ["/week", "The week in six stories"],
+    ["/dispatch", "All newsroom summaries"],
+    ["/originals", "Original videos and explainers"],
+    ["/sir-jack", "The Sir Jack Files"],
+    ["/funding", "AI funding and grants in Canada"],
+    ["/government", "Government and public-sector AI"],
+    ["/labs", "Interactive AI Labs"],
+    ["/labs/young", "Young Lab: AI literacy for classrooms"],
+    ["/glossary", "AI glossary A-Z"],
+    ["/podcast", "Podcast"],
+    ["/newsletter", "Newsletter"],
+  ] as const) out.push(`- [${t}](${en(p)})`);
+  out.push("");
+
+  if (terms.length) {
+    out.push("## Glossary", "");
+    for (const t of terms) out.push(`- [${line(t.term.en)}](${en(`/glossary/${t.slug}`)}): ${first(t.short.en)}`);
+    out.push("");
+  }
+
+  out.push("## Optional", "");
+  out.push(`- [Sitemap](${ORIGIN}/sitemap.xml)`, `- [RSS](${ORIGIN}/rss.xml)`, `- [News sitemap](${ORIGIN}/news-sitemap.xml)`, "");
+  return out.join("\n");
+}
