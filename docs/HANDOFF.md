@@ -6,6 +6,15 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## AI assistants (6 Dec 2026)
+- Goal: be found and cited by ChatGPT, Claude, Gemini and Perplexity. `public/robots.txt` names their
+  search and training bots (OAI-SearchBot, GPTBot, Claude-SearchBot, ClaudeBot, PerplexityBot,
+  Google-Extended…) with the same rules as `*`, and lists the news sitemap. `/llms.txt`
+  (`buildLlmsTxt` in `src/lib/feeds.server.ts`) is a Markdown map: key facts, guides, the 30 newest
+  newsroom summaries, sections and the glossary. Keep its facts true when the site changes.
+- Already in place before this: server-rendered pages, Article/FAQPage/NewsMediaOrganization/
+  DefinedTerm JSON-LD, "In 30 seconds" summaries, a full sitemap.
+
 ## Newsroom clock (5 Dec 2026)
 - GitHub dropped most of the Newsroom's scheduled runs (1–3 a day instead of 48), so many days had no
   news. `.github/workflows/newsroom-clock.yml` now starts `newsroom.yml` every 30 minutes and hands over
