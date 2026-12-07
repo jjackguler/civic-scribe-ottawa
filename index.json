@@ -1,6 +1,59 @@
 {
-  "updatedAt": "2026-12-05T18:56:32.302Z",
+  "updatedAt": "2026-12-07T00:14:04.815Z",
   "items": [
+    {
+      "id": "7fckh2",
+      "slug": {
+        "en": "altman-washington-ai-cryptography-control",
+        "fr": "altman-washington-encadrer-ia-cryptographie"
+      },
+      "createdAt": "2026-12-07T00:14:04.812Z",
+      "updatedAt": "2026-12-07T00:14:04.812Z",
+      "topic": "policy",
+      "format": "standard",
+      "outlets": [
+        "lapresse.ca",
+        "ouest-france.fr",
+        "La Presse"
+      ],
+      "times": [
+        "2026-12-06T22:53:07.000Z",
+        "2026-12-06T22:53:07.000Z",
+        "2026-12-06T22:53:07.000Z"
+      ],
+      "storyIds": [
+        "web-mdv7d3",
+        "web-ia5z5z",
+        "7fckh2"
+      ],
+      "cover": {
+        "color": "lake",
+        "motif": "contours",
+        "en": {
+          "kicker": "Altman's claim",
+          "big": "Washington",
+          "small": "wants control over AI firms' cryptography work"
+        },
+        "fr": {
+          "kicker": "Selon Altman",
+          "big": "Washington",
+          "small": "veut encadrer la cryptographie des firmes d'IA"
+        }
+      },
+      "words": 252,
+      "en": {
+        "headline": "Sam Altman says Washington wants to control AI firms' work on cryptography",
+        "dek": "Altman said Washington is likely to set the plan and rules for AI advances in cryptography, according to reports citing Reuters. OpenAI and Anthropic each reported finding weaknesses in current protocols.",
+        "news": "OpenAI's Sam Altman says the US government wants to steer frontier AI firms' cryptography work, citing national security, according to La Presse and Ouest-France.",
+        "matters": "The sources do not describe direct effects on ordinary people. What is different now is that a leading AI chief says government, not companies, will likely set the rules for AI work on cryptography."
+      },
+      "fr": {
+        "headline": "Sam Altman affirme que Washington veut encadrer les travaux des entreprises d'IA en cryptographie",
+        "dek": "Selon des reportages citant Reuters, Altman juge probable que Washington fixe le plan et les règles des progrès de l'IA en cryptographie. OpenAI et Anthropic disent avoir relevé des faiblesses.",
+        "news": "Selon Sam Altman, d'OpenAI, le gouvernement américain veut diriger les travaux des grandes entreprises d'IA en cryptographie, en invoquant la sécurité nationale, rapportent La Presse et Ouest-France.",
+        "matters": "Les sources ne décrivent pas d'effets directs sur la population. Ce qui change, c'est qu'un dirigeant de premier plan en IA affirme que le gouvernement, et non les entreprises, fixera probablement les règles du travail de l'IA en cryptographie."
+      }
+    },
     {
       "id": "18v8zan",
       "slug": {

@@ -1,5 +1,18 @@
 [
   {
+    "id": "zwv8wq",
+    "at": "2026-12-07T00:12:51.760Z",
+    "stage": "copy",
+    "headline": "Canada Urges Faster Encryption Upgrade Amid AI Risks Following US Guidance",
+    "reasons": [
+      "Too close to Archynewsy's wording (\"the canadian centre for cyber security published a bulletin…\") in \"confirmed\": say it in our own words, or quote and attribute it.",
+      "Too close to web.matrixnews.in's wording (\"openai and anthropic said they found weaknesses in some…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to Archynewsy's wording (\"there is currently no evidence that modern encryption has…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to web.matrixnews.in's wording (\"they found weaknesses in some cryptography while testing unreleased…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "11364ox",
     "at": "2026-12-06T00:58:45.953Z",
     "stage": "copy",

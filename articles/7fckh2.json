@@ -1,0 +1,378 @@
+{
+  "version": 1,
+  "id": "7fckh2",
+  "slug": {
+    "en": "altman-washington-ai-cryptography-control",
+    "fr": "altman-washington-encadrer-ia-cryptographie"
+  },
+  "createdAt": "2026-12-07T00:14:04.812Z",
+  "updatedAt": "2026-12-07T00:14:04.812Z",
+  "topic": "policy",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "lapresse.ca",
+      "title": "Cryptographie",
+      "url": "https://www.lapresse.ca/affaires/techno/2026-12-06/cryptographie/le-patron-d-open-ai-affirme-que-washington-veut-controler-les-avancees-de-l-ia.php",
+      "publishedAt": "2026-12-06T22:53:07.000Z",
+      "storyId": "web-mdv7d3",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "ouest-france.fr",
+      "title": "Intelligence artificielle : les États-Unis veulent contrôler les avancées en cryptographie, selon Sam Altman",
+      "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/intelligence-artificielle-les-etats-unis-veulent-controler-les-avancees-en-cryptographie-selon-sam-altman-15052c20-f1be-11f1-92a4-d1a3d49e8576",
+      "publishedAt": "2026-12-06T22:53:07.000Z",
+      "storyId": "web-ia5z5z",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "La Presse",
+      "title": "Cryptographie | Le patron d’Open AI affirme que Washington veut contrôler les avancées de l’IA",
+      "url": "https://www.lapresse.ca/affaires/techno/2026-12-06/cryptographie/le-patron-d-open-ai-affirme-que-washington-veut-controler-les-avancees-de-l-ia.php?utm_source=rss&utm_medium=fil&utm_campaign=affaires&utm_content=techno",
+      "publishedAt": "2026-12-06T22:53:07.000Z",
+      "storyId": "7fckh2",
+      "official": false,
+      "lang": "fr"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "contours",
+    "en": {
+      "kicker": "Altman's claim",
+      "big": "Washington",
+      "small": "wants control over AI firms' cryptography work"
+    },
+    "fr": {
+      "kicker": "Selon Altman",
+      "big": "Washington",
+      "small": "veut encadrer la cryptographie des firmes d'IA"
+    }
+  },
+  "en": {
+    "headline": "Sam Altman says Washington wants to control AI firms' work on cryptography",
+    "news": "OpenAI's Sam Altman says the US government wants to steer frontier AI firms' cryptography work, citing national security, according to La Presse and Ouest-France.",
+    "thirty": [
+      "Sam Altman says Washington wants control over AI cryptography work.",
+      "He says deployment, algorithm checks and access are government decisions.",
+      "OpenAI and Anthropic each said they found weaknesses in current cryptography protocols."
+    ],
+    "confirmed": [
+      {
+        "text": "Ouest-France and La Presse report that the US government wants to control the cryptography work of leading AI companies, as Sam Altman described it.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Sam Altman says how the work is done, how it is deployed, how algorithms are checked and who gets access are decisions for the government.",
+        "by": "Sam Altman, OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Sam Altman says a new kind of closeness between government and companies will be needed.",
+        "by": "Sam Altman, OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI and Anthropic say they separately identified weaknesses in the cryptography protocols now in use.",
+        "by": "OpenAI and Anthropic",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether the US government has formally ordered any pause or rules.",
+      "What the weaknesses in current protocols are, and how serious.",
+      "How the plan would affect companies and users outside the United States."
+    ],
+    "matters": "The sources do not describe direct effects on ordinary people. What is different now is that a leading AI chief says government, not companies, will likely set the rules for AI work on cryptography.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Cryptography is the maths that keeps messages and data secret. OpenAI's boss, Sam Altman, says the US government wants to control how AI companies work on it [s2] [s3].",
+        "He said officials are likely to set the rules because the topic matters for national security. OpenAI and Anthropic also said they found weaknesses in current protections [s1]."
+      ],
+      "standard": [
+        "OpenAI chief Sam Altman said the US government wants to control the work of leading AI companies on cryptography, according to Ouest-France, which carried a Reuters item [s2]. La Presse also reported that Altman said Washington wants to control advances in AI in this field [s3].",
+        "The remarks were reported on 6 December 2026 [s1].",
+        "La Presse quotes Altman as saying the way this is done, how it is deployed, the checking of algorithms and who has access to what are decisions for the government. He also said a new form of closeness between government and companies will be needed [s1]. According to the same report, he called the topic so important for national security that he thinks officials will take the lead and set the plan and rules [s1].",
+        "La Presse also says several media outlets had reported that a US intelligence agency asked for work to be frozen and was drawing up the terms [s1]. The excerpt does not name the agency beyond that description, and it does not confirm the freeze.",
+        "The report adds that OpenAI and Anthropic each said they had separately identified weaknesses in the cryptography protocols currently in use [s1]. The excerpts do not say what those weaknesses are.",
+        "Cryptography protects data and communications, but the excerpts do not spell out what the changes would mean for users. They show only that a major AI company expects government to decide how such tools are rolled out and who can use them [s1].",
+        "The excerpts say nothing about effects on people outside the United States [s1]."
+      ],
+      "expert": [
+        "Per La Presse, Altman said deployment, algorithm verification and access are government decisions, and that closer government-industry ties are needed [s1].",
+        "The report cites media accounts that a US intelligence agency asked for a freeze and was drafting terms. It also says OpenAI and Anthropic separately flagged weaknesses in current cryptographic protocols; no technical detail is given in the excerpts [s1]."
+      ]
+    },
+    "seoTitle": "Altman says Washington wants to steer AI cryptography work",
+    "dek": "Altman said Washington is likely to set the plan and rules for AI advances in cryptography, according to reports citing Reuters. OpenAI and Anthropic each reported finding weaknesses in current protocols.",
+    "metaDescription": "Sam Altman says the US government wants to steer AI firms' cryptography work. OpenAI and Anthropic each reported weaknesses in current protocols.",
+    "keywords": [
+      "sam altman cryptography",
+      "ai cryptography us government",
+      "openai anthropic protocol weaknesses",
+      "ai national security"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI chief Sam Altman said the US government wants to control the work of leading AI companies on cryptography, according to Ouest-France, which carried a Reuters item [s2]. La Presse also reported that Altman said Washington wants to control advances in AI in this field [s3].",
+          "The remarks were reported on 6 December 2026 [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "La Presse quotes Altman as saying the way this is done, how it is deployed, the checking of algorithms and who has access to what are decisions for the government. He also said a new form of closeness between government and companies will be needed [s1]. According to the same report, he called the topic so important for national security that he thinks officials will take the lead and set the plan and rules [s1].",
+          "La Presse also says several media outlets had reported that a US intelligence agency asked for work to be frozen and was drawing up the terms [s1]. The excerpt does not name the agency beyond that description, and it does not confirm the freeze.",
+          "The report adds that OpenAI and Anthropic each said they had separately identified weaknesses in the cryptography protocols currently in use [s1]. The excerpts do not say what those weaknesses are."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Cryptography protects data and communications, but the excerpts do not spell out what the changes would mean for users. They show only that a major AI company expects government to decide how such tools are rolled out and who can use them [s1].",
+          "The excerpts say nothing about effects on people outside the United States [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What did Sam Altman say about the US government and AI cryptography?",
+        "a": "According to Ouest-France, which carried a Reuters item, Altman said the US government wants to control the work of leading AI companies on cryptography. La Presse reported that he said Washington wants to control advances in AI in this field."
+      },
+      {
+        "q": "When were these remarks reported?",
+        "a": "The remarks were reported on 6 December 2026."
+      },
+      {
+        "q": "What did OpenAI and Anthropic report?",
+        "a": "The report says OpenAI and Anthropic each said they had separately identified weaknesses in the cryptography protocols currently in use. The excerpts do not say what those weaknesses are."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Sam Altman affirme que Washington veut encadrer les travaux des entreprises d'IA en cryptographie",
+    "news": "Selon Sam Altman, d'OpenAI, le gouvernement américain veut diriger les travaux des grandes entreprises d'IA en cryptographie, en invoquant la sécurité nationale, rapportent La Presse et Ouest-France.",
+    "thirty": [
+      "Sam Altman dit que Washington veut garder la main sur les travaux d'IA en cryptographie.",
+      "Selon lui, le déploiement, la vérification des algorithmes et l'accès relèvent du gouvernement.",
+      "OpenAI et Anthropic disent avoir chacune trouvé des faiblesses dans les protocoles de cryptographie actuels."
+    ],
+    "confirmed": [
+      {
+        "text": "Ouest-France et La Presse rapportent que le gouvernement américain souhaite exercer un contrôle sur les travaux des grandes entreprises d'IA en cryptographie, tel que Sam Altman l'a décrit.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Sam Altman affirme que la manière de procéder, le déploiement, la vérification des algorithmes et la question de l'accès sont des décisions qui reviennent au gouvernement.",
+        "by": "Sam Altman, OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Sam Altman dit qu'il faudra une nouvelle forme de proximité entre le gouvernement et les entreprises.",
+        "by": "Sam Altman, OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI et Anthropic disent avoir repéré séparément des faiblesses dans les protocoles de cryptographie utilisés actuellement.",
+        "by": "OpenAI et Anthropic",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Les sources ne disent pas si le gouvernement américain a formellement imposé une pause ou des règles.",
+      "Les sources ne précisent pas quelles sont les faiblesses des protocoles actuels, ni leur gravité.",
+      "Les sources ne disent pas quel effet le plan aurait sur les entreprises et les utilisateurs hors des États-Unis."
+    ],
+    "matters": "Les sources ne décrivent pas d'effets directs sur la population. Ce qui change, c'est qu'un dirigeant de premier plan en IA affirme que le gouvernement, et non les entreprises, fixera probablement les règles du travail de l'IA en cryptographie.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "La cryptographie, ce sont les mathématiques qui gardent secrets les messages et les données. Le patron d'OpenAI, Sam Altman, affirme que le gouvernement américain veut encadrer la façon dont les entreprises d'IA y travaillent [s2] [s3].",
+        "Il a dit que les autorités fixeront vraisemblablement les règles, parce que le sujet touche la sécurité nationale. OpenAI et Anthropic ont aussi dit avoir trouvé des faiblesses dans les protections actuelles [s1]."
+      ],
+      "standard": [
+        "Le patron d'OpenAI, Sam Altman, a déclaré que le gouvernement américain veut contrôler les travaux des grandes entreprises d'IA sur la cryptographie, selon Ouest-France, qui reprend une dépêche de Reuters [s2]. La Presse rapporte aussi que, d'après M. Altman, Washington cherche à encadrer les progrès de l'IA dans ce domaine [s3].",
+        "Ces propos ont été rapportés le 6 décembre 2026 [s1].",
+        "La Presse cite M. Altman: la façon de procéder, le déploiement, la vérification des algorithmes et la question de savoir qui aura accès à quoi sont des décisions qui reviennent au gouvernement. Il a ajouté qu'une nouvelle forme de proximité entre le gouvernement et les entreprises sera nécessaire [s1]. Selon le même compte rendu, il juge le sujet si important pour la sécurité nationale qu'il pense que les autorités prendront les commandes et définiront le plan et les règles [s1].",
+        "La Presse indique aussi que plusieurs médias ont rapporté qu'un service américain du renseignement avait demandé de suspendre les travaux et préparait les modalités [s1]. L'extrait ne nomme pas l'organisme au-delà de cette description et ne confirme pas la suspension.",
+        "Le compte rendu ajoute qu'OpenAI et Anthropic ont dit avoir chacune relevé, séparément, des faiblesses dans les protocoles de cryptographie en usage [s1]. Les extraits ne précisent pas en quoi consistent ces faiblesses.",
+        "La cryptographie protège les données et les communications, mais les extraits n'expliquent pas ce que ces changements signifieraient pour les utilisateurs. Ils montrent seulement qu'un grand acteur de l'IA s'attend à ce que le gouvernement décide du déploiement de ces outils et de l'accès à ceux-ci [s1].",
+        "Les extraits ne disent rien des effets pour les gens à l'extérieur des États-Unis [s1]."
+      ],
+      "expert": [
+        "Selon La Presse, M. Altman a dit que le déploiement, la vérification des algorithmes et l'accès relèvent du gouvernement, et qu'un rapprochement entre l'État et l'industrie est nécessaire [s1].",
+        "Le compte rendu évoque des informations de médias selon lesquelles un service américain du renseignement aurait demandé un gel et préparerait des modalités. Il précise aussi qu'OpenAI et Anthropic ont signalé séparément des faiblesses dans les protocoles cryptographiques actuels; les extraits ne donnent aucun détail technique [s1]."
+      ]
+    },
+    "seoTitle": "Altman: Washington veut encadrer l'IA en cryptographie",
+    "dek": "Selon des reportages citant Reuters, Altman juge probable que Washington fixe le plan et les règles des progrès de l'IA en cryptographie. OpenAI et Anthropic disent avoir relevé des faiblesses.",
+    "metaDescription": "Sam Altman affirme que le gouvernement américain veut encadrer les travaux des entreprises d'IA en cryptographie. OpenAI et Anthropic signalent…",
+    "keywords": [
+      "sam altman cryptographie",
+      "ia cryptographie gouvernement américain",
+      "openai anthropic faiblesses protocoles",
+      "ia sécurité nationale"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Le patron d'OpenAI, Sam Altman, a déclaré que le gouvernement américain veut contrôler les travaux des grandes entreprises d'IA sur la cryptographie, selon Ouest-France, qui reprend une dépêche de Reuters [s2]. La Presse rapporte aussi que, d'après M. Altman, Washington cherche à encadrer les progrès de l'IA dans ce domaine [s3].",
+          "Ces propos ont été rapportés le 6 décembre 2026 [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "La Presse cite M. Altman: la façon de procéder, le déploiement, la vérification des algorithmes et la question de savoir qui aura accès à quoi sont des décisions qui reviennent au gouvernement. Il a ajouté qu'une nouvelle forme de proximité entre le gouvernement et les entreprises sera nécessaire [s1]. Selon le même compte rendu, il juge le sujet si important pour la sécurité nationale qu'il pense que les autorités prendront les commandes et définiront le plan et les règles [s1].",
+          "La Presse indique aussi que plusieurs médias ont rapporté qu'un service américain du renseignement avait demandé de suspendre les travaux et préparait les modalités [s1]. L'extrait ne nomme pas l'organisme au-delà de cette description et ne confirme pas la suspension.",
+          "Le compte rendu ajoute qu'OpenAI et Anthropic ont dit avoir chacune relevé, séparément, des faiblesses dans les protocoles de cryptographie en usage [s1]. Les extraits ne précisent pas en quoi consistent ces faiblesses."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "La cryptographie protège les données et les communications, mais les extraits n'expliquent pas ce que ces changements signifieraient pour les utilisateurs. Ils montrent seulement qu'un grand acteur de l'IA s'attend à ce que le gouvernement décide du déploiement de ces outils et de l'accès à ceux-ci [s1].",
+          "Les extraits ne disent rien des effets pour les gens à l'extérieur des États-Unis [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que Sam Altman a-t-il dit sur le gouvernement américain et la cryptographie en IA?",
+        "a": "Selon Ouest-France, qui reprend une dépêche de Reuters, Altman a déclaré que le gouvernement américain veut contrôler les travaux des grandes entreprises d'IA sur la cryptographie. La Presse rapporte qu'il a dit que Washington cherche à encadrer les progrès de l'IA dans ce domaine."
+      },
+      {
+        "q": "Quand ces propos ont-ils été rapportés?",
+        "a": "Ces propos ont été rapportés le 6 décembre 2026."
+      },
+      {
+        "q": "Que disent OpenAI et Anthropic?",
+        "a": "Le compte rendu indique qu'OpenAI et Anthropic ont dit avoir relevé séparément des faiblesses dans les protocoles de cryptographie en usage. Les extraits ne précisent pas en quoi consistent ces faiblesses."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 252,
+    "fr": 267
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:13:02.819Z",
+      "verdict": "done",
+      "notes": [
+        "256 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:13:23.255Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canada, Outlets, Saturday, Canadian.",
+        "Paragraph 2 of \"matters\" has no [sN] source marker."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:13:28.814Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states Washington's wish to control AI firms' cryptography work as fact. Attributing it to Altman in the headline, or adding 'Altman says' in the first line of the lede, would match the attribution in the body more closely.",
+        "Sources s2 and s3 are secondary reports, and the s2 excerpt is truncated. Consider stating in the copy that the account comes via French outlets citing Reuters, and that the original Reuters text was not checked.",
+        "The 'matters' paragraph is careful not to invent user impacts. Keep it that way; avoid adding consequences for users or people outside the US unless a source supports them.",
+        "The 'unknown' section is useful. Keep it visible so readers see that the weaknesses, any freeze, and the outcome for non-US users are unconfirmed.",
+        "The phrase 'the government will likely set the rules' comes from Altman's opinion. Keep it clearly attributed as his view, not a settled outcome."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:13:51.655Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"On ne sait pas si le gouvernement américain a officiellement ordonné une pause o\". Too close to lapresse.ca's wording (\"agence americaine du renseignement avait demande le gel des…\") in \"article.known\": say it in our own words, or quote and attribute it. Too close to La Presse's wording (\"affirme que washington veut controler les avancees de l…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "267 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:14:01.250Z",
+      "verdict": "done",
+      "notes": [
+        "en: Altman says Washington wants to steer AI cryptography work (58)",
+        "fr: Altman: Washington veut encadrer l'IA en cryptographie (54)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:14:04.812Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: lake/contours \"Washington\""
+      ]
+    }
+  ]
+}
