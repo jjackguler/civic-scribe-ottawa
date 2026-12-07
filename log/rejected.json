@@ -1,5 +1,19 @@
 [
   {
+    "id": "8k6x1i",
+    "at": "2026-12-07T16:00:03.246Z",
+    "stage": "copy",
+    "headline": "Harness Adapters for All, Now!",
+    "reasons": [
+      "Not in the sources (names or numbers): 1-5.",
+      "Remove every exclamation mark.",
+      "Too close to Hugging Face's wording (\"on terminal bench 2 1 the inkling 2 mini pi adapter solved…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 1-5.",
+      "Too close to Hugging Face's wording (\"a proxy records the tokens the model generates and a verifier checks…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1vvgzmd",
     "at": "2026-12-07T10:28:56.985Z",
     "stage": "reporter",
