@@ -1,6 +1,59 @@
 {
-  "updatedAt": "2026-12-07T00:30:51.892Z",
+  "updatedAt": "2026-12-07T00:59:39.632Z",
   "items": [
+    {
+      "id": "14b9mrz",
+      "slug": {
+        "en": "data-centre-cfos-grid-delays",
+        "fr": "centres-donnees-retards-reseau-electrique"
+      },
+      "createdAt": "2026-12-07T00:59:39.630Z",
+      "updatedAt": "2026-12-07T00:59:39.630Z",
+      "topic": "infrastructure",
+      "format": "standard",
+      "outlets": [
+        "DCD",
+        "datacentrereview.com",
+        "DatacenterDynamics"
+      ],
+      "times": [
+        "2026-12-06T11:00:36.000Z",
+        "2026-12-06T11:00:36.000Z",
+        "2026-12-06T11:00:36.000Z"
+      ],
+      "storyIds": [
+        "web-14b9mrz",
+        "web-15n8ts1",
+        "14b9mrz"
+      ],
+      "cover": {
+        "color": "brass",
+        "motif": "circuit",
+        "en": {
+          "kicker": "Data centre finance",
+          "big": "Grid",
+          "small": "connection queues are measured in years"
+        },
+        "fr": {
+          "kicker": "Finance des centres de données",
+          "big": "Réseau",
+          "small": "les files d'attente se mesurent en années"
+        }
+      },
+      "words": 268,
+      "en": {
+        "headline": "Salute executive says data centre CFOs must plan for grid delays and energy risk",
+        "dek": "In a piece published by DCD, Salute's Clarence Philipneri says power access creates problems engineering teams cannot solve alone, and points to longer grid queues.",
+        "news": "DCD, datacentrereview.com and DatacenterDynamics carry a piece in which Salute's Clarence Philipneri says finance leaders must account for grid delays in data centre projects.",
+        "matters": "The sources say nothing about effects on ordinary people. What is different now is that finance chiefs, not only engineers, are being urged to treat power supply as a business risk."
+      },
+      "fr": {
+        "headline": "Un dirigeant de Salute affirme que les directeurs financiers doivent prévoir les retards du réseau",
+        "dek": "Dans un texte publié par DCD, Clarence Philipneri, de Salute, affirme que l'accès à l'électricité pose des problèmes que les équipes d'ingénierie ne peuvent régler seules.",
+        "news": "DCD, datacentrereview.com et DatacenterDynamics publient un texte dans lequel Clarence Philipneri, de Salute, affirme que les dirigeants financiers doivent tenir compte des retards de raccordement au réseau dans les projets de centres de données.",
+        "matters": "Les sources ne disent rien des effets sur la population. Ce qui change, c'est que les dirigeants financiers, et pas seulement les ingénieurs, sont invités à traiter l'approvisionnement en électricité comme un risque d'affaires."
+      }
+    },
     {
       "id": "9blhhg",
       "slug": {

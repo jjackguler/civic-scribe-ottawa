@@ -1,0 +1,364 @@
+{
+  "version": 1,
+  "id": "14b9mrz",
+  "slug": {
+    "en": "data-centre-cfos-grid-delays",
+    "fr": "centres-donnees-retards-reseau-electrique"
+  },
+  "createdAt": "2026-12-07T00:59:39.630Z",
+  "updatedAt": "2026-12-07T00:59:39.630Z",
+  "topic": "infrastructure",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "DCD",
+      "title": "Why every CFO in the data center industry is suddenly worried about energy",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
+      "publishedAt": "2026-12-06T11:00:36.000Z",
+      "storyId": "web-14b9mrz",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "datacentrereview.com",
+      "title": "Why data centre CFOs must account for grid delays",
+      "url": "https://datacentrereview.com/2026/11/why-data-centre-cfos-need-to-price-in-grid-delays/",
+      "publishedAt": "2026-12-06T11:00:36.000Z",
+      "storyId": "web-15n8ts1",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "DatacenterDynamics",
+      "title": "Why every CFO in the data center industry is suddenly worried about energy",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
+      "publishedAt": "2026-12-06T11:00:36.000Z",
+      "storyId": "14b9mrz",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "circuit",
+    "en": {
+      "kicker": "Data centre finance",
+      "big": "Grid",
+      "small": "connection queues are measured in years"
+    },
+    "fr": {
+      "kicker": "Finance des centres de données",
+      "big": "Réseau",
+      "small": "les files d'attente se mesurent en années"
+    }
+  },
+  "en": {
+    "headline": "Salute executive says data centre CFOs must plan for grid delays and energy risk",
+    "news": "DCD, datacentrereview.com and DatacenterDynamics carry a piece in which Salute's Clarence Philipneri says finance leaders must account for grid delays in data centre projects.",
+    "thirty": [
+      "Salute's Clarence Philipneri writes that energy now worries data centre finance chiefs.",
+      "He says grid connection queues are often measured in years, not months.",
+      "He says a six to twelve month delay can sharply cut returns."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Salute's Clarence Philipneri says power is now a central concern for data centre CFOs because it creates challenges engineering teams cannot solve alone.",
+        "by": "Clarence Philipneri, Salute",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "text": "The author says grid interconnection queues are lengthening across major markets, often now measured in years rather than months.",
+        "by": "Clarence Philipneri, Salute",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The author says that in the most constrained markets, some assets run below designed capacity for extended periods under partial energization.",
+        "by": "Clarence Philipneri, Salute",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which specific markets face the longest grid queues.",
+      "How much returns fall in the cases the author describes.",
+      "What financial steps the author recommends, as the excerpts are cut off."
+    ],
+    "matters": "The sources say nothing about effects on ordinary people. What is different now is that finance chiefs, not only engineers, are being urged to treat power supply as a business risk.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A data centre is a large building full of computers that run things like AI. These buildings need a lot of electricity, and a Salute executive, Clarence Philipneri, says getting that power on time is getting harder [s1] [s2].",
+        "He says the wait to connect to the power grid can now take years. He says that when a site gets power six to twelve months late, the money it earns can drop sharply [s1]."
+      ],
+      "standard": [
+        "DCD, datacentrereview.com and DatacenterDynamics all carry the same piece, headlined as a warning that data centre chief financial officers are suddenly worried about energy. datacentrereview.com credits it to Clarence Philipneri of Salute, who sets out what finance leaders should consider [s2].",
+        "The piece appeared on 2026-12-06. The DatacenterDynamics listing gives no excerpt, so the details below come from DCD's text [s1] [s3].",
+        "These are one author's views, not independent findings. Philipneri says power is a central concern for every data centre CFO because it creates challenges that engineering teams cannot solve alone. He adds that, as AI drives up energy demand, the key question becomes whether a site can get power in time to meet the market's pace [s1].",
+        "He writes that Salute looks across more than 100 markets and works with most of the world's largest operators. From that view, he says grid interconnection queues are lengthening, often to years rather than months, in major markets generally [s1].",
+        "On money, he says a six to twelve month delay in energization can compress returns significantly, especially where pricing assumptions are tied to high demand. He also says that in the most constrained markets, some assets run below designed capacity for long periods under partial energization [s1].",
+        "The excerpts are truncated, so the piece's recommendations for finance leaders are not available here [s1] [s2].",
+        "The sources do not describe any direct effect on the public. They show that the demand for power from AI is being treated as a planning and budgeting problem for data centre owners [s1].",
+        "For now, the practical change described is that finance teams are being asked to build grid delays into their forecasts [s2]."
+      ],
+      "expert": [
+        "Philipneri writes that grid interconnection queues now often run years rather than months across major markets. He says a six to twelve month delay in energization can compress returns significantly where pricing assumptions rely on high demand [s1].",
+        "He also describes partial energization in the most constrained markets, with assets running below designed capacity for extended periods. He bases this on Salute's view of more than 100 markets [s1]."
+      ]
+    },
+    "seoTitle": "Data centre CFOs face grid delays, says Salute",
+    "dek": "In a piece published by DCD, Salute's Clarence Philipneri says power access creates problems engineering teams cannot solve alone, and points to longer grid queues.",
+    "metaDescription": "Salute's Clarence Philipneri says grid queues are lengthening and late energization can compress returns, so finance teams should plan for delays.",
+    "keywords": [
+      "data centre grid delays",
+      "grid interconnection queues",
+      "data centre energization",
+      "ai data centre power",
+      "clarence philipneri"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "DCD, datacentrereview.com and DatacenterDynamics all carry the same piece, headlined as a warning that data centre chief financial officers are suddenly worried about energy. datacentrereview.com credits it to Clarence Philipneri of Salute, who sets out what finance leaders should consider [s2].",
+          "The piece appeared on 2026-12-06. The DatacenterDynamics listing gives no excerpt, so the details below come from DCD's text [s1] [s3]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "These are one author's views, not independent findings. Philipneri says power is a central concern for every data centre CFO because it creates challenges that engineering teams cannot solve alone. He adds that, as AI drives up energy demand, the key question becomes whether a site can get power in time to meet the market's pace [s1].",
+          "He writes that Salute looks across more than 100 markets and works with most of the world's largest operators. From that view, he says grid interconnection queues are lengthening, often to years rather than months, in major markets generally [s1].",
+          "On money, he says a six to twelve month delay in energization can compress returns significantly, especially where pricing assumptions are tied to high demand. He also says that in the most constrained markets, some assets run below designed capacity for long periods under partial energization [s1].",
+          "The excerpts are truncated, so the piece's recommendations for finance leaders are not available here [s1] [s2]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources do not describe any direct effect on the public. They show that the demand for power from AI is being treated as a planning and budgeting problem for data centre owners [s1].",
+          "For now, the practical change described is that finance teams are being asked to build grid delays into their forecasts [s2]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much can an energization delay affect returns?",
+        "a": "Philipneri says a six to twelve month delay in energization can compress returns significantly, especially where pricing assumptions are tied to high demand."
+      },
+      {
+        "q": "Why is power access a problem for data centres?",
+        "a": "He says power creates challenges that engineering teams cannot solve alone, and that as AI drives up energy demand, the key question is whether a site can get power in time to meet the market's pace."
+      },
+      {
+        "q": "Does the article set out what finance leaders should do?",
+        "a": "The excerpts are truncated, so the recommendations are not available; the practical change described is that finance teams are being asked to build grid delays into their forecasts."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Un dirigeant de Salute affirme que les directeurs financiers doivent prévoir les retards du réseau",
+    "news": "DCD, datacentrereview.com et DatacenterDynamics publient un texte dans lequel Clarence Philipneri, de Salute, affirme que les dirigeants financiers doivent tenir compte des retards de raccordement au réseau dans les projets de centres de données.",
+    "thirty": [
+      "Clarence Philipneri, de salute, écrit que l'énergie inquiète désormais les directeurs financiers des centres de données.",
+      "Il affirme que les files d'attente de raccordement au réseau se mesurent souvent en années plutôt qu'en mois.",
+      "Il affirme qu'un retard de six à douze mois peut réduire fortement les rendements."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Clarence Philipneri, de Salute, affirme que l'électricité est devenue une préoccupation centrale pour les directeurs financiers de centres de données, car elle crée des défis que les équipes d'ingénierie ne peuvent relever seules.",
+        "by": "Clarence Philipneri, Salute",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "text": "L'auteur affirme que les files d'attente d'interconnexion au réseau s'allongent dans les grands marchés et se mesurent souvent en années plutôt qu'en mois.",
+        "by": "Clarence Philipneri, Salute",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "L'auteur affirme que, dans les marchés les plus contraints, certains actifs fonctionnent sous leur capacité prévue pendant de longues périodes, en raison d'une mise sous tension partielle.",
+        "by": "Clarence Philipneri, Salute",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quels marchés précis affichent les files d'attente les plus longues.",
+      "De combien les rendements reculent dans les cas décrits par l'auteur.",
+      "Quelles mesures financières l'auteur recommande, les extraits étant tronqués."
+    ],
+    "matters": "Les sources ne disent rien des effets sur la population. Ce qui change, c'est que les dirigeants financiers, et pas seulement les ingénieurs, sont invités à traiter l'approvisionnement en électricité comme un risque d'affaires.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un centre de données est un grand bâtiment rempli d'ordinateurs qui font fonctionner, entre autres, l'IA. Ces bâtiments consomment beaucoup d'électricité, et Clarence Philipneri, un dirigeant de Salute, affirme qu'il devient plus difficile de l'obtenir à temps [s1] [s2].",
+        "Il dit que l'attente pour se brancher au réseau électrique peut maintenant durer des années. Selon lui, quand un site reçoit son courant avec six à douze mois de retard, ses revenus peuvent chuter fortement [s1]."
+      ],
+      "standard": [
+        "DCD, datacentrereview.com et DatacenterDynamics publient le même texte, présenté comme un avertissement: les directeurs financiers de centres de données s'inquiètent soudain de l'énergie. Selon datacentrereview.com, il est signé par Clarence Philipneri, de Salute, qui y expose ce que les dirigeants financiers devraient considérer [s2].",
+        "Le texte est paru le 2026-12-06. La fiche de DatacenterDynamics ne contient aucun extrait; les détails ci-dessous proviennent donc du texte de DCD [s1] [s3].",
+        "Il s'agit des points de vue d'un seul auteur, non de constats indépendants. M. Philipneri affirme que l'électricité préoccupe au premier chef tous les directeurs financiers de centres de données, car elle crée des défis que les équipes d'ingénierie ne peuvent relever seules. Il ajoute que, la demande d'énergie montant avec l'IA, la question clé devient celle de savoir si un site peut être alimenté à temps pour suivre le rythme du marché [s1].",
+        "Il écrit que Salute observe plus de 100 marchés et travaille avec la plupart des plus grands exploitants du monde. De ce point de vue, il dit que les files d'attente d'interconnexion au réseau s'allongent, souvent jusqu'à des années plutôt que des mois, dans les grands marchés en général [s1].",
+        "Sur le plan financier, il affirme qu'un retard de six à douze mois dans la mise sous tension peut comprimer sensiblement les rendements, surtout lorsque les hypothèses de prix reposent sur une forte demande. Il dit aussi que, dans les marchés les plus contraints, certains actifs fonctionnent sous leur capacité prévue pendant de longues périodes, en mise sous tension partielle [s1].",
+        "Les extraits sont tronqués; les recommandations du texte à l'intention des dirigeants financiers ne sont donc pas connues ici [s1] [s2].",
+        "Les sources ne décrivent aucun effet direct sur le public. Elles montrent que la demande d'électricité liée à l'IA est traitée comme un problème de planification et de budget pour les propriétaires de centres de données [s1].",
+        "Pour l'instant, le changement concret décrit est que les équipes des finances sont invitées à intégrer les retards de raccordement dans leurs prévisions [s2]."
+      ],
+      "expert": [
+        "M. Philipneri écrit que les files d'attente d'interconnexion au réseau durent désormais souvent des années plutôt que des mois dans les grands marchés. Il affirme qu'un retard de six à douze mois dans la mise sous tension peut comprimer sensiblement les rendements lorsque les hypothèses de prix reposent sur une forte demande [s1].",
+        "Il décrit aussi une mise sous tension partielle dans les marchés les plus contraints, où des actifs fonctionnent sous leur capacité prévue pendant de longues périodes. Il s'appuie sur la vue qu'a Salute de plus de 100 marchés [s1]."
+      ]
+    },
+    "seoTitle": "Centres de données : prévoir les retards du réseau",
+    "dek": "Dans un texte publié par DCD, Clarence Philipneri, de Salute, affirme que l'accès à l'électricité pose des problèmes que les équipes d'ingénierie ne peuvent régler seules.",
+    "metaDescription": "Clarence Philipneri, de Salute, affirme que les files d'attente s'allongent et qu'une mise sous tension tardive peut comprimer les rendements.",
+    "keywords": [
+      "retards raccordement réseau",
+      "centres de données électricité",
+      "mise sous tension centre de données",
+      "files d'attente interconnexion",
+      "clarence philipneri"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "DCD, datacentrereview.com et DatacenterDynamics publient le même texte, présenté comme un avertissement: les directeurs financiers de centres de données s'inquiètent soudain de l'énergie. Selon datacentrereview.com, il est signé par Clarence Philipneri, de Salute, qui y expose ce que les dirigeants financiers devraient considérer [s2].",
+          "Le texte est paru le 2026-12-06. La fiche de DatacenterDynamics ne contient aucun extrait; les détails ci-dessous proviennent donc du texte de DCD [s1] [s3]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Il s'agit des points de vue d'un seul auteur, non de constats indépendants. M. Philipneri affirme que l'électricité préoccupe au premier chef tous les directeurs financiers de centres de données, car elle crée des défis que les équipes d'ingénierie ne peuvent relever seules. Il ajoute que, la demande d'énergie montant avec l'IA, la question clé devient celle de savoir si un site peut être alimenté à temps pour suivre le rythme du marché [s1].",
+          "Il écrit que Salute observe plus de 100 marchés et travaille avec la plupart des plus grands exploitants du monde. De ce point de vue, il dit que les files d'attente d'interconnexion au réseau s'allongent, souvent jusqu'à des années plutôt que des mois, dans les grands marchés en général [s1].",
+          "Sur le plan financier, il affirme qu'un retard de six à douze mois dans la mise sous tension peut comprimer sensiblement les rendements, surtout lorsque les hypothèses de prix reposent sur une forte demande. Il dit aussi que, dans les marchés les plus contraints, certains actifs fonctionnent sous leur capacité prévue pendant de longues périodes, en mise sous tension partielle [s1].",
+          "Les extraits sont tronqués; les recommandations du texte à l'intention des dirigeants financiers ne sont donc pas connues ici [s1] [s2]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les sources ne décrivent aucun effet direct sur le public. Elles montrent que la demande d'électricité liée à l'IA est traitée comme un problème de planification et de budget pour les propriétaires de centres de données [s1].",
+          "Pour l'instant, le changement concret décrit est que les équipes des finances sont invitées à intégrer les retards de raccordement dans leurs prévisions [s2]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quel est l'effet d'un retard de mise sous tension sur les rendements ?",
+        "a": "Clarence Philipneri affirme qu'un retard de six à douze mois dans la mise sous tension peut comprimer sensiblement les rendements, surtout lorsque les hypothèses de prix reposent sur une forte demande."
+      },
+      {
+        "q": "Pourquoi l'accès à l'électricité pose-t-il problème aux centres de données ?",
+        "a": "Il affirme que l'électricité crée des défis que les équipes d'ingénierie ne peuvent relever seules et que, la demande montant avec l'IA, la question clé est de savoir si un site peut être alimenté à temps."
+      },
+      {
+        "q": "Le texte indique-t-il ce que les dirigeants financiers doivent faire ?",
+        "a": "Les extraits étant tronqués, les recommandations ne sont pas connues; le changement concret décrit est que les équipes des finances sont invitées à intégrer les retards de raccordement dans leurs prévisions."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 268,
+    "fr": 326
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:58:45.039Z",
+      "verdict": "done",
+      "notes": [
+        "267 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:58:54.466Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to DCD's wording (\"the focus shifts to whether a site can be…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to DCD's wording (\"a delay of six to twelve months in energization…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 1 sentence(s) that still failed:",
+        "cut: \"The author says a delay of six to twelve months in energization can compress returns significantly.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:58:59.708Z",
+      "verdict": "pass",
+      "notes": [
+        "The plain-language section says returns can \"drop sharply\". The source says a delay can \"compress returns significantly\". Use the source's wording.",
+        "The headline's \"must plan\" reads as an instruction. The sources present it as the author's view of what finance leaders should consider (s2). Consider attributing it more clearly, for example \"Salute executive urges data centre CFOs to plan for grid delays\".",
+        "Note that the piece is an opinion by a vendor executive. The article says so, but the Salute credential (\"more than 100 markets\", \"most of the world's largest operators\") should stay clearly attributed to the author so it does not read as promotion.",
+        "The article's \"matters\" section is appropriately cautious about public impact. Keep it that way, and avoid implying wider effects on people, since the sources do not support them."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:59:26.883Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: missing fields: matters (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+        "326 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:59:36.418Z",
+      "verdict": "done",
+      "notes": [
+        "en: Data centre CFOs face grid delays, says Salute (46)",
+        "fr: Centres de données : prévoir les retards du réseau (50)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:59:39.630Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/circuit \"Grid\""
+      ]
+    }
+  ]
+}

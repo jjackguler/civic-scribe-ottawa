@@ -1,5 +1,15 @@
 [
   {
+    "id": "5eskc8",
+    "at": "2026-12-07T00:58:34.394Z",
+    "stage": "standards",
+    "headline": "Apple has discussed an App Store for AI agents, Gurman says",
+    "reasons": [
+      "The article says Gurman reported Apple's own autonomous agent 'could be as late as late 2027', but the source says it 'may not arrive until late 2027 at the earliest'. That reverses the meaning of the date and turns a lower bound into an upper bound.",
+      "The 'known' section states developer testing through the iOS 27.3 beta as fact, based only on emergent.sh, an unofficial source that the article does not caveat."
+    ]
+  },
+  {
     "id": "zwv8wq",
     "at": "2026-12-07T00:12:51.760Z",
     "stage": "copy",
