@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "id": "9blhhg",
+  "slug": {
+    "en": "anything-closes-ai-app-builder",
+    "fr": "anything-ferme-outil-applications-ia"
+  },
+  "createdAt": "2026-12-07T00:30:51.890Z",
+  "updatedAt": "2026-12-07T00:30:51.890Z",
+  "topic": "business",
+  "format": "timeline",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "whistlebuzz.com",
+      "title": "Vibe coding startup Anything shuts down AI app builder one year after reaching $100 million valuation",
+      "url": "https://whistlebuzz.com/ai/2026/12/06/vibe-coding-startup-anything-shuts-down-ai-app-builder-one-year-after-reaching-100-million-valuation/",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "storyId": "web-vro56l",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "factioz.com",
+      "title": "Vibe-Coding Startup Anything Shuts Down AI App Builder a Year After $100M Valuation",
+      "url": "https://factioz.com/news/vibe-coding-startup-anything-shuts-down-ai-app-builder-a-year-after-100m-valuation",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "storyId": "web-1ad0jl5",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "Jingletree",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://jingletree.com/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation-320159.html",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "storyId": "web-40oqb",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "superpowerdaily.com",
+      "title": "Superpowerdaily",
+      "url": "https://superpowerdaily.com/posts/anything-is-shutting-down-its-ai-app-builder-with-hosted-apps-going-offline-january-4",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "storyId": "web-5lgujq",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "TechCrunch",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "storyId": "9blhhg",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/learn/small-business-first-steps",
+      "title": {
+        "en": "AI for small business: five first steps",
+        "fr": "L'IA pour les petites entreprises : cinq premiers pas"
+      }
+    },
+    {
+      "key": "b2",
+      "path": "/learn/small-business-first-steps",
+      "title": {
+        "en": "AI for small business: five first steps",
+        "fr": "L'IA pour les petites entreprises : cinq premiers pas"
+      }
+    }
+  ],
+  "cover": {
+    "color": "brass",
+    "motif": "bars",
+    "en": {
+      "kicker": "Startup shutdown",
+      "big": "Anything",
+      "small": "closes its AI app builder within months"
+    },
+    "fr": {
+      "kicker": "Jeune pousse",
+      "big": "Anything",
+      "small": "ferme son outil d'IA dans quelques mois"
+    }
+  },
+  "en": {
+    "headline": "Vibe-coding startup Anything shuts its AI app builder and urges users to export projects",
+    "news": "Anything, a San Francisco vibe-coding startup, is closing its AI app builder and has told users to move their projects before data is deleted.",
+    "thirty": [
+      "Anything is shutting its AI app builder, outlets report.",
+      "The editor goes offline December 11; hosting ends January 4, 2027.",
+      "Users must export projects by March 4 or lose them."
+    ],
+    "confirmed": [
+      {
+        "text": "Anything points its customers who build apps on the platform toward the rival service Replit.",
+        "src": [
+          "s1",
+          "s5"
+        ]
+      },
+      {
+        "text": "The startup is closing its AI app builder just over a year after a funding round at a $100 million valuation.",
+        "src": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Anything says it made a hard decision to take the company in a new direction and that it will no longer be an AI app builder.",
+        "by": "Anything",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "Anything says it will disable the app editor on December 11, end hosting on January 4, 2027, and permanently remove code, databases and other assets after March 4.",
+        "by": "Anything",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Why Anything is leaving app building.",
+      "What the company's new direction will be.",
+      "Whether the founders or investors will comment."
+    ],
+    "matters": "People who built apps on Anything must export or migrate their projects by March 4, or the code, databases and other assets will be permanently removed, according to the company's notice as reported by whistlebuzz.com.",
+    "timeline": [
+      {
+        "when": "December 11",
+        "text": "Anything plans to disable its app editor.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "January 4, 2027",
+        "text": "Anything plans to shut down hosting services.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "March 4",
+        "text": "Deadline for users to export or migrate projects before permanent removal.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Anything made a tool that let people build apps by describing them to an AI, often called vibe coding. The company is now closing that tool. [s1,s3]",
+        "People who used it must save their work elsewhere by March 4, or it will be deleted. The company suggests a rival service, Replit. [s1,s5]"
+      ],
+      "standard": [
+        "Anything, a San Francisco vibe-coding startup, is shutting down its AI-powered app builder, according to whistlebuzz.com. The company told users by email over the weekend. [s1]",
+        "In that email, the startup said it had made a hard decision to take Anything in a new direction and that it would no longer be an AI app builder. [s3]",
+        "The company says it will disable the app editor on December 11 and shut down hosting services on January 4, 2027. It says code, databases and other assets will be permanently removed if users have not exported or migrated their projects by March 4. [s1]",
+        "Anything recommends that customers move their apps to the rival platform Replit. [s1,s5]",
+        "Dhruv Amin and Marcus Lowe founded the startup. Whistlebuzz.com reports it took in $11 million in funding last year, with Footwork, Uncork Capital and Bessemer Venture among the backers named. [s1]",
+        "Superpowerdaily reports that Anything has not said why it is leaving app building or what its new direction will be. [s4]",
+        "For customers, the practical effect is a deadline. Anyone with an app on the platform must export or migrate it by March 4, or the assets will be permanently deleted, according to the company's notice. [s1]",
+        "factioz.com links the news to a wider pattern, noting it comes days after Indian vibe-coding startup Rocket announced its own shutdown. It also describes a separate refund and export deadline from a company it names Skydive. [s2]",
+        "One guide on this site advises small businesses to start with one workflow, one tool and one owner. [b1]",
+        "It also notes that Canada's privacy law already applies to personal information put into AI tools. [b2]"
+      ],
+      "expert": [
+        "Anything raised funding at a $100 million valuation just over a year ago, and whistlebuzz.com lists $11 million raised last year. [s1]",
+        "Timeline per the company: editor off December 11, hosting off January 4, 2027, export deadline March 4. [s1] The factioz.com excerpt cites a March 5 export date, but that applies to Skydive, not Anything. [s2]"
+      ]
+    },
+    "seoTitle": "Anything closes AI app builder; export projects by March 4",
+    "dek": "The San Francisco company told users by email it will stop being an app builder. Users have until March 4 to export projects, and Anything points them to rival Replit.",
+    "metaDescription": "Anything is closing its AI app builder. Users must export or migrate projects by March 4, or assets are permanently deleted. Anything recommends Replit.",
+    "keywords": [
+      "anything ai app builder",
+      "vibe coding startup",
+      "replit migration",
+      "export ai app projects",
+      "anything shutdown"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Anything, a San Francisco vibe-coding startup, is shutting down its AI-powered app builder, according to whistlebuzz.com. The company told users by email over the weekend. [s1]",
+          "In that email, the startup said it had made a hard decision to take Anything in a new direction and that it would no longer be an AI app builder. [s3]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The company says it will disable the app editor on December 11 and shut down hosting services on January 4, 2027. It says code, databases and other assets will be permanently removed if users have not exported or migrated their projects by March 4. [s1]",
+          "Anything recommends that customers move their apps to the rival platform Replit. [s1,s5]",
+          "Dhruv Amin and Marcus Lowe founded the startup. Whistlebuzz.com reports it took in $11 million in funding last year, with Footwork, Uncork Capital and Bessemer Venture among the backers named. [s1]",
+          "Superpowerdaily reports that Anything has not said why it is leaving app building or what its new direction will be. [s4]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For customers, the practical effect is a deadline. Anyone with an app on the platform must export or migrate it by March 4, or the assets will be permanently deleted, according to the company's notice. [s1]",
+          "factioz.com links the news to a wider pattern, noting it comes days after Indian vibe-coding startup Rocket announced its own shutdown. It also describes a separate refund and export deadline from a company it names Skydive. [s2]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "One guide on this site advises small businesses to start with one workflow, one tool and one owner. [b1]",
+          "It also notes that Canada's privacy law already applies to personal information put into AI tools. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When must users export their projects?",
+        "a": "Users must export or migrate their projects by March 4, or the code, databases and other assets will be permanently removed, according to the company's notice."
+      },
+      {
+        "q": "Where does Anything recommend users move their apps?",
+        "a": "Anything recommends customers move their apps to the rival platform Replit."
+      },
+      {
+        "q": "When will the app editor and hosting stop?",
+        "a": "The company says it will disable the app editor on December 11 and shut down hosting services on January 4, 2027."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Anything ferme son outil de création d'applications par IA et demande d'exporter les projets avant le 4 mars",
+    "news": "Anything, une jeune pousse de San Francisco spécialisée en « vibe coding », ferme son outil de création d'applications par IA et demande à ses utilisateurs de déplacer leurs projets avant la suppression des données.",
+    "thirty": [
+      "Anything ferme son outil de création d'applications par IA, selon des médias.",
+      "L'éditeur sera hors ligne le 11 décembre; l'hébergement prendra fin le 4 janvier.",
+      "Les utilisateurs doivent exporter leurs projets d'ici le 4 mars, sans quoi ils les perdront."
+    ],
+    "confirmed": [
+      {
+        "text": "Anything dirige les clients qui créent des applications sur sa plateforme vers le service concurrent Replit.",
+        "src": [
+          "s1",
+          "s5"
+        ]
+      },
+      {
+        "text": "La jeune pousse ferme son outil de création d'applications par IA un peu plus d'un an après un tour de financement à une valorisation de 100 millions $.",
+        "src": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Anything affirme avoir pris la décision difficile de donner une nouvelle orientation à l'entreprise et indique qu'elle ne sera plus un créateur d'applications par IA.",
+        "by": "Anything",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "Anything affirme qu'elle désactivera l'éditeur d'applications le 11 décembre, mettra fin à l'hébergement le 4 janvier et supprimera définitivement le code, les bases de données et les autres éléments après le 4 mars.",
+        "by": "Anything",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Pourquoi Anything abandonne la création d'applications.",
+      "Quelle sera la nouvelle orientation de l'entreprise.",
+      "Si les fondateurs ou les investisseurs feront des commentaires."
+    ],
+    "matters": "Les personnes qui ont créé des applications sur Anything doivent les exporter ou les migrer d'ici le 4 mars, sans quoi le code, les bases de données et les autres éléments seront supprimés définitivement, selon l'avis de l'entreprise rapporté par whistlebuzz.com.",
+    "timeline": [
+      {
+        "when": "11 décembre",
+        "text": "Anything prévoit désactiver son éditeur d'applications.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "4 janvier",
+        "text": "Anything prévoit mettre fin à ses services d'hébergement.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "4 mars",
+        "text": "Date limite pour que les utilisateurs exportent ou migrent leurs projets avant leur suppression définitive.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Anything a conçu un outil qui permettait de créer des applications en les décrivant à une IA, une pratique souvent appelée « vibe coding ». L'entreprise ferme maintenant cet outil. [s1,s3]",
+        "Les personnes qui l'utilisaient doivent sauvegarder leur travail ailleurs d'ici le 4 mars, sans quoi il sera supprimé. L'entreprise suggère un service concurrent, Replit. [s1,s5]"
+      ],
+      "standard": [
+        "Anything, une jeune pousse de San Francisco spécialisée en « vibe coding », ferme son outil de création d'applications propulsé par l'IA, selon whistlebuzz.com. L'entreprise en a informé ses utilisateurs par courriel pendant la fin de semaine. [s1]",
+        "Dans ce courriel, la jeune pousse écrit avoir pris la décision difficile de donner une nouvelle orientation à Anything et précise qu'elle ne sera plus un créateur d'applications par IA. [s3]",
+        "L'entreprise indique qu'elle désactivera l'éditeur d'applications le 11 décembre et mettra fin à ses services d'hébergement le 4 janvier. Elle affirme que le code, les bases de données et les autres éléments seront supprimés définitivement si les utilisateurs n'ont pas exporté ou migré leurs projets d'ici le 4 mars. [s1]",
+        "Anything recommande à ses clients de transférer leurs applications vers la plateforme concurrente Replit. [s1,s5]",
+        "Dhruv Amin et Marcus Lowe ont fondé la jeune pousse. Whistlebuzz.com rapporte qu'elle a obtenu 11 millions $ de financement l'an dernier, notamment de Footwork, d'Uncork Capital et de Bessemer Venture, parmi les investisseurs nommés. [s1]",
+        "Superpowerdaily indique qu'Anything n'a pas expliqué pourquoi elle quitte la création d'applications ni quelle sera sa nouvelle orientation. [s4]",
+        "Pour les clients, la conséquence concrète est une échéance. Quiconque a une application sur la plateforme doit l'exporter ou la migrer d'ici le 4 mars, sans quoi les éléments seront supprimés définitivement, selon l'avis de l'entreprise. [s1]",
+        "Factioz.com rattache la nouvelle à une tendance plus large et note qu'elle survient quelques jours après l'annonce de sa fermeture par Rocket, une jeune pousse indienne de « vibe coding ». Le site décrit aussi un autre délai de remboursement et d'exportation, celui d'une entreprise qu'il nomme Skydive. [s2]",
+        "Un guide de notre site conseille aux petites entreprises de commencer par un processus, un outil et un responsable. [b1]",
+        "Il rappelle aussi que la loi canadienne sur la protection des renseignements personnels s'applique déjà aux données fournies aux outils d'IA. [b2]"
+      ],
+      "expert": [
+        "Anything a obtenu du financement à une valorisation de 100 millions $ il y a un peu plus d'un an, et whistlebuzz.com fait état de 11 millions $ levés l'an dernier. [s1]",
+        "Échéancier selon l'entreprise: éditeur désactivé le 11 décembre, hébergement terminé le 4 janvier, date limite d'exportation le 4 mars. [s1] L'extrait de factioz.com mentionne une date d'exportation du 5 mars, mais elle vise Skydive, et non Anything. [s2]"
+      ]
+    },
+    "seoTitle": "Anything ferme son outil IA; exporter avant le 4 mars",
+    "dek": "L'entreprise de San Francisco prévient ses utilisateurs par courriel qu'elle cesse d'être un créateur d'applications. Date limite d'exportation : 4 mars. Anything recommande Replit.",
+    "metaDescription": "Anything ferme son outil de création d'applications par IA. Les projets doivent être exportés ou migrés avant le 4 mars, sinon ils seront supprimés.",
+    "keywords": [
+      "anything outil ia",
+      "vibe coding",
+      "migration replit",
+      "exporter projets ia",
+      "fermeture anything"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Anything, une jeune pousse de San Francisco spécialisée en « vibe coding », ferme son outil de création d'applications propulsé par l'IA, selon whistlebuzz.com. L'entreprise en a informé ses utilisateurs par courriel pendant la fin de semaine. [s1]",
+          "Dans ce courriel, la jeune pousse écrit avoir pris la décision difficile de donner une nouvelle orientation à Anything et précise qu'elle ne sera plus un créateur d'applications par IA. [s3]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "L'entreprise indique qu'elle désactivera l'éditeur d'applications le 11 décembre et mettra fin à ses services d'hébergement le 4 janvier. Elle affirme que le code, les bases de données et les autres éléments seront supprimés définitivement si les utilisateurs n'ont pas exporté ou migré leurs projets d'ici le 4 mars. [s1]",
+          "Anything recommande à ses clients de transférer leurs applications vers la plateforme concurrente Replit. [s1,s5]",
+          "Dhruv Amin et Marcus Lowe ont fondé la jeune pousse. Whistlebuzz.com rapporte qu'elle a obtenu 11 millions $ de financement l'an dernier, notamment de Footwork, d'Uncork Capital et de Bessemer Venture, parmi les investisseurs nommés. [s1]",
+          "Superpowerdaily indique qu'Anything n'a pas expliqué pourquoi elle quitte la création d'applications ni quelle sera sa nouvelle orientation. [s4]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les clients, la conséquence concrète est une échéance. Quiconque a une application sur la plateforme doit l'exporter ou la migrer d'ici le 4 mars, sans quoi les éléments seront supprimés définitivement, selon l'avis de l'entreprise. [s1]",
+          "Factioz.com rattache la nouvelle à une tendance plus large et note qu'elle survient quelques jours après l'annonce de sa fermeture par Rocket, une jeune pousse indienne de « vibe coding ». Le site décrit aussi un autre délai de remboursement et d'exportation, celui d'une entreprise qu'il nomme Skydive. [s2]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Un guide de notre site conseille aux petites entreprises de commencer par un processus, un outil et un responsable. [b1]",
+          "Il rappelle aussi que la loi canadienne sur la protection des renseignements personnels s'applique déjà aux données fournies aux outils d'IA. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quand les utilisateurs doivent-ils exporter leurs projets?",
+        "a": "Les utilisateurs doivent exporter ou migrer leurs projets d'ici le 4 mars, sinon le code, les bases de données et les autres éléments seront supprimés définitivement, selon l'avis de l'entreprise."
+      },
+      {
+        "q": "Vers quelle plateforme Anything recommande-t-elle de migrer?",
+        "a": "Anything recommande à ses clients de transférer leurs applications vers la plateforme concurrente Replit."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 266,
+    "fr": 302
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:29:35.017Z",
+      "verdict": "done",
+      "notes": [
+        "268 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:29:59.747Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to whistlebuzz.com's wording (\"users have until march 4 to export or migrate…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to TechCrunch's wording (\"anything is recommending that its app building customers migrate…\") in \"confirmed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:30:04.798Z",
+      "verdict": "pass",
+      "notes": [
+        "Remove the two 'background' items (the small-business guide and the Canada privacy law note). They are not about Anything's shutdown and make the piece look padded.",
+        "Keep the March 4 deadline for Anything distinct from the March 5 date for Skydive, as the expert section already does. Consider stating in the main text that the Skydive item concerns a different company.",
+        "The news and matters lines say the notice was 'reported by whistlebuzz.com'. The main text should keep that attribution, since the notice itself is only confirmed by a non-official outlet, and the company's own statement is not quoted directly.",
+        "Say plainly that Anything has not explained why it is leaving app building, and that no comment from the founders or investors was obtained."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:30:39.504Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): 2027.",
+        "302 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:30:48.251Z",
+      "verdict": "done",
+      "notes": [
+        "en: Anything closes AI app builder; export projects by March 4 (58)",
+        "fr: Anything ferme son outil IA; exporter avant le 4 mars (53)",
+        "fr faq dropped (not in the sources: 2027)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:30:51.890Z",
+      "verdict": "done",
+      "notes": [
+        "format: timeline",
+        "cover: brass/bars \"Anything\""
+      ]
+    }
+  ]
+}

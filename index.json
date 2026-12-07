@@ -1,6 +1,127 @@
 {
-  "updatedAt": "2026-12-07T00:14:04.815Z",
+  "updatedAt": "2026-12-07T00:30:51.892Z",
   "items": [
+    {
+      "id": "9blhhg",
+      "slug": {
+        "en": "anything-closes-ai-app-builder",
+        "fr": "anything-ferme-outil-applications-ia"
+      },
+      "createdAt": "2026-12-07T00:30:51.890Z",
+      "updatedAt": "2026-12-07T00:30:51.890Z",
+      "topic": "business",
+      "format": "timeline",
+      "outlets": [
+        "whistlebuzz.com",
+        "factioz.com",
+        "Jingletree",
+        "superpowerdaily.com",
+        "TechCrunch"
+      ],
+      "times": [
+        "2026-12-06T21:42:49.000Z",
+        "2026-12-06T21:42:49.000Z",
+        "2026-12-06T21:42:49.000Z",
+        "2026-12-06T21:42:49.000Z",
+        "2026-12-06T21:42:49.000Z"
+      ],
+      "storyIds": [
+        "web-vro56l",
+        "web-1ad0jl5",
+        "web-40oqb",
+        "web-5lgujq",
+        "9blhhg"
+      ],
+      "cover": {
+        "color": "brass",
+        "motif": "bars",
+        "en": {
+          "kicker": "Startup shutdown",
+          "big": "Anything",
+          "small": "closes its AI app builder within months"
+        },
+        "fr": {
+          "kicker": "Jeune pousse",
+          "big": "Anything",
+          "small": "ferme son outil d'IA dans quelques mois"
+        }
+      },
+      "words": 266,
+      "en": {
+        "headline": "Vibe-coding startup Anything shuts its AI app builder and urges users to export projects",
+        "dek": "The San Francisco company told users by email it will stop being an app builder. Users have until March 4 to export projects, and Anything points them to rival Replit.",
+        "news": "Anything, a San Francisco vibe-coding startup, is closing its AI app builder and has told users to move their projects before data is deleted.",
+        "matters": "People who built apps on Anything must export or migrate their projects by March 4, or the code, databases and other assets will be permanently removed, according to the company's notice as reported by whistlebuzz.com."
+      },
+      "fr": {
+        "headline": "Anything ferme son outil de création d'applications par IA et demande d'exporter les projets avant le 4 mars",
+        "dek": "L'entreprise de San Francisco prévient ses utilisateurs par courriel qu'elle cesse d'être un créateur d'applications. Date limite d'exportation : 4 mars. Anything recommande Replit.",
+        "news": "Anything, une jeune pousse de San Francisco spécialisée en « vibe coding », ferme son outil de création d'applications par IA et demande à ses utilisateurs de déplacer leurs projets avant la suppression des données.",
+        "matters": "Les personnes qui ont créé des applications sur Anything doivent les exporter ou les migrer d'ici le 4 mars, sans quoi le code, les bases de données et les autres éléments seront supprimés définitivement, selon l'avis de l'entreprise rapporté par whistlebuzz.com."
+      }
+    },
+    {
+      "id": "k2q05j",
+      "slug": {
+        "en": "pangram-ceo-ai-detector-errors",
+        "fr": "pangram-detecteur-ia-erreurs"
+      },
+      "createdAt": "2026-12-07T00:29:24.476Z",
+      "updatedAt": "2026-12-07T00:29:24.476Z",
+      "topic": "business",
+      "format": "standard",
+      "outlets": [
+        "techcrunch.com",
+        "Dogely AI",
+        "explainx.ai",
+        "piqmarkets.com",
+        "sureno.ai",
+        "TechCrunch"
+      ],
+      "times": [
+        "2026-12-06T16:32:36.000Z",
+        "2026-12-06T16:32:36.000Z",
+        "2026-12-06T16:32:36.000Z",
+        "2026-12-06T16:32:36.000Z",
+        "2026-12-06T16:32:36.000Z",
+        "2026-12-06T16:32:36.000Z"
+      ],
+      "storyIds": [
+        "web-k2q05j",
+        "web-1i0am7r",
+        "web-c5pk3x",
+        "web-xxfd9l",
+        "web-1dpx68k",
+        "k2q05j"
+      ],
+      "cover": {
+        "color": "brass",
+        "motif": "bars",
+        "en": {
+          "kicker": "AI text detection",
+          "big": "Infallible",
+          "small": "says its AI detector can make errors"
+        },
+        "fr": {
+          "kicker": "Détection de l'IA",
+          "big": "Infaillible",
+          "small": "admet que son outil peut commettre des erreurs"
+        }
+      },
+      "words": 241,
+      "en": {
+        "headline": "Pangram CEO Max Spero says its AI text detector is not infallible and errors happen",
+        "dek": "Spero told users on Twitter not to treat the tool as flawless after programmer Eric S. Raymond commented on a result. He said mixed human-and-AI text is the company's biggest focus.",
+        "news": "Pangram CEO Max Spero says the startup's AI detection tool can make errors, and asks users not to treat it as infallible.",
+        "matters": "People whose writing is checked by Pangram should know its own CEO says errors can happen. One outlet says Pangram's accuracy statements have not been independently tested."
+      },
+      "fr": {
+        "headline": "Le chef de la direction de Pangram admet que son détecteur d'IA n'est pas infaillible",
+        "dek": "Max Spero a demandé aux utilisateurs sur Twitter de ne pas voir l'outil comme parfait, après la réaction du programmeur Eric S. Raymond à un résultat. Il dit que les textes mixtes, part humaine et part IA, sont la grande priorité de l'entreprise.",
+        "news": "Le chef de la direction de Pangram, Max Spero, affirme que l'outil de détection d'IA de la jeune pousse peut commettre des erreurs et demande de ne pas le tenir pour infaillible.",
+        "matters": "Les personnes dont les écrits sont vérifiés par Pangram doivent savoir que le chef de la direction de l'entreprise reconnaît que des erreurs peuvent survenir. Un média indique que les déclarations de Pangram sur sa précision n'ont pas été testées de façon indépendante."
+      }
+    },
     {
       "id": "7fckh2",
       "slug": {

@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "id": "k2q05j",
+  "slug": {
+    "en": "pangram-ceo-ai-detector-errors",
+    "fr": "pangram-detecteur-ia-erreurs"
+  },
+  "createdAt": "2026-12-07T00:29:24.476Z",
+  "updatedAt": "2026-12-07T00:29:24.476Z",
+  "topic": "business",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "techcrunch.com",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "storyId": "web-k2q05j",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "Dogely AI",
+      "title": "Pangram CEO: We Should 'Not Pretend' Our AI Detector Is 'Infallible'",
+      "url": "https://www.dogely.com/ai-apps/10900.html",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "storyId": "web-1i0am7r",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "explainx.ai",
+      "title": "Is Pangram Accurate? CEO Admits Mixed-Text Limits",
+      "url": "https://explainx.ai/blog/pangram-ceo-spero-ai-detector-not-infallible-mixed-text-eric-raymond-december-2026",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "storyId": "web-c5pk3x",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "piqmarkets.com",
+      "title": "Pangram CEO says AI detector is not infallible",
+      "url": "https://piqmarkets.com/story/pangram-ceo-says-ai-detector-is-not-infallible",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "storyId": "web-xxfd9l",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "sureno.ai",
+      "title": "Mixed writing remains a challenge: Pangram CEO",
+      "url": "https://sureno.ai/news/2026-12-06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "storyId": "web-1dpx68k",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s6",
+      "outlet": "TechCrunch",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "storyId": "k2q05j",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "bars",
+    "en": {
+      "kicker": "AI text detection",
+      "big": "Infallible",
+      "small": "says its AI detector can make errors"
+    },
+    "fr": {
+      "kicker": "Détection de l'IA",
+      "big": "Infaillible",
+      "small": "admet que son outil peut commettre des erreurs"
+    }
+  },
+  "en": {
+    "headline": "Pangram CEO Max Spero says its AI text detector is not infallible and errors happen",
+    "news": "Pangram CEO Max Spero says the startup's AI detection tool can make errors, and asks users not to treat it as infallible.",
+    "thirty": [
+      "Pangram's CEO says its AI text detector can make mistakes.",
+      "He says mixed human and AI writing is the hardest case.",
+      "One outlet notes the accuracy claims have not been independently tested."
+    ],
+    "confirmed": [
+      {
+        "text": "Pangram CEO Max Spero said the company's AI detection tool should not be treated as infallible.",
+        "src": [
+          "s1",
+          "s2",
+          "s6"
+        ]
+      },
+      {
+        "text": "Programmer Eric S. Raymond questioned a Pangram result, and Spero replied to him.",
+        "src": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Spero says Pangram is highly confident it will score text 100% human if the writer used no AI at all.",
+        "by": "Max Spero, Pangram CEO",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Spero says mixed text is Pangram's current biggest area of focus.",
+        "by": "Max Spero, Pangram CEO",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Spero suggests Pangram may have seen AI signals in bullet points and overestimated the amount of AI in Raymond's post.",
+        "by": "Max Spero, Pangram CEO",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether independent testing would confirm Pangram's accuracy claims.",
+      "How often Pangram misjudges mixed text.",
+      "How the Caine Prize case was resolved beyond the committee's review."
+    ],
+    "matters": "People whose writing is checked by Pangram should know its own CEO says errors can happen. One outlet says Pangram's accuracy statements have not been independently tested.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Pangram sells a tool that guesses whether a text was written by AI. Its boss, Max Spero, now says the tool is not perfect and can be wrong [s1,s2].",
+        "It struggles most with mixed text, where a person and an AI both wrote parts. One outlet notes that nobody outside the company has tested its accuracy claims [s2,s3]."
+      ],
+      "standard": [
+        "Pangram CEO Max Spero said the startup's AI detection tool should not be treated as infallible, according to TechCrunch and others [s1,s6]. He made the remarks in a post on Twitter [s2].",
+        "The post answered a comment from programmer and author Eric S. Raymond [s2]. Piqmarkets reports that Raymond had written a post for LessWrong.",
+        "Spero said: \"What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen\" [s2]. He also claimed the company is highly confident that text written without any AI will be scored 100% human [s1].",
+        "Spero named mixed text, which may combine AI and human sentences in various ways, as the company's biggest current focus [s2]. He said Pangram may not always give a 100% AI score to some text [s1]. About Raymond's case, he suggested Pangram may have seen AI signals in bullet points and overestimated the amount of AI [s1].",
+        "Explainx.ai notes that none of Pangram's accuracy statements come from an independent test, and that both accounts are self-reported [s3]. Sureno.ai also mentions a case in which Pangram flagged almost all of a Caine Prize-winning work as AI-generated, and the committee reviewed the author's work [s5]. The excerpts do not say how that case ended.",
+        "Detectors like this can affect people whose writing is judged as machine-made. The sources show the tool's own CEO accepts that errors can happen, especially with mixed text [s2].",
+        "Readers who rely on such scores have only self-reported accuracy claims to go on, according to explainx.ai [s3]."
+      ],
+      "expert": [
+        "Spero claimed high confidence that fully human-written text scores 100% human, and said 100% AI scores may not always appear for some AI text [s1]. He called mixed text the current biggest focus [s2].",
+        "Explainx.ai states that none of the accuracy statements come from an independent test, and that the dispute with Raymond rests on self-reported accounts [s3]."
+      ]
+    },
+    "seoTitle": "Pangram CEO says its AI text detector can make errors",
+    "dek": "Spero told users on Twitter not to treat the tool as flawless after programmer Eric S. Raymond commented on a result. He said mixed human-and-AI text is the company's biggest focus.",
+    "metaDescription": "Pangram's CEO says its AI text detector is not infallible and asks users not to treat its scores as certain. Mixed human-and-AI text is the main focus.",
+    "keywords": [
+      "pangram ai detector",
+      "max spero",
+      "ai text detection accuracy",
+      "ai detection errors",
+      "mixed human and ai text"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Pangram CEO Max Spero said the startup's AI detection tool should not be treated as infallible, according to TechCrunch and others [s1,s6]. He made the remarks in a post on Twitter [s2].",
+          "The post answered a comment from programmer and author Eric S. Raymond [s2]. Piqmarkets reports that Raymond had written a post for LessWrong."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Spero said: \"What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen\" [s2]. He also claimed the company is highly confident that text written without any AI will be scored 100% human [s1].",
+          "Spero named mixed text, which may combine AI and human sentences in various ways, as the company's biggest current focus [s2]. He said Pangram may not always give a 100% AI score to some text [s1]. About Raymond's case, he suggested Pangram may have seen AI signals in bullet points and overestimated the amount of AI [s1].",
+          "Explainx.ai notes that none of Pangram's accuracy statements come from an independent test, and that both accounts are self-reported [s3]. Sureno.ai also mentions a case in which Pangram flagged almost all of a Caine Prize-winning work as AI-generated, and the committee reviewed the author's work [s5]. The excerpts do not say how that case ended."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Detectors like this can affect people whose writing is judged as machine-made. The sources show the tool's own CEO accepts that errors can happen, especially with mixed text [s2].",
+          "Readers who rely on such scores have only self-reported accuracy claims to go on, according to explainx.ai [s3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Pangram's AI text detector infallible?",
+        "a": "No. CEO Max Spero said errors can happen and asked users not to pretend that Pangram is infallible."
+      },
+      {
+        "q": "Has Pangram's accuracy been independently tested?",
+        "a": "Explainx.ai notes that none of Pangram's accuracy statements come from an independent test, and that both accounts are self-reported."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Le chef de la direction de Pangram admet que son détecteur d'IA n'est pas infaillible",
+    "news": "Le chef de la direction de Pangram, Max Spero, affirme que l'outil de détection d'IA de la jeune pousse peut commettre des erreurs et demande de ne pas le tenir pour infaillible.",
+    "thirty": [
+      "Le chef de la direction de Pangram dit que son détecteur de texte d'IA peut se tromper.",
+      "Il affirme que les textes mixtes, écrits par un humain et une IA, sont le cas le plus difficile.",
+      "Un média note que les affirmations sur la précision n'ont pas été testées de façon indépendante."
+    ],
+    "confirmed": [
+      {
+        "text": "Max Spero, chef de la direction de Pangram, a dit que l'outil de détection d'IA de l'entreprise ne devait pas être tenu pour infaillible.",
+        "src": [
+          "s1",
+          "s2",
+          "s6"
+        ]
+      },
+      {
+        "text": "Le programmeur Eric S. Raymond a mis en doute un résultat de Pangram, et Max Spero lui a répondu.",
+        "src": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Max Spero affirme que Pangram est très confiant de noter un texte « 100 % humain » si son auteur n'a pas du tout utilisé l'IA.",
+        "by": "Max Spero, chef de la direction de Pangram",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Max Spero affirme que les textes mixtes sont actuellement le principal champ d'intervention de Pangram.",
+        "by": "Max Spero, chef de la direction de Pangram",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Max Spero laisse entendre que Pangram a pu voir des signaux d'IA dans les listes à puces et surestimer la part d'IA dans le texte d'Eric S. Raymond.",
+        "by": "Max Spero, chef de la direction de Pangram",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si des tests indépendants confirmeraient les affirmations de Pangram sur sa précision.",
+      "À quelle fréquence Pangram juge mal les textes mixtes.",
+      "Comment l'affaire du prix Caine a été réglée au-delà de l'examen du comité."
+    ],
+    "matters": "Les personnes dont les écrits sont vérifiés par Pangram doivent savoir que le chef de la direction de l'entreprise reconnaît que des erreurs peuvent survenir. Un média indique que les déclarations de Pangram sur sa précision n'ont pas été testées de façon indépendante.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Pangram vend un outil qui devine si un texte a été écrit par une IA. Son patron, Max Spero, dit maintenant que l'outil n'est pas parfait et peut se tromper [s1,s2].",
+        "L'outil a le plus de difficulté avec les textes mixtes, dont certaines parties sont écrites par une personne et d'autres par une IA. Un média note que personne à l'extérieur de l'entreprise n'a testé ses affirmations sur sa précision [s2,s3]."
+      ],
+      "standard": [
+        "Max Spero, chef de la direction de Pangram, a déclaré que l'outil de détection d'IA de la jeune pousse ne devait pas être tenu pour infaillible, selon TechCrunch et d'autres [s1,s6]. Il s'est exprimé dans un message publié sur Twitter [s2].",
+        "Ce message répondait à un commentaire du programmeur et auteur Eric S. Raymond [s2]. Selon Piqmarkets, Eric S. Raymond avait rédigé un billet pour LessWrong.",
+        "Max Spero a écrit: « Ce que je demande à Twitter, c'est de ne pas prétendre que Pangram est infaillible: des erreurs peuvent survenir » [s2]. Il a aussi affirmé que l'entreprise est très confiante qu'un texte écrit sans aucune IA sera noté 100 % humain [s1].",
+        "Max Spero a désigné les textes mixtes, qui peuvent combiner des phrases d'IA et d'humains de diverses façons, comme la plus grande priorité actuelle de l'entreprise [s2]. Il a dit que Pangram ne donne pas toujours un score de 100 % IA à certains textes [s1]. Au sujet du cas d'Eric S. Raymond, il a laissé entendre que Pangram a pu voir des signaux d'IA dans des listes à puces et surestimer la part d'IA [s1].",
+        "Explainx.ai note qu'aucune des déclarations de Pangram sur sa précision ne provient d'un test indépendant et que les deux versions sont rapportées par les parties elles-mêmes [s3]. Sureno.ai mentionne aussi un cas où Pangram a signalé presque toute une œuvre primée au prix Caine comme générée par l'IA, et où le comité a examiné le travail de l'auteur [s5]. Les extraits n'indiquent pas comment cette affaire s'est terminée.",
+        "Les détecteurs de ce genre peuvent toucher des personnes dont les écrits sont jugés produits par une machine. Selon les sources, le chef de la direction de l'outil lui-même admet que des erreurs peuvent survenir, surtout avec les textes mixtes [s2].",
+        "Les lecteurs qui se fient à de tels scores n'ont que des affirmations de précision venant de l'entreprise, selon explainx.ai [s3]."
+      ],
+      "expert": [
+        "Max Spero s'est dit très confiant qu'un texte entièrement écrit par un humain obtienne 100 % humain, et a dit que le score de 100 % IA peut ne pas toujours apparaître pour certains textes d'IA [s1]. Il a qualifié les textes mixtes de plus grande priorité actuelle [s2].",
+        "Explainx.ai indique qu'aucune des déclarations sur la précision ne provient d'un test indépendant et que le différend avec Eric S. Raymond repose sur des récits rapportés par les parties [s3]."
+      ]
+    },
+    "seoTitle": "Pangram reconnaît que son détecteur d'IA peut se tromper",
+    "dek": "Max Spero a demandé aux utilisateurs sur Twitter de ne pas voir l'outil comme parfait, après la réaction du programmeur Eric S. Raymond à un résultat. Il dit que les textes mixtes, part humaine et part IA, sont la grande priorité de l'entreprise.",
+    "metaDescription": "Le chef de la direction de Pangram affirme que son détecteur de texte IA n'est pas infaillible et demande de ne pas considérer ses scores comme certains.",
+    "keywords": [
+      "détecteur d'ia pangram",
+      "max spero",
+      "précision détection texte ia",
+      "erreurs détection ia",
+      "texte mixte humain ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Max Spero, chef de la direction de Pangram, a déclaré que l'outil de détection d'IA de la jeune pousse ne devait pas être tenu pour infaillible, selon TechCrunch et d'autres [s1,s6]. Il s'est exprimé dans un message publié sur Twitter [s2].",
+          "Ce message répondait à un commentaire du programmeur et auteur Eric S. Raymond [s2]. Selon Piqmarkets, Eric S. Raymond avait rédigé un billet pour LessWrong."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Max Spero a écrit: « Ce que je demande à Twitter, c'est de ne pas prétendre que Pangram est infaillible: des erreurs peuvent survenir » [s2]. Il a aussi affirmé que l'entreprise est très confiante qu'un texte écrit sans aucune IA sera noté 100 % humain [s1].",
+          "Max Spero a désigné les textes mixtes, qui peuvent combiner des phrases d'IA et d'humains de diverses façons, comme la plus grande priorité actuelle de l'entreprise [s2]. Il a dit que Pangram ne donne pas toujours un score de 100 % IA à certains textes [s1]. Au sujet du cas d'Eric S. Raymond, il a laissé entendre que Pangram a pu voir des signaux d'IA dans des listes à puces et surestimer la part d'IA [s1].",
+          "Explainx.ai note qu'aucune des déclarations de Pangram sur sa précision ne provient d'un test indépendant et que les deux versions sont rapportées par les parties elles-mêmes [s3]. Sureno.ai mentionne aussi un cas où Pangram a signalé presque toute une œuvre primée au prix Caine comme générée par l'IA, et où le comité a examiné le travail de l'auteur [s5]. Les extraits n'indiquent pas comment cette affaire s'est terminée."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les détecteurs de ce genre peuvent toucher des personnes dont les écrits sont jugés produits par une machine. Selon les sources, le chef de la direction de l'outil lui-même admet que des erreurs peuvent survenir, surtout avec les textes mixtes [s2].",
+          "Les lecteurs qui se fient à de tels scores n'ont que des affirmations de précision venant de l'entreprise, selon explainx.ai [s3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Le détecteur de texte IA de Pangram est-il infaillible ?",
+        "a": "Non. Le chef de la direction, Max Spero, a dit que des erreurs peuvent survenir et a demandé de ne pas prétendre que Pangram est infaillible."
+      },
+      {
+        "q": "La précision de l'outil de Pangram a-t-elle été testée de façon indépendante ?",
+        "a": "Explainx.ai note qu'aucune des déclarations de Pangram sur sa précision ne provient d'un test indépendant, et que les deux versions sont rapportées par les parties elles-mêmes."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 241,
+    "fr": 303
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:28:13.096Z",
+      "verdict": "done",
+      "notes": [
+        "261 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:28:25.334Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to piqmarkets.com's wording (\"a post for the blog lesswrong which runs posts…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to piqmarkets.com's wording (\"pangram as a filter and the tool suggested parts…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "trimmed 1 sentence(s) that still failed:",
+        "cut: \"That blog uses Pangram as a filter, and the tool suggested parts of the post may have been AI-written [s4].\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:28:31.288Z",
+      "verdict": "pass",
+      "notes": [
+        "Several sources are thin aggregators (Dogely AI, explainx.ai, sureno.ai, piqmarkets.com). Name the original TechCrunch piece and the Twitter post directly where possible, and label explainx.ai's view as its own analysis.",
+        "Raymond's position is reported only as 'questioned a result' and 'pushed back'. Add a line on what he actually argued, or say the sources don't give it, so the exchange is fairer to him.",
+        "The Caine Prize case is mentioned without its outcome. Keep the 'excerpts do not say how that case ended' caveat and avoid implying the author was wrongly or rightly flagged.",
+        "The 'matters' line that detectors 'can affect people whose writing is judged as machine-made' is a general point, not a sourced finding. Attribute it or tie it to a specific source.",
+        "The timeline is empty. Add the dated sequence (post, Raymond's reply, coverage) if the sources provide it."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-07T00:29:13.902Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): PDG.",
+        "303 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:29:21.539Z",
+      "verdict": "done",
+      "notes": [
+        "en: Pangram CEO says its AI text detector can make errors (53)",
+        "fr: Pangram reconnaît que son détecteur d'IA peut se tromper (56)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-07T00:29:24.476Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/bars \"Infallible\""
+      ]
+    }
+  ]
+}
