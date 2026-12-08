@@ -1,6 +1,68 @@
 {
-  "updatedAt": "2026-12-08T01:53:26.677Z",
+  "updatedAt": "2026-12-08T02:22:28.130Z",
   "items": [
+    {
+      "id": "gb9r1e",
+      "slug": {
+        "en": "cohere-transcribe-2-open-speech-models-2",
+        "fr": "cohere-transcribe-2-modeles-vocaux-ouverts"
+      },
+      "createdAt": "2026-12-08T02:22:28.127Z",
+      "updatedAt": "2026-12-08T02:22:28.127Z",
+      "topic": "research",
+      "format": "numbers",
+      "outlets": [
+        "techcrunch.com",
+        "cohere.com",
+        "alphasignal.ai",
+        "ai.info",
+        "aiparabellum.com",
+        "cryptobriefing.com"
+      ],
+      "times": [
+        "2026-12-07T14:00:00.000Z",
+        "2026-12-07T14:00:00.000Z",
+        "2026-12-07T14:00:00.000Z",
+        "2026-12-07T14:00:00.000Z",
+        "2026-12-07T14:00:00.000Z",
+        "2026-12-07T14:00:00.000Z"
+      ],
+      "storyIds": [
+        "web-gb9r1e",
+        "web-oyqimu",
+        "web-pecds5",
+        "web-wyjvg1",
+        "web-19rycfx",
+        "web-11q6vds"
+      ],
+      "cover": {
+        "color": "signal",
+        "motif": "waves",
+        "en": {
+          "kicker": "Speech models",
+          "big": "450 million",
+          "small": "parameters, and it runs on consumer devices"
+        },
+        "fr": {
+          "kicker": "Modèles vocaux",
+          "big": "450 millions",
+          "small": "de paramètres, pour les appareils grand public"
+        }
+      },
+      "words": 237,
+      "en": {
+        "headline": "Cohere releases Transcribe 2 and a smaller Nano open speech model",
+        "dek": "Cohere released Transcribe 2 and Transcribe 2 Nano, open-weight speech models with 2B and 450 million parameters. The company says the larger model ranks first among open models on a public leaderboard.",
+        "news": "Cohere has put out Transcribe 2 and Transcribe 2 Nano, two speech-to-text models with open weights. The company says the larger one ranks first among open models on a public leaderboard.",
+        "matters": "People and developers in Canada and elsewhere can now use open-weight transcription models, and the Nano size is meant for consumer devices. The sources do not describe wider effects."
+      },
+      "fr": {
+        "headline": "Cohere lance Transcribe 2 et Transcribe 2 Nano, deux modèles vocaux à poids ouverts",
+        "dek": "Cohere a publié Transcribe 2 et Transcribe 2 Nano, des modèles à poids ouverts de 2B et 450 millions de paramètres. L'entreprise affirme que le plus grand domine un classement public de modèles ouverts.",
+        "news": "Cohere a lancé Transcribe 2 et Transcribe 2 Nano, deux modèles de reconnaissance vocale à poids ouverts. L'entreprise affirme que le plus gros se classe premier parmi les modèles ouverts sur un classement public.",
+        "matters": "Les gens et les développeurs au Canada et ailleurs peuvent maintenant utiliser des modèles de transcription à poids ouverts, et la taille Nano est conçue pour les appareils grand public. Les sources ne décrivent pas d'effets plus larges."
+      }
+    },
     {
       "id": "u30tb3",
       "slug": {

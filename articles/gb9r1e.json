@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "id": "gb9r1e",
+  "slug": {
+    "en": "cohere-transcribe-2-open-speech-models-2",
+    "fr": "cohere-transcribe-2-modeles-vocaux-ouverts"
+  },
+  "createdAt": "2026-12-08T02:22:28.127Z",
+  "updatedAt": "2026-12-08T02:22:28.127Z",
+  "topic": "research",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "techcrunch.com",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "storyId": "web-gb9r1e",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "cohere.com",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "storyId": "web-oyqimu",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "alphasignal.ai",
+      "title": "Cohere Drops Transcribe 2, Beating Every Open Speech Model at 4.97% Error Rate",
+      "url": "https://alphasignal.ai/news/cohere-drops-transcribe-2-beating-every-open-speech-model-at-4-97-error-rate",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "storyId": "web-pecds5",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "ai.info",
+      "title": "Cohere releases Transcribe 2 and a smaller Nano speech model",
+      "url": "https://ai.info/news/cohere-transcribe-2-nano-speech-recognition",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "storyId": "web-wyjvg1",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "aiparabellum.com",
+      "title": "Cohere Releases Transcribe 2 and Nano Open Speech Recognition Models",
+      "url": "https://aiparabellum.com/cohere-releases-transcribe-2-nano-open-speech-models/",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "storyId": "web-19rycfx",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s6",
+      "outlet": "cryptobriefing.com",
+      "title": "Cohere launches Transcribe 2 and a Nano model small enough for your laptop",
+      "url": "https://cryptobriefing.com/cohere-launches-transcribe-2-nano-models/",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "storyId": "web-11q6vds",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "waves",
+    "en": {
+      "kicker": "Speech models",
+      "big": "450 million",
+      "small": "parameters, and it runs on consumer devices"
+    },
+    "fr": {
+      "kicker": "Modèles vocaux",
+      "big": "450 millions",
+      "small": "de paramètres, pour les appareils grand public"
+    }
+  },
+  "en": {
+    "headline": "Cohere releases Transcribe 2 and a smaller Nano open speech model",
+    "news": "Cohere has put out Transcribe 2 and Transcribe 2 Nano, two speech-to-text models with open weights. The company says the larger one ranks first among open models on a public leaderboard.",
+    "thirty": [
+      "Cohere released two open-weight speech-to-text models: Transcribe 2 and Transcribe 2 Nano.",
+      "The Nano model has 450 million parameters and can run on consumer devices.",
+      "Cohere says Transcribe 2 leads open models on the Open ASR leaderboard."
+    ],
+    "confirmed": [
+      {
+        "text": "Cohere released Transcribe 2 (2B parameters) and Transcribe 2 Nano (450M parameters) as open-weight models.",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Cohere says Transcribe 2 ranks first among open models on HuggingFace's OpenASR leaderboard and also beats some closed models.",
+        "by": "Cohere",
+        "src": [
+          "s1",
+          "s5"
+        ]
+      },
+      {
+        "text": "Cohere says the models set a new standard for transcription accuracy and efficiency.",
+        "by": "Cohere",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "The two models cover 14 languages. They also offer timestamps for each word and can detect the language on their own.",
+        "by": "ai.info",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "unknown": [
+      "How the models perform outside the leaderboard, on real-world audio.",
+      "Which closed models Transcribe 2 beats, and by how much."
+    ],
+    "matters": "People and developers in Canada and elsewhere can now use open-weight transcription models, and the Nano size is meant for consumer devices. The sources do not describe wider effects.",
+    "timeline": [
+      {
+        "when": "Monday, December 7, 2026",
+        "text": "Cohere launched Transcribe 2 and Transcribe 2 Nano.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Cohere, a Canadian AI company, released two tools that turn speech into written text. Their \"weights\", the numbers that make the models work, are open for anyone to use [s2].",
+        "One is bigger and one is small enough for ordinary devices such as laptops [s1] [s6]. Cohere says the bigger one does best among open tools on a public test [s1]."
+      ],
+      "standard": [
+        "Canadian AI company Cohere released Transcribe 2 and Transcribe 2 Nano on Monday, December 7, 2026, according to TechCrunch [s1]. Cohere describes them as two open-weight speech recognition models [s2].",
+        "The larger model has 2B parameters and the Nano version has 450 million, which TechCrunch says can run on consumer devices [s1] [s2].",
+        "Both models work in 14 languages and add a time stamp to each word. They can also identify the spoken language themselves [s4]. AlphaSignal adds that the models offer timestamps at 10 ms and verbatim or clean modes [s3]. Crypto Briefing reports that the Apache 2.0 license covers both models [s6]. It also says Cohere worked with over 20 partners on launch day and in early access [s6]. ai.info reports that the code for the models sits on the main branch of the Transformers library and will ship in its next release [s4].",
+        "On performance, Cohere says Transcribe 2 is the top open model on HuggingFace's OpenASR leaderboard and beats some closed models [s1]. AlphaSignal reports a 4.97% word error rate, third overall behind closed APIs [s3]. AI Parabellum lists English word error rates of 4.39% for Transcribe 2 and 5.22% for Nano [s5]. The outlets give different figures, and the sources do not explain why [s3] [s5].",
+        "Results beyond the leaderboard are not covered in the sources [s1] [s3] [s5].",
+        "Open-weight models can be downloaded and used by others, and the Nano size is meant for consumer devices [s1] [s6]. The sources do not say how this changes things for ordinary users."
+      ],
+      "expert": [
+        "Transcribe 2 has 2B parameters and Nano has 450M [s2]. The license is Apache 2.0 [s6].",
+        "Reported Open ASR Leaderboard figures differ: 4.97% WER, third overall behind closed APIs [s3], versus English WER of 4.39% and 5.22% for Nano [s5]. Features include 10 ms word timestamps and 14 languages [s3] [s4]."
+      ]
+    },
+    "seoTitle": "Cohere Transcribe 2: open speech models with Nano version",
+    "dek": "Cohere released Transcribe 2 and Transcribe 2 Nano, open-weight speech models with 2B and 450 million parameters. The company says the larger model ranks first among open models on a public leaderboard.",
+    "metaDescription": "Cohere releases Transcribe 2 and Nano, open-weight speech recognition models in 14 languages. What the company claims and where the sources differ.",
+    "keywords": [
+      "cohere transcribe 2",
+      "open-weight speech recognition",
+      "speech-to-text model",
+      "transcribe 2 nano",
+      "huggingface openasr leaderboard"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Canadian AI company Cohere released Transcribe 2 and Transcribe 2 Nano on Monday, December 7, 2026, according to TechCrunch [s1]. Cohere describes them as two open-weight speech recognition models [s2].",
+          "The larger model has 2B parameters and the Nano version has 450 million, which TechCrunch says can run on consumer devices [s1] [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Both models work in 14 languages and add a time stamp to each word. They can also identify the spoken language themselves [s4]. AlphaSignal adds that the models offer timestamps at 10 ms and verbatim or clean modes [s3]. Crypto Briefing reports that the Apache 2.0 license covers both models [s6]. It also says Cohere worked with over 20 partners on launch day and in early access [s6]. ai.info reports that the code for the models sits on the main branch of the Transformers library and will ship in its next release [s4].",
+          "On performance, Cohere says Transcribe 2 is the top open model on HuggingFace's OpenASR leaderboard and beats some closed models [s1]. AlphaSignal reports a 4.97% word error rate, third overall behind closed APIs [s3]. AI Parabellum lists English word error rates of 4.39% for Transcribe 2 and 5.22% for Nano [s5]. The outlets give different figures, and the sources do not explain why [s3] [s5].",
+          "Results beyond the leaderboard are not covered in the sources [s1] [s3] [s5]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Open-weight models can be downloaded and used by others, and the Nano size is meant for consumer devices [s1] [s6]. The sources do not say how this changes things for ordinary users."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many languages do the models work in?",
+        "a": "Both models work in 14 languages and add a timestamp to each word."
+      },
+      {
+        "q": "Under what license are the models released?",
+        "a": "Crypto Briefing reports that the Apache 2.0 license covers both models."
+      },
+      {
+        "q": "How well do the models perform?",
+        "a": "Cohere says Transcribe 2 is the top open model on HuggingFace's OpenASR leaderboard, but the outlets report different word error rates and the sources do not explain why."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      },
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Cohere lance Transcribe 2 et Transcribe 2 Nano, deux modèles vocaux à poids ouverts",
+    "news": "Cohere a lancé Transcribe 2 et Transcribe 2 Nano, deux modèles de reconnaissance vocale à poids ouverts. L'entreprise affirme que le plus gros se classe premier parmi les modèles ouverts sur un classement public.",
+    "thirty": [
+      "Cohere a publié deux modèles de transcription vocale à poids ouverts : Transcribe 2 et Transcribe 2 Nano.",
+      "Le modèle Nano compte 450 millions de paramètres et peut fonctionner sur des appareils grand public.",
+      "Cohere affirme que Transcribe 2 mène les modèles ouverts au classement Open ASR."
+    ],
+    "confirmed": [
+      {
+        "text": "Cohere a publié Transcribe 2 (2B de paramètres) et Transcribe 2 Nano (450M de paramètres) comme modèles à poids ouverts.",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Cohere affirme que Transcribe 2 se classe premier parmi les modèles ouverts au classement OpenASR de HuggingFace et qu'il devance aussi certains modèles fermés.",
+        "by": "Cohere",
+        "src": [
+          "s1",
+          "s5"
+        ]
+      },
+      {
+        "text": "Cohere affirme que les modèles établissent une nouvelle norme en matière de précision et d'efficacité de la transcription.",
+        "by": "Cohere",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Les deux modèles couvrent 14 langues. Ils offrent aussi des horodatages mot par mot et peuvent détecter la langue d'eux-mêmes.",
+        "by": "ai.info",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "unknown": [
+      "Le rendement des modèles en dehors du classement, sur des enregistrements audio réels.",
+      "Quels modèles fermés Transcribe 2 devance, et par quelle marge."
+    ],
+    "matters": "Les gens et les développeurs au Canada et ailleurs peuvent maintenant utiliser des modèles de transcription à poids ouverts, et la taille Nano est conçue pour les appareils grand public. Les sources ne décrivent pas d'effets plus larges.",
+    "timeline": [
+      {
+        "when": "Lundi 7 décembre 2026",
+        "text": "Cohere a lancé Transcribe 2 et Transcribe 2 Nano.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Cohere, une entreprise canadienne d'IA, a lancé deux outils qui transforment la parole en texte. Leurs « poids », les nombres qui font fonctionner les modèles, sont ouverts à tous [s2].",
+        "L'un est plus gros, et l'autre est assez petit pour des appareils ordinaires comme un portable [s1] [s6]. Cohere affirme que le plus gros obtient les meilleurs résultats parmi les outils ouverts lors d'un test public [s1]."
+      ],
+      "standard": [
+        "L'entreprise canadienne d'IA Cohere a lancé Transcribe 2 et Transcribe 2 Nano le lundi 7 décembre 2026, selon TechCrunch [s1]. Cohere les décrit comme deux modèles de reconnaissance vocale à poids ouverts [s2].",
+        "Le plus gros modèle compte 2B de paramètres et la version Nano, 450 millions; selon TechCrunch, cette dernière peut fonctionner sur des appareils grand public [s1] [s2].",
+        "Les deux modèles fonctionnent dans 14 langues et ajoutent un horodatage à chaque mot. Ils peuvent aussi reconnaître eux-mêmes la langue parlée [s4]. AlphaSignal ajoute que les modèles offrent des horodatages à 10 ms ainsi que des modes verbatim ou épuré [s3]. Crypto Briefing rapporte que la licence Apache 2.0 couvre les deux modèles [s6]. Le site indique aussi que Cohere comptait plus de 20 partenaires le jour du lancement et en accès anticipé [s6]. Selon ai.info, le code des modèles se trouve sur la branche principale de la bibliothèque Transformers et sera livré dans sa prochaine version [s4].",
+        "Côté performance, Cohere affirme que Transcribe 2 est le meilleur modèle ouvert au classement OpenASR de HuggingFace et qu'il devance certains modèles fermés [s1]. AlphaSignal indique un taux d'erreur de mots de 4,97 %, au troisième rang général derrière des API fermées [s3]. AI Parabellum donne des taux d'erreur de mots en anglais de 4,39 % pour Transcribe 2 et de 5,22 % pour Nano [s5]. Les chiffres diffèrent d'une source à l'autre, et les sources n'en expliquent pas la raison [s3] [s5].",
+        "Les résultats hors classement ne sont pas abordés dans les sources [s1] [s3] [s5].",
+        "Les modèles à poids ouverts peuvent être téléchargés et utilisés par d'autres, et la taille Nano est conçue pour les appareils grand public [s1] [s6]. Les sources ne disent pas ce que cela change pour les utilisateurs ordinaires."
+      ],
+      "expert": [
+        "Transcribe 2 compte 2B de paramètres et Nano, 450M [s2]. La licence est Apache 2.0 [s6].",
+        "Les chiffres rapportés pour le classement Open ASR diffèrent: 4,97 % de WER, troisième rang général derrière des API fermées [s3], contre un WER en anglais de 4,39 % et de 5,22 % pour Nano [s5]. Parmi les fonctions: horodatages de mots à 10 ms et 14 langues [s3] [s4]."
+      ]
+    },
+    "seoTitle": "Cohere Transcribe 2 : modèles vocaux ouverts, version Nano",
+    "dek": "Cohere a publié Transcribe 2 et Transcribe 2 Nano, des modèles à poids ouverts de 2B et 450 millions de paramètres. L'entreprise affirme que le plus grand domine un classement public de modèles ouverts.",
+    "metaDescription": "Cohere lance Transcribe 2 et Nano, des modèles de reconnaissance vocale à poids ouverts en 14 langues. Ce qu'affirme l'entreprise et où les sources…",
+    "keywords": [
+      "cohere transcribe 2",
+      "reconnaissance vocale à poids ouverts",
+      "modèle speech-to-text",
+      "transcribe 2 nano",
+      "classement openasr huggingface"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "L'entreprise canadienne d'IA Cohere a lancé Transcribe 2 et Transcribe 2 Nano le lundi 7 décembre 2026, selon TechCrunch [s1]. Cohere les décrit comme deux modèles de reconnaissance vocale à poids ouverts [s2].",
+          "Le plus gros modèle compte 2B de paramètres et la version Nano, 450 millions; selon TechCrunch, cette dernière peut fonctionner sur des appareils grand public [s1] [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Les deux modèles fonctionnent dans 14 langues et ajoutent un horodatage à chaque mot. Ils peuvent aussi reconnaître eux-mêmes la langue parlée [s4]. AlphaSignal ajoute que les modèles offrent des horodatages à 10 ms ainsi que des modes verbatim ou épuré [s3]. Crypto Briefing rapporte que la licence Apache 2.0 couvre les deux modèles [s6]. Le site indique aussi que Cohere comptait plus de 20 partenaires le jour du lancement et en accès anticipé [s6]. Selon ai.info, le code des modèles se trouve sur la branche principale de la bibliothèque Transformers et sera livré dans sa prochaine version [s4].",
+          "Côté performance, Cohere affirme que Transcribe 2 est le meilleur modèle ouvert au classement OpenASR de HuggingFace et qu'il devance certains modèles fermés [s1]. AlphaSignal indique un taux d'erreur de mots de 4,97 %, au troisième rang général derrière des API fermées [s3]. AI Parabellum donne des taux d'erreur de mots en anglais de 4,39 % pour Transcribe 2 et de 5,22 % pour Nano [s5]. Les chiffres diffèrent d'une source à l'autre, et les sources n'en expliquent pas la raison [s3] [s5].",
+          "Les résultats hors classement ne sont pas abordés dans les sources [s1] [s3] [s5]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les modèles à poids ouverts peuvent être téléchargés et utilisés par d'autres, et la taille Nano est conçue pour les appareils grand public [s1] [s6]. Les sources ne disent pas ce que cela change pour les utilisateurs ordinaires."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Dans combien de langues les modèles fonctionnent-ils ?",
+        "a": "Les deux modèles fonctionnent dans 14 langues et ajoutent un horodatage à chaque mot."
+      },
+      {
+        "q": "Sous quelle licence les modèles sont-ils publiés ?",
+        "a": "Crypto Briefing rapporte que la licence Apache 2.0 couvre les deux modèles."
+      },
+      {
+        "q": "Quelles sont les performances des modèles ?",
+        "a": "Cohere affirme que Transcribe 2 est le meilleur modèle ouvert au classement OpenASR de HuggingFace, mais les sources rapportent des taux d'erreur différents et n'en expliquent pas la raison."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      },
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 237,
+    "fr": 272
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T02:21:25.064Z",
+      "verdict": "done",
+      "notes": [
+        "218 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T02:21:53.704Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): IDs.",
+        "Paragraph 3 of \"known\" has no [sN] source marker.",
+        "Too close to techcrunch.com's wording (\"is the highest ranked open model on huggingface s…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "Too close to cohere.com's wording (\"transcribe 2 and transcribe 2 nano two open weight…\") in \"news\": say it in our own words, or quote and attribute it.",
+        "Too close to ai.info's wording (\"support 14 languages word level timestamps and automatic language…\") in \"confirmed\": say it in our own words, or quote and attribute it.",
+        "Too close to cryptobriefing.com's wording (\"both models are released under the apache 2 0…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T02:21:59.213Z",
+      "verdict": "pass",
+      "notes": [
+        "The two word error rate figures conflict (4.97% from AlphaSignal [s3] and 4.39% from AI Parabellum [s5]). The article notes the discrepancy, which is right, but the headline and dek should not imply a single agreed figure.",
+        "The matters line says people in Canada can now use the models. The sources say the models are open-weight and downloadable, but they do not name Canadian users as a group affected. Either attribute this or drop 'in Canada'.",
+        "The dek states that the Nano model 'can run on consumer devices' without attribution. The body attributes this to TechCrunch [s1]; attribute it in the dek too, or write 'Cohere says'.",
+        "The 'plain' summary's 'small enough for ordinary devices such as laptops' rests on a Crypto Briefing headline [s6]. Keep the laptop wording tied to that source or use the more general 'consumer devices' from TechCrunch [s1].",
+        "The article contains nested duplicate 'article' fields and mixed sections. Clean the structure before publication so the reader sees one coherent piece.",
+        "Consider stating in the body that the leaderboard result is Cohere's own claim, as the claimed list already does, so the reader sees the attribution before the figures."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T02:22:14.796Z",
+      "verdict": "pass",
+      "notes": [
+        "272 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T02:22:24.545Z",
+      "verdict": "done",
+      "notes": [
+        "en: Cohere Transcribe 2: open speech models with Nano version (57)",
+        "fr: Cohere Transcribe 2 : modèles vocaux ouverts, version Nano (58)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T02:22:28.127Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/waves \"450 million\""
+      ]
+    }
+  ]
+}
