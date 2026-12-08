@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "id": "1k21uzy",
+  "slug": {
+    "en": "millennium-openai-chatgpt-codex-deal",
+    "fr": "millennium-openai-entente-chatgpt-codex"
+  },
+  "createdAt": "2026-12-08T13:53:17.132Z",
+  "updatedAt": "2026-12-08T13:53:17.132Z",
+  "topic": "business",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "OpenAI",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "storyId": "1k21uzy",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "bars",
+    "en": {
+      "kicker": "AI business deal",
+      "big": "Millennium",
+      "small": "signs multiyear deal to expand ChatGPT access"
+    },
+    "fr": {
+      "kicker": "Affaires et IA",
+      "big": "Millennium",
+      "small": "signe une entente pour élargir l'accès à ChatGPT"
+    }
+  },
+  "en": {
+    "headline": "Millennium and OpenAI sign multiyear deal to expand ChatGPT and Codex access, OpenAI says",
+    "news": "OpenAI says Millennium, a global alternative investment firm, has signed a multiyear agreement to expand its access to ChatGPT, Codex and OpenAI expertise.",
+    "thirty": [
+      "Millennium and OpenAI have signed a multiyear agreement, OpenAI says.",
+      "It widens access to ChatGPT, Codex and OpenAI expertise.",
+      "OpenAI engineers will keep working with millennium's technology and business leaders."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI says Millennium is deepening its collaboration through a multiyear agreement covering ChatGPT, Codex and OpenAI expertise.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says its applied AI engineers will keep working with Millennium's technology and business leaders to find where its products and models can deliver greater impact.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says financial institutions, banks and hedge funds are adopting its models, including GPT‑6 Astra and GPT‑6.2 Sol, at a growing pace.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "How much the agreement is worth.",
+      "How many Millennium employees will get access to the tools.",
+      "Whether Millennium has measured results from its earlier use of OpenAI models."
+    ],
+    "matters": "The source says nothing about effects on workers or clients. What changes, by OpenAI's account, is that Millennium's staff are set to get wider access to OpenAI tools under a multiyear deal.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI, the company behind ChatGPT, says an investment firm called Millennium has signed a deal lasting several years. Millennium's staff will get wider access to ChatGPT and Codex, a tool for writing computer code. [s1]",
+        "OpenAI engineers will keep working with Millennium's teams to find useful ways to apply the tools, such as research and analysis. [s1]"
+      ],
+      "standard": [
+        "OpenAI says Millennium, a global alternative investment firm, is deepening its collaboration with the company through a multiyear agreement. The deal expands access to ChatGPT, Codex and OpenAI expertise. [s1]",
+        "The announcement comes from OpenAI itself. No other outlet is cited here. [s1]",
+        "OpenAI says Millennium adopted its models early. Since then, it says, the firm's investment, technology and operations teams have used the models with OpenAI for research and analysis, among other complex workflows. [s1]",
+        "OpenAI says its applied AI engineers will stay on with Millennium's technology and business leaders under the expanded deal. The goal, it says, is to spot where its products and models can build on that momentum. [s1]",
+        "OpenAI also says the deal adds to its work with financial institutions including JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore and Customers Bank. It says adoption of models such as GPT‑6 Astra and GPT‑6.2 Sol is accelerating among banks and hedge funds. [s1]",
+        "The announcement says the firm is committed to making leading commercial AI tools available to its employees. [s1]",
+        "For readers, the clear change is that a large investment firm is widening staff use of AI tools, according to OpenAI. Independent detail on results or safeguards is not in the source. [s1]"
+      ],
+      "expert": [
+        "OpenAI describes a multiyear agreement expanding Millennium's access to ChatGPT, Codex and OpenAI expertise, with applied AI engineers working alongside the firm's technology and business leaders. [s1]",
+        "It names GPT‑6 Astra and GPT‑6.2 Sol as models seeing accelerating adoption among financial institutions. [s1]"
+      ]
+    },
+    "seoTitle": "Millennium expands ChatGPT and Codex deal with OpenAI",
+    "dek": "OpenAI says the investment firm will widen use of ChatGPT, Codex and OpenAI expertise. The company's own announcement is the only source.",
+    "metaDescription": "OpenAI says investment firm Millennium signed a multiyear deal to expand access to ChatGPT and Codex. Based on OpenAI's announcement alone.",
+    "keywords": [
+      "millennium openai",
+      "chatgpt codex access",
+      "openai multiyear agreement",
+      "ai in investment firms"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI says Millennium, a global alternative investment firm, is deepening its collaboration with the company through a multiyear agreement. The deal expands access to ChatGPT, Codex and OpenAI expertise. [s1]",
+          "The announcement comes from OpenAI itself. No other outlet is cited here. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "OpenAI says Millennium adopted its models early. Since then, it says, the firm's investment, technology and operations teams have used the models with OpenAI for research and analysis, among other complex workflows. [s1]",
+          "OpenAI says its applied AI engineers will stay on with Millennium's technology and business leaders under the expanded deal. The goal, it says, is to spot where its products and models can build on that momentum. [s1]",
+          "OpenAI also says the deal adds to its work with financial institutions including JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore and Customers Bank. It says adoption of models such as GPT‑6 Astra and GPT‑6.2 Sol is accelerating among banks and hedge funds. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The announcement says the firm is committed to making leading commercial AI tools available to its employees. [s1]",
+          "For readers, the clear change is that a large investment firm is widening staff use of AI tools, according to OpenAI. Independent detail on results or safeguards is not in the source. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who is Millennium?",
+        "a": "According to OpenAI, Millennium is a global alternative investment firm."
+      },
+      {
+        "q": "What does the deal expand?",
+        "a": "OpenAI says the agreement expands Millennium's access to ChatGPT, Codex and OpenAI expertise."
+      },
+      {
+        "q": "Is there independent confirmation of the deal?",
+        "a": "No. The announcement comes from OpenAI itself, and the source gives no independent detail on results or safeguards."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/work",
+        "label": "AI at work"
+      },
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Selon OpenAI, Millennium élargit son recours à ChatGPT et Codex par une entente pluriannuelle",
+    "news": "Selon OpenAI, Millennium, société mondiale de placement alternatif, a signé une entente pluriannuelle pour élargir son accès à ChatGPT, à Codex et à l'expertise d'OpenAI.",
+    "thirty": [
+      "Millennium et OpenAI ont signé une entente pluriannuelle, affirme OpenAI.",
+      "Elle élargit l'accès à ChatGPT, à Codex et à l'expertise d'OpenAI.",
+      "Les ingénieurs d'OpenAI continueront de travailler avec les dirigeants technologiques et d'affaires de Millennium."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI affirme que Millennium approfondit sa collaboration avec elle par une entente pluriannuelle portant sur ChatGPT, Codex et l'expertise d'OpenAI.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que ses ingénieurs en IA appliquée continueront de travailler avec les dirigeants technologiques et d'affaires de Millennium pour cerner où ses produits et ses modèles peuvent avoir plus d'effet.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que des institutions financières, des banques et des fonds de couverture adoptent de plus en plus vite ses modèles, dont GPT‑6 Astra et GPT‑6.2 Sol.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "La valeur de l'entente.",
+      "Le nombre d'employés de Millennium qui auront accès aux outils.",
+      "La question de savoir si Millennium a mesuré les résultats de son utilisation antérieure des modèles d'OpenAI."
+    ],
+    "matters": "La source ne dit rien des effets sur les travailleurs ou les clients. Selon OpenAI, le personnel de Millennium devrait avoir un accès élargi aux outils d'OpenAI dans le cadre d'une entente pluriannuelle.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI, l'entreprise derrière ChatGPT, affirme qu'une société de placement nommée Millennium a signé une entente de plusieurs années. Le personnel de Millennium aura un accès élargi à ChatGPT et à Codex, un outil qui aide à écrire du code informatique. [s1]",
+        "Les ingénieurs d'OpenAI continueront de travailler avec les équipes de Millennium pour trouver des usages utiles de ces outils, comme la recherche et l'analyse. [s1]"
+      ],
+      "standard": [
+        "Selon OpenAI, Millennium, société mondiale de placement alternatif, approfondit sa collaboration avec l'entreprise grâce à une entente pluriannuelle. L'accord élargit l'accès à ChatGPT, à Codex et à l'expertise d'OpenAI. [s1]",
+        "L'annonce provient d'OpenAI elle-même. Aucun autre média n'est cité ici. [s1]",
+        "OpenAI affirme que Millennium a adopté tôt ses modèles. Depuis, dit-elle, les équipes de placement, de technologie et d'exploitation de la société s'en servent avec OpenAI pour la recherche et l'analyse, entre autres tâches complexes. [s1]",
+        "OpenAI affirme que ses ingénieurs en IA appliquée continueront de travailler avec les dirigeants technologiques et d'affaires de Millennium dans le cadre de l'entente élargie. Le but, dit-elle, est de repérer où ses produits et ses modèles peuvent prolonger cet élan. [s1]",
+        "OpenAI ajoute que l'entente s'inscrit dans son travail auprès d'institutions financières, dont JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore et Customers Bank. Elle affirme que l'adoption de modèles comme GPT‑6 Astra et GPT‑6.2 Sol s'accélère chez les banques et les fonds de couverture. [s1]",
+        "L'annonce indique que la société s'engage à mettre à la disposition de ses employés des outils d'IA commerciaux de premier plan. [s1]",
+        "Pour le public, le changement clair est qu'une grande société de placement élargit l'usage d'outils d'IA par son personnel, selon OpenAI. La source ne donne aucun détail indépendant sur les résultats ou les mesures de protection. [s1]"
+      ],
+      "expert": [
+        "OpenAI décrit une entente pluriannuelle qui élargit l'accès de Millennium à ChatGPT, à Codex et à l'expertise d'OpenAI, des ingénieurs en IA appliquée travaillant aux côtés des dirigeants technologiques et d'affaires de la société. [s1]",
+        "Elle cite GPT‑6 Astra et GPT‑6.2 Sol comme des modèles dont l'adoption s'accélère parmi les institutions financières. [s1]"
+      ]
+    },
+    "seoTitle": "Millennium élargit son accord ChatGPT et Codex avec OpenAI",
+    "dek": "Selon OpenAI, la société de placement élargira son recours à ChatGPT, à Codex et à l'expertise d'OpenAI. L'annonce de l'entreprise est la seule source.",
+    "metaDescription": "Selon OpenAI, Millennium, société mondiale de placement alternatif, a signé une entente pluriannuelle pour élargir son accès à ChatGPT…",
+    "keywords": [
+      "millennium openai",
+      "accès chatgpt codex",
+      "entente pluriannuelle openai",
+      "ia sociétés de placement"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Selon OpenAI, Millennium, société mondiale de placement alternatif, approfondit sa collaboration avec l'entreprise grâce à une entente pluriannuelle. L'accord élargit l'accès à ChatGPT, à Codex et à l'expertise d'OpenAI. [s1]",
+          "L'annonce provient d'OpenAI elle-même. Aucun autre média n'est cité ici. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "OpenAI affirme que Millennium a adopté tôt ses modèles. Depuis, dit-elle, les équipes de placement, de technologie et d'exploitation de la société s'en servent avec OpenAI pour la recherche et l'analyse, entre autres tâches complexes. [s1]",
+          "OpenAI affirme que ses ingénieurs en IA appliquée continueront de travailler avec les dirigeants technologiques et d'affaires de Millennium dans le cadre de l'entente élargie. Le but, dit-elle, est de repérer où ses produits et ses modèles peuvent prolonger cet élan. [s1]",
+          "OpenAI ajoute que l'entente s'inscrit dans son travail auprès d'institutions financières, dont JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore et Customers Bank. Elle affirme que l'adoption de modèles comme GPT‑6 Astra et GPT‑6.2 Sol s'accélère chez les banques et les fonds de couverture. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "L'annonce indique que la société s'engage à mettre à la disposition de ses employés des outils d'IA commerciaux de premier plan. [s1]",
+          "Pour le public, le changement clair est qu'une grande société de placement élargit l'usage d'outils d'IA par son personnel, selon OpenAI. La source ne donne aucun détail indépendant sur les résultats ou les mesures de protection. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'est-ce que Millennium?",
+        "a": "Selon OpenAI, Millennium est une société mondiale de placement alternatif."
+      },
+      {
+        "q": "Que élargit l'entente?",
+        "a": "Selon OpenAI, l'entente élargit l'accès de Millennium à ChatGPT, à Codex et à l'expertise d'OpenAI."
+      },
+      {
+        "q": "Y a-t-il une confirmation indépendante de l'entente?",
+        "a": "Non. L'annonce provient d'OpenAI elle-même, et la source ne donne aucun détail indépendant sur les résultats ou les mesures de protection."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/work",
+        "label": "L'IA au travail"
+      },
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 200,
+    "fr": 215
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T13:52:32.166Z",
+      "verdict": "done",
+      "notes": [
+        "236 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T13:52:48.138Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"The announcement does not give a price, a start date or the number of staff who \", denial not in the sources: \"The announcement does not describe any effect on Millennium's employees, clients\", denial not in the sources: \"The details of the deal were not shared.\".",
+        "Too close to OpenAI's wording (\"investment technology and operations teams have since worked with openai to apply…\") in \"article.known\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T13:52:53.682Z",
+      "verdict": "pass",
+      "notes": [
+        "The story rests on one source, OpenAI's own announcement. The dek and news lines say so, which is honest, but the body should also say that no independent party has confirmed the deal or its effects.",
+        "The 'plain' line 'Millennium's staff will get wider access to ChatGPT and Codex' is stated as fact. Attribute it to OpenAI, as the rest of the piece does.",
+        "OpenAI's promotional wording ('deepening collaboration', 'accelerating adoption', 'greater impact') is repeated without challenge. Put these in quotation marks or paraphrase them neutrally to avoid reading as product promotion.",
+        "The bank names (JPMorgan Chase, Morgan Stanley and others) appear only as OpenAI's claims about its wider client base. Keep them attributed and make clear they are not confirmed as Millennium-related.",
+        "Fix the lowercase 'millennium' in the thirty-word summary to 'Millennium'.",
+        "State that the agreement's value, the number of staff with access and any measured results are unknown, as the unknowns list already records."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T13:53:05.659Z",
+      "verdict": "pass",
+      "notes": [
+        "215 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T13:53:14.677Z",
+      "verdict": "done",
+      "notes": [
+        "en: Millennium expands ChatGPT and Codex deal with OpenAI (53)",
+        "fr: Millennium élargit son accord ChatGPT et Codex avec OpenAI (58)",
+        "fr metaDescription dropped (not in the sources: Source)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T13:53:17.132Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/bars \"Millennium\""
+      ]
+    }
+  ]
+}

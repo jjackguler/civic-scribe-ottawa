@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-08T02:53:49.109Z",
+  "updatedAt": "2026-12-08T13:53:17.134Z",
   "items": [
+    {
+      "id": "1k21uzy",
+      "slug": {
+        "en": "millennium-openai-chatgpt-codex-deal",
+        "fr": "millennium-openai-entente-chatgpt-codex"
+      },
+      "createdAt": "2026-12-08T13:53:17.132Z",
+      "updatedAt": "2026-12-08T13:53:17.132Z",
+      "topic": "business",
+      "format": "standard",
+      "outlets": [
+        "OpenAI"
+      ],
+      "times": [
+        "2026-12-08T05:00:00.000Z"
+      ],
+      "storyIds": [
+        "1k21uzy"
+      ],
+      "cover": {
+        "color": "brass",
+        "motif": "bars",
+        "en": {
+          "kicker": "AI business deal",
+          "big": "Millennium",
+          "small": "signs multiyear deal to expand ChatGPT access"
+        },
+        "fr": {
+          "kicker": "Affaires et IA",
+          "big": "Millennium",
+          "small": "signe une entente pour élargir l'accès à ChatGPT"
+        }
+      },
+      "words": 200,
+      "en": {
+        "headline": "Millennium and OpenAI sign multiyear deal to expand ChatGPT and Codex access, OpenAI says",
+        "dek": "OpenAI says the investment firm will widen use of ChatGPT, Codex and OpenAI expertise. The company's own announcement is the only source.",
+        "news": "OpenAI says Millennium, a global alternative investment firm, has signed a multiyear agreement to expand its access to ChatGPT, Codex and OpenAI expertise.",
+        "matters": "The source says nothing about effects on workers or clients. What changes, by OpenAI's account, is that Millennium's staff are set to get wider access to OpenAI tools under a multiyear deal."
+      },
+      "fr": {
+        "headline": "Selon OpenAI, Millennium élargit son recours à ChatGPT et Codex par une entente pluriannuelle",
+        "dek": "Selon OpenAI, la société de placement élargira son recours à ChatGPT, à Codex et à l'expertise d'OpenAI. L'annonce de l'entreprise est la seule source.",
+        "news": "Selon OpenAI, Millennium, société mondiale de placement alternatif, a signé une entente pluriannuelle pour élargir son accès à ChatGPT, à Codex et à l'expertise d'OpenAI.",
+        "matters": "La source ne dit rien des effets sur les travailleurs ou les clients. Selon OpenAI, le personnel de Millennium devrait avoir un accès élargi aux outils d'OpenAI dans le cadre d'une entente pluriannuelle."
+      }
+    },
     {
       "id": "1smp96x",
       "slug": {
