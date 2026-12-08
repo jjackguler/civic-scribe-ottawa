@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "id": "1smp96x",
+  "slug": {
+    "en": "light-ai-special-shareholder-meeting",
+    "fr": "light-ai-assemblee-extraordinaire"
+  },
+  "createdAt": "2026-12-08T02:53:49.107Z",
+  "updatedAt": "2026-12-08T02:53:49.107Z",
+  "topic": "health",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "6ix.com",
+      "title": "Light AI calls special meeting of shareholders in response to requisition (Cboe Canada: ALGO)",
+      "url": "https://6ix.com/news/light-ai-calls-special-meeting-of-shareholders-in-response-to-requisition",
+      "publishedAt": "2026-12-07T23:34:00.000Z",
+      "storyId": "web-1skljf7",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "stockhouse.com",
+      "title": "2026-12-07",
+      "url": "https://stockhouse.com/news/press-releases/2026/12/07/light-ai-calls-special-meeting-of-shareholders-in-response-to-requisition",
+      "publishedAt": "2026-12-07T23:34:00.000Z",
+      "storyId": "web-1xzf6wy",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "TipRanks.com",
+      "title": "Light AI Calls Special Shareholder Meeting After Requisition",
+      "url": "https://www.tipranks.com/news/company-announcements/light-ai-calls-special-shareholder-meeting-after-requisition",
+      "publishedAt": "2026-12-07T23:34:00.000Z",
+      "storyId": "web-6truo2",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "Newswire.ca",
+      "title": "LIGHT AI CALLS SPECIAL MEETING OF SHAREHOLDERS IN RESPONSE TO REQUISITION",
+      "url": "https://www.newswire.ca/news-releases/light-ai-calls-special-meeting-of-shareholders-in-response-to-requisition-822451556.html",
+      "publishedAt": "2026-12-07T23:34:00.000Z",
+      "storyId": "1smp96x",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "bars",
+    "en": {
+      "kicker": "Corporate governance",
+      "big": "Shareholders",
+      "small": "to a special meeting after Matri Capital's request"
+    },
+    "fr": {
+      "kicker": "Gouvernance d'entreprise",
+      "big": "Actionnaires",
+      "small": "convoqués après la demande de Matri Capital"
+    }
+  },
+  "en": {
+    "headline": "Light AI calls special shareholder meeting after Matri Capital Corp. requisition",
+    "news": "Light AI says its board will hold a special shareholder meeting after a requisition from Matri Capital Corp. The company says it will brief shareholders on its strategy beforehand.",
+    "thirty": [
+      "Light AI's board will call a special meeting of shareholders.",
+      "Matri Capital Corp. had filed a requisition asking for the meeting.",
+      "The company says it will update shareholders on its plan before the vote."
+    ],
+    "confirmed": [
+      {
+        "text": "Light AI's board has chosen to hold a special shareholder meeting, responding to a requisition from shareholders.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Light AI says it wants a board of six directors, most of them independent, and that shareholders will decide at the meeting how the board is composed.",
+        "by": "Light AI",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Light AI says it plans to brief shareholders on its development plan and strategic direction ahead of the meeting.",
+        "by": "Light AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Light AI says its QuickScan system remains in controlled development after the company identified gaps in the evidence supporting the complete system's performance.",
+        "by": "Light AI",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "Light AI says it understands shareholder frustration with the decline in the value of their investment.",
+        "by": "Light AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "When the special meeting will take place.",
+      "What Matri Capital Corp. asked shareholders to decide in its requisition.",
+      "Whether the gaps in QuickScan evidence will delay the system."
+    ],
+    "matters": "The sources say shareholders will vote on how the board is composed. They say nothing about direct effects for patients or other users.",
+    "timeline": [
+      {
+        "when": "2026-12-07",
+        "text": "Light AI's release on the special meeting was published.",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Light AI is a company that makes healthcare technology. Some of its owners, called shareholders, asked for a special meeting through a formal request. The company's board says it will hold one. [s2,s3]",
+        "The company says it wants a board of six directors, most of them independent of the company. It says shareholders will decide how that happens. [s2]"
+      ],
+      "standard": [
+        "Light AI Inc., a healthcare technology company listed on Cboe Canada under ALGO, says its Board of Directors will hold a special meeting of shareholders. The board is responding to a requisition from Matri Capital Corp., according to TipRanks.com and stockhouse.com. [s2,s3]",
+        "The news was published on 7 December 2026 in a release also carried by Newswire.ca, 6ix.com and stockhouse.com. [s1,s2,s4]",
+        "The board made the decision in response to a shareholder requisition. TipRanks.com names Matri Capital Corp. as the party that filed it. [s2,s3]",
+        "Light AI says it wants a board of six directors, with most of them independent. It says shareholders will decide at the meeting how the board is shaped. [s2]",
+        "According to TipRanks.com, the company says its QuickScan system remains in controlled development. It says it found gaps in the evidence supporting the performance of the complete system. [s3]",
+        "The excerpts give no meeting date and no details of the requisition. [s1,s2,s3]",
+        "The sources frame this as a governance matter for shareholders. They say shareholders will decide how the board is composed. [s2]",
+        "The excerpts do not say how this affects users of Light AI's healthcare technology. For now, the company says QuickScan stays in controlled development. [s3]"
+      ],
+      "expert": [
+        "The board is calling the meeting in response to a requisition from Matri Capital Corp., per TipRanks.com. Light AI trades as Cboe Canada: ALGO, FSE: 0HC and OTCQB: OHCFF. [s1,s3]",
+        "Light AI says QuickScan remains in controlled development after it found gaps in evidence for the performance of the complete system. [s3]"
+      ]
+    },
+    "seoTitle": "Light AI calls special meeting after Matri Capital Corp.",
+    "dek": "Light AI says its board will hold the meeting after a requisition from Matri Capital Corp. The company wants a six-member board, mostly independent, and says shareholders will decide its make-up.",
+    "metaDescription": "Light AI says its board will hold a special shareholder meeting after a requisition from Matri Capital Corp.…",
+    "keywords": [
+      "light ai",
+      "matri capital corp.",
+      "special shareholder meeting",
+      "light ai shareholder requisition",
+      "quickscan"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Light AI Inc., a healthcare technology company listed on Cboe Canada under ALGO, says its Board of Directors will hold a special meeting of shareholders. The board is responding to a requisition from Matri Capital Corp., according to TipRanks.com and stockhouse.com. [s2,s3]",
+          "The news was published on 7 December 2026 in a release also carried by Newswire.ca, 6ix.com and stockhouse.com. [s1,s2,s4]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The board made the decision in response to a shareholder requisition. TipRanks.com names Matri Capital Corp. as the party that filed it. [s2,s3]",
+          "Light AI says it wants a board of six directors, with most of them independent. It says shareholders will decide at the meeting how the board is shaped. [s2]",
+          "According to TipRanks.com, the company says its QuickScan system remains in controlled development. It says it found gaps in the evidence supporting the performance of the complete system. [s3]",
+          "The excerpts give no meeting date and no details of the requisition. [s1,s2,s3]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources frame this as a governance matter for shareholders. They say shareholders will decide how the board is composed. [s2]",
+          "The excerpts do not say how this affects users of Light AI's healthcare technology. For now, the company says QuickScan stays in controlled development. [s3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When is the special meeting?",
+        "a": "The excerpts give no meeting date."
+      },
+      {
+        "q": "What board does Light AI want?",
+        "a": "Light AI says it wants a board of six directors, with most of them independent, and that shareholders will decide how the board is shaped at the meeting."
+      },
+      {
+        "q": "What is the status of QuickScan?",
+        "a": "According to TipRanks.com, the company says QuickScan remains in controlled development and that it found gaps in the evidence supporting the performance of the complete system."
+      }
+    ],
+    "links": []
+  },
+  "fr": {
+    "headline": "Light AI convoque une assemblée extraordinaire après une demande de Matri Capital Corp.",
+    "news": "Light AI indique que son conseil d'administration tiendra une assemblée extraordinaire des actionnaires, à la suite d'une demande de Matri Capital Corp. L'entreprise dit qu'elle fera d'abord le point avec les actionnaires sur sa stratégie.",
+    "thirty": [
+      "Le conseil de Light AI convoquera une assemblée extraordinaire des actionnaires.",
+      "Matri Capital Corp. avait déposé une demande pour obtenir cette assemblée.",
+      "L'entreprise dit qu'elle fera le point avec les actionnaires sur son plan avant le vote."
+    ],
+    "confirmed": [
+      {
+        "text": "Le conseil de Light AI a décidé de tenir une assemblée extraordinaire des actionnaires, en réponse à une demande d'actionnaires.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Light AI affirme vouloir un conseil de six administrateurs, majoritairement indépendants, et dit que les actionnaires décideront à l'assemblée de la composition du conseil.",
+        "by": "Light AI",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Light AI affirme qu'elle prévoit de faire le point avec les actionnaires sur son plan de développement et son orientation stratégique avant l'assemblée.",
+        "by": "Light AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Light AI affirme que son système QuickScan demeure en développement contrôlé, après que l'entreprise a relevé des lacunes dans les données appuyant la performance du système complet.",
+        "by": "Light AI",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "Light AI affirme comprendre la frustration des actionnaires devant la baisse de valeur de leur investissement.",
+        "by": "Light AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "La date de l'assemblée extraordinaire.",
+      "Ce que Matri Capital Corp. a demandé aux actionnaires de trancher dans sa demande.",
+      "Si les lacunes dans les données sur QuickScan retarderont le système."
+    ],
+    "matters": "Selon les sources, les actionnaires voteront sur la composition du conseil. Elles ne disent rien des effets directs pour les patients ou les autres utilisateurs.",
+    "timeline": [
+      {
+        "when": "2026-12-07",
+        "text": "Le communiqué de Light AI sur l'assemblée extraordinaire a été publié.",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Light AI est une entreprise qui conçoit des technologies de la santé. Certains de ses propriétaires, les actionnaires, ont réclamé une assemblée extraordinaire par une demande formelle. Le conseil d'administration de l'entreprise dit qu'il en tiendra une. [s2,s3]",
+        "L'entreprise dit vouloir un conseil de six administrateurs, en majorité indépendants de l'entreprise. Elle affirme que les actionnaires décideront de la façon d'y arriver. [s2]"
+      ],
+      "standard": [
+        "Light AI Inc., entreprise de technologie de la santé cotée à Cboe Canada sous le symbole ALGO, indique que son conseil d'administration tiendra une assemblée extraordinaire des actionnaires. Le conseil répond à une demande de Matri Capital Corp., selon TipRanks.com et stockhouse.com. [s2,s3]",
+        "La nouvelle a été publiée le 7 décembre 2026 dans un communiqué diffusé aussi par Newswire.ca, 6ix.com et stockhouse.com. [s1,s2,s4]",
+        "Le conseil a pris sa décision en réponse à une demande d'actionnaires. TipRanks.com nomme Matri Capital Corp. comme l'auteur de cette demande. [s2,s3]",
+        "Light AI affirme vouloir un conseil de six administrateurs, dont la majorité serait indépendante. Elle dit que les actionnaires décideront à l'assemblée de la composition du conseil. [s2]",
+        "Selon TipRanks.com, l'entreprise affirme que son système QuickScan demeure en développement contrôlé. Elle dit avoir relevé des lacunes dans les données appuyant la performance du système complet. [s3]",
+        "Les extraits ne donnent ni date d'assemblée ni détails sur la demande. [s1,s2,s3]",
+        "Les sources présentent ce dossier comme une question de gouvernance pour les actionnaires. Elles disent que ceux-ci décideront de la composition du conseil. [s2]",
+        "Les extraits ne précisent pas les répercussions pour les utilisateurs de la technologie de santé de Light AI. Pour l'instant, l'entreprise dit que QuickScan reste en développement contrôlé. [s3]"
+      ],
+      "expert": [
+        "Le conseil convoque l'assemblée en réponse à une demande de Matri Capital Corp., selon TipRanks.com. Light AI se négocie sous Cboe Canada: ALGO, FSE: 0HC et OTCQB: OHCFF. [s1,s3]",
+        "Light AI affirme que QuickScan demeure en développement contrôlé après qu'elle a relevé des lacunes dans les données sur la performance du système complet. [s3]"
+      ]
+    },
+    "seoTitle": "Light AI : assemblée extraordinaire",
+    "dek": "Light AI indique que son conseil tiendra l'assemblée après une demande de Matri Capital Corp. Elle veut un conseil de six membres, surtout indépendants, dont les actionnaires décideront de la composition.",
+    "metaDescription": "Light AI convoque une assemblée extraordinaire après une demande de Matri Capital Corp. Les actionnaires décideront de la composition du conseil.",
+    "keywords": [
+      "light ai",
+      "matri capital corp.",
+      "gouvernance light ai",
+      "quickscan"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Light AI Inc., entreprise de technologie de la santé cotée à Cboe Canada sous le symbole ALGO, indique que son conseil d'administration tiendra une assemblée extraordinaire des actionnaires. Le conseil répond à une demande de Matri Capital Corp., selon TipRanks.com et stockhouse.com. [s2,s3]",
+          "La nouvelle a été publiée le 7 décembre 2026 dans un communiqué diffusé aussi par Newswire.ca, 6ix.com et stockhouse.com. [s1,s2,s4]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Le conseil a pris sa décision en réponse à une demande d'actionnaires. TipRanks.com nomme Matri Capital Corp. comme l'auteur de cette demande. [s2,s3]",
+          "Light AI affirme vouloir un conseil de six administrateurs, dont la majorité serait indépendante. Elle dit que les actionnaires décideront à l'assemblée de la composition du conseil. [s2]",
+          "Selon TipRanks.com, l'entreprise affirme que son système QuickScan demeure en développement contrôlé. Elle dit avoir relevé des lacunes dans les données appuyant la performance du système complet. [s3]",
+          "Les extraits ne donnent ni date d'assemblée ni détails sur la demande. [s1,s2,s3]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les sources présentent ce dossier comme une question de gouvernance pour les actionnaires. Elles disent que ceux-ci décideront de la composition du conseil. [s2]",
+          "Les extraits ne précisent pas les répercussions pour les utilisateurs de la technologie de santé de Light AI. Pour l'instant, l'entreprise dit que QuickScan reste en développement contrôlé. [s3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quand a lieu l'assemblée ?",
+        "a": "Les extraits ne donnent aucune date d'assemblée."
+      },
+      {
+        "q": "Quelle composition de conseil Light AI souhaite-t-elle ?",
+        "a": "Light AI affirme vouloir un conseil de six administrateurs, dont la majorité serait indépendante, et dit que les actionnaires décideront de sa composition à l'assemblée."
+      },
+      {
+        "q": "Où en est QuickScan ?",
+        "a": "Selon TipRanks.com, l'entreprise affirme que QuickScan demeure en développement contrôlé et qu'elle a relevé des lacunes dans les données appuyant la performance du système complet."
+      }
+    ],
+    "links": []
+  },
+  "model": "claude",
+  "words": {
+    "en": 193,
+    "fr": 200
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T02:52:11.679Z",
+      "verdict": "done",
+      "notes": [
+        "260 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T02:52:47.720Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Two, denial not in the sources: \"They do not describe effects on patients, clinicians or users of Light AI's heal\".",
+        "Paragraph 5 of \"known\" has no [sN] source marker.",
+        "Too close to 6ix.com's wording (\"intends to give shareholders an update on its development…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "Too close to stockhouse.com's wording (\"has decided to call a special meeting of shareholders…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to 6ix.com's wording (\"on its development plan and strategic direction before the…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 2 sentence(s) that still failed:",
+        "cut: \"It also says it will brief shareholders on its development plan and strategic direction before the meeting. [s1]\"",
+        "cut: \"In the release as quoted by 6ix.com, the company says it understands shareholder frustration over the decline in the val\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T02:52:52.686Z",
+      "verdict": "pass",
+      "notes": [
+        "The article is mainly about a governance decision (a special shareholder meeting), not share-price moves, so the directives do not apply. Keep it that way: the stock tickers and the 'decline in the value of their investment' line should stay secondary and attributed.",
+        "Attribute the board-composition plans more explicitly in the body. The six-director and majority-independent goals are Light AI's own stated position, and the 'priority' framing should be marked as the company's words.",
+        "The Newswire.ca source is marked official but its excerpt is empty. Cite it for the publication date only, or confirm its contents before relying on it for other facts.",
+        "The 'matters' section correctly states that the sources say nothing about effects on patients or users. Keep that caveat, and do not infer user impact from QuickScan's status in controlled development.",
+        "Consider whether the QuickScan evidence gaps belong in the headline's orbit. They are a separate issue from the meeting, so give them their own clearly attributed paragraph, and note that the excerpts do not say whether they will delay the system."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T02:53:30.208Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: missing fields: matters (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+        "attempt 2: Not in the sources (names or numbers): Bourse.",
+        "200 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T02:53:45.099Z",
+      "verdict": "done",
+      "notes": [
+        "en: Light AI calls special meeting after Matri Capital Corp. (56)",
+        "fr: Light AI : assemblée extraordinaire (35)",
+        "en seoTitle clipped to 60 characters",
+        "fr seoTitle clipped to 60 characters"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T02:53:49.107Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/bars \"Shareholders\""
+      ]
+    }
+  ]
+}

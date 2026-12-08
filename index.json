@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-08T02:22:28.130Z",
+  "updatedAt": "2026-12-08T02:53:49.109Z",
   "items": [
+    {
+      "id": "1smp96x",
+      "slug": {
+        "en": "light-ai-special-shareholder-meeting",
+        "fr": "light-ai-assemblee-extraordinaire"
+      },
+      "createdAt": "2026-12-08T02:53:49.107Z",
+      "updatedAt": "2026-12-08T02:53:49.107Z",
+      "topic": "health",
+      "format": "standard",
+      "outlets": [
+        "6ix.com",
+        "stockhouse.com",
+        "TipRanks.com",
+        "Newswire.ca"
+      ],
+      "times": [
+        "2026-12-07T23:34:00.000Z",
+        "2026-12-07T23:34:00.000Z",
+        "2026-12-07T23:34:00.000Z",
+        "2026-12-07T23:34:00.000Z"
+      ],
+      "storyIds": [
+        "web-1skljf7",
+        "web-1xzf6wy",
+        "web-6truo2",
+        "1smp96x"
+      ],
+      "cover": {
+        "color": "brass",
+        "motif": "bars",
+        "en": {
+          "kicker": "Corporate governance",
+          "big": "Shareholders",
+          "small": "to a special meeting after Matri Capital's request"
+        },
+        "fr": {
+          "kicker": "Gouvernance d'entreprise",
+          "big": "Actionnaires",
+          "small": "convoqués après la demande de Matri Capital"
+        }
+      },
+      "words": 193,
+      "en": {
+        "headline": "Light AI calls special shareholder meeting after Matri Capital Corp. requisition",
+        "dek": "Light AI says its board will hold the meeting after a requisition from Matri Capital Corp. The company wants a six-member board, mostly independent, and says shareholders will decide its make-up.",
+        "news": "Light AI says its board will hold a special shareholder meeting after a requisition from Matri Capital Corp. The company says it will brief shareholders on its strategy beforehand.",
+        "matters": "The sources say shareholders will vote on how the board is composed. They say nothing about direct effects for patients or other users."
+      },
+      "fr": {
+        "headline": "Light AI convoque une assemblée extraordinaire après une demande de Matri Capital Corp.",
+        "dek": "Light AI indique que son conseil tiendra l'assemblée après une demande de Matri Capital Corp. Elle veut un conseil de six membres, surtout indépendants, dont les actionnaires décideront de la composition.",
+        "news": "Light AI indique que son conseil d'administration tiendra une assemblée extraordinaire des actionnaires, à la suite d'une demande de Matri Capital Corp. L'entreprise dit qu'elle fera d'abord le point avec les actionnaires sur sa stratégie.",
+        "matters": "Selon les sources, les actionnaires voteront sur la composition du conseil. Elles ne disent rien des effets directs pour les patients ou les autres utilisateurs."
+      }
+    },
     {
       "id": "gb9r1e",
       "slug": {
