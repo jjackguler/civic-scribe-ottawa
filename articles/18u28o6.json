@@ -1,0 +1,355 @@
+{
+  "version": 1,
+  "id": "18u28o6",
+  "slug": {
+    "en": "google-ask-advisor-analytics-beta",
+    "fr": "google-ask-advisor-analytics-version-beta"
+  },
+  "createdAt": "2026-12-08T17:24:25.057Z",
+  "updatedAt": "2026-12-08T17:24:25.057Z",
+  "topic": "health",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Google AI",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "storyId": "18u28o6",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "orbit",
+    "en": {
+      "kicker": "Google Analytics",
+      "big": "Advisor",
+      "small": "answers questions about your own data"
+    },
+    "fr": {
+      "kicker": "Google Analytics",
+      "big": "Advisor",
+      "small": "répond aux questions sur vos propres données"
+    }
+  },
+  "en": {
+    "headline": "Google adds Ask Advisor, a Gemini-based chat tool, to Google Analytics in beta",
+    "news": "Google says Ask Advisor, built with Gemini capabilities, is now in beta in Google Analytics for English-language properties, helping users review 2026 results before planning 2027.",
+    "thirty": [
+      "Google announced Ask Advisor, a chat feature inside Google Analytics.",
+      "It is built with Gemini and answers questions about your own data.",
+      "It is in beta, for English-language properties only."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google says Ask Advisor is an agentic, conversational experience built with Gemini capabilities that works as a year-end review partner.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google says Ask Advisor diagnoses a change, such as a fall in conversion rate during Cyber Week, rather than only reporting it, and accepts follow-up questions.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google says the beta covers Google Analytics properties set up in English.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "How accurate Ask Advisor's explanations are.",
+      "Whether and when it will support other languages, including French.",
+      "Whether it will cost extra once beta ends."
+    ],
+    "matters": "The sources say people who use Google Analytics with English-language properties can now try asking questions about their data in plain words. They give no details on cost, accuracy or other languages.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google Analytics is a tool that shows website owners how people use their site. Google says it has added a chat helper called Ask Advisor. [s1]",
+        "You type a question, such as why sales dropped in one week, and the helper tries to explain it. It is built on Gemini, Google's AI model. It is a beta, meaning a test version, for English-language properties. [s1]"
+      ],
+      "standard": [
+        "Google AI, the company's own channel, announced Ask Advisor in Google Analytics on its site. It describes the tool as an agentic, conversational experience built with Gemini capabilities. [s1]",
+        "Google says the tool is meant as a year-end review partner, helping users see what worked in 2026 before they plan 2027. [s1]",
+        "Everything here comes from Google's own announcement, so it is Google's account and not independently confirmed. [s1]",
+        "Google gives sample prompts. A user could ask for 2026 revenue by month and the age groups that convert best, then ask why full-funnel conversion fell during Cyber Week and where shoppers dropped off. [s1] Google says Ask Advisor diagnoses the change rather than just reporting it, and that users can keep asking follow-up questions. [s1]",
+        "For planning, Google says users can also ask setup questions, such as how to create an audience or how many data streams they have. [s1] It says Ask Advisor is in beta for English-language properties and points to the Help Center for prompting tips. [s1]",
+        "The announcement does not say how accurate the answers are, what the tool costs, or when other languages will be added. [s1]",
+        "For people who run websites or online shops with Google Analytics, the announcement describes a way to ask questions in everyday language instead of building reports by hand. This is Google's description of the tool. [s1]",
+        "The beta covers English-language properties only. The source does not say whether other languages, such as French, will follow. [s1] As with any AI answer, users may want to check results against their own data."
+      ],
+      "expert": [
+        "Google describes Ask Advisor as an agentic, conversational experience built with Gemini capabilities, available in beta for English-language Google Analytics properties. [s1]",
+        "Its example prompts cover revenue by month, conversion by age group, full-funnel conversion drops during Cyber Week, audience creation and data stream counts. [s1] The source gives no technical detail on how it works or how it is evaluated. [s1]"
+      ]
+    },
+    "seoTitle": "Google Ask Advisor: Gemini chat tool for Analytics",
+    "dek": "Google says Ask Advisor lets users question their 2026 data in plain language and follow up on why results changed. It is in beta for English-language properties only.",
+    "metaDescription": "Google says Ask Advisor in Google Analytics answers plain-language questions about 2026 results and explains changes. Beta, English properties only.",
+    "keywords": [
+      "google analytics",
+      "ask advisor",
+      "gemini",
+      "google analytics ai assistant",
+      "google analytics beta"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google AI, the company's own channel, announced Ask Advisor in Google Analytics on its site. It describes the tool as an agentic, conversational experience built with Gemini capabilities. [s1]",
+          "Google says the tool is meant as a year-end review partner, helping users see what worked in 2026 before they plan 2027. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Everything here comes from Google's own announcement, so it is Google's account and not independently confirmed. [s1]",
+          "Google gives sample prompts. A user could ask for 2026 revenue by month and the age groups that convert best, then ask why full-funnel conversion fell during Cyber Week and where shoppers dropped off. [s1] Google says Ask Advisor diagnoses the change rather than just reporting it, and that users can keep asking follow-up questions. [s1]",
+          "For planning, Google says users can also ask setup questions, such as how to create an audience or how many data streams they have. [s1] It says Ask Advisor is in beta for English-language properties and points to the Help Center for prompting tips. [s1]",
+          "The announcement does not say how accurate the answers are, what the tool costs, or when other languages will be added. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who run websites or online shops with Google Analytics, the announcement describes a way to ask questions in everyday language instead of building reports by hand. This is Google's description of the tool. [s1]",
+          "The beta covers English-language properties only. The source does not say whether other languages, such as French, will follow. [s1] As with any AI answer, users may want to check results against their own data."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Ask Advisor?",
+        "a": "Google describes it as an agentic, conversational experience built with Gemini capabilities, offered in Google Analytics. Google says it is meant as a year-end review partner."
+      },
+      {
+        "q": "Which languages does the beta support?",
+        "a": "The beta covers English-language properties only. The source does not say whether other languages will be added."
+      },
+      {
+        "q": "Does the announcement say how accurate the answers are?",
+        "a": "No. The announcement does not say how accurate the answers are, what the tool costs, or when other languages will be added."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      },
+      {
+        "path": "/labs/prompting",
+        "label": "Prompting: ask better, get better"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Google ajoute Ask Advisor, un outil de clavardage fondé sur Gemini, à Google Analytics en bêta",
+    "news": "Google affirme qu'Ask Advisor, conçu avec les capacités de Gemini, est maintenant offert en bêta dans Google Analytics pour les propriétés en anglais, afin d'aider à revoir les résultats de 2026 avant de planifier 2027.",
+    "thirty": [
+      "Google a annoncé Ask Advisor, une fonction de clavardage dans Google Analytics.",
+      "Elle repose sur Gemini et répond à des questions sur vos propres données.",
+      "Elle est en version bêta, pour les propriétés en anglais seulement."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google affirme qu'Ask Advisor est une expérience agentique et conversationnelle, conçue avec les capacités de Gemini, qui joue le rôle de partenaire de bilan de fin d'année.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google affirme qu'Ask Advisor établit un diagnostic d'un changement, comme une baisse du taux de conversion pendant la Cyber Week, plutôt que de seulement le signaler, et qu'il accepte les questions de suivi.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google affirme que la version bêta s'applique aux propriétés Google Analytics configurées en anglais.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Le degré d'exactitude des explications d'Ask Advisor.",
+      "La possibilité et la date d'un ajout d'autres langues, dont le français.",
+      "L'éventuel coût supplémentaire à la fin de la version bêta."
+    ],
+    "matters": "Selon les sources, les gens qui utilisent Google Analytics avec des propriétés en anglais peuvent maintenant poser des questions sur leurs données en mots simples. Elles ne donnent aucun détail sur le coût, l'exactitude ou les autres langues.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google Analytics est un outil qui montre aux propriétaires de sites comment le public utilise leur site. Google dit y avoir ajouté un assistant de clavardage appelé Ask Advisor. [s1]",
+        "On écrit une question, par exemple pourquoi les ventes ont chuté une semaine donnée, et l'assistant tente de l'expliquer. Il repose sur Gemini, le modèle d'IA de Google. C'est une version bêta, c'est-à-dire un essai, pour les propriétés en anglais. [s1]"
+      ],
+      "standard": [
+        "Google AI, le canal de l'entreprise, a annoncé Ask Advisor dans Google Analytics. Il décrit l'outil comme une expérience agentique et conversationnelle conçue avec les capacités de Gemini. [s1]",
+        "Google dit que l'outil sert de partenaire de bilan de fin d'année et aide à voir ce qui a fonctionné en 2026 avant de planifier 2027. [s1]",
+        "Tout ce qui suit provient de l'annonce de Google. Il s'agit donc de la version de l'entreprise, qui n'est pas confirmée de façon indépendante. [s1]",
+        "Google donne des exemples de requêtes. Un utilisateur pourrait demander les revenus de 2026 par mois et les groupes d'âge qui convertissent le mieux, puis demander pourquoi le taux de conversion de l'ensemble du parcours a baissé pendant la Cyber Week et à quel endroit les acheteurs sont partis. [s1] Google affirme qu'Ask Advisor diagnostique le changement plutôt que de simplement le rapporter, et que l'on peut poser autant de questions de suivi que l'on veut. [s1]",
+        "Pour la planification, Google indique qu'on peut aussi poser des questions de configuration, par exemple comment créer une audience ou combien de flux de données on possède. [s1] Il précise qu'Ask Advisor est en bêta pour les propriétés en anglais et renvoie au Help Center pour des conseils de formulation. [s1]",
+        "L'annonce ne dit rien sur l'exactitude des réponses, sur le prix de l'outil ni sur la date d'arrivée d'autres langues. [s1]",
+        "Pour les personnes qui gèrent un site ou une boutique en ligne avec Google Analytics, l'annonce décrit une façon de poser des questions en langage courant plutôt que de monter des rapports à la main. Il s'agit de la description de Google. [s1]",
+        "La version bêta ne vise que les propriétés en anglais. La source ne dit pas si d'autres langues, dont le français, suivront. [s1] Comme pour toute réponse produite par l'IA, il peut être utile de vérifier les résultats avec ses propres données."
+      ],
+      "expert": [
+        "Google décrit Ask Advisor comme une expérience agentique et conversationnelle, conçue avec les capacités de Gemini et offerte en bêta pour les propriétés Google Analytics en anglais. [s1]",
+        "Ses exemples de requêtes portent sur les revenus par mois, la conversion par groupe d'âge, les baisses de conversion de l'ensemble du parcours pendant la Cyber Week, la création d'audiences et le nombre de flux de données. [s1] La source ne fournit aucun détail technique sur le fonctionnement ni sur l'évaluation de l'outil. [s1]"
+      ]
+    },
+    "seoTitle": "Google Ask Advisor : l'outil Gemini pour Analytics",
+    "dek": "Google affirme qu'Ask Advisor permet d'interroger les données de 2026 en langage courant et de creuser les raisons d'un changement. L'outil est en version bêta, pour les propriétés en anglais seulement.",
+    "metaDescription": "Google affirme qu'Ask Advisor, dans Google Analytics, répond en langage courant aux questions sur les résultats de 2026. Bêta, propriétés en anglais.",
+    "keywords": [
+      "google analytics",
+      "ask advisor",
+      "gemini",
+      "google analytics ia",
+      "google analytics bêta"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google AI, le canal de l'entreprise, a annoncé Ask Advisor dans Google Analytics. Il décrit l'outil comme une expérience agentique et conversationnelle conçue avec les capacités de Gemini. [s1]",
+          "Google dit que l'outil sert de partenaire de bilan de fin d'année et aide à voir ce qui a fonctionné en 2026 avant de planifier 2027. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Tout ce qui suit provient de l'annonce de Google. Il s'agit donc de la version de l'entreprise, qui n'est pas confirmée de façon indépendante. [s1]",
+          "Google donne des exemples de requêtes. Un utilisateur pourrait demander les revenus de 2026 par mois et les groupes d'âge qui convertissent le mieux, puis demander pourquoi le taux de conversion de l'ensemble du parcours a baissé pendant la Cyber Week et à quel endroit les acheteurs sont partis. [s1] Google affirme qu'Ask Advisor diagnostique le changement plutôt que de simplement le rapporter, et que l'on peut poser autant de questions de suivi que l'on veut. [s1]",
+          "Pour la planification, Google indique qu'on peut aussi poser des questions de configuration, par exemple comment créer une audience ou combien de flux de données on possède. [s1] Il précise qu'Ask Advisor est en bêta pour les propriétés en anglais et renvoie au Help Center pour des conseils de formulation. [s1]",
+          "L'annonce ne dit rien sur l'exactitude des réponses, sur le prix de l'outil ni sur la date d'arrivée d'autres langues. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les personnes qui gèrent un site ou une boutique en ligne avec Google Analytics, l'annonce décrit une façon de poser des questions en langage courant plutôt que de monter des rapports à la main. Il s'agit de la description de Google. [s1]",
+          "La version bêta ne vise que les propriétés en anglais. La source ne dit pas si d'autres langues, dont le français, suivront. [s1] Comme pour toute réponse produite par l'IA, il peut être utile de vérifier les résultats avec ses propres données."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'est-ce qu'Ask Advisor ?",
+        "a": "Google le décrit comme une expérience agentique et conversationnelle conçue avec les capacités de Gemini, offerte dans Google Analytics. Google dit qu'il sert de partenaire de bilan de fin d'année."
+      },
+      {
+        "q": "Quelles langues la version bêta prend-elle en charge ?",
+        "a": "La version bêta ne vise que les propriétés en anglais. La source ne dit pas si d'autres langues seront ajoutées."
+      },
+      {
+        "q": "L'annonce précise-t-elle l'exactitude des réponses ?",
+        "a": "Non. L'annonce ne dit rien sur l'exactitude des réponses, sur le prix de l'outil ni sur la date d'arrivée d'autres langues."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      },
+      {
+        "path": "/labs/prompting",
+        "label": "Les requêtes : mieux demander, mieux obtenir"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 253,
+    "fr": 305
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T17:23:21.509Z",
+      "verdict": "done",
+      "notes": [
+        "283 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T17:23:32.055Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"Because it is a beta limited to English-language properties, readers in Canada w\".",
+        "Too close to Google AI's wording (\"ask advisor is available in beta in google analytics for english language…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T17:23:37.081Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states the launch as fact. Consider 'Google says it has added Ask Advisor...' so the headline carries the same attribution as the body.",
+        "The news paragraph says the tool helps users review 2026 results. Attribute this to Google, as in 'Google says the tool is meant to help', since the sources give no evidence of how it performs.",
+        "The plain-language section says the helper 'tries to explain' a sales drop. That is fair, but 'is designed to explain' would match the sources more closely.",
+        "The article is built largely on Google's own announcement and sample prompts. It flags this, which is correct. Add a line noting that no independent test of the tool was available, so readers don't mistake the feature list for a verified review."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T17:24:13.534Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Centre, Web.",
+        "305 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T17:24:21.536Z",
+      "verdict": "done",
+      "notes": [
+        "en: Google Ask Advisor: Gemini chat tool for Analytics (50)",
+        "fr: Google Ask Advisor : l'outil Gemini pour Analytics (50)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T17:24:25.056Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/orbit \"Advisor\""
+      ]
+    }
+  ]
+}

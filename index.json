@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-08T13:53:17.134Z",
+  "updatedAt": "2026-12-08T17:24:25.059Z",
   "items": [
+    {
+      "id": "18u28o6",
+      "slug": {
+        "en": "google-ask-advisor-analytics-beta",
+        "fr": "google-ask-advisor-analytics-version-beta"
+      },
+      "createdAt": "2026-12-08T17:24:25.057Z",
+      "updatedAt": "2026-12-08T17:24:25.057Z",
+      "topic": "health",
+      "format": "standard",
+      "outlets": [
+        "Google AI"
+      ],
+      "times": [
+        "2026-12-08T17:00:00.000Z"
+      ],
+      "storyIds": [
+        "18u28o6"
+      ],
+      "cover": {
+        "color": "brass",
+        "motif": "orbit",
+        "en": {
+          "kicker": "Google Analytics",
+          "big": "Advisor",
+          "small": "answers questions about your own data"
+        },
+        "fr": {
+          "kicker": "Google Analytics",
+          "big": "Advisor",
+          "small": "répond aux questions sur vos propres données"
+        }
+      },
+      "words": 253,
+      "en": {
+        "headline": "Google adds Ask Advisor, a Gemini-based chat tool, to Google Analytics in beta",
+        "dek": "Google says Ask Advisor lets users question their 2026 data in plain language and follow up on why results changed. It is in beta for English-language properties only.",
+        "news": "Google says Ask Advisor, built with Gemini capabilities, is now in beta in Google Analytics for English-language properties, helping users review 2026 results before planning 2027.",
+        "matters": "The sources say people who use Google Analytics with English-language properties can now try asking questions about their data in plain words. They give no details on cost, accuracy or other languages."
+      },
+      "fr": {
+        "headline": "Google ajoute Ask Advisor, un outil de clavardage fondé sur Gemini, à Google Analytics en bêta",
+        "dek": "Google affirme qu'Ask Advisor permet d'interroger les données de 2026 en langage courant et de creuser les raisons d'un changement. L'outil est en version bêta, pour les propriétés en anglais seulement.",
+        "news": "Google affirme qu'Ask Advisor, conçu avec les capacités de Gemini, est maintenant offert en bêta dans Google Analytics pour les propriétés en anglais, afin d'aider à revoir les résultats de 2026 avant de planifier 2027.",
+        "matters": "Selon les sources, les gens qui utilisent Google Analytics avec des propriétés en anglais peuvent maintenant poser des questions sur leurs données en mots simples. Elles ne donnent aucun détail sur le coût, l'exactitude ou les autres langues."
+      }
+    },
     {
       "id": "1k21uzy",
       "slug": {
