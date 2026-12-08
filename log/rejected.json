@@ -1,5 +1,18 @@
 [
   {
+    "id": "16apxhk",
+    "at": "2026-12-08T07:52:11.455Z",
+    "stage": "copy",
+    "headline": "Post-quantum SSH on the Hub",
+    "reasons": [
+      "Not in the sources (names or numbers): 9, denial not in the sources: \"A Git remote starting with git@hf.co: is affected; one starting with https://hug\".",
+      "Too close to Hugging Face's wording (\"will rotate the ssh host keys of hf co git over ssh…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 9, denial not in the sources: \"A Git remote starting with git@hf.co: is affected; one that starts with the http\".",
+      "Too close to Hugging Face's wording (\"the ssh host keys of hf co git over ssh ssh hf…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1037xw8",
     "at": "2026-12-08T05:51:31.128Z",
     "stage": "reporter",
