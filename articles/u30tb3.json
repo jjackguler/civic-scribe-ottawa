@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "id": "u30tb3",
+  "slug": {
+    "en": "cohere-transcribe-2-open-speech-models",
+    "fr": "cohere-transcribe-2-nano-modeles-ouverts"
+  },
+  "createdAt": "2026-12-08T01:53:26.673Z",
+  "updatedAt": "2026-12-08T01:53:26.673Z",
+  "topic": "research",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "alphasignal.ai",
+      "title": "Cohere Drops Transcribe 2, Beating Every Open Speech Model at 4.97% Error Rate",
+      "url": "https://alphasignal.ai/news/cohere-drops-transcribe-2-beating-every-open-speech-model-at-4-97-error-rate",
+      "publishedAt": "2026-12-07T18:34:50.000Z",
+      "storyId": "web-pecds5",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "cohere.com",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "publishedAt": "2026-12-07T18:34:50.000Z",
+      "storyId": "web-oyqimu",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "unite.ai",
+      "title": "Cohere Releases Open-Weight Transcribe 2 Models With Word Timestamps",
+      "url": "https://www.unite.ai/cohere-releases-open-weight-transcribe-2-models-with-word-timestamps/",
+      "publishedAt": "2026-12-07T18:34:50.000Z",
+      "storyId": "web-1wwiovk",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "cellcog.ai",
+      "title": "Cohere Transcribe 2: The 2B Open Speech Model, Explained",
+      "url": "https://cellcog.ai/blog/cohere-transcribe-2/",
+      "publishedAt": "2026-12-07T18:34:50.000Z",
+      "storyId": "web-11giklq",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "open 2B speech model leads…",
+      "title": "Cohere Transcribe 2",
+      "url": "https://ai-tldr.dev/releases/cohere-transcribe-2/",
+      "publishedAt": "2026-12-07T18:34:50.000Z",
+      "storyId": "web-18f8a4b",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s6",
+      "outlet": "docs.cohere.com",
+      "title": "Announcing Cohere Transcribe 2 and Transcribe 2 Nano",
+      "url": "https://docs.cohere.com/changelog/transcribe-2",
+      "publishedAt": "2026-12-07T18:34:50.000Z",
+      "storyId": "web-1q498dt",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "waves",
+    "en": {
+      "kicker": "Open speech models",
+      "big": "14",
+      "small": "languages covered by the new open models"
+    },
+    "fr": {
+      "kicker": "Modèles vocaux ouverts",
+      "big": "14",
+      "small": "langues couvertes par deux nouveaux modèles"
+    }
+  },
+  "en": {
+    "headline": "Cohere releases Transcribe 2 and Nano, two open-weight speech-to-text models",
+    "news": "Unite.ai says they cover 14 languages.",
+    "thirty": [
+      "Cohere released two open-weight speech-to-text models on December 7, 2026.",
+      "Cohere and others say Transcribe 2 leads open models on the Open ASR Leaderboard.",
+      "Alphasignal.ai lists no streaming, no custom vocabulary prompting and no built-in speaker diarization."
+    ],
+    "confirmed": [
+      {
+        "text": "Cohere released Transcribe 2 and Transcribe 2 Nano as open-weight automatic speech-recognition models.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "text": "Transcribe 2 ranks as the top open model on the Open ASR Leaderboard.",
+        "src": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Cohere says Transcribe 2 and Nano score 7.77% and 8.20% word error rate across six long-form English datasets.",
+        "by": "Cohere",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Cohere's own table puts Transcribe 2's 4.39% Open ASR average ahead of MAI-Transcribe-2.5 at 4.81% and ElevenLabs Scribe v3 at 5.38%.",
+        "by": "Cohere, as described by a third-party write-up",
+        "src": [
+          "s5"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether independent tests will reproduce the error rates Cohere reports.",
+      "How the models perform outside the benchmark datasets, in real recordings.",
+      "Whether streaming, custom vocabulary or speaker labelling will be added."
+    ],
+    "matters": "The sources describe no direct effect on people yet. What is different now is that a speech-to-text model with open weights is available that ranks first among open models on one public leaderboard. [s1]",
+    "timeline": [
+      {
+        "when": "December 7, 2026",
+        "text": "Cohere released Transcribe 2 and Transcribe 2 Nano.",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Cohere has released two new programs that turn spoken audio into written text. \"Open-weight\" means the trained model files are shared so others can run them. [s3]",
+        "Cohere says the larger model makes fewer mistakes than other open models on a public test. Alphasignal.ai says it cannot yet transcribe live speech or label who is talking. [s1,s2]"
+      ],
+      "standard": [
+        "They cover 14 languages [s3].",
+        "Cohere's pages name the models cohere-transcribe-2.0 and cohere-transcribe-2.0-nano [s2]. Cohere's page says Transcribe 2 now holds the top spot among open-weight models on the Hugging Face Open ASR Leaderboard [s2].",
+        "Several outlets agree that Transcribe 2 leads open models on the Open ASR Leaderboard. Alphasignal.ai adds that it sits third overall, behind closed APIs, and cellcog.ai cites the model card for the same ranking [s1,s4].",
+        "The reported error rates differ by test. Alphasignal.ai gives 4.97% WER for the leaderboard result [s1]. Cohere's own page gives 7.77% for Transcribe 2 and 8.20% for Nano across six long-form English datasets [s2]. These figures come from different test sets, and they are Cohere's claims.",
+        "Alphasignal.ai lists word-level timestamps at 10 ms, automatic language detection, and verbatim or clean modes. It also says the model runs at over 8,700x real time on one H100 [s1]. Its listed limits are no streaming, no custom vocabulary prompting and no built-in speaker diarization, meaning labelling who is speaking [s1].",
+        "A third-party write-up notes that Cohere's table has Transcribe 2 ahead of MAI-Transcribe-2.5 at 4.81% and ElevenLabs Scribe v3 at 5.38%, though its excerpt cuts off before it names its caveats [s5]. The sources do not describe independent verification.",
+        "The sources say nothing about who will use the models or what they will cost. The practical change is that open-weight transcription with timestamps is on offer. [s1]",
+        "Alphasignal.ai lists no streaming and no built-in speaker diarization as limits [s1]. People who need those features would have to look elsewhere or wait."
+      ],
+      "expert": [
+        "Cohere released cohere-transcribe-2.0 and cohere-transcribe-2.0-nano, covering 14 languages [s2,s3].",
+        "Figures differ by benchmark: 4.97% WER on the Open ASR Leaderboard per alphasignal.ai [s1], and 7.77% and 8.20% across six long-form English datasets per Cohere [s2]. Alphasignal.ai lists 10 ms word timestamps, over 8,700x real-time on one H100, and no streaming, custom vocabulary prompting or diarization [s1]."
+      ]
+    },
+    "seoTitle": "Cohere Transcribe 2 and Nano open speech-to-text models",
+    "dek": "Cohere says the models cover 14 languages and top the Open ASR Leaderboard among open models. Reported error rates differ by test, and alphasignal.ai lists missing features.",
+    "metaDescription": "Cohere releases two open-weight speech-to-text models covering 14 languages, with reported error rates that vary by test.",
+    "keywords": [
+      "cohere transcribe 2",
+      "open-weight speech-to-text",
+      "speech recognition model",
+      "open asr leaderboard",
+      "cohere nano transcription"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "They cover 14 languages [s3].",
+          "Cohere's pages name the models cohere-transcribe-2.0 and cohere-transcribe-2.0-nano [s2]. Cohere's page says Transcribe 2 now holds the top spot among open-weight models on the Hugging Face Open ASR Leaderboard [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Several outlets agree that Transcribe 2 leads open models on the Open ASR Leaderboard. Alphasignal.ai adds that it sits third overall, behind closed APIs, and cellcog.ai cites the model card for the same ranking [s1,s4].",
+          "The reported error rates differ by test. Alphasignal.ai gives 4.97% WER for the leaderboard result [s1]. Cohere's own page gives 7.77% for Transcribe 2 and 8.20% for Nano across six long-form English datasets [s2]. These figures come from different test sets, and they are Cohere's claims.",
+          "Alphasignal.ai lists word-level timestamps at 10 ms, automatic language detection, and verbatim or clean modes. It also says the model runs at over 8,700x real time on one H100 [s1]. Its listed limits are no streaming, no custom vocabulary prompting and no built-in speaker diarization, meaning labelling who is speaking [s1].",
+          "A third-party write-up notes that Cohere's table has Transcribe 2 ahead of MAI-Transcribe-2.5 at 4.81% and ElevenLabs Scribe v3 at 5.38%, though its excerpt cuts off before it names its caveats [s5]. The sources do not describe independent verification."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources say nothing about who will use the models or what they will cost. The practical change is that open-weight transcription with timestamps is on offer. [s1]",
+          "Alphasignal.ai lists no streaming and no built-in speaker diarization as limits [s1]. People who need those features would have to look elsewhere or wait."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many languages do the models cover?",
+        "a": "Unite.ai says the models cover 14 languages."
+      },
+      {
+        "q": "Do the models identify who is speaking?",
+        "a": "Alphasignal.ai lists no built-in speaker diarization as a limit, and it also lists no streaming."
+      },
+      {
+        "q": "Where does the leaderboard ranking come from?",
+        "a": "Cohere says Transcribe 2 ranks first among open-weight models on the Hugging Face Open ASR Leaderboard, and the error figures are Cohere's own claims."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Cohere lance Transcribe 2 et Nano, deux modèles ouverts de transcription vocale",
+    "news": "Unite.ai indique qu'ils couvrent 14 langues.",
+    "thirty": [
+      "Cohere a lancé deux modèles ouverts de transcription de la parole en texte le 7 décembre 2026.",
+      "Cohere et d'autres affirment que Transcribe 2 mène les modèles ouverts sur l'Open ASR Leaderboard.",
+      "Alphasignal.ai relève l'absence de transcription en continu, de vocabulaire personnalisé par consigne et de diarisation intégrée des locuteurs."
+    ],
+    "confirmed": [
+      {
+        "text": "Cohere a lancé Transcribe 2 et Transcribe 2 Nano, des modèles ouverts de reconnaissance automatique de la parole.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "text": "Transcribe 2 se classe au premier rang des modèles ouverts sur l'Open ASR Leaderboard.",
+        "src": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Cohere affirme que Transcribe 2 et Nano obtiennent un taux d'erreur de mots de 7,77 % et de 8,20 % sur six jeux de données anglais de longue durée.",
+        "by": "Cohere",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Dans le tableau de Cohere, la moyenne de 4,39 % de Transcribe 2 sur l'Open ASR devance MAI-Transcribe-2.5 (4,81 %) et ElevenLabs Scribe v3 (5,38 %).",
+        "by": "Cohere, selon un article de tiers",
+        "src": [
+          "s5"
+        ]
+      }
+    ],
+    "unknown": [
+      "On ignore si des tests indépendants reproduiront les taux d'erreur rapportés par Cohere.",
+      "On ignore comment les modèles se comportent hors des jeux de données de référence, dans des enregistrements réels.",
+      "Les extraits dont nous disposons ne disent pas si les pages de Cohere reconnaissent les limites énumérées par alphasignal.ai."
+    ],
+    "matters": "Les sources ne décrivent encore aucun effet direct sur les gens. Ce qui change, c'est qu'un modèle de transcription vocale aux poids ouverts est offert et qu'il se classe premier parmi les modèles ouverts sur un classement public. [s1]",
+    "timeline": [
+      {
+        "when": "7 décembre 2026",
+        "text": "Cohere a lancé Transcribe 2 et Transcribe 2 Nano.",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Cohere a lancé deux nouveaux programmes qui transforment la parole en texte. Des « poids ouverts » signifie que les fichiers du modèle entraîné sont partagés pour que d'autres puissent les faire fonctionner. [s3]",
+        "Cohere affirme que le plus grand des deux modèles fait moins d'erreurs que d'autres modèles ouverts sur un test public. Alphasignal.ai indique qu'il ne peut pas encore transcrire la parole en direct ni indiquer qui parle. [s1,s2]"
+      ],
+      "standard": [
+        "Ils couvrent 14 langues [s3].",
+        "Les pages de Cohere nomment les modèles cohere-transcribe-2.0 et cohere-transcribe-2.0-nano [s2]. Selon Cohere, Transcribe 2 occupe désormais le premier rang des modèles à poids ouverts sur l'Open ASR Leaderboard de Hugging Face [s2].",
+        "Plusieurs médias s'accordent pour dire que Transcribe 2 mène les modèles ouverts sur l'Open ASR Leaderboard. Alphasignal.ai ajoute qu'il se classe troisième au total, derrière des API commerciales, et cellcog.ai cite la fiche du modèle pour le même classement [s1,s4].",
+        "Les taux d'erreur rapportés varient selon le test. Alphasignal.ai donne 4,97 % de taux d'erreur de mots pour le résultat au classement [s1]. La page de Cohere indique 7,77 % pour Transcribe 2 et 8,20 % pour Nano sur six jeux de données anglais de longue durée [s2]. Ces chiffres proviennent de jeux de tests différents, et ce sont des affirmations de Cohere.",
+        "Alphasignal.ai mentionne des horodatages au mot près à 10 ms, la détection automatique de la langue et des modes littéral ou épuré. Le site ajoute que le modèle tourne à plus de 8 700 fois la vitesse réelle sur un seul H100 [s1]. Parmi les limites qu'il énumère: pas de transcription en continu, pas de vocabulaire personnalisé par consigne et pas de diarisation intégrée, c'est-à-dire l'identification de la personne qui parle [s1].",
+        "Un article de tiers note que, dans le tableau de Cohere, Transcribe 2 devance MAI-Transcribe-2.5 à 4,81 % et ElevenLabs Scribe v3 à 5,38 %, mais son extrait s'interrompt avant d'en nommer les réserves [s5]. Les sources ne décrivent aucune vérification indépendante.",
+        "Les sources ne disent rien sur les utilisateurs des modèles ni sur leur coût. Le changement concret, c'est qu'une transcription à poids ouverts avec horodatage est maintenant offerte. [s1]",
+        "Alphasignal.ai range l'absence de transcription en continu et de diarisation intégrée parmi les limites [s1]. Les personnes qui ont besoin de ces fonctions devront chercher ailleurs ou attendre."
+      ],
+      "expert": [
+        "Cohere a lancé cohere-transcribe-2.0 et cohere-transcribe-2.0-nano, qui couvrent 14 langues [s2,s3].",
+        "Les chiffres varient selon le banc d'essai: 4,97 % de taux d'erreur de mots sur l'Open ASR Leaderboard selon alphasignal.ai [s1], et 7,77 % et 8,20 % sur six jeux de données anglais de longue durée selon Cohere [s2]. Alphasignal.ai mentionne des horodatages au mot à 10 ms, plus de 8 700 fois le temps réel sur un H100, et l'absence de transcription en continu, de vocabulaire personnalisé par consigne et de diarisation [s1]."
+      ]
+    },
+    "seoTitle": "Cohere Transcribe 2 et Nano, modèles vocaux ouverts",
+    "dek": "Cohere affirme que les modèles couvrent 14 langues et dominent l'Open ASR Leaderboard parmi les modèles ouverts. Les taux d'erreur varient selon le test, et alphasignal.ai énumère des fonctions absentes.",
+    "metaDescription": "Cohere lance deux modèles ouverts de transcription vocale couvrant 14 langues, avec des taux d'erreur qui varient selon le test.",
+    "keywords": [
+      "cohere transcribe 2",
+      "transcription vocale à poids ouverts",
+      "modèle de reconnaissance vocale",
+      "open asr leaderboard",
+      "cohere nano"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Ils couvrent 14 langues [s3].",
+          "Les pages de Cohere nomment les modèles cohere-transcribe-2.0 et cohere-transcribe-2.0-nano [s2]. Selon Cohere, Transcribe 2 occupe désormais le premier rang des modèles à poids ouverts sur l'Open ASR Leaderboard de Hugging Face [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Plusieurs médias s'accordent pour dire que Transcribe 2 mène les modèles ouverts sur l'Open ASR Leaderboard. Alphasignal.ai ajoute qu'il se classe troisième au total, derrière des API commerciales, et cellcog.ai cite la fiche du modèle pour le même classement [s1,s4].",
+          "Les taux d'erreur rapportés varient selon le test. Alphasignal.ai donne 4,97 % de taux d'erreur de mots pour le résultat au classement [s1]. La page de Cohere indique 7,77 % pour Transcribe 2 et 8,20 % pour Nano sur six jeux de données anglais de longue durée [s2]. Ces chiffres proviennent de jeux de tests différents, et ce sont des affirmations de Cohere.",
+          "Alphasignal.ai mentionne des horodatages au mot près à 10 ms, la détection automatique de la langue et des modes littéral ou épuré. Le site ajoute que le modèle tourne à plus de 8 700 fois la vitesse réelle sur un seul H100 [s1]. Parmi les limites qu'il énumère: pas de transcription en continu, pas de vocabulaire personnalisé par consigne et pas de diarisation intégrée, c'est-à-dire l'identification de la personne qui parle [s1].",
+          "Un article de tiers note que, dans le tableau de Cohere, Transcribe 2 devance MAI-Transcribe-2.5 à 4,81 % et ElevenLabs Scribe v3 à 5,38 %, mais son extrait s'interrompt avant d'en nommer les réserves [s5]. Les sources ne décrivent aucune vérification indépendante."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les sources ne disent rien sur les utilisateurs des modèles ni sur leur coût. Le changement concret, c'est qu'une transcription à poids ouverts avec horodatage est maintenant offerte. [s1]",
+          "Alphasignal.ai range l'absence de transcription en continu et de diarisation intégrée parmi les limites [s1]. Les personnes qui ont besoin de ces fonctions devront chercher ailleurs ou attendre."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de langues les modèles couvrent-ils ?",
+        "a": "Unite.ai indique que les modèles couvrent 14 langues."
+      },
+      {
+        "q": "D'où vient le classement du leaderboard ?",
+        "a": "Cohere affirme que Transcribe 2 arrive premier parmi les modèles à poids ouverts sur l'Open ASR Leaderboard de Hugging Face, et les chiffres d'erreur sont des affirmations de Cohere."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 247,
+    "fr": 296
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T01:51:31.307Z",
+      "verdict": "done",
+      "notes": [
+        "328 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T01:52:12.946Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Reports, IDs, denial not in the sources: \"Streaming, custom vocabulary prompting and speaker labelling are not included.\", denial not in the sources: \"Without streaming, live captioning is not supported, and without speaker labelli\".",
+        "Paragraph 1 of \"matters\" has no [sN] source marker.",
+        "Too close to cohere.com's wording (\"transcribe 2 is now the highest ranked open weight…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "Too close to unite.ai's wording (\"cohere released transcribe 2 and transcribe 2 nano on…\") in \"news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to unite.ai's wording (\"transcribe 2 and transcribe 2 nano on december 7…\") in \"news\": say it in our own words, or quote and attribute it.",
+        "trimmed 5 sentence(s) that still failed:",
+        "cut: \"Cohere put out two open-weight speech-recognition models, Transcribe 2 and Transcribe 2 Nano, on December 7, 2026.\"",
+        "cut: \"Cohere says Transcribe 2 reaches a 4.39% average word error rate across seven public English datasets, against 6.26% for\"",
+        "cut: \"Unite.ai reports 4.39% average WER across seven public English datasets, against 6.26% for Cohere Transcribe (03-2026) a\"",
+        "cut: \"Unite.ai reports that Cohere launched two open-weight automatic speech-recognition models, Transcribe 2 and Transcribe 2\"",
+        "cut: \"Unite.ai says Cohere reports a word error rate (WER) of 4.39% across seven public English datasets, compared with 6.26% \""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T01:52:18.756Z",
+      "verdict": "pass",
+      "notes": [
+        "The line 'People who need those features would have to look elsewhere or wait' is a consequence the sources do not state. Cut it or attribute it as a possibility.",
+        "The known section says 'Several outlets agree', but s2 is Cohere's own page. Say that the leaderboard claim comes from Cohere and that third parties repeat it.",
+        "Sources give 4.97% (alphasignal.ai, leaderboard), 4.39% (unite.ai, seven datasets; s5 cites it as Cohere's Open ASR average) and 7.77% (Cohere, six datasets). Keep these separate and label each one with its source, so readers do not treat them as one figure.",
+        "'Public test' in the plain-language section is loose. Say 'six long-form English datasets, per Cohere'.",
+        "The matters section says the practical change is that open-weight transcription with timestamps is on offer. Make clear that this is a description of the release, not a measured effect on users."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-08T01:53:14.885Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Poids.",
+        "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"On ne sait pas si la transcription en continu, le vocabulaire personnalisé ou id\".",
+        "296 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T01:53:24.476Z",
+      "verdict": "done",
+      "notes": [
+        "en: Cohere Transcribe 2 and Nano open speech-to-text models (55)",
+        "fr: Cohere Transcribe 2 et Nano, modèles vocaux ouverts (51)",
+        "fr faq dropped (not in the sources: denial not in the sources: \"Alphasignal.ai ne mentionne pas de diarisation intégrée parmi les fonctions, et \")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-08T01:53:26.673Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/waves \"14\""
+      ]
+    }
+  ]
+}

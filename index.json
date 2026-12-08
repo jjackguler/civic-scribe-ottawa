@@ -1,6 +1,68 @@
 {
-  "updatedAt": "2026-12-07T00:59:39.632Z",
+  "updatedAt": "2026-12-08T01:53:26.677Z",
   "items": [
+    {
+      "id": "u30tb3",
+      "slug": {
+        "en": "cohere-transcribe-2-open-speech-models",
+        "fr": "cohere-transcribe-2-nano-modeles-ouverts"
+      },
+      "createdAt": "2026-12-08T01:53:26.673Z",
+      "updatedAt": "2026-12-08T01:53:26.673Z",
+      "topic": "research",
+      "format": "numbers",
+      "outlets": [
+        "alphasignal.ai",
+        "cohere.com",
+        "unite.ai",
+        "cellcog.ai",
+        "open 2B speech model leads…",
+        "docs.cohere.com"
+      ],
+      "times": [
+        "2026-12-07T18:34:50.000Z",
+        "2026-12-07T18:34:50.000Z",
+        "2026-12-07T18:34:50.000Z",
+        "2026-12-07T18:34:50.000Z",
+        "2026-12-07T18:34:50.000Z",
+        "2026-12-07T18:34:50.000Z"
+      ],
+      "storyIds": [
+        "web-pecds5",
+        "web-oyqimu",
+        "web-1wwiovk",
+        "web-11giklq",
+        "web-18f8a4b",
+        "web-1q498dt"
+      ],
+      "cover": {
+        "color": "signal",
+        "motif": "waves",
+        "en": {
+          "kicker": "Open speech models",
+          "big": "14",
+          "small": "languages covered by the new open models"
+        },
+        "fr": {
+          "kicker": "Modèles vocaux ouverts",
+          "big": "14",
+          "small": "langues couvertes par deux nouveaux modèles"
+        }
+      },
+      "words": 247,
+      "en": {
+        "headline": "Cohere releases Transcribe 2 and Nano, two open-weight speech-to-text models",
+        "dek": "Cohere says the models cover 14 languages and top the Open ASR Leaderboard among open models. Reported error rates differ by test, and alphasignal.ai lists missing features.",
+        "news": "Unite.ai says they cover 14 languages.",
+        "matters": "The sources describe no direct effect on people yet. What is different now is that a speech-to-text model with open weights is available that ranks first among open models on one public leaderboard. [s1]"
+      },
+      "fr": {
+        "headline": "Cohere lance Transcribe 2 et Nano, deux modèles ouverts de transcription vocale",
+        "dek": "Cohere affirme que les modèles couvrent 14 langues et dominent l'Open ASR Leaderboard parmi les modèles ouverts. Les taux d'erreur varient selon le test, et alphasignal.ai énumère des fonctions absentes.",
+        "news": "Unite.ai indique qu'ils couvrent 14 langues.",
+        "matters": "Les sources ne décrivent encore aucun effet direct sur les gens. Ce qui change, c'est qu'un modèle de transcription vocale aux poids ouverts est offert et qu'il se classe premier parmi les modèles ouverts sur un classement public. [s1]"
+      }
+    },
     {
       "id": "14b9mrz",
       "slug": {
