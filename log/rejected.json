@@ -1,5 +1,16 @@
 [
   {
+    "id": "wdnz4",
+    "at": "2026-12-09T01:25:01.992Z",
+    "stage": "translator",
+    "headline": "Anthropic bride son IA face aux craintes pour le chiffrement sur l’internet",
+    "reasons": [
+      "attempt 1: Too close to lapresse.ca's wording (\"a bloque mardi l usage de ses modeles claude…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Too close to lapresse.ca's wording (\"y compris les specialistes de la cybersecurite accredites par…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "attempt 3: Too close to lapresse.ca's wording (\"ia anthropic a bloque mardi l usage de ses…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1mmhqy5",
     "at": "2026-12-09T00:55:30.540Z",
     "stage": "translator",
