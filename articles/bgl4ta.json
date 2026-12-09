@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "id": "bgl4ta",
+  "slug": {
+    "en": "openai-chatgpt-violence-warnings",
+    "fr": "openai-chatgpt-avertissements-violence"
+  },
+  "createdAt": "2026-12-09T23:27:01.425Z",
+  "updatedAt": "2026-12-09T23:27:01.425Z",
+  "topic": "responsible",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "OpenAI",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "storyId": "1s53bpy",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "The Verge",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "publishedAt": "2026-12-09T23:19:04.000Z",
+      "storyId": "bgl4ta",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b3",
+      "path": "/learn/start-in-30-minutes",
+      "title": {
+        "en": "Start using AI in 30 minutes",
+        "fr": "Commencer avec l'IA en 30 minutes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "night",
+    "motif": "grid",
+    "en": {
+      "kicker": "ChatGPT safeguards",
+      "big": "Violence",
+      "small": "conversations that suggest a risk of violence"
+    },
+    "fr": {
+      "kicker": "Garde-fous de ChatGPT",
+      "big": "Violence",
+      "small": "conversations laissant craindre un risque de violence"
+    }
+  },
+  "en": {
+    "headline": "OpenAI adds ChatGPT warnings and chat endings for users fixated on violence",
+    "news": "OpenAI says ChatGPT now has earlier steps to interrupt conversations that raise concerns about harm to others, developed with Moonshot.",
+    "thirty": [
+      "OpenAI announced new ChatGPT interventions for conversations that suggest a risk of violence.",
+      "They include in-chat warnings, ending chats and, in some cases, pausing accounts.",
+      "OpenAI says it built them with Moonshot; it says discussing violence alone is not grounds to end a chat."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI says the new steps are automated warnings in the chat, the closing of concerning conversations and, in some cases, a temporary pause on account access.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says it developed the interventions with Moonshot, an organization focused on online safety and violence prevention, using internal threat assessment expertise and outside specialists.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI announced new ChatGPT interventions for chats that involve a risk of violence to others.",
+        "by": "OpenAI",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "How often the warnings, chat endings and account pauses will be triggered.",
+      "How long a temporary account pause lasts.",
+      "Whether outside reviewers will assess how well the interventions work."
+    ],
+    "matters": "People who use ChatGPT may now see a warning, lose access to a conversation, or have an account paused if a chat appears to show fixation on violence. OpenAI says ordinary questions about violence in the news are not meant to trigger this.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI, the company behind the chatbot ChatGPT, says it is adding new safety steps. If a chat seems to show someone fixated on hurting others, ChatGPT may show a warning, end the chat, or sometimes pause the account for a time [s1].",
+        "OpenAI says it made these steps with Moonshot, a group focused on online safety. It also says that talking about violence, such as news events, is not a reason to end a chat [s1]. The Verge also reported the change [s2]."
+      ],
+      "standard": [
+        "OpenAI says it is adding new interventions to ChatGPT that step in earlier when an interaction may be harmful. The company lists warnings shown in the chat, the closing of concerning conversations and, in some cases, a temporary pause on account access [s1].",
+        "The Verge reported on the update, describing it as covering a \"risk of violence\" to others [s2].",
+        "The announcement comes from OpenAI, so the details below are the company's account. OpenAI says the new steps run alongside safeguards it already has: the model can refuse requests, accounts can be shut down, and cases can be referred to law enforcement [s1].",
+        "OpenAI says it built the interventions with Moonshot, an organization focused on online safety and violence prevention. It says it also drew on internal violence threat assessment expertise and input from outside specialists [s1].",
+        "According to OpenAI, automated warnings appear when a person seems fixated on violence. The user can no longer access that conversation. The message encourages contact with a crisis support service, a professional or a trusted person. For teens, it suggests a parent, guardian, counselor, teacher or other trusted adult [s1].",
+        "For people who use ChatGPT, the change means some conversations could now be cut off, with a message pointing to support. OpenAI says the aim is to reach people earlier and encourage safer next steps [s1].",
+        "The sources describe the design but give no results, so the effect on users and on safety is not yet shown [s1] [s2].",
+        "The Verge's report and OpenAI's post are the only accounts supplied here, and neither excerpt gives results. For readers new to these tools, ChatGPT is one of several assistants with free plans [b3]."
+      ],
+      "expert": [
+        "OpenAI describes layered interventions: automated in-chat warnings, ending a conversation with a message explaining why, and in some cases temporary account pauses. They sit alongside model refusals, account deactivation and law enforcement referrals [s1].",
+        "OpenAI says the work drew on internal violence threat assessment expertise, outside specialists and Moonshot. It says its AI Safety Lab will bring in clinicians and threat assessment specialists [s1]. The Verge frames the update as covering a \"risk of violence\" to others; its excerpt adds no detail [s2]."
+      ]
+    },
+    "seoTitle": "OpenAI adds ChatGPT warnings for users fixated on violence",
+    "dek": "OpenAI says the new interventions, built with Moonshot, can show warnings, end concerning chats and sometimes pause accounts. The Verge also reported the update.",
+    "metaDescription": "OpenAI says ChatGPT will show warnings, end concerning chats and sometimes pause accounts when users seem fixated on violence. No results are shown yet.",
+    "keywords": [
+      "chatgpt warnings",
+      "openai safety interventions",
+      "chatgpt violence",
+      "moonshot openai",
+      "chatgpt account pause"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI says it is adding new interventions to ChatGPT that step in earlier when an interaction may be harmful. The company lists warnings shown in the chat, the closing of concerning conversations and, in some cases, a temporary pause on account access [s1].",
+          "The Verge reported on the update, describing it as covering a \"risk of violence\" to others [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The announcement comes from OpenAI, so the details below are the company's account. OpenAI says the new steps run alongside safeguards it already has: the model can refuse requests, accounts can be shut down, and cases can be referred to law enforcement [s1].",
+          "OpenAI says it built the interventions with Moonshot, an organization focused on online safety and violence prevention. It says it also drew on internal violence threat assessment expertise and input from outside specialists [s1].",
+          "According to OpenAI, automated warnings appear when a person seems fixated on violence. The user can no longer access that conversation. The message encourages contact with a crisis support service, a professional or a trusted person. For teens, it suggests a parent, guardian, counselor, teacher or other trusted adult [s1]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who use ChatGPT, the change means some conversations could now be cut off, with a message pointing to support. OpenAI says the aim is to reach people earlier and encourage safer next steps [s1].",
+          "The sources describe the design but give no results, so the effect on users and on safety is not yet shown [s1] [s2]."
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "The Verge's report and OpenAI's post are the only accounts supplied here, and neither excerpt gives results. For readers new to these tools, ChatGPT is one of several assistants with free plans [b3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who did OpenAI build the interventions with?",
+        "a": "OpenAI says it built them with Moonshot, an organization focused on online safety and violence prevention, and also drew on internal threat assessment expertise and outside specialists."
+      },
+      {
+        "q": "Has the effect of the new steps been shown?",
+        "a": "Not yet. The sources describe the design of the interventions but give no results on their effect on users or safety."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI ajoute à ChatGPT des avertissements et la fin de conversations à risque",
+    "news": "OpenAI affirme que ChatGPT dispose désormais de mesures plus précoces pour interrompre les conversations qui font craindre un préjudice envers autrui, mises au point avec Moonshot.",
+    "thirty": [
+      "OpenAI a annoncé de nouvelles interventions dans ChatGPT pour les conversations qui laissent craindre un risque de violence.",
+      "Elles comprennent des avertissements dans le clavardage, la fin de l'échange et, dans certains cas, la suspension d'un compte.",
+      "OpenAI dit les avoir conçues avec Moonshot; elle précise que parler de violence ne suffit pas, à lui seul, pour mettre fin à un échange."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI affirme que les nouvelles mesures sont des avertissements automatisés dans le clavardage, la fermeture des conversations préoccupantes et, dans certains cas, une suspension temporaire de l'accès au compte.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme avoir mis au point ces interventions avec Moonshot, une organisation axée sur la sécurité en ligne et la prévention de la violence, en s'appuyant sur son expertise interne en évaluation de la menace et sur des spécialistes externes.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI a annoncé de nouvelles interventions dans ChatGPT pour les échanges comportant un risque de violence envers autrui.",
+        "by": "OpenAI",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "La fréquence à laquelle les avertissements, les fins d'échange et les suspensions de compte seront déclenchés.",
+      "La durée d'une suspension temporaire de compte.",
+      "La possibilité que des évaluateurs externes examinent l'efficacité de ces interventions."
+    ],
+    "matters": "Les utilisateurs de ChatGPT pourraient maintenant voir un avertissement, perdre l'accès à une conversation ou voir leur compte suspendu si un échange semble montrer une fixation sur la violence. OpenAI affirme que les questions ordinaires sur la violence dans l'actualité ne sont pas censées déclencher ces mesures.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI, l'entreprise derrière l'agent conversationnel ChatGPT, affirme ajouter de nouvelles mesures de sécurité. Si un échange semble montrer qu'une personne est fixée sur l'idée de faire du mal à autrui, ChatGPT peut afficher un avertissement, mettre fin à l'échange ou, parfois, suspendre le compte pour un temps [s1].",
+        "OpenAI dit avoir conçu ces mesures avec Moonshot, un groupe axé sur la sécurité en ligne. Elle précise aussi que parler de violence, par exemple à propos de l'actualité, n'est pas une raison de mettre fin à un échange [s1]. The Verge a également rapporté le changement [s2]."
+      ],
+      "standard": [
+        "OpenAI affirme ajouter à ChatGPT de nouvelles interventions qui entrent en jeu plus tôt lorsqu'une interaction risque d'être nuisible. L'entreprise énumère des avertissements affichés dans le clavardage, la fermeture des conversations préoccupantes et, dans certains cas, une suspension temporaire de l'accès au compte [s1].",
+        "The Verge a rapporté la mise à jour et la décrit comme visant un « risk of violence » envers autrui [s2].",
+        "L'annonce vient d'OpenAI; les détails ci-dessous reflètent donc la version de l'entreprise. OpenAI affirme que ces mesures s'ajoutent à des protections existantes: le modèle peut refuser des demandes, des comptes peuvent être désactivés et des cas peuvent être signalés aux forces de l'ordre [s1].",
+        "OpenAI dit avoir conçu ces interventions avec Moonshot, une organisation axée sur la sécurité en ligne et la prévention de la violence. Elle ajoute avoir misé sur son expertise interne en évaluation de la menace de violence et sur l'apport de spécialistes externes [s1].",
+        "Selon OpenAI, des avertissements automatisés s'affichent lorsqu'une personne semble fixée sur la violence. L'utilisateur ne peut alors plus accéder à cette conversation. Le message l'invite à joindre un service de soutien en cas de crise, un professionnel ou une personne de confiance. Pour les adolescents, il suggère de s'adresser à un parent, un tuteur, un conseiller, un enseignant ou un autre adulte de confiance [s1].",
+        "Pour les utilisateurs de ChatGPT, ce changement signifie que certaines conversations pourraient être coupées, avec un message qui oriente vers de l'aide. OpenAI affirme viser à joindre les gens plus tôt et à encourager des suites plus sûres [s1].",
+        "Les sources décrivent la conception des mesures, mais ne donnent aucun résultat. L'effet sur les utilisateurs et sur la sécurité n'est donc pas encore démontré [s1] [s2].",
+        "Le reportage de The Verge et le billet d'OpenAI sont les seuls comptes rendus fournis ici, et aucun des extraits ne donne de résultats. Pour les lecteurs qui découvrent ces outils, ChatGPT est l'un des assistants offrant une version gratuite [b3]."
+      ],
+      "expert": [
+        "OpenAI décrit des interventions en couches: avertissements automatisés dans le clavardage, fin de la conversation avec un message qui en explique la raison et, dans certains cas, suspension temporaire du compte. Elles s'ajoutent aux refus du modèle, à la désactivation de comptes et aux signalements aux forces de l'ordre [s1].",
+        "OpenAI affirme que ce travail s'appuie sur son expertise interne en évaluation de la menace de violence, sur des spécialistes externes et sur Moonshot. Elle dit que son AI Safety Lab fera appel à des cliniciens et à des spécialistes de l'évaluation de la menace [s1]. The Verge présente la mise à jour comme visant un « risk of violence » envers autrui; son extrait n'ajoute aucun détail [s2]."
+      ]
+    },
+    "seoTitle": "OpenAI ajoute des avertissements à ChatGPT sur la violence",
+    "dek": "OpenAI affirme que ces interventions, conçues avec Moonshot, peuvent afficher des avertissements, clore des conversations préoccupantes et parfois suspendre un compte. The Verge a aussi rapporté la mise à jour.",
+    "metaDescription": "OpenAI affirme que ChatGPT affichera des avertissements, fermera des conversations préoccupantes et suspendra parfois un compte. Aucun résultat n'est…",
+    "keywords": [
+      "avertissements chatgpt",
+      "sécurité openai",
+      "chatgpt violence",
+      "moonshot openai",
+      "suspension compte chatgpt"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI affirme ajouter à ChatGPT de nouvelles interventions qui entrent en jeu plus tôt lorsqu'une interaction risque d'être nuisible. L'entreprise énumère des avertissements affichés dans le clavardage, la fermeture des conversations préoccupantes et, dans certains cas, une suspension temporaire de l'accès au compte [s1].",
+          "The Verge a rapporté la mise à jour et la décrit comme visant un « risk of violence » envers autrui [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "L'annonce vient d'OpenAI; les détails ci-dessous reflètent donc la version de l'entreprise. OpenAI affirme que ces mesures s'ajoutent à des protections existantes: le modèle peut refuser des demandes, des comptes peuvent être désactivés et des cas peuvent être signalés aux forces de l'ordre [s1].",
+          "OpenAI dit avoir conçu ces interventions avec Moonshot, une organisation axée sur la sécurité en ligne et la prévention de la violence. Elle ajoute avoir misé sur son expertise interne en évaluation de la menace de violence et sur l'apport de spécialistes externes [s1].",
+          "Selon OpenAI, des avertissements automatisés s'affichent lorsqu'une personne semble fixée sur la violence. L'utilisateur ne peut alors plus accéder à cette conversation. Le message l'invite à joindre un service de soutien en cas de crise, un professionnel ou une personne de confiance. Pour les adolescents, il suggère de s'adresser à un parent, un tuteur, un conseiller, un enseignant ou un autre adulte de confiance [s1]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les utilisateurs de ChatGPT, ce changement signifie que certaines conversations pourraient être coupées, avec un message qui oriente vers de l'aide. OpenAI affirme viser à joindre les gens plus tôt et à encourager des suites plus sûres [s1].",
+          "Les sources décrivent la conception des mesures, mais ne donnent aucun résultat. L'effet sur les utilisateurs et sur la sécurité n'est donc pas encore démontré [s1] [s2]."
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Le reportage de The Verge et le billet d'OpenAI sont les seuls comptes rendus fournis ici, et aucun des extraits ne donne de résultats. Pour les lecteurs qui découvrent ces outils, ChatGPT est l'un des assistants offrant une version gratuite [b3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Avec qui OpenAI a-t-elle conçu ces interventions?",
+        "a": "OpenAI affirme les avoir conçues avec Moonshot, une organisation axée sur la sécurité en ligne et la prévention de la violence, et s'être aussi appuyée sur son expertise interne et sur des spécialistes externes."
+      },
+      {
+        "q": "L'effet de ces nouvelles mesures a-t-il été démontré?",
+        "a": "Pas encore. Les sources décrivent la conception des interventions, mais ne donnent aucun résultat sur leur effet pour les utilisateurs ou la sécurité."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 270,
+    "fr": 315
+  },
+  "lens": [
+    "safety"
+  ],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-09T23:25:44.064Z",
+      "verdict": "done",
+      "notes": [
+        "325 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-09T23:26:21.965Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"When a conversation raises concerns about the safety of others, ChatGPT may end \".",
+        "Paragraph 2 of \"matters\" has no [sN] source marker.",
+        "Too close to OpenAI's wording (\"in chat warnings ending concerning conversations and in some cases temporarily pausing…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "Too close to The Verge's wording (\"openai says chatgpt has new interventions for conversations involving…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to OpenAI's wording (\"when a conversation raises concerns about the safety of others chatgpt may…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 4 sentence(s) that still failed:",
+        "cut: \"OpenAI says discussing violence is not, by itself, a reason to end a chat, and that people may ask about violence in the\"",
+        "cut: \"When a conversation raises concerns about the safety of others, ChatGPT may close the exchange and show a message explai\"",
+        "cut: \"OpenAI says discussing violence is not by itself a reason to end a chat, since people may ask about violence in the news\"",
+        "cut: \"The excerpts do not say how often the measures will trigger, how long a pause lasts, or how their effect will be measure\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-09T23:26:26.559Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states OpenAI's new interventions as fact. Consider 'OpenAI says ChatGPT will warn users...' so the claim is attributed in the headline as well as the body.",
+        "The article rests on OpenAI's own announcement, and the Verge excerpt supplied is empty. Keep the 'company's account' framing and say plainly that no independent evidence on results is available yet.",
+        "The 'matters' paragraph says people 'may now see a warning' or have an account paused. Keep the 'in some cases' qualifier from the source so the reach of the pauses is not overstated.",
+        "The expert section's line about the AI Safety Lab bringing in clinicians is a forward-looking commitment. Attribute it as OpenAI's stated plan, not as something already done."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-09T23:26:45.470Z",
+      "verdict": "pass",
+      "notes": [
+        "315 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-09T23:26:56.938Z",
+      "verdict": "done",
+      "notes": [
+        "en: OpenAI adds ChatGPT warnings for users fixated on violence (58)",
+        "fr: OpenAI ajoute des avertissements à ChatGPT sur la violence (58)",
+        "en faq dropped (not in the sources: denial not in the sources: \"According to OpenAI, automated warnings appear, the user can no longer access th\")",
+        "fr faq dropped (not in the sources: denial not in the sources: \"Selon OpenAI, des avertissements automatisés affichent, utilisateur ne peut plus\")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-09T23:27:01.425Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/grid \"Violence\""
+      ]
+    }
+  ]
+}

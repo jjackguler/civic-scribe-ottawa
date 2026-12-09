@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-09T00:28:38.834Z",
+  "updatedAt": "2026-12-09T23:27:01.428Z",
   "items": [
+    {
+      "id": "bgl4ta",
+      "slug": {
+        "en": "openai-chatgpt-violence-warnings",
+        "fr": "openai-chatgpt-avertissements-violence"
+      },
+      "createdAt": "2026-12-09T23:27:01.425Z",
+      "updatedAt": "2026-12-09T23:27:01.425Z",
+      "topic": "responsible",
+      "format": "standard",
+      "outlets": [
+        "OpenAI",
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-09T18:00:00.000Z",
+        "2026-12-09T23:19:04.000Z"
+      ],
+      "storyIds": [
+        "1s53bpy",
+        "bgl4ta"
+      ],
+      "cover": {
+        "color": "night",
+        "motif": "grid",
+        "en": {
+          "kicker": "ChatGPT safeguards",
+          "big": "Violence",
+          "small": "conversations that suggest a risk of violence"
+        },
+        "fr": {
+          "kicker": "Garde-fous de ChatGPT",
+          "big": "Violence",
+          "small": "conversations laissant craindre un risque de violence"
+        }
+      },
+      "words": 270,
+      "en": {
+        "headline": "OpenAI adds ChatGPT warnings and chat endings for users fixated on violence",
+        "dek": "OpenAI says the new interventions, built with Moonshot, can show warnings, end concerning chats and sometimes pause accounts. The Verge also reported the update.",
+        "news": "OpenAI says ChatGPT now has earlier steps to interrupt conversations that raise concerns about harm to others, developed with Moonshot.",
+        "matters": "People who use ChatGPT may now see a warning, lose access to a conversation, or have an account paused if a chat appears to show fixation on violence. OpenAI says ordinary questions about violence in the news are not meant to trigger this."
+      },
+      "fr": {
+        "headline": "OpenAI ajoute à ChatGPT des avertissements et la fin de conversations à risque",
+        "dek": "OpenAI affirme que ces interventions, conçues avec Moonshot, peuvent afficher des avertissements, clore des conversations préoccupantes et parfois suspendre un compte. The Verge a aussi rapporté la mise à jour.",
+        "news": "OpenAI affirme que ChatGPT dispose désormais de mesures plus précoces pour interrompre les conversations qui font craindre un préjudice envers autrui, mises au point avec Moonshot.",
+        "matters": "Les utilisateurs de ChatGPT pourraient maintenant voir un avertissement, perdre l'accès à une conversation ou voir leur compte suspendu si un échange semble montrer une fixation sur la violence. OpenAI affirme que les questions ordinaires sur la violence dans l'actualité ne sont pas censées déclencher ces mesures."
+      }
+    },
     {
       "id": "pywggv",
       "slug": {
