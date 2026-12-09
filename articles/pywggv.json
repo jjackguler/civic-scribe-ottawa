@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "id": "pywggv",
+  "slug": {
+    "en": "hugging-face-specter3-paper-patent-search",
+    "fr": "hugging-face-specter3-recherche-brevets"
+  },
+  "createdAt": "2026-12-09T00:28:38.833Z",
+  "updatedAt": "2026-12-09T00:28:38.833Z",
+  "topic": "applications",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Hugging Face",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "publishedAt": "2026-12-08T20:06:21.000Z",
+      "storyId": "pywggv",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "dots",
+    "en": {
+      "kicker": "Research tools",
+      "big": "SPECTER3",
+      "small": "embedding models for paper and patent search"
+    },
+    "fr": {
+      "kicker": "Outils de recherche",
+      "big": "SPECTER3",
+      "small": "modèles de recherche d'articles et de brevets"
+    }
+  },
+  "en": {
+    "headline": "Hugging Face releases SPECTER3 embedding models for scientific paper and patent search",
+    "news": "Hugging Face says it has released SPECTER3, a set of embedding models built for searching scientific papers and patents. It also released SPECTER-Bench, a set of datasets and tasks for testing search systems.",
+    "thirty": [
+      "Hugging Face releases SPECTER3, models for searching scientific papers and patents.",
+      "It ships four sizes, from 270 million to 4 billion parameters.",
+      "Training data, evaluation code and SPECTER-Bench are released alongside the models."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Hugging Face says SPECTER3 is a family of embedding models for scientific papers and patents, released with SPECTER-Bench for training and evaluating search systems.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face says it is releasing four SPECTER3 models, from 270 million to 4 billion parameters, with training datasets and evaluation code.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face says SPECTER2 has been downloaded more than 12 million times and that OpenReview offers it for matching submissions with reviewers.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "How SPECTER3 performs against other embedding models.",
+      "Whether outside researchers have tested the models.",
+      "What licence terms apply to the models and data."
+    ],
+    "matters": "The sources describe tools for developers and researchers, not a consumer product. Hugging Face says the aim is better search tools for scientists and the AI research agents they use.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Hugging Face has released new tools that help computers find relevant scientific papers and patents. They turn text into lists of numbers, called vectors, so a search system can tell which documents are about similar things [s1].",
+        "The tools come in four sizes and are shared with the data used to train them. Hugging Face says it hopes researchers and developers will use them to build better search tools [s1]."
+      ],
+      "standard": [
+        "Hugging Face says it is releasing SPECTER3, a family of embedding models for scientific papers and patents. It comes with SPECTER-Bench, a bundle of datasets and tasks that teams can use to train and test systems that search science and patents [s1].",
+        "The announcement comes from Hugging Face itself, and the sources include no outside reaction [s1].",
+        "Hugging Face explains that embedding models turn text into numerical vectors. Search systems compare those vectors across a large collection of documents and judge relevance by how close they are, so better embeddings should return more relevant results [s1].",
+        "Hugging Face says SPECTER3 adapts modern embedders based on large language models to the searches scientists, and the AI research agents they use, regularly run. It says an agent must first find the right evidence, such as a related paper or a passage within one. It adds that patent search poses a similar challenge [s1].",
+        "According to Hugging Face, it is releasing four models from 270 million to 4 billion parameters, with training datasets and evaluation code. It says it hopes developers and researchers will use them to build better search tools and test how well they retrieve evidence [s1].",
+        "Hugging Face says SPECTER3 builds on SPECTER2, which has been downloaded more than 12 million times. It says OpenReview offers SPECTER2 as an option for matching submissions with reviewers. These figures are the company's own. The excerpt does not give test results for SPECTER3 [s1].",
+        "The release is aimed at people who build search and research tools. Hugging Face says it hopes the open resources help them create more effective ways to find evidence in papers and patents [s1].",
+        "The sources do not describe any direct effect on the general public. [s1]"
+      ],
+      "expert": [
+        "Hugging Face describes SPECTER3 as four embedding models from 270 million to 4 billion parameters. They adapt LLM-based embedders and their training approaches to scientific search and patent retrieval, and are released with training datasets, evaluation code and SPECTER-Bench [s1].",
+        "The company says SPECTER2 has more than 12 million Hugging Face downloads. The original SPECTER (2020) used SciBERT trained on the Semantic Scholar citation graph. The excerpt provides no benchmark scores for SPECTER3 and is cut off at the SPECTER2 section [s1]."
+      ]
+    },
+    "seoTitle": "Hugging Face releases SPECTER3 for paper and patent search",
+    "dek": "Hugging Face says SPECTER3 is a family of four models, from 270 million to 4 billion parameters, released with training data, code and a new benchmark called SPECTER-Bench.",
+    "metaDescription": "Hugging Face releases four SPECTER3 embedding models for scientific paper and patent search, plus SPECTER-Bench for testing search systems.",
+    "keywords": [
+      "specter3",
+      "hugging face embedding models",
+      "scientific paper search",
+      "patent search ai",
+      "specter-bench"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Hugging Face says it is releasing SPECTER3, a family of embedding models for scientific papers and patents. It comes with SPECTER-Bench, a bundle of datasets and tasks that teams can use to train and test systems that search science and patents [s1].",
+          "The announcement comes from Hugging Face itself, and the sources include no outside reaction [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Hugging Face explains that embedding models turn text into numerical vectors. Search systems compare those vectors across a large collection of documents and judge relevance by how close they are, so better embeddings should return more relevant results [s1].",
+          "Hugging Face says SPECTER3 adapts modern embedders based on large language models to the searches scientists, and the AI research agents they use, regularly run. It says an agent must first find the right evidence, such as a related paper or a passage within one. It adds that patent search poses a similar challenge [s1].",
+          "According to Hugging Face, it is releasing four models from 270 million to 4 billion parameters, with training datasets and evaluation code. It says it hopes developers and researchers will use them to build better search tools and test how well they retrieve evidence [s1].",
+          "Hugging Face says SPECTER3 builds on SPECTER2, which has been downloaded more than 12 million times. It says OpenReview offers SPECTER2 as an option for matching submissions with reviewers. These figures are the company's own. The excerpt does not give test results for SPECTER3 [s1]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The release is aimed at people who build search and research tools. Hugging Face says it hopes the open resources help them create more effective ways to find evidence in papers and patents [s1].",
+          "The sources do not describe any direct effect on the general public. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is SPECTER3?",
+        "a": "Hugging Face describes SPECTER3 as a family of embedding models for searching scientific papers and patents. It comes in four models ranging from 270 million to 4 billion parameters."
+      },
+      {
+        "q": "Who is the release intended for?",
+        "a": "The release is aimed at people who build search and research tools. Hugging Face says it hopes developers and researchers will use the resources to find evidence in papers and patents more effectively."
+      },
+      {
+        "q": "Does the article report test results for SPECTER3?",
+        "a": "No. The excerpt gives no test results for SPECTER3, and the download figures cited for SPECTER2 are the company's own."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      },
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Hugging Face lance les modèles SPECTER3 pour la recherche d'articles scientifiques et de brevets",
+    "news": "Hugging Face affirme avoir lancé SPECTER3, un ensemble de modèles de plongement conçus pour la recherche d'articles scientifiques et de brevets. L'entreprise publie aussi SPECTER-Bench, un ensemble de jeux de données et de tâches pour tester les systèmes de recherche.",
+    "thirty": [
+      "Hugging Face lance SPECTER3, des modèles pour la recherche d'articles scientifiques et de brevets.",
+      "Quatre tailles sont offertes, de 270 millions à 4 milliards de paramètres.",
+      "Les données d'entraînement, le code d'évaluation et SPECTER-Bench sont publiés avec les modèles."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Hugging Face affirme que SPECTER3 est une famille de modèles de plongement pour les articles scientifiques et les brevets, publiée avec SPECTER-Bench pour entraîner et évaluer des systèmes de recherche.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face affirme publier quatre modèles SPECTER3, de 270 millions à 4 milliards de paramètres, avec des jeux de données d'entraînement et du code d'évaluation.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face affirme que SPECTER2 a été téléchargé plus de 12 millions de fois et qu'OpenReview l'offre pour jumeler les soumissions et les évaluateurs.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Le rendement de SPECTER3 par rapport à d'autres modèles de plongement.",
+      "La question de savoir si des chercheurs indépendants ont testé les modèles.",
+      "Les conditions de licence qui s'appliquent aux modèles et aux données."
+    ],
+    "matters": "Les sources décrivent des outils destinés aux développeurs et aux chercheurs, et non un produit grand public. Hugging Face dit viser de meilleurs outils de recherche pour les scientifiques et les agents de recherche en IA qu'ils utilisent.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Hugging Face a lancé de nouveaux outils qui aident les ordinateurs à repérer les articles scientifiques et les brevets pertinents. Ils transforment le texte en listes de nombres, appelées vecteurs, ce qui permet à un système de recherche de voir quels documents traitent de sujets semblables [s1].",
+        "Les outils existent en quatre tailles et sont partagés avec les données utilisées pour les entraîner. Hugging Face dit espérer que les chercheurs et les développeurs s'en serviront pour bâtir de meilleurs outils de recherche [s1]."
+      ],
+      "standard": [
+        "Hugging Face affirme lancer SPECTER3, une famille de modèles de plongement pour les articles scientifiques et les brevets. Elle est accompagnée de SPECTER-Bench, un ensemble de jeux de données et de tâches que les équipes peuvent utiliser pour entraîner et tester des systèmes de recherche en science et en brevets [s1].",
+        "L'annonce vient de Hugging Face elle-même, et les sources ne contiennent aucune réaction externe [s1].",
+        "Hugging Face explique que les modèles de plongement transforment du texte en vecteurs numériques. Les systèmes de recherche comparent ces vecteurs dans une vaste collection de documents et jugent la pertinence selon leur proximité. De meilleurs plongements devraient donc donner des résultats plus pertinents [s1].",
+        "Hugging Face affirme que SPECTER3 adapte les modèles de plongement modernes fondés sur de grands modèles de langage aux recherches que font régulièrement les scientifiques et les agents de recherche en IA qu'ils utilisent. Selon l'entreprise, un agent doit d'abord trouver les bonnes preuves, comme un article connexe ou un passage précis dans un article. Elle ajoute que la recherche de brevets pose un défi semblable [s1].",
+        "Selon Hugging Face, elle publie quatre modèles de 270 millions à 4 milliards de paramètres, avec des jeux de données d'entraînement et du code d'évaluation. Elle dit espérer que les développeurs et les chercheurs s'en serviront pour bâtir de meilleurs outils de recherche et pour mesurer leur capacité à trouver des preuves [s1].",
+        "Hugging Face affirme que SPECTER3 s'appuie sur SPECTER2, téléchargé plus de 12 millions de fois. Elle dit qu'OpenReview propose SPECTER2 comme option pour jumeler les soumissions et les évaluateurs. Ces chiffres sont ceux de l'entreprise. L'extrait ne donne aucun résultat de test pour SPECTER3 [s1].",
+        "Cette publication s'adresse aux personnes qui conçoivent des outils de recherche. Hugging Face dit espérer que ces ressources ouvertes les aideront à créer des moyens plus efficaces de trouver des preuves dans les articles et les brevets [s1].",
+        "Les sources ne décrivent aucun effet direct sur le grand public. [s1]"
+      ],
+      "expert": [
+        "Hugging Face décrit SPECTER3 comme quatre modèles de plongement de 270 millions à 4 milliards de paramètres. Ils adaptent les modèles de plongement fondés sur des grands modèles de langage, et leurs méthodes d'entraînement, à la recherche scientifique et à la recherche de brevets. Ils sont publiés avec des jeux de données d'entraînement, du code d'évaluation et SPECTER-Bench [s1].",
+        "L'entreprise affirme que SPECTER2 compte plus de 12 millions de téléchargements sur Hugging Face. Le SPECTER original (2020) reposait sur SciBERT, entraîné sur le graphe de citations de Semantic Scholar. L'extrait ne fournit aucun résultat de test pour SPECTER3 et s'interrompt à la section sur SPECTER2 [s1]."
+      ]
+    },
+    "seoTitle": "SPECTER3 : modèles de recherche d'articles et de brevets",
+    "dek": "Hugging Face affirme que SPECTER3 forme une famille de quatre modèles, de 270 millions à 4 milliards de paramètres, publiée avec des données d'entraînement, du code et un nouveau banc d'essai, SPECTER-Bench.",
+    "metaDescription": "Hugging Face publie quatre modèles SPECTER3 pour la recherche d'articles scientifiques et de brevets, avec le banc d'essai SPECTER-Bench.",
+    "keywords": [
+      "specter3",
+      "modèles de plongement hugging face",
+      "recherche d'articles scientifiques",
+      "recherche de brevets ia",
+      "specter-bench"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Hugging Face affirme lancer SPECTER3, une famille de modèles de plongement pour les articles scientifiques et les brevets. Elle est accompagnée de SPECTER-Bench, un ensemble de jeux de données et de tâches que les équipes peuvent utiliser pour entraîner et tester des systèmes de recherche en science et en brevets [s1].",
+          "L'annonce vient de Hugging Face elle-même, et les sources ne contiennent aucune réaction externe [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Hugging Face explique que les modèles de plongement transforment du texte en vecteurs numériques. Les systèmes de recherche comparent ces vecteurs dans une vaste collection de documents et jugent la pertinence selon leur proximité. De meilleurs plongements devraient donc donner des résultats plus pertinents [s1].",
+          "Hugging Face affirme que SPECTER3 adapte les modèles de plongement modernes fondés sur de grands modèles de langage aux recherches que font régulièrement les scientifiques et les agents de recherche en IA qu'ils utilisent. Selon l'entreprise, un agent doit d'abord trouver les bonnes preuves, comme un article connexe ou un passage précis dans un article. Elle ajoute que la recherche de brevets pose un défi semblable [s1].",
+          "Selon Hugging Face, elle publie quatre modèles de 270 millions à 4 milliards de paramètres, avec des jeux de données d'entraînement et du code d'évaluation. Elle dit espérer que les développeurs et les chercheurs s'en serviront pour bâtir de meilleurs outils de recherche et pour mesurer leur capacité à trouver des preuves [s1].",
+          "Hugging Face affirme que SPECTER3 s'appuie sur SPECTER2, téléchargé plus de 12 millions de fois. Elle dit qu'OpenReview propose SPECTER2 comme option pour jumeler les soumissions et les évaluateurs. Ces chiffres sont ceux de l'entreprise. L'extrait ne donne aucun résultat de test pour SPECTER3 [s1]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Cette publication s'adresse aux personnes qui conçoivent des outils de recherche. Hugging Face dit espérer que ces ressources ouvertes les aideront à créer des moyens plus efficaces de trouver des preuves dans les articles et les brevets [s1].",
+          "Les sources ne décrivent aucun effet direct sur le grand public. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'est-ce que SPECTER3 ?",
+        "a": "Hugging Face décrit SPECTER3 comme une famille de modèles de plongement pour la recherche d'articles scientifiques et de brevets. Elle comprend quatre modèles, de 270 millions à 4 milliards de paramètres."
+      },
+      {
+        "q": "À qui s'adresse cette publication ?",
+        "a": "Elle s'adresse aux personnes qui conçoivent des outils de recherche. Hugging Face dit espérer que développeurs et chercheurs s'en serviront pour trouver plus efficacement des preuves dans les articles et les brevets."
+      },
+      {
+        "q": "L'article présente-t-il des résultats de test pour SPECTER3 ?",
+        "a": "Non. L'extrait ne donne aucun résultat de test pour SPECTER3, et les chiffres de téléchargement cités pour SPECTER2 sont ceux de l'entreprise."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      },
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 280,
+    "fr": 318
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-09T00:27:41.469Z",
+      "verdict": "done",
+      "notes": [
+        "285 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-09T00:28:04.500Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canada.",
+        "Too close to Hugging Face's wording (\"introducing specter3 a family of embedding models for scientific papers and patents…\") in \"article.news\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-09T00:28:08.865Z",
+      "verdict": "pass",
+      "notes": [
+        "The plain-language section states as fact that the tools 'help computers find relevant scientific papers and patents'. Attribute this to Hugging Face, since the sources give no independent test results.",
+        "The headline and lead state the release as fact. Adding 'Hugging Face says' or 'according to Hugging Face' to the lead would match the attribution used in the body.",
+        "The 'expert' section says the models 'adapt LLM-based embedders' and are 'released with' data and code. These are the company's own descriptions and should be attributed as such.",
+        "Consider noting that Hugging Face's 12 million download figure and the OpenReview use are company-reported, as the body already does, so readers don't treat them as independently verified adoption."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-09T00:28:25.007Z",
+      "verdict": "pass",
+      "notes": [
+        "318 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-09T00:28:35.783Z",
+      "verdict": "done",
+      "notes": [
+        "en: Hugging Face releases SPECTER3 for paper and patent search (58)",
+        "fr: SPECTER3 : modèles de recherche d'articles et de brevets (56)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-09T00:28:38.832Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/dots \"SPECTER3\""
+      ]
+    }
+  ]
+}

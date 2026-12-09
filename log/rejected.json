@@ -1,5 +1,30 @@
 [
   {
+    "id": "2su8hh",
+    "at": "2026-12-09T00:27:30.975Z",
+    "stage": "copy",
+    "headline": "Nano Banana 3 brings precise creative control to your images",
+    "reasons": [
+      "Not in the sources (names or numbers): Canadian.",
+      "Remove the hype word \"breaking\".",
+      "Too close to Google DeepMind's wording (\"starting today in the gemini app google ai studio and creative tools…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to TechCrunch's wording (\"can break a picture into layers and handle edits…\") in \"confirmed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Remove the hype word \"breaking\"."
+    ]
+  },
+  {
+    "id": "c5shzk",
+    "at": "2026-12-09T00:25:22.011Z",
+    "stage": "translator",
+    "headline": "Richard Sutton’s Oak Lab receives investment from Radical Ventures, Sequoia Capital, and Amplify",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): 7.",
+      "attempt 2: Not in the sources (names or numbers): 7.",
+      "attempt 3: Not in the sources (names or numbers): 7."
+    ]
+  },
+  {
     "id": "12q1fbm",
     "at": "2026-12-08T17:23:11.520Z",
     "stage": "standards",

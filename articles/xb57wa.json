@@ -1,0 +1,324 @@
+{
+  "version": 1,
+  "id": "xb57wa",
+  "slug": {
+    "en": "loombotic-raises-wire-harness-automation",
+    "fr": "loombotic-automatisation-faisceaux-cables"
+  },
+  "createdAt": "2026-12-09T00:26:36.804Z",
+  "updatedAt": "2026-12-09T00:26:36.804Z",
+  "topic": "business",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "betakit.com",
+      "title": "Canadian-led Loombotic nabs $5 million USD to automate wire harness manufacturing",
+      "url": "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "storyId": "web-xb57wa",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "BetaKit",
+      "title": "Canadian-led Loombotic nabs $5 million USD to automate wire harness manufacturing",
+      "url": "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "storyId": "xb57wa",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "bars",
+    "en": {
+      "kicker": "Startup funding",
+      "big": "Loombotic",
+      "small": "raised $5 million USD, led by Root Ventures"
+    },
+    "fr": {
+      "kicker": "Financement startup",
+      "big": "Loombotic",
+      "small": "lève 5 millions $ US avec Root Ventures"
+    }
+  },
+  "en": {
+    "headline": "Loombotic raises $5 million USD to automate wire harness manufacturing",
+    "news": "Loombotic told BetaKit it has secured $5 million USD in funding, led by Root Ventures, to bring automation to the making of custom wire harnesses.",
+    "thirty": [
+      "Loombotic has closed $5 million USD, the startup told BetaKit.",
+      "Root Ventures led the round; total funding is now $6.2 million USD.",
+      "Loombotic claims it can deliver finished products in as little as a week."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Loombotic says it raised $5 million USD to build automated production of wire harnesses.",
+        "by": "Loombotic",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether Loombotic's one-week delivery claim holds across its customers.",
+      "How much of the process is automated today versus planned.",
+      "Who the startup's customers are beyond what the excerpt shows."
+    ],
+    "matters": "The sources say nothing about direct effects on ordinary people. What is different now is that a Toronto-founded startup has new funding to pursue faster custom wire harness production.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A wire harness is a bundle of wires that connects the electronic parts inside a machine. BetaKit reports that a startup called Loombotic has raised $5 million USD to make them with more automation. [s1]",
+        "The company says it can deliver finished products in as little as a week. That is the company's own claim. [s1]"
+      ],
+      "standard": [
+        "Loombotic, a startup founded in Toronto and headquartered in Austin, has secured $5 million USD to bring automation to wire harness manufacturing, according to BetaKit, which says the startup told it of the funding exclusively. [s1]",
+        "Root Ventures, based in Silicon Valley, led the round, which BetaKit says was a simple-agreement-for-future-equity financing that closed a month before publication. [s1]",
+        "Only BetaKit's reporting is available here, so the details come from one account. BetaKit says the round included support from a Stripe co-founder. [s1]",
+        "BetaKit explains that custom metal parts and circuit boards can be sourced quickly, while a custom wire harness to connect electronics is harder to obtain. [s1] Loombotic's stated goal is to automate as much as possible, from quotes and back-office work to the manufacturing itself. [s1]",
+        "The sources do not describe effects on workers or consumers. What changes is that the company has more capital to build automated production for a part that BetaKit says is slow to obtain. [s1]"
+      ],
+      "expert": [
+        "BetaKit reports a $5 million USD round led by Root Ventures, structured as a simple-agreement-for-future-equity, closed about a month before publication, for a total of $6.2 million USD including pre-seed from YC. [s1]",
+        "Loombotic says its aim is to automate quoting, back-office work and manufacturing. The excerpt gives no technical detail on the manufacturing automation. [s1]"
+      ]
+    },
+    "seoTitle": "Loombotic raises $5 million USD for wire harness automation",
+    "dek": "Root Ventures led the round, which BetaKit describes as a simple-agreement-for-future-equity financing. The startup aims to automate quoting, back-office work and production of custom wire harnesses.",
+    "metaDescription": "BetaKit reports that Toronto-founded, Austin-based Loombotic raised $5 million USD, led by Root Ventures, to automate custom wire harness production.",
+    "keywords": [
+      "loombotic",
+      "wire harness manufacturing",
+      "wire harness automation",
+      "root ventures",
+      "betakit",
+      "austin startup funding"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Loombotic, a startup founded in Toronto and headquartered in Austin, has secured $5 million USD to bring automation to wire harness manufacturing, according to BetaKit, which says the startup told it of the funding exclusively. [s1]",
+          "Root Ventures, based in Silicon Valley, led the round, which BetaKit says was a simple-agreement-for-future-equity financing that closed a month before publication. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only BetaKit's reporting is available here, so the details come from one account. BetaKit says the round included support from a Stripe co-founder. [s1]",
+          "BetaKit explains that custom metal parts and circuit boards can be sourced quickly, while a custom wire harness to connect electronics is harder to obtain. [s1] Loombotic's stated goal is to automate as much as possible, from quotes and back-office work to the manufacturing itself. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources do not describe effects on workers or consumers. What changes is that the company has more capital to build automated production for a part that BetaKit says is slow to obtain. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much did Loombotic raise?",
+        "a": "BetaKit reports that Loombotic secured $5 million USD in funding, which it says was led by Root Ventures."
+      },
+      {
+        "q": "What does Loombotic want to automate?",
+        "a": "Its stated goal is to automate as much as possible, from quotes and back-office work to the manufacturing itself, according to BetaKit."
+      },
+      {
+        "q": "Why are custom wire harnesses hard to get?",
+        "a": "BetaKit says custom metal parts and circuit boards can be sourced quickly, while a custom wire harness to connect electronics is harder to obtain."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/find-ai-funding",
+        "label": "How to find AI funding in Canada"
+      },
+      {
+        "path": "/labs/work",
+        "label": "AI at work"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Loombotic obtient 5 millions $ US pour automatiser la fabrication de faisceaux de câbles",
+    "news": "Loombotic a indiqué à BetaKit avoir obtenu 5 millions $ US, dans un tour dirigé par Root Ventures, pour automatiser la fabrication de faisceaux de câbles sur mesure.",
+    "thirty": [
+      "Loombotic a bouclé un financement de 5 millions $ US, a-t-elle déclaré à BetaKit.",
+      "Root Ventures a dirigé le tour; le financement total s'élève maintenant à 6,2 millions $ US.",
+      "Loombotic affirme pouvoir livrer des produits finis en aussi peu qu'une semaine."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Loombotic dit avoir levé 5 millions $ US pour bâtir une production automatisée de faisceaux de câbles.",
+        "by": "Loombotic",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Le délai de livraison d'une semaine annoncé par Loombotic se vérifie-t-il pour l'ensemble de ses clients.",
+      "Le degré d'automatisation actuel du processus, par rapport à l'objectif énoncé par l'entreprise.",
+      "L'identité des clients de Loombotic."
+    ],
+    "matters": "Une jeune pousse fondée à Toronto dispose de nouveaux fonds pour poursuivre l'automatisation de la production de faisceaux de câbles sur mesure.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un faisceau de câbles est un ensemble de fils qui relie les composants électroniques à l'intérieur d'un appareil. Selon BetaKit, la jeune pousse Loombotic a levé 5 millions $ US pour en produire avec davantage d'automatisation. [s1]",
+        "L'entreprise affirme pouvoir livrer des produits finis en aussi peu qu'une semaine. Il s'agit de sa propre affirmation. [s1]"
+      ],
+      "standard": [
+        "Loombotic, jeune pousse fondée à Toronto et dont le siège est à Austin, a obtenu 5 millions $ US pour automatiser la fabrication de faisceaux de câbles, selon BetaKit, à qui l'entreprise a annoncé le financement en exclusivité. [s1]",
+        "Root Ventures, établie dans la Silicon Valley, a dirigé le tour, que BetaKit décrit comme un financement de type « simple agreement for future equity », conclu un mois avant la publication. [s1]",
+        "Ces détails proviennent du reportage de BetaKit, qui indique que le tour a bénéficié de l'appui d'un cofondateur de Stripe. [s1]",
+        "BetaKit explique qu'il est possible d'obtenir rapidement des pièces métalliques et des cartes de circuits imprimés sur mesure, alors qu'un faisceau de câbles sur mesure, qui relie les composants électroniques, est plus difficile à se procurer. [s1] L'objectif final de Loombotic est d'automatiser le plus possible, des soumissions et du travail administratif jusqu'à la fabrication elle-même. [s1]",
+        "L'entreprise dispose de plus de capital pour bâtir une production automatisée d'une pièce que BetaKit décrit comme difficile à obtenir rapidement. [s1]"
+      ],
+      "expert": [
+        "BetaKit rapporte un tour de 5 millions $ US dirigé par Root Ventures, structuré comme un « simple agreement for future equity » et conclu environ un mois avant la publication, pour un total de 6,2 millions $ US, y compris le financement de préamorçage de YC. [s1]",
+        "Loombotic dit viser l'automatisation des soumissions, du travail administratif et de la fabrication. [s1]"
+      ]
+    },
+    "seoTitle": "Loombotic obtient 5 millions $ US pour l'automatisation",
+    "dek": "Root Ventures a dirigé le tour, que BetaKit décrit comme un financement « simple agreement for future equity ». L'entreprise veut automatiser soumissions, travail administratif et production.",
+    "metaDescription": "Selon BetaKit, Loombotic a obtenu 5 millions $ US, dans un tour dirigé par Root Ventures, pour automatiser la fabrication de faisceaux de câbles.",
+    "keywords": [
+      "loombotic",
+      "faisceaux de câbles",
+      "automatisation de la fabrication",
+      "root ventures",
+      "betakit",
+      "financement startup austin"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Loombotic, jeune pousse fondée à Toronto et dont le siège est à Austin, a obtenu 5 millions $ US pour automatiser la fabrication de faisceaux de câbles, selon BetaKit, à qui l'entreprise a annoncé le financement en exclusivité. [s1]",
+          "Root Ventures, établie dans la Silicon Valley, a dirigé le tour, que BetaKit décrit comme un financement de type « simple agreement for future equity », conclu un mois avant la publication. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Ces détails proviennent du reportage de BetaKit, qui indique que le tour a bénéficié de l'appui d'un cofondateur de Stripe. [s1]",
+          "BetaKit explique qu'il est possible d'obtenir rapidement des pièces métalliques et des cartes de circuits imprimés sur mesure, alors qu'un faisceau de câbles sur mesure, qui relie les composants électroniques, est plus difficile à se procurer. [s1] L'objectif final de Loombotic est d'automatiser le plus possible, des soumissions et du travail administratif jusqu'à la fabrication elle-même. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "L'entreprise dispose de plus de capital pour bâtir une production automatisée d'une pièce que BetaKit décrit comme difficile à obtenir rapidement. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien Loombotic a-t-elle obtenu?",
+        "a": "Selon BetaKit, Loombotic a obtenu 5 millions $ US, un tour que l'entreprise a dirigé avec Root Ventures selon le reportage."
+      },
+      {
+        "q": "Que veut automatiser Loombotic?",
+        "a": "Son objectif déclaré est d'automatiser le plus possible, des soumissions et du travail administratif jusqu'à la fabrication elle-même, selon BetaKit."
+      },
+      {
+        "q": "Pourquoi les faisceaux de câbles sur mesure sont-ils difficiles à obtenir?",
+        "a": "BetaKit indique que des pièces métalliques et des cartes de circuits imprimés sur mesure se trouvent rapidement, alors qu'un faisceau de câbles sur mesure est plus difficile à se procurer."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/find-ai-funding",
+        "label": "Trouver du financement en IA au Canada"
+      },
+      {
+        "path": "/labs/work",
+        "label": "L'IA au travail"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 157,
+    "fr": 163
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-09T00:25:30.099Z",
+      "verdict": "done",
+      "notes": [
+        "214 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-09T00:25:46.606Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): SAFE.",
+        "Too close to betakit.com's wording (\"has closed 5 million usd to automate wire harness…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to betakit.com's wording (\"financing brings loombotic s total funding to 6 2…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"Loombotic says it can get finished products to clients in as little as a week.\"",
+        "cut: \"The financing brings Loombotic's total funding to $6.2 million USD, a figure that includes pre-seed money from YC, YC co\"",
+        "cut: \"Loombotic claims it can deliver finished products to clients in as little as a week. [s1] The excerpt does not say how m\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-09T00:25:51.613Z",
+      "verdict": "pass",
+      "notes": [
+        "In the 'matters' paragraph, 'a part that BetaKit says is slow to obtain' overstates the source. BetaKit says a custom wire harness is harder to obtain than metal parts and circuit boards. Use 'harder to obtain' to match the source.",
+        "The headline and lead state the $5 million round as settled fact. Attribute it to the company and BetaKit in the lead, for example 'Loombotic told BetaKit it has closed $5 million USD', so the single-source basis is clear from the start.",
+        "The article says the funding 'closed a month before publication'. The source says it 'closed a month ago'. Either is acceptable, but keep the wording tied to the source's timing."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-09T00:26:20.418Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Seul, denial not in the sources: \"On ne sait pas quelle part du processus est automatisée aujourd'hui et quelle pa\".",
+        "163 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-09T00:26:31.098Z",
+      "verdict": "done",
+      "notes": [
+        "en: Loombotic raises $5 million USD for wire harness automation (59)",
+        "fr: Loombotic obtient 5 millions $ US pour l'automatisation (55)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-09T00:26:36.804Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/bars \"Loombotic\""
+      ]
+    }
+  ]
+}
