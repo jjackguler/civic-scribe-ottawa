@@ -1,5 +1,17 @@
 [
   {
+    "id": "4y8wx2",
+    "at": "2026-12-09T22:56:08.881Z",
+    "stage": "standards",
+    "headline": "Google is rolling out its Gemini AI agent for work",
+    "reasons": [
+      "The background cites [b1] and [b2], which are not among the supplied sources, so the claims they support cannot be checked.",
+      "The claim that Canada's privacy law already applies to personal information put into AI tools is not in the supplied sources.",
+      "The article raises what the news means for readers in Canada, but no source mentions Canada, so this impact is invented.",
+      "The plain-language summary calls the Minis \"smaller helpers\", a description no source supports."
+    ]
+  },
+  {
     "id": "5517u1",
     "at": "2026-12-09T17:25:04.752Z",
     "stage": "reporter",
