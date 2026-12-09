@@ -1,5 +1,14 @@
 [
   {
+    "id": "5517u1",
+    "at": "2026-12-09T17:25:04.752Z",
+    "stage": "reporter",
+    "headline": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "reasons": [
+      "skip: The two sources cover unrelated events: an $18M raise by Concept (TechCrunch, a single quote in the excerpt) and a Hugging Face post on CUGA agents. They do not support one summary."
+    ]
+  },
+  {
     "id": "1psw18e",
     "at": "2026-12-09T16:25:21.876Z",
     "stage": "standards",
