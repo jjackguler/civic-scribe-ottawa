@@ -1,5 +1,26 @@
 [
   {
+    "id": "1mmhqy5",
+    "at": "2026-12-09T00:55:30.540Z",
+    "stage": "translator",
+    "headline": "Entraînement en réalité virtuelle par IA pour les premiers répondants",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): Seul, denial not in the sources: \"Une seconde notice du même reportage ne contient aucun texte.\", denial not in the sources: \"Le texte disponible ne permet pas de le savoir.\". Too close to ici.radio-canada.ca's wording (\"deploye en partenariat avec l universite du manitoba et…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "attempt 2: \"nos sources\" claims the reporting as ours: this is a summary of the outlets' reporting, so attribute it to them. Too close to ici.radio-canada.ca's wording (\"avec l universite du manitoba et le dr lawrence…\") in \"dek\": say it in our own words, or quote and attribute it.",
+      "attempt 3: Not in the sources (names or numbers): Seul, denial not in the sources: \"Une seconde fiche du même reportage ne contient aucun texte.\", denial not in the sources: \"Le texte disponible ne permet pas de le savoir.\". Too close to ici.radio-canada.ca's wording (\"deploye en partenariat avec l universite du manitoba et…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "5ddc60",
+    "at": "2026-12-09T00:54:28.883Z",
+    "stage": "standards",
+    "headline": "Leading Global Investors Gather at Asset Abu Dhabi as AI and Private Markets Reshape Allocation",
+    "reasons": [
+      "The headline states as fact that the event \"draws global investors\" and that they discuss AI and private markets. The only source is the organizers' own release, so this claim is presented as certain without attribution.",
+      "The \"matters\" line says investors \"have publicly discussed AI and private markets as shaping where capital goes\" without attribution. Read with the headline, it turns the organizers' promotional framing into an unattributed fact."
+    ]
+  },
+  {
     "id": "2su8hh",
     "at": "2026-12-09T00:27:30.975Z",
     "stage": "copy",
