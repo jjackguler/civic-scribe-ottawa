@@ -1,5 +1,10 @@
 [
   {
+    "key": "article:pywggv",
+    "at": "2026-12-09T06:05:10.570Z",
+    "reason": "fact guard / layout check failed twice: scene 5 (numbers): \"label\" must be at most 40 characters (got \"million SPECTER2 downloads, company figure\")"
+  },
+  {
     "key": "article:14b9mrz",
     "at": "2026-12-07T02:51:26.700Z",
     "reason": "fact guard / layout check failed twice: not in the sources: Headlines"
