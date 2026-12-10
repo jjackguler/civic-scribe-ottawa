@@ -1,5 +1,15 @@
 [
   {
+    "id": "1azwfu1",
+    "at": "2026-12-10T17:27:54.332Z",
+    "stage": "standards",
+    "headline": "Accurate, robust transcription for real-world audio",
+    "reasons": [
+      "The 'background' paragraph cites [b2], which is not among the supplied sources, so a factual claim has no evidence behind it.",
+      "The same paragraph says live captions help people with hearing loss, low vision or dyslexia. The supplied sources do not support that claim about people's lives."
+    ]
+  },
+  {
     "id": "1o9lkbf",
     "at": "2026-12-10T16:57:23.707Z",
     "stage": "reporter",
