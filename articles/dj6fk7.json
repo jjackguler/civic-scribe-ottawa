@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "id": "dj6fk7",
+  "slug": {
+    "en": "apple-data-dependent-event-probabilities",
+    "fr": "apple-cadre-probabilites-evenements-donnees"
+  },
+  "createdAt": "2026-12-10T16:28:13.286Z",
+  "updatedAt": "2026-12-10T16:28:13.286Z",
+  "topic": "research",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Apple Machine Learning Research",
+      "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+      "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "storyId": "dj6fk7",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "paper",
+    "motif": "waves",
+    "en": {
+      "kicker": "Research paper",
+      "big": "probabilities",
+      "small": "for events that depend on the sample"
+    },
+    "fr": {
+      "kicker": "Article de recherche",
+      "big": "probabilités",
+      "small": "pour les événements qui dépendent de l'échantillon"
+    }
+  },
+  "en": {
+    "headline": "Apple researchers propose a framework to estimate probabilities of events that depend on the data",
+    "news": "Apple Machine Learning Research lists a paper by five authors that sets out a unified framework for estimating probabilities of events that depend on the sample.",
+    "thirty": [
+      "Apple Machine Learning Research lists a paper on estimating data-dependent probabilities.",
+      "It tests two classical estimators and proposes a hybrid, a restricted Good–Turing estimator.",
+      "The authors derive two bounds on the hybrid's error."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Apple Machine Learning Research says the paper's framework covers classical missing mass, the targets of adaptive data analysis and of post-selection inference, and the error of a predictor measured on new data.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Apple Machine Learning Research says the authors propose a hybrid estimator, the Good–Turing estimator restricted to the selected region, and derive two bounds on its error.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether other researchers have reviewed or reproduced the results.",
+      "Whether the work will be used in any product.",
+      "How the bounds perform on real data."
+    ],
+    "matters": "The source says nothing about direct effects on people. The paper is theory about how to estimate the error of predictors that memorize exceptions.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Apple researchers wrote a paper about a maths problem: how to guess how likely something is, when the thing you are asking about was chosen by looking at your data. [s1]",
+        "They focus on programs that learn rules but also memorize a few exceptions. Checking how often such a program is wrong is hard, and the authors propose a new method and show limits on its error. [s1]"
+      ],
+      "standard": [
+        "Apple Machine Learning Research lists a paper titled \"A Unified Framework for Probability Estimation of Data-Dependent Events\" [s1]. The authors are Vitaly Feldman, Satyen Kale, Vinod Raman, Kunal Talwar and Ambuj Tewari [s1]. The page notes that Raman did the work while at Apple [s1].",
+        "Only Apple's own research page is the source here, so everything below is the company's description of its paper, and no outside outlet has confirmed or assessed it [s1].",
+        "The paper studies how to estimate the probability that an unknown distribution assigns to an event set by a sample of n independent draws. The estimator knows the mapping and the sample but has no extra samples [s1]. Apple says this covers classical missing mass, adaptive data analysis, post-selection inference and the error of a predictor measured on new data [s1].",
+        "The authors examine two classical approaches. The empirical plug-in estimator has an error equal to a generalization gap, so generalization bounds carry over to it [s1].",
+        "The main application is a predictor that combines a base classifier with memorized exceptions. They also show that the base classifier's generalization alone does not guarantee this estimator's accuracy [s1].",
+        "The sources do not say whether the results have been independently tested or applied in practice. [s1]",
+        "The source does not describe any direct effect on people. It presents a theoretical result about measuring the test error of predictors that memorize exceptions [s1].",
+        "What is different now is that the authors offer a named estimator and two error bounds for this case [s1]."
+      ],
+      "expert": [
+        "The paper treats estimation of D(G(S)) for a known mapping G and sample S of n i.i.d. draws, with no further samples. [s1]",
+        "The empirical plug-in error equals a generalization gap. The leave-one-out estimator recovers Good–Turing and is accurate for mappings stable under deleting one point, including neighborhoods of the sample and pierced sets. [s1]",
+        "For a base classifier with memorized exceptions, the empirical estimator is identically zero and leave-one-out can fail. The authors propose Good–Turing restricted to the selected region, with bounds based on VC dimension and on mutual information. [s1]"
+      ]
+    },
+    "seoTitle": "Apple paper on estimating data-dependent event probabilities",
+    "dek": "A paper from Apple Machine Learning Research studies how to estimate the chance of an event picked out by the sample itself. Its main use is estimating the test error of predictors that memorize exceptions.",
+    "metaDescription": "An Apple Machine Learning Research paper sets out a unified framework for estimating probabilities of events that depend on the sample…",
+    "keywords": [
+      "apple machine learning research",
+      "probability estimation",
+      "generalization bounds",
+      "test error",
+      "data-dependent events",
+      "adaptive data analysis"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Apple Machine Learning Research lists a paper titled \"A Unified Framework for Probability Estimation of Data-Dependent Events\" [s1]. The authors are Vitaly Feldman, Satyen Kale, Vinod Raman, Kunal Talwar and Ambuj Tewari [s1]. The page notes that Raman did the work while at Apple [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only Apple's own research page is the source here, so everything below is the company's description of its paper, and no outside outlet has confirmed or assessed it [s1].",
+          "The paper studies how to estimate the probability that an unknown distribution assigns to an event set by a sample of n independent draws. The estimator knows the mapping and the sample but has no extra samples [s1]. Apple says this covers classical missing mass, adaptive data analysis, post-selection inference and the error of a predictor measured on new data [s1].",
+          "The authors examine two classical approaches. The empirical plug-in estimator has an error equal to a generalization gap, so generalization bounds carry over to it [s1].",
+          "The main application is a predictor that combines a base classifier with memorized exceptions. They also show that the base classifier's generalization alone does not guarantee this estimator's accuracy [s1].",
+          "The sources do not say whether the results have been independently tested or applied in practice. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The source does not describe any direct effect on people. It presents a theoretical result about measuring the test error of predictors that memorize exceptions [s1].",
+          "What is different now is that the authors offer a named estimator and two error bounds for this case [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who wrote the paper?",
+        "a": "The authors are Vitaly Feldman, Satyen Kale, Vinod Raman, Kunal Talwar and Ambuj Tewari. The page notes that Raman did the work while at Apple."
+      },
+      {
+        "q": "What is the main application in the paper?",
+        "a": "The main application is a predictor that combines a base classifier with memorized exceptions, and the paper estimates its test error."
+      },
+      {
+        "q": "Has the work been independently tested?",
+        "a": "The sources do not say whether the results have been independently tested or applied in practice."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      },
+      {
+        "path": "/labs",
+        "label": "AI Labs: learn AI step by step"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Apple propose un cadre pour estimer la probabilité d'événements qui dépendent des données",
+    "news": "Apple Machine Learning Research publie un article de cinq auteurs qui expose un cadre unifié pour estimer la probabilité d'événements dépendant de l'échantillon.",
+    "thirty": [
+      "Apple Machine Learning Research présente un article sur l'estimation de probabilités qui dépendent des données.",
+      "Il met à l'épreuve deux estimateurs classiques et propose un estimateur hybride, un estimateur de Good–Turing restreint.",
+      "Les auteurs établissent deux bornes sur l'erreur de cet estimateur hybride."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Apple Machine Learning Research affirme que le cadre de l'article couvre la masse manquante classique, les cibles de l'analyse adaptative des données et de l'inférence après sélection, ainsi que l'erreur d'un prédicteur mesurée sur de nouvelles données.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Apple Machine Learning Research affirme que les auteurs proposent un estimateur hybride, soit l'estimateur de Good–Turing restreint à la région sélectionnée, et établissent deux bornes sur son erreur.",
+        "by": "Apple Machine Learning Research",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Rien n'indique si d'autres chercheurs ont examiné ou reproduit les résultats.",
+      "Rien n'indique si ces travaux serviront dans un produit.",
+      "On ignore comment les bornes se comportent sur des données réelles."
+    ],
+    "matters": "La source ne dit rien des effets directs sur les gens. L'article relève de la théorie : il porte sur l'estimation de l'erreur de prédicteurs qui mémorisent des exceptions.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Des chercheurs d'Apple ont rédigé un article sur un problème de mathématiques: comment évaluer la probabilité d'un événement lorsque celui-ci a été choisi en observant les données elles-mêmes. [s1]",
+        "Ils s'intéressent aux programmes qui apprennent des règles, mais qui mémorisent aussi quelques exceptions. Vérifier la fréquence de leurs erreurs est difficile. Les auteurs proposent une nouvelle méthode et établissent des limites à son erreur. [s1]"
+      ],
+      "standard": [
+        "Apple Machine Learning Research présente un article intitulé « A Unified Framework for Probability Estimation of Data-Dependent Events » [s1]. Les auteurs sont Vitaly Feldman, Satyen Kale, Vinod Raman, Kunal Talwar et Ambuj Tewari [s1]. La page précise que Raman a réalisé ces travaux alors qu'il était chez Apple [s1].",
+        "La seule source est la page de recherche d'Apple. Tout ce qui suit est donc la description que l'entreprise fait de son article, sans confirmation ni évaluation d'un média externe [s1].",
+        "L'article étudie comment estimer la probabilité qu'une distribution inconnue attribue à un événement défini par un échantillon de n tirages indépendants. L'estimateur connaît la fonction de correspondance et l'échantillon, mais ne dispose d'aucun échantillon supplémentaire [s1]. Apple affirme que cela couvre la masse manquante classique, l'analyse adaptative des données, l'inférence après sélection et l'erreur d'un prédicteur mesurée sur de nouvelles données [s1].",
+        "Les auteurs examinent deux approches classiques. L'estimateur empirique par substitution a une erreur égale à un écart de généralisation, de sorte que les bornes de généralisation s'y appliquent directement [s1].",
+        "L'application principale est un prédicteur qui combine un classificateur de base et des exceptions mémorisées. Les auteurs montrent aussi que la généralisation du seul classificateur de base ne garantit pas la précision de cet estimateur [s1].",
+        "Les sources ne disent pas si les résultats ont été testés de façon indépendante ou appliqués en pratique. [s1]",
+        "La source ne décrit aucun effet direct sur les gens. Elle présente un résultat théorique sur la mesure de l'erreur de test de prédicteurs qui mémorisent des exceptions [s1].",
+        "La nouveauté, c'est que les auteurs offrent pour ce cas un estimateur nommé et deux bornes d'erreur [s1]."
+      ],
+      "expert": [
+        "L'article traite de l'estimation de D(G(S)) pour une fonction G connue et un échantillon S de n tirages i.i.d., sans autre échantillon. [s1]",
+        "L'erreur de l'estimateur empirique par substitution équivaut à un écart de généralisation. L'estimateur leave-one-out retrouve Good–Turing et est précis pour les fonctions stables sous la suppression d'un point, y compris les voisinages de l'échantillon et les ensembles percés. [s1]",
+        "Pour un classificateur de base avec exceptions mémorisées, l'estimateur empirique est identiquement nul et le leave-one-out peut échouer. Les auteurs proposent Good–Turing restreint à la région sélectionnée, avec des bornes fondées sur la dimension VC et sur l'information mutuelle. [s1]"
+      ]
+    },
+    "seoTitle": "Apple propose un cadre pour estimer des probabilités",
+    "dek": "Un article d'Apple Machine Learning Research étudie l'estimation d'un événement défini par l'échantillon. Il vise surtout l'erreur de test de prédicteurs mémorisant des exceptions.",
+    "metaDescription": "Un article d'Apple Machine Learning Research propose un cadre unifié pour estimer la probabilité d'événements dépendant de l'échantillon.",
+    "keywords": [
+      "apple machine learning research",
+      "estimation de probabilité",
+      "bornes de généralisation",
+      "erreur de test",
+      "analyse adaptative des données"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Apple Machine Learning Research présente un article intitulé « A Unified Framework for Probability Estimation of Data-Dependent Events » [s1]. Les auteurs sont Vitaly Feldman, Satyen Kale, Vinod Raman, Kunal Talwar et Ambuj Tewari [s1]. La page précise que Raman a réalisé ces travaux alors qu'il était chez Apple [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "La seule source est la page de recherche d'Apple. Tout ce qui suit est donc la description que l'entreprise fait de son article, sans confirmation ni évaluation d'un média externe [s1].",
+          "L'article étudie comment estimer la probabilité qu'une distribution inconnue attribue à un événement défini par un échantillon de n tirages indépendants. L'estimateur connaît la fonction de correspondance et l'échantillon, mais ne dispose d'aucun échantillon supplémentaire [s1]. Apple affirme que cela couvre la masse manquante classique, l'analyse adaptative des données, l'inférence après sélection et l'erreur d'un prédicteur mesurée sur de nouvelles données [s1].",
+          "Les auteurs examinent deux approches classiques. L'estimateur empirique par substitution a une erreur égale à un écart de généralisation, de sorte que les bornes de généralisation s'y appliquent directement [s1].",
+          "L'application principale est un prédicteur qui combine un classificateur de base et des exceptions mémorisées. Les auteurs montrent aussi que la généralisation du seul classificateur de base ne garantit pas la précision de cet estimateur [s1].",
+          "Les sources ne disent pas si les résultats ont été testés de façon indépendante ou appliqués en pratique. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "La source ne décrit aucun effet direct sur les gens. Elle présente un résultat théorique sur la mesure de l'erreur de test de prédicteurs qui mémorisent des exceptions [s1].",
+          "La nouveauté, c'est que les auteurs offrent pour ce cas un estimateur nommé et deux bornes d'erreur [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qui a signé l'article ?",
+        "a": "Les auteurs sont Vitaly Feldman, Satyen Kale, Vinod Raman, Kunal Talwar et Ambuj Tewari. La page précise que Raman a réalisé ces travaux alors qu'il était chez Apple."
+      },
+      {
+        "q": "Quelle est l'application principale de l'article ?",
+        "a": "L'application principale est un prédicteur qui combine un classificateur de base et des exceptions mémorisées, dont l'article estime l'erreur de test."
+      },
+      {
+        "q": "Les résultats ont-ils été testés de façon indépendante ?",
+        "a": "Les sources ne disent pas si les résultats ont été testés de façon indépendante ou appliqués en pratique."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      },
+      {
+        "path": "/labs",
+        "label": "Labos IA : apprendre l'IA pas à pas"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 243,
+    "fr": 262
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-10T16:27:32.215Z",
+      "verdict": "done",
+      "notes": [
+        "303 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-10T16:27:40.372Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to Apple Machine Learning Research's wording (\"post selection inference and the test error of a data trained predictor…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to Apple Machine Learning Research's wording (\"the leave one out estimator which recovers the good turing estimator is…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"The leave-one-out estimator, which recovers the Good–Turing estimator, is accurate for mappings that are stable when one\"",
+        "cut: \"For it, the empirical estimator is identically zero and the leave-one-out estimator can fail [s1].\"",
+        "cut: \"The authors propose the Good–Turing estimator restricted to the selected region, and derive two bounds on its error, one\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-10T16:27:43.784Z",
+      "verdict": "pass",
+      "notes": [
+        "The article rests on one source, Apple's own research page. It says so, which is correct. Consider adding a line that the paper has not been independently reviewed, as the source does not say whether it has been.",
+        "The plain-language summary says the authors \"show limits on its error\". The source describes two error bounds, so \"bounds on its error\" would match the source more closely.",
+        "The dek's \"Its main use\" is accurate, since the source calls error estimation the main application. Keep the wording tied to that phrase so it is not read as the paper's only use."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-10T16:27:58.863Z",
+      "verdict": "pass",
+      "notes": [
+        "262 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-10T16:28:09.159Z",
+      "verdict": "done",
+      "notes": [
+        "en: Apple paper on estimating data-dependent event probabilities (60)",
+        "fr: Apple propose un cadre pour estimer des probabilités (52)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-10T16:28:13.286Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: paper/waves \"probabilities\""
+      ]
+    }
+  ]
+}

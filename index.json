@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-09T23:27:01.428Z",
+  "updatedAt": "2026-12-10T16:28:13.288Z",
   "items": [
+    {
+      "id": "dj6fk7",
+      "slug": {
+        "en": "apple-data-dependent-event-probabilities",
+        "fr": "apple-cadre-probabilites-evenements-donnees"
+      },
+      "createdAt": "2026-12-10T16:28:13.286Z",
+      "updatedAt": "2026-12-10T16:28:13.286Z",
+      "topic": "research",
+      "format": "standard",
+      "outlets": [
+        "Apple Machine Learning Research"
+      ],
+      "times": [
+        "2026-12-10T00:00:00.000Z"
+      ],
+      "storyIds": [
+        "dj6fk7"
+      ],
+      "cover": {
+        "color": "paper",
+        "motif": "waves",
+        "en": {
+          "kicker": "Research paper",
+          "big": "probabilities",
+          "small": "for events that depend on the sample"
+        },
+        "fr": {
+          "kicker": "Article de recherche",
+          "big": "probabilités",
+          "small": "pour les événements qui dépendent de l'échantillon"
+        }
+      },
+      "words": 243,
+      "en": {
+        "headline": "Apple researchers propose a framework to estimate probabilities of events that depend on the data",
+        "dek": "A paper from Apple Machine Learning Research studies how to estimate the chance of an event picked out by the sample itself. Its main use is estimating the test error of predictors that memorize exceptions.",
+        "news": "Apple Machine Learning Research lists a paper by five authors that sets out a unified framework for estimating probabilities of events that depend on the sample.",
+        "matters": "The source says nothing about direct effects on people. The paper is theory about how to estimate the error of predictors that memorize exceptions."
+      },
+      "fr": {
+        "headline": "Apple propose un cadre pour estimer la probabilité d'événements qui dépendent des données",
+        "dek": "Un article d'Apple Machine Learning Research étudie l'estimation d'un événement défini par l'échantillon. Il vise surtout l'erreur de test de prédicteurs mémorisant des exceptions.",
+        "news": "Apple Machine Learning Research publie un article de cinq auteurs qui expose un cadre unifié pour estimer la probabilité d'événements dépendant de l'échantillon.",
+        "matters": "La source ne dit rien des effets directs sur les gens. L'article relève de la théorie : il porte sur l'estimation de l'erreur de prédicteurs qui mémorisent des exceptions."
+      }
+    },
     {
       "id": "bgl4ta",
       "slug": {
