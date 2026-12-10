@@ -1,5 +1,25 @@
 [
   {
+    "id": "1gg1s79",
+    "at": "2026-12-10T00:57:35.914Z",
+    "stage": "standards",
+    "headline": "Vie numérique",
+    "reasons": [
+      "The headline states as fact that AI agents now sort email \"for many users\", but the only source for scale is one vendor's self-reported figure, and the article's own unknowns say overall usage is unknown. This is speculation presented as fact."
+    ]
+  },
+  {
+    "id": "7509d9",
+    "at": "2026-12-10T00:57:10.590Z",
+    "stage": "translator",
+    "headline": "Risques posés par l’IA : Mark Carney appelle à la création d’un conseil international",
+    "reasons": [
+      "attempt 1: Too close to ici.radio-canada.ca's wording (\"mark carney appelle a la creation d un conseil…\") in \"timeline\": say it in our own words, or quote and attribute it. Too close to bluewin.ch's wording (\"attendre a une serie de perturbations liees aux cyberattaques…\") in \"article.known\": say it in our own words, or quote and attribute it. Too close to Radio-Canada's wording (\"mark carney appelle a la creation d un conseil…\") in \"timeline\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Too close to ici.radio-canada.ca's wording (\"la creation d un conseil international de stabilite technologique…\") in \"confirmed\": say it in our own words, or quote and attribute it. Too close to bluewin.ch's wording (\"attendre a une serie de perturbations liees aux cyberattaques…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "attempt 3: Too close to ici.radio-canada.ca's wording (\"cherchent a voler des donnees a extorquer des utilisateurs…\") in \"article.known\": say it in our own words, or quote and attribute it. Too close to bluewin.ch's wording (\"perturbations liees aux cyberattaques dans de nombreux secteurs et…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1e6az63",
     "at": "2026-12-10T00:26:23.773Z",
     "stage": "copy",
