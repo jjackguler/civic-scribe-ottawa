@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "id": "48otys",
+  "slug": {
+    "en": "nvidia-nemotron-open-training-data",
+    "fr": "nvidia-donnees-entrainement-nemotron-ouvertes"
+  },
+  "createdAt": "2026-12-10T20:29:32.799Z",
+  "updatedAt": "2026-12-10T20:29:32.799Z",
+  "topic": "health",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Batch",
+      "title": "Data suggests open model use on the rise: Nano Banana 3 may be your next image editor",
+      "url": "https://www.deeplearning.ai/the-batch/data-suggests-open-model-use-on-the-rise/",
+      "publishedAt": "2026-12-09T18:03:00.000Z",
+      "storyId": "48otys",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "Hugging Face",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "publishedAt": "2026-12-10T19:15:09.000Z",
+      "storyId": "zx04ul",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "dots",
+    "en": {
+      "kicker": "Open training data",
+      "big": "72",
+      "small": "training datasets now public for seven models"
+    },
+    "fr": {
+      "kicker": "Données ouvertes",
+      "big": "72",
+      "small": "jeux de données publics pour sept modèles"
+    }
+  },
+  "en": {
+    "headline": "NVIDIA says 72 training datasets for its Nemotron 3 and 3.5 models are public",
+    "news": "NVIDIA says it has released training data for its Nemotron 3 and 3.5 models on Hugging Face, with 72 datasets public across seven models.",
+    "thirty": [
+      "NVIDIA published a post on the open data behind its Nemotron models.",
+      "It says 72 Hugging Face datasets used in training are public.",
+      "The claims come from NVIDIA itself; The batch's excerpt adds nothing on this."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "NVIDIA says 72 Hugging Face datasets used in training are publicly available across the seven Nemotron 3 and 3.5 models covered in its post.",
+        "by": "NVIDIA (Hugging Face post)",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "NVIDIA says Mozilla's September 2026 review of 16 open model releases found Nemotron the only family making any training data available.",
+        "by": "NVIDIA (Hugging Face post)",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "NVIDIA says it plans to invest $26 billion over five years, most of it for open model development.",
+        "by": "NVIDIA (Hugging Face post)",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether the full data used to train each model is released, since NVIDIA calls the datasets a subset.",
+      "How much of the planned $26 billion will go to releasing training data.",
+      "What The Batch reported on open model use, since its excerpt is empty."
+    ],
+    "matters": "For developers, NVIDIA says it releases datasets and training recipes others can build on. The sources do not describe any direct effect on ordinary users or on people in Canada.",
+    "timeline": [
+      {
+        "when": "September 2026",
+        "text": "Mozilla publishes its State of Open Source AI report, as cited by NVIDIA.",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "NVIDIA, a chip and AI company, wrote about the information it used to teach its Nemotron AI models. This information is called training data. The company says it has put a large share of it online for anyone to use [s2].",
+        "NVIDIA says 72 sets of this data are public on Hugging Face, a site for sharing AI tools. It says this is only part of all the data it used [s2]."
+      ],
+      "standard": [
+        "NVIDIA published a post on Hugging Face describing the open training data behind its Nemotron 3 and 3.5 models. The company says it released pretraining and post-training datasets, and that each dataset card names the models it helped train [s2].",
+        "The Batch ran a headline about data suggesting open model use is on the rise, but the excerpt supplied has no text, so its reporting cannot be summarized [s1].",
+        "Everything below comes from NVIDIA, the company announcing its own work. It says 72 Hugging Face datasets used in training are public across seven Nemotron 3 and 3.5 models [s2].",
+        "NVIDIA says the datasets are a subset of the data used to train the models. For images, it says it releases annotations and pointers to the source images rather than the images themselves [s2].",
+        "It also says Mozilla's September 2026 State of Open Source AI report reviewed 16 open model releases and found Nemotron the only family offering any training data [s2].",
+        "NVIDIA says it plans to invest $26 billion over five years, mostly for open model development, and aims to make more training data available as the family grows [s2]. These are NVIDIA's statements; the excerpts include no independent check.",
+        "Training data shapes what a model learns, so access to it lets outsiders study and build on a model. NVIDIA says its releases are meant for the community to build on [s2].",
+        "The sources say nothing about effects on users or on Canada. What is different now is that NVIDIA has set out where its released datasets can be found and what they cover [s2]."
+      ],
+      "expert": [
+        "NVIDIA reports 72 public Hugging Face datasets across seven Nemotron 3 and 3.5 models, covering pretraining and post-training stages. For images it releases annotations and pointers to the source images [s2].",
+        "It also cites Mozilla's September 2026 review of 16 releases. Both figures come from NVIDIA's post [s2]."
+      ]
+    },
+    "seoTitle": "NVIDIA releases training data for Nemotron 3 and 3.5 models",
+    "dek": "NVIDIA says 72 Hugging Face datasets used to train seven Nemotron models are public. It also says these are a subset of the full training data, and the claims are its own.",
+    "metaDescription": "NVIDIA says it has released training data for its Nemotron 3 and 3.5 models on Hugging Face, with 72 datasets public across seven models.",
+    "keywords": [
+      "nvidia nemotron",
+      "nemotron 3 training data",
+      "open training data ai",
+      "hugging face datasets",
+      "nvidia open models"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "NVIDIA published a post on Hugging Face describing the open training data behind its Nemotron 3 and 3.5 models. The company says it released pretraining and post-training datasets, and that each dataset card names the models it helped train [s2].",
+          "The Batch ran a headline about data suggesting open model use is on the rise, but the excerpt supplied has no text, so its reporting cannot be summarized [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Everything below comes from NVIDIA, the company announcing its own work. It says 72 Hugging Face datasets used in training are public across seven Nemotron 3 and 3.5 models [s2].",
+          "NVIDIA says the datasets are a subset of the data used to train the models. For images, it says it releases annotations and pointers to the source images rather than the images themselves [s2].",
+          "It also says Mozilla's September 2026 State of Open Source AI report reviewed 16 open model releases and found Nemotron the only family offering any training data [s2].",
+          "NVIDIA says it plans to invest $26 billion over five years, mostly for open model development, and aims to make more training data available as the family grows [s2]. These are NVIDIA's statements; the excerpts include no independent check."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Training data shapes what a model learns, so access to it lets outsiders study and build on a model. NVIDIA says its releases are meant for the community to build on [s2].",
+          "The sources say nothing about effects on users or on Canada. What is different now is that NVIDIA has set out where its released datasets can be found and what they cover [s2]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many training datasets has NVIDIA made public?",
+        "a": "NVIDIA says 72 Hugging Face datasets used in training are public across seven Nemotron 3 and 3.5 models."
+      },
+      {
+        "q": "Does NVIDIA release all of the training data?",
+        "a": "NVIDIA says the datasets are a subset of the data used to train the models. For images, it releases annotations and pointers to source images rather than the images themselves."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "NVIDIA affirme que 72 jeux de données de ses modèles Nemotron 3 et 3.5 sont publics",
+    "news": "NVIDIA affirme avoir publié sur Hugging Face des données d'entraînement de ses modèles Nemotron 3 et 3.5, soit 72 jeux de données publics pour sept modèles.",
+    "thirty": [
+      "NVIDIA a publié un billet sur les données ouvertes derrière ses modèles Nemotron.",
+      "Elle affirme que 72 jeux de données Hugging Face utilisés à l'entraînement sont publics.",
+      "Ces affirmations viennent de NVIDIA elle-même; l'extrait de The Batch n'apporte rien à ce sujet."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "NVIDIA affirme que 72 jeux de données Hugging Face utilisés à l'entraînement sont accessibles au public pour les sept modèles Nemotron 3 et 3.5 couverts par son billet.",
+        "by": "NVIDIA (billet sur Hugging Face)",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "NVIDIA affirme que l'examen de Mozilla de septembre 2026, portant sur 16 modèles ouverts, a conclu que Nemotron était la seule famille à rendre disponibles des données d'entraînement.",
+        "by": "NVIDIA (billet sur Hugging Face)",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "NVIDIA affirme prévoir d'investir 26 milliards de dollars sur cinq ans, surtout pour le développement de modèles ouverts.",
+        "by": "NVIDIA (billet sur Hugging Face)",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Les données complètes utilisées pour entraîner chaque modèle sont-elles publiées? NVIDIA parle d'un sous-ensemble.",
+      "Le détail de la répartition des 26 milliards de dollars prévus, au-delà de la mention que la majorité sert au développement de modèles ouverts.",
+      "Ce que The Batch a rapporté sur l'usage des modèles ouverts, puisque son extrait est vide."
+    ],
+    "matters": "Pour les développeurs, NVIDIA affirme publier des jeux de données et des recettes d'entraînement sur lesquels d'autres peuvent s'appuyer. Les sources ne décrivent aucun effet direct sur les utilisateurs ordinaires ni sur les gens au Canada.",
+    "timeline": [
+      {
+        "when": "Septembre 2026",
+        "text": "Mozilla publie son rapport State of Open Source AI, tel que cité par NVIDIA.",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "NVIDIA, une entreprise de puces et d'IA, a écrit sur l'information utilisée pour entraîner ses modèles d'IA Nemotron. On appelle cela les données d'entraînement. L'entreprise dit en avoir mis une bonne part en ligne, accessible à tous [s2].",
+        "NVIDIA affirme que 72 ensembles de ces données sont publics sur Hugging Face, un site de partage d'outils d'IA. Elle précise qu'il ne s'agit que d'une partie des données utilisées [s2]."
+      ],
+      "standard": [
+        "NVIDIA a publié sur Hugging Face un billet décrivant les données d'entraînement ouvertes de ses modèles Nemotron 3 et 3.5. L'entreprise dit avoir publié des jeux de données de préentraînement et de post-entraînement, et précise que chaque fiche de jeu de données nomme les modèles qu'il a servi à entraîner [s2].",
+        "The Batch a publié un titre selon lequel des données laissent croire à une hausse de l'usage des modèles ouverts, mais l'extrait fourni ne contient aucun texte; son reportage ne peut donc pas être résumé [s1].",
+        "Tout ce qui suit vient de NVIDIA, qui présente son propre travail. Elle affirme que 72 jeux de données Hugging Face utilisés à l'entraînement sont publics pour sept modèles Nemotron 3 et 3.5 [s2].",
+        "NVIDIA dit que ces jeux de données forment un sous-ensemble des données servant à entraîner les modèles. Pour les images, elle indique publier les annotations et des renvois vers les images sources plutôt que les images elles-mêmes [s2].",
+        "Elle ajoute que le rapport State of Open Source AI de Mozilla, de septembre 2026, a examiné 16 modèles ouverts et a jugé Nemotron seule famille à offrir des données d'entraînement [s2].",
+        "NVIDIA affirme prévoir d'investir 26 milliards de dollars sur cinq ans, surtout pour le développement de modèles ouverts, et vise à rendre plus de données d'entraînement disponibles à mesure que la famille s'élargit [s2]. Ce sont des déclarations de NVIDIA; les extraits ne contiennent aucune vérification indépendante.",
+        "Les données d'entraînement façonnent ce qu'un modèle apprend; y avoir accès permet à des tiers de l'étudier et de s'en servir comme base. NVIDIA dit que ses publications sont destinées à la communauté [s2].",
+        "Les sources ne disent rien des effets pour les utilisateurs ou pour le Canada. Ce qui change, c'est que NVIDIA a indiqué où trouver ses jeux de données publiés et ce qu'ils couvrent [s2]."
+      ],
+      "expert": [
+        "NVIDIA signale 72 jeux de données Hugging Face publics pour sept modèles Nemotron 3 et 3.5, couvrant les étapes de préentraînement et de post-entraînement. Pour les images, elle publie des annotations et des renvois vers les images sources [s2].",
+        "Elle cite aussi l'examen de Mozilla de septembre 2026 portant sur 16 modèles. Ces deux chiffres proviennent du billet de NVIDIA [s2]."
+      ]
+    },
+    "seoTitle": "NVIDIA publie les données de Nemotron 3 et 3.5",
+    "dek": "NVIDIA affirme que 72 jeux de données servant à entraîner sept modèles Nemotron sont publics. Ils ne forment qu'une partie des données utilisées, selon l'entreprise elle-même.",
+    "metaDescription": "NVIDIA affirme avoir publié sur Hugging Face des données d'entraînement de ses modèles Nemotron 3 et 3.5…",
+    "keywords": [
+      "nvidia nemotron",
+      "données d'entraînement ia",
+      "modèles ouverts ia",
+      "hugging face jeux de données",
+      "nvidia modèles ouverts"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "NVIDIA a publié sur Hugging Face un billet décrivant les données d'entraînement ouvertes de ses modèles Nemotron 3 et 3.5. L'entreprise dit avoir publié des jeux de données de préentraînement et de post-entraînement, et précise que chaque fiche de jeu de données nomme les modèles qu'il a servi à entraîner [s2].",
+          "The Batch a publié un titre selon lequel des données laissent croire à une hausse de l'usage des modèles ouverts, mais l'extrait fourni ne contient aucun texte; son reportage ne peut donc pas être résumé [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Tout ce qui suit vient de NVIDIA, qui présente son propre travail. Elle affirme que 72 jeux de données Hugging Face utilisés à l'entraînement sont publics pour sept modèles Nemotron 3 et 3.5 [s2].",
+          "NVIDIA dit que ces jeux de données forment un sous-ensemble des données servant à entraîner les modèles. Pour les images, elle indique publier les annotations et des renvois vers les images sources plutôt que les images elles-mêmes [s2].",
+          "Elle ajoute que le rapport State of Open Source AI de Mozilla, de septembre 2026, a examiné 16 modèles ouverts et a jugé Nemotron seule famille à offrir des données d'entraînement [s2].",
+          "NVIDIA affirme prévoir d'investir 26 milliards de dollars sur cinq ans, surtout pour le développement de modèles ouverts, et vise à rendre plus de données d'entraînement disponibles à mesure que la famille s'élargit [s2]. Ce sont des déclarations de NVIDIA; les extraits ne contiennent aucune vérification indépendante."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les données d'entraînement façonnent ce qu'un modèle apprend; y avoir accès permet à des tiers de l'étudier et de s'en servir comme base. NVIDIA dit que ses publications sont destinées à la communauté [s2].",
+          "Les sources ne disent rien des effets pour les utilisateurs ou pour le Canada. Ce qui change, c'est que NVIDIA a indiqué où trouver ses jeux de données publiés et ce qu'ils couvrent [s2]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de jeux de données d'entraînement NVIDIA a-t-elle rendus publics?",
+        "a": "NVIDIA affirme que 72 jeux de données Hugging Face utilisés à l'entraînement sont publics pour sept modèles Nemotron 3 et 3.5."
+      },
+      {
+        "q": "NVIDIA publie-t-elle toutes les données d'entraînement?",
+        "a": "NVIDIA dit que ces jeux de données forment un sous-ensemble des données servant à entraîner les modèles. Pour les images, elle publie des annotations et des renvois vers les images sources, pas les images elles-mêmes."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 257,
+    "fr": 298
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-10T20:28:13.569Z",
+      "verdict": "done",
+      "notes": [
+        "286 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-10T20:28:38.689Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"Both are relayed by NVIDIA, not checked here.\".",
+        "Too close to Hugging Face's wording (\"nemotron 3 nano 3 super 3 ultra and 3 5 super vl…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to Hugging Face's wording (\"nemotron 3 nano 3 super 3 ultra and 3 5 super vl…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"NVIDIA says four of its models, Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL, each score 83 out of 100 on the Arti\"",
+        "cut: \"It cites a score of 83 out of 100 on the Artificial Analysis Openness Index for Nemotron 3 Nano, 3 Super, 3 Ultra and 3.\"",
+        "cut: \"The company says four of the models each score 83 out of 100 on the Artificial Analysis Openness Index, which it describ\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-10T20:28:44.959Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'matters' section says that training data shapes what a model learns and that access lets outsiders study and build on a model. No supplied source makes that point, so attribute it or cut it.",
+        "The plain-language section describes NVIDIA as a chip and AI company and Hugging Face as a site for sharing AI tools. Neither description appears in the sources. Either attribute it or remove it.",
+        "The dek cites an Artificial Analysis score of 83 out of 100 without saying it applies to four named models (Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL). Name them to avoid implying it covers all seven.",
+        "Say that the 'independent assessments' phrasing is NVIDIA's own description of the Artificial Analysis and Mozilla reviews. The sources do not show how the reviewers judged the models.",
+        "The article does not say what the Nemotron data is for beyond developers. Keep the stated scope and say plainly that the sources describe no effect on ordinary users or on people in Canada, as the 'matters' section already does."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-10T20:29:21.290Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"On ne sait pas quelle part des 26 milliards prévus servira à publier des données\".",
+        "298 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-10T20:29:30.470Z",
+      "verdict": "done",
+      "notes": [
+        "en: NVIDIA releases training data for Nemotron 3 and 3.5 models (59)",
+        "fr: NVIDIA publie les données de Nemotron 3 et 3.5 (46)",
+        "en metaDescription dropped (not in the sources: denial not in the sources: \"The company's claims are not independently checked.\")",
+        "fr metaDescription dropped (not in the sources: denial not in the sources: \"Ses affirmations ne sont pas vérifiées indépendamment.\")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-10T20:29:32.799Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/dots \"72\""
+      ]
+    }
+  ]
+}

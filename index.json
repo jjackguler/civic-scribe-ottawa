@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-10T16:28:13.288Z",
+  "updatedAt": "2026-12-10T20:29:32.801Z",
   "items": [
+    {
+      "id": "48otys",
+      "slug": {
+        "en": "nvidia-nemotron-open-training-data",
+        "fr": "nvidia-donnees-entrainement-nemotron-ouvertes"
+      },
+      "createdAt": "2026-12-10T20:29:32.799Z",
+      "updatedAt": "2026-12-10T20:29:32.799Z",
+      "topic": "health",
+      "format": "numbers",
+      "outlets": [
+        "The Batch",
+        "Hugging Face"
+      ],
+      "times": [
+        "2026-12-09T18:03:00.000Z",
+        "2026-12-10T19:15:09.000Z"
+      ],
+      "storyIds": [
+        "48otys",
+        "zx04ul"
+      ],
+      "cover": {
+        "color": "signal",
+        "motif": "dots",
+        "en": {
+          "kicker": "Open training data",
+          "big": "72",
+          "small": "training datasets now public for seven models"
+        },
+        "fr": {
+          "kicker": "Données ouvertes",
+          "big": "72",
+          "small": "jeux de données publics pour sept modèles"
+        }
+      },
+      "words": 257,
+      "en": {
+        "headline": "NVIDIA says 72 training datasets for its Nemotron 3 and 3.5 models are public",
+        "dek": "NVIDIA says 72 Hugging Face datasets used to train seven Nemotron models are public. It also says these are a subset of the full training data, and the claims are its own.",
+        "news": "NVIDIA says it has released training data for its Nemotron 3 and 3.5 models on Hugging Face, with 72 datasets public across seven models.",
+        "matters": "For developers, NVIDIA says it releases datasets and training recipes others can build on. The sources do not describe any direct effect on ordinary users or on people in Canada."
+      },
+      "fr": {
+        "headline": "NVIDIA affirme que 72 jeux de données de ses modèles Nemotron 3 et 3.5 sont publics",
+        "dek": "NVIDIA affirme que 72 jeux de données servant à entraîner sept modèles Nemotron sont publics. Ils ne forment qu'une partie des données utilisées, selon l'entreprise elle-même.",
+        "news": "NVIDIA affirme avoir publié sur Hugging Face des données d'entraînement de ses modèles Nemotron 3 et 3.5, soit 72 jeux de données publics pour sept modèles.",
+        "matters": "Pour les développeurs, NVIDIA affirme publier des jeux de données et des recettes d'entraînement sur lesquels d'autres peuvent s'appuyer. Les sources ne décrivent aucun effet direct sur les utilisateurs ordinaires ni sur les gens au Canada."
+      }
+    },
     {
       "id": "dj6fk7",
       "slug": {
