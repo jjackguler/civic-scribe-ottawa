@@ -1,5 +1,27 @@
 [
   {
+    "id": "1hsucbs",
+    "at": "2026-12-10T23:29:33.162Z",
+    "stage": "copy",
+    "headline": "Le ministre Solomon participera à la cérémonie de remise des prix du marathon de programmation en intelligence artificielle Canada-Inde",
+    "reasons": [
+      "Not in the sources (names or numbers): 11, 2026, Digital, Canada-India, Economic, Development, 6, Friday, 2026, 18, Artificial, Agency, Southern, denial not in the sources: \"The advisory does not describe any effect on the public.\".",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): Artificial, Digital, Canada-India, Economic, Development, 11, 2026, 6, Friday, 11, 2026, 6, Agency, Southern."
+    ]
+  },
+  {
+    "id": "cg0vma",
+    "at": "2026-12-10T23:29:12.227Z",
+    "stage": "translator",
+    "headline": "Minister Solomon attends Canada–India AI Hackathon awards ceremony",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): 11, Canada-Inde, Sud.",
+      "attempt 2: Not in the sources (names or numbers): 11.",
+      "attempt 3: Not in the sources (names or numbers): 11, Sud."
+    ]
+  },
+  {
     "id": "1jz41ok",
     "at": "2026-12-10T20:28:02.422Z",
     "stage": "reporter",
