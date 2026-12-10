@@ -1,5 +1,19 @@
 [
   {
+    "id": "1e6az63",
+    "at": "2026-12-10T00:26:23.773Z",
+    "stage": "copy",
+    "headline": "Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso Labs",
+    "reasons": [
+      "Not in the sources (names or numbers): 100 million, 180 million, 60M, 100M, 300M.",
+      "Too close to betakit.com's wording (\"a 100 million usd run rate and expects to…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "Too close to productwatch.io's wording (\"a 126 million series c led by lightspeed venture…\") in \"confirmed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 100 million, 180 million.",
+      "Too close to betakit.com's wording (\"is acquiring taso labs and its solo founder to…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "4y8wx2",
     "at": "2026-12-09T22:56:08.881Z",
     "stage": "standards",
