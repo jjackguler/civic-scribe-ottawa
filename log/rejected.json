@@ -1,5 +1,18 @@
 [
   {
+    "id": "dek34b",
+    "at": "2026-12-10T15:27:50.135Z",
+    "stage": "copy",
+    "headline": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "reasons": [
+      "Not in the sources (names or numbers): 3, 72.6B, 4.1B, 14T, denial not in the sources: \"Every figure below is Ai2's claim, not an independent finding.\", denial not in the sources: \"These are early results from the group itself and have not been checked by other\".",
+      "Too close to Hugging Face's wording (\"the pretraining and mid training of olmo 3 7b using maxtext and…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 3.",
+      "Too close to Hugging Face's wording (\"a mixture of experts model with 72 6 billion total parameters and…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1bdputl",
     "at": "2026-12-10T13:27:02.196Z",
     "stage": "reporter",
