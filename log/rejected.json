@@ -1,5 +1,36 @@
 [
   {
+    "id": "1x4s86o",
+    "at": "2026-12-11T01:29:18.463Z",
+    "stage": "copy",
+    "headline": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year",
+    "reasons": [
+      "Too close to UPI.com's wording (\"named anthropic co founder and chief executive officer dario…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to pasqualepillitteri.it's wording (\"announced the pick on december 10 with a profile…\") in \"dek\": say it in our own words, or quote and attribute it.",
+      "Too close to stockanalysis.com's wording (\"and the six other co founders have each promised…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to dailycaller.com's wording (\"the magazine pointed to anthropic s conflict with the…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to stockanalysis.com's wording (\"amodei and the six other co founders have each…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to dailycaller.com's wording (\"to anthropic s conflict with the pentagon over ai…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "lhd76m",
+    "at": "2026-12-11T01:28:49.937Z",
+    "stage": "copy",
+    "headline": "Selon des économistes d’Anthropic",
+    "reasons": [
+      "Too close to anthropic.com's wording (\"further efforts to pace ai progress there is a…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to mlq.ai's wording (\"300 by the end of 2028 more than 110…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to cellcog.ai's wording (\"gains in coding and math may not carry over…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): denial not in the sources: \"It adds that progress in coding and math may not extend to other fields, and tha\".",
+      "Too close to anthropic.com's wording (\"cognitive work in biology medicine physics materials science chip…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to mlq.ai's wording (\"more than 110 points above today s state of…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to cellcog.ai's wording (\"in coding and math may not carry over to…\") in \"plain\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1w752f",
     "at": "2026-12-11T01:00:00.615Z",
     "stage": "standards",
