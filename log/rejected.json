@@ -1,5 +1,14 @@
 [
   {
+    "id": "1vtj5ce",
+    "at": "2026-12-11T15:30:19.231Z",
+    "stage": "standards",
+    "headline": "Easing power grid congestion",
+    "reasons": [
+      "The headline states as fact that the models 'ease' grid congestion, but the only source is Google DeepMind's own post, which describes simulation results and no live deployment. This presents a company promise as certain."
+    ]
+  },
+  {
     "id": "1k3h5r7",
     "at": "2026-12-11T13:59:55.735Z",
     "stage": "copy",
