@@ -1,5 +1,16 @@
 [
   {
+    "id": "178pwqw",
+    "at": "2026-12-11T18:00:23.742Z",
+    "stage": "standards",
+    "headline": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "reasons": [
+      "The headline and dek state the 146-bug and 17-high-severity figures as settled fact under \"Mozilla says\", but the only source is OpenAI's own announcement, which says the figures have not been independently checked.",
+      "The article relies entirely on a single, promotional source (OpenAI announcing its own product, GPT-6 Cyber) and leans on that product's claims, such as the \"extremely low\" false positive rate, without any independent check.",
+      "The dek says engineers review \"every fix before it ships\", while the source says verified findings are reviewed before being merged into Firefox. That is a different claim about release, and the source does not say how many fixes have shipped."
+    ]
+  },
+  {
     "id": "1vtj5ce",
     "at": "2026-12-11T15:30:19.231Z",
     "stage": "standards",
