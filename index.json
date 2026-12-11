@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-10T20:29:32.801Z",
+  "updatedAt": "2026-12-11T20:01:09.115Z",
   "items": [
+    {
+      "id": "9a6cmt",
+      "slug": {
+        "en": "openai-gpt-6-3-astra-flagship-model",
+        "fr": "openai-gpt-6-3-astra-modele-phare"
+      },
+      "createdAt": "2026-12-11T20:01:09.113Z",
+      "updatedAt": "2026-12-11T20:01:09.113Z",
+      "topic": "research",
+      "format": "numbers",
+      "outlets": [
+        "OpenAI"
+      ],
+      "times": [
+        "2026-12-11T19:00:00.000Z"
+      ],
+      "storyIds": [
+        "9a6cmt"
+      ],
+      "cover": {
+        "color": "signal",
+        "motif": "bars",
+        "en": {
+          "kicker": "AI models",
+          "big": "25%",
+          "small": "faster API speeds, the company says"
+        },
+        "fr": {
+          "kicker": "Modèles d'IA",
+          "big": "25%",
+          "small": "de rapidité en plus pour l'API, selon l'entreprise"
+        }
+      },
+      "words": 332,
+      "en": {
+        "headline": "OpenAI introduces GPT‑6.3 Astra, a new flagship model with faster API speeds",
+        "dek": "OpenAI says the model leads on coding, design and professional work benchmarks. It also says ChatGPT Plus, Pro and Business users get 3x the usage of GPT-6.2 Astra.",
+        "news": "OpenAI announced GPT‑6.3 Astra, which it calls its new flagship model, and says it beats rivals on several benchmarks at lower cost.",
+        "matters": "The sources only include OpenAI's own announcement. It says paid ChatGPT users get more usage, but gives no independent view of how the model performs in daily work."
+      },
+      "fr": {
+        "headline": "OpenAI présente GPT‑6.3 Astra, un nouveau modèle phare doté d'une API plus rapide",
+        "dek": "OpenAI affirme que le modèle domine les tests en programmation, en conception et en travail professionnel. Elle ajoute que les abonnés ChatGPT Plus, Pro et Business ont droit à trois fois plus d'utilisation qu'avec GPT-6.2 Astra.",
+        "news": "OpenAI a annoncé GPT‑6.3 Astra, qu'elle présente comme son nouveau modèle phare, et affirme qu'il devance ses concurrents sur plusieurs tests, à moindre coût.",
+        "matters": "Les sources se limitent à l'annonce d'OpenAI. L'entreprise dit que les abonnés payants de ChatGPT profiteront d'une utilisation accrue, mais aucun point de vue indépendant ne décrit le rendement du modèle au quotidien."
+      }
+    },
     {
       "id": "48otys",
       "slug": {

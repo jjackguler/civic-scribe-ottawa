@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "id": "9a6cmt",
+  "slug": {
+    "en": "openai-gpt-6-3-astra-flagship-model",
+    "fr": "openai-gpt-6-3-astra-modele-phare"
+  },
+  "createdAt": "2026-12-11T20:01:09.113Z",
+  "updatedAt": "2026-12-11T20:01:09.113Z",
+  "topic": "research",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "storyId": "9a6cmt",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b2",
+      "path": "/learn/use-ai-safely",
+      "title": {
+        "en": "Use AI safely: accuracy, privacy and scams",
+        "fr": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "signal",
+    "motif": "bars",
+    "en": {
+      "kicker": "AI models",
+      "big": "25%",
+      "small": "faster API speeds, the company says"
+    },
+    "fr": {
+      "kicker": "Modèles d'IA",
+      "big": "25%",
+      "small": "de rapidité en plus pour l'API, selon l'entreprise"
+    }
+  },
+  "en": {
+    "headline": "OpenAI introduces GPT‑6.3 Astra, a new flagship model with faster API speeds",
+    "news": "OpenAI announced GPT‑6.3 Astra, which it calls its new flagship model, and says it beats rivals on several benchmarks at lower cost.",
+    "thirty": [
+      "OpenAI has introduced GPT‑6.3 Astra, which it calls its new flagship model.",
+      "The company says it leads benchmarks in coding, design and professional work.",
+      "OpenAI says paid ChatGPT users get 3x the usage and the API runs 25% faster."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI says GPT‑6.3 Astra scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, at one-tenth of Fable's cost per task.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says it is raising GPT-6.3 Astra usage by 3x compared with GPT-6.2 Astra for ChatGPT Plus, Pro and Business users.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says it is making its standard and fast API modes 25% faster, which it calls its fastest frontier model to date.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says Astra can now perceive motion and sound directly, and that reviewers preferred its sites over GPT‑6.2 Astra's in nearly four of five comparisons across 855 website prompts.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether independent testers can reproduce OpenAI's benchmark results.",
+      "When and how the model reaches users outside the paid ChatGPT plans.",
+      "How much GPT-6.3 Astra costs in the API."
+    ],
+    "matters": "The sources only include OpenAI's own announcement. It says paid ChatGPT users get more usage, but gives no independent view of how the model performs in daily work.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI has released a new version of its main AI model, called GPT‑6.3 Astra. The company says it is better at writing computer code, designing websites and handling office-style work. [s1]",
+        "OpenAI says paid ChatGPT users can use it three times as much as the last version, and that it responds faster for developers. These are the company's own claims. [s1]"
+      ],
+      "standard": [
+        "OpenAI introduced GPT‑6.3 Astra, which it describes as its new flagship model for demanding work. The company published the announcement on its own site. [s1]",
+        "OpenAI says the model sets a new frontier in coding, visual design and professional work. It says these gains let people build things end to end that earlier models could not. [s1]",
+        "This account rests on one outlet, OpenAI, which is announcing its own product. According to OpenAI, GPT‑6.3 Astra scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, at one-tenth of Fable's cost per task. [s1]",
+        "OpenAI also says that at medium effort, a setting it says people use more often for daily work, the model has the highest scores and lowest cost per task across key benchmarks. It lists tests covering coding, scientific research, legal tasks and deal analysis. [s1]",
+        "On access, OpenAI says it is raising usage 3x compared with GPT-6.2 Astra for ChatGPT Plus, Pro and Business users. It says API speeds rise by 25% in standard and fast modes. [s1]",
+        "OpenAI says Astra can perceive motion and sound directly for the first time, picking up details a transcript or still frames would miss. It also says reviewers preferred its websites over GPT‑6.2 Astra's in nearly four of five comparisons across 855 prompts, and that it reached 89.6% on the Vals AI Code Migration test. [s1]",
+        "The excerpt does not say whether outside testers have checked these results, or what the API prices are. [s1]",
+        "For people who pay for ChatGPT Plus, Pro or Business, OpenAI says the new model comes with more usage than before. That is the company's claim, and the sources give no user experience to test it. [s1]",
+        "OpenAI says the model is better at following a team's project conventions and at deciding when to involve a developer. How this works in real jobs is not shown in the sources. [s1]",
+        "Chat assistants predict likely-sounding text and can sometimes invent facts, quotes or links, so important answers should be checked with an official source. [b2]"
+      ],
+      "expert": [
+        "OpenAI reports that GPT‑6.3 Astra outscores Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task. It also lists AA Intelligence Index v5.0.2, FrontierCode-AA 2.0 and Vals Code Migration v1.1, where it reports 89.6%. [s1]",
+        "The company says serving speed rises 25% in standard and fast API modes, and that Astra now perceives motion and sound directly. All figures are OpenAI's own and the excerpt shows no independent replication. [s1]"
+      ]
+    },
+    "seoTitle": "OpenAI launches GPT‑6.3 Astra flagship model",
+    "dek": "OpenAI says the model leads on coding, design and professional work benchmarks. It also says ChatGPT Plus, Pro and Business users get 3x the usage of GPT-6.2 Astra.",
+    "metaDescription": "OpenAI's new flagship GPT‑6.3 Astra: its claimed benchmark gains, 3x usage for paid ChatGPT plans and 25% faster API speeds, with what is not yet verified.",
+    "keywords": [
+      "gpt-6.3 astra",
+      "openai flagship model",
+      "chatgpt plus usage",
+      "openai api speed",
+      "ai coding benchmarks"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI introduced GPT‑6.3 Astra, which it describes as its new flagship model for demanding work. The company published the announcement on its own site. [s1]",
+          "OpenAI says the model sets a new frontier in coding, visual design and professional work. It says these gains let people build things end to end that earlier models could not. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "This account rests on one outlet, OpenAI, which is announcing its own product. According to OpenAI, GPT‑6.3 Astra scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, at one-tenth of Fable's cost per task. [s1]",
+          "OpenAI also says that at medium effort, a setting it says people use more often for daily work, the model has the highest scores and lowest cost per task across key benchmarks. It lists tests covering coding, scientific research, legal tasks and deal analysis. [s1]",
+          "On access, OpenAI says it is raising usage 3x compared with GPT-6.2 Astra for ChatGPT Plus, Pro and Business users. It says API speeds rise by 25% in standard and fast modes. [s1]",
+          "OpenAI says Astra can perceive motion and sound directly for the first time, picking up details a transcript or still frames would miss. It also says reviewers preferred its websites over GPT‑6.2 Astra's in nearly four of five comparisons across 855 prompts, and that it reached 89.6% on the Vals AI Code Migration test. [s1]",
+          "The excerpt does not say whether outside testers have checked these results, or what the API prices are. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who pay for ChatGPT Plus, Pro or Business, OpenAI says the new model comes with more usage than before. That is the company's claim, and the sources give no user experience to test it. [s1]",
+          "OpenAI says the model is better at following a team's project conventions and at deciding when to involve a developer. How this works in real jobs is not shown in the sources. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Chat assistants predict likely-sounding text and can sometimes invent facts, quotes or links, so important answers should be checked with an official source. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much more usage do paying ChatGPT users get?",
+        "a": "OpenAI says ChatGPT Plus, Pro and Business users get 3x the usage compared with GPT-6.2 Astra. The sources give no user experience to test this claim."
+      },
+      {
+        "q": "How much faster are API speeds with GPT‑6.3 Astra?",
+        "a": "OpenAI says API speeds rise by 25% in standard and fast modes."
+      },
+      {
+        "q": "Have outside testers checked OpenAI's results?",
+        "a": "The excerpt does not say whether outside testers have checked these results, or what the API prices are."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI présente GPT‑6.3 Astra, un nouveau modèle phare doté d'une API plus rapide",
+    "news": "OpenAI a annoncé GPT‑6.3 Astra, qu'elle présente comme son nouveau modèle phare, et affirme qu'il devance ses concurrents sur plusieurs tests, à moindre coût.",
+    "thirty": [
+      "OpenAI a présenté GPT‑6.3 Astra, qu'elle décrit comme son nouveau modèle phare.",
+      "L'entreprise affirme qu'il est en tête des tests en programmation, en conception et en travail professionnel.",
+      "OpenAI dit que les abonnés payants de ChatGPT ont 3 fois plus d'utilisation et que l'API est 25 % plus rapide."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI affirme que GPT‑6.3 Astra obtient un meilleur score que Gemini 4 Neon et Claude Fable 5.2 au test Terminal-Bench 4.1, pour un dixième du coût par tâche de Fable.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI dit qu'elle triple l'utilisation de GPT-6.3 Astra par rapport à GPT-6.2 Astra pour les abonnés ChatGPT Plus, Pro et Business.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI dit qu'elle accélère de 25 % ses modes standard et rapide dans l'API, ce qui en ferait, selon elle, son modèle de pointe le plus rapide à ce jour.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme qu'Astra peut désormais percevoir directement le mouvement et le son, et que des évaluateurs ont préféré ses sites à ceux de GPT‑6.2 Astra dans près de quatre comparaisons sur cinq, sur 855 requêtes de sites web.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Reste à voir si des testeurs indépendants obtiendront les mêmes résultats que ceux annoncés par OpenAI.",
+      "Le moment et la façon dont le modèle sera offert hors des forfaits payants de ChatGPT.",
+      "Le coût de GPT-6.3 Astra dans l'API."
+    ],
+    "matters": "Les sources se limitent à l'annonce d'OpenAI. L'entreprise dit que les abonnés payants de ChatGPT profiteront d'une utilisation accrue, mais aucun point de vue indépendant ne décrit le rendement du modèle au quotidien.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI a lancé une nouvelle version de son principal modèle d'IA, appelé GPT‑6.3 Astra. L'entreprise dit qu'il écrit mieux du code informatique, conçoit mieux des sites web et traite mieux le travail de bureau. [s1]",
+        "OpenAI affirme que les abonnés payants de ChatGPT peuvent l'utiliser trois fois plus que la version précédente et qu'il répond plus vite pour les développeurs. Ce sont les affirmations de l'entreprise. [s1]"
+      ],
+      "standard": [
+        "OpenAI a présenté GPT‑6.3 Astra, qu'elle décrit comme son nouveau modèle phare pour les tâches les plus exigeantes. L'entreprise a publié l'annonce sur son propre site. [s1]",
+        "OpenAI affirme que le modèle établit une nouvelle référence en programmation, en conception visuelle et en travail professionnel. Selon elle, ces progrès permettent de bâtir de bout en bout des choses qu'aucun modèle antérieur ne permettait. [s1]",
+        "Ce récit repose sur une seule source, OpenAI, qui annonce son propre produit. Selon OpenAI, GPT‑6.3 Astra obtient un meilleur score que Gemini 4 Neon et Claude Fable 5.2 au test Terminal-Bench 4.1, pour un dixième du coût par tâche de Fable. [s1]",
+        "OpenAI ajoute qu'à un niveau d'effort moyen, un réglage plus courant dans le travail quotidien selon elle, le modèle obtient les meilleurs scores et le plus faible coût par tâche sur les principaux tests. Elle cite des épreuves en programmation, en recherche scientifique, en tâches juridiques et en analyse de transactions. [s1]",
+        "Côté accès, OpenAI dit qu'elle triple l'utilisation par rapport à GPT-6.2 Astra pour les abonnés ChatGPT Plus, Pro et Business. Elle indique que les vitesses de l'API augmentent de 25 % dans les modes standard et rapide. [s1]",
+        "OpenAI affirme qu'Astra peut, pour la première fois, percevoir directement le mouvement et le son, et saisir des détails qu'une transcription ou des images fixes laisseraient passer. Elle dit aussi que des évaluateurs ont préféré ses sites à ceux de GPT‑6.2 Astra dans près de quatre comparaisons sur cinq, sur 855 requêtes, et qu'il atteint 89,6 % au test Vals AI Code Migration. [s1]",
+        "L'extrait ne précise ni le prix de l'API ni si des testeurs externes ont vérifié ces résultats. [s1]",
+        "Pour les personnes qui paient pour ChatGPT Plus, Pro ou Business, OpenAI dit que le nouveau modèle s'accompagne d'une utilisation accrue. Il s'agit d'une affirmation de l'entreprise, et les sources ne rapportent aucune expérience d'utilisateur pour la vérifier. [s1]",
+        "OpenAI dit que le modèle suit mieux les conventions de projet d'une équipe et juge mieux quand il faut faire appel à un développeur. Les sources ne montrent pas comment cela se traduit dans le travail réel. [s1]",
+        "Les assistants conversationnels prédisent un texte plausible et peuvent parfois inventer des faits, des citations ou des liens. Il faut donc confirmer les réponses importantes auprès d'une source officielle. [b2]"
+      ],
+      "expert": [
+        "OpenAI indique que GPT‑6.3 Astra devance Gemini 4 Neon et Claude Fable 5.2 au test Terminal-Bench 4.1, pour un dixième du coût par tâche de Fable. Elle cite aussi AA Intelligence Index v5.0.2, FrontierCode-AA 2.0 et Vals Code Migration v1.1, où elle rapporte 89,6 %. [s1]",
+        "L'entreprise dit que la vitesse de service augmente de 25 % dans les modes standard et rapide de l'API, et qu'Astra perçoit désormais directement le mouvement et le son. Tous ces chiffres proviennent d'OpenAI. [s1]"
+      ]
+    },
+    "seoTitle": "OpenAI lance le modèle phare GPT‑6.3 Astra",
+    "dek": "OpenAI affirme que le modèle domine les tests en programmation, en conception et en travail professionnel. Elle ajoute que les abonnés ChatGPT Plus, Pro et Business ont droit à trois fois plus d'utilisation qu'avec GPT-6.2 Astra.",
+    "metaDescription": "Le nouveau modèle phare GPT‑6.3 Astra d'OpenAI : gains annoncés aux tests, utilisation triplée pour les abonnés ChatGPT et API 25 % plus rapide.",
+    "keywords": [
+      "gpt-6.3 astra",
+      "modèle phare openai",
+      "utilisation chatgpt plus",
+      "vitesse api openai",
+      "benchmarks ia programmation"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI a présenté GPT‑6.3 Astra, qu'elle décrit comme son nouveau modèle phare pour les tâches les plus exigeantes. L'entreprise a publié l'annonce sur son propre site. [s1]",
+          "OpenAI affirme que le modèle établit une nouvelle référence en programmation, en conception visuelle et en travail professionnel. Selon elle, ces progrès permettent de bâtir de bout en bout des choses qu'aucun modèle antérieur ne permettait. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Ce récit repose sur une seule source, OpenAI, qui annonce son propre produit. Selon OpenAI, GPT‑6.3 Astra obtient un meilleur score que Gemini 4 Neon et Claude Fable 5.2 au test Terminal-Bench 4.1, pour un dixième du coût par tâche de Fable. [s1]",
+          "OpenAI ajoute qu'à un niveau d'effort moyen, un réglage plus courant dans le travail quotidien selon elle, le modèle obtient les meilleurs scores et le plus faible coût par tâche sur les principaux tests. Elle cite des épreuves en programmation, en recherche scientifique, en tâches juridiques et en analyse de transactions. [s1]",
+          "Côté accès, OpenAI dit qu'elle triple l'utilisation par rapport à GPT-6.2 Astra pour les abonnés ChatGPT Plus, Pro et Business. Elle indique que les vitesses de l'API augmentent de 25 % dans les modes standard et rapide. [s1]",
+          "OpenAI affirme qu'Astra peut, pour la première fois, percevoir directement le mouvement et le son, et saisir des détails qu'une transcription ou des images fixes laisseraient passer. Elle dit aussi que des évaluateurs ont préféré ses sites à ceux de GPT‑6.2 Astra dans près de quatre comparaisons sur cinq, sur 855 requêtes, et qu'il atteint 89,6 % au test Vals AI Code Migration. [s1]",
+          "L'extrait ne précise ni le prix de l'API ni si des testeurs externes ont vérifié ces résultats. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les personnes qui paient pour ChatGPT Plus, Pro ou Business, OpenAI dit que le nouveau modèle s'accompagne d'une utilisation accrue. Il s'agit d'une affirmation de l'entreprise, et les sources ne rapportent aucune expérience d'utilisateur pour la vérifier. [s1]",
+          "OpenAI dit que le modèle suit mieux les conventions de projet d'une équipe et juge mieux quand il faut faire appel à un développeur. Les sources ne montrent pas comment cela se traduit dans le travail réel. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Les assistants conversationnels prédisent un texte plausible et peuvent parfois inventer des faits, des citations ou des liens. Il faut donc confirmer les réponses importantes auprès d'une source officielle. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "De combien l'utilisation augmente-t-elle pour les abonnés ChatGPT payants ?",
+        "a": "OpenAI affirme que les abonnés ChatGPT Plus, Pro et Business ont droit à trois fois plus d'utilisation qu'avec GPT-6.2 Astra. Les sources ne rapportent aucune expérience d'utilisateur pour vérifier cette affirmation."
+      },
+      {
+        "q": "De combien les vitesses de l'API augmentent-elles avec GPT‑6.3 Astra ?",
+        "a": "OpenAI indique que les vitesses de l'API augmentent de 25 % dans les modes standard et rapide."
+      },
+      {
+        "q": "Des testeurs externes ont-ils vérifié les résultats d'OpenAI ?",
+        "a": "L'extrait ne précise pas si des testeurs externes ont vérifié ces résultats, ni le prix de l'API."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 332,
+    "fr": 374
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-11T20:00:12.880Z",
+      "verdict": "done",
+      "notes": [
+        "332 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "mechanical",
+      "at": "2026-12-11T20:00:13.219Z",
+      "verdict": "pass",
+      "notes": [
+        "fact guard: every name and number found in the sources",
+        "house style: clean"
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-11T20:00:19.154Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states 'faster API speeds' without attribution. Consider 'OpenAI says' or 'OpenAI announces' so the company's claim is not presented as established fact.",
+        "Almost every figure and performance claim comes from OpenAI's own announcement. Keep attributing these throughout, and say plainly that no independent testing is cited.",
+        "The 'matters' section says paid users get 'more usage', which is OpenAI's claim. Keep the attribution in the final text.",
+        "The 'background' note about chat assistants inventing facts is useful context. Consider using it in the published piece, since it supports the caution about unverified claims."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-11T20:00:58.944Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"On ne sait pas si des testeurs indépendants peuvent reproduire les résultats Ope\".",
+        "374 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-11T20:01:06.697Z",
+      "verdict": "done",
+      "notes": [
+        "en: OpenAI launches GPT‑6.3 Astra flagship model (44)",
+        "fr: OpenAI lance le modèle phare GPT‑6.3 Astra (42)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-11T20:01:09.112Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/bars \"25%\""
+      ]
+    }
+  ]
+}
