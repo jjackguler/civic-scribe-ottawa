@@ -1,5 +1,25 @@
 [
   {
+    "id": "1w752f",
+    "at": "2026-12-11T01:00:00.615Z",
+    "stage": "standards",
+    "headline": "Moratoire sur les centres de données : Toronto emboîte le pas",
+    "reasons": [
+      "The expert section says the floor-area threshold 'seems designed to avoid the legal issues' facing Mississauga. The source only says Toronto 'appears to' avoid those problems, so a motive is stated as fact."
+    ]
+  },
+  {
+    "id": "1vwhsqh",
+    "at": "2026-12-11T00:59:30.040Z",
+    "stage": "translator",
+    "headline": "IA : la souveraineté numérique d’Ottawa freinée par l’emprise américaine",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): Seul. Too close to ici.radio-canada.ca's wording (\"souverainete numerique d ottawa freinee par l emprise americaine…\") in \"expert\": say it in our own words, or quote and attribute it. Too close to Radio-Canada's wording (\"souverainete numerique d ottawa freinee par l emprise americaine…\") in \"expert\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Not in the sources (names or numbers): Seul. Too close to ici.radio-canada.ca's wording (\"l opposition des villes aux centres de donnees et…\") in \"news\": say it in our own words, or quote and attribute it.",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"Le bureau du ministre soutient que la souveraineté numérique ne signifie pas iso\". Too close to ici.radio-canada.ca's wording (\"souverainete numerique d ottawa freinee par l emprise americaine…\") in \"expert\": say it in our own words, or quote and attribute it. Too close to Radio-Canada's wording (\"souverainete numerique d ottawa freinee par l emprise americaine…\") in \"expert\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "t14e3j",
     "at": "2026-12-11T00:29:56.518Z",
     "stage": "translator",
