@@ -1,5 +1,35 @@
 [
   {
+    "id": "1q1u200",
+    "at": "2026-12-12T00:03:15.347Z",
+    "stage": "standards",
+    "headline": "Energy management platform Edgecom raises $8-million Series A round",
+    "reasons": [
+      "The 'thirty' summary states as fact that NeuraCharge 'cuts costs for big users', but the sources only say the platform is meant to help cut costs, and the article's own unknowns say customer savings are unverified. This is a consequence the sources do not establish.",
+      "The background paragraph cites [b1] for claims about Scale AI partner accelerators and the AI Compute Access Fund 'when it reopens'. No source [b1] is supplied, so these facts cannot be checked against the provided sources."
+    ]
+  },
+  {
+    "id": "1r3hhld",
+    "at": "2026-12-12T00:02:25.002Z",
+    "stage": "translator",
+    "headline": "Le Canada et l’Inde réunissent des étudiants pour concevoir des prototypes d’IA dans le domaine des soins de santé",
+    "reasons": [
+      "attempt 1: Too close to Ministre de l'IA et de l'Innovation numérique's wording (\"partenaires dont hack the north cohere vital unity health toronto gemini wipro…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Too close to Ministre de l'IA et de l'Innovation numérique's wording (\"cet evenement de deux jours a reuni des etudiants des deux pays…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "attempt 3: Too close to Ministre de l'IA et de l'Innovation numérique's wording (\"partenaires dont hack the north cohere vital unity health toronto gemini wipro…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "weuy98",
+    "at": "2026-12-12T00:01:03.629Z",
+    "stage": "standards",
+    "headline": "Canada and India bring together students to build AI prototypes in health care",
+    "reasons": [
+      "The background paragraph cites [b1] for Mitacs placements and youth job commitments in the national AI strategy. No source b1 was supplied, so this claim is unsupported and cannot be checked against the evidence."
+    ]
+  },
+  {
     "id": "178pwqw",
     "at": "2026-12-11T18:00:23.742Z",
     "stage": "standards",
