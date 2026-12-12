@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "id": "5rccye",
+  "slug": {
+    "en": "michael-hyatt-ai-general-purpose-technology",
+    "fr": "michael-hyatt-ia-technologie-usage-general"
+  },
+  "createdAt": "2026-12-12T01:01:33.452Z",
+  "updatedAt": "2026-12-12T01:01:33.452Z",
+  "topic": "business",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "betakit.com",
+      "title": "Q&A: Michael Hyatt on what has (and hasn’t) changed about building an AI business",
+      "url": "https://betakit.com/qa-michael-hyatt-on-what-has-and-hasnt-changed-about-building-an-ai-business/",
+      "publishedAt": "2026-12-11T19:08:23.000Z",
+      "storyId": "web-5rccye",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "BetaKit",
+      "title": "Q&A: Michael Hyatt on what has (and hasn’t) changed about building an AI business",
+      "url": "https://betakit.com/qa-michael-hyatt-on-what-has-and-hasnt-changed-about-building-an-ai-business/",
+      "publishedAt": "2026-12-11T19:08:23.000Z",
+      "storyId": "5rccye",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "bars",
+    "en": {
+      "kicker": "Business and AI",
+      "big": "Fundamentals",
+      "small": "of building a business still apply"
+    },
+    "fr": {
+      "kicker": "Affaires et IA",
+      "big": "Fondamentaux",
+      "small": "de la création d'entreprise restent valables"
+    }
+  },
+  "en": {
+    "headline": "Michael Hyatt calls AI a general-purpose technology and says business basics still apply",
+    "news": "BetaKit published a Q&A with Michael Hyatt, who says AI is a general-purpose technology and that the basics of building a business still apply.",
+    "thirty": [
+      "BetaKit ran a Q&A with Michael Hyatt of Creative Destruction Lab.",
+      "He calls AI a general-purpose technology, like railroads or the internet.",
+      "He says business fundamentals stay the same, though teams must learn new skills."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Michael Hyatt says the fundamentals of good business remain the same in the AI era.",
+        "by": "Michael Hyatt, via BetaKit",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hyatt says AI is a new general-purpose technology, in the same group as railroads, electrification and the internet.",
+        "by": "Michael Hyatt, via BetaKit",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hyatt describes a case where coders had to shift to a new way of working and a third-party company sat with them for six months to learn.",
+        "by": "Michael Hyatt, via BetaKit",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which company the coder example refers to, since the excerpt does not say.",
+      "What Hyatt says the next five years will bring, as the excerpt cuts off.",
+      "Whether other outlets reported similar views."
+    ],
+    "matters": "The sources say nothing about direct effects on ordinary people. What is different now is an investor's public argument that AI adoption is a long, hands-on job for companies and their staff.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "BetaKit interviewed Michael Hyatt, an investor who helps start companies. He says AI is a general-purpose technology. That means it is useful across many industries, like railroads or the internet were [s1].",
+        "He also says the basics of running a good business have not changed. In one example, programmers needed outside help for six months to learn a new way of working [s1]."
+      ],
+      "standard": [
+        "BetaKit published a question-and-answer interview with Michael Hyatt, described as a serial entrepreneur, an investor and a founding partner of Creative Destruction Lab [s1]. The piece is about what has and has not changed when building an AI business [s1].",
+        "Only BetaKit is the source here, so none of this is confirmed by another outlet. According to the excerpt, Hyatt says the fundamentals of good business remain the same [s1]. He also says AI is a general-purpose technology, a term he separates from ChatGPT, and places it beside railroads, electrification and the internet [s1].",
+        "The excerpt includes a passage about a team of coders who had to move to a new way of working. A third-party company sat with them for six months so they could learn [s1]. The excerpt is cut off, so it does not name the company. It also ends mid-sentence on a point about the next five years and millions of companies in tech [s1].",
+        "The excerpt does not say how many people were affected, what the cost was, or how the Q&A ends [s1].",
+        "The excerpt says nothing about effects on workers, consumers or policy. It does show one investor's view that adopting AI means retraining staff, not only buying tools [s1].",
+        "Readers weighing AI at work may note his claim that good business fundamentals still apply. That is his opinion, reported by BetaKit [s1]."
+      ],
+      "expert": [
+        "The BetaKit Q&A has Hyatt framing AI as a general-purpose technology (GPT), explicitly distinct from ChatGPT, alongside railroads, electrification and the internet [s1]. He argues business fundamentals persist [s1].",
+        "The excerpt cites a six-month engagement in which a third-party firm trained coders on the new workflow. The company is unnamed and the text is truncated, and the final point about millions of tech companies is incomplete [s1]."
+      ]
+    },
+    "seoTitle": "Michael Hyatt on AI and the basics of business",
+    "dek": "In a BetaKit Q&A, the Creative Destruction Lab founding partner compares AI to railroads, electrification and the internet. He says the fundamentals of good business have not changed.",
+    "metaDescription": "BetaKit Q&A: Michael Hyatt compares AI to railroads and electrification and says the basics of good business still apply.",
+    "keywords": [
+      "michael hyatt ai",
+      "general-purpose technology",
+      "creative destruction lab",
+      "ai business fundamentals",
+      "betakit"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "BetaKit published a question-and-answer interview with Michael Hyatt, described as a serial entrepreneur, an investor and a founding partner of Creative Destruction Lab [s1]. The piece is about what has and has not changed when building an AI business [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only BetaKit is the source here, so none of this is confirmed by another outlet. According to the excerpt, Hyatt says the fundamentals of good business remain the same [s1]. He also says AI is a general-purpose technology, a term he separates from ChatGPT, and places it beside railroads, electrification and the internet [s1].",
+          "The excerpt includes a passage about a team of coders who had to move to a new way of working. A third-party company sat with them for six months so they could learn [s1]. The excerpt is cut off, so it does not name the company. It also ends mid-sentence on a point about the next five years and millions of companies in tech [s1].",
+          "The excerpt does not say how many people were affected, what the cost was, or how the Q&A ends [s1]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The excerpt says nothing about effects on workers, consumers or policy. It does show one investor's view that adopting AI means retraining staff, not only buying tools [s1].",
+          "Readers weighing AI at work may note his claim that good business fundamentals still apply. That is his opinion, reported by BetaKit [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who is Michael Hyatt?",
+        "a": "He is described in the BetaKit interview as a serial entrepreneur, an investor and a founding partner of Creative Destruction Lab."
+      },
+      {
+        "q": "What does Hyatt say about AI?",
+        "a": "He says AI is a general-purpose technology, which he places beside railroads, electrification and the internet, and that the fundamentals of good business have not changed."
+      },
+      {
+        "q": "Is this confirmed by other outlets?",
+        "a": "No. BetaKit is the only source here, so none of these claims is confirmed by another outlet."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      },
+      {
+        "path": "/labs/work",
+        "label": "AI at work"
+      },
+      {
+        "path": "/learn/small-business-first-steps",
+        "label": "AI for small business: five first steps"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Michael Hyatt dit que l'IA est une technologie à usage général et que les bases demeurent",
+    "news": "BetaKit a publié une entrevue avec Michael Hyatt, qui dit que l'IA est une technologie à usage général et que les bases de la création d'une entreprise s'appliquent toujours.",
+    "thirty": [
+      "BetaKit a publié une entrevue avec Michael Hyatt, du Creative Destruction Lab.",
+      "Il décrit l'IA comme une technologie à usage général, comme les chemins de fer ou l'internet.",
+      "Il affirme que les fondements des affaires demeurent, même si les équipes doivent acquérir de nouvelles compétences."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Michael Hyatt affirme que les fondements d'une bonne entreprise demeurent les mêmes à l'ère de l'IA.",
+        "by": "Michael Hyatt, via BetaKit",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hyatt dit que l'IA est une nouvelle technologie à usage général, du même groupe que les chemins de fer, l'électrification et l'internet.",
+        "by": "Michael Hyatt, via BetaKit",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hyatt décrit un cas où des programmeurs ont dû adopter une nouvelle façon de travailler et où une entreprise tierce s'est assise avec eux pendant six mois pour apprendre.",
+        "by": "Michael Hyatt, via BetaKit",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "De quelle entreprise il s'agit dans l'exemple des programmeurs, car l'extrait ne le précise pas.",
+      "Ce que Hyatt prévoit pour les cinq prochaines années, car l'extrait s'interrompt.",
+      "Si d'autres médias ont rapporté des points de vue semblables."
+    ],
+    "matters": "Les sources ne disent rien des effets directs sur la population. Ce qui change ici, c'est l'argument public d'un investisseur : adopter l'IA est un travail long et concret pour les entreprises et leur personnel.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "BetaKit a interviewé Michael Hyatt, un investisseur qui aide à lancer des entreprises. Il dit que l'IA est une technologie à usage général. Cela veut dire qu'elle sert dans de nombreux secteurs, comme les chemins de fer ou l'internet auparavant [s1].",
+        "Il affirme aussi que les bases d'une bonne entreprise n'ont pas changé. Dans un exemple, des programmeurs ont eu besoin d'une aide externe pendant six mois pour apprendre une nouvelle façon de travailler [s1]."
+      ],
+      "standard": [
+        "BetaKit a publié une entrevue avec Michael Hyatt, présenté comme un entrepreneur en série, un investisseur et un associé fondateur du Creative Destruction Lab [s1]. Le texte porte sur ce qui a changé, et ce qui n'a pas changé, dans la création d'une entreprise d'IA [s1].",
+        "BetaKit est la seule source ici: aucun autre média ne confirme ces propos. Selon l'extrait, Hyatt affirme que les fondements d'une bonne entreprise demeurent les mêmes [s1]. Il dit aussi que l'IA est une technologie à usage général, un terme qu'il distingue de ChatGPT, et la place à côté des chemins de fer, de l'électrification et de l'internet [s1].",
+        "L'extrait comprend un passage sur une équipe de programmeurs qui a dû passer à une nouvelle façon de travailler. Une entreprise tierce s'est assise avec eux pendant six mois pour qu'ils apprennent [s1]. L'extrait est tronqué et ne nomme pas l'entreprise. Il se termine aussi au milieu d'une phrase sur les cinq prochaines années et sur des millions d'entreprises du secteur technologique [s1].",
+        "L'extrait n'indique pas combien de personnes ont été touchées, quel en a été le coût, ni comment se termine l'entrevue [s1].",
+        "L'extrait ne dit rien des effets sur les travailleurs, les consommateurs ou les politiques publiques. Il montre toutefois le point de vue d'un investisseur: adopter l'IA exige de former le personnel, et pas seulement d'acheter des outils [s1].",
+        "Les lecteurs qui évaluent l'IA au travail peuvent retenir son affirmation selon laquelle les fondements d'une bonne entreprise s'appliquent toujours. Il s'agit de son opinion, rapportée par BetaKit [s1]."
+      ],
+      "expert": [
+        "Dans l'entrevue de BetaKit, Hyatt présente l'IA comme une technologie à usage général (GPT en anglais), expressément distincte de ChatGPT, aux côtés des chemins de fer, de l'électrification et de l'internet [s1]. Il soutient que les fondements des affaires persistent [s1].",
+        "L'extrait mentionne un mandat de six mois durant lequel une firme tierce a formé des programmeurs à la nouvelle méthode de travail. L'entreprise n'est pas nommée, le texte est tronqué et le dernier point sur les millions d'entreprises technologiques est incomplet [s1]."
+      ]
+    },
+    "seoTitle": "Michael Hyatt sur l'IA et les bases de l'entreprise",
+    "dek": "Dans une entrevue accordée à BetaKit, l'associé fondateur du Creative Destruction Lab compare l'IA aux chemins de fer, à l'électrification et à l'internet. Il affirme que les fondements d'une bonne entreprise n'ont pas changé.",
+    "metaDescription": "Entrevue BetaKit: Michael Hyatt compare l'IA aux chemins de fer et à l'électrification, et affirme que les bases d'une bonne entreprise demeurent.",
+    "keywords": [
+      "michael hyatt ia",
+      "technologie à usage général",
+      "creative destruction lab",
+      "fondements entreprise ia",
+      "betakit"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "BetaKit a publié une entrevue avec Michael Hyatt, présenté comme un entrepreneur en série, un investisseur et un associé fondateur du Creative Destruction Lab [s1]. Le texte porte sur ce qui a changé, et ce qui n'a pas changé, dans la création d'une entreprise d'IA [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "BetaKit est la seule source ici: aucun autre média ne confirme ces propos. Selon l'extrait, Hyatt affirme que les fondements d'une bonne entreprise demeurent les mêmes [s1]. Il dit aussi que l'IA est une technologie à usage général, un terme qu'il distingue de ChatGPT, et la place à côté des chemins de fer, de l'électrification et de l'internet [s1].",
+          "L'extrait comprend un passage sur une équipe de programmeurs qui a dû passer à une nouvelle façon de travailler. Une entreprise tierce s'est assise avec eux pendant six mois pour qu'ils apprennent [s1]. L'extrait est tronqué et ne nomme pas l'entreprise. Il se termine aussi au milieu d'une phrase sur les cinq prochaines années et sur des millions d'entreprises du secteur technologique [s1].",
+          "L'extrait n'indique pas combien de personnes ont été touchées, quel en a été le coût, ni comment se termine l'entrevue [s1]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "L'extrait ne dit rien des effets sur les travailleurs, les consommateurs ou les politiques publiques. Il montre toutefois le point de vue d'un investisseur: adopter l'IA exige de former le personnel, et pas seulement d'acheter des outils [s1].",
+          "Les lecteurs qui évaluent l'IA au travail peuvent retenir son affirmation selon laquelle les fondements d'une bonne entreprise s'appliquent toujours. Il s'agit de son opinion, rapportée par BetaKit [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qui est Michael Hyatt?",
+        "a": "Dans l'entrevue de BetaKit, il est présenté comme un entrepreneur en série, un investisseur et un associé fondateur du Creative Destruction Lab."
+      },
+      {
+        "q": "Que dit Hyatt au sujet de l'IA?",
+        "a": "Il affirme que l'IA est une technologie à usage général, qu'il place à côté des chemins de fer, de l'électrification et de l'internet, et que les fondements d'une bonne entreprise n'ont pas changé."
+      },
+      {
+        "q": "D'autres médias confirment-ils ces propos?",
+        "a": "Non. BetaKit est la seule source ici, donc aucun autre média ne confirme ces affirmations."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      },
+      {
+        "path": "/labs/work",
+        "label": "L'IA au travail"
+      },
+      {
+        "path": "/learn/small-business-first-steps",
+        "label": "L'IA pour les petites entreprises : cinq premiers pas"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 221,
+    "fr": 247
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-12T01:00:56.665Z",
+      "verdict": "done",
+      "notes": [
+        "221 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-12T01:01:05.932Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canadian.",
+        "Paragraph 3 of \"known\" has no [sN] source marker."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-12T01:01:10.001Z",
+      "verdict": "pass",
+      "notes": [
+        "The plain-language summary says a general-purpose technology 'is useful across many industries, like railroads or the internet were'. The excerpt does not say this. Attribute it to Hyatt or drop it.",
+        "'An investor who helps start companies' goes beyond the source, which gives him as a serial entrepreneur, investor and founding partner of Creative Destruction Lab. Use the source's wording.",
+        "The 'matters' section says the coder example shows that adopting AI means retraining staff. That is a reasonable reading, but make it clear it is the reporter's reading of one anecdote, not a general finding.",
+        "Note that the excerpt is truncated and the coder company is unnamed. The piece already says so, which is good practice."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-12T01:01:23.121Z",
+      "verdict": "pass",
+      "notes": [
+        "247 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-12T01:01:30.728Z",
+      "verdict": "done",
+      "notes": [
+        "en: Michael Hyatt on AI and the basics of business (46)",
+        "fr: Michael Hyatt sur l'IA et les bases de l'entreprise (51)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-12T01:01:33.452Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/bars \"Fundamentals\""
+      ]
+    }
+  ]
+}

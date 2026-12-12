@@ -1,5 +1,27 @@
 [
   {
+    "id": "a0we6x",
+    "at": "2026-12-12T01:03:03.148Z",
+    "stage": "translator",
+    "headline": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"De nombreuses tâches se partagent le travail, et Hugging Face affirme aucune don\", denial not in the sources: \"La version Web est un Space qui exige aucune installation et affiche en direct u\".",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"On ne sait pas si des utilisateurs indépendants obtiendront la même vitesse et l\".",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"De nombreuses tâches se partagent le travail, et Hugging Face affirme aucune don\", denial not in the sources: \"La version Web est un Space qui exige aucune installation et affiche un graphiqu\"."
+    ]
+  },
+  {
+    "id": "1ik1hu4",
+    "at": "2026-12-12T01:01:51.158Z",
+    "stage": "copy",
+    "headline": "L’IA bouleverse le monde des mathématiques",
+    "reasons": [
+      "Remove the hype word \"revolution\".",
+      "after the rewrite:",
+      "Remove the hype word \"bouleverse\"."
+    ]
+  },
+  {
     "id": "193wmuk",
     "at": "2026-12-12T00:32:58.838Z",
     "stage": "translator",

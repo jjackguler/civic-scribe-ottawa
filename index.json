@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-11T20:01:09.115Z",
+  "updatedAt": "2026-12-12T01:01:33.455Z",
   "items": [
+    {
+      "id": "5rccye",
+      "slug": {
+        "en": "michael-hyatt-ai-general-purpose-technology",
+        "fr": "michael-hyatt-ia-technologie-usage-general"
+      },
+      "createdAt": "2026-12-12T01:01:33.452Z",
+      "updatedAt": "2026-12-12T01:01:33.452Z",
+      "topic": "business",
+      "format": "standard",
+      "outlets": [
+        "betakit.com",
+        "BetaKit"
+      ],
+      "times": [
+        "2026-12-11T19:08:23.000Z",
+        "2026-12-11T19:08:23.000Z"
+      ],
+      "storyIds": [
+        "web-5rccye",
+        "5rccye"
+      ],
+      "cover": {
+        "color": "brass",
+        "motif": "bars",
+        "en": {
+          "kicker": "Business and AI",
+          "big": "Fundamentals",
+          "small": "of building a business still apply"
+        },
+        "fr": {
+          "kicker": "Affaires et IA",
+          "big": "Fondamentaux",
+          "small": "de la création d'entreprise restent valables"
+        }
+      },
+      "words": 221,
+      "en": {
+        "headline": "Michael Hyatt calls AI a general-purpose technology and says business basics still apply",
+        "dek": "In a BetaKit Q&A, the Creative Destruction Lab founding partner compares AI to railroads, electrification and the internet. He says the fundamentals of good business have not changed.",
+        "news": "BetaKit published a Q&A with Michael Hyatt, who says AI is a general-purpose technology and that the basics of building a business still apply.",
+        "matters": "The sources say nothing about direct effects on ordinary people. What is different now is an investor's public argument that AI adoption is a long, hands-on job for companies and their staff."
+      },
+      "fr": {
+        "headline": "Michael Hyatt dit que l'IA est une technologie à usage général et que les bases demeurent",
+        "dek": "Dans une entrevue accordée à BetaKit, l'associé fondateur du Creative Destruction Lab compare l'IA aux chemins de fer, à l'électrification et à l'internet. Il affirme que les fondements d'une bonne entreprise n'ont pas changé.",
+        "news": "BetaKit a publié une entrevue avec Michael Hyatt, qui dit que l'IA est une technologie à usage général et que les bases de la création d'une entreprise s'appliquent toujours.",
+        "matters": "Les sources ne disent rien des effets directs sur la population. Ce qui change ici, c'est l'argument public d'un investisseur : adopter l'IA est un travail long et concret pour les entreprises et leur personnel."
+      }
+    },
     {
       "id": "9a6cmt",
       "slug": {
