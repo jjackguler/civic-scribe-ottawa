@@ -1,5 +1,39 @@
 [
   {
+    "id": "193wmuk",
+    "at": "2026-12-12T00:32:58.838Z",
+    "stage": "translator",
+    "headline": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Un billet de blogue de Hugging Face se demande si la communication entre de peti\", denial not in the sources: \"On ne sait pas si équipe qui communique a battu le vote indépendant lors des tes\", denial not in the sources: \"Hugging Face affirme que la partie 1 a montré un petit modèle peut apprendre à c\", denial not in the sources: \"entreprise juge la tâche plutôt artificielle, aucun agent ne voyait les quatre n\".",
+      "attempt 2: missing fields: matters (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"Le billet de blogue de Hugging Face se demande si la communication entre petits \", denial not in the sources: \"On ne sait pas si équipe qui communique a battu le vote indépendant lors des tes\", denial not in the sources: \"Hugging Face affirme que la partie 1 a montré un petit modèle peut apprendre à c\", denial not in the sources: \"Elle juge la tâche plutôt artificielle, car aucun agent ne voyait les quatre nom\"."
+    ]
+  },
+  {
+    "id": "ic2n58",
+    "at": "2026-12-12T00:31:54.604Z",
+    "stage": "copy",
+    "headline": "EverWind hires Hypertec to build Anthropic-leased Nova Scotia data center",
+    "reasons": [
+      "Paragraph 2 of \"matters\" has no [sN] source marker.",
+      "Too close to mlq.ai's wording (\"hypertec will work with peter kiewit sons ulc and…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to cbc.ca's wording (\"everwind fuels has awarded the engineering and construction contract…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to mlq.ai's wording (\"it plans to invest more than 10 billion in…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "Too close to cbc.ca's wording (\"it would build a 95 megawatt data centre in…\") in \"timeline\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "1pdkjzq",
+    "at": "2026-12-12T00:31:13.936Z",
+    "stage": "standards",
+    "headline": "Canadian, Indian University of Waterloo students convene for AI health hackathon",
+    "reasons": [
+      "The 'background' paragraph cites [b1] for Mitacs placements and youth job commitments in the national AI strategy. No source b1 was supplied, so this claim is unsupported and breaks the rule that every story names its source."
+    ]
+  },
+  {
     "id": "1q1u200",
     "at": "2026-12-12T00:03:15.347Z",
     "stage": "standards",
