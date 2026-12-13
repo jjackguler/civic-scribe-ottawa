@@ -1,5 +1,34 @@
 [
   {
+    "id": "1v93wpi",
+    "at": "2026-12-13T00:05:14.782Z",
+    "stage": "translator",
+    "headline": "EverWind Fuels selects Montreal's Hypertec to build Cape Breton data centre",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): Nouvelle-Écosse, denial not in the sources: \"Selon Castanet.net, des parcs éoliens de 2 milliards de dollars sont prévus, mai\". Too close to globenewswire.com's wording (\"le contrat d ingenierie d approvisionnement et de construction…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "attempt 2: no plain version",
+      "attempt 3: Not in the sources (names or numbers): Nouvelle-Écosse. Too close to globenewswire.com's wording (\"le contrat d ingenierie d approvisionnement et de construction…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "110a6h6",
+    "at": "2026-12-13T00:03:22.921Z",
+    "stage": "copy",
+    "headline": "Trade tensions loom over Carney’s trip to Miami for AI-focused G20 summit",
+    "reasons": [
+      "Not in the sources (names or numbers): denial not in the sources: \"Any agreement would come only after talks that had not yet taken place as of Dec\".",
+      "Too close to National's wording (\"push for international co operation on ai security and…\") in \"confirmed\": say it in our own words, or quote and attribute it.",
+      "Too close to CASRAI's wording (\"the announcement schedules carney s travel for december 13…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to ckom.com's wording (\"a statement in the house of commons on thursday…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to remio.ai's wording (\"as of december 12 the meeting s substantive outcomes…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "House red line (partisan): the charter does not allow it.",
+      "after the rewrite:",
+      "Too close to National's wording (\"for international co operation on ai security and regulation…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to ckom.com's wording (\"a statement in the house of commons on thursday…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "House red line (partisan): the charter does not allow it."
+    ]
+  },
+  {
     "id": "yi7pp4",
     "at": "2026-12-12T14:01:42.480Z",
     "stage": "reporter",
