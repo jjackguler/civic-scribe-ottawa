@@ -1,5 +1,25 @@
 [
   {
+    "id": "15v2bh7",
+    "at": "2026-12-13T00:34:25.069Z",
+    "stage": "reporter",
+    "headline": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+    "reasons": [
+      "skip: Sources too thin: one excerpt is truncated and the other is empty, so they cannot support 120 words of verified reporting."
+    ]
+  },
+  {
+    "id": "ecz21r",
+    "at": "2026-12-13T00:34:23.153Z",
+    "stage": "translator",
+    "headline": "Tracebit Researchers Derailed AI Cyberattacks With Video Games",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Tracebit a confié à sept modèles de pointe deux heures face à un compte AWS volo\".",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"expérience a donné à sept modèles de pointe deux heures pour évaluer un compte A\".",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"Tracebit a donné à sept modèles de pointe deux heures pour évaluer un compte AWS\"."
+    ]
+  },
+  {
     "id": "1v93wpi",
     "at": "2026-12-13T00:05:14.782Z",
     "stage": "translator",
