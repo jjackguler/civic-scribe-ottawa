@@ -1,5 +1,16 @@
 [
   {
+    "id": "1q4u1gm",
+    "at": "2026-12-13T15:34:57.792Z",
+    "stage": "translator",
+    "headline": "Le gouvernement du Canada fait progresser la littératie en intelligence artificielle pour la population",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Il ne donne aucun détail sur le contenu, le coût ni accès.\", denial not in the sources: \"avis ne publiant aucun détail sur le cours, il est trop tôt pour dire ce que les\". Too close to Ministre de l'IA et de l'Innovation numérique's wording (\"constitue un resultat attendu cle de la strategie nationale en matiere d…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"avis ne décrivant pas le cours, on ne peut pas encore dire ce que les gens pourr\".",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"Il ne donne aucun détail sur le contenu, le coût ou accès.\", denial not in the sources: \"On ne sait pas si le cours sera gratuit ni dans quelles langues il sera offert.\", denial not in the sources: \"avis ne publie aucun détail sur le cours.\". Too close to Ministre de l'IA et de l'Innovation numérique's wording (\"constitue un resultat attendu cle de la strategie nationale en matiere d…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1g7muxr",
     "at": "2026-12-13T01:03:11.117Z",
     "stage": "copy",
