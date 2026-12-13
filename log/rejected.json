@@ -1,5 +1,20 @@
 [
   {
+    "id": "1g7muxr",
+    "at": "2026-12-13T01:03:11.117Z",
+    "stage": "copy",
+    "headline": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers",
+    "reasons": [
+      "Not in the sources (names or numbers): denial not in the sources: \"Deal terms were not shared, and South Africa's Competition Tribunal approved it \", denial not in the sources: \"Deal terms were not shared; the sale closed on November 30, 2026.\".",
+      "Too close to DCD's wording (\"african infrastructure investment managers aiim through its ideas fund…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to Data Phoenix's wording (\"also helped arrange and fund the acquisition debt for…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): denial not in the sources: \"Deal terms were not shared; the sale closed on November 30, 2026.\".",
+      "Too close to DCD's wording (\"is fully leased to an unnamed global hyperscale customer…\") in \"thirty\": say it in our own words, or quote and attribute it.",
+      "Too close to Data Phoenix's wording (\"also helped arrange and fund the acquisition debt for…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "15v2bh7",
     "at": "2026-12-13T00:34:25.069Z",
     "stage": "reporter",
