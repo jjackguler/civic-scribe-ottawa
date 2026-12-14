@@ -1,5 +1,25 @@
 [
   {
+    "id": "1nwstkp",
+    "at": "2026-12-14T10:35:53.672Z",
+    "stage": "copy",
+    "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "reasons": [
+      "Too close to MIT Technology Review's wording (\"startup is paying physicians up to 3 000 to…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to MIT Technology Review's wording (\"startup is paying physicians up to 3 000 to…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "ml3x0z",
+    "at": "2026-12-14T10:35:35.811Z",
+    "stage": "reporter",
+    "headline": "Psychology says parents who keep the same holiday traditions alive every year may be driven by something researchers only recently uncovered",
+    "reasons": [
+      "skip: The two sources cover unrelated stories: a psychology study on parents and holiday traditions, and a Shanghai AI industry piece. The Decoder excerpt is only two sentences, too thin to support a 120-wo"
+    ]
+  },
+  {
     "id": "tjxdgz",
     "at": "2026-12-14T10:06:41.488Z",
     "stage": "translator",
