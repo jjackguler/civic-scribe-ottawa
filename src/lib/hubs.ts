@@ -19,7 +19,9 @@ export type HubBlock =
   | { k: "ul"; items: Bi[] }
   | { k: "ol"; items: Bi[] }
   | { k: "tip"; t: Bi; label?: Bi }
-  | { k: "table"; caption: Bi; head: Bi[]; rows: Bi[][] };
+  | { k: "table"; caption: Bi; head: Bi[]; rows: Bi[][] }
+  /** A coded, animated explainer graphic (src/components/figures). No stock or AI images. */
+  | { k: "figure"; fig: string; caption: Bi };
 
 export type HubSection = { id: string; h: Bi; blocks: HubBlock[] };
 
@@ -53,6 +55,20 @@ export type Hub = HubMeta & {
 };
 
 export const HUBS: HubMeta[] = [
+  {
+    slug: "what-is-a-prompt",
+    title: { en: "What is a prompt in AI? Meaning, parts and examples", fr: "Qu'est-ce qu'un prompt (une requête) en IA? Définition et exemples" },
+    seoTitle: { en: "What is a prompt in AI? Meaning and examples", fr: "Prompt en IA : définition, parties et exemples" },
+    description: {
+      en: "A prompt is what you type to ChatGPT, Claude or Gemini. See the four parts of a good AI prompt, how the AI reads it, and before-and-after examples.",
+      fr: "Un prompt (requête) est ce que vous écrivez à ChatGPT, Claude ou Gemini. Les quatre parties d'une bonne requête, comment l'IA la lit, et des exemples.",
+    },
+    short: { en: "What is a prompt", fr: "Qu'est-ce qu'un prompt" },
+    audience: { en: "Everyone", fr: "Tout le monde" },
+    minutes: 8,
+    published: "2026-12-14",
+    updated: "2026-12-14",
+  },
   {
     slug: "what-is-generative-ai",
     title: { en: "What is generative AI? A plain-language guide", fr: "Qu'est-ce que l'IA générative? Un guide en langage clair" },
@@ -142,6 +158,7 @@ export const HUBS: HubMeta[] = [
 export const hubMeta = (slug: string) => HUBS.find(h => h.slug === slug);
 
 const LOADERS: Record<string, () => Promise<{ HUB: Hub }>> = {
+  "what-is-a-prompt": () => import("./hubs/what-is-a-prompt"),
   "what-is-generative-ai": () => import("./hubs/what-is-generative-ai"),
   "use-ai-assistants-safely": () => import("./hubs/use-ai-assistants-safely"),
   "ai-for-students": () => import("./hubs/ai-for-students"),

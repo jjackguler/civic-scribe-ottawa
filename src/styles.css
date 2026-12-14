@@ -1131,3 +1131,8 @@ html.theme-swap, html.theme-swap * { transition: background-color 280ms ease, co
 @keyframes eighty-drift { from { transform: scale(1); } to { transform: scale(1.07) translate(-1%, -1%); } }
 .eighty-drift { animation: eighty-drift 14s ease-out both; transform-origin: 60% 40%; }
 @media (prefers-reduced-motion: reduce) { .eighty-in, .eighty-drift { animation: none; } }
+
+/* Explainer figures (src/components/figures): pieces pop in as the graphic builds. */
+@keyframes fig-pop { from { opacity: 0; transform: translateY(6px) scale(0.97); } to { opacity: 1; transform: none; } }
+.fig-pop { animation: fig-pop 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@media (prefers-reduced-motion: reduce) { .fig-pop { animation: none; } }

@@ -55,6 +55,15 @@ function inline(text: string, keyBase = "i", localize?: (path: string) => string
   return nodes;
 }
 
+/** One line of inline Markdown (bold, italic, code, links) as React nodes. */
+export function Inline({ text, localize }: { text: string; localize?: (path: string) => string }) {
+  return <>{inline(text, "x", localize)}</>;
+}
+
+/** Inline Markdown reduced to plain text, for meta tags and structured data. */
+export const plainText = (text: string) =>
+  text.replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1").replace(/\*\*([^*]+)\*\*|__([^_]+)__/g, "$1$2").replace(/\*([^*]+)\*|_([^_]+)_/g, "$1$2").replace(/`([^`]+)`/g, "$1");
+
 export function Markdown({
   source,
   className = "",
