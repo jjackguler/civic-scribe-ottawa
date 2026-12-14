@@ -47,8 +47,8 @@ How to write it:
 
 (Published pieces per day. When `max` is reached the desks stop for the day, which saves money. `min` is what Output watch expects; fewer is a warning, none for 24 hours is a red failure. The daily cost cap, NEWSROOM_DAILY_CAP, still applies and is never raised by this file.)
 
-- min: 3
-- max: 5
+- min: 8
+- max: 15
 
 ## Morning brief
 
