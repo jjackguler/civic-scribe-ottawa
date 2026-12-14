@@ -1,5 +1,25 @@
 [
   {
+    "id": "fewol6",
+    "at": "2026-12-14T18:07:13.751Z",
+    "stage": "standards",
+    "headline": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+    "reasons": [
+      "The 'background' item states that Canada's national AI strategy commits to free AI training for everyone. It cites [b1], which is not among the supplied sources, so this factual claim is unsupported and off-topic for a story about Apple."
+    ]
+  },
+  {
+    "id": "1ke9tee",
+    "at": "2026-12-14T18:06:41.584Z",
+    "stage": "copy",
+    "headline": "États généraux sur l'éducation : le PLQ exige l'inclusion de l'enseignement supérieur",
+    "reasons": [
+      "Not in the sources (names or numbers): Liberal, Party, Official, Liberals.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): National, Assembly."
+    ]
+  },
+  {
     "id": "12m9n5f",
     "at": "2026-12-14T17:36:28.414Z",
     "stage": "reporter",
