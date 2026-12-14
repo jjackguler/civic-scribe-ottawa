@@ -14,7 +14,11 @@ export async function requestWriter(system: string, user: string, keys: WriterKe
     res = await transport(claude ? "https://api.anthropic.com/v1/messages" : `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
       method: "POST",
       headers: claude ? { "x-api-key": keys.anthropic!, "anthropic-version": "2023-06-01", "content-type": "application/json" } : { "x-goog-api-key": keys.gemini!, "content-type": "application/json" },
-      body: JSON.stringify(claude ? { model, max_tokens: maxTokens, system, messages: [{ role: "user", content: user }] } : {
+      body: JSON.stringify(claude ? {
+        // Current Claude models always think: give the answer room on top of the thinking, and keep the
+        // thinking short (same fix as scripts/newsroom/models.ts). Without it storyboards stopped at max_tokens.
+        model, max_tokens: maxTokens + 12000, system, messages: [{ role: "user", content: user }], output_config: { effort: "medium" },
+      } : {
         systemInstruction: { parts: [{ text: system }] },
         contents: [{ role: "user", parts: [{ text: user }] }],
         generationConfig: { maxOutputTokens: maxTokens + 1024, temperature: 0.4, responseMimeType: "application/json" },
