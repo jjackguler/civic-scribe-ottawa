@@ -1,5 +1,45 @@
 [
   {
+    "id": "1w1rwcx",
+    "at": "2026-12-14T15:37:58.153Z",
+    "stage": "standards",
+    "headline": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+    "reasons": [
+      "The headline states as fact that the robot \"paints with more dynamic brushstrokes\", but the only source says the system \"aims to better harness\" such brushstrokes. The capability is a claim from one outlet's reporting on a study, and the headline presents it as achieved."
+    ]
+  },
+  {
+    "id": "16rt98m",
+    "at": "2026-12-14T15:37:33.298Z",
+    "stage": "copy",
+    "headline": "Canada rolling out free online AI literacy training",
+    "reasons": [
+      "Not in the sources (names or numbers): 13 million.",
+      "Too close to BetaKit's wording (\"the federal government s free online ai training program…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 13 million.",
+      "Too close to BetaKit's wording (\"minister of ai and digital innovation evan solomon is…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "75yout",
+    "at": "2026-12-14T15:37:13.734Z",
+    "stage": "standards",
+    "headline": "Le gouvernement du Canada annonce le lancement d’un cours gratuit pour aider les Canadiens à comprendre et à utiliser l’IA en toute confiance",
+    "reasons": [
+      "The background paragraph states that the national AI strategy commits to free AI training for everyone in Canada and that 'our learning page' will list courses. The only supplied source is s1, and it says nothing about such a commitment. The cited [b1] is not among the sources, so this claim is unsu"
+    ]
+  },
+  {
+    "id": "75biec",
+    "at": "2026-12-14T15:36:38.822Z",
+    "stage": "standards",
+    "headline": "Government of Canada launches free course to help Canadians understand and use AI with confidence",
+    "reasons": [
+      "The 'background' paragraph states that the national AI strategy commits to free AI training for everyone in Canada and that this site lists such courses as they launch, citing [b1]. No source b1 is supplied, and the only source (s1) does not say this. This is an unsupported claim."
+    ]
+  },
+  {
     "id": "10lq3gd",
     "at": "2026-12-14T15:06:09.591Z",
     "stage": "reporter",
