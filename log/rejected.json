@@ -1,5 +1,23 @@
 [
   {
+    "id": "zndefx",
+    "at": "2026-12-14T01:05:43.015Z",
+    "stage": "copy",
+    "headline": "Claude users’ biggest request is AI safety",
+    "reasons": [
+      "Not in the sources (names or numbers): Outlets.",
+      "Too close to techcrunch.com's wording (\"490 074 claude and claude code users about how…\") in \"confirmed\": say it in our own words, or quote and attribute it.",
+      "Too close to neoteo.com's wording (\"about 15 minutes and used anthropic interviewer a conversational…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to i10x.ai's wording (\"released on december 10 by the anthropic institute s…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to TechCrunch's wording (\"490 074 claude and claude code users about how…\") in \"confirmed\": say it in our own words, or quote and attribute it.",
+      "Too close to Archynewsy's wording (\"whether anthropic will change its prices usage limits or…\") in \"unknown\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to techcrunch.com's wording (\"friendships and social life 12 and the arts 10…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "Too close to neoteo.com's wording (\"could name more than one request so the figures…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to TechCrunch's wording (\"how ai has affected their lives and what they…\") in \"confirmed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "bs8v64",
     "at": "2026-12-13T16:34:18.345Z",
     "stage": "standards",
