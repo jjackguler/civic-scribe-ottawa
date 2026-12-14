@@ -1,6 +1,106 @@
 {
- "updatedAt": "2026-11-29T19:36:03.310Z",
+ "updatedAt": "2026-12-14T17:03:00.000Z",
  "items": [
+  {
+   "id": "202612141703-new-york-presses-pause-on-ai-toys",
+   "kind": "explainer",
+   "publishedAt": "2026-12-14T17:03:00.000Z",
+   "title": "New York presses pause on AI chatbot toys",
+   "summary": "Gov. Kathy Hochul signed a five-year ban on making, shipping or selling toys with built-in AI chatbots in New York. A toy can be smart; a child should never be the test.",
+   "durationSec": 20,
+   "sources": [
+    {
+     "name": "Office of NY Gov. Kathy Hochul",
+     "url": "https://governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+    },
+    {
+     "name": "WAMC",
+     "url": "https://www.wamc.org/2026-11-24/new-york-bans-ai-chatbot-toys"
+    }
+   ],
+   "transcript": "A teddy bear that talks back. Not a recording. A chatbot, online. New York presses pause on AI toys. No making, shipping or selling chatbot toys in the state. Signed Nov 24 by Gov. Kathy Hochul. Five years. A toy can be smart. A child should never be the test.",
+   "voice": "No narration: captions on screen",
+   "aiImages": false,
+   "credits": "Made entirely in code (Python + Blender); no AI image or video models. Checked by a human editor.",
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@807024f13ed06a55ed7fbd8a76a19dc82f1e4159/originals/files/202612141703-new-york-presses-pause-on-ai-toys.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@807024f13ed06a55ed7fbd8a76a19dc82f1e4159/originals/files/202612141703-new-york-presses-pause-on-ai-toys.jpg"
+  },
+  {
+   "id": "202612141702-what-if-google-stops-giving-links",
+   "kind": "explainer",
+   "publishedAt": "2026-12-14T17:02:00.000Z",
+   "title": "What if Google stops giving links and starts acting for you?",
+   "summary": "Business Insider reports an internal Google roadmap to turn Search into a personal AI agent that emails, shops and calls businesses for you. Google declined to comment: a reported plan, not a product.",
+   "durationSec": 96,
+   "sources": [
+    {
+     "name": "Business Insider report, via TechSpot",
+     "url": "https://techspot.com/news/114791-google-internal-roadmap-turns-search-personal-knowledge-agent.html"
+    },
+    {
+     "name": "Search Engine Roundtable",
+     "url": "https://seroundtable.com/google-search-personal-knowledge-agent-42644.html"
+    }
+   ],
+   "transcript": "For 25 years you searched and Google gave you links. That deal may be about to change. According to Business Insider, an internal Google strategy document shared by Search Chief Liz Reid lays out a plan for 2027 and beyond. Turn search into a personal AI agent, not just answers, actions. The agent could send emails, shop for you, and call businesses on your behalf. To do that, Google would link search with Gemini, Chrome, Android, Workspace, Drive, and Wallet. With your consent, it would draw on your interests, your projects, your subscriptions, and your other apps. Convenient? Very. But three questions follow. One. Privacy. How much of your life does an assistant need to know? Just to book your dentist? Two. Advertising. Search makes its money from ads. When an agent shops for you, whose product does it pick? Three. The Open Web. If the agent answers and acts, fewer people visit the sites that wrote the information in the first place. Google declined to comment. For now, this is a reported plan, not a product. But before an agent acts in your name, it's worth asking. Who does it really work for? AI Broadsheet. AI News. With the human stakes left in.",
+   "voice": "Synthetic narration",
+   "aiImages": true,
+   "credits": "Original edit by AI Broadsheet; AI-generated visuals and synthetic narration. Checked by a human editor.",
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@807024f13ed06a55ed7fbd8a76a19dc82f1e4159/originals/files/202612141702-what-if-google-stops-giving-links.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@807024f13ed06a55ed7fbd8a76a19dc82f1e4159/originals/files/202612141702-what-if-google-stops-giving-links.jpg"
+  },
+  {
+   "id": "202612141701-cellgemma-a-million-cancer-experiments",
+   "kind": "explainer",
+   "publishedAt": "2026-12-14T17:01:00.000Z",
+   "title": "1 million cancer experiments, not one petri dish",
+   "summary": "Google DeepMind's open CellGemma model predicts how human cells respond to a drug or genetic edit. Google's own lab test on thyroid cancer cells looks promising, but it is lab cells, not patients, and still needs independent review.",
+   "durationSec": 109,
+   "sources": [
+    {
+     "name": "Google (The Keyword): CellGemma",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+     "name": "Google DeepMind: CellGemma model page",
+     "url": "https://deepmind.google/models/gemma/cellgemma/"
+    }
+   ],
+   "transcript": "Imagine running a million experiments on cancer cells without touching a single dish. On December 1st, Google DeepMind released CellGemma, an open AI model that predicts how human cells respond to a treatment. You give it a starting cell, say from a tumor, and an intervention, a drug, a cytokine, or a genetic edit. It predicts which genes switch up and which switch down. It learned from more than 564 million cell states. And it runs on a single workstation GPU so a university lab can use it, not just a tech giant. Google put it to work on a hard problem. CAR-T therapy, which reprograms a patient's immune cells, works well in blood cancers, but struggles in solid tumors. The immune cells need a target on the tumor, a marker called GPNMB. Some thyroid cancer cells barely show it, so the team ran over a million virtual simulations across nearly 20,000 genes and 15,000 drugs. Then they tested the top picks in the lab. Several drugs raised the marker, and when the treated cells met the CAR-T cells, the tumor cells were eliminated. CAR-T alone could not do it. Now the caveat, this was in lab dishes, not patients. The results are Google's own and still need independent review, but the model is open, any lab can test it and check the claim. AI Broadsheet, AI News, with the human stakes left in.",
+   "voice": "Synthetic narration",
+   "aiImages": true,
+   "credits": "Original edit by AI Broadsheet; AI-generated visuals and synthetic narration. Company claim, labelled as such. Checked by a human editor.",
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@807024f13ed06a55ed7fbd8a76a19dc82f1e4159/originals/files/202612141701-cellgemma-a-million-cancer-experiments.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@807024f13ed06a55ed7fbd8a76a19dc82f1e4159/originals/files/202612141701-cellgemma-a-million-cancer-experiments.jpg"
+  },
+  {
+   "id": "202612141700-someone-was-inside-canadas-networks",
+   "kind": "explainer",
+   "publishedAt": "2026-12-14T17:00:00.000Z",
+   "title": "Someone was inside Canada's federal networks for weeks",
+   "summary": "Global Affairs Canada found a breach in its export permit system: about 125,000 documents affected and roughly 4,600 people and organizations notified. Officials say the attackers appear to have used AI-enabled tools; no one has been named.",
+   "durationSec": 109,
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/politics/article/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/"
+    },
+    {
+     "name": "The Associated Press (via NY1)",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/01/canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline"
+    },
+    {
+     "name": "Canadian Centre for Cyber Security",
+     "url": "https://cyber.gc.ca/en/news-events/statement-regarding-reported-activity-targeting-government-canada-websites"
+    }
+   ],
+   "transcript": "Ottawa. Late November. Somewhere inside the federal government's networks, someone had been quietly at work for weeks. On November 25th, Global Affairs Canada found a breach in its online export permit system. About 125,000 documents were affected. Roughly 4,600 people and organizations have been notified. Then on Monday night, the government went further. It said it had detected unauthorized activity across its networks over several weeks. Several departments were hit, including National Defence. Some websites, among them, a military recruitment site, went dark while patches were applied. And here is the new part. Officials say the attackers appear to have used AI-enabled tools. Canada's Centre for Cyber Security warns that these tools let attackers chain and repeat attack steps across many targets. Faster than defenders can react. Prime Minister Mark Carney said some data was compromised. His warning. This type of a threat to our national security is only going to increase because of the developments in AI. Who did it? Authorities have not said. The investigation is ongoing. If you applied for an export permit, watch for a notice from Global Affairs. For everyone else, the lesson is simple. AI speeds up the attack. It has to speed up the defence too. AI Broadsheet. AI News with the human stakes left in.",
+   "voice": "Synthetic narration",
+   "aiImages": true,
+   "credits": "Original edit by AI Broadsheet; AI-generated visuals and synthetic narration. Checked by a human editor.",
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@807024f13ed06a55ed7fbd8a76a19dc82f1e4159/originals/files/202612141700-someone-was-inside-canadas-networks.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@807024f13ed06a55ed7fbd8a76a19dc82f1e4159/originals/files/202612141700-someone-was-inside-canadas-networks.jpg"
+  },
   {
    "id": "202611291936-ai-generated-short-film-sends-three-kingdoms-heroes-to-pudon",
    "kind": "explainer",
