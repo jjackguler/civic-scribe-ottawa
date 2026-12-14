@@ -398,7 +398,7 @@ export const TERMS: GlossaryTerm[] = [
       fr: "La Loi 25 est l'une des lois sur la vie privée les plus strictes d'Amérique du Nord. Ses règles sur les décisions automatisées et la confidentialité par défaut encadrent directement l'usage de l'IA au Québec. La Commission d'accès à l'information veille à son application.",
     },
     related: ["pipeda", "personal-information", "automated-decision-making", "explainability"],
-    links: [{ hub: "ai-and-privacy" }],
+    links: [{ hub: "loi-25" }, { hub: "ai-and-privacy" }],
     // Search Console, Nov 2026: /fr/glossary/law-25 showed ~148 times for "loi 25" searches with no clicks.
     seo: {
       title: {

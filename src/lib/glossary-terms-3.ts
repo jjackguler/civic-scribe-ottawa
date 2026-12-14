@@ -24,7 +24,7 @@ export const TERMS: GlossaryTerm[] = [
       fr: "Tout ce qui se trouve dans une requête peut être conservé par le service. Laissez de côté les noms, les détails de santé, les numéros de compte et tout ce que vous n'écririez pas sur une carte postale.",
     },
     related: ["prompt-engineering", "system-prompt", "few-shot-prompting", "context-window"],
-    links: [{ labs: "prompting" }, { learn: "start-in-30-minutes" }, { hub: "use-ai-assistants-safely" }],
+    links: [{ hub: "what-is-a-prompt" }, { labs: "prompting" }, { learn: "start-in-30-minutes" }, { hub: "use-ai-assistants-safely" }],
     // Search Console, Nov 2026: "prompt" and "prompt ai" showed this page ~136 times a week with no clicks.
     seo: {
       title: {
