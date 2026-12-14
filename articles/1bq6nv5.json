@@ -1,0 +1,453 @@
+{
+  "version": 1,
+  "id": "1bq6nv5",
+  "slug": {
+    "en": "tracebit-game-lures-slow-ai-attack-agents",
+    "fr": "tracebit-leurres-jeux-agents-ia"
+  },
+  "createdAt": "2026-12-14T00:06:14.144Z",
+  "updatedAt": "2026-12-14T00:06:14.144Z",
+  "topic": "research",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "techcrunch.com",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "storyId": "web-1bq6nv5",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "techbytes.app",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://techbytes.app/posts/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "storyId": "web-19gnkzf",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "ByteWire News",
+      "title": "Tracebit Research Shows Video Games Cut AI Cyberattack Success by 21%",
+      "url": "https://bytewire.news/tracebit-research-shows-video-games-cut-ai-cyberattack-success-by-21/",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "storyId": "web-jplcda",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "GazeWire",
+      "title": "Video Games Hinder AI Cyberattacks, Tracebit Study Shows",
+      "url": "https://gazewire.com/technology-innovation/cybersecurity/classic-video-games-disrupt-ai-cyberattack-agents-in-tracebit-study",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "storyId": "web-v7id8r",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "gamersextra.com",
+      "title": "Tetris and Other Classic Games Helped Slow AI Cyberattacks in a Study",
+      "url": "https://gamersextra.com/news/tetris-and-other-classic-games-helped-slow-ai-cyberattacks-in-a-study/",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "storyId": "web-bdg1k5",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s6",
+      "outlet": "TechCrunch",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "storyId": "1bq6nv5",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "waves",
+    "en": {
+      "kicker": "Security research",
+      "big": "21%",
+      "small": "fewer objectives completed by AI attack agents"
+    },
+    "fr": {
+      "kicker": "Recherche en sécurité",
+      "big": "21%",
+      "small": "moins d'objectifs atteints par les agents d'IA"
+    }
+  },
+  "en": {
+    "headline": "Tracebit finds classic video game lures slowed AI agents probing an AWS environment",
+    "news": "Tracebit says game lures planted in a test AWS environment cut confirmed objectives by AI attack agents by 21% on average and appeared to double model spend.",
+    "thirty": [
+      "Tracebit tested AI attack agents in a vulnerable AWS environment.",
+      "It planted classic game lures, including Tetris, as distractions.",
+      "Agents completed 21% fewer objectives on average; some were not fooled."
+    ],
+    "confirmed": [
+      {
+        "text": "Tracebit tested AI models in an AWS environment where it planted game lures modelled on classic titles such as Tetris and Breakout.",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "text": "Coverage of the study says the games hindered or slowed AI cyberattack agents.",
+        "src": [
+          "s1",
+          "s4",
+          "s5"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Tracebit says that, averaged across models and experiments, the games led to 21% fewer confirmed objectives completed by the agents.",
+        "by": "Tracebit",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "text": "Tracebit says it published the research on December 9.",
+        "by": "Tracebit",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "Tracebit says seven AI models were tested.",
+        "by": "Tracebit",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether attackers could easily defeat the lures, for example by warning their agents against playing games.",
+      "Whether the results hold outside this one controlled study.",
+      "How the effect varies across the individual models tested."
+    ],
+    "matters": "The sources describe a research result, not a product for the public. They say the lures slowed some agents in one controlled test, while others were not fooled.",
+    "timeline": [
+      {
+        "when": "December 9",
+        "text": "Tracebit published its research on video game lures against AI attack agents.",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "A security company called Tracebit wanted to see whether AI hacking programs could be distracted. It set up a practice computer system on Amazon's cloud and hid games like Tetris inside it, with messages saying winners would get access [s1,s2].",
+        "On average, the AI programs got 21% fewer of their goals done, and costs appeared to double [s1]. But some programs ignored the games, so this is not a complete shield [s5]."
+      ],
+      "standard": [
+        "Security company Tracebit has published research showing that video game lures can hinder AI-powered cyberattacks, according to TechCrunch, which cites BleepingComputer [s1]. ByteWire News says the research came out on December 9 [s3].",
+        "The study used seven AI models, according to techbytes.app. The researchers placed decoy games styled on six classics, among them Tetris, Breakout and Frogger, in a vulnerable AWS setup [s2].",
+        "TechCrunch reports that Tracebit tasked offensive AI agents with assessing vulnerabilities in the AWS environment. The company planted games based on classic titles, along with messages promising that winners would be rewarded with access [s1]. Averaged across models and experiments, the games led to 21% fewer confirmed objectives completed by the agents, a figure Tracebit also gives through ByteWire News [s1,s3]. TechCrunch adds that the games lengthened assessment time and appeared to double model spend [s1].",
+        "GazeWire reports that less advanced agents often diverted resources to playing the games, writing custom programs to maximize scores [s4]. ByteWire News says Cox conceded that attackers could tell their agents not to play Tetris [s3]. Gamersextra calls the takeaway for security researchers cautious. In its words, some agents were slowed in a single controlled study, and others were not fooled [s5].",
+        "The sources do not say how well the lures would work against real attackers, or how results differ between each model tested [s1,s5].",
+        "The sources do not describe direct effects on the public. The change is that a low-tech decoy idea has now been tested against AI attack agents in one controlled study, with mixed results [s5].",
+        "The 21% figure is Tracebit's own result, and the sources describe a single study rather than a proven defence [s1,s5]."
+      ],
+      "expert": [
+        "Tracebit tested seven models in an AWS environment with lures modelled on Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger [s2]. Averaged across models and experiments, confirmed objectives fell 21%, with longer assessment time and apparently doubled model spend [s1].",
+        "GazeWire says less capable agents wrote custom programs to maximize scores [s4]. ByteWire News notes that attackers could instruct agents to avoid the games, and gamersextra says some agents were not fooled [s3,s5]."
+      ]
+    },
+    "seoTitle": "Tracebit: game lures slowed AI attack agents in test",
+    "dek": "Security firm Tracebit says planted games such as Tetris led AI attack agents to finish 21% fewer objectives on average. One outlet calls the takeaway cautious, since some agents were not fooled.",
+    "metaDescription": "Tracebit says decoy games such as Tetris cut AI attack agents' confirmed objectives by 21% on average in an AWS test. What the single study shows.",
+    "keywords": [
+      "tracebit",
+      "ai attack agents",
+      "decoy games",
+      "aws security",
+      "ai cyberattacks"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Security company Tracebit has published research showing that video game lures can hinder AI-powered cyberattacks, according to TechCrunch, which cites BleepingComputer [s1]. ByteWire News says the research came out on December 9 [s3].",
+          "The study used seven AI models, according to techbytes.app. The researchers placed decoy games styled on six classics, among them Tetris, Breakout and Frogger, in a vulnerable AWS setup [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "TechCrunch reports that Tracebit tasked offensive AI agents with assessing vulnerabilities in the AWS environment. The company planted games based on classic titles, along with messages promising that winners would be rewarded with access [s1]. Averaged across models and experiments, the games led to 21% fewer confirmed objectives completed by the agents, a figure Tracebit also gives through ByteWire News [s1,s3]. TechCrunch adds that the games lengthened assessment time and appeared to double model spend [s1].",
+          "GazeWire reports that less advanced agents often diverted resources to playing the games, writing custom programs to maximize scores [s4]. ByteWire News says Cox conceded that attackers could tell their agents not to play Tetris [s3]. Gamersextra calls the takeaway for security researchers cautious. In its words, some agents were slowed in a single controlled study, and others were not fooled [s5].",
+          "The sources do not say how well the lures would work against real attackers, or how results differ between each model tested [s1,s5]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources do not describe direct effects on the public. The change is that a low-tech decoy idea has now been tested against AI attack agents in one controlled study, with mixed results [s5].",
+          "The 21% figure is Tracebit's own result, and the sources describe a single study rather than a proven defence [s1,s5]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much did the games reduce completed objectives?",
+        "a": "Averaged across models and experiments, the games led to 21% fewer confirmed objectives completed by the agents, according to Tracebit's research."
+      },
+      {
+        "q": "Did the lures fool every AI agent?",
+        "a": "No. Gamersextra reports that some agents were slowed in a single controlled study, and others were not fooled."
+      },
+      {
+        "q": "Which games were used as lures?",
+        "a": "The researchers placed decoy games styled on six classics, among them Tetris, Breakout and Frogger, in a vulnerable AWS setup."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Tracebit: des leurres de jeux vidéo classiques ont ralenti des agents d'IA dans un test sur AWS",
+    "news": "Tracebit affirme que des leurres de jeux placés dans un environnement AWS de test ont réduit de 21 % en moyenne les objectifs confirmés par des agents d'IA d'attaque, et semblent avoir doublé les dépenses liées aux modèles.",
+    "thirty": [
+      "Tracebit a testé des agents d'IA d'attaque dans un environnement AWS vulnérable.",
+      "L'entreprise y a placé des leurres inspirés de jeux classiques, dont Tetris.",
+      "Les agents ont atteint en moyenne 21 % moins d'objectifs; certains n'ont pas été dupés."
+    ],
+    "confirmed": [
+      {
+        "text": "Tracebit a testé des modèles d'IA dans un environnement AWS où elle avait placé des leurres inspirés de jeux classiques, dont Tetris et Breakout.",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "text": "Les articles sur l'étude indiquent que les jeux ont gêné ou ralenti des agents d'IA de cyberattaque.",
+        "src": [
+          "s1",
+          "s4",
+          "s5"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Tracebit affirme que, en moyenne sur l'ensemble des modèles et des expériences, les jeux ont entraîné 21 % moins d'objectifs confirmés atteints par les agents.",
+        "by": "Tracebit",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "text": "Tracebit affirme avoir publié la recherche le 9 décembre.",
+        "by": "Tracebit",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "Tracebit affirme que sept modèles d'IA ont été testés.",
+        "by": "Tracebit",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si des attaquants pourraient déjouer facilement les leurres, par exemple en demandant à leurs agents de ne pas jouer.",
+      "Si les résultats se vérifient en dehors de cette seule étude contrôlée.",
+      "Comment l'effet varie selon chacun des modèles testés."
+    ],
+    "matters": "Les sources décrivent un résultat de recherche, non un produit destiné au public. Elles indiquent que les leurres ont ralenti certains agents dans un test contrôlé, tandis que d'autres n'ont pas été dupés.",
+    "timeline": [
+      {
+        "when": "9 décembre",
+        "text": "Tracebit a publié sa recherche sur les leurres de jeux vidéo contre les agents d'IA d'attaque.",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Une entreprise de sécurité, Tracebit, voulait savoir si des programmes de piratage dotés d'IA pouvaient être distraits. Elle a monté un système d'essai sur l'infonuagique d'Amazon et y a caché des jeux comme Tetris, avec des messages disant que les gagnants obtiendraient un accès [s1,s2].",
+        "En moyenne, les programmes d'IA ont atteint 21 % moins de leurs objectifs, et les coûts semblent avoir doublé [s1]. Mais certains programmes ont ignoré les jeux: ce n'est donc pas un bouclier complet [s5]."
+      ],
+      "standard": [
+        "La firme de sécurité Tracebit a publié une recherche montrant que des leurres de jeux vidéo peuvent gêner des cyberattaques menées par IA, selon TechCrunch, qui cite BleepingComputer [s1]. Selon ByteWire News, la recherche a été publiée le 9 décembre [s3].",
+        "L'étude a porté sur sept modèles d'IA, selon techbytes.app. Les chercheurs ont placé dans un environnement AWS vulnérable des jeux leurres inspirés de six classiques, dont Tetris, Breakout et Frogger [s2].",
+        "TechCrunch rapporte que Tracebit a chargé des agents d'IA offensifs d'évaluer les vulnérabilités de l'environnement AWS. L'entreprise y a placé des jeux inspirés de titres classiques, accompagnés de messages promettant un accès aux gagnants [s1]. En moyenne sur l'ensemble des modèles et des expériences, les jeux ont entraîné 21 % moins d'objectifs confirmés atteints par les agents, un chiffre que Tracebit donne aussi par l'entremise de ByteWire News [s1,s3]. TechCrunch ajoute que les jeux ont allongé la durée de l'évaluation et semblent avoir doublé les dépenses liées aux modèles [s1].",
+        "Selon GazeWire, les agents moins avancés détournaient souvent des ressources pour jouer, en écrivant des programmes sur mesure afin de maximiser leurs scores [s4]. ByteWire News indique que Cox a reconnu que des attaquants pourraient dire à leurs agents de ne pas jouer à Tetris [s3]. Gamersextra qualifie de prudente la conclusion pour les chercheurs en sécurité: dans une seule étude contrôlée, certains agents ont été ralentis, et d'autres n'ont pas été dupés [s5].",
+        "Les sources ne disent pas dans quelle mesure les leurres fonctionneraient contre de véritables attaquants, ni comment les résultats diffèrent d'un modèle testé à l'autre [s1,s5].",
+        "Les sources ne décrivent pas d'effets directs sur le public. Ce qui change, c'est qu'une idée de leurre peu technologique a été mise à l'épreuve contre des agents d'IA d'attaque, dans une seule étude contrôlée, avec des résultats mitigés [s5].",
+        "Le chiffre de 21 % est le résultat de Tracebit elle-même, et les sources décrivent une seule étude plutôt qu'une défense éprouvée [s1,s5]."
+      ],
+      "expert": [
+        "Tracebit a testé sept modèles dans un environnement AWS avec des leurres inspirés de Tetris, Space Invaders, Breakout, Pong, NetHack et Frogger [s2]. En moyenne sur les modèles et les expériences, les objectifs confirmés ont reculé de 21 %, avec un temps d'évaluation plus long et des dépenses de modèles apparemment doublées [s1].",
+        "GazeWire indique que les agents moins performants ont écrit des programmes sur mesure pour maximiser leurs scores [s4]. ByteWire News note que des attaquants pourraient demander à leurs agents d'éviter les jeux, et gamersextra dit que certains agents n'ont pas été dupés [s3,s5]."
+      ]
+    },
+    "seoTitle": "Tracebit: des leurres de jeux ralentissent des agents d'IA",
+    "dek": "Tracebit affirme que des jeux comme Tetris ont réduit de 21 % en moyenne les objectifs atteints par des agents d'IA d'attaque. Certains agents n'ont pas été dupés, selon Gamersextra.",
+    "metaDescription": "Des leurres de jeux classiques ont réduit de 21 % les objectifs atteints par des agents d'IA dans un test Tracebit sur AWS. Résultats et limites.",
+    "keywords": [
+      "tracebit",
+      "agents d'ia d'attaque",
+      "leurres de jeux",
+      "sécurité aws",
+      "cyberattaques par ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "La firme de sécurité Tracebit a publié une recherche montrant que des leurres de jeux vidéo peuvent gêner des cyberattaques menées par IA, selon TechCrunch, qui cite BleepingComputer [s1]. Selon ByteWire News, la recherche a été publiée le 9 décembre [s3].",
+          "L'étude a porté sur sept modèles d'IA, selon techbytes.app. Les chercheurs ont placé dans un environnement AWS vulnérable des jeux leurres inspirés de six classiques, dont Tetris, Breakout et Frogger [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "TechCrunch rapporte que Tracebit a chargé des agents d'IA offensifs d'évaluer les vulnérabilités de l'environnement AWS. L'entreprise y a placé des jeux inspirés de titres classiques, accompagnés de messages promettant un accès aux gagnants [s1]. En moyenne sur l'ensemble des modèles et des expériences, les jeux ont entraîné 21 % moins d'objectifs confirmés atteints par les agents, un chiffre que Tracebit donne aussi par l'entremise de ByteWire News [s1,s3]. TechCrunch ajoute que les jeux ont allongé la durée de l'évaluation et semblent avoir doublé les dépenses liées aux modèles [s1].",
+          "Selon GazeWire, les agents moins avancés détournaient souvent des ressources pour jouer, en écrivant des programmes sur mesure afin de maximiser leurs scores [s4]. ByteWire News indique que Cox a reconnu que des attaquants pourraient dire à leurs agents de ne pas jouer à Tetris [s3]. Gamersextra qualifie de prudente la conclusion pour les chercheurs en sécurité: dans une seule étude contrôlée, certains agents ont été ralentis, et d'autres n'ont pas été dupés [s5].",
+          "Les sources ne disent pas dans quelle mesure les leurres fonctionneraient contre de véritables attaquants, ni comment les résultats diffèrent d'un modèle testé à l'autre [s1,s5]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les sources ne décrivent pas d'effets directs sur le public. Ce qui change, c'est qu'une idée de leurre peu technologique a été mise à l'épreuve contre des agents d'IA d'attaque, dans une seule étude contrôlée, avec des résultats mitigés [s5].",
+          "Le chiffre de 21 % est le résultat de Tracebit elle-même, et les sources décrivent une seule étude plutôt qu'une défense éprouvée [s1,s5]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "De combien les jeux ont-ils réduit les objectifs atteints?",
+        "a": "En moyenne sur l'ensemble des modèles et des expériences, les jeux ont entraîné 21 % moins d'objectifs confirmés atteints par les agents, selon la recherche de Tracebit."
+      },
+      {
+        "q": "Les leurres ont-ils dupé tous les agents d'IA?",
+        "a": "Non. Gamersextra rapporte que, dans une seule étude contrôlée, certains agents ont été ralentis et d'autres n'ont pas été dupés."
+      },
+      {
+        "q": "Quels jeux ont servi de leurres?",
+        "a": "Les chercheurs ont placé dans un environnement AWS vulnérable des jeux leurres inspirés de six classiques, dont Tetris, Breakout et Frogger."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 266,
+    "fr": 311
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T00:05:04.519Z",
+      "verdict": "done",
+      "notes": [
+        "261 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T00:05:39.413Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Reports, denial not in the sources: \"Readers should treat the 21% figure as Tracebit's own result from a single exper\".",
+        "Paragraph 3 of \"known\" has no [sN] source marker.",
+        "Too close to techbytes.app's wording (\"tetris space invaders breakout pong nethack and frogger inside…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "Too close to ByteWire News's wording (\"acknowledged that attackers could warn their agents against playing…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to gamersextra.com's wording (\"cautious games slowed some agents in one controlled study…\") in \"article.known\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T00:05:44.296Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states the 21% result as fact. Consider 'Tracebit says classic video game lures slowed AI agents...' so the claim is clearly attributed to the firm's single controlled study.",
+        "'Appeared to double model spend' is hedged correctly. Keep the hedge in the dek and the summary, not only in the body.",
+        "The 'plain' summary says the programs 'ignored the games' and that the lures are 'not a complete shield'. Source s5 says only that some agents were not fooled, so attribute the second point to the gamersextra account or soften it.",
+        "The article is about security research, not crypto, celebrity or stock content, so the owner's directives do not apply."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T00:06:02.788Z",
+      "verdict": "pass",
+      "notes": [
+        "311 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T00:06:11.973Z",
+      "verdict": "done",
+      "notes": [
+        "en: Tracebit: game lures slowed AI attack agents in test (52)",
+        "fr: Tracebit: des leurres de jeux ralentissent des agents d'IA (58)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T00:06:14.144Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/waves \"21%\""
+      ]
+    }
+  ]
+}

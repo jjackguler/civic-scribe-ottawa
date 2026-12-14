@@ -1,6 +1,68 @@
 {
-  "updatedAt": "2026-12-12T01:01:33.455Z",
+  "updatedAt": "2026-12-14T00:06:14.146Z",
   "items": [
+    {
+      "id": "1bq6nv5",
+      "slug": {
+        "en": "tracebit-game-lures-slow-ai-attack-agents",
+        "fr": "tracebit-leurres-jeux-agents-ia"
+      },
+      "createdAt": "2026-12-14T00:06:14.144Z",
+      "updatedAt": "2026-12-14T00:06:14.144Z",
+      "topic": "research",
+      "format": "numbers",
+      "outlets": [
+        "techcrunch.com",
+        "techbytes.app",
+        "ByteWire News",
+        "GazeWire",
+        "gamersextra.com",
+        "TechCrunch"
+      ],
+      "times": [
+        "2026-12-13T15:00:00.000Z",
+        "2026-12-13T15:00:00.000Z",
+        "2026-12-13T15:00:00.000Z",
+        "2026-12-13T15:00:00.000Z",
+        "2026-12-13T15:00:00.000Z",
+        "2026-12-13T15:00:00.000Z"
+      ],
+      "storyIds": [
+        "web-1bq6nv5",
+        "web-19gnkzf",
+        "web-jplcda",
+        "web-v7id8r",
+        "web-bdg1k5",
+        "1bq6nv5"
+      ],
+      "cover": {
+        "color": "signal",
+        "motif": "waves",
+        "en": {
+          "kicker": "Security research",
+          "big": "21%",
+          "small": "fewer objectives completed by AI attack agents"
+        },
+        "fr": {
+          "kicker": "Recherche en sécurité",
+          "big": "21%",
+          "small": "moins d'objectifs atteints par les agents d'IA"
+        }
+      },
+      "words": 266,
+      "en": {
+        "headline": "Tracebit finds classic video game lures slowed AI agents probing an AWS environment",
+        "dek": "Security firm Tracebit says planted games such as Tetris led AI attack agents to finish 21% fewer objectives on average. One outlet calls the takeaway cautious, since some agents were not fooled.",
+        "news": "Tracebit says game lures planted in a test AWS environment cut confirmed objectives by AI attack agents by 21% on average and appeared to double model spend.",
+        "matters": "The sources describe a research result, not a product for the public. They say the lures slowed some agents in one controlled test, while others were not fooled."
+      },
+      "fr": {
+        "headline": "Tracebit: des leurres de jeux vidéo classiques ont ralenti des agents d'IA dans un test sur AWS",
+        "dek": "Tracebit affirme que des jeux comme Tetris ont réduit de 21 % en moyenne les objectifs atteints par des agents d'IA d'attaque. Certains agents n'ont pas été dupés, selon Gamersextra.",
+        "news": "Tracebit affirme que des leurres de jeux placés dans un environnement AWS de test ont réduit de 21 % en moyenne les objectifs confirmés par des agents d'IA d'attaque, et semblent avoir doublé les dépenses liées aux modèles.",
+        "matters": "Les sources décrivent un résultat de recherche, non un produit destiné au public. Elles indiquent que les leurres ont ralenti certains agents dans un test contrôlé, tandis que d'autres n'ont pas été dupés."
+      }
+    },
     {
       "id": "5rccye",
       "slug": {
