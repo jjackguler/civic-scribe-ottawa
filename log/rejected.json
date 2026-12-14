@@ -1,5 +1,24 @@
 [
   {
+    "id": "1xqx2he",
+    "at": "2026-12-14T19:07:56.921Z",
+    "stage": "standards",
+    "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "reasons": [
+      "The 'background' section promotes free plans for ChatGPT, Claude, Gemini, Copilot and Le Chat and advises readers to practise with one for a week. This is salesmanship, and the advice and its cited source [b3] do not appear in the supplied sources.",
+      "The 'news' summary states as fact that the system 'can control a computer far faster than a human', attributing it only to The Verge's reporting. That is OpenAI's unverified claim, and the source excerpt reports no independent test."
+    ]
+  },
+  {
+    "id": "k0e6bn",
+    "at": "2026-12-14T19:07:23.387Z",
+    "stage": "standards",
+    "headline": "Google’s new Gemini agent takes on Muse and Instinct",
+    "reasons": [
+      "The 'background' paragraph makes claims ('Gemini is one of several assistants with a free plan'; 'practising with one tool matters more than which one you pick') that cite [b2], which is not among the supplied sources. Unsourced facts and opinion are not allowed."
+    ]
+  },
+  {
     "id": "x6ip3w",
     "at": "2026-12-14T18:37:34.088Z",
     "stage": "copy",
