@@ -106,11 +106,26 @@ function Motif({ motif, color }: { motif: CoverMotif; color: string }) {
   }
 }
 
+/** What the reporting rests on: shown as a stamp on the cover (the house "evidence" language). */
+export type CoverEvidence = { outlets: number; official?: boolean };
+
+/** Evidence for a summary or a full article (sources: one entry per report). */
+export function coverEvidence(x: { outlets?: string[]; official?: boolean; sources?: { outlet: string; official: boolean }[] }): CoverEvidence {
+  if (x.sources) return { outlets: new Set(x.sources.map(s => s.outlet)).size, official: x.sources.length > 0 && x.sources.every(s => s.official) };
+  return { outlets: x.outlets?.length ?? 0, official: x.official };
+}
+
+function stampText(e: CoverEvidence, fr: boolean): string {
+  if (e.official) return fr ? "Annonce officielle" : "Company claim";
+  const n = e.outlets;
+  return `${n} source${n > 1 ? "s" : ""}`;
+}
+
 /**
  * `size`: "hero" on the article page and the homepage lead, "card" in grids,
  * "thumb" for the small square next to a headline in a list.
  */
-export function NewsroomCover({ cover, locale, size = "card", className = "", animate = false, label }: {
+export function NewsroomCover({ cover, locale, size = "card", className = "", animate = false, label, evidence }: {
   cover: Cover;
   locale: Locale;
   size?: "hero" | "card" | "thumb";
@@ -119,6 +134,8 @@ export function NewsroomCover({ cover, locale, size = "card", className = "", an
   animate?: boolean;
   /** Footer line in place of "AI Broadsheet · Newsroom summary" (a designed card for another outlet's story). */
   label?: string;
+  /** Sources behind the story, stamped on the cover (not on thumbs). */
+  evidence?: CoverEvidence;
 }) {
   const t = TONE[cover.color] ?? TONE.night;
   const c = cover[locale];
@@ -155,7 +172,14 @@ export function NewsroomCover({ cover, locale, size = "card", className = "", an
           </div>
           <p className="flex items-center justify-between gap-2 font-semibold leading-none" style={{ color: t.soft, fontSize: "clamp(0.6rem, 2.2cqw, 0.78rem)" }}>
             <span>{label ?? `AI Broadsheet · ${fr ? "Résumé de la rédaction" : "Newsroom summary"}`}</span>
-            {illustration && <span className="rounded-full border px-[1.2cqw] py-[0.4cqw]" style={{ borderColor: t.soft }}>{fr ? "Illustration IA" : "AI illustration"}</span>}
+            <span className="flex items-center gap-2">
+              {illustration && <span className="rounded-full border px-[1.2cqw] py-[0.4cqw]" style={{ borderColor: t.soft }}>{fr ? "Illustration IA" : "AI illustration"}</span>}
+              {evidence && evidence.outlets > 0 && (
+                <span className="nr-stamp inline-block -rotate-3 border-2 px-[1.2cqw] py-[0.5cqw] font-black uppercase tracking-[0.08em]" style={{ borderColor: evidence.official ? t.accent : t.ink, color: evidence.official ? t.accent : t.ink }}>
+                  {stampText(evidence, fr)}
+                </span>
+              )}
+            </span>
           </p>
         </div>
       )}
