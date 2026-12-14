@@ -115,7 +115,7 @@ function YoungHome() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <h2 id="passport-strip" className="yl-title text-[1.7rem] sm:text-[2rem] leading-tight">{t("Your lab passport", "Ton passeport du labo")}</h2>
-              <p className="mt-1 text-[1.05rem]">{n === 0 ? t("Finish a game to earn its stamp. Collect all nine!", "Termine un jeu pour obtenir son tampon. Collectionne les neuf!") : t(`${n} of ${ACTIVITIES.length} stamps so far. Nice work!`, `${n} tampons sur ${ACTIVITIES.length} jusqu'ici. Beau travail!`)}</p>
+              <p className="mt-1 text-[1.05rem]">{n === 0 ? t("Finish a game to earn its stamp. Collect them all!", "Termine un jeu pour obtenir son tampon. Collectionne-les tous!") : t(`${n} of ${ACTIVITIES.length} stamps so far. Nice work!`, `${n} tampons sur ${ACTIVITIES.length} jusqu'ici. Beau travail!`)}</p>
             </div>
             <Link to="/labs/young/passport" className="yl-btn yl-tone-sun"><StampIcon className="h-5 w-5" aria-hidden="true" />{t("Open my passport", "Ouvrir mon passeport")}</Link>
           </div>

@@ -14,7 +14,7 @@ import { AiBadge } from "./Trust";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { ZoneHead } from "./PageShell";
-import { NewsroomCover } from "./NewsroomCover";
+import { NewsroomCover, coverEvidence } from "./NewsroomCover";
 import { keepNames, listOutlets } from "./Dispatch";
 import { useLocale } from "@/lib/locale-context";
 import { timeAgo, useNow } from "@/lib/news";
@@ -48,7 +48,7 @@ export function NewsroomCard({ s, size = "card" }: { s: NewsroomSummary; size?: 
         search={fixtureSearch()}
         className="press flex h-full flex-col bg-surface border border-line hover:border-night focus-visible:outline-offset-4"
       >
-        <NewsroomCover cover={s.cover} locale={locale} size="card" />
+        <NewsroomCover cover={s.cover} locale={locale} size="card" evidence={coverEvidence(s)} />
         <div className="flex flex-1 flex-col p-4 sm:p-5">
           <p className="flex items-center gap-2 text-[0.78rem] font-bold">
             <AiBadge kind="summary" />
@@ -110,7 +110,7 @@ export function NewsroomLead({ initial, className = "", title = true, exclude }:
       <div className="grid gap-x-8 gap-y-8 lg:grid-cols-12">
         <article className="group relative lg:col-span-7">
           <Link to="/article/$slug" params={{ slug: lead.slug[locale] }} search={fixtureSearch()} className="block focus-visible:outline-offset-4">
-            <NewsroomCover cover={lead.cover} locale={locale} size="hero" />
+            <NewsroomCover cover={lead.cover} locale={locale} size="hero" evidence={coverEvidence(lead)} />
             <p className="mt-4 flex flex-wrap items-center gap-2 text-[0.8rem] font-bold">
               <AiBadge kind="summary" />
               <span className="text-brass-ink">{FORMAT_LABEL[lead.format]?.[locale]}</span>

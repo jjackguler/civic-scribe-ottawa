@@ -16,6 +16,7 @@ const GAMES: Record<ActivityId, ComponentType> = {
   "privacy-check": lazy(() => import("@/components/young/PrivacyCheck").then(m => ({ default: m.PrivacyCheck }))),
   "chatbot-rules": lazy(() => import("@/components/young/ChatbotRules").then(m => ({ default: m.ChatbotRules }))),
   "career-paths": lazy(() => import("@/components/young/Careers").then(m => ({ default: m.Careers }))),
+  "claim-check": lazy(() => import("@/components/young/ClaimCheck").then(m => ({ default: m.ClaimCheck }))),
 };
 
 export const Route = createFileRoute("/labs/young/$activity")({

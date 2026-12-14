@@ -8,7 +8,7 @@ import { FORMAT_LABEL, type NewsroomSummary } from "@/lib/newsroom-types";
 import { useLocale } from "@/lib/locale-context";
 import { StoryLink, storyKicker } from "./StoryCard";
 import { mmss, originalKind, usePreviewOk } from "./Originals";
-import { NewsroomCover } from "./NewsroomCover";
+import { NewsroomCover, coverEvidence } from "./NewsroomCover";
 import { keepNames, listOutlets } from "./Dispatch";
 import { editorialArtFor } from "@/lib/editorial-art";
 import { HeroMotif } from "./HeroMotif";
@@ -304,7 +304,7 @@ function ArticleStage({ a }: { a: NewsroomSummary }) {
   return (
     <Link to="/article/$slug" params={{ slug: a.slug[locale] }} className="group lead-spread focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass">
       <div className="lead-art relative overflow-hidden bg-night grid place-items-center p-4 sm:p-6">
-        <NewsroomCover cover={a.cover} locale={locale} size="hero" className="hero-in w-full shadow-[0_18px_50px_rgba(0,0,0,0.45)]" />
+        <NewsroomCover cover={a.cover} locale={locale} size="hero" className="hero-in w-full shadow-[0_18px_50px_rgba(0,0,0,0.45)]" evidence={coverEvidence(a)} />
       </div>
       <div className="lead-copy min-w-0 flex">
         <div className="w-full flex flex-col justify-center p-5 sm:p-7 border-l-[4px] border-signal">
