@@ -149,6 +149,8 @@ export type NewsroomSummary = {
   /** Publication times of the reports, oldest first. */
   times: string[];
   storyIds: string[];
+  /** Every report is the company, lab or agency itself (an official release): the cover says "company claim". */
+  official?: boolean;
   cover: Cover;
   words: number;
   en: { headline: string; dek: string; news: string; matters: string };
@@ -169,6 +171,7 @@ export function summarizeArticle(a: NewsroomArticle): NewsroomSummary {
     outlets: [...new Set(a.sources.map(s => s.outlet))],
     times: a.sources.map(s => s.publishedAt).sort(),
     storyIds: a.sources.map(s => s.storyId),
+    official: a.sources.length > 0 && a.sources.every(s => s.official),
     cover: a.cover,
     words: a.words.en,
     en: pick(a.en),

@@ -20,7 +20,7 @@ import { splitMarkers, stripMarkers, type DispatchSource } from "@/lib/dispatch"
 import { BYLINE, FORMAT_LABEL, SECTION_HEADING, type NewsroomArticle, type NewsroomSummary } from "@/lib/newsroom";
 import { deskLabel, deskOfSummary } from "@/lib/desks";
 import type { Locale } from "@/lib/i18n";
-import { NewsroomCover } from "./NewsroomCover";
+import { NewsroomCover, coverEvidence } from "./NewsroomCover";
 import { NewsroomGrid } from "./NewsroomLead";
 import { keepNames, listOutlets } from "./Dispatch";
 import { Chip, DepthSwitch, EaseHeight, Ledger, Listen, ReportError, ThirtySeconds, clock, useDepth } from "./DispatchArticle";
@@ -234,7 +234,7 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
               </div>
             </div>
             <div className="grid gap-4 min-w-0">
-              <NewsroomCover cover={a.cover} locale={locale} size="hero" animate className="ring-1 ring-white/15" />
+              <NewsroomCover cover={a.cover} locale={locale} size="hero" animate className="ring-1 ring-white/15" evidence={coverEvidence(a)} />
               <Listen d={a} audio={false} text={spoken} />
             </div>
           </div>
