@@ -1,5 +1,26 @@
 [
   {
+    "id": "x6ip3w",
+    "at": "2026-12-14T18:37:34.088Z",
+    "stage": "copy",
+    "headline": "Apple’s iOS 27.3 update expands Siri AI",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada.",
+      "Too close to The Verge's wording (\"updates to the safari health and apple tv apps…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Verge's wording (\"to the safari health and apple tv apps on…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "oxi7u5",
+    "at": "2026-12-14T18:37:06.855Z",
+    "stage": "standards",
+    "headline": "Google’s new Gemini agent takes on Muse and Instinct",
+    "reasons": [
+      "The background paragraph states that 'Canada's privacy law already applies to personal information fed into AI tools' and cites [b2], which is not among the supplied sources, so this legal claim is unsupported."
+    ]
+  },
+  {
     "id": "fewol6",
     "at": "2026-12-14T18:07:13.751Z",
     "stage": "standards",

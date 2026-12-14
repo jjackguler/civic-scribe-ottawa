@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-14T06:53:45.382Z",
+  "updatedAt": "2026-12-14T18:38:25.885Z",
   "items": [
+    {
+      "id": "1vz34d8",
+      "slug": {
+        "en": "apple-delays-siri-recap-live-rewind",
+        "fr": "apple-reporte-siri-recap-live-rewind"
+      },
+      "createdAt": "2026-12-14T18:38:25.882Z",
+      "updatedAt": "2026-12-14T18:38:25.882Z",
+      "topic": "responsible",
+      "format": "standard",
+      "outlets": [
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-14T18:16:12.000Z"
+      ],
+      "storyIds": [
+        "1vz34d8"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "circuit",
+        "en": {
+          "kicker": "Apple delays",
+          "big": "Siri Recap",
+          "small": "public release delayed, still in beta"
+        },
+        "fr": {
+          "kicker": "Apple reporte",
+          "big": "Siri Recap",
+          "small": "lancement public reporté, encore en bêta"
+        }
+      },
+      "words": 191,
+      "en": {
+        "headline": "Apple delays public release of Siri Recap and Live Rewind for Apple Watch",
+        "dek": "Apple says it is refining both features and addressing feedback. They remain in developer and public betas, The Verge reports, and it says they would have made some Apple Watch models always-listening.",
+        "news": "Apple is delaying the public release of Siri Recap and Live Rewind, which remain in developer and public betas, The Verge reports.",
+        "matters": "For now, the two features stay with people who use the developer and public betas. The sources do not say when a wider release will come."
+      },
+      "fr": {
+        "headline": "Apple reporte le lancement public de Siri Recap et de Live Rewind pour l'Apple Watch",
+        "dek": "Apple dit peaufiner les deux fonctions et tenir compte des commentaires. Elles restent en bêta, selon The Verge, qui affirme qu'elles auraient rendu certains Apple Watch toujours à l'écoute.",
+        "news": "Apple reporte le lancement public de Siri Recap et de Live Rewind, qui demeurent dans les bêtas pour développeurs et publiques, rapporte The Verge.",
+        "matters": "Pour l'instant, les deux fonctions restent accessibles aux personnes qui utilisent les bêtas pour développeurs et publiques. Les sources n'indiquent pas quand un lancement plus large aura lieu."
+      }
+    },
     {
       "id": "hzubeq",
       "slug": {

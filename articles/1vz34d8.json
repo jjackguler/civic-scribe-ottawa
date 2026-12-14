@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "id": "1vz34d8",
+  "slug": {
+    "en": "apple-delays-siri-recap-live-rewind",
+    "fr": "apple-reporte-siri-recap-live-rewind"
+  },
+  "createdAt": "2026-12-14T18:38:25.882Z",
+  "updatedAt": "2026-12-14T18:38:25.882Z",
+  "topic": "responsible",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Verge",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "publishedAt": "2026-12-14T18:16:12.000Z",
+      "storyId": "1vz34d8",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "circuit",
+    "en": {
+      "kicker": "Apple delays",
+      "big": "Siri Recap",
+      "small": "public release delayed, still in beta"
+    },
+    "fr": {
+      "kicker": "Apple reporte",
+      "big": "Siri Recap",
+      "small": "lancement public reporté, encore en bêta"
+    }
+  },
+  "en": {
+    "headline": "Apple delays public release of Siri Recap and Live Rewind for Apple Watch",
+    "news": "Apple is delaying the public release of Siri Recap and Live Rewind, which remain in developer and public betas, The Verge reports.",
+    "thirty": [
+      "Apple is delaying Siri Recap and Live Rewind.",
+      "The Verge says they would make some Apple Watch models always-listening.",
+      "Apple says it is refining them and addressing feedback."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Apple says it is delaying the public release of Siri Recap and Live Rewind while it continues to refine them and address feedback from customers and the broader community.",
+        "by": "Apple spokesperson Nikki Rothberg",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Apple says, in a newsroom post, that the two features will stay available to people in the developer and public betas.",
+        "by": "Apple",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "When Siri Recap and Live Rewind will reach a public release.",
+      "What specific feedback led to the delay.",
+      "Which changes Apple plans to make to the features."
+    ],
+    "matters": "For now, the two features stay with people who use the developer and public betas. The sources do not say when a wider release will come.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Apple has put off releasing two new watch features, called Siri Recap and Live Rewind, to the general public. [s1] The Verge says they would let some Apple Watch models listen all the time. [s1]",
+        "Apple says it wants to improve them and respond to feedback first. [s1] People who test early software versions, called betas, can still try them. [s1]"
+      ],
+      "standard": [
+        "Apple is delaying the public release of Siri Recap and Live Rewind, according to The Verge. [s1]",
+        "The Verge says the two features would have let the Apple Watch Series 12 and Ultra 4 work as always-listening devices. [s1] They were originally slated to arrive this year. [s1]",
+        "Apple spokesperson Nikki Rothberg gave The Verge an official statement. In it, Apple says it is delaying the public release while it continues to refine the features and address feedback from customers and the broader community. [s1]",
+        "The Verge also says a newsroom post from Apple confirms the features stay available in the developer and public betas. [s1] The Verge describes Live Rewind as showing a written record of the last 15 seconds that does not say who spoke. [s1]",
+        "The sources do not say when a public release will happen, what feedback Apple received, or what it will change. [s1]",
+        "Apple does not name specific concerns in the excerpt. [s1] Always-listening features raise questions for people about when a device is recording or transcribing speech, but the sources do not detail any such concerns.",
+        "For now, the features reach only people who choose to use the developer or public betas. [s1]"
+      ],
+      "expert": [
+        "Apple spokesperson Nikki Rothberg's statement says the company is delaying public release of Siri Recap and Live Rewind to refine them and address feedback. [s1] An Apple newsroom post confirms continued availability in developer and public betas. [s1]",
+        "The Verge describes the features as targeting Apple Watch Series 12 and Ultra 4. [s1] It says Live Rewind shows a written record of the last 15 seconds that does not say who spoke. [s1]"
+      ]
+    },
+    "seoTitle": "Apple delays Siri Recap and Live Rewind for Apple Watch",
+    "dek": "Apple says it is refining both features and addressing feedback. They remain in developer and public betas, The Verge reports, and it says they would have made some Apple Watch models always-listening.",
+    "metaDescription": "Apple delays the public release of Siri Recap and Live Rewind. Both stay in developer and public betas while Apple says it refines them.",
+    "keywords": [
+      "siri recap",
+      "live rewind",
+      "apple watch always-listening",
+      "apple watch series 12",
+      "apple beta features"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Apple is delaying the public release of Siri Recap and Live Rewind, according to The Verge. [s1]",
+          "The Verge says the two features would have let the Apple Watch Series 12 and Ultra 4 work as always-listening devices. [s1] They were originally slated to arrive this year. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Apple spokesperson Nikki Rothberg gave The Verge an official statement. In it, Apple says it is delaying the public release while it continues to refine the features and address feedback from customers and the broader community. [s1]",
+          "The Verge also says a newsroom post from Apple confirms the features stay available in the developer and public betas. [s1] The Verge describes Live Rewind as showing a written record of the last 15 seconds that does not say who spoke. [s1]",
+          "The sources do not say when a public release will happen, what feedback Apple received, or what it will change. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Apple does not name specific concerns in the excerpt. [s1] Always-listening features raise questions for people about when a device is recording or transcribing speech, but the sources do not detail any such concerns.",
+          "For now, the features reach only people who choose to use the developer or public betas. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When will Siri Recap and Live Rewind be released publicly?",
+        "a": "The sources do not say when a public release will happen. Apple says it is delaying the public release while it continues to refine the features."
+      },
+      {
+        "q": "Where can people use the two features now?",
+        "a": "They remain available in the developer and public betas, according to a newsroom post from Apple that The Verge cites."
+      },
+      {
+        "q": "What does Live Rewind show?",
+        "a": "According to The Verge, Live Rewind shows a written record of the last 15 seconds that does not say who spoke."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Apple reporte le lancement public de Siri Recap et de Live Rewind pour l'Apple Watch",
+    "news": "Apple reporte le lancement public de Siri Recap et de Live Rewind, qui demeurent dans les bêtas pour développeurs et publiques, rapporte The Verge.",
+    "thirty": [
+      "Apple reporte Siri Recap et Live Rewind.",
+      "Selon The Verge, ces fonctions rendraient certains modèles d'Apple Watch toujours à l'écoute.",
+      "Apple dit les peaufiner et tenir compte des commentaires."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Apple affirme reporter le lancement public de Siri Recap et de Live Rewind pendant qu'elle continue de les peaufiner et de tenir compte des commentaires de la clientèle et de la communauté en général.",
+        "by": "Nikki Rothberg, porte-parole d'Apple",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Apple affirme, dans un billet de sa salle de presse, que les deux fonctions resteront offertes aux participants des bêtas pour développeurs et publiques.",
+        "by": "Apple",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "La date à laquelle Siri Recap et Live Rewind seront lancées publiquement.",
+      "Les commentaires précis qui ont mené au report.",
+      "Les changements qu'Apple compte apporter aux fonctions."
+    ],
+    "matters": "Pour l'instant, les deux fonctions restent accessibles aux personnes qui utilisent les bêtas pour développeurs et publiques. Les sources n'indiquent pas quand un lancement plus large aura lieu.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Apple a repoussé le lancement de deux nouvelles fonctions de montre, Siri Recap et Live Rewind, auprès du grand public. [s1] Selon The Verge, elles permettraient à certains modèles d'Apple Watch d'écouter en tout temps. [s1]",
+        "Apple dit vouloir d'abord les améliorer et répondre aux commentaires. [s1] Les personnes qui testent des versions préliminaires du logiciel, appelées bêtas, peuvent toujours les essayer. [s1]"
+      ],
+      "standard": [
+        "Apple reporte le lancement public de Siri Recap et de Live Rewind, selon The Verge. [s1]",
+        "The Verge indique que les deux fonctions auraient permis à l'Apple Watch Series 12 et à l'Ultra 4 de fonctionner comme des appareils toujours à l'écoute. [s1] Elles devaient initialement arriver cette année. [s1]",
+        "Nikki Rothberg, porte-parole d'Apple, a transmis une déclaration officielle à The Verge. Apple y affirme reporter le lancement public pendant qu'elle continue de peaufiner les fonctions et de tenir compte des commentaires de la clientèle et de la communauté en général. [s1]",
+        "The Verge ajoute qu'un billet de la salle de presse d'Apple confirme que les fonctions restent offertes dans les bêtas pour développeurs et publiques. [s1] Selon The Verge, Live Rewind affiche une transcription des 15 dernières secondes, sans indiquer qui a parlé. [s1]",
+        "Les sources ne précisent ni la date d'un lancement public, ni les commentaires reçus par Apple, ni les modifications prévues. [s1]",
+        "L'extrait ne nomme aucune préoccupation précise d'Apple. [s1] Les fonctions toujours à l'écoute soulèvent des questions sur les moments où un appareil enregistre ou transcrit la parole, mais les sources ne détaillent aucune inquiétude de ce genre.",
+        "Pour l'instant, les fonctions ne rejoignent que les personnes qui choisissent d'utiliser les bêtas pour développeurs ou publiques. [s1]"
+      ],
+      "expert": [
+        "Dans sa déclaration, Nikki Rothberg, porte-parole d'Apple, indique que l'entreprise reporte le lancement public de Siri Recap et de Live Rewind afin de les peaufiner et de tenir compte des commentaires. [s1] Un billet de la salle de presse d'Apple confirme leur disponibilité continue dans les bêtas pour développeurs et publiques. [s1]",
+        "The Verge présente les fonctions comme destinées à l'Apple Watch Series 12 et à l'Ultra 4. [s1] Il précise que Live Rewind affiche une transcription des 15 dernières secondes, sans attribution des propos. [s1]"
+      ]
+    },
+    "seoTitle": "Apple reporte Siri Recap et Live Rewind sur Apple Watch",
+    "dek": "Apple dit peaufiner les deux fonctions et tenir compte des commentaires. Elles restent en bêta, selon The Verge, qui affirme qu'elles auraient rendu certains Apple Watch toujours à l'écoute.",
+    "metaDescription": "Apple reporte le lancement public de Siri Recap et Live Rewind. Les deux fonctions restent en bêta pendant qu'Apple dit les peaufiner.",
+    "keywords": [
+      "siri recap",
+      "live rewind",
+      "apple watch écoute permanente",
+      "bêta publique apple",
+      "apple watch series 12"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Apple reporte le lancement public de Siri Recap et de Live Rewind, selon The Verge. [s1]",
+          "The Verge indique que les deux fonctions auraient permis à l'Apple Watch Series 12 et à l'Ultra 4 de fonctionner comme des appareils toujours à l'écoute. [s1] Elles devaient initialement arriver cette année. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Nikki Rothberg, porte-parole d'Apple, a transmis une déclaration officielle à The Verge. Apple y affirme reporter le lancement public pendant qu'elle continue de peaufiner les fonctions et de tenir compte des commentaires de la clientèle et de la communauté en général. [s1]",
+          "The Verge ajoute qu'un billet de la salle de presse d'Apple confirme que les fonctions restent offertes dans les bêtas pour développeurs et publiques. [s1] Selon The Verge, Live Rewind affiche une transcription des 15 dernières secondes, sans indiquer qui a parlé. [s1]",
+          "Les sources ne précisent ni la date d'un lancement public, ni les commentaires reçus par Apple, ni les modifications prévues. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "L'extrait ne nomme aucune préoccupation précise d'Apple. [s1] Les fonctions toujours à l'écoute soulèvent des questions sur les moments où un appareil enregistre ou transcrit la parole, mais les sources ne détaillent aucune inquiétude de ce genre.",
+          "Pour l'instant, les fonctions ne rejoignent que les personnes qui choisissent d'utiliser les bêtas pour développeurs ou publiques. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quand Siri Recap et Live Rewind seront-ils lancés publiquement?",
+        "a": "Les sources ne précisent pas de date. Apple affirme reporter le lancement public pendant qu'elle continue de peaufiner les fonctions."
+      },
+      {
+        "q": "Où peut-on utiliser ces deux fonctions maintenant?",
+        "a": "Elles restent offertes dans les bêtas pour développeurs et publiques, selon un billet de la salle de presse d'Apple cité par The Verge."
+      },
+      {
+        "q": "Qu'affiche Live Rewind?",
+        "a": "Selon The Verge, Live Rewind affiche une transcription des 15 dernières secondes, sans indiquer qui a parlé."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 191,
+    "fr": 203
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T18:37:42.500Z",
+      "verdict": "done",
+      "notes": [
+        "213 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T18:37:58.114Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"The two features will not reach most Apple Watch users yet.\".",
+        "Too close to The Verge's wording (\"still be available in the developer and public betas…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T18:38:02.243Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'matters' bullet says always-listening features 'raise questions for people about when a device is recording or transcribing speech.' The sources don't say this. Either attribute it to a named source or present it as the newsroom's general observation rather than a finding.",
+        "The sources are a single truncated excerpt from The Verge. Consider stating in the article that the excerpt is partial and that Apple's newsroom post was not reviewed directly.",
+        "The dek says the features 'would have made some Apple Watch models always-listening devices.' The source says they 'would've let users turn' the watches into always-listening devices. Use the source's wording to keep the attribution precise."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T18:38:13.893Z",
+      "verdict": "pass",
+      "notes": [
+        "203 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T18:38:22.764Z",
+      "verdict": "done",
+      "notes": [
+        "en: Apple delays Siri Recap and Live Rewind for Apple Watch (55)",
+        "fr: Apple reporte Siri Recap et Live Rewind sur Apple Watch (55)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T18:38:25.882Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/circuit \"Siri Recap\""
+      ]
+    }
+  ]
+}
