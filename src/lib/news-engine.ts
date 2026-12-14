@@ -475,7 +475,9 @@ async function buildPayload(fetchFeeds = true): Promise<NewsPayload> {
   all.filter(s => !s.gov && s.kind !== "trending" && s.kind !== "beat").slice(0, 160).forEach(s => keep.add(s));
   // Per-source display rights (rights.ts) are applied again here, so a source cache filled
   // before a rights change can never show an excerpt or photo the source no longer allows.
-  const stories = all.filter(s => keep.has(s)).map(applyDisplay);
+  // The newsroom's private read (useNewsroomExcerpts) keeps the feed text: it is reporting the desks
+  // write from, never shown on the site. Stripping it here left every lead at 0 characters of excerpt.
+  const stories = all.filter(s => keep.has(s)).map(s => (g.__mwExcerptMax ? s : applyDisplay(s)));
 
   // Fill missing photos from the publisher's own og:image, newest first.
   const og = (g.__ogCache ??= new Map());

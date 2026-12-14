@@ -304,8 +304,12 @@ async function researchThin(m: Models, skipped: Skip[], d: Directives, today: st
   const key = env("ANTHROPIC_API_KEY");
   if (!key || perRun === 0 || daily === 0 || want <= 0) return out;
   const book = await loadResearchLog(STORE, today);
-  const room = Math.min(perRun, want, daily - book.count);
-  if (room <= 0) { log(`Web research: daily cap reached (${book.count} of ${daily}).`); return out; }
+  if (daily - book.count <= 0) { log(`Web research: daily cap reached (${book.count} of ${daily}).`); return out; }
+  // Spread the day's research over the day instead of spending it all in the first hour after the
+  // UTC day starts (19:00-20:00 Toronto), which left the desk with nothing to write the rest of the day.
+  const paced = researchPace(daily, new Date());
+  const room = Math.min(perRun, want, daily - book.count, paced - book.count);
+  if (room <= 0) { log(`Web research: paced (${book.count} of ${daily} used; ${paced} allowed by this hour UTC).`); return out; }
   const score = (s: Story) => (s.region === "canada" ? 2 : 0) + (focusHits(`${s.title} ${s.summary ?? ""}`, d).length ? 1 : 0);
   const thin = skipped
     .filter(s => s.lead && s.why.startsWith("too little reporting") && !book.at[s.id] && !NOT_AN_EVENT.test(s.title))
@@ -326,6 +330,12 @@ async function researchThin(m: Models, skipped: Skip[], d: Directives, today: st
     if (r.stories.length) out.set(s.id, r.stories);
   }
   return out;
+}
+
+/** Research calls allowed so far today (UTC): the daily cap shared evenly across the 24 hours, rounded up. */
+export function researchPace(daily: number, now: Date): number {
+  const hour = now.getUTCHours() + now.getUTCMinutes() / 60;
+  return Math.min(daily, Math.ceil((daily * (hour + 1)) / 24));
 }
 
 async function finish(m: Models) {
