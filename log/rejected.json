@@ -1,5 +1,28 @@
 [
   {
+    "id": "xoakj2",
+    "at": "2026-12-14T17:06:57.007Z",
+    "stage": "standards",
+    "headline": "Gemini AI is getting a Muse-like agentic makeover",
+    "reasons": [
+      "The 'known' section includes the line 'Clear instructions tend to give better results from any assistant' and cites [s1], but The Verge excerpt says nothing about prompting or assistant results. This is an unsupported claim with a false attribution.",
+      "The 'background' section states 'Vague questions get vague answers...' and cites [b1], a source that was not supplied, so the claim cannot be checked against the sources."
+    ]
+  },
+  {
+    "id": "fhou53",
+    "at": "2026-12-14T17:06:34.154Z",
+    "stage": "copy",
+    "headline": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "reasons": [
+      "Not in the sources (names or numbers): 0.4.",
+      "Too close to Microsoft Research's wording (\"ai safety may depend on more than a model s ability to…\") in \"matters\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): denial not in the sources: \"Microsoft Research suggests that keeping AI safe may take more than teaching a m\".",
+      "Too close to Microsoft Research's wording (\"0 04 0 39 of the weights that removed refusal behavior from…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1htj903",
     "at": "2026-12-14T16:36:32.388Z",
     "stage": "reporter",
