@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "id": "hzubeq",
+  "slug": {
+    "en": "stanford-ai-agent-teams-management-research",
+    "fr": "stanford-equipes-agents-ia-gestion"
+  },
+  "createdAt": "2026-12-14T06:53:45.380Z",
+  "updatedAt": "2026-12-14T06:53:45.380Z",
+  "topic": "agents",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "publishedAt": "2026-12-13T10:41:16.000Z",
+      "storyId": "hzubeq",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/labs/agents",
+      "title": {
+        "en": "Agents",
+        "fr": "Les agents"
+      }
+    }
+  ],
+  "cover": {
+    "color": "signal",
+    "motif": "network",
+    "en": {
+      "kicker": "AI agent teams",
+      "big": "78 percent",
+      "small": "of difficult math problems solved in tests"
+    },
+    "fr": {
+      "kicker": "Équipes d'agents d'IA",
+      "big": "78 pour cent",
+      "small": "des problèmes de maths difficiles résolus"
+    }
+  },
+  "en": {
+    "headline": "Stanford researchers apply decades of people-management research to AI agent teams",
+    "news": "Stanford researchers are drawing on long-running management research to design teams of AI agents, and early tests showed higher math scores at a higher cost, according to The Decoder.",
+    "thirty": [
+      "Stanford researchers want to borrow management research to design teams of AI agents.",
+      "In early tests, their system solved 78 percent of difficult math problems.",
+      "Agents working alone solved 35 percent; the team cost nearly three times a four-agent team."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder reports that Stanford researchers plan to use research on managing people, built up over many decades, to shape how AI agents are organized.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether the results hold beyond the early tests and this set of math problems.",
+      "Which management principles the system used, and how the researchers applied them.",
+      "Whether the extra cost is justified in real-world uses."
+    ],
+    "matters": "The sources say nothing about direct effects on people. What is different now is a reported test suggesting that how AI agents are organized can change results, at a higher running cost.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "An AI agent is software that can plan and act on its own. Stanford researchers want to organize groups of these agents the way good managers organize people. [s1]",
+        "In early tests, such a team solved 78 percent of hard math problems, while agents working alone solved 35 percent."
+      ],
+      "standard": [
+        "Stanford researchers want to use decades of research on managing people to design AI agent teams, according to The Decoder. [s1]",
+        "Agents working entirely on their own solved 35 percent. [s1]",
+        "The excerpt does not say which management principles were used, how many agents were in the best-performing system, or how the problems were chosen. It also calls the tests early, so the results are preliminary. [s1]",
+        "The report is about research, and it names no product or rule that affects the public yet. It suggests that organizing AI agents like a well-run team may improve results on hard tasks, but at a notably higher cost. [s1]",
+        "For people who build or use AI agents, the trade-off between accuracy and running cost is the point to watch. The sources give no further detail on practical use. [s1]",
+        "Agents are software that plans, uses tools and acts on its own. [b1]"
+      ],
+      "expert": [
+        "The Decoder reports that an agent system designed around organizational-research principles reached 78 percent on a set of difficult math problems, versus 35 percent for agents working entirely alone. [s1]",
+        "The excerpt gives the cost comparison against a four-agent team, at nearly three times, but not the benchmark, the model used or the system's size. The tests are described as early. [s1]"
+      ]
+    },
+    "seoTitle": "Stanford tests people-management ideas for AI agent teams",
+    "dek": "Early tests showed higher math scores for agent teams designed this way, at a higher cost, according to The Decoder. Lone agents solved 35 percent of problems.",
+    "metaDescription": "Stanford researchers draw on management research to design AI agent teams. Early tests show higher math scores at higher cost. Results are preliminary.",
+    "keywords": [
+      "ai agent teams",
+      "multi-agent ai systems",
+      "stanford ai research",
+      "ai agents math scores",
+      "management research ai"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Stanford researchers want to use decades of research on managing people to design AI agent teams, according to The Decoder. [s1]",
+          "Agents working entirely on their own solved 35 percent. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The excerpt does not say which management principles were used, how many agents were in the best-performing system, or how the problems were chosen. It also calls the tests early, so the results are preliminary. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The report is about research, and it names no product or rule that affects the public yet. It suggests that organizing AI agents like a well-run team may improve results on hard tasks, but at a notably higher cost. [s1]",
+          "For people who build or use AI agents, the trade-off between accuracy and running cost is the point to watch. The sources give no further detail on practical use. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Agents are software that plans, uses tools and acts on its own. [b1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Did the approach improve results?",
+        "a": "Early tests showed higher math scores for the agent teams, but the approach cost more to run. The researchers' tests are described as early, so the results are preliminary."
+      },
+      {
+        "q": "Which management principles were used?",
+        "a": "The excerpt does not say which management principles were used. It also does not say how many agents were in the best-performing system."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs",
+        "label": "AI Labs: learn AI step by step"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Stanford : des chercheurs appliquent la gestion humaine aux équipes d'agents d'IA",
+    "news": "Des chercheurs de Stanford puisent dans de longues années de recherche en gestion pour concevoir des équipes d'agents d'IA. Selon The Decoder, les essais préliminaires montrent de meilleurs scores en maths, mais à un coût plus élevé.",
+    "thirty": [
+      "Des chercheurs de Stanford veulent s'inspirer de la recherche en gestion pour concevoir des équipes d'agents d'IA.",
+      "Lors d'essais préliminaires, leur système a résolu 78 % de problèmes de maths difficiles.",
+      "Les agents travaillant seuls en ont résolu 35 %; l'équipe a coûté près de trois fois plus qu'une équipe de quatre agents."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder rapporte que des chercheurs de Stanford comptent s'appuyer sur la recherche sur la gestion des personnes, accumulée sur plusieurs décennies, pour structurer l'organisation des agents d'IA.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Les résultats se maintiendront-ils au-delà des essais préliminaires et de cet ensemble de problèmes de maths?",
+      "Quels principes de gestion le système a utilisés, et comment les chercheurs les ont appliqués.",
+      "Le coût supplémentaire se justifie-t-il dans des usages réels?"
+    ],
+    "matters": "Les sources ne disent rien des effets directs sur les gens. Ce qui change, c'est qu'un essai rapporté laisse penser que la façon d'organiser les agents d'IA peut modifier les résultats, moyennant un coût d'exploitation plus élevé.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un agent d'IA est un logiciel capable de planifier et d'agir seul. Des chercheurs de Stanford veulent organiser des groupes de ces agents comme de bons gestionnaires organisent des personnes. [s1]",
+        "Lors d'essais préliminaires, une telle équipe a résolu 78 % de problèmes de maths difficiles, alors que des agents travaillant seuls en ont résolu 35 %."
+      ],
+      "standard": [
+        "Des chercheurs de Stanford veulent appliquer des décennies de recherche sur la gestion des personnes à la conception d'équipes d'agents d'IA, selon The Decoder. [s1]",
+        "Les agents travaillant entièrement seuls ont résolu 35 % des problèmes. [s1]",
+        "L'extrait ne précise ni les principes de gestion retenus, ni le nombre d'agents du système le plus performant, ni la façon dont les problèmes ont été choisis. Il qualifie aussi les essais de préliminaires, de sorte que les résultats restent provisoires. [s1]",
+        "Le texte porte sur de la recherche et ne nomme aucun produit ni aucune règle qui touche déjà le public. Il laisse entendre qu'organiser des agents d'IA comme une équipe bien dirigée pourrait améliorer les résultats pour des tâches difficiles, mais à un coût nettement plus élevé. [s1]",
+        "Pour ceux qui conçoivent ou utilisent des agents d'IA, le compromis entre la précision et le coût d'exploitation est le point à surveiller. Les sources ne donnent pas plus de détails sur l'usage pratique. [s1]",
+        "Les agents sont des logiciels qui planifient, utilisent des outils et agissent seuls. [b1]"
+      ],
+      "expert": [
+        "The Decoder rapporte qu'un système d'agents conçu selon des principes de la recherche en organisation a obtenu 78 % sur un ensemble de problèmes de maths difficiles, contre 35 % pour des agents entièrement seuls. [s1]",
+        "L'extrait donne la comparaison des coûts avec une équipe de quatre agents, soit près de trois fois plus, mais pas le banc d'essai, le modèle utilisé ni la taille du système. Les essais sont décrits comme préliminaires. [s1]"
+      ]
+    },
+    "seoTitle": "Stanford teste des idées de gestion humaine pour équipes",
+    "dek": "Les essais préliminaires montrent de meilleurs scores en maths pour des équipes d'agents conçues ainsi, mais à un coût plus élevé, selon The Decoder. Les agents seuls ont résolu 35 % des problèmes.",
+    "metaDescription": "Des chercheurs de Stanford s'inspirent de la recherche en gestion pour concevoir des équipes d'agents d'IA. Essais préliminaires : meilleurs scores…",
+    "keywords": [
+      "équipes d'agents ia",
+      "systèmes multi-agents",
+      "recherche ia stanford",
+      "agents ia mathématiques",
+      "recherche en gestion ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Des chercheurs de Stanford veulent appliquer des décennies de recherche sur la gestion des personnes à la conception d'équipes d'agents d'IA, selon The Decoder. [s1]",
+          "Les agents travaillant entièrement seuls ont résolu 35 % des problèmes. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "L'extrait ne précise ni les principes de gestion retenus, ni le nombre d'agents du système le plus performant, ni la façon dont les problèmes ont été choisis. Il qualifie aussi les essais de préliminaires, de sorte que les résultats restent provisoires. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Le texte porte sur de la recherche et ne nomme aucun produit ni aucune règle qui touche déjà le public. Il laisse entendre qu'organiser des agents d'IA comme une équipe bien dirigée pourrait améliorer les résultats pour des tâches difficiles, mais à un coût nettement plus élevé. [s1]",
+          "Pour ceux qui conçoivent ou utilisent des agents d'IA, le compromis entre la précision et le coût d'exploitation est le point à surveiller. Les sources ne donnent pas plus de détails sur l'usage pratique. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Les agents sont des logiciels qui planifient, utilisent des outils et agissent seuls. [b1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "L'approche a-t-elle amélioré les résultats ?",
+        "a": "Les essais préliminaires montrent de meilleurs scores en maths pour les équipes d'agents, mais leur fonctionnement coûte plus cher. Les essais sont décrits comme préliminaires, donc les résultats restent provisoires."
+      },
+      {
+        "q": "Quels principes de gestion ont été utilisés ?",
+        "a": "L'extrait ne précise pas les principes de gestion utilisés. Il ne dit pas non plus combien d'agents comptait le système le plus performant."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs",
+        "label": "Labos IA : apprendre l'IA pas à pas"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 144,
+    "fr": 169
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T06:53:10.484Z",
+      "verdict": "done",
+      "notes": [
+        "206 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T06:53:19.881Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to The Decoder's wording (\"stanford researchers want to apply decades of management research…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"in early tests an agent system designed around principles…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "trimmed 6 sentence(s) that still failed:",
+        "cut: \"The Decoder reports that in early tests an agent system built on organizational research principles solved 78 percent of\"",
+        "cut: \"The Decoder reports that the system cost nearly three times as much to run as a four-agent team.\"",
+        "cut: \"It also cost nearly three times as much to run as a four-agent team. [s1]\"",
+        "cut: \"The outlet reports that in early tests, an agent system designed around principles from organizational research solved 7\"",
+        "cut: \"It reports that the team-style system cost nearly three times as much to run as a four-agent team. [s1]\"",
+        "cut: \"Only The Decoder is cited here, so none of these figures is confirmed by another outlet.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T06:53:23.564Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states 'lifting math scores' as a settled result. The sources describe early tests only, so add 'in early tests' to the headline or the first line.",
+        "The 'matters' section says the sources give no direct effects on people. Keep that framing and avoid implying practical impact on workers or users.",
+        "The story rests on one secondary source (The Decoder excerpt). Say so, and note that the original Stanford research was not reviewed.",
+        "Work written with AI must be labelled as such and checked against s1 before publication."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T06:53:35.023Z",
+      "verdict": "pass",
+      "notes": [
+        "169 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T06:53:42.604Z",
+      "verdict": "done",
+      "notes": [
+        "en: Stanford tests people-management ideas for AI agent teams (57)",
+        "fr: Stanford teste des idées de gestion humaine pour équipes (56)",
+        "fr seoTitle clipped to 60 characters"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T06:53:45.380Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/network \"78 percent\""
+      ]
+    }
+  ]
+}

@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-14T00:36:46.468Z",
+  "updatedAt": "2026-12-14T06:53:45.382Z",
   "items": [
+    {
+      "id": "hzubeq",
+      "slug": {
+        "en": "stanford-ai-agent-teams-management-research",
+        "fr": "stanford-equipes-agents-ia-gestion"
+      },
+      "createdAt": "2026-12-14T06:53:45.380Z",
+      "updatedAt": "2026-12-14T06:53:45.380Z",
+      "topic": "agents",
+      "format": "numbers",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-13T10:41:16.000Z"
+      ],
+      "storyIds": [
+        "hzubeq"
+      ],
+      "cover": {
+        "color": "signal",
+        "motif": "network",
+        "en": {
+          "kicker": "AI agent teams",
+          "big": "78 percent",
+          "small": "of difficult math problems solved in tests"
+        },
+        "fr": {
+          "kicker": "Équipes d'agents d'IA",
+          "big": "78 pour cent",
+          "small": "des problèmes de maths difficiles résolus"
+        }
+      },
+      "words": 144,
+      "en": {
+        "headline": "Stanford researchers apply decades of people-management research to AI agent teams",
+        "dek": "Early tests showed higher math scores for agent teams designed this way, at a higher cost, according to The Decoder. Lone agents solved 35 percent of problems.",
+        "news": "Stanford researchers are drawing on long-running management research to design teams of AI agents, and early tests showed higher math scores at a higher cost, according to The Decoder.",
+        "matters": "The sources say nothing about direct effects on people. What is different now is a reported test suggesting that how AI agents are organized can change results, at a higher running cost."
+      },
+      "fr": {
+        "headline": "Stanford : des chercheurs appliquent la gestion humaine aux équipes d'agents d'IA",
+        "dek": "Les essais préliminaires montrent de meilleurs scores en maths pour des équipes d'agents conçues ainsi, mais à un coût plus élevé, selon The Decoder. Les agents seuls ont résolu 35 % des problèmes.",
+        "news": "Des chercheurs de Stanford puisent dans de longues années de recherche en gestion pour concevoir des équipes d'agents d'IA. Selon The Decoder, les essais préliminaires montrent de meilleurs scores en maths, mais à un coût plus élevé.",
+        "matters": "Les sources ne disent rien des effets directs sur les gens. Ce qui change, c'est qu'un essai rapporté laisse penser que la façon d'organiser les agents d'IA peut modifier les résultats, moyennant un coût d'exploitation plus élevé."
+      }
+    },
     {
       "id": "u9o8n2",
       "slug": {
