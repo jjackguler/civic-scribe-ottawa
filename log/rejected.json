@@ -1,5 +1,27 @@
 [
   {
+    "id": "1htj903",
+    "at": "2026-12-14T16:36:32.388Z",
+    "stage": "reporter",
+    "headline": "The PlayStation 5 and PS5 Pro are back in stock",
+    "reasons": [
+      "skip: Consumer game-console restock and shopping news with no AI angle or Canadian focus; one short excerpt cannot support 120 words of relevant reporting."
+    ]
+  },
+  {
+    "id": "c3cuco",
+    "at": "2026-12-14T16:36:31.317Z",
+    "stage": "copy",
+    "headline": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada, Readers.",
+      "Too close to The Decoder's wording (\"v4 1 flash with parallel tool calls that it…\") in \"news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): People.",
+      "Too close to The Decoder's wording (\"the model still trails the leading proprietary models by…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1w1rwcx",
     "at": "2026-12-14T15:37:58.153Z",
     "stage": "standards",
