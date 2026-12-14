@@ -12,7 +12,7 @@ const PHASES: { date: Bi; items: Bi[] }[] = [
     { en: "Clear consent and privacy policy", fr: "Consentement clair et politique" },
     { en: "Privacy impact assessments", fr: "Évaluations des facteurs relatifs à la vie privée" },
     { en: "Told about automated decisions", fr: "Informé des décisions automatisées" },
-    { en: "Tracking off by default", fr: "Suivi désactivé par défaut" },
+    { en: "Profiling and location off by default", fr: "Profilage et localisation désactivés par défaut" },
     { en: "Fines up to $25M or 4%", fr: "Amendes jusqu'à 25 M$ ou 4 %" },
   ] },
   { date: { en: "Sept. 22, 2024", fr: "22 sept. 2024" }, items: [{ en: "Right to take your data with you (portability)", fr: "Droit d'obtenir vos données (portabilité)" }] },
@@ -23,7 +23,7 @@ export function Loi25Timeline({ step }: FigureProps) {
   const shown = Math.min(step, PHASES.length);
   return (
     <div className="font-sans">
-      <p className="text-[0.8rem] font-bold uppercase tracking-[0.12em] text-[#56635F]">{locale === "fr" ? "La Loi 25 est entrée en vigueur en trois vagues" : "Law 25 came into force in three waves"}</p>
+      <p className="text-[0.8rem] font-bold uppercase tracking-[0.12em] text-[#56635F]">{locale === "fr" ? "Adoptée en 2021, en vigueur en trois vagues" : "Adopted in 2021, in force in three waves"}</p>
       <ol className="list-none p-0 m-0 relative mt-4 grid gap-4 sm:grid-cols-4 sm:gap-3">
         <span aria-hidden="true" className="absolute left-[7px] top-1 bottom-1 w-[3px] bg-[#0B2A2F] sm:left-0 sm:right-0 sm:top-[7px] sm:bottom-auto sm:h-[3px] sm:w-auto" />
         {PHASES.map((ph, i) => {

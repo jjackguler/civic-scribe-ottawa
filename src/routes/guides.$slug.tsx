@@ -22,7 +22,7 @@ export const Route = createFileRoute("/guides/$slug")({
     return seoHead(match, {
       title: h.seoTitle, description: h.description, type: "article",
       publishedTime: h.published, modifiedTime: h.updated,
-      breadcrumbs: [{ name: { en: "Guides", fr: "Guides" }, path: "/glossary" }, { name: h.title, path: `/guides/${h.slug}` }],
+      breadcrumbs: [{ name: { en: "Guides", fr: "Guides" }, path: "/guides" }, { name: h.title, path: `/guides/${h.slug}` }],
       jsonLd: locale => [
         { "@context": "https://schema.org", "@type": "Article", headline: h.title[locale], description: h.description[locale], datePublished: h.published, dateModified: h.updated, author: { "@type": "Organization", name: SITE.name }, publisher: { "@type": "Organization", name: SITE.name } },
         ...(h.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: h.faq.map(f => ({ "@type": "Question", name: f.q[locale], acceptedAnswer: { "@type": "Answer", text: plainText(f.a[locale]) } })) }] : []),

@@ -93,8 +93,8 @@ export const HUB: Hub = {
       h: { en: "What never to put in a prompt", fr: "Ce qu'il ne faut jamais mettre dans une requête" },
       blocks: [
         { k: "p", t: {
-          en: "Prompts are stored by the provider and may be read by reviewers or used for training, depending on your settings. Treat a prompt like a postcard.",
-          fr: "Les requêtes sont conservées par le fournisseur et peuvent être lues par des réviseurs ou servir à l'entraînement, selon vos réglages. Traitez une requête comme une carte postale.",
+          en: "Depending on the provider, the product and your settings, prompts can be stored, reviewed for safety or used to train future models. Policies change, so check your tool's current privacy page. Until then, treat a prompt like a postcard.",
+          fr: "Selon le fournisseur, le produit et vos réglages, les requêtes peuvent être conservées, examinées pour des raisons de sécurité ou servir à entraîner de futurs modèles. Les politiques changent : vérifiez la page de confidentialité actuelle de votre outil. D'ici là, traitez une requête comme une carte postale.",
         } },
         { k: "ul", items: [
           { en: "Passwords, bank or card numbers, SIN or health card numbers.", fr: "Mots de passe, numéros de banque ou de carte, NAS ou numéro d'assurance maladie." },
@@ -119,6 +119,10 @@ export const HUB: Hub = {
       a: { en: "French speakers often say \"prompt\". The Office québécois de la langue française recommends \"requête\" or \"invite\", and calls prompt engineering \"rédactique\".", fr: "On dit souvent « prompt ». L'Office québécois de la langue française recommande « requête » ou « invite », et appelle l'ingénierie de requête la « rédactique »." } },
     { q: { en: "Do longer prompts always work better?", fr: "Une requête plus longue est-elle toujours meilleure?" },
       a: { en: "No. Useful detail helps; padding doesn't. A short prompt with the right context beats a long one full of filler.", fr: "Non. Le détail utile aide; le remplissage, non. Une requête courte avec le bon contexte vaut mieux qu'une longue pleine de remplissage." } },
+    { q: { en: "How do I write a good AI prompt?", fr: "Comment écrire un bon prompt?" },
+      a: { en: "Say the task, give the context, explain the goal and ask for a format. Then read the answer and follow up with one change at a time, such as \"shorter\" or \"add an example\".", fr: "Précisez la tâche, donnez le contexte, expliquez le but et demandez un format. Lisez ensuite la réponse et relancez avec un changement à la fois, comme « plus court » ou « ajoute un exemple »." } },
+    { q: { en: "Is a prompt the same as a question?", fr: "Un prompt, est-ce la même chose qu'une question?" },
+      a: { en: "A question is one kind of prompt. A prompt can also be an instruction, a document to summarize, an image to describe or an example to copy.", fr: "Une question est un type de prompt. Une requête peut aussi être une instruction, un document à résumer, une image à décrire ou un exemple à imiter." } },
   ],
   terms: ["prompt", "prompt-engineering", "system-prompt", "few-shot-prompting", "context-window", "token", "large-language-model", "hallucination"],
   labs: ["prompting"],
