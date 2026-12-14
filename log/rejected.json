@@ -1,5 +1,23 @@
 [
   {
+    "id": "12m9n5f",
+    "at": "2026-12-14T17:36:28.414Z",
+    "stage": "reporter",
+    "headline": "Carahsoft Recognized on Washington Business Journal’s List of Fastest Growing Companies for 2026",
+    "reasons": [
+      "skip: Press release about a US government IT reseller's business-growth ranking; not an AI event, no Canadian angle, and too little substantive reporting for a summary."
+    ]
+  },
+  {
+    "id": "b0r4xb",
+    "at": "2026-12-14T17:36:27.373Z",
+    "stage": "reporter",
+    "headline": "AI demand drives Ciena revenue growth, but $10.9bn backlog sees supply chain pressures mount",
+    "reasons": [
+      "skip: The two sources cover unrelated events: Ciena's fiscal results and backlog (DatacenterDynamics) and Armada's FreightTech 100 listing (GlobeNewswire). They do not describe one event. The Ciena excerpt "
+    ]
+  },
+  {
     "id": "xoakj2",
     "at": "2026-12-14T17:06:57.007Z",
     "stage": "standards",
