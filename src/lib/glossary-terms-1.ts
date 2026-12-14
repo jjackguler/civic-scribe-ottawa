@@ -187,7 +187,7 @@ export const TERMS: GlossaryTerm[] = [
       fr: "Les données d'entraînement soulèvent des questions difficiles : ont-elles été recueillies avec permission, contiennent-elles des renseignements personnels, et quelles voix manquent? Des tribunaux et des régulateurs de plusieurs pays se penchent maintenant sur la question.",
     },
     related: ["data-labelling", "synthetic-data", "algorithmic-bias", "ai-and-copyright", "knowledge-cutoff"],
-    links: [{ hub: "ai-and-privacy" }],
+    links: [{ hub: "ai-training-data" }, { hub: "ai-and-privacy" }],
   },
   {
     slug: "artificial-general-intelligence",

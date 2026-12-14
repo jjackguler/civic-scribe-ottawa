@@ -70,6 +70,17 @@ export const HUBS: HubMeta[] = [
     updated: "2026-12-14",
   },
   {
+    slug: "ai-training-data",
+    title: { en: "What is AI training data? A plain-language guide", fr: "Que sont les données d'entraînement de l'IA? Guide clair" },
+    seoTitle: { en: "What is AI training data? A plain-language guide", fr: "Données d'entraînement de l'IA : guide clair" },
+    description: { en: "What AI training data is, where it comes from, how models learn, and what copyright, consent and opt-out mean in Canada.", fr: "Ce que sont les données d'entraînement de l'IA, leur origine, l'apprentissage des modèles et le droit d'auteur, le consentement et le retrait au Canada." },
+    short: { en: "AI training data", fr: "Données d'entraînement de l'IA" },
+    audience: { en: "Everyone", fr: "Tout le monde" },
+    minutes: 9,
+    published: "2026-12-14",
+    updated: "2026-12-14",
+  },
+  {
     slug: "what-is-a-prompt",
     title: { en: "What is a prompt in AI? Meaning, parts and examples", fr: "Qu'est-ce qu'un prompt (une requête) en IA? Définition et exemples" },
     seoTitle: { en: "What is a prompt in AI? Meaning and examples", fr: "Prompt en IA : définition, parties et exemples" },
@@ -172,6 +183,7 @@ export const HUBS: HubMeta[] = [
 export const hubMeta = (slug: string) => HUBS.find(h => h.slug === slug);
 
 const LOADERS: Record<string, () => Promise<{ HUB: Hub }>> = {
+  "ai-training-data": () => import("./hubs/ai-training-data"),
   "what-is-a-prompt": () => import("./hubs/what-is-a-prompt"),
   "loi-25": () => import("./hubs/loi-25"),
   "what-is-generative-ai": () => import("./hubs/what-is-generative-ai"),

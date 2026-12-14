@@ -12,6 +12,7 @@ import { useLocale } from "@/lib/locale-context";
 import { PromptAnatomy } from "./PromptAnatomy";
 import { NextWordOdds } from "./NextWordOdds";
 import { Loi25Timeline } from "./Loi25Timeline";
+import { TrainingPipeline } from "./TrainingPipeline";
 import { useSteps } from "./useSteps";
 
 export type FigureProps = { step: number };
@@ -21,6 +22,7 @@ export const FIGURES: Record<string, Fig> = {
   "prompt-anatomy": { C: PromptAnatomy, steps: 5, ms: 1100 },
   "next-word-odds": { C: NextWordOdds, steps: 4, ms: 1200 },
   "loi-25-timeline": { C: Loi25Timeline, steps: 4, ms: 1000 },
+  "training-pipeline": { C: TrainingPipeline, steps: 3, ms: 1100 },
 };
 
 
