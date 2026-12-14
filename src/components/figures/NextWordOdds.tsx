@@ -19,9 +19,9 @@ export function NextWordOdds({ step }: FigureProps) {
         <span className={`border-2 px-2 py-0.5 font-semibold transition-colors duration-500 ${pickTop ? "border-[#0B2A2F] bg-signal text-signal-ink fig-pop" : "border-dashed border-[#56635F] text-[#56635F]"}`}>{pickTop ? d.odds[0][0] : "?"}</span>
       </p>
       <p className="mt-5 text-[0.8rem] font-bold uppercase tracking-[0.12em] text-[#56635F]">{fr ? "2. Le modèle estime le mot suivant le plus probable" : "2. The model scores every possible next word"}</p>
-      <ul className="mt-2 grid gap-1.5">
+      <ul className="mt-2 grid gap-1.5 list-none p-0 m-0">
         {d.odds.map(([w, p], i) => (
-          <li key={w} className="grid grid-cols-[6.5rem_minmax(0,1fr)_3rem] items-center gap-2">
+          <li key={w} className="list-none m-0 font-sans grid grid-cols-[6.5rem_minmax(0,1fr)_3rem] items-center gap-2">
             <span className={`font-semibold ${pickTop && i === 0 ? "text-[#0B2A2F]" : "text-[#56635F]"}`}>{w}</span>
             <span className="h-5 bg-[#ffffff] border border-[#cfd5d2]">
               <span className={`block h-full transition-[width] duration-700 ease-out ${i === 0 ? "bg-signal" : "bg-[#0E6A70]/60"}`} style={{ width: step >= 2 ? `${p * 2}%` : "0%" }} />

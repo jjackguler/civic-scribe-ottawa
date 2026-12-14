@@ -56,6 +56,20 @@ export type Hub = HubMeta & {
 
 export const HUBS: HubMeta[] = [
   {
+    slug: "loi-25",
+    title: { en: "Quebec's Law 25 (Loi 25) explained: a plain summary", fr: "Loi 25 au Québec : résumé clair, droits et IA" },
+    seoTitle: { en: "Quebec Law 25 (Loi 25) explained: summary and AI", fr: "Loi 25 : résumé clair, obligations et IA" },
+    description: {
+      en: "A plain summary of Quebec's Law 25: who it covers, what it requires, key dates 2022-2024, fines, your rights and what it means for AI.",
+      fr: "Résumé clair de la Loi 25 au Québec : qui est visé, obligations, dates clés 2022-2024, sanctions, vos droits et ce que ça change pour l'IA.",
+    },
+    short: { en: "Quebec's Law 25 explained", fr: "La Loi 25 résumée" },
+    audience: { en: "Everyone in Quebec, and businesses", fr: "Tout le monde au Québec, et les entreprises" },
+    minutes: 9,
+    published: "2026-12-14",
+    updated: "2026-12-14",
+  },
+  {
     slug: "what-is-a-prompt",
     title: { en: "What is a prompt in AI? Meaning, parts and examples", fr: "Qu'est-ce qu'un prompt (une requête) en IA? Définition et exemples" },
     seoTitle: { en: "What is a prompt in AI? Meaning and examples", fr: "Prompt en IA : définition, parties et exemples" },
@@ -159,6 +173,7 @@ export const hubMeta = (slug: string) => HUBS.find(h => h.slug === slug);
 
 const LOADERS: Record<string, () => Promise<{ HUB: Hub }>> = {
   "what-is-a-prompt": () => import("./hubs/what-is-a-prompt"),
+  "loi-25": () => import("./hubs/loi-25"),
   "what-is-generative-ai": () => import("./hubs/what-is-generative-ai"),
   "use-ai-assistants-safely": () => import("./hubs/use-ai-assistants-safely"),
   "ai-for-students": () => import("./hubs/ai-for-students"),

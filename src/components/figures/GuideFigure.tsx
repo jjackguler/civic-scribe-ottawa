@@ -11,6 +11,7 @@ import { RotateCcw } from "lucide-react";
 import { useLocale } from "@/lib/locale-context";
 import { PromptAnatomy } from "./PromptAnatomy";
 import { NextWordOdds } from "./NextWordOdds";
+import { Loi25Timeline } from "./Loi25Timeline";
 import { useSteps } from "./useSteps";
 
 export type FigureProps = { step: number };
@@ -19,6 +20,7 @@ type Fig = { C: ComponentType<FigureProps>; steps: number; ms?: number };
 export const FIGURES: Record<string, Fig> = {
   "prompt-anatomy": { C: PromptAnatomy, steps: 5, ms: 1100 },
   "next-word-odds": { C: NextWordOdds, steps: 4, ms: 1200 },
+  "loi-25-timeline": { C: Loi25Timeline, steps: 4, ms: 1000 },
 };
 
 
@@ -29,7 +31,7 @@ export function GuideFigure({ fig, caption }: { fig: string; caption: string }) 
   if (!f) return null;
   const { C } = f;
   return (
-    <figure className="not-prose my-8 text-[#14181a] border-y-[3px] border-[#0B2A2F] bg-[#F4F5F2]">
+    <figure className="not-prose font-sans my-8 text-[#14181a] border-y-[3px] border-[#0B2A2F] bg-[#F4F5F2]">
       <div ref={ref} className="px-3 py-5 sm:px-6 sm:py-7"><C step={step} /></div>
       <figcaption className="flex items-start justify-between gap-4 border-t border-[#cfd5d2] px-3 py-2.5 sm:px-6 font-sans text-[0.9rem] text-[#56635F]">
         <span><span className="font-bold text-[#0B2A2F]">{locale === "fr" ? "Graphique AI Broadsheet. " : "AI Broadsheet graphic. "}</span>{caption}</span>
