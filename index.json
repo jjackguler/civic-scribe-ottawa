@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-14T18:38:25.885Z",
+  "updatedAt": "2026-12-14T20:07:48.014Z",
   "items": [
+    {
+      "id": "w31au",
+      "slug": {
+        "en": "openai-skydive-chatgpt-mac",
+        "fr": "openai-skydive-chatgpt-macos"
+      },
+      "createdAt": "2026-12-14T20:07:48.011Z",
+      "updatedAt": "2026-12-14T20:07:48.011Z",
+      "topic": "research",
+      "format": "numbers",
+      "outlets": [
+        "The Verge",
+        "TechCrunch"
+      ],
+      "times": [
+        "2026-12-14T19:00:00.000Z",
+        "2026-12-14T19:38:11.000Z"
+      ],
+      "storyIds": [
+        "1xqx2he",
+        "w31au"
+      ],
+      "official": false,
+      "cover": {
+        "color": "signal",
+        "motif": "network",
+        "en": {
+          "kicker": "ChatGPT on Mac",
+          "big": "17",
+          "small": "times faster than earlier abilities, OpenAI says"
+        },
+        "fr": {
+          "kicker": "IA sur Mac",
+          "big": "17",
+          "small": "fois plus rapide, selon OpenAI"
+        }
+      },
+      "words": 242,
+      "en": {
+        "headline": "OpenAI adds Skydive to ChatGPT's macOS app so it can control your computer",
+        "dek": "OpenAI says Skydive runs on its GPT-6.1 Terra model and is 17 times faster than its earlier computer control. TechCrunch says it can be controlled by voice.",
+        "news": "OpenAI is rolling out Skydive, a ChatGPT macOS desktop feature that lets the AI control a computer, which the company says is far faster than before.",
+        "matters": "The sources describe a tool that can act on your computer for you, by voice according to TechCrunch. They do not say what it costs, who gets it first, or what safeguards apply."
+      },
+      "fr": {
+        "headline": "OpenAI ajoute Skydive à l'application macOS de ChatGPT pour piloter votre ordinateur",
+        "dek": "Selon OpenAI, Skydive repose sur son modèle GPT-6.1 Terra et va 17 fois plus vite que ses capacités précédentes de contrôle d'ordinateur. TechCrunch indique qu'on peut la commander à la voix.",
+        "news": "OpenAI déploie Skydive, une fonction de l'application de bureau macOS de ChatGPT qui permet à l'IA de contrôler un ordinateur, beaucoup plus rapidement qu'auparavant selon l'entreprise.",
+        "matters": "Les sources décrivent un outil qui peut agir à votre place sur votre ordinateur, à la voix selon TechCrunch. Elles n'indiquent ni son prix, ni qui y aura accès en premier, ni quels garde-fous s'appliquent."
+      }
+    },
     {
       "id": "1vz34d8",
       "slug": {

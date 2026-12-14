@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "id": "w31au",
+  "slug": {
+    "en": "openai-skydive-chatgpt-mac",
+    "fr": "openai-skydive-chatgpt-macos"
+  },
+  "createdAt": "2026-12-14T20:07:48.011Z",
+  "updatedAt": "2026-12-14T20:07:48.011Z",
+  "topic": "research",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Verge",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "storyId": "1xqx2he",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "TechCrunch",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "publishedAt": "2026-12-14T19:38:11.000Z",
+      "storyId": "w31au",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b2",
+      "path": "/learn/use-ai-safely",
+      "title": {
+        "en": "Use AI safely: accuracy, privacy and scams",
+        "fr": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "signal",
+    "motif": "network",
+    "en": {
+      "kicker": "ChatGPT on Mac",
+      "big": "17",
+      "small": "times faster than earlier abilities, OpenAI says"
+    },
+    "fr": {
+      "kicker": "IA sur Mac",
+      "big": "17",
+      "small": "fois plus rapide, selon OpenAI"
+    }
+  },
+  "en": {
+    "headline": "OpenAI adds Skydive to ChatGPT's macOS app so it can control your computer",
+    "news": "OpenAI is rolling out Skydive, a ChatGPT macOS desktop feature that lets the AI control a computer, which the company says is far faster than before.",
+    "thirty": [
+      "OpenAI is upgrading ChatGPT's macOS desktop app with a feature called Skydive.",
+      "Skydive can click through apps, edit files and work in a browser.",
+      "OpenAI says it runs 17 times faster than earlier abilities; TechCrunch says voice works."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI says ChatGPT can now control a computer to get things done \"in a fraction of the time it would take a human.\"",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says Skydive uses its new GPT-6.1 Terra model to move between apps, change files and handle browser tasks, and that it is 17 times faster than what the company could do before.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says advances in the GPT-6 model family let Skydive go faster than was previously possible.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether the speed claims hold up in independent testing.",
+      "When Skydive will reach all users, and whether it will come to systems other than macOS.",
+      "What controls or safeguards limit what the AI can do on a computer."
+    ],
+    "matters": "The sources describe a tool that can act on your computer for you, by voice according to TechCrunch. They do not say what it costs, who gets it first, or what safeguards apply.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI, the company behind ChatGPT, is adding a feature called Skydive to its Mac app. It lets the AI use your computer for you, such as clicking through apps, editing files and working in a web browser. [s1]",
+        "OpenAI says it is much faster than before, 17 times the speed of its earlier abilities. TechCrunch says you can control it by speaking. [s1] [s2]"
+      ],
+      "standard": [
+        "OpenAI is rolling out an upgrade to the macOS desktop app for ChatGPT, according to The Verge. The company calls the faster interface Skydive and says the AI can now control a computer to get tasks done \"in a fraction of the time it would take a human.\" [s1]",
+        "TechCrunch describes Skydive as a high-speed way to control a computer by speaking to OpenAI's models. [s2]",
+        "The details come from OpenAI's own claims as relayed by The Verge. The company says Skydive runs on its new GPT-6.1 Terra model and can move between apps, change files and handle browser tasks. It says this is 17 times the speed of its previous capabilities. [s1]",
+        "OpenAI also says progress in the GPT-6 model family made the speed gain possible. The Verge notes that Anthropic, Perplexity, Google and Microsoft have each released computer-controlling AI features in recent years. [s1]",
+        "TechCrunch's short summary says the feature works through voice control. [s2] The excerpts do not say when every user gets access, what it costs, or how its speed was measured. Neither gives independent test results. [s1] [s2]",
+        "For people who use a Mac, this points to AI that does tasks inside their apps and files rather than only answering questions. That is a change in what the software can do on their behalf. [s1]",
+        "The sources say nothing about privacy, safety limits or availability outside the Mac app, so those questions remain open. [s1] [s2]",
+        "Our guide on using AI safely covers accuracy, privacy and scams. [b2]"
+      ],
+      "expert": [
+        "The Verge reports that Skydive runs on OpenAI's GPT-6.1 Terra model and performs computer-use actions at 17 times the speed of the previous capability, per OpenAI. The company credits advances in the GPT-6 model family. [s1]",
+        "TechCrunch frames Skydive as voice-controlled computer use. The Verge's excerpt mentions clicking, file editing and browser work, without voice. The excerpts do not conflict, but each covers a different aspect. [s1] [s2]"
+      ]
+    },
+    "seoTitle": "OpenAI adds Skydive to ChatGPT for Mac",
+    "dek": "OpenAI says Skydive runs on its GPT-6.1 Terra model and is 17 times faster than its earlier computer control. TechCrunch says it can be controlled by voice.",
+    "metaDescription": "OpenAI's Skydive lets ChatGPT's macOS app control a computer by voice and move between apps. The speed claims are the company's own and are not…",
+    "keywords": [
+      "openai skydive",
+      "chatgpt macos app",
+      "chatgpt computer control",
+      "gpt-6.1 terra",
+      "chatgpt voice control"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI is rolling out an upgrade to the macOS desktop app for ChatGPT, according to The Verge. The company calls the faster interface Skydive and says the AI can now control a computer to get tasks done \"in a fraction of the time it would take a human.\" [s1]",
+          "TechCrunch describes Skydive as a high-speed way to control a computer by speaking to OpenAI's models. [s2]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The details come from OpenAI's own claims as relayed by The Verge. The company says Skydive runs on its new GPT-6.1 Terra model and can move between apps, change files and handle browser tasks. It says this is 17 times the speed of its previous capabilities. [s1]",
+          "OpenAI also says progress in the GPT-6 model family made the speed gain possible. The Verge notes that Anthropic, Perplexity, Google and Microsoft have each released computer-controlling AI features in recent years. [s1]",
+          "TechCrunch's short summary says the feature works through voice control. [s2] The excerpts do not say when every user gets access, what it costs, or how its speed was measured. Neither gives independent test results. [s1] [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who use a Mac, this points to AI that does tasks inside their apps and files rather than only answering questions. That is a change in what the software can do on their behalf. [s1]",
+          "The sources say nothing about privacy, safety limits or availability outside the Mac app, so those questions remain open. [s1] [s2]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Our guide on using AI safely covers accuracy, privacy and scams. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Skydive?",
+        "a": "Skydive is the name OpenAI gives to a faster interface in the ChatGPT macOS desktop app, which lets the AI control a computer to get tasks done."
+      },
+      {
+        "q": "How much faster does OpenAI say it is?",
+        "a": "OpenAI says it is 17 times the speed of its previous capabilities. The sources do not include independent test results for this claim."
+      },
+      {
+        "q": "Do the sources say what Skydive costs or when everyone gets access?",
+        "a": "No. The sources do not say when every user gets access or what the feature costs."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI ajoute Skydive à l'application macOS de ChatGPT pour piloter votre ordinateur",
+    "news": "OpenAI déploie Skydive, une fonction de l'application de bureau macOS de ChatGPT qui permet à l'IA de contrôler un ordinateur, beaucoup plus rapidement qu'auparavant selon l'entreprise.",
+    "thirty": [
+      "OpenAI met à niveau l'application de bureau macOS de ChatGPT avec une fonction appelée Skydive.",
+      "Skydive peut naviguer entre des applications, modifier des fichiers et travailler dans un navigateur.",
+      "OpenAI affirme qu'elle va 17 fois plus vite que ses capacités antérieures; TechCrunch indique que la commande vocale fonctionne."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI affirme que ChatGPT peut désormais contrôler un ordinateur pour accomplir des tâches « en une fraction du temps qu'il faudrait à un humain ».",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que Skydive utilise son nouveau modèle GPT-6.1 Terra pour passer d'une application à l'autre, modifier des fichiers et gérer des tâches dans le navigateur, et qu'elle est 17 fois plus rapide que ce que l'entreprise pouvait faire auparavant.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que les progrès de la famille de modèles GPT-6 permettent à Skydive d'aller plus vite que ce qui était possible jusqu'ici.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si les affirmations sur la vitesse résistent à des tests indépendants.",
+      "Quand Skydive sera offerte à tous les utilisateurs, et si elle arrivera sur d'autres systèmes que macOS.",
+      "Quels contrôles ou garde-fous limitent ce que l'IA peut faire sur un ordinateur."
+    ],
+    "matters": "Les sources décrivent un outil qui peut agir à votre place sur votre ordinateur, à la voix selon TechCrunch. Elles n'indiquent ni son prix, ni qui y aura accès en premier, ni quels garde-fous s'appliquent.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI, l'entreprise derrière ChatGPT, ajoute une fonction appelée Skydive à son application pour Mac. Elle permet à l'IA d'utiliser votre ordinateur à votre place, par exemple en naviguant entre des applications, en modifiant des fichiers et en travaillant dans un navigateur. [s1]",
+        "OpenAI affirme qu'elle est beaucoup plus rapide qu'avant, soit 17 fois la vitesse de ses capacités antérieures. TechCrunch indique qu'on peut la commander en parlant. [s1] [s2]"
+      ],
+      "standard": [
+        "OpenAI déploie une mise à niveau de l'application de bureau macOS de ChatGPT, selon The Verge. L'entreprise appelle Skydive cette interface plus rapide et affirme que l'IA peut maintenant contrôler un ordinateur pour accomplir des tâches « en une fraction du temps qu'il faudrait à un humain ». [s1]",
+        "TechCrunch décrit Skydive comme un moyen rapide de contrôler un ordinateur en parlant aux modèles d'OpenAI. [s2]",
+        "Les détails proviennent des affirmations d'OpenAI, relayées par The Verge. L'entreprise dit que Skydive repose sur son nouveau modèle GPT-6.1 Terra et peut passer d'une application à l'autre, modifier des fichiers et gérer des tâches dans le navigateur. Elle dit que cela représente 17 fois la vitesse de ses capacités précédentes. [s1]",
+        "OpenAI ajoute que les progrès de la famille de modèles GPT-6 ont rendu ce gain de vitesse possible. The Verge note qu'Anthropic, Perplexity, Google et Microsoft ont chacune lancé, au cours des dernières années, des fonctions d'IA qui contrôlent un ordinateur. [s1]",
+        "Le court résumé de TechCrunch indique que la fonction marche par commande vocale. [s2] Les extraits n'indiquent pas quand tous les utilisateurs y auront accès, combien elle coûtera, ni comment sa vitesse a été mesurée. Aucun ne présente de résultats de tests indépendants. [s1] [s2]",
+        "Pour les utilisateurs de Mac, cela laisse entrevoir une IA qui exécute des tâches dans leurs applications et leurs fichiers, plutôt que de seulement répondre à des questions. C'est un changement dans ce que le logiciel peut faire en leur nom. [s1]",
+        "Les sources ne disent rien de la vie privée, des limites de sécurité ni de la disponibilité hors de l'application pour Mac; ces questions restent donc ouvertes. [s1] [s2]",
+        "Notre guide sur l'utilisation de l'IA en toute sécurité traite de l'exactitude, de la vie privée et des fraudes. [b2]"
+      ],
+      "expert": [
+        "The Verge rapporte que Skydive repose sur le modèle GPT-6.1 Terra d'OpenAI et exécute des actions d'utilisation d'ordinateur à 17 fois la vitesse de la capacité précédente, selon OpenAI. L'entreprise attribue ce gain aux progrès de la famille de modèles GPT-6. [s1]",
+        "TechCrunch présente Skydive comme une utilisation d'ordinateur commandée à la voix. L'extrait de The Verge mentionne les clics, la modification de fichiers et le travail dans le navigateur, sans parler de la voix. Les extraits ne se contredisent pas, mais chacun couvre un aspect différent. [s1] [s2]"
+      ]
+    },
+    "seoTitle": "OpenAI ajoute Skydive à ChatGPT sur Mac",
+    "dek": "Selon OpenAI, Skydive repose sur son modèle GPT-6.1 Terra et va 17 fois plus vite que ses capacités précédentes de contrôle d'ordinateur. TechCrunch indique qu'on peut la commander à la voix.",
+    "metaDescription": "Skydive permet à l'application macOS de ChatGPT de piloter un ordinateur à la voix et de passer d'une application à l'autre. Les chiffres de vitesse…",
+    "keywords": [
+      "openai skydive",
+      "application macos chatgpt",
+      "chatgpt contrôle d'ordinateur",
+      "gpt-6.1 terra",
+      "chatgpt commande vocale"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI déploie une mise à niveau de l'application de bureau macOS de ChatGPT, selon The Verge. L'entreprise appelle Skydive cette interface plus rapide et affirme que l'IA peut maintenant contrôler un ordinateur pour accomplir des tâches « en une fraction du temps qu'il faudrait à un humain ». [s1]",
+          "TechCrunch décrit Skydive comme un moyen rapide de contrôler un ordinateur en parlant aux modèles d'OpenAI. [s2]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Les détails proviennent des affirmations d'OpenAI, relayées par The Verge. L'entreprise dit que Skydive repose sur son nouveau modèle GPT-6.1 Terra et peut passer d'une application à l'autre, modifier des fichiers et gérer des tâches dans le navigateur. Elle dit que cela représente 17 fois la vitesse de ses capacités précédentes. [s1]",
+          "OpenAI ajoute que les progrès de la famille de modèles GPT-6 ont rendu ce gain de vitesse possible. The Verge note qu'Anthropic, Perplexity, Google et Microsoft ont chacune lancé, au cours des dernières années, des fonctions d'IA qui contrôlent un ordinateur. [s1]",
+          "Le court résumé de TechCrunch indique que la fonction marche par commande vocale. [s2] Les extraits n'indiquent pas quand tous les utilisateurs y auront accès, combien elle coûtera, ni comment sa vitesse a été mesurée. Aucun ne présente de résultats de tests indépendants. [s1] [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les utilisateurs de Mac, cela laisse entrevoir une IA qui exécute des tâches dans leurs applications et leurs fichiers, plutôt que de seulement répondre à des questions. C'est un changement dans ce que le logiciel peut faire en leur nom. [s1]",
+          "Les sources ne disent rien de la vie privée, des limites de sécurité ni de la disponibilité hors de l'application pour Mac; ces questions restent donc ouvertes. [s1] [s2]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Notre guide sur l'utilisation de l'IA en toute sécurité traite de l'exactitude, de la vie privée et des fraudes. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'est-ce que Skydive ?",
+        "a": "Skydive est le nom donné par OpenAI à une interface plus rapide dans l'application de bureau macOS de ChatGPT, qui permet à l'IA de contrôler un ordinateur pour accomplir des tâches."
+      },
+      {
+        "q": "De combien OpenAI affirme-t-elle que la fonction est plus rapide ?",
+        "a": "OpenAI affirme qu'elle va 17 fois plus vite que ses capacités précédentes. Les sources ne contiennent pas de résultats de tests indépendants pour cette affirmation."
+      },
+      {
+        "q": "Les sources indiquent-elles le coût de Skydive ou la date d'accès pour tous ?",
+        "a": "Non. Les sources ne disent pas quand tous les utilisateurs y auront accès ni combien elle coûtera."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 242,
+    "fr": 283
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T20:06:42.142Z",
+      "verdict": "done",
+      "notes": [
+        "259 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T20:07:00.890Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canadian, Readers.",
+        "Paragraph 2 of \"matters\" has no [sN] source marker.",
+        "Too close to The Verge's wording (\"to click through apps edit files and work in…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T20:07:06.329Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states the Skydive feature and its purpose as fact. Consider attributing it, e.g. 'OpenAI rolls out Skydive...', since the sources give the feature only as OpenAI's announcement.",
+        "The thirty-word summary says Skydive 'can click through apps, edit files and work in a browser' as flat fact. Attribute it to OpenAI as the rest of the article does.",
+        "The 'background' line cites '[b2]', an internal guide that is not among the supplied sources. Verify it, or remove it, before publication.",
+        "The 17-times-faster figure and the 'fraction of the time a human would take' claim are OpenAI's own and untested. The article already says so in places; keep that attribution in the dek and headline-adjacent copy too."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T20:07:34.165Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Web.",
+        "283 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T20:07:45.282Z",
+      "verdict": "done",
+      "notes": [
+        "en: OpenAI adds Skydive to ChatGPT for Mac (38)",
+        "fr: OpenAI ajoute Skydive à ChatGPT sur Mac (39)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T20:07:48.011Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/network \"17\""
+      ]
+    }
+  ]
+}
