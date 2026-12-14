@@ -1,5 +1,23 @@
 [
   {
+    "id": "mvsy08",
+    "at": "2026-12-14T11:06:56.986Z",
+    "stage": "standards",
+    "headline": "Le gouvernement du Canada fait progresser la littératie en intelligence artificielle pour la population",
+    "reasons": [
+      "The 'background' paragraph states that the national AI strategy commits to free AI training for everyone in Canada, citing [b1]. No supplied source contains this, so it is an unsupported fact that contradicts the article's own statement that the sources do not say whether the course is free."
+    ]
+  },
+  {
+    "id": "brief-2026-12-14",
+    "at": "2026-12-14T11:06:28.838Z",
+    "stage": "standards",
+    "headline": "Canadian AI Brief",
+    "reasons": [
+      "The background paragraph says the national AI strategy 'commits to free AI training for everyone in Canada.' The supplied sources do not state this. The minister's notice (s1) gives no cost, and the article's own 'unknown' list says cost is unconfirmed. The cited source [b2] is not among the supplie"
+    ]
+  },
+  {
     "id": "1nwstkp",
     "at": "2026-12-14T10:35:53.672Z",
     "stage": "copy",
