@@ -1,5 +1,32 @@
 [
   {
+    "id": "10lq3gd",
+    "at": "2026-12-14T15:06:09.591Z",
+    "stage": "reporter",
+    "headline": "Gaia Solar Becomes Sigenergy’s First Platinum Distributor in CEE-11 and Fourth Worldwide",
+    "reasons": [
+      "skip: Not an AI story and no Canadian or AI angle: a distributor-status press release from Gaia Solar about home solar batteries in Poland, with no AI content to report."
+    ]
+  },
+  {
+    "id": "17vqzzc",
+    "at": "2026-12-14T15:06:08.347Z",
+    "stage": "reporter",
+    "headline": "Spinwheel Pay Named Best Embedded Payments Solution by 2026 PayTech Awards USA",
+    "reasons": [
+      "skip: The two sources are unrelated award press releases, one on payments and one on warehouse robotics. The Nomagic excerpt is only a short snippet, so there is not enough real information for one article."
+    ]
+  },
+  {
+    "id": "1olisf8",
+    "at": "2026-12-14T15:06:05.962Z",
+    "stage": "reporter",
+    "headline": "MODE Global Named a 2026 Top 50 Leading 3PL by Global Trade Magazine",
+    "reasons": [
+      "skip: The two sources are unrelated press releases about different companies (a logistics award and a retail sales update), so they do not describe one event. Neither supports an AI news summary."
+    ]
+  },
+  {
     "id": "mvsy08",
     "at": "2026-12-14T11:06:56.986Z",
     "stage": "standards",
