@@ -10,6 +10,7 @@ import { NextWord } from "@/components/young/NextWord";
 import { PrivacyCheck } from "@/components/young/PrivacyCheck";
 import { ChatbotRules } from "@/components/young/ChatbotRules";
 import { Careers } from "@/components/young/Careers";
+import { ClaimCheck } from "@/components/young/ClaimCheck";
 import { GameEnd } from "@/components/young/GameEnd";
 import { SITE } from "@/lib/site";
 import { seoHead, absUrl, publisherRef } from "@/lib/seo";
@@ -25,6 +26,7 @@ const GAMES: Record<ActivityId, ComponentType> = {
   "privacy-check": PrivacyCheck,
   "chatbot-rules": ChatbotRules,
   "career-paths": Careers,
+  "claim-check": ClaimCheck,
 };
 
 export const Route = createFileRoute("/labs/young/$activity")({

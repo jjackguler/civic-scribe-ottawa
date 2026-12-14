@@ -19,7 +19,7 @@ export type Tone = "sun" | "sky" | "coral" | "mint" | "grape";
 
 export type ActivityId =
   | "ai-or-not" | "teach-the-machine" | "spot-the-fake" | "prompt-kitchen" | "fair-or-unfair"
-  | "next-word" | "privacy-check" | "chatbot-rules" | "career-paths";
+  | "next-word" | "privacy-check" | "chatbot-rules" | "career-paths" | "claim-check";
 
 export type Activity = {
   id: ActivityId;
@@ -246,6 +246,29 @@ export const ACTIVITIES: Activity[] = [
     sheet: [
       { en: "Pick one career card. Write what a day in that job might look like.", fr: "Choisissez une carte métier. Écrivez à quoi pourrait ressembler une journée." },
       { en: "Find one person who does something similar and prepare three questions for them.", fr: "Trouvez une personne qui fait un travail semblable et préparez trois questions." },
+    ],
+  },
+  {
+    id: "claim-check", group: "makers", n: 10, tone: "sky",
+    title: { en: "Claim check", fr: "Vérifie l'affirmation" },
+    tagline: { en: "Companies say big things about their AI. Look at the clues and decide: backed, not yet, or mixed?", fr: "Les entreprises disent de grandes choses sur leur IA. Regarde les indices et décide : prouvé, pas encore, ou mitigé?" },
+    stamp: { en: "Claim checker", fr: "Vérificateur" },
+    minutes: 8,
+    teaches: { en: "A claim is not a fact until someone outside can check it. Ask who says it, what the evidence is, and when we can check again.", fr: "Une affirmation n'est pas un fait tant que quelqu'un d'extérieur ne peut pas la vérifier. Demande qui le dit, quelle est la preuve, et quand on pourra revérifier." },
+    objectives: [
+      { en: "Tell the difference between a company's claim and evidence someone else can check.", fr: "Distinguer l'affirmation d'une entreprise d'une preuve que d'autres peuvent vérifier." },
+      { en: "Use three questions on any AI claim: who says it, what is the evidence, when can we check again.", fr: "Utiliser trois questions sur toute affirmation sur l'IA : qui le dit, quelle est la preuve, quand revérifier." },
+      { en: "Explain why \"not proven yet\" is different from \"false\".", fr: "Expliquer pourquoi « pas encore prouvé » n'est pas la même chose que « faux »." },
+    ],
+    starters: [
+      { en: "Have you seen an ad that promised something amazing? How could you check it?", fr: "As-tu déjà vu une pub qui promettait quelque chose d'incroyable? Comment le vérifier?" },
+      { en: "Why might a company want its AI to sound better than it is?", fr: "Pourquoi une entreprise voudrait-elle que son IA paraisse meilleure qu'elle ne l'est?" },
+      { en: "Who could check a claim fairly: a teacher, a scientist, a journalist, a customer?", fr: "Qui pourrait vérifier une affirmation de façon juste : une enseignante, une scientifique, un journaliste, un client?" },
+    ],
+    sheet: [
+      { en: "Write one AI claim from an ad, a news story or a box on a card.", fr: "Écrivez sur une carte une affirmation sur l'IA tirée d'une pub, d'un article ou d'un emballage." },
+      { en: "Under it, write: Who says it? What is the evidence? When can we check again?", fr: "En dessous, écrivez : Qui le dit? Quelle est la preuve? Quand revérifier?" },
+      { en: "Stamp it BACKED, NOT YET or MIXED, and pin it up. Check it again next month.", fr: "Tamponnez-la PROUVÉ, PAS ENCORE ou MITIGÉ, et affichez-la. Revérifiez le mois prochain." },
     ],
   },
 ];
@@ -562,6 +585,74 @@ export function scorePrompt(order: Order, picked: string[]): KitchenScore {
 /* ------------------------------------------------------------------ */
 
 export type FairCase = { id: string; icon: string; story: Bi; fair: boolean; why: Bi; fix?: Bi; value: Bi };
+
+/** Claim check: fictional companies and claims (never real ones), so the game teaches the habit, not a verdict. */
+export type ClaimVerdict = "backed" | "not-yet" | "mixed";
+export type ClaimCase = { id: string; icon: string; who: Bi; claim: Bi; clues: Bi[]; verdict: ClaimVerdict; why: Bi; ask: Bi };
+
+export const CLAIM_CASES: ClaimCase[] = [
+  {
+    id: "homework", icon: "graduation-cap", verdict: "not-yet",
+    who: { en: "BrightPath, a homework app", fr: "BrightPath, une appli de devoirs" },
+    claim: { en: "\"Our AI tutor makes every student's grades go up by 30%!\"", fr: "« Notre tuteur IA fait monter les notes de chaque élève de 30 % ! »" },
+    clues: [
+      { en: "The number comes from the company's own ad.", fr: "Le chiffre vient de la pub de l'entreprise elle-même." },
+      { en: "No school or scientist has published a test yet.", fr: "Aucune école ni aucun scientifique n'a encore publié de test." },
+    ],
+    why: { en: "Only the company says it, and nobody outside has checked. That doesn't make it false. It means it's not proven yet.", fr: "Seule l'entreprise le dit, et personne d'extérieur n'a vérifié. Ce n'est pas faux pour autant : ce n'est pas encore prouvé." },
+    ask: { en: "Which schools tried it, and who measured the grades?", fr: "Quelles écoles l'ont essayé, et qui a mesuré les notes?" },
+  },
+  {
+    id: "weather", icon: "cloud-sun", verdict: "backed",
+    who: { en: "SkyCast, a weather service", fr: "SkyCast, un service météo" },
+    claim: { en: "\"Our AI forecasts rain a day earlier than our old system.\"", fr: "« Notre IA prévoit la pluie un jour plus tôt que notre ancien système. »" },
+    clues: [
+      { en: "University scientists compared both systems for a whole year.", fr: "Des scientifiques d'une université ont comparé les deux systèmes pendant un an." },
+      { en: "They published the results, and other teams found the same thing.", fr: "Ils ont publié les résultats, et d'autres équipes ont trouvé la même chose." },
+    ],
+    why: { en: "People outside the company tested it, shared how, and others got the same answer. That's what backed looks like.", fr: "Des gens extérieurs à l'entreprise l'ont testé, ont expliqué comment, et d'autres ont obtenu la même réponse. Voilà à quoi ressemble une preuve." },
+    ask: { en: "Does it work as well in every part of the country?", fr: "Est-ce que ça marche aussi bien partout au pays?" },
+  },
+  {
+    id: "robot", icon: "bot", verdict: "mixed",
+    who: { en: "HelpBot, a robot maker", fr: "HelpBot, un fabricant de robots" },
+    claim: { en: "\"Our robot can tidy any room by itself.\"", fr: "« Notre robot peut ranger n'importe quelle pièce tout seul. »" },
+    clues: [
+      { en: "In a reporter's test, it tidied a kitchen well.", fr: "Dans le test d'un journaliste, il a bien rangé une cuisine." },
+      { en: "In a messy bedroom, it got stuck on socks and needed a person.", fr: "Dans une chambre en désordre, il s'est coincé dans des chaussettes et a eu besoin d'une personne." },
+    ],
+    why: { en: "Some of the claim held up and some didn't. \"Any room\" was too big a promise. Mixed is an honest answer.", fr: "Une partie de l'affirmation a tenu, une autre non. « N'importe quelle pièce », c'était trop promettre. Mitigé est une réponse honnête." },
+    ask: { en: "Which rooms does it really handle, and how often does it need help?", fr: "Quelles pièces gère-t-il vraiment, et combien de fois a-t-il besoin d'aide?" },
+  },
+  {
+    id: "jobs", icon: "users", verdict: "not-yet",
+    who: { en: "MegaShop, a big online store", fr: "MegaShop, un grand magasin en ligne" },
+    claim: { en: "\"Next year our AI will do the work of 500 people.\"", fr: "« L'an prochain, notre IA fera le travail de 500 personnes. »" },
+    clues: [
+      { en: "It's a promise about the future, said at a meeting for investors.", fr: "C'est une promesse sur l'avenir, faite à une réunion d'investisseurs." },
+      { en: "Nobody can check next year yet.", fr: "Personne ne peut encore vérifier l'an prochain." },
+    ],
+    why: { en: "A promise about the future can't be checked today. Good reporters write it down and check again later.", fr: "Une promesse sur l'avenir ne se vérifie pas aujourd'hui. Les bons journalistes la notent et revérifient plus tard." },
+    ask: { en: "What will we look at next year to see if it happened?", fr: "Que regardera-t-on l'an prochain pour voir si c'est arrivé?" },
+  },
+  {
+    id: "translate", icon: "languages", verdict: "mixed",
+    who: { en: "TalkEasy, a translation app", fr: "TalkEasy, une appli de traduction" },
+    claim: { en: "\"Our AI translates perfectly into 100 languages.\"", fr: "« Notre IA traduit parfaitement dans 100 langues. »" },
+    clues: [
+      { en: "Teachers found it very good in English, French and Spanish.", fr: "Des enseignants l'ont trouvée très bonne en anglais, en français et en espagnol." },
+      { en: "Speakers of Cree and Inuktitut found many mistakes.", fr: "Des locuteurs du cri et de l'inuktitut ont trouvé beaucoup d'erreurs." },
+    ],
+    why: { en: "It works well for some languages and not for others. \"Perfectly\" and \"100\" don't hold up everywhere.", fr: "Elle marche bien pour certaines langues et pas pour d'autres. « Parfaitement » et « 100 » ne tiennent pas partout." },
+    ask: { en: "Who tested each language, and did they include people who speak it at home?", fr: "Qui a testé chaque langue, et y avait-il des gens qui la parlent à la maison?" },
+  },
+];
+
+export const CLAIM_LABEL: Record<ClaimVerdict, Bi> = {
+  backed: { en: "Backed", fr: "Prouvé" },
+  "not-yet": { en: "Not yet", fr: "Pas encore" },
+  mixed: { en: "Mixed", fr: "Mitigé" },
+};
 
 export const FAIR_CASES: FairCase[] = [
   {
