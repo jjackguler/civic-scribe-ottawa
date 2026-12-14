@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "id": "u9o8n2",
+  "slug": {
+    "en": "apple-six-iphones-smart-glasses",
+    "fr": "apple-six-iphone-lunettes-intelligentes"
+  },
+  "createdAt": "2026-12-14T00:36:46.464Z",
+  "updatedAt": "2026-12-14T00:36:46.464Z",
+  "topic": "immersive",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "factioz.com",
+      "title": "Gurman: Apple Plans Record iPhone Lineup and First Smart Glasses for iPhone's 20th Anniversary in 2027",
+      "url": "https://factioz.com/news/gurman-apple-plans-record-iphone-lineup-and-first-smart-glasses-for-iphones-20th-anniversary-in-2027",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "storyId": "web-hw7f4e",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "iphoneincanada.ca",
+      "title": "Apple’s 2027 Plans: iPhone 20 Pro, Glasses and a Robot. Here’s the Roadmap",
+      "url": "https://www.iphoneincanada.ca/2026/12/13/apple-2027-roadmap-iphone-20-glasses-m7-ios-28/",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "storyId": "web-17rh85p",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "WorldAttention",
+      "title": "Apple Plans Record iPhone Launches and Smart…",
+      "url": "https://worldattention.com/stories/apple-2027-product-roadmap-announcement-eb64193c75",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "storyId": "web-14hc6mm",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "pollar.news",
+      "title": "Apple's 2027 plans: six iPhones, smart glasses, Watch redesign",
+      "url": "https://pollar.news/en/event/apples-2027-product-flood",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "storyId": "web-1ssied8",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "World Today News",
+      "title": "Apple Plans a Near-Total Product Refresh in 2027, the iPhone's 20th Anniversary Year",
+      "url": "https://www.world-today-news.com/apple-plans-a-near-total-product-refresh-in-2027-the-iphones-20th-anniversary-year/",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "storyId": "web-6i7187",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s6",
+      "outlet": "techbytes.app",
+      "title": "Next year, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techbytes.app/posts/next-year-apple-could-launch-smart-glasses-and-so-many/",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "storyId": "web-1tnnrvz",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "dots",
+    "en": {
+      "kicker": "Reported Apple plans",
+      "big": "six",
+      "small": "iPhones reportedly planned for 2027"
+    },
+    "fr": {
+      "kicker": "Plans d'Apple",
+      "big": "six",
+      "small": "iPhone prévus pour 2027, selon Gurman"
+    }
+  },
+  "en": {
+    "headline": "Gurman reports Apple may launch six iPhones and glasses in 2027",
+    "news": "Mark Gurman says Apple is planning a very large product push for 2027, the iPhone's 20th anniversary. He made the claim in his Power On newsletter for Bloomberg, according to iphoneincanada.ca [s2]. Other sources relay the report, and one calls it a forecast, not an official announcement [s3].",
+    "thirty": [
+      "Mark Gurman reports Apple is planning a large 2027 product wave.",
+      "It reportedly includes six iPhones and the company's first smart glasses.",
+      "Apple has announced none of this; one source calls it a forecast."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Mark Gurman says he expects at least the glasses to be shown at the Worldwide Developers Conference in June.",
+        "by": "Mark Gurman, Bloomberg",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Gurman says the Pro models would get \"nearly invisible bezels and glass that curves around all four edges of the devices,\" as quoted by iphoneincanada.ca.",
+        "by": "Mark Gurman, Bloomberg",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "World Today News says Gurman doubts that Apple's AI models will be ready for the new devices by next fall.",
+        "by": "World Today News, citing Bloomberg's Gurman",
+        "src": [
+          "s5"
+        ]
+      },
+      {
+        "text": "Techbytes.app reports that Apple plans to launch six iPhones in 2027. It says that would be a record for a single calendar year.",
+        "by": "techbytes.app",
+        "src": [
+          "s6"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether Apple will confirm any of these products or their names.",
+      "Whether Apple's AI models will be ready in time for the new devices.",
+      "When the smart glasses would actually go on sale."
+    ],
+    "matters": "Nothing has changed for buyers yet, because Apple has announced none of this. The sources present it as a reported roadmap that could change.",
+    "timeline": [
+      {
+        "when": "Sunday",
+        "text": "Gurman publishes the Power On newsletter for Bloomberg describing Apple's 2027 plans.",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "A well-known Bloomberg reporter, Mark Gurman, says Apple is planning a lot of new products for 2027, the iPhone's 20th anniversary. Other sources say that could mean six iPhones and its first smart glasses [s1,s6].",
+        "This is a report about plans, not an Apple announcement, so details could change. One source calls it a forecast [s3]."
+      ],
+      "standard": [
+        "Mark Gurman says Apple is planning a very large product effort for 2027, the iPhone's 20th anniversary. He wrote this on Sunday in his Power On newsletter for Bloomberg, according to iphoneincanada.ca [s2]. Factioz.com and techbytes.app also carry the report [s1,s6].",
+        "Pollar.news and techbytes.app say Apple plans six iPhones in 2027 [s4,s6]. Pollar.news expects three models early in the year: the iPhone 18, the iPhone 18e and the iPhone Air 2 [s4].",
+        "It says Siri would be the unifying theme, with new servers planned to improve Apple Intelligence performance [s1]. Iphoneincanada.ca quotes Gurman as expecting at least the glasses to be unveiled in June [s2].",
+        "World Today News reports that Gurman doubts Apple's AI models will be strong enough by next fall [s5]. WorldAttention notes that the information comes from a secondary source citing Bloomberg and is a forecast, not an official announcement [s3].",
+        "For readers in Canada and elsewhere, this is an early look at what Apple may sell, not a confirmed plan. The sources say nothing about prices, availability or effects on users [s3]."
+      ],
+      "expert": [
+        "Iphoneincanada.ca cites Gurman on Pro models with curved-glass edges and glasses in June [s2]. World Today News says Gurman doubts the readiness of Apple's AI models by next fall [s5]."
+      ]
+    },
+    "seoTitle": "Gurman: Apple may launch six iPhones and glasses in 2027",
+    "dek": "Bloomberg's Mark Gurman says Apple is preparing a large product wave for the iPhone's 20th anniversary, with glasses possibly shown in June. The sources describe it as a report, not an Apple announcement.",
+    "metaDescription": "Mark Gurman says Apple is planning a very large product push for 2027, the iPhone's 20th anniversary. He made the claim in his Power On newsletter…",
+    "keywords": [
+      "apple iphone 2027",
+      "apple smart glasses",
+      "mark gurman bloomberg",
+      "iphone 20th anniversary",
+      "iphone 18 models"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Mark Gurman says Apple is planning a very large product effort for 2027, the iPhone's 20th anniversary. He wrote this on Sunday in his Power On newsletter for Bloomberg, according to iphoneincanada.ca [s2]. Factioz.com and techbytes.app also carry the report [s1,s6]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Pollar.news and techbytes.app say Apple plans six iPhones in 2027 [s4,s6]. Pollar.news expects three models early in the year: the iPhone 18, the iPhone 18e and the iPhone Air 2 [s4].",
+          "It says Siri would be the unifying theme, with new servers planned to improve Apple Intelligence performance [s1]. Iphoneincanada.ca quotes Gurman as expecting at least the glasses to be unveiled in June [s2].",
+          "World Today News reports that Gurman doubts Apple's AI models will be strong enough by next fall [s5]. WorldAttention notes that the information comes from a secondary source citing Bloomberg and is a forecast, not an official announcement [s3]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For readers in Canada and elsewhere, this is an early look at what Apple may sell, not a confirmed plan. The sources say nothing about prices, availability or effects on users [s3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who reported that Apple plans six iPhones in 2027?",
+        "a": "Mark Gurman wrote it in his Power On newsletter for Bloomberg, according to iphoneincanada.ca. Other sources relay the report."
+      },
+      {
+        "q": "Is this an official Apple announcement?",
+        "a": "No. WorldAttention notes that the information comes from a secondary source citing Bloomberg and is a forecast, not an official announcement."
+      },
+      {
+        "q": "When might Apple's glasses be shown?",
+        "a": "Iphoneincanada.ca quotes Gurman as expecting at least the glasses to be unveiled in June."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Selon Gurman, Apple pourrait lancer six iPhone et des lunettes en 2027",
+    "news": "Mark Gurman affirme qu'Apple prépare un effort très important en matière de produits pour 2027, année du vingtième anniversaire de l'iPhone. Il l'a écrit dans son infolettre Power On pour Bloomberg, selon iphoneincanada.ca [s2]. D'autres sources relaient l'information, et l'une d'elles parle d'une p",
+    "thirty": [
+      "Mark Gurman rapporte qu'Apple prépare une grande vague de produits en 2027.",
+      "Elle comprendrait six iPhone et les premières lunettes intelligentes de l'entreprise.",
+      "Apple n'a rien annoncé de tel; une source parle d'une prévision."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Mark Gurman dit s'attendre à ce qu'au moins les lunettes soient dévoilées à la Worldwide Developers Conference, en juin.",
+        "by": "Mark Gurman, Bloomberg",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Selon iphoneincanada.ca, Gurman affirme que les modèles Pro auraient des bordures presque invisibles et un verre qui se courbe sur les quatre côtés des appareils.",
+        "by": "Mark Gurman, Bloomberg",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "World Today News affirme que Gurman doute que les modèles d'IA d'Apple soient prêts pour les nouveaux appareils d'ici l'automne prochain.",
+        "by": "World Today News, citant Gurman de Bloomberg",
+        "src": [
+          "s5"
+        ]
+      },
+      {
+        "text": "Techbytes.app rapporte qu'Apple prévoit lancer six iPhone en 2027. Ce serait un record pour une seule année civile, ajoute le site.",
+        "by": "techbytes.app",
+        "src": [
+          "s6"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si Apple confirmera l'un ou l'autre de ces produits ou leurs noms.",
+      "Si les modèles d'IA d'Apple seront prêts à temps pour les nouveaux appareils.",
+      "À quel moment les lunettes intelligentes seraient réellement mises en vente."
+    ],
+    "matters": "Rien ne change encore pour les acheteurs, puisqu'Apple n'a rien annoncé. Les sources présentent une feuille de route rapportée, qui pourrait changer.",
+    "timeline": [
+      {
+        "when": "Dimanche",
+        "text": "Gurman publie l'infolettre Power On pour Bloomberg, qui décrit les plans d'Apple pour 2027.",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Mark Gurman, un journaliste réputé de Bloomberg, affirme qu'Apple prépare de nombreux nouveaux produits pour 2027, année du vingtième anniversaire de l'iPhone. D'autres sources parlent de six iPhone et des premières lunettes intelligentes de l'entreprise [s1,s6].",
+        "Il s'agit d'un reportage sur des projets, pas d'une annonce d'Apple; les détails pourraient donc changer. Une source parle d'une prévision [s3]."
+      ],
+      "standard": [
+        "Mark Gurman affirme qu'Apple prépare un effort très important en matière de produits pour 2027, année du vingtième anniversaire de l'iPhone. Il l'a écrit dimanche dans son infolettre Power On pour Bloomberg, selon iphoneincanada.ca [s2]. Factioz.com et techbytes.app relaient aussi l'information [s1,s6].",
+        "Pollar.news et techbytes.app disent qu'Apple prévoit six iPhone en 2027 [s4,s6]. Pollar.news s'attend à trois modèles tôt dans l'année: l'iPhone 18, l'iPhone 18e et l'iPhone Air 2 [s4].",
+        "Selon Factioz.com, Siri serait le thème unificateur, et de nouveaux serveurs viseraient à améliorer la performance d'Apple Intelligence [s1]. Iphoneincanada.ca cite Gurman, qui s'attend à ce qu'au moins les lunettes soient dévoilées en juin [s2].",
+        "World Today News rapporte que Gurman doute que les modèles d'IA d'Apple soient assez performants d'ici l'automne prochain [s5]. WorldAttention précise que l'information provient d'une source secondaire qui cite Bloomberg et qu'il s'agit d'une prévision, non d'une annonce officielle [s3].",
+        "Pour les lecteurs du Canada et d'ailleurs, il s'agit d'un premier aperçu de ce qu'Apple pourrait vendre, non d'un plan confirmé. Les sources ne disent rien des prix, de la disponibilité ni des effets pour les utilisateurs [s3]."
+      ],
+      "expert": [
+        "Iphoneincanada.ca cite Gurman au sujet de modèles Pro aux bords de verre courbé et de lunettes en juin [s2]. World Today News dit que Gurman doute que les modèles d'IA d'Apple soient prêts d'ici l'automne prochain [s5]."
+      ]
+    },
+    "seoTitle": "Gurman: Apple pourrait lancer six iPhone et des lunettes",
+    "dek": "Mark Gurman, de Bloomberg, dit qu'Apple prépare une vague de produits pour le vingtième anniversaire de l'iPhone, avec des lunettes possiblement dévoilées en juin. Il ne s'agit pas d'une annonce d'Apple.",
+    "metaDescription": "Selon Mark Gurman, de Bloomberg, Apple pourrait lancer six iPhone et des lunettes pour le vingtième anniversaire de l'iPhone. Il s'agit d'une prévision…",
+    "keywords": [
+      "apple iphone 2027",
+      "lunettes intelligentes apple",
+      "mark gurman bloomberg",
+      "vingtième anniversaire iphone",
+      "modèles iphone 18"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Mark Gurman affirme qu'Apple prépare un effort très important en matière de produits pour 2027, année du vingtième anniversaire de l'iPhone. Il l'a écrit dimanche dans son infolettre Power On pour Bloomberg, selon iphoneincanada.ca [s2]. Factioz.com et techbytes.app relaient aussi l'information [s1,s6]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Pollar.news et techbytes.app disent qu'Apple prévoit six iPhone en 2027 [s4,s6]. Pollar.news s'attend à trois modèles tôt dans l'année: l'iPhone 18, l'iPhone 18e et l'iPhone Air 2 [s4].",
+          "Selon Factioz.com, Siri serait le thème unificateur, et de nouveaux serveurs viseraient à améliorer la performance d'Apple Intelligence [s1]. Iphoneincanada.ca cite Gurman, qui s'attend à ce qu'au moins les lunettes soient dévoilées en juin [s2].",
+          "World Today News rapporte que Gurman doute que les modèles d'IA d'Apple soient assez performants d'ici l'automne prochain [s5]. WorldAttention précise que l'information provient d'une source secondaire qui cite Bloomberg et qu'il s'agit d'une prévision, non d'une annonce officielle [s3]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les lecteurs du Canada et d'ailleurs, il s'agit d'un premier aperçu de ce qu'Apple pourrait vendre, non d'un plan confirmé. Les sources ne disent rien des prix, de la disponibilité ni des effets pour les utilisateurs [s3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qui a rapporté qu'Apple prévoit six iPhone en 2027?",
+        "a": "Mark Gurman l'a écrit dans son infolettre Power On pour Bloomberg, selon iphoneincanada.ca. D'autres sources relaient l'information."
+      },
+      {
+        "q": "S'agit-il d'une annonce officielle d'Apple?",
+        "a": "Non. WorldAttention précise que l'information provient d'une source secondaire qui cite Bloomberg et qu'il s'agit d'une prévision, non d'une annonce officielle."
+      },
+      {
+        "q": "Quand les lunettes d'Apple pourraient-elles être présentées?",
+        "a": "Iphoneincanada.ca cite Gurman, qui s'attend à ce qu'au moins les lunettes soient dévoilées en juin."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 167,
+    "fr": 174
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T00:35:07.266Z",
+      "verdict": "done",
+      "notes": [
+        "230 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T00:35:50.937Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Outlets, WWDC.",
+        "Too close to factioz.com's wording (\"the iphone 20 pro iphone 20 pro max and…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to iphoneincanada.ca's wording (\"wrote in his power on newsletter for bloomberg on…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "Too close to pollar.news's wording (\"an iphone 18 an iphone 18e and an iphone…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to World Today News's wording (\"apple s ai models will be capable enough by…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "Too close to techbytes.app's wording (\"six iphones in 2027 which would be its most…\") in \"confirmed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to factioz.com's wording (\"the iphone 20 pro iphone 20 pro max and…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to iphoneincanada.ca's wording (\"at least the glasses to be unveiled at the…\") in \"timeline\": say it in our own words, or quote and attribute it.",
+        "trimmed 5 sentence(s) that still failed:",
+        "cut: \"Factioz.com reports that Apple could unveil its first smart glasses, likely at the 2027 Worldwide Developers Conference.\"",
+        "cut: \"Gurman expects at least the glasses to be unveiled at the Worldwide Developers Conference.\"",
+        "cut: \"Per factioz.com, the reported fall lineup is the iPhone 20 Pro, iPhone 20 Pro Max and iPhone Duo 2, with a new M7 chip l\"",
+        "cut: \"Factioz.com says three more devices are slated for the fall, named as the iPhone 20 Pro, iPhone 20 Pro Max and iPhone Du\"",
+        "cut: \"Factioz.com says the roadmap also lists upgrades to the MacBook Air, MacBook Neo, iPad Air and MacBook Pro, plus a new M\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T00:35:57.227Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline attributes the six-iPhone figure to Gurman, but only techbytes.app and pollar.news report that number. Attribute it to those outlets, or to 'reports', so the headline doesn't present a secondary figure as Gurman's own.",
+        "The 'record for a single calendar year' claim rests on one outlet (techbytes.app). Keep it attributed in the body, and consider dropping it from the headline and summary.",
+        "Lead with the hedge that the whole roadmap is a report and unconfirmed by Apple, and repeat it near the top, so the 'plans' wording doesn't read as settled fact.",
+        "The 'expert' section is really a second-hand summary of Gurman's views, not expert analysis. Label it as relayed reporting rather than expert comment."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-14T00:36:33.811Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): 2027, 20.",
+        "174 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T00:36:43.707Z",
+      "verdict": "done",
+      "notes": [
+        "en: Gurman: Apple may launch six iPhones and glasses in 2027 (56)",
+        "fr: Gurman: Apple pourrait lancer six iPhone et des lunettes (56)",
+        "en metaDescription dropped (not in the sources: Sources)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-14T00:36:46.464Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/dots \"six\""
+      ]
+    }
+  ]
+}

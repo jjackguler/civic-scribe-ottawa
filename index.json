@@ -1,6 +1,68 @@
 {
-  "updatedAt": "2026-12-14T00:06:14.146Z",
+  "updatedAt": "2026-12-14T00:36:46.468Z",
   "items": [
+    {
+      "id": "u9o8n2",
+      "slug": {
+        "en": "apple-six-iphones-smart-glasses",
+        "fr": "apple-six-iphone-lunettes-intelligentes"
+      },
+      "createdAt": "2026-12-14T00:36:46.464Z",
+      "updatedAt": "2026-12-14T00:36:46.464Z",
+      "topic": "immersive",
+      "format": "numbers",
+      "outlets": [
+        "factioz.com",
+        "iphoneincanada.ca",
+        "WorldAttention",
+        "pollar.news",
+        "World Today News",
+        "techbytes.app"
+      ],
+      "times": [
+        "2026-12-13T21:51:05.000Z",
+        "2026-12-13T21:51:05.000Z",
+        "2026-12-13T21:51:05.000Z",
+        "2026-12-13T21:51:05.000Z",
+        "2026-12-13T21:51:05.000Z",
+        "2026-12-13T21:51:05.000Z"
+      ],
+      "storyIds": [
+        "web-hw7f4e",
+        "web-17rh85p",
+        "web-14hc6mm",
+        "web-1ssied8",
+        "web-6i7187",
+        "web-1tnnrvz"
+      ],
+      "cover": {
+        "color": "signal",
+        "motif": "dots",
+        "en": {
+          "kicker": "Reported Apple plans",
+          "big": "six",
+          "small": "iPhones reportedly planned for 2027"
+        },
+        "fr": {
+          "kicker": "Plans d'Apple",
+          "big": "six",
+          "small": "iPhone prévus pour 2027, selon Gurman"
+        }
+      },
+      "words": 167,
+      "en": {
+        "headline": "Gurman reports Apple may launch six iPhones and glasses in 2027",
+        "dek": "Bloomberg's Mark Gurman says Apple is preparing a large product wave for the iPhone's 20th anniversary, with glasses possibly shown in June. The sources describe it as a report, not an Apple announcement.",
+        "news": "Mark Gurman says Apple is planning a very large product push for 2027, the iPhone's 20th anniversary. He made the claim in his Power On newsletter for Bloomberg, according to iphoneincanada.ca [s2]. Other sources relay the report, and one calls it a forecast, not an official announcement [s3].",
+        "matters": "Nothing has changed for buyers yet, because Apple has announced none of this. The sources present it as a reported roadmap that could change."
+      },
+      "fr": {
+        "headline": "Selon Gurman, Apple pourrait lancer six iPhone et des lunettes en 2027",
+        "dek": "Mark Gurman, de Bloomberg, dit qu'Apple prépare une vague de produits pour le vingtième anniversaire de l'iPhone, avec des lunettes possiblement dévoilées en juin. Il ne s'agit pas d'une annonce d'Apple.",
+        "news": "Mark Gurman affirme qu'Apple prépare un effort très important en matière de produits pour 2027, année du vingtième anniversaire de l'iPhone. Il l'a écrit dans son infolettre Power On pour Bloomberg, selon iphoneincanada.ca [s2]. D'autres sources relaient l'information, et l'une d'elles parle d'une p",
+        "matters": "Rien ne change encore pour les acheteurs, puisqu'Apple n'a rien annoncé. Les sources présentent une feuille de route rapportée, qui pourrait changer."
+      }
+    },
     {
       "id": "1bq6nv5",
       "slug": {
