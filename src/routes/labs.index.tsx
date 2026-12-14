@@ -119,7 +119,7 @@ function LabsPage() {
       {/* Series: History, rebuilt by AI */}
       <section className="container-mw mt-6" aria-label={pick(SERIES.title)}>
         <Link to="/labs/history" className="group grid gap-5 rounded-[10px] bg-night text-white p-5 sm:p-7 sm:grid-cols-[220px_1fr_auto] sm:items-center">
-          <img src={EPISODES[0].poster} alt="" className="w-full sm:w-[220px] aspect-video object-cover rounded-[6px]" />
+          <img src={EPISODES[0].poster} alt="" width="640" height="360" loading="lazy" decoding="async" className="w-full sm:w-[220px] aspect-video object-cover rounded-[6px]" />
           <span className="min-w-0">
             <span className="block text-[0.9rem] font-semibold text-brass">{fr ? "Nouvelle série · générée par IA, vérifiée par la rédaction" : "New series · made with AI, checked by the newsroom"}</span>
             <span className="block masthead-serif text-[1.8rem] sm:text-[2.1rem] leading-[1.05] mt-1">{pick(SERIES.title)}</span>
@@ -132,7 +132,7 @@ function LabsPage() {
       {/* Series: Body Lab */}
       <section className="container-mw mt-6" aria-label={pick(BODY_LAB.title)}>
         <Link to="/labs/body" className="group grid gap-5 rounded-[10px] bg-night text-white p-5 sm:p-7 sm:grid-cols-[220px_1fr_auto] sm:items-center">
-          <img src={ORGANS[2].thumb} alt="" className="w-full sm:w-[220px] aspect-video object-cover rounded-[6px]" />
+          <img src={ORGANS[2].thumb} alt="" width="640" height="360" loading="lazy" decoding="async" className="w-full sm:w-[220px] aspect-video object-cover rounded-[6px]" />
           <span className="min-w-0">
             <span className="block text-[0.9rem] font-semibold text-brass">{fr ? "Nouveau · six labos interactifs" : "New · six interactive labs"}</span>
             <span className="block masthead-serif text-[1.8rem] sm:text-[2.1rem] leading-[1.05] mt-1">{pick(BODY_LAB.title)}</span>
@@ -145,7 +145,7 @@ function LabsPage() {
       {/* Playable lesson: Canada Field Guide */}
       <section className="container-mw mt-6" aria-label={pick(FIELD_GUIDE.title)}>
         <Link to="/labs/canada-field-guide" className="group grid gap-5 rounded-[10px] border-2 border-night p-5 sm:p-7 sm:grid-cols-[220px_1fr_auto] sm:items-center hover:bg-ice transition-colors">
-          <img src="/labs/canada-field-guide/snowshoes.jpg" alt="" className="w-full sm:w-[220px] aspect-video object-cover rounded-[6px]" />
+          <img src="/labs/canada-field-guide/snowshoes.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" className="w-full sm:w-[220px] aspect-video object-cover rounded-[6px]" />
           <span className="min-w-0">
             <span className="block text-[0.9rem] font-semibold text-brass-ink">{fr ? "Nouveau · leçon jouable créée avec l'IA" : "New · a playable lesson made with AI"}</span>
             <span className="block masthead-serif text-[1.8rem] sm:text-[2.1rem] leading-[1.05] mt-1">{pick(FIELD_GUIDE.title)}</span>

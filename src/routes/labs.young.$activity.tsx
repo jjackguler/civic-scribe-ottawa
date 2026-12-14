@@ -1,32 +1,22 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
-import type { ComponentType } from "react";
+import { lazy, Suspense, type ComponentType } from "react";
 import { ActivityHeader, BackToGroup, BigIdea, YoungShell } from "@/components/YoungLab";
-import { AiOrNot } from "@/components/young/AiOrNot";
-import { TeachMachine } from "@/components/young/TeachMachine";
-import { SpotFake } from "@/components/young/SpotFake";
-import { PromptKitchen } from "@/components/young/PromptKitchen";
-import { FairOrUnfair } from "@/components/young/FairOrUnfair";
-import { NextWord } from "@/components/young/NextWord";
-import { PrivacyCheck } from "@/components/young/PrivacyCheck";
-import { ChatbotRules } from "@/components/young/ChatbotRules";
-import { Careers } from "@/components/young/Careers";
-import { ClaimCheck } from "@/components/young/ClaimCheck";
 import { GameEnd } from "@/components/young/GameEnd";
 import { SITE } from "@/lib/site";
 import { seoHead, absUrl, publisherRef } from "@/lib/seo";
 import { GROUP, activityById, type ActivityId } from "@/lib/young-lab";
 
 const GAMES: Record<ActivityId, ComponentType> = {
-  "ai-or-not": AiOrNot,
-  "teach-the-machine": TeachMachine,
-  "spot-the-fake": SpotFake,
-  "prompt-kitchen": PromptKitchen,
-  "fair-or-unfair": FairOrUnfair,
-  "next-word": NextWord,
-  "privacy-check": PrivacyCheck,
-  "chatbot-rules": ChatbotRules,
-  "career-paths": Careers,
-  "claim-check": ClaimCheck,
+  "ai-or-not": lazy(() => import("@/components/young/AiOrNot").then(m => ({ default: m.AiOrNot }))),
+  "teach-the-machine": lazy(() => import("@/components/young/TeachMachine").then(m => ({ default: m.TeachMachine }))),
+  "spot-the-fake": lazy(() => import("@/components/young/SpotFake").then(m => ({ default: m.SpotFake }))),
+  "prompt-kitchen": lazy(() => import("@/components/young/PromptKitchen").then(m => ({ default: m.PromptKitchen }))),
+  "fair-or-unfair": lazy(() => import("@/components/young/FairOrUnfair").then(m => ({ default: m.FairOrUnfair }))),
+  "next-word": lazy(() => import("@/components/young/NextWord").then(m => ({ default: m.NextWord }))),
+  "privacy-check": lazy(() => import("@/components/young/PrivacyCheck").then(m => ({ default: m.PrivacyCheck }))),
+  "chatbot-rules": lazy(() => import("@/components/young/ChatbotRules").then(m => ({ default: m.ChatbotRules }))),
+  "career-paths": lazy(() => import("@/components/young/Careers").then(m => ({ default: m.Careers }))),
+  "claim-check": lazy(() => import("@/components/young/ClaimCheck").then(m => ({ default: m.ClaimCheck }))),
 };
 
 export const Route = createFileRoute("/labs/young/$activity")({
@@ -70,7 +60,9 @@ function ActivityPage() {
     <YoungShell>
       <ActivityHeader a={a} />
       <div className="container-mw py-8 sm:py-10">
-        <Game key={a.id} />
+        <Suspense fallback={<div className="min-h-[24rem]" aria-busy="true" />}>
+          <Game key={a.id} />
+        </Suspense>
         <BigIdea a={a} />
         <GameEnd a={a} />
         <div className="mt-6"><BackToGroup group={a.group} /></div>
