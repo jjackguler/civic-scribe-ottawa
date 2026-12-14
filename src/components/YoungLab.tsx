@@ -37,6 +37,7 @@ export const ICONS: Record<string, LucideIcon> = {
 export const ACTIVITY_ICON: Record<ActivityId, LucideIcon> = {
   "ai-or-not": SearchCheck, "teach-the-machine": BrainCircuit, "spot-the-fake": Eye, "prompt-kitchen": ChefHat,
   "fair-or-unfair": Scale, "next-word": MessageSquareText, "privacy-check": Lock, "chatbot-rules": Workflow, "career-paths": Compass,
+  "claim-check": ShieldCheck,
 };
 
 export const toneClass = (t: Tone) => `yl-tone-${t}`;

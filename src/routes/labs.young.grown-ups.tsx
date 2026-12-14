@@ -80,7 +80,7 @@ function GrownUps() {
           <h1 className="yl-title yl-in text-[2.5rem] sm:text-[3.6rem] leading-[1] mt-5 max-w-[18ch]">{t("Young Lab for parents and teachers", "Le Jeune Labo pour les parents et les enseignants")}</h1>
           <p className="mt-3 text-[1.15rem] sm:text-[1.25rem] leading-relaxed max-w-[46rem]">{t("Nine short games that build AI literacy with a human-centred view: how it works, where it falls short, and how to use it with fairness, honesty and care for others. Neither hype nor fear.", "Neuf jeux courts pour développer la littératie en IA dans une perspective centrée sur l'humain : comment elle fonctionne, où elle échoue, et comment l'utiliser avec équité, honnêteté et respect des autres. Ni engouement aveugle ni peur.")}</p>
           <div className="mt-5 flex flex-wrap gap-3">
-            <button type="button" className="yl-btn yl-btn--ink" onClick={() => print(ACTIVITIES.map(a => a.id))}><Printer className="h-5 w-5" aria-hidden="true" />{t("Print all nine sheets", "Imprimer les neuf fiches")}</button>
+            <button type="button" className="yl-btn yl-btn--ink" onClick={() => print(ACTIVITIES.map(a => a.id))}><Printer className="h-5 w-5" aria-hidden="true" />{t(`Print all ${ACTIVITIES.length} sheets`, `Imprimer les ${ACTIVITIES.length} fiches`)}</button>
             <a href="#safety" className="yl-btn"><ShieldCheck className="h-5 w-5" aria-hidden="true" />{t("Safety notes", "Notes de sécurité")}</a>
           </div>
         </div>
