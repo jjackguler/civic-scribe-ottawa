@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-14T20:07:48.014Z",
+  "updatedAt": "2026-12-15T00:39:00.526Z",
   "items": [
+    {
+      "id": "bpu0o9",
+      "slug": {
+        "en": "nemesiis-windows-iis-flaw-attacks",
+        "fr": "faille-nemesiis-windows-iis-attaques"
+      },
+      "createdAt": "2026-12-15T00:39:00.524Z",
+      "updatedAt": "2026-12-15T00:39:00.524Z",
+      "topic": "tech",
+      "format": "numbers",
+      "outlets": [
+        "Ars Technica"
+      ],
+      "times": [
+        "2026-12-14T21:38:06.000Z"
+      ],
+      "storyIds": [
+        "bpu0o9"
+      ],
+      "official": false,
+      "cover": {
+        "color": "signal",
+        "motif": "dots",
+        "en": {
+          "kicker": "NemesIIS flaw",
+          "big": "3,000",
+          "small": "servers affected, per Huntress count"
+        },
+        "fr": {
+          "kicker": "Faille NemesIIS",
+          "big": "3 000",
+          "small": "serveurs touchés, selon le décompte de Huntress"
+        }
+      },
+      "words": 152,
+      "en": {
+        "headline": "New attacks hit critical Windows IIS flaw NemesIIS, Ars Technica reports",
+        "dek": "Ars Technica reports the NemesIIS flaw, tracked as CVE-2026-142748 and rated 9.8 out of 10, is being exploited over the weekend. The outlet says attackers were likely using AI-assisted frameworks.",
+        "news": "According to Ars Technica, attackers are still exploiting NemesIIS, a critical Windows web server flaw, and researchers say Huntress counted more than 3,000 affected servers.",
+        "matters": "The excerpt does not describe effects on individuals. It says servers left unpatched in the first hours after the release should be treated as compromised."
+      },
+      "fr": {
+        "headline": "De nouvelles attaques visent la faille critique NemesIIS de Windows IIS, selon Ars Technica",
+        "dek": "Selon Ars Technica, la faille NemesIIS, désignée CVE-2026-142748 et cotée 9,8 sur 10, est toujours exploitée depuis la fin de semaine. Le média indique que les pirates utilisaient probablement des outils assistés par l'IA.",
+        "news": "Selon Ars Technica, des pirates exploitent toujours NemesIIS, une faille critique du serveur Web de Windows, et des chercheurs affirment que Huntress a recensé plus de 3 000 serveurs touchés.",
+        "matters": "L'extrait ne décrit pas de conséquences pour des personnes. Il indique que les serveurs non corrigés dans les premières heures suivant la publication doivent être traités comme compromis."
+      }
+    },
     {
       "id": "w31au",
       "slug": {

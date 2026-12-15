@@ -1,0 +1,325 @@
+{
+  "version": 1,
+  "id": "bpu0o9",
+  "slug": {
+    "en": "nemesiis-windows-iis-flaw-attacks",
+    "fr": "faille-nemesiis-windows-iis-attaques"
+  },
+  "createdAt": "2026-12-15T00:39:00.524Z",
+  "updatedAt": "2026-12-15T00:39:00.524Z",
+  "topic": "tech",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Ars Technica",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "publishedAt": "2026-12-14T21:38:06.000Z",
+      "storyId": "bpu0o9",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "dots",
+    "en": {
+      "kicker": "NemesIIS flaw",
+      "big": "3,000",
+      "small": "servers affected, per Huntress count"
+    },
+    "fr": {
+      "kicker": "Faille NemesIIS",
+      "big": "3 000",
+      "small": "serveurs touchés, selon le décompte de Huntress"
+    }
+  },
+  "en": {
+    "headline": "New attacks hit critical Windows IIS flaw NemesIIS, Ars Technica reports",
+    "news": "According to Ars Technica, attackers are still exploiting NemesIIS, a critical Windows web server flaw, and researchers say Huntress counted more than 3,000 affected servers.",
+    "thirty": [
+      "A critical flaw in Windows' IIS web server is under heavy attack.",
+      "Attacks began within hours of microsoft's Tuesday patch, Ars Technica reports.",
+      "Huntress counted more than 3,000 servers affected; defenders urge treating unpatched servers as compromised."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Ars Technica reports that new attacks over the weekend compromised dozens of US government sites and hundreds of third-party systems, likely with AI-assisted frameworks.",
+        "by": "Ars Technica",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Defenders say any server not patched within the first several hours of release should be considered compromised.",
+        "by": "Defenders cited by Ars Technica",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether AI-assisted frameworks were in fact used, since the report says only \"likely.\"",
+      "How many organizations outside the US are affected, including in Canada.",
+      "Who is behind the attacks."
+    ],
+    "matters": "The excerpt does not describe effects on individuals. It says servers left unpatched in the first hours after the release should be treated as compromised.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A serious flaw in IIS, the web server software that comes with Windows, is being used by hackers. It lets them run their own harmful code on a server. [s1]",
+        "Ars Technica says attacks started within hours of Microsoft's fix, and more than 3,000 servers were hit, according to the security firm Huntress. Researchers think the hackers likely used AI-assisted tools. [s1]"
+      ],
+      "standard": [
+        "Ars Technica reports that new rounds of attacks on a critical Windows vulnerability appeared over the weekend. The flaw is tracked as NemesIIS, with the designation CVE-2026-142748. [s1]",
+        "It says the attackers were likely using powerful AI-assisted frameworks. [s1]",
+        "Only Ars Technica is available as a source here, so none of these details is confirmed by a second outlet. The outlet says the flaw lets attackers run malicious code on IIS, the web server included in Windows, and rates its severity at 9.8 out of a possible 10. [s1]",
+        "Defenders told the outlet that any server not patched within the first several hours of release should be treated as compromised. The AI link is stated as likely, not established. [s1]",
+        "The excerpt does not detail harm to individuals or give a Canadian angle. It does show that speed matters: attacks started within hours of the patch, and defenders advise that late-patched servers be treated as compromised. [s1]"
+      ],
+      "expert": [
+        "NemesIIS, CVE-2026-142748, is a flaw in IIS that lets attackers execute malicious code, rated 9.8 out of 10. Exploitation began within hours of Microsoft's Tuesday patch. [s1]",
+        "Huntress counted more than 3,000 servers across 2,724 customer organizations as of Thursday. Ars Technica says AI-assisted frameworks were likely used, which the excerpt does not substantiate further. [s1]"
+      ]
+    },
+    "seoTitle": "NemesIIS Windows IIS flaw: new attacks reported",
+    "dek": "Ars Technica reports the NemesIIS flaw, tracked as CVE-2026-142748 and rated 9.8 out of 10, is being exploited over the weekend. The outlet says attackers were likely using AI-assisted frameworks.",
+    "metaDescription": "Ars Technica reports new attacks on the critical NemesIIS flaw in Windows IIS. Defenders say unpatched servers should be treated as compromised.",
+    "keywords": [
+      "nemesiis",
+      "windows iis vulnerability",
+      "cve-2026-142748",
+      "iis security patch",
+      "ai-assisted cyberattacks"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Ars Technica reports that new rounds of attacks on a critical Windows vulnerability appeared over the weekend. The flaw is tracked as NemesIIS, with the designation CVE-2026-142748. [s1]",
+          "It says the attackers were likely using powerful AI-assisted frameworks. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only Ars Technica is available as a source here, so none of these details is confirmed by a second outlet. The outlet says the flaw lets attackers run malicious code on IIS, the web server included in Windows, and rates its severity at 9.8 out of a possible 10. [s1]",
+          "Defenders told the outlet that any server not patched within the first several hours of release should be treated as compromised. The AI link is stated as likely, not established. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The excerpt does not detail harm to individuals or give a Canadian angle. It does show that speed matters: attacks started within hours of the patch, and defenders advise that late-patched servers be treated as compromised. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the NemesIIS flaw?",
+        "a": "NemesIIS is a critical flaw in IIS, the web server included in Windows, tracked as CVE-2026-142748. It lets attackers run malicious code and is rated 9.8 out of 10."
+      },
+      {
+        "q": "How soon after the patch did attacks begin?",
+        "a": "According to Ars Technica, attacks started within hours of the patch being released."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "De nouvelles attaques visent la faille critique NemesIIS de Windows IIS, selon Ars Technica",
+    "news": "Selon Ars Technica, des pirates exploitent toujours NemesIIS, une faille critique du serveur Web de Windows, et des chercheurs affirment que Huntress a recensé plus de 3 000 serveurs touchés.",
+    "thirty": [
+      "Une faille critique du serveur web IIS de Windows fait l'objet d'attaques massives.",
+      "Selon Ars Technica, les attaques ont commencé quelques heures après le correctif publié mardi par Microsoft.",
+      "Huntress a recensé plus de 3 000 serveurs touchés; des défenseurs recommandent de considérer tout serveur non corrigé comme compromis."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Ars Technica rapporte que de nouvelles attaques menées durant la fin de semaine ont compromis des dizaines de sites du gouvernement américain et des centaines de systèmes tiers, probablement à l'aide d'outils assistés par l'IA.",
+        "by": "Ars Technica",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Des défenseurs affirment que tout serveur n'ayant pas reçu le correctif dans les premières heures suivant sa publication doit être considéré comme compromis.",
+        "by": "Défenseurs cités par Ars Technica",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si des outils assistés par l'IA ont réellement été utilisés, puisque le texte parle seulement de « probablement ».",
+      "Le nombre d'organisations touchées hors des États-Unis, y compris au Canada.",
+      "L'identité des responsables des attaques."
+    ],
+    "matters": "L'extrait ne décrit pas de conséquences pour des personnes. Il indique que les serveurs non corrigés dans les premières heures suivant la publication doivent être traités comme compromis.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Une faille grave dans IIS, le logiciel de serveur Web fourni avec Windows, est exploitée par des pirates. Elle leur permet de faire exécuter leur propre code nuisible sur un serveur. [s1]",
+        "Ars Technica affirme que les attaques ont débuté quelques heures après le correctif de Microsoft et que plus de 3 000 serveurs ont été touchés, selon la firme de sécurité Huntress. Des chercheurs croient que les pirates ont probablement utilisé des outils assistés par l'IA. [s1]"
+      ],
+      "standard": [
+        "Ars Technica rapporte que de nouvelles vagues d'attaques visant une vulnérabilité critique de Windows sont apparues durant la fin de semaine. La faille porte le nom de NemesIIS et la désignation CVE-2026-142748. [s1]",
+        "Le média indique que les pirates utilisaient probablement de puissants outils assistés par l'IA. [s1]",
+        "Seul Ars Technica sert de source ici; aucun de ces détails n'est donc confirmé par un second média. Le média explique que la faille permet d'exécuter du code malveillant sur IIS, le serveur Web inclus dans Windows, et lui attribue une gravité de 9,8 sur un maximum de 10. [s1]",
+        "Des défenseurs ont dit au média que tout serveur n'ayant pas reçu le correctif dans les premières heures suivant sa publication devrait être considéré comme compromis. Le lien avec l'IA est présenté comme probable, non établi. [s1]",
+        "L'extrait ne détaille pas de tort causé à des personnes et n'offre pas d'angle canadien. Il montre toutefois que la rapidité compte: les attaques ont commencé quelques heures après le correctif, et les défenseurs conseillent de traiter comme compromis les serveurs corrigés tardivement. [s1]"
+      ],
+      "expert": [
+        "NemesIIS, CVE-2026-142748, est une faille d'IIS qui permet l'exécution de code malveillant; elle est cotée 9,8 sur 10. L'exploitation a commencé quelques heures après le correctif publié mardi par Microsoft. [s1]",
+        "Huntress a recensé plus de 3 000 serveurs répartis dans 2 724 organisations clientes, en date de jeudi. Ars Technica affirme que des outils assistés par l'IA ont probablement servi, ce que l'extrait n'étaye pas davantage. [s1]"
+      ]
+    },
+    "seoTitle": "Faille NemesIIS de Windows IIS : nouvelles attaques",
+    "dek": "Selon Ars Technica, la faille NemesIIS, désignée CVE-2026-142748 et cotée 9,8 sur 10, est toujours exploitée depuis la fin de semaine. Le média indique que les pirates utilisaient probablement des outils assistés par l'IA.",
+    "metaDescription": "Selon Ars Technica, de nouvelles attaques exploitent la faille critique NemesIIS de Windows IIS. Les défenseurs disent que les serveurs non corrigés…",
+    "keywords": [
+      "nemesiis",
+      "vulnérabilité windows iis",
+      "cve-2026-142748",
+      "correctif sécurité iis",
+      "cyberattaques assistées par ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Ars Technica rapporte que de nouvelles vagues d'attaques visant une vulnérabilité critique de Windows sont apparues durant la fin de semaine. La faille porte le nom de NemesIIS et la désignation CVE-2026-142748. [s1]",
+          "Le média indique que les pirates utilisaient probablement de puissants outils assistés par l'IA. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Seul Ars Technica sert de source ici; aucun de ces détails n'est donc confirmé par un second média. Le média explique que la faille permet d'exécuter du code malveillant sur IIS, le serveur Web inclus dans Windows, et lui attribue une gravité de 9,8 sur un maximum de 10. [s1]",
+          "Des défenseurs ont dit au média que tout serveur n'ayant pas reçu le correctif dans les premières heures suivant sa publication devrait être considéré comme compromis. Le lien avec l'IA est présenté comme probable, non établi. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "L'extrait ne détaille pas de tort causé à des personnes et n'offre pas d'angle canadien. Il montre toutefois que la rapidité compte: les attaques ont commencé quelques heures après le correctif, et les défenseurs conseillent de traiter comme compromis les serveurs corrigés tardivement. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'est-ce que la faille NemesIIS?",
+        "a": "NemesIIS est une faille critique d'IIS, le serveur Web inclus dans Windows, désignée CVE-2026-142748. Elle permet d'exécuter du code malveillant et est cotée 9,8 sur 10."
+      },
+      {
+        "q": "Combien de temps après le correctif les attaques ont-elles commencé?",
+        "a": "Selon Ars Technica, les attaques ont commencé quelques heures après la publication du correctif."
+      },
+      {
+        "q": "Que conseillent les défenseurs pour les serveurs corrigés tardivement?",
+        "a": "Des défenseurs ont dit à Ars Technica que tout serveur non corrigé dans les premières heures suivant sa publication devrait être considéré comme compromis."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 152,
+    "fr": 174
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T00:38:22.622Z",
+      "verdict": "done",
+      "notes": [
+        "212 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T00:38:32.002Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to Ars Technica's wording (\"breached dozens of government sites and hundreds of third…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to Ars Technica's wording (\"dozens of government sites and hundreds of third party…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "trimmed 4 sentence(s) that still failed:",
+        "cut: \"Huntress says that, as of Thursday, more than 3,000 servers in 2,724 customer organizations had been \"impacted.\"\"",
+        "cut: \"The outlet says researchers report that hackers broke into dozens of government sites and hundreds of third-party system\"",
+        "cut: \"It reports that researchers at Huntress said that, as of Thursday, more than 3,000 servers in 2,724 customer organizatio\"",
+        "cut: \"Ars Technica says attacks began within hours of Microsoft patching the flaw on Tuesday in its monthly update.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T00:38:37.798Z",
+      "verdict": "pass",
+      "notes": [
+        "Say \"Huntress said more than 3,000 servers in 2,724 customer organizations had been 'impacted'\" and keep the word \"impacted\" in quotes, since the source does not define it as compromised or affected.",
+        "Add the date context: Huntress's count is as of Thursday, per the source.",
+        "Tone down \"under heavy attack\" and \"keep exploiting\" in the headline and thirty-word summary. The 9.8 rating and the attack reports already carry the weight without the added urgency.",
+        "The 'claimed' item on dozens of US government sites and hundreds of third-party systems is correctly attributed to Ars Technica and the researchers it cites. Keep that attribution in the body, not only the dek.",
+        "The 'plain' and 'expert' sections repeat the same facts. Merge them to reduce duplication before publication.",
+        "The 'matters' section is honest that the excerpt shows no direct effect on individuals. Keep that line, and if you add impact on people, use only what a second source supports."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T00:38:48.970Z",
+      "verdict": "pass",
+      "notes": [
+        "174 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T00:38:58.027Z",
+      "verdict": "done",
+      "notes": [
+        "en: NemesIIS Windows IIS flaw: new attacks reported (47)",
+        "fr: Faille NemesIIS de Windows IIS : nouvelles attaques (51)",
+        "en faq dropped (not in the sources: denial not in the sources: \"Defenders told Ars Technica that any server not patched within the first several\")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T00:39:00.524Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/dots \"3,000\""
+      ]
+    }
+  ]
+}

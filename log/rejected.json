@@ -1,5 +1,34 @@
 [
   {
+    "id": "2hs2gp",
+    "at": "2026-12-15T00:39:02.168Z",
+    "stage": "reporter",
+    "headline": "The AI memory shortage is also an architecture problem",
+    "reasons": [
+      "skip: The two sources cover unrelated stories (AI memory architecture and astronaut transport). They are not one event, and the DatacenterDynamics excerpt is a single question with no facts to summarise."
+    ]
+  },
+  {
+    "id": "124rslj",
+    "at": "2026-12-15T00:38:12.297Z",
+    "stage": "standards",
+    "headline": "Meet Skydive",
+    "reasons": [
+      "The headline and dek state OpenAI's marketing claims as fact: that Skydive 'controls your computer' and runs 'over 10× the speed' of existing ChatGPT computer use. The only source is OpenAI's own announcement, and the body says 'OpenAI says' and notes no independent testing.",
+      "The 'background' paragraph cites [b1], which is not among the supplied sources, and its advice ('start with one assistant and practise with it for a week') has no evidential basis in the sources.",
+      "Salesmanship risk: the framing ('use your computer at the speed of thought', 'watch it happen in real time') repeats OpenAI's promotional language rather than describing what the evidence shows."
+    ]
+  },
+  {
+    "id": "zzzlp2",
+    "at": "2026-12-15T00:37:37.478Z",
+    "stage": "standards",
+    "headline": "Carney says AI cyberattacks are a ‘crisis’: ‘We need to get ahead’",
+    "reasons": [
+      "The background line 'Canada's privacy law already applies to personal information put into AI tools' cites [b3], which is not among the supplied sources (s1, s2), so the claim is unsupported."
+    ]
+  },
+  {
     "id": "b1wjj9",
     "at": "2026-12-15T00:09:15.409Z",
     "stage": "translator",
