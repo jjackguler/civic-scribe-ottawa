@@ -1,5 +1,29 @@
 [
   {
+    "id": "1cd2mhz",
+    "at": "2026-12-15T11:08:51.851Z",
+    "stage": "standards",
+    "headline": "Waatr launches to help large orgs cut through AI sales “slop grenades”",
+    "reasons": [
+      "The 'thirty' summary states as fact that buyers are increasingly ignoring AI-written pitches. That is Mal's claim, and the only source is his interview, so it is presented without attribution.",
+      "The headline asserts that AI sales outreach is 'spam' and that Waatr helps firms 'stand out' from it. This adopts the company's framing as settled fact, and the sources do not show the product works."
+    ]
+  },
+  {
+    "id": "brief-2026-12-15",
+    "at": "2026-12-15T11:08:24.175Z",
+    "stage": "copy",
+    "headline": "Canadian AI Brief",
+    "reasons": [
+      "Not in the sources (names or numbers): 10 million, Liberal.",
+      "Paragraph 2 of \"matters\" has no [sN] source marker.",
+      "Too close to BetaKit's wording (\"is partnering with toronto s women s college hospital…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to BetaKit's wording (\"carney is pitching a technology stability board to fellow…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 10 million."
+    ]
+  },
+  {
     "id": "1h0ljbd",
     "at": "2026-12-15T09:08:34.224Z",
     "stage": "translator",
