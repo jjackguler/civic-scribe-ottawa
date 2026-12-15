@@ -413,6 +413,16 @@ test("a thin single report gathers another outlet's report of the same event bef
   assert.equal(events[0].gathered, 1);
   assert.ok(skipped.some(s => s.why === "already part of another event in this run"), JSON.stringify(skipped));
 });
+test("a press release that only mentions AI in passing is not written up; one about AI is", () => {
+  const body = LONG("Englobe completed its purchase of Obsidian Engineering, adding 400 engineers in Calgary and Edmonton to its geotechnical practice");
+  const off = story({ id: "nw1", source: "Newswire.ca", sourceId: "newswire-ca", kind: "lab", lab: true, title: "Englobe completes purchase of Obsidian Engineering", summary: `${body} The firm also uses AI tools.` });
+  const on = story({ id: "nw2", source: "Newswire.ca", sourceId: "newswire-ca", kind: "lab", lab: true, title: "Calgary firm opens an AI lab for pipeline inspection", summary: body });
+  const { events, skipped } = pickEvents([off, on], SEEN(), NOW, DIR);
+  assert.equal(events.length, 0);
+  assert.match(skipped.find(s => s.id === "nw1")!.why, /not about AI/);
+  // The AI story gets past the topic gate (it is held back only because one short release cannot carry an article).
+  assert.doesNotMatch(skipped.find(s => s.id === "nw2")!.why, /not about AI/);
+});
 test("a thin report with no other outlet on the same event is still skipped, and says so", () => {
   const a = story({ id: "t1", source: "Maple Tech Review", title: "Northwind adds a French voice to its assistant", summary: "Northwind added a French voice to its assistant on Tuesday." });
   const c = story({ id: "t2", source: "Lakeshore Tribune", title: "Port of Halifax tests sorting robots", summary: "The port tests robots." });
