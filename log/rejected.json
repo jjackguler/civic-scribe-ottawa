@@ -1,5 +1,16 @@
 [
   {
+    "id": "1h0ljbd",
+    "at": "2026-12-15T09:08:34.224Z",
+    "stage": "translator",
+    "headline": "AI taught robots to think. Now they need to learn to move.",
+    "reasons": [
+      "attempt 1: missing fields: thirty (2 lines), matters (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+      "attempt 2: missing fields: thirty (2 lines) (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+      "attempt 3: missing fields: thirty (2 lines) (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)"
+    ]
+  },
+  {
     "id": "13332to",
     "at": "2026-12-15T07:38:16.893Z",
     "stage": "standards",
