@@ -1,5 +1,48 @@
 [
   {
+    "id": "b1wjj9",
+    "at": "2026-12-15T00:09:15.409Z",
+    "stage": "translator",
+    "headline": "Kodiak launches daily driverless freight runs in Texas",
+    "reasons": [
+      "attempt 1: missing fields: matters (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+      "attempt 2: no points",
+      "attempt 3: missing fields: matters (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)"
+    ]
+  },
+  {
+    "id": "1frl40m",
+    "at": "2026-12-15T00:08:11.742Z",
+    "stage": "copy",
+    "headline": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada, denial not in the sources: \"They do not describe cost, privacy terms or age guidance.\", denial not in the sources: \"Parents weighing whether to try it may want to check the terms of use and privac\".",
+      "No words in ALL CAPS in the headline.",
+      "Too close to OpenAI's wording (\"and norad have brought together three holiday activities in a new experience…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "No words in ALL CAPS in the headline."
+    ]
+  },
+  {
+    "id": "gfgfk8",
+    "at": "2026-12-15T00:07:38.464Z",
+    "stage": "standards",
+    "headline": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "reasons": [
+      "The dek states as fact that the 3B ProgInf model \"matches\" direct 8B. The source attributes this to IBM and says \"reaches the instruction-following performance,\" with the 42.1 vs 41.0 figure coming from IBM's own testing. This presents one party's benchmark claim as certain.",
+      "The headline states \"IBM Research unveils ProgInf, which has Granite models write programs that check their own answers\" without attribution. Its framing follows the vendor's announcement rather than the evidence, which is a single self-reported technical demonstration."
+    ]
+  },
+  {
+    "id": "v43kbi",
+    "at": "2026-12-15T00:07:10.659Z",
+    "stage": "standards",
+    "headline": "AI minister says safety is urgent concern as Carney pitches international AI body",
+    "reasons": [
+      "The article's background paragraph states a fact about voice-cloning scams with the citation [b1], but no source b1 is supplied. The claim is not supported by the sources and breaks the rule that facts come only from the supplied sources."
+    ]
+  },
+  {
     "id": "1xqx2he",
     "at": "2026-12-14T19:07:56.921Z",
     "stage": "standards",
