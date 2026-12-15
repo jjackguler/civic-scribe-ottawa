@@ -1,5 +1,10 @@
 [
   {
+    "key": "article:2uem76",
+    "at": "2026-12-15T16:07:34.361Z",
+    "reason": "fact guard / layout check failed twice: not in the sources: Either, Changed"
+  },
+  {
     "key": "article:hzubeq",
     "at": "2026-12-14T09:40:58.491Z",
     "reason": "the writer declined: The only source is a single headline and a short excerpt. The only figure is that lone agents solved 35 percent of problems. The text gives no score for the agent teams, no cost figure, no management principles and no setup details. That is too little for a fair 45-second explainer without adding facts that are not in the sources."
