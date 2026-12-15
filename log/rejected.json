@@ -1,5 +1,17 @@
 [
   {
+    "id": "13332to",
+    "at": "2026-12-15T07:38:16.893Z",
+    "stage": "standards",
+    "headline": "LG ELECTRONICS SHARES IDC FINDINGS: AI DATA CENTERS MOVING BEYOND COOLING TO ENERGY OPTIMIZATION",
+    "reasons": [
+      "The 'matters' section says the survey shows operators weighing costs 'as AI demand grows'. The excerpts give no such link to AI demand growth, so this states a cause the sources do not support.",
+      "The 'plain' explainer calls LG Electronics 'a company that sells cooling equipment'. The excerpts do not say this.",
+      "The 'plain' explainer says 'AI makes those computers run hot'. This causal claim is not in the sources.",
+      "The 'thirty' lines state operator expectations and concerns as plain fact, without attributing them to LG Electronics' sponsored survey."
+    ]
+  },
+  {
     "id": "1w6qnz7",
     "at": "2026-12-15T07:07:29.224Z",
     "stage": "reporter",
