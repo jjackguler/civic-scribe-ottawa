@@ -24,6 +24,7 @@ import { Route as HowWeUseAiRouteImport } from './routes/how-we-use-ai'
 import { Route as InterviewsRouteImport } from './routes/interviews'
 import { Route as ListenRouteImport } from './routes/listen'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
+import { Route as ManifestoRouteImport } from './routes/manifesto'
 import { Route as MinistryRouteImport } from './routes/ministry'
 import { Route as MoreRouteImport } from './routes/more'
 import { Route as NewsRouteImport } from './routes/news'
@@ -175,6 +176,11 @@ const ListenRoute = ListenRouteImport.update({
 const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
   id: '/llms.txt',
   path: '/llms.txt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ManifestoRoute = ManifestoRouteImport.update({
+  id: '/manifesto',
+  path: '/manifesto',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MinistryRoute = MinistryRouteImport.update({
@@ -579,6 +585,7 @@ export interface FileRoutesByFullPath {
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/manifesto': typeof ManifestoRoute
   '/ministry': typeof MinistryRoute
   '/more': typeof MoreRoute
   '/news': typeof NewsRoute
@@ -673,6 +680,7 @@ export interface FileRoutesByTo {
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/manifesto': typeof ManifestoRoute
   '/ministry': typeof MinistryRoute
   '/more': typeof MoreRoute
   '/news': typeof NewsRoute
@@ -768,6 +776,7 @@ export interface FileRoutesById {
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/manifesto': typeof ManifestoRoute
   '/ministry': typeof MinistryRoute
   '/more': typeof MoreRoute
   '/news': typeof NewsRoute
@@ -864,6 +873,7 @@ export interface FileRouteTypes {
     | '/interviews'
     | '/listen'
     | '/llms.txt'
+    | '/manifesto'
     | '/ministry'
     | '/more'
     | '/news'
@@ -958,6 +968,7 @@ export interface FileRouteTypes {
     | '/interviews'
     | '/listen'
     | '/llms.txt'
+    | '/manifesto'
     | '/ministry'
     | '/more'
     | '/news'
@@ -1052,6 +1063,7 @@ export interface FileRouteTypes {
     | '/interviews'
     | '/listen'
     | '/llms.txt'
+    | '/manifesto'
     | '/ministry'
     | '/more'
     | '/news'
@@ -1147,6 +1159,7 @@ export interface RootRouteChildren {
   InterviewsRoute: typeof InterviewsRoute
   ListenRoute: typeof ListenRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
+  ManifestoRoute: typeof ManifestoRoute
   MinistryRoute: typeof MinistryRoute
   MoreRoute: typeof MoreRoute
   NewsRoute: typeof NewsRoute
@@ -1331,6 +1344,13 @@ declare module '@tanstack/react-router' {
       path: '/llms.txt'
       fullPath: '/llms.txt'
       preLoaderRoute: typeof LlmsDottxtRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/manifesto': {
+      id: '/manifesto'
+      path: '/manifesto'
+      fullPath: '/manifesto'
+      preLoaderRoute: typeof ManifestoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ministry': {
@@ -1891,6 +1911,7 @@ const rootRouteChildren: RootRouteChildren = {
   InterviewsRoute: InterviewsRoute,
   ListenRoute: ListenRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
+  ManifestoRoute: ManifestoRoute,
   MinistryRoute: MinistryRoute,
   MoreRoute: MoreRoute,
   NewsRoute: NewsRoute,

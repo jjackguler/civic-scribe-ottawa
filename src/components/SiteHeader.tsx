@@ -39,6 +39,7 @@ const GROUPS: { title: Bi; items: Item[] }[] = [
     items: [
       ...(LEDGER.length ? [{ label: SITE.openDesk.ledger, to: "/ledger" }] : []),
       { label: { en: "What is Open Desk?", fr: "Qu'est-ce qu'Open Desk?" }, to: "/open-desk" },
+      { label: { en: "The Open Desk manifesto", fr: "Le manifeste Open Desk" }, to: "/manifesto" },
       { label: { en: "Latest AI news", fr: "Dernières nouvelles" }, to: "/news" },
       { label: { en: "The week in AI, robotics and tech", fr: "La semaine en IA, robotique et techno" }, to: "/week" },
       { label: { en: "AI in Canada", fr: "L'IA au Canada" }, to: "/canada" },

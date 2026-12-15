@@ -86,7 +86,7 @@ const ROLES: { icon: typeof Bot; h: Bi; p: Bi }[] = [
   { icon: Bot, h: { en: "AI: speed", fr: "L'IA : la vitesse" }, p: { en: "Watches public statements, opens records, splits claims, matches earlier words and documents, flags contradictions. Never writes a result.", fr: "Suit les déclarations publiques, ouvre les dossiers, découpe les affirmations, rapproche paroles et documents antérieurs, signale les contradictions. N'écrit jamais un résultat." } },
   { icon: Search, h: { en: "Reporters: evidence", fr: "Les journalistes : les preuves" }, p: { en: "Check documents, talk to former staff and experts, send the company its questions and wait for the answer.", fr: "Vérifient les documents, interrogent anciens employés et spécialistes, envoient leurs questions à l'entreprise et attendent sa réponse." } },
   { icon: PenLine, h: { en: "The editor: the decision", fr: "Le responsable : la décision" }, p: { en: "The only person who writes a result, with the reason, signed by name. Every verdict is read first by a second person.", fr: "La seule personne qui écrit un résultat, avec sa raison, signé de son nom. Chaque verdict est d'abord relu par une deuxième personne." } },
-  { icon: Megaphone, h: { en: "Creators: reach", fr: "Les créateurs : la portée" }, p: { en: "Share signed records in their own voice, show the record number and update their post when the record changes. Witnesses are asked for consent, credited and paid.", fr: "Relaient les dossiers signés avec leur propre voix, affichent le numéro et mettent à jour leur publication quand le dossier change. Les témoins donnent leur consentement, sont crédités et rémunérés." } },
+  { icon: Megaphone, h: { en: "Creators: reach", fr: "Les créateurs : la portée" }, p: { en: "Share signed records in their own voice, show the record number and update their post when the record changes. Witnesses are asked for consent and credited. Nobody is paid for testimony.", fr: "Relaient les dossiers signés avec leur propre voix, affichent le numéro et mettent à jour leur publication quand le dossier change. Les témoins donnent leur consentement et sont crédités. Personne n'est payé pour un témoignage." } },
 ];
 
 const TARGETS: { n: number; suffix?: string; h: Bi }[] = [
@@ -153,7 +153,7 @@ function OpenDesk() {
                 { en: "A public, permanent record of what powerful actors in AI say about work, kept before a claim goes viral, not after.", fr: "Un registre public et permanent de ce que disent les acteurs puissants de l'IA sur le travail, tenu avant qu'une affirmation ne devienne virale, pas après." },
                 { en: "Readers who can tell at a glance whether a claim is only recorded, still without a conclusion, supported, contradicted by other evidence or refuted.", fr: "Des lecteurs qui voient d'un coup d'œil si une affirmation est seulement consignée, encore sans conclusion, étayée, contredite par d'autres éléments ou réfutée." },
                 { en: "AI that makes a small desk fast, with people who stay accountable for every decision.", fr: "Une IA qui rend un petit pupitre rapide, avec des personnes qui répondent de chaque décision." },
-                { en: "Creators and witnesses as partners: credited, paid, and tied to a record that can be checked.", fr: "Des créateurs et des témoins comme partenaires : crédités, rémunérés, et liés à un dossier vérifiable." },
+                { en: "Creators and witnesses as partners: credited, and tied to a record that can be checked.", fr: "Des créateurs et des témoins comme partenaires : crédités, et liés à un dossier vérifiable." },
               ].map((a, n) => (
                 <li key={a.en} className="rise border-t-2 border-ink pt-3" data-reveal="" style={{ "--delay": `${n * 80}ms` } as React.CSSProperties}>
                   <span className="font-mono text-[0.8rem] text-muted-ink">0{n + 1}</span>
@@ -255,6 +255,7 @@ function OpenDesk() {
             ))}
           </ul>
           <p className="mt-8 text-[0.92rem]">
+            <Link to="/manifesto" className="text-lake font-semibold hover:underline mr-6">{fr ? "Le manifeste Open Desk : douze thèses →" : "The Open Desk manifesto: twelve theses →"}</Link>
             <Link to="/standards" className="text-lake font-semibold hover:underline">{fr ? `Le protocole Open Desk v${SITE.openDesk.protocolVersion}, en détail →` : `The Open Desk protocol v${SITE.openDesk.protocolVersion}, in full →`}</Link>
           </p>
         </section>
