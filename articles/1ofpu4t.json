@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "id": "1ofpu4t",
+  "slug": {
+    "en": "free-ai-basics-course-canada",
+    "fr": "cours-gratuit-bases-ia-canada"
+  },
+  "createdAt": "2026-12-15T01:09:42.694Z",
+  "updatedAt": "2026-12-15T01:09:42.694Z",
+  "topic": "policy",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Ministre de l'IA et de l'Innovation numérique",
+      "title": "Le gouvernement du Canada annonce le lancement d’un cours gratuit pour aider les Canadiens à comprendre et à utiliser l’IA en toute confiance",
+      "url": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-gouvernement-du-canada-annonce-le-lancement-dun-cours-gratuit-pour-aider-les-canadiens-a-comprendre-et-a-utiliser-lia-en-toute-confiance.html",
+      "publishedAt": "2026-12-14T15:30:16.000Z",
+      "storyId": "75yout",
+      "official": true,
+      "lang": "fr"
+    },
+    {
+      "key": "s2",
+      "outlet": "Radio-Canada",
+      "title": "Ottawa lance un cours en ligne gratuit et bilingue sur l’IA",
+      "url": "https://ici.radio-canada.ca/videos/1-10835601/ottawa-lance-un-cours-en-ligne-gratuit-et-bilingue-sur-ia",
+      "publishedAt": "2026-12-15T00:55:39.000Z",
+      "storyId": "1ofpu4t",
+      "official": false,
+      "lang": "fr"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "contours",
+    "en": {
+      "kicker": "Free AI course",
+      "big": "six",
+      "small": "chapters, free and bilingual, on AI basics"
+    },
+    "fr": {
+      "kicker": "Cours gratuit",
+      "big": "six",
+      "small": "chapitres, en français et en anglais"
+    }
+  },
+  "en": {
+    "headline": "Ottawa offers a free bilingual course on the basics of AI",
+    "news": "Le gouvernement du Canada met en ligne un cours gratuit, en français et en anglais, de six chapitres sur les bases de l'intelligence artificielle, selon le ministre et Radio-Canada.",
+    "thirty": [
+      "Ottawa met en ligne un cours gratuit sur l'intelligence artificielle.",
+      "Le cours, bilingue, compte six chapitres et s'intitule « l'IA pour tous ».",
+      "Selon le ministre, les Canadiens s'interrogent sur la sécurité et leurs renseignements."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Selon le ministre de l'IA et de l'Innovation numérique, les Canadiens se posent des questions sur le fonctionnement de l'IA, sur un usage sûr et responsable, et sur le sort de leurs renseignements.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Le gouvernement fédéral lance « L'IA pour tous : l'essentiel pour les Canadiens », un cours en ligne gratuit.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Combien de personnes pourront suivre le cours et à quel rythme.",
+      "Quel est le coût du programme.",
+      "Quels sujets précis couvre chacun des six chapitres."
+    ],
+    "matters": "Les Canadiens ont accès à un cours gratuit, en français et en anglais, sur l'IA. Selon le ministre, il vise leurs questions sur la sécurité et leurs renseignements.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Le gouvernement du Canada offre un cours en ligne gratuit pour mieux comprendre l'intelligence artificielle, c'est-à-dire les programmes informatiques capables d'accomplir des tâches qui demandent d'habitude de la réflexion humaine. [s1,s2]",
+        "Le cours est en français et en anglais et comporte six chapitres. Il veut répondre à des questions courantes: comment l'IA fonctionne, comment s'en servir sans danger et ce qui arrive aux renseignements personnels. [s1,s2]"
+      ],
+      "standard": [
+        "Le ministre de l'IA et de l'Innovation numérique annonce, dans son communiqué, un cours gratuit. Il doit aider les Canadiens à comprendre l'IA et à s'en servir en toute confiance. [s1]",
+        "Radio-Canada précise que le cours s'intitule « L'IA pour tous: l'essentiel pour les Canadiens ». Il est en ligne, bilingue et compte six chapitres sur les fondements de l'intelligence artificielle. [s2]",
+        "Les deux sources confirment le lancement d'un cours en ligne gratuit par le gouvernement fédéral. [s1,s2]",
+        "Le ministre affirme que les Canadiens se posent des questions sur l'IA. Il dit qu'ils veulent savoir comment elle fonctionne, comment s'en servir de façon sûre et responsable, et ce qu'il advient de leurs renseignements. [s1]",
+        "Radio-Canada indique que l'initiative fait l'objet d'une discussion avec Luc Lespérance, de HEC Montréal, où il enseigne l'IA. Les extraits fournis ne rapportent pas ses propos. [s2]",
+        "Les extraits fournis ne donnent ni le coût du cours, ni le nombre de participants, ni le contenu de chaque chapitre. [s1,s2]",
+        "Le cours est gratuit et offert en français comme en anglais. [s2]",
+        "Il touche à des inquiétudes nommées par le ministre: l'usage sûr des outils et ce qui arrive aux renseignements personnels. [s1]"
+      ],
+      "expert": [
+        "Le cours s'intitule « L'IA pour tous: l'essentiel pour les Canadiens ». Il compte six chapitres et aborde les fondements de l'IA, selon Radio-Canada. [s2]",
+        "Le communiqué du ministre cadre l'offre autour de trois préoccupations: le fonctionnement, l'usage sûr et responsable, et le traitement des renseignements. [s1]"
+      ]
+    },
+    "seoTitle": "Ottawa's free bilingual course on AI basics",
+    "dek": "The federal government's six-chapter course, \"L'IA pour tous: l'essentiel pour les Canadiens\", is online. Radio-Canada discusses it with Luc Lespérance of HEC Montréal.",
+    "metaDescription": "Le gouvernement du Canada met en ligne un cours gratuit, en français et en anglais, de six chapitres sur les bases de l'intelligence artificielle…",
+    "keywords": [
+      "free ai course canada",
+      "ai basics course",
+      "l'ia pour tous",
+      "government of canada ai course"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Le ministre de l'IA et de l'Innovation numérique annonce, dans son communiqué, un cours gratuit. Il doit aider les Canadiens à comprendre l'IA et à s'en servir en toute confiance. [s1]",
+          "Radio-Canada précise que le cours s'intitule « L'IA pour tous: l'essentiel pour les Canadiens ». Il est en ligne, bilingue et compte six chapitres sur les fondements de l'intelligence artificielle. [s2]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Les deux sources confirment le lancement d'un cours en ligne gratuit par le gouvernement fédéral. [s1,s2]",
+          "Le ministre affirme que les Canadiens se posent des questions sur l'IA. Il dit qu'ils veulent savoir comment elle fonctionne, comment s'en servir de façon sûre et responsable, et ce qu'il advient de leurs renseignements. [s1]",
+          "Radio-Canada indique que l'initiative fait l'objet d'une discussion avec Luc Lespérance, de HEC Montréal, où il enseigne l'IA. Les extraits fournis ne rapportent pas ses propos. [s2]",
+          "Les extraits fournis ne donnent ni le coût du cours, ni le nombre de participants, ni le contenu de chaque chapitre. [s1,s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Le cours est gratuit et offert en français comme en anglais. [s2]",
+          "Il touche à des inquiétudes nommées par le ministre: l'usage sûr des outils et ce qui arrive aux renseignements personnels. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the course free?",
+        "a": "Yes. The course is free and offered in both French and English."
+      },
+      {
+        "q": "How many chapters does the course have?",
+        "a": "The course has six chapters on the foundations of artificial intelligence."
+      },
+      {
+        "q": "What do Canadians want to know about AI, according to the minister?",
+        "a": "The minister says Canadians want to know how AI works, how to use it safely and responsibly, and what happens to their personal information."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Ottawa propose un cours gratuit en deux langues sur les bases de l'IA",
+    "news": "Le gouvernement du Canada met en ligne un cours gratuit, en français et en anglais, de six chapitres sur les bases de l'intelligence artificielle, selon le ministre et Radio-Canada.",
+    "thirty": [
+      "Ottawa met en ligne un cours gratuit sur l'intelligence artificielle.",
+      "Le cours, bilingue, compte six chapitres et s'intitule « l'IA pour tous ».",
+      "Selon le ministre, les Canadiens s'interrogent sur la sécurité et leurs renseignements."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Selon le ministre de l'IA et de l'Innovation numérique, les Canadiens se posent des questions sur le fonctionnement de l'IA, sur un usage sûr et responsable, et sur le sort de leurs renseignements.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Le gouvernement fédéral lance « L'IA pour tous : l'essentiel pour les Canadiens », un cours en ligne gratuit.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Combien de personnes pourront suivre le cours et à quel rythme.",
+      "Quel est le coût du programme.",
+      "Quels sujets précis couvre chacun des six chapitres."
+    ],
+    "matters": "Les Canadiens ont accès à un cours gratuit, en français et en anglais, sur l'IA. Selon le ministre, il vise leurs questions sur la sécurité et leurs renseignements.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Le gouvernement du Canada offre un cours en ligne gratuit pour mieux comprendre l'intelligence artificielle, c'est-à-dire les programmes informatiques capables d'accomplir des tâches qui demandent d'habitude de la réflexion humaine. [s1,s2]",
+        "Le cours est en français et en anglais et comporte six chapitres. Il veut répondre à des questions courantes: comment l'IA fonctionne, comment s'en servir sans danger et ce qui arrive aux renseignements personnels. [s1,s2]"
+      ],
+      "standard": [
+        "Le ministre de l'IA et de l'Innovation numérique annonce, dans son communiqué, un cours gratuit. Il doit aider les Canadiens à comprendre l'IA et à s'en servir en toute confiance. [s1]",
+        "Radio-Canada précise que le cours s'intitule « L'IA pour tous: l'essentiel pour les Canadiens ». Il est en ligne, bilingue et compte six chapitres sur les fondements de l'intelligence artificielle. [s2]",
+        "Le communiqué du ministre et Radio-Canada confirment le lancement d'un cours en ligne gratuit par le gouvernement fédéral. [s1,s2]",
+        "Le ministre affirme que les Canadiens se posent des questions sur l'IA. Il dit qu'ils veulent savoir comment elle fonctionne, comment s'en servir de façon sûre et responsable, et ce qu'il advient de leurs renseignements. [s1]",
+        "Radio-Canada s'entretient de l'initiative avec Luc Lespérance, de HEC Montréal. Les extraits fournis ne rapportent pas ses propos. [s2]",
+        "Les extraits fournis ne donnent ni le coût du cours, ni le nombre de participants, ni le contenu de chaque chapitre. [s1,s2]",
+        "Le cours est gratuit et offert en français comme en anglais. [s2]",
+        "Il touche à des inquiétudes nommées par le ministre: l'usage sûr des outils et ce qui arrive aux renseignements personnels. [s1]"
+      ],
+      "expert": [
+        "Le cours s'intitule « L'IA pour tous: l'essentiel pour les Canadiens ». Il compte six chapitres et aborde les fondements de l'IA, selon Radio-Canada. [s2]",
+        "Le communiqué du ministre cadre l'offre autour de trois préoccupations: le fonctionnement, l'usage sûr et responsable, et le traitement des renseignements. [s1]"
+      ]
+    },
+    "seoTitle": "Cours gratuit sur les bases de l'IA offert par Ottawa",
+    "dek": "Le gouvernement fédéral offre « L'IA pour tous : l'essentiel pour les Canadiens », un cours de six chapitres. Radio-Canada en discute avec Luc Lespérance, de HEC Montréal.",
+    "metaDescription": "Un cours gratuit en ligne de six chapitres sur les bases de l'IA, offert en français et en anglais par le gouvernement du Canada.",
+    "keywords": [
+      "cours ia gratuit",
+      "bases de l'intelligence artificielle",
+      "ia pour tous",
+      "cours ia gouvernement fédéral"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Le ministre de l'IA et de l'Innovation numérique annonce, dans son communiqué, un cours gratuit. Il doit aider les Canadiens à comprendre l'IA et à s'en servir en toute confiance. [s1]",
+          "Radio-Canada précise que le cours s'intitule « L'IA pour tous: l'essentiel pour les Canadiens ». Il est en ligne, bilingue et compte six chapitres sur les fondements de l'intelligence artificielle. [s2]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Le communiqué du ministre et Radio-Canada confirment le lancement d'un cours en ligne gratuit par le gouvernement fédéral. [s1,s2]",
+          "Le ministre affirme que les Canadiens se posent des questions sur l'IA. Il dit qu'ils veulent savoir comment elle fonctionne, comment s'en servir de façon sûre et responsable, et ce qu'il advient de leurs renseignements. [s1]",
+          "Radio-Canada s'entretient de l'initiative avec Luc Lespérance, de HEC Montréal. Les extraits fournis ne rapportent pas ses propos. [s2]",
+          "Les extraits fournis ne donnent ni le coût du cours, ni le nombre de participants, ni le contenu de chaque chapitre. [s1,s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Le cours est gratuit et offert en français comme en anglais. [s2]",
+          "Il touche à des inquiétudes nommées par le ministre: l'usage sûr des outils et ce qui arrive aux renseignements personnels. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Le cours est-il gratuit ?",
+        "a": "Oui. Le cours est gratuit et offert en français comme en anglais."
+      },
+      {
+        "q": "Combien de chapitres compte le cours ?",
+        "a": "Le cours compte six chapitres sur les fondements de l'intelligence artificielle."
+      },
+      {
+        "q": "Que veulent savoir les Canadiens sur l'IA, selon le ministre ?",
+        "a": "Le ministre affirme que les Canadiens veulent savoir comment elle fonctionne, comment s'en servir de façon sûre et responsable, et ce qu'il advient de leurs renseignements."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 186,
+    "fr": 181
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T01:08:35.428Z",
+      "verdict": "done",
+      "notes": [
+        "204 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T01:08:56.252Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): État, denial not in the sources: \"Pour les gens qui se méfient de IA ou qui ne savent pas par où commencer, le cou\", denial not in the sources: \"Aucune donnée sur la participation est fournie.\".",
+        "Paragraph 4 of \"known\" has no [sN] source marker.",
+        "Too close to Ministre de l'IA et de l'Innovation numérique's wording (\"le gouvernement du canada annonce le lancement d un cours gratuit pour…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "Too close to Radio-Canada's wording (\"ottawa lance un cours en ligne gratuit et bilingue…\") in \"headline\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T01:09:00.874Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'plain' section defines AI as programs that do tasks normally requiring human reasoning, but cites s1 and s2, and neither excerpt contains that definition. Either attribute the definition to a named source or mark it as general background.",
+        "The 'confirmed' list is empty, yet both sources confirm the launch of the free online course (as the 'known' section states). Move that confirmed fact into 'confirmed' so the article's verification status is accurate.",
+        "The minister's framing ('en toute confiance', 'sûre et responsable') comes from an official release. Keep it attributed to the ministry and avoid repeating it in the article's own voice, to stay clear of promotional tone.",
+        "Luc Lespérance's views are not in the supplied excerpts. The article correctly says so; keep it that way and avoid implying what he said."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T01:09:31.314Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Too close to Radio-Canada's wording (\"avec luc lesperance maitre d enseignement en ia a…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "181 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T01:09:39.635Z",
+      "verdict": "done",
+      "notes": [
+        "en: Ottawa's free bilingual course on AI basics (43)",
+        "fr: Cours gratuit sur les bases de l'IA offert par Ottawa (53)",
+        "en metaDescription dropped (not in the sources: Government)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T01:09:42.694Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: lake/contours \"six\""
+      ]
+    }
+  ]
+}

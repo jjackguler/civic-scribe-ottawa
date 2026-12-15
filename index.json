@@ -1,6 +1,165 @@
 {
-  "updatedAt": "2026-12-15T00:39:00.526Z",
+  "updatedAt": "2026-12-15T01:11:00.321Z",
   "items": [
+    {
+      "id": "1omw2wo",
+      "slug": {
+        "en": "openai-post-insurance-ai-assessments",
+        "fr": "billet-openai-assurance-evaluation-ia"
+      },
+      "createdAt": "2026-12-15T01:11:00.319Z",
+      "updatedAt": "2026-12-15T01:11:00.319Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "OpenAI"
+      ],
+      "times": [
+        "2026-12-14T18:00:00.000Z"
+      ],
+      "storyIds": [
+        "1omw2wo"
+      ],
+      "official": true,
+      "cover": {
+        "color": "lake",
+        "motif": "grid",
+        "en": {
+          "kicker": "AI assessments",
+          "big": "Insurance",
+          "small": "could back independent checks of frontier AI"
+        },
+        "fr": {
+          "kicker": "Évaluations de l'IA",
+          "big": "Assurance",
+          "small": "pourrait encadrer les évaluations indépendantes de l'IA"
+        }
+      },
+      "words": 291,
+      "en": {
+        "headline": "OpenAI-published post asks if insurance could back independent AI assessments",
+        "dek": "In a post headlined \"Is insurance the answer?\", an author writing in a personal capacity weighs how third-party assessors of frontier AI should operate. The excerpt ends before the insurance argument appears.",
+        "news": "A post published by OpenAI, written in the author's personal capacity, asks how independent assessors of frontier AI should work and whether insurance could be the mechanism.",
+        "matters": "The sources say nothing about direct effects on ordinary people. The post shows one author debating how outside checks on powerful AI might be built and what consequences they might carry."
+      },
+      "fr": {
+        "headline": "Un billet publié par OpenAI demande si l'assurance peut soutenir les évaluations de l'IA",
+        "dek": "Dans un billet intitulé « Is insurance the answer? », un auteur qui s'exprime à titre personnel examine le rôle des évaluateurs tiers de l'IA de pointe. L'extrait s'arrête avant l'argument sur l'assurance.",
+        "news": "Un billet publié par OpenAI, rédigé à titre personnel par son auteur, demande comment des évaluateurs indépendants de l'IA de pointe devraient travailler et si l'assurance pourrait servir de mécanisme.",
+        "matters": "Les sources ne disent rien des effets directs sur la population. Le billet montre un auteur qui débat de la façon de concevoir des vérifications externes de l'IA puissante et de leurs conséquences possibles."
+      }
+    },
+    {
+      "id": "1ofpu4t",
+      "slug": {
+        "en": "free-ai-basics-course-canada",
+        "fr": "cours-gratuit-bases-ia-canada"
+      },
+      "createdAt": "2026-12-15T01:09:42.694Z",
+      "updatedAt": "2026-12-15T01:09:42.694Z",
+      "topic": "policy",
+      "format": "standard",
+      "outlets": [
+        "Ministre de l'IA et de l'Innovation numérique",
+        "Radio-Canada"
+      ],
+      "times": [
+        "2026-12-14T15:30:16.000Z",
+        "2026-12-15T00:55:39.000Z"
+      ],
+      "storyIds": [
+        "75yout",
+        "1ofpu4t"
+      ],
+      "official": false,
+      "cover": {
+        "color": "lake",
+        "motif": "contours",
+        "en": {
+          "kicker": "Free AI course",
+          "big": "six",
+          "small": "chapters, free and bilingual, on AI basics"
+        },
+        "fr": {
+          "kicker": "Cours gratuit",
+          "big": "six",
+          "small": "chapitres, en français et en anglais"
+        }
+      },
+      "words": 186,
+      "en": {
+        "headline": "Ottawa offers a free bilingual course on the basics of AI",
+        "dek": "The federal government's six-chapter course, \"L'IA pour tous: l'essentiel pour les Canadiens\", is online. Radio-Canada discusses it with Luc Lespérance of HEC Montréal.",
+        "news": "Le gouvernement du Canada met en ligne un cours gratuit, en français et en anglais, de six chapitres sur les bases de l'intelligence artificielle, selon le ministre et Radio-Canada.",
+        "matters": "Les Canadiens ont accès à un cours gratuit, en français et en anglais, sur l'IA. Selon le ministre, il vise leurs questions sur la sécurité et leurs renseignements."
+      },
+      "fr": {
+        "headline": "Ottawa propose un cours gratuit en deux langues sur les bases de l'IA",
+        "dek": "Le gouvernement fédéral offre « L'IA pour tous : l'essentiel pour les Canadiens », un cours de six chapitres. Radio-Canada en discute avec Luc Lespérance, de HEC Montréal.",
+        "news": "Le gouvernement du Canada met en ligne un cours gratuit, en français et en anglais, de six chapitres sur les bases de l'intelligence artificielle, selon le ministre et Radio-Canada.",
+        "matters": "Les Canadiens ont accès à un cours gratuit, en français et en anglais, sur l'IA. Selon le ministre, il vise leurs questions sur la sécurité et leurs renseignements."
+      }
+    },
+    {
+      "id": "1vdtd8j",
+      "slug": {
+        "en": "englobe-acquires-obsidian-engineering",
+        "fr": "englobe-acquisition-obsidian-engineering"
+      },
+      "createdAt": "2026-12-15T01:08:25.210Z",
+      "updatedAt": "2026-12-15T01:08:25.210Z",
+      "topic": "infrastructure",
+      "format": "numbers",
+      "outlets": [
+        "newswire.ca",
+        "Canadian Consulting Engineer",
+        "Newswire.ca",
+        "AOL",
+        "s202.q4cdn.com"
+      ],
+      "times": [
+        "2026-12-14T21:01:00.000Z",
+        "2026-12-14T21:01:00.000Z",
+        "2026-12-14T21:01:00.000Z",
+        "2026-12-14T21:01:00.000Z",
+        "2026-12-14T21:01:00.000Z"
+      ],
+      "storyIds": [
+        "web-1vdtd8j",
+        "web-1lhbtmk",
+        "1vdtd8j",
+        "web-1x32stl",
+        "web-oaf33r"
+      ],
+      "official": false,
+      "cover": {
+        "color": "brass",
+        "motif": "bars",
+        "en": {
+          "kicker": "Engineering deal",
+          "big": "400",
+          "small": "professionals added as Englobe buys Obsidian"
+        },
+        "fr": {
+          "kicker": "Acquisition d'ingénierie",
+          "big": "400",
+          "small": "professionnels se joignent à Englobe"
+        }
+      },
+      "words": 164,
+      "en": {
+        "headline": "Englobe completes purchase of Calgary's Obsidian Engineering, adding over 400 staff",
+        "dek": "Englobe announced on Dec. 14, 2026 that the acquisition is complete. Obsidian's senior team will become significant shareholders of Englobe and hold a key leadership role.",
+        "news": "Englobe says it has completed its acquisition of Calgary-based Obsidian Engineering, which adds over 400 professionals and extends its engineering and project delivery work in Western Canada.",
+        "matters": "The sources say Obsidian clients will keep their existing teams while gaining access to Englobe's national engineering resources. They say nothing else about effects on the public."
+      },
+      "fr": {
+        "headline": "Englobe conclut l'achat d'Obsidian Engineering, de Calgary, et ajoute plus de 400 professionnels",
+        "dek": "Englobe a annoncé le 14 décembre 2026 la conclusion de la transaction. L'équipe de direction d'Obsidian deviendra un actionnaire important d'Englobe et jouera un rôle clé.",
+        "news": "Englobe affirme avoir conclu l'acquisition d'Obsidian Engineering, établie à Calgary, ce qui ajoute plus de 400 professionnels et étend ses activités d'ingénierie et de réalisation de projets dans l'ouest du Canada.",
+        "matters": "Selon les sources, les clients d'Obsidian conserveront leurs équipes actuelles tout en ayant accès aux ressources d'ingénierie nationales d'Englobe. Elles ne disent rien d'autre sur les effets pour le public."
+      }
+    },
     {
       "id": "bpu0o9",
       "slug": {

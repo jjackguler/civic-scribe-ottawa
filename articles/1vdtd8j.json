@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "id": "1vdtd8j",
+  "slug": {
+    "en": "englobe-acquires-obsidian-engineering",
+    "fr": "englobe-acquisition-obsidian-engineering"
+  },
+  "createdAt": "2026-12-15T01:08:25.210Z",
+  "updatedAt": "2026-12-15T01:08:25.210Z",
+  "topic": "infrastructure",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "newswire.ca",
+      "title": "Englobe completes acquisition of Calgary-based Obsidian Engineering, adding over 400 professionals",
+      "url": "https://www.newswire.ca/news-releases/englobe-completes-acquisition-of-calgary-based-obsidian-engineering-adding-over-400-professionals-803299723.html",
+      "publishedAt": "2026-12-14T21:01:00.000Z",
+      "storyId": "web-1vdtd8j",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "Canadian Consulting Engineer",
+      "title": "Englobe To Acquire Obsidian Engineering",
+      "url": "https://www.canadianconsultingengineer.com/englobe-to-acquire-obsidian-engineering/",
+      "publishedAt": "2026-12-14T21:01:00.000Z",
+      "storyId": "web-1lhbtmk",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "Newswire.ca",
+      "title": "Englobe completes acquisition of Calgary-based Obsidian Engineering, adding over 400 professionals",
+      "url": "https://www.newswire.ca/news-releases/englobe-completes-acquisition-of-calgary-based-obsidian-engineering-adding-over-400-professionals-803299723.html",
+      "publishedAt": "2026-12-14T21:01:00.000Z",
+      "storyId": "1vdtd8j",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "AOL",
+      "title": "/C O R R E C T I O N - EnGlobe Corp/",
+      "url": "https://www.aol.ca/articles/c-o-r-r-e-200500000.html",
+      "publishedAt": "2026-12-14T21:01:00.000Z",
+      "storyId": "web-1x32stl",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "s202.q4cdn.com",
+      "title": "NEWS RELEASE Colliers enhances engineering capabilities in energy market",
+      "url": "https://s202.q4cdn.com/432246625/files/doc_news/Colliers-enhances-engineering-capabilities-in-energy-market-2026.pdf",
+      "publishedAt": "2026-12-14T21:01:00.000Z",
+      "storyId": "web-oaf33r",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "bars",
+    "en": {
+      "kicker": "Engineering deal",
+      "big": "400",
+      "small": "professionals added as Englobe buys Obsidian"
+    },
+    "fr": {
+      "kicker": "Acquisition d'ingénierie",
+      "big": "400",
+      "small": "professionnels se joignent à Englobe"
+    }
+  },
+  "en": {
+    "headline": "Englobe completes purchase of Calgary's Obsidian Engineering, adding over 400 staff",
+    "news": "Englobe says it has completed its acquisition of Calgary-based Obsidian Engineering, which adds over 400 professionals and extends its engineering and project delivery work in Western Canada.",
+    "thirty": [
+      "Englobe says it has closed its purchase of Obsidian Engineering of calgary.",
+      "Obsidian adds over 400 professionals and has delivered more than 3,500 projects.",
+      "Terms of the deal were not disclosed when it was announced on Oct. 29."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Englobe says the completed deal adds over 400 professionals and expands its engineering and project delivery capabilities in Western Canada.",
+        "by": "Englobe",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "text": "Englobe says Obsidian clients will keep working with their existing teams and gain access to its broader national engineering resources.",
+        "by": "Englobe",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Englobe says the deal follows its 2026 purchases of three other firms in the region: Tetranex, Applied Aquatics Research and Reinbold Engineering Group.",
+        "by": "Englobe",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Obsidian says its projects number more than 3,500, spread across energy and data centre markets.",
+        "by": "Newswire.ca",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "unknown": [
+      "How much Englobe paid, since terms were not disclosed at the Oct. 29 announcement.",
+      "Whether the Colliers release describing Obsidian's senior team as shareholders reflects the final structure."
+    ],
+    "matters": "The sources say Obsidian clients will keep their existing teams while gaining access to Englobe's national engineering resources. They say nothing else about effects on the public.",
+    "timeline": [
+      {
+        "when": "Oct. 29, 2026",
+        "text": "Englobe announced an agreement to acquire Obsidian Engineering Corp.; terms were not disclosed.",
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "when": "Dec. 14, 2026",
+        "text": "Englobe announced it had completed the acquisition.",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "A Canadian engineering company called Englobe has finished buying another engineering firm, Obsidian, based in Calgary. Englobe says this adds more than 400 professionals to its team. [s1]",
+        "Obsidian has worked on more than 3,500 projects in energy and data centres, which are buildings that house computer servers. [s2,s3] Englobe says Obsidian's clients will keep their current teams. [s1]"
+      ],
+      "standard": [
+        "Englobe, a Canadian engineering and environmental services firm, announced on Dec. 14, 2026 that it has completed its acquisition of Calgary-based Obsidian Engineering Corp., according to a news release on Newswire.ca [s3]. The company says the deal adds over 400 professionals and expands its engineering and project delivery capabilities in Western Canada [s1].",
+        "The agreement was first announced on Oct. 29, 2026, when terms of the transaction were not disclosed [s4].",
+        "Canadian Consulting Engineer says the firm was founded in 2017 and is multidisciplinary. It says the firm focuses on engineering, procurement and construction management (EPCM) services [s2]. It lists work such as pipelines, well pads, renewables and helium recovery [s2].",
+        "A Colliers news release says Obsidian's senior team will become significant shareholders of Englobe and hold a key role in its leadership [s5]. The price and other financial terms remain undisclosed in the material available [s4].",
+        "For Obsidian's clients, Englobe says the day-to-day teams stay the same [s1]. The sources do not describe wider effects on workers, customers or the public."
+      ],
+      "expert": [
+        "Englobe announced completion on Dec. 14, 2026, after a previously announced agreement of Oct. 29, 2026 with undisclosed terms. [s3,s4]",
+        "A Colliers release says Obsidian's senior team will become significant shareholders of Englobe. [s5]"
+      ]
+    },
+    "seoTitle": "Englobe completes Obsidian Engineering acquisition",
+    "dek": "Englobe announced on Dec. 14, 2026 that the acquisition is complete. Obsidian's senior team will become significant shareholders of Englobe and hold a key leadership role.",
+    "metaDescription": "Englobe has completed its acquisition of Calgary-based Obsidian Engineering, adding over 400 professionals to its engineering work in Western Canada.",
+    "keywords": [
+      "englobe",
+      "obsidian engineering",
+      "calgary engineering acquisition",
+      "western canada engineering",
+      "epcm services"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Englobe, a Canadian engineering and environmental services firm, announced on Dec. 14, 2026 that it has completed its acquisition of Calgary-based Obsidian Engineering Corp., according to a news release on Newswire.ca [s3]. The company says the deal adds over 400 professionals and expands its engineering and project delivery capabilities in Western Canada [s1].",
+          "The agreement was first announced on Oct. 29, 2026, when terms of the transaction were not disclosed [s4]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Canadian Consulting Engineer says the firm was founded in 2017 and is multidisciplinary. It says the firm focuses on engineering, procurement and construction management (EPCM) services [s2]. It lists work such as pipelines, well pads, renewables and helium recovery [s2].",
+          "A Colliers news release says Obsidian's senior team will become significant shareholders of Englobe and hold a key role in its leadership [s5]. The price and other financial terms remain undisclosed in the material available [s4]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For Obsidian's clients, Englobe says the day-to-day teams stay the same [s1]. The sources do not describe wider effects on workers, customers or the public."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When did Englobe announce that the acquisition was complete?",
+        "a": "Englobe announced on Dec. 14, 2026 that it had completed its acquisition of Calgary-based Obsidian Engineering Corp."
+      },
+      {
+        "q": "How many professionals does the deal add?",
+        "a": "The company says the deal adds over 400 professionals and expands its engineering and project delivery capabilities in Western Canada."
+      },
+      {
+        "q": "Were the financial terms of the deal disclosed?",
+        "a": "The price and other financial terms remain undisclosed in the material available."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Englobe conclut l'achat d'Obsidian Engineering, de Calgary, et ajoute plus de 400 professionnels",
+    "news": "Englobe affirme avoir conclu l'acquisition d'Obsidian Engineering, établie à Calgary, ce qui ajoute plus de 400 professionnels et étend ses activités d'ingénierie et de réalisation de projets dans l'ouest du Canada.",
+    "thirty": [
+      "Englobe affirme avoir finalisé l'achat d'Obsidian Engineering, de calgary.",
+      "Obsidian apporte plus de 400 professionnels et a réalisé plus de 3 500 projets.",
+      "Les modalités de la transaction n'ont pas été divulguées lors de l'annonce du 29 octobre."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Englobe affirme que la transaction conclue ajoute plus de 400 professionnels et élargit ses capacités d'ingénierie et de réalisation de projets dans l'ouest du Canada.",
+        "by": "Englobe",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "text": "Englobe affirme que les clients d'Obsidian continueront de travailler avec leurs équipes actuelles et auront accès à l'ensemble de ses ressources d'ingénierie à l'échelle nationale.",
+        "by": "Englobe",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Englobe affirme que cette transaction fait suite à ses acquisitions de 2026 de trois autres entreprises de la région : Tetranex, Applied Aquatics Research et Reinbold Engineering Group.",
+        "by": "Englobe",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Obsidian affirme avoir réalisé plus de 3 500 projets, répartis dans les secteurs de l'énergie et des centres de données.",
+        "by": "Newswire.ca",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "unknown": [
+      "La somme versée par Englobe, puisque les modalités n'ont pas été divulguées lors de l'annonce du 29 octobre.",
+      "Si le communiqué de Colliers, qui décrit l'équipe de direction d'Obsidian comme actionnaire, reflète la structure finale."
+    ],
+    "matters": "Selon les sources, les clients d'Obsidian conserveront leurs équipes actuelles tout en ayant accès aux ressources d'ingénierie nationales d'Englobe. Elles ne disent rien d'autre sur les effets pour le public.",
+    "timeline": [
+      {
+        "when": "29 octobre 2026",
+        "text": "Englobe a annoncé une entente pour acquérir Obsidian Engineering Corp.; les modalités n'ont pas été divulguées.",
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "when": "14 décembre 2026",
+        "text": "Englobe a annoncé avoir conclu l'acquisition.",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Une entreprise canadienne d'ingénierie, Englobe, a fini d'acheter une autre firme d'ingénierie, Obsidian, établie à Calgary. Englobe affirme que la transaction ajoute plus de 400 professionnels à son équipe. [s1]",
+        "Obsidian a travaillé sur plus de 3 500 projets dans l'énergie et les centres de données, soit des bâtiments qui abritent des serveurs informatiques. [s2,s3] Englobe affirme que les clients d'Obsidian garderont leurs équipes actuelles. [s1]"
+      ],
+      "standard": [
+        "Englobe, une firme canadienne de services d'ingénierie et d'environnement, a annoncé le 14 décembre 2026 avoir conclu l'acquisition d'Obsidian Engineering Corp., établie à Calgary, selon un communiqué diffusé sur Newswire.ca [s3]. L'entreprise affirme que la transaction ajoute plus de 400 professionnels et élargit ses capacités d'ingénierie et de réalisation de projets dans l'ouest du Canada [s1].",
+        "L'entente avait d'abord été annoncée le 29 octobre 2026. Les modalités de la transaction n'avaient alors pas été divulguées [s4].",
+        "Selon Canadian Consulting Engineer, la firme a été fondée en 2017 et est multidisciplinaire. Elle se spécialise dans les services d'ingénierie, d'approvisionnement et de gestion de la construction (EPCM) [s2]. Le média cite des travaux touchant les pipelines, les plateformes de puits, les énergies renouvelables et la récupération d'hélium [s2].",
+        "Un communiqué de Colliers indique que l'équipe de direction d'Obsidian deviendra un actionnaire important d'Englobe et jouera un rôle clé dans sa direction [s5]. Le prix et les autres conditions financières demeurent non divulgués dans les documents disponibles [s4].",
+        "Pour les clients d'Obsidian, Englobe affirme que les équipes au quotidien resteront les mêmes [s1]. Les sources ne décrivent pas d'effets plus larges sur les travailleurs, les clients ou le public."
+      ],
+      "expert": [
+        "Englobe a annoncé la conclusion de la transaction le 14 décembre 2026, après une entente annoncée le 29 octobre 2026 dont les modalités n'étaient pas divulguées. [s3,s4]",
+        "Un communiqué de Colliers indique que l'équipe de direction d'Obsidian deviendra un actionnaire important d'Englobe. [s5]"
+      ]
+    },
+    "seoTitle": "Englobe conclut l'acquisition d'Obsidian Engineering",
+    "dek": "Englobe a annoncé le 14 décembre 2026 la conclusion de la transaction. L'équipe de direction d'Obsidian deviendra un actionnaire important d'Englobe et jouera un rôle clé.",
+    "metaDescription": "Englobe a conclu l'acquisition d'Obsidian Engineering, de Calgary, qui ajoute plus de 400 professionnels à ses activités dans l'ouest du Canada.",
+    "keywords": [
+      "englobe",
+      "obsidian engineering",
+      "acquisition ingénierie calgary",
+      "ingénierie ouest canadien",
+      "services epcm"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Englobe, une firme canadienne de services d'ingénierie et d'environnement, a annoncé le 14 décembre 2026 avoir conclu l'acquisition d'Obsidian Engineering Corp., établie à Calgary, selon un communiqué diffusé sur Newswire.ca [s3]. L'entreprise affirme que la transaction ajoute plus de 400 professionnels et élargit ses capacités d'ingénierie et de réalisation de projets dans l'ouest du Canada [s1].",
+          "L'entente avait d'abord été annoncée le 29 octobre 2026. Les modalités de la transaction n'avaient alors pas été divulguées [s4]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Selon Canadian Consulting Engineer, la firme a été fondée en 2017 et est multidisciplinaire. Elle se spécialise dans les services d'ingénierie, d'approvisionnement et de gestion de la construction (EPCM) [s2]. Le média cite des travaux touchant les pipelines, les plateformes de puits, les énergies renouvelables et la récupération d'hélium [s2].",
+          "Un communiqué de Colliers indique que l'équipe de direction d'Obsidian deviendra un actionnaire important d'Englobe et jouera un rôle clé dans sa direction [s5]. Le prix et les autres conditions financières demeurent non divulgués dans les documents disponibles [s4]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les clients d'Obsidian, Englobe affirme que les équipes au quotidien resteront les mêmes [s1]. Les sources ne décrivent pas d'effets plus larges sur les travailleurs, les clients ou le public."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quand Englobe a-t-elle annoncé la fin de l'acquisition?",
+        "a": "Englobe a annoncé le 14 décembre 2026 avoir conclu l'acquisition d'Obsidian Engineering Corp., établie à Calgary."
+      },
+      {
+        "q": "Combien de professionnels la transaction ajoute-t-elle?",
+        "a": "L'entreprise affirme que la transaction ajoute plus de 400 professionnels et élargit ses capacités d'ingénierie et de réalisation de projets dans l'ouest du Canada."
+      },
+      {
+        "q": "Les conditions financières de la transaction ont-elles été divulguées?",
+        "a": "Le prix et les autres conditions financières demeurent non divulgués dans les documents disponibles."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 164,
+    "fr": 188
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T01:07:14.187Z",
+      "verdict": "done",
+      "notes": [
+        "229 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T01:07:41.068Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to newswire.ca's wording (\"2026 acquisitions of tetranex applied aquatics research and reinbold…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "Too close to Canadian Consulting Engineer's wording (\"specializing in engineering procurement and construction management epcm services…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to s202.q4cdn.com's wording (\"shareholders of englobe and play a key role in…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to newswire.ca's wording (\"of tetranex applied aquatics research and reinbold engineering group…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to Canadian Consulting Engineer's wording (\"has delivered more than 3 500 projects across the…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 4 sentence(s) that still failed:",
+        "cut: \"Canadian Consulting Engineer describes Obsidian, founded in 2017, as an EPCM firm with more than 3,500 projects across d\"",
+        "cut: \"Both the Englobe release and Canadian Consulting Engineer report that Obsidian has delivered more than 3,500 projects ac\"",
+        "cut: \"Englobe says Obsidian clients will continue to work with their existing teams and trusted advisors while gaining access \"",
+        "cut: \"Englobe also says the deal follows its 2026 purchases of Tetranex, Applied Aquatics Research and Reinbold Engineering Gr\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T01:07:46.310Z",
+      "verdict": "pass",
+      "notes": [
+        "Headline: correct \"calgary's\" to \"Calgary's\" and consider \"professionals\" rather than \"staff\" to match the sources' wording.",
+        "Attribution: the 3,500-project figure is attributed to the company's release in the dek, but s2 is Canadian Consulting Engineer and the claimed entry credits Newswire.ca. Attribute it to Englobe's release or to the outlet that reported it, consistently.",
+        "Consider noting that the Colliers release (s5) comes from a different company, since it describes Obsidian's leadership and shareholding under a Colliers partnership model.",
+        "The \"expert\" and \"plain\" sections are internal drafting material; make sure the published piece reads as one clean article without the duplicated structure.",
+        "Label the piece as AI-assisted if AI wrote any of it, and check it against the sources before publication."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T01:08:12.947Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Ouest.",
+        "188 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T01:08:22.626Z",
+      "verdict": "done",
+      "notes": [
+        "en: Englobe completes Obsidian Engineering acquisition (50)",
+        "fr: Englobe conclut l'acquisition d'Obsidian Engineering (52)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T01:08:25.210Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: brass/bars \"400\""
+      ]
+    }
+  ]
+}
