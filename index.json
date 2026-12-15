@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-15T01:11:00.321Z",
+  "updatedAt": "2026-12-15T11:39:13.528Z",
   "items": [
+    {
+      "id": "2uem76",
+      "slug": {
+        "en": "fujifilm-warns-modified-camera-firmware",
+        "fr": "fujifilm-met-en-garde-micrologiciels-modifies"
+      },
+      "createdAt": "2026-12-15T11:39:13.526Z",
+      "updatedAt": "2026-12-15T11:39:13.526Z",
+      "topic": "applications",
+      "format": "standard",
+      "outlets": [
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-15T11:30:59.000Z"
+      ],
+      "storyIds": [
+        "2uem76"
+      ],
+      "official": false,
+      "cover": {
+        "color": "brass",
+        "motif": "circuit",
+        "en": {
+          "kicker": "Camera firmware",
+          "big": "Warranty",
+          "small": "may be voided by modified firmware"
+        },
+        "fr": {
+          "kicker": "Usages",
+          "big": "garantie",
+          "small": "annulée par des micrologiciels modifiés"
+        }
+      },
+      "words": 197,
+      "en": {
+        "headline": "Fujifilm warns photographers against installing modified camera firmware",
+        "dek": "The Verge reports that Fujifilm says non-genuine software may damage its cameras or void warranties, as custom firmware built with AI coding tools spreads online.",
+        "news": "Fujifilm issued a statement on Monday warning users that modified firmware or non-\"Genuine Software\" on its digital cameras may cause damage or void the warranty, The Verge reports.",
+        "matters": "Photographers who own Fujifilm cameras are told that unofficial firmware could cost them their warranty or harm the device. The sources give no further detail on the effect."
+      },
+      "fr": {
+        "headline": "Fujifilm met en garde les photographes contre les micrologiciels modifiés pour ses appareils",
+        "dek": "Selon The Verge, Fujifilm affirme que des logiciels non officiels peuvent endommager ses appareils ou annuler la garantie, alors que des micrologiciels conçus avec des outils d'IA circulent en ligne.",
+        "news": "Fujifilm a publié lundi un communiqué pour avertir ses utilisateurs que des micrologiciels modifiés, ou tout logiciel autre que le « Genuine Software », peuvent endommager ses appareils photo numériques ou annuler la garantie, rapporte The Verge.",
+        "matters": "Les photographes qui possèdent un appareil Fujifilm apprennent qu'un micrologiciel non officiel pourrait leur coûter leur garantie ou abîmer l'appareil. Les sources ne donnent pas d'autres précisions sur les effets."
+      }
+    },
     {
       "id": "1omw2wo",
       "slug": {

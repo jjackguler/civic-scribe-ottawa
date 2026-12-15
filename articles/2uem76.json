@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "id": "2uem76",
+  "slug": {
+    "en": "fujifilm-warns-modified-camera-firmware",
+    "fr": "fujifilm-met-en-garde-micrologiciels-modifies"
+  },
+  "createdAt": "2026-12-15T11:39:13.526Z",
+  "updatedAt": "2026-12-15T11:39:13.526Z",
+  "topic": "applications",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Verge",
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "publishedAt": "2026-12-15T11:30:59.000Z",
+      "storyId": "2uem76",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "circuit",
+    "en": {
+      "kicker": "Camera firmware",
+      "big": "Warranty",
+      "small": "may be voided by modified firmware"
+    },
+    "fr": {
+      "kicker": "Usages",
+      "big": "garantie",
+      "small": "annulée par des micrologiciels modifiés"
+    }
+  },
+  "en": {
+    "headline": "Fujifilm warns photographers against installing modified camera firmware",
+    "news": "Fujifilm issued a statement on Monday warning users that modified firmware or non-\"Genuine Software\" on its digital cameras may cause damage or void the warranty, The Verge reports.",
+    "thirty": [
+      "Fujifilm issued a statement on Monday about modified camera firmware.",
+      "It says non-genuine software may damage cameras or void warranties.",
+      "The Verge links the trend to accessible AI coding tools."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Fujifilm says that changing a camera's specifications, or loading anything other than \"Genuine Software\", may \"cause damage\" to the device or void its warranty.",
+        "by": "Fujifilm",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Fujifilm says modified versions of its cameras' built-in firmware, and tools to alter their specifications, are appearing on websites, social media platforms and online bulletin boards.",
+        "by": "Fujifilm",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "How many photographers have installed modified firmware.",
+      "Whether Fujifilm plans any action beyond the warning.",
+      "Which modifications, if any, have damaged cameras."
+    ],
+    "matters": "Photographers who own Fujifilm cameras are told that unofficial firmware could cost them their warranty or harm the device. The sources give no further detail on the effect.",
+    "timeline": [
+      {
+        "when": "Monday",
+        "text": "Fujifilm released a statement warning against modified firmware.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Firmware is the basic software that runs inside a camera. Some people are now writing their own versions, helped by AI tools that write code from plain instructions. [s1]",
+        "Fujifilm says that installing anything other than its own software could damage a camera or end its warranty. [s1]"
+      ],
+      "standard": [
+        "Fujifilm issued a statement on Monday warning photographers about modified firmware for its digital cameras, according to The Verge. [s1]",
+        "The Verge says custom camera firmware has become popular as AI coding tools have become easier to use. It describes some of this firmware as \"vibe-coded\". [s1]",
+        "In its statement, Fujifilm says that changing specifications, or installing anything other than \"Genuine Software\", may \"cause damage\" to the camera or void the warranty. This is Fujifilm's own position. [s1]",
+        "Fujifilm also says it has noticed modified versions of its built-in firmware, and tools designed to modify specifications, on certain websites, social media platforms and online bulletin boards. The excerpt available is cut off, so the rest of the statement is not known. [s1]",
+        "Only one source is available here, so these points are not confirmed by others. The sources do not say how widespread the practice is or whether any cameras have been harmed. [s1]",
+        "For people who own Fujifilm cameras, the statement sets out the company's stance: unofficial software carries a risk to the device and to warranty coverage. [s1]",
+        "The sources do not describe what the modified firmware does or what benefits users seek, so this summary draws no conclusion on that. [s1]"
+      ],
+      "expert": [
+        "The Verge reports a Fujifilm statement published Monday that covers modified firmware and tools for altering camera specifications. Fujifilm cites possible device damage and warranty voiding for non-\"Genuine Software\". [s1]",
+        "The Verge attributes the rise of custom firmware to accessible AI coding tools. The excerpt is truncated, so technical details of the modifications are not available. [s1]"
+      ]
+    },
+    "seoTitle": "Fujifilm warns against modified camera firmware",
+    "dek": "The Verge reports that Fujifilm says non-genuine software may damage its cameras or void warranties, as custom firmware built with AI coding tools spreads online.",
+    "metaDescription": "Fujifilm says modified or non-genuine firmware may damage its cameras or void the warranty. Here is what the company's statement says.",
+    "keywords": [
+      "fujifilm firmware warning",
+      "modified camera firmware",
+      "fujifilm warranty",
+      "genuine software fujifilm",
+      "custom camera firmware"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Fujifilm issued a statement on Monday warning photographers about modified firmware for its digital cameras, according to The Verge. [s1]",
+          "The Verge says custom camera firmware has become popular as AI coding tools have become easier to use. It describes some of this firmware as \"vibe-coded\". [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "In its statement, Fujifilm says that changing specifications, or installing anything other than \"Genuine Software\", may \"cause damage\" to the camera or void the warranty. This is Fujifilm's own position. [s1]",
+          "Fujifilm also says it has noticed modified versions of its built-in firmware, and tools designed to modify specifications, on certain websites, social media platforms and online bulletin boards. The excerpt available is cut off, so the rest of the statement is not known. [s1]",
+          "Only one source is available here, so these points are not confirmed by others. The sources do not say how widespread the practice is or whether any cameras have been harmed. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who own Fujifilm cameras, the statement sets out the company's stance: unofficial software carries a risk to the device and to warranty coverage. [s1]",
+          "The sources do not describe what the modified firmware does or what benefits users seek, so this summary draws no conclusion on that. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can installing non-genuine firmware void a Fujifilm warranty?",
+        "a": "Fujifilm says installing anything other than \"Genuine Software\" may cause damage to the camera or void the warranty, according to The Verge."
+      },
+      {
+        "q": "Has Fujifilm said any cameras have been damaged?",
+        "a": "The sources do not say whether any cameras have been harmed, and the available excerpt of the statement is cut off."
+      },
+      {
+        "q": "Why is custom camera firmware spreading?",
+        "a": "The Verge says custom camera firmware has become popular as AI coding tools have become easier to use."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Fujifilm met en garde les photographes contre les micrologiciels modifiés pour ses appareils",
+    "news": "Fujifilm a publié lundi un communiqué pour avertir ses utilisateurs que des micrologiciels modifiés, ou tout logiciel autre que le « Genuine Software », peuvent endommager ses appareils photo numériques ou annuler la garantie, rapporte The Verge.",
+    "thirty": [
+      "Fujifilm a publié lundi un communiqué sur les micrologiciels modifiés pour appareils photo.",
+      "Elle affirme que des logiciels non officiels peuvent endommager les appareils ou annuler les garanties.",
+      "The Verge associe cette tendance à des outils de programmation par IA devenus accessibles."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Fujifilm affirme que modifier les spécifications d'un appareil, ou y installer autre chose que le « Genuine Software », peut « cause damage » à l'appareil ou annuler sa garantie.",
+        "by": "Fujifilm",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Fujifilm affirme que des versions modifiées du micrologiciel intégré de ses appareils, ainsi que des outils pour en changer les spécifications, apparaissent sur des sites Web, des plateformes de médias sociaux et des babillards en ligne.",
+        "by": "Fujifilm",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Le nombre de photographes qui ont installé un micrologiciel modifié.",
+      "Les mesures que Fujifilm compte prendre, au-delà de cet avertissement.",
+      "Les modifications, s'il en est, qui ont endommagé des appareils."
+    ],
+    "matters": "Les photographes qui possèdent un appareil Fujifilm apprennent qu'un micrologiciel non officiel pourrait leur coûter leur garantie ou abîmer l'appareil. Les sources ne donnent pas d'autres précisions sur les effets.",
+    "timeline": [
+      {
+        "when": "Lundi",
+        "text": "Fujifilm a publié un communiqué mettant en garde contre les micrologiciels modifiés.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Le micrologiciel est le logiciel de base qui fait fonctionner un appareil photo. Certaines personnes écrivent maintenant leur propre version, avec l'aide d'outils d'IA qui produisent du code à partir d'instructions en langage courant. [s1]",
+        "Fujifilm affirme qu'installer autre chose que son propre logiciel pourrait endommager un appareil ou mettre fin à sa garantie. [s1]"
+      ],
+      "standard": [
+        "Fujifilm a publié lundi un communiqué pour mettre en garde les photographes contre les micrologiciels modifiés destinés à ses appareils photo numériques, selon The Verge. [s1]",
+        "The Verge indique que les micrologiciels personnalisés pour appareils photo gagnent en popularité, à mesure que les outils de programmation par IA deviennent plus faciles d'accès. Le média qualifie certains de ces micrologiciels de « vibe-coded ». [s1]",
+        "Dans son communiqué, Fujifilm affirme que modifier les spécifications, ou installer autre chose que le « Genuine Software », peut « cause damage » à l'appareil ou annuler la garantie. Il s'agit de la position de Fujifilm. [s1]",
+        "Fujifilm dit aussi avoir constaté la présence de versions modifiées de son micrologiciel intégré, et d'outils conçus pour en modifier les spécifications, sur certains sites Web, plateformes de médias sociaux et babillards en ligne. L'extrait disponible est tronqué; la suite du communiqué n'est donc pas connue. [s1]",
+        "Une seule source est disponible ici: ces éléments ne sont donc pas confirmés par d'autres. Les sources n'indiquent pas l'ampleur de la pratique ni si des appareils ont été endommagés. [s1]",
+        "Pour les propriétaires d'appareils Fujifilm, le communiqué expose la position de l'entreprise: un logiciel non officiel fait courir un risque à l'appareil et à la couverture de la garantie. [s1]",
+        "Les sources ne décrivent ni le rôle des micrologiciels modifiés ni les avantages que recherchent les utilisateurs; ce résumé ne tire donc aucune conclusion à ce sujet. [s1]"
+      ],
+      "expert": [
+        "The Verge rapporte un communiqué de Fujifilm publié lundi au sujet des micrologiciels modifiés et des outils servant à changer les spécifications des appareils. Fujifilm invoque un risque de dommages à l'appareil et d'annulation de la garantie en cas d'utilisation d'un logiciel autre que le « Genuine Software ». [s1]",
+        "The Verge attribue l'essor des micrologiciels personnalisés à l'accessibilité des outils de programmation par IA. L'extrait est tronqué; les détails techniques des modifications ne sont pas disponibles. [s1]"
+      ]
+    },
+    "seoTitle": "Fujifilm met en garde contre les micrologiciels modifiés",
+    "dek": "Selon The Verge, Fujifilm affirme que des logiciels non officiels peuvent endommager ses appareils ou annuler la garantie, alors que des micrologiciels conçus avec des outils d'IA circulent en ligne.",
+    "metaDescription": "Selon The Verge, Fujifilm affirme qu'un micrologiciel modifié peut endommager ses appareils ou annuler la garantie. Voici ce que dit le communiqué.",
+    "keywords": [
+      "micrologiciel fujifilm",
+      "micrologiciel modifié appareil photo",
+      "garantie fujifilm",
+      "genuine software fujifilm",
+      "logiciel non officiel appareil photo"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Fujifilm a publié lundi un communiqué pour mettre en garde les photographes contre les micrologiciels modifiés destinés à ses appareils photo numériques, selon The Verge. [s1]",
+          "The Verge indique que les micrologiciels personnalisés pour appareils photo gagnent en popularité, à mesure que les outils de programmation par IA deviennent plus faciles d'accès. Le média qualifie certains de ces micrologiciels de « vibe-coded ». [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Dans son communiqué, Fujifilm affirme que modifier les spécifications, ou installer autre chose que le « Genuine Software », peut « cause damage » à l'appareil ou annuler la garantie. Il s'agit de la position de Fujifilm. [s1]",
+          "Fujifilm dit aussi avoir constaté la présence de versions modifiées de son micrologiciel intégré, et d'outils conçus pour en modifier les spécifications, sur certains sites Web, plateformes de médias sociaux et babillards en ligne. L'extrait disponible est tronqué; la suite du communiqué n'est donc pas connue. [s1]",
+          "Une seule source est disponible ici: ces éléments ne sont donc pas confirmés par d'autres. Les sources n'indiquent pas l'ampleur de la pratique ni si des appareils ont été endommagés. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les propriétaires d'appareils Fujifilm, le communiqué expose la position de l'entreprise: un logiciel non officiel fait courir un risque à l'appareil et à la couverture de la garantie. [s1]",
+          "Les sources ne décrivent ni le rôle des micrologiciels modifiés ni les avantages que recherchent les utilisateurs; ce résumé ne tire donc aucune conclusion à ce sujet. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Installer un micrologiciel non officiel peut-il annuler la garantie Fujifilm?",
+        "a": "Fujifilm affirme qu'installer autre chose que le « Genuine Software » peut causer des dommages à l'appareil ou annuler la garantie, selon The Verge."
+      },
+      {
+        "q": "Fujifilm a-t-elle signalé des appareils endommagés?",
+        "a": "Les sources n'indiquent pas si des appareils ont été endommagés, et l'extrait disponible du communiqué est tronqué."
+      },
+      {
+        "q": "Pourquoi les micrologiciels personnalisés se répandent-ils?",
+        "a": "Selon The Verge, les micrologiciels personnalisés gagnent en popularité à mesure que les outils de programmation par IA deviennent plus faciles à utiliser."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 197,
+    "fr": 225
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T11:38:39.883Z",
+      "verdict": "done",
+      "notes": [
+        "204 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T11:38:46.481Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to The Verge's wording (\"users who modify specifications or install anything other than…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T11:38:50.821Z",
+      "verdict": "pass",
+      "notes": [
+        "The dek states as fact that the firmware is 'built with AI coding tools'. This is The Verge's framing, so attribute it in the dek (e.g., 'The Verge links the spread of custom firmware to AI coding tools').",
+        "The 'matters' line says owners 'could' lose warranty coverage or have their device harmed. Keep this clearly tied to Fujifilm's warning, since no damage or warranty loss has been reported.",
+        "Everything rests on one source (The Verge, excerpt truncated). The article already flags this; keep that caveat visible and consider noting that Fujifilm's full statement was not reviewed."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-15T11:39:01.564Z",
+      "verdict": "pass",
+      "notes": [
+        "225 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T11:39:10.301Z",
+      "verdict": "done",
+      "notes": [
+        "en: Fujifilm warns against modified camera firmware (47)",
+        "fr: Fujifilm met en garde contre les micrologiciels modifiés (56)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-15T11:39:13.526Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/circuit \"Warranty\""
+      ]
+    }
+  ]
+}

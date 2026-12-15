@@ -1,5 +1,26 @@
 [
   {
+    "id": "1ym4r8p",
+    "at": "2026-12-15T11:38:30.781Z",
+    "stage": "standards",
+    "headline": "This developer got a real college diploma while an AI agent handled his coursework and exams",
+    "reasons": [
+      "The headline states the Walz diploma story as established fact, though it rests on one outlet (The Decoder) and the body itself says it is unconfirmed by other sources.",
+      "The 'matters' line says a diploma from an accredited school 'can now be obtained with little personal effort', a general impact claim the single source does not support.",
+      "The background line cites [b2], which is not among the supplied sources, so the definition of an agent is unsourced.",
+      "The article names Riley Walz as having obtained a diploma through deception, and the sources give no response from him or any statement that he was asked for comment."
+    ]
+  },
+  {
+    "id": "gw9g69",
+    "at": "2026-12-15T11:37:58.258Z",
+    "stage": "reporter",
+    "headline": "GTCFX Highlights Investor Education and Industry Engagement at Forex Traders Expo & Summit Dubai 2026",
+    "reasons": [
+      "skip: banned topic: crypto/trading-platform promotion. Both sources are marketing releases from trading brokers and exchanges (a forex broker's expo sponsorship and a crypto platform's trading competition);"
+    ]
+  },
+  {
     "id": "1cd2mhz",
     "at": "2026-12-15T11:08:51.851Z",
     "stage": "standards",
