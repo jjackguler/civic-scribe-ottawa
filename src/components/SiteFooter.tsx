@@ -44,6 +44,7 @@ export function SiteFooter() {
           <Col title={fr ? "Actualités" : "News"}>
             <li><Link to="/ledger" className={link}>{SITE.openDesk.ledger[locale]}</Link></li>
             <li><Link to="/open-desk" className={link}>{fr ? "Qu'est-ce qu'Open Desk?" : "What is Open Desk?"}</Link></li>
+            <li><Link to="/manifesto" className={link}>{fr ? "Le manifeste Open Desk" : "The Open Desk manifesto"}</Link></li>
             <li><Link to="/news" className={link}>{fr ? "En continu" : "Latest"}</Link></li>
             <li><Link to="/canada" className={link}>{fr ? "L'IA au Canada" : "AI in Canada"}</Link></li>
             {DESKS.filter(d => d.id !== "canada").map(d => (

@@ -255,6 +255,7 @@ function OpenDesk() {
             ))}
           </ul>
           <p className="mt-8 text-[0.92rem]">
+            <Link to="/manifesto" className="text-lake font-semibold hover:underline mr-6">{fr ? "Le manifeste Open Desk : douze thèses →" : "The Open Desk manifesto: twelve theses →"}</Link>
             <Link to="/standards" className="text-lake font-semibold hover:underline">{fr ? `Le protocole Open Desk v${SITE.openDesk.protocolVersion}, en détail →` : `The Open Desk protocol v${SITE.openDesk.protocolVersion}, in full →`}</Link>
           </p>
         </section>

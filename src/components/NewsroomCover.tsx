@@ -116,7 +116,7 @@ export function coverEvidence(x: { outlets?: string[]; official?: boolean; sourc
 }
 
 function stampText(e: CoverEvidence, fr: boolean): string {
-  if (e.official) return fr ? "Annonce officielle" : "Company claim";
+  if (e.official) return fr ? "Annonce officielle" : "Official announcement";
   const n = e.outlets;
   return `${n} source${n > 1 ? "s" : ""}`;
 }
