@@ -13,7 +13,7 @@ import { DispatchRail } from "@/components/Dispatch";
 import { NewsroomLead } from "@/components/NewsroomLead";
 import { FromOurDesk } from "@/components/StudioCards";
 import { TrustBar } from "@/components/Trust";
-import { LedgerFront, OpenDeskBand } from "@/components/Ledger";
+import { LedgerFront } from "@/components/Ledger";
 import { LEDGER } from "@/lib/ledger";
 import { LabsBand } from "@/components/Labs";
 import { YoungLabBand } from "@/components/YoungLab";
@@ -29,7 +29,6 @@ import {
 } from "@/lib/news";
 import { PROGRAMS } from "@/lib/funding";
 import { HUBS } from "@/lib/hubs";
-import { EDITORIALS } from "@/lib/editorials";
 import { useLocale } from "@/lib/locale-context";
 import { t } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
@@ -136,7 +135,6 @@ function Home() {
     ...columnVideos.slice(0, 6 - columnArticles.length).map(o => ({ kind: "original" as const, original: o })),
   ].sort((x, y) => ownDate(y).localeCompare(ownDate(x)));
 
-  const editorial = EDITORIALS[0];
   const openPrograms = PROGRAMS.filter(p => p.status === "open" || p.status === "ongoing").length;
   const loading = !data && !isError;
 
@@ -190,7 +188,6 @@ function Home() {
       {/* Open Desk: the ledger of recorded and tested claims, right under our own work. */}
       {/* Hidden until the first record is signed: "The first records open soon" was the front page's most visible empty state. */}
       {LEDGER.length > 0 && <LedgerFront className="container-mw mt-12" />}
-      <OpenDeskBand className="container-mw mt-10" />
 
       <div className="container-mw mt-8"><TrustBar /></div>
 
@@ -246,19 +243,6 @@ function Home() {
         </section>
       )}
 
-      <div className="container-mw mt-14 mb-14 max-w-3xl">
-        {editorial && (
-          <section aria-labelledby="eds-desk">
-            <ZoneHead id="eds-desk" title={t("editorsDesk", locale)} action={<MoreLink to="/editor" />} />
-            <Link to="/editor/$slug" params={{ slug: editorial.slug }} className="group block">
-              <p className="kicker">{fr ? "Opinion" : "Opinion"}</p>
-              <h3 className="hl text-[1.8rem] sm:text-[2.1rem] leading-[1.1] mt-1 group-hover:underline decoration-1">{pick(editorial.title)}</h3>
-              <p className="dek mt-2">{pick(editorial.dek)}</p>
-              <p className="meta mt-2 font-semibold text-ink">{SITE.editor.name}</p>
-            </Link>
-          </section>
-        )}
-      </div>
 
       <LabsBand />
 
