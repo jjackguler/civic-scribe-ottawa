@@ -86,10 +86,10 @@ function NewsPage() {
       <div className="container-mw pt-6">
         <Breadcrumbs items={section ? [{ label: fr ? "En continu" : "Latest", to: "/news" }, { label: pick(current!.label) }] : [{ label: fr ? "En continu" : "Latest" }]} />
       </div>
-      <header className="container-mw pt-5 pb-6 rule-under">
+      <header className="container-mw pt-3 pb-4 sm:pt-5 sm:pb-6 rule-under">
         <p className="kicker">{section ? (fr ? "Section" : "Desk") : (fr ? "Fil en direct" : "Live desk")}</p>
-        <h1 className="hl text-[2.4rem] sm:text-[3.2rem] mt-1.5">{current ? pick(current.label) : fr ? "Actualités IA, en direct" : "AI news, live"}</h1>
-        <p className="font-serif text-[1.15rem] leading-relaxed text-ink/80 mt-2 max-w-[66ch]">{pick(current ? SECTION_ABOUT[current.id] : ALL_ABOUT)}</p>
+        <h1 className="hl text-[2rem] sm:text-[3.2rem] mt-1.5">{current ? pick(current.label) : fr ? "Actualités IA, en direct" : "AI news, live"}</h1>
+        <p className="hidden sm:block font-serif text-[1.15rem] leading-relaxed text-ink/80 mt-2 max-w-[66ch]">{pick(current ? SECTION_ABOUT[current.id] : ALL_ABOUT)}</p>
         {data && (
           <p className="meta mt-3" suppressHydrationWarning>
             {t("updated", locale)} {timeAgo(data.fetchedAt, now, locale)} · {okSources} {fr ? "sources actives" : "sources reporting"} · {fr ? "titres et liens vers les éditeurs" : "headlines and links to publishers"}
