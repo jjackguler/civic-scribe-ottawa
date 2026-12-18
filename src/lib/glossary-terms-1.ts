@@ -141,6 +141,17 @@ export const TERMS: GlossaryTerm[] = [
       fr: "Les algorithmes décident beaucoup de choses en silence : prix, fils d'actualité, limites de crédit. Vous avez le droit de demander sur quoi reposait une décision qui vous concerne, et au Canada certains usages publics doivent être évalués et expliqués.",
     },
     related: ["ai-model", "automated-decision-making", "algorithmic-bias", "explainability"],
+    // Search Console, Oct-Nov 2026: 772 impressions, 0 clicks with the default "What is Algorithm?" title.
+    seo: {
+      title: {
+        en: "What is an algorithm? Simple definition and everyday examples",
+        fr: "Qu'est-ce qu'un algorithme? Définition simple et exemples",
+      },
+      description: {
+        en: "An algorithm is a set of step-by-step instructions, like a recipe. See how algorithms choose your feed, prices and search results, and what you can ask about them in Canada.",
+        fr: "Un algorithme est une suite d'instructions, comme une recette. Comment les algorithmes choisissent votre fil, vos prix et vos résultats, et ce que vous pouvez demander au Canada.",
+      },
+    },
   },
   {
     slug: "ai-model",
