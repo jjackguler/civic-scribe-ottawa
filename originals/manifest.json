@@ -1,6 +1,56 @@
 {
- "updatedAt": "2026-12-14T17:03:00.000Z",
+ "updatedAt": "2026-12-19T00:30:00.000Z",
  "items": [
+  {
+   "id": "202612180602-sir-jack-17",
+   "kind": "explainer",
+   "section": "noir",
+   "publishedAt": "2026-12-18T06:02:00.000Z",
+   "title": "The Sir Jack Files #17: The Case of the Watching Window",
+   "summary": "OpenAI's new Skydive can see a Mac screen and do the clicking. OpenAI says it is ten times faster; the catch is that a helper that sees everything sees your bank tab too.",
+   "durationSec": 32,
+   "sources": [
+    {
+     "name": "MacRumors",
+     "url": "https://macrumors.com/2026/12/14/openai-skydive-real-time-mac-control"
+    },
+    {
+     "name": "VentureBeat",
+     "url": "https://venturebeat.com/ai/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+    }
+   ],
+   "transcript": "OpenAI's new Skydive can see your screen and do the clicking for you. OpenAI says it's ten times faster than before. PCMag reports how: a live video of your desktop goes to the model. Faster help is real help. But a helper that sees everything sees your bank tab, your messages, your drafts too. Before you let it in, close what it doesn't need to see. AI news. Humans in charge.",
+   "voice": "Synthetic narration",
+   "aiImages": true,
+   "credits": "Original edit by AI Broadsheet. AI-generated 3D animation (Google Flow, Veo 3.1) of our own detective character; no real people shown. Synthetic narration (Kokoro). Checked by a human editor.",
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@3dfc7aa4274a74dfd5b1ca0899b65f435ac00562/originals/files/202612180602-sir-jack-17.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@3dfc7aa4274a74dfd5b1ca0899b65f435ac00562/originals/files/202612180602-sir-jack-17.jpg"
+  },
+  {
+   "id": "202612180600-sir-jack-16",
+   "kind": "explainer",
+   "section": "noir",
+   "publishedAt": "2026-12-18T06:00:00.000Z",
+   "title": "The Sir Jack Files #16: The Case of the Thousand Small Voices",
+   "summary": "The FTC says Google will pay $1 billion over children under 13 using Gemini without their parents' consent. Google promises schools and parents a switch to turn the AI off.",
+   "durationSec": 33,
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    },
+    {
+     "name": "GovTech",
+     "url": "https://www.govtech.com/education/k-12/google-to-pay-record-1b-settlement-over-ai-in-schools"
+    }
+   ],
+   "transcript": "A billion dollars. That's what the FTC says Google will pay. The charge: children under thirteen talking to Gemini, with no word to their parents. Google promises schools and parents a switch to turn the AI off, in the coming months. A promise is not a switch. Until it ships, the oldest safety tool still works best: a grown-up who asks, what did you talk about today? AI news. Humans in charge.",
+   "voice": "Synthetic narration",
+   "aiImages": true,
+   "credits": "Original edit by AI Broadsheet. AI-generated 3D animation (Google Flow, Veo 3.1) of our own detective character; no real people shown. Synthetic narration (Kokoro). Checked by a human editor.",
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@3dfc7aa4274a74dfd5b1ca0899b65f435ac00562/originals/files/202612180600-sir-jack-16.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@3dfc7aa4274a74dfd5b1ca0899b65f435ac00562/originals/files/202612180600-sir-jack-16.jpg"
+  },
   {
    "id": "202612141703-new-york-presses-pause-on-ai-toys",
    "kind": "explainer",
