@@ -6,6 +6,11 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Catch-up target (19 Dec 2026)
+- Owner's yes: `newsroom/DIRECTIVES.md` Daily target has `temporary max: 15` `until: 2026-12-22T00:00Z`
+  (21 Dec, 7 PM Toronto) to fill the 15-19 Dec gap on the expiring API credit. After that the normal
+  `max: 5` applies by itself; delete the two lines any time after. Parsed in `directives.ts`.
+
 ## Stuck event guard (19 Dec 2026)
 - 15-19 Dec the desk published nothing: one event (`1k0nnvu`) failed without an outcome on every run, was picked
   again each time and used 29 of the 40 daily attempts. `run.ts` now rests an event after `MAX_TRIES_PER_DAY` (2)

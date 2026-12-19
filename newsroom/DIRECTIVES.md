@@ -49,6 +49,8 @@ How to write it:
 
 - min: 3
 - max: 5
+- temporary max: 15
+- until: 2026-12-22T00:00Z
 
 ## Morning brief
 
