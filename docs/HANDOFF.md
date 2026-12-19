@@ -494,3 +494,10 @@ Spotify or Apple Podcasts yet; the owner does that.
   section bar and the full menu, and `LedgerFront` is not shown on the front page. Everything comes back on its
   own when the first OD record is committed. /ledger itself, the footer link and the Open Desk band stay.
 - Audit and plan: `AI-Broadsheet/reports/rakip-kiyas-ve-duzeltme-plani-2026-11-28.md` in the AI News project files.
+
+## Standards desk: background passages and one rewrite (28 Nov 2026, merged 19 Dec 2026)
+- The standards desk now gets our background passages (`background`), so a [bN] sentence is no longer failed as
+  "not among the sources" (it killed every Canadian compute-fund story on 27 Nov).
+- A standards failure (not the mechanical gate) gets one rewrite on its reasons (`standardsRewrite` in roles.ts:
+  attribute one party's figures, say when sources disagree, cut unsupported consequences, never add facts),
+  which must pass the copy desk's checks, then a second standards reading. Fail again and the event is turned down.
