@@ -1,5 +1,50 @@
 [
   {
+    "id": "paw66n",
+    "at": "2026-12-19T00:49:15.329Z",
+    "stage": "reporter",
+    "headline": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+    "reasons": [
+      "skip: The two sources cover unrelated events (Mistral 5 Flash model release and the MLExpert research release), and each excerpt alone is too thin to support a 120-word summary of one event."
+    ]
+  },
+  {
+    "id": "qqb7eo",
+    "at": "2026-12-19T00:49:13.554Z",
+    "stage": "copy",
+    "headline": "Google Drops the Awkward Silence: Gemini Live 4 and Live Translate 4 respond more quickly than competitors",
+    "reasons": [
+      "Not in the sources (names or numbers): denial not in the sources: \"According to The Batch, on those tests both models begin speaking sooner than mo\".",
+      "Too close to The Batch's wording (\"new voice model can start talking in under half…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Batch's wording (\"while it works on harder requests in the background…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "meguun",
+    "at": "2026-12-19T00:48:41.983Z",
+    "stage": "copy",
+    "headline": "Arca secures $84-million USD carbon removal deal for its first Québec project",
+    "reasons": [
+      "Not in the sources (names or numbers): 84 million, 121 million.",
+      "Too close to BetaKit's wording (\"frontier climate has agreed to its largest purchase from…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 84 million.",
+      "Too close to BetaKit's wording (\"a plant at the former bell asbestos mine in…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "mshklp",
+    "at": "2026-12-19T00:48:23.095Z",
+    "stage": "translator",
+    "headline": "Ajustement à la composition du Conseil des ministres",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Le communiqué ne donne aucun détail sur le mandat, la structure, le titulaire pr\". Too close to Gouvernement du Québec's wording (\"les responsabilites liees a l intelligence artificielle et au numerique seront assumees…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Too close to Gouvernement du Québec's wording (\"president du conseil du tresor et ministre responsable de l action communautaire…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"On ne sait pas quand le changement prend effet ni si autres rôles au sein du cab\", denial not in the sources: \"Le communiqué ne donne aucun détail sur le mandat, la structure, ancien titulair\"."
+    ]
+  },
+  {
     "id": "8k1y3u",
     "at": "2026-12-19T00:17:43.440Z",
     "stage": "standards",
