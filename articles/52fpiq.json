@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "id": "52fpiq",
+  "slug": {
+    "en": "verge-2026-ai-review-agents-backlash",
+    "fr": "bilan-ia-2026-verge-agents-colere"
+  },
+  "createdAt": "2026-12-19T15:20:46.691Z",
+  "updatedAt": "2026-12-19T15:20:46.691Z",
+  "topic": "infrastructure",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Verge",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "storyId": "52fpiq",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "network",
+    "en": {
+      "kicker": "Year-end AI review",
+      "big": "agents",
+      "small": "AI moved from chatbots to agents"
+    },
+    "fr": {
+      "kicker": "Bilan IA 2026",
+      "big": "agents",
+      "small": "L'IA passe des chatbots aux agents"
+    }
+  },
+  "en": {
+    "headline": "The Verge's 2026 AI review: agents arrive as public anger over data centers grows",
+    "news": "The Verge's year-end AI review says models grew more capable and agents arrived, while public anger rose over data centers, money and tech leaders' ties to government.",
+    "thirty": [
+      "The Verge ran a year-end AI review with senior AI reporter Hayden Field.",
+      "It says AI moved from chatbots to agents and models grew more capable.",
+      "Public anger also grew, over data centers, money and CEOs at the White House."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Verge says AI went from chatbots to agents this year and the models became far more capable.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Verge says public anger grew over data centers, the money involved and tech CEOs lined up at the White House.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Verge says a new Democratic Congress has promised to make the tech industry answer for its actions.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether the new Congress will pass any specific rules on AI or data centers.",
+      "What the hosts' predictions for next year are, since the excerpt does not list them."
+    ],
+    "matters": "The Verge's review says public frustration with AI centres on data centers, money and close ties between tech CEOs and the White House. It also reports that a new Congress is promising accountability, though no specific measures are named.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "The Verge, a technology news site, looked back at the year in AI. It says AI tools moved beyond chatbots that answer questions to \"agents\", which are programs that can carry out tasks. It says the underlying models also got much more capable [s1].",
+        "It also says people got angrier about AI. Their worries include data centers (large buildings full of computers that run AI), the money involved and tech bosses meeting at the White House. A new Congress says it will hold the industry accountable [s1]."
+      ],
+      "standard": [
+        "The Verge published an end-of-year AI review in which senior AI reporter Hayden Field answers audience questions about AI and about how the outlet covers it [s1]. The outlet calls it a year in which AI moved from chatbots to agents [s1].",
+        "Only The Verge's own excerpt is available, so everything here is that outlet's account and has no independent confirmation. The Verge says the models became far more capable and that the public grew angrier about data centers, the money involved and tech CEOs lined up at the White House [s1].",
+        "The outlet also describes Anthropic's move from a \"sleepy enterprise company\" to a public one. It says Nvidia's Jensen Huang became the star of a congressional hearing after being the industry's public face [s1]. It adds that a new Democratic Congress has promised to make the tech industry answer for its actions [s1].",
+        "The hosts also made predictions about what comes next, but the excerpt does not say what they are [s1]. Details of any planned legislation are not given.",
+        "For readers, the review points to a widening gap between what AI can do and how people feel about it. The Verge ties that public anger to data centers, large sums of money and the closeness of tech leaders to the White House [s1].",
+        "The sources do not say how this affects readers in any particular country or what individuals can do. What is new is that, according to The Verge, a new Congress now says it will press the industry on accountability [s1]."
+      ],
+      "expert": [
+        "The Verge's episode, with senior AI reporter Hayden Field, frames the year as a shift from chatbots to agents with markedly more capable models, alongside growing public backlash over data centers, financing and CEO access to the White House [s1].",
+        "It cites Anthropic's move from a \"sleepy enterprise company\" to a public one, Jensen Huang's congressional hearing, and a new Democratic Congress pledging oversight. The excerpt gives no figures, bill names or dates for these [s1]."
+      ]
+    },
+    "seoTitle": "The Verge AI review: agents and public backlash",
+    "dek": "In a year-end episode, Hayden Field says AI moved from chatbots to agents while public anger grew over data centers, money and tech CEOs at the White House.",
+    "metaDescription": "The Verge's year-end AI review says models grew more capable and agents arrived…",
+    "keywords": [
+      "ai agents",
+      "the verge ai review",
+      "ai data centers",
+      "hayden field",
+      "tech ceos white house"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Verge published an end-of-year AI review in which senior AI reporter Hayden Field answers audience questions about AI and about how the outlet covers it [s1]. The outlet calls it a year in which AI moved from chatbots to agents [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only The Verge's own excerpt is available, so everything here is that outlet's account and has no independent confirmation. The Verge says the models became far more capable and that the public grew angrier about data centers, the money involved and tech CEOs lined up at the White House [s1].",
+          "The outlet also describes Anthropic's move from a \"sleepy enterprise company\" to a public one. It says Nvidia's Jensen Huang became the star of a congressional hearing after being the industry's public face [s1]. It adds that a new Democratic Congress has promised to make the tech industry answer for its actions [s1].",
+          "The hosts also made predictions about what comes next, but the excerpt does not say what they are [s1]. Details of any planned legislation are not given."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For readers, the review points to a widening gap between what AI can do and how people feel about it. The Verge ties that public anger to data centers, large sums of money and the closeness of tech leaders to the White House [s1].",
+          "The sources do not say how this affects readers in any particular country or what individuals can do. What is new is that, according to The Verge, a new Congress now says it will press the industry on accountability [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does The Verge say changed in AI this year?",
+        "a": "According to The Verge, AI moved from chatbots to agents and the models became far more capable. The outlet presents this as its own account, based on an excerpt it published."
+      },
+      {
+        "q": "Who is Hayden Field?",
+        "a": "Hayden Field is described as a senior AI reporter at The Verge who answers audience questions about AI and how the outlet covers it."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Le bilan IA 2026 de The Verge : les agents arrivent, la colère publique grandit",
+    "news": "Selon le bilan de fin d'année de The Verge, les modèles d'IA sont devenus plus performants et les agents sont arrivés, pendant que la colère du public montait contre les centres de données, l'argent et les liens entre dirigeants de la technologie et pouvoir politique.",
+    "thirty": [
+      "The Verge a publié un bilan de fin d'année sur l'IA avec Hayden Field, journaliste principale sur l'IA.",
+      "Le média dit que l'IA est passée des robots conversationnels aux agents et que les modèles ont gagné en capacités.",
+      "La colère du public a aussi grandi, à cause des centres de données, de l'argent et des grands patrons à la White House."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Verge affirme que l'IA est passée cette année des robots conversationnels aux agents et que les modèles sont devenus beaucoup plus performants.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Verge affirme que la colère du public a grandi au sujet des centres de données, des sommes en jeu et des grands patrons de la technologie alignés à la White House.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Verge affirme qu'un nouveau Congrès a promis de demander des comptes à l'industrie technologique.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Reste à savoir si le nouveau Congrès adoptera des règles précises sur l'IA ou sur les centres de données.",
+      "Les prédictions des animateurs pour l'an prochain ne sont pas connues, car l'extrait ne les énumère pas."
+    ],
+    "matters": "Selon le bilan de The Verge, la frustration du public envers l'IA tourne autour des centres de données, de l'argent et des liens étroits entre les grands patrons de la technologie et la White House. Le média rapporte aussi qu'un nouveau Congrès promet de rendre des comptes, sans nommer de mesure précise.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "The Verge, un site d'information sur la technologie, a fait le bilan de l'année en IA. Il dit que les outils sont passés des robots conversationnels, qui répondent à des questions, aux « agents », des programmes capables d'exécuter des tâches. Il ajoute que les modèles de base sont devenus beaucoup plus performants [s1].",
+        "Le média dit aussi que la colère du public a monté. Les inquiétudes touchent les centres de données (de grands bâtiments remplis d'ordinateurs qui font tourner l'IA), l'argent en jeu et les grands patrons de la technologie réunis à la White House. Un nouveau Congrès affirme qu'il demandera des comptes à l'industrie [s1]."
+      ],
+      "standard": [
+        "The Verge a publié un bilan de fin d'année sur l'IA, dans lequel Hayden Field, journaliste principale sur l'IA, répond aux questions du public sur l'IA et sur la façon dont le média en traite [s1]. Le média parle d'une année où l'IA est passée des robots conversationnels aux agents [s1].",
+        "Seul l'extrait de The Verge est disponible. Tout ce qui suit relève donc du récit de ce média, sans confirmation indépendante. The Verge dit que les modèles sont devenus beaucoup plus performants et que le public s'est davantage fâché au sujet des centres de données, de l'argent en jeu et des grands patrons de la technologie alignés à la White House [s1].",
+        "Le média décrit aussi le passage d'Anthropic d'une « sleepy enterprise company » à une entreprise publique. Il écrit que Jensen Huang, de Nvidia, après avoir été le visage de l'industrie, est devenu la vedette d'une audience du Congrès [s1]. Il ajoute qu'un nouveau Congrès a promis de demander des comptes à l'industrie technologique [s1].",
+        "Les animateurs ont aussi fait des prédictions sur la suite, mais l'extrait ne les précise pas [s1]. Aucun détail n'est donné sur d'éventuels projets de loi.",
+        "Pour les lecteurs, ce bilan montre un écart grandissant entre ce que l'IA peut faire et ce que les gens en pensent. The Verge relie cette colère aux centres de données, aux sommes considérables et à la proximité des dirigeants de la technologie avec la White House [s1].",
+        "Les sources ne disent pas ce que cela change pour les lecteurs d'un pays en particulier, ni ce que chacun peut faire. Selon The Verge, la nouveauté est qu'un nouveau Congrès affirme maintenant vouloir presser l'industrie de rendre des comptes [s1]."
+      ],
+      "expert": [
+        "L'épisode de The Verge, animé avec Hayden Field, journaliste principale sur l'IA, décrit l'année comme un passage des robots conversationnels aux agents, avec des modèles nettement plus performants, sur fond de grogne publique au sujet des centres de données, du financement et de l'accès des grands patrons à la White House [s1].",
+        "Il évoque le passage d'Anthropic d'une « sleepy enterprise company » à une entreprise publique, l'audience de Jensen Huang devant le Congrès et la promesse de surveillance d'un nouveau Congrès. L'extrait ne donne ni chiffres, ni noms de projets de loi, ni dates à ce sujet [s1]."
+      ]
+    },
+    "seoTitle": "Bilan IA de The Verge : agents et colère publique",
+    "dek": "Dans un épisode de fin d'année, Hayden Field affirme que l'IA est passée des robots conversationnels aux agents, tandis que la colère grandissait contre les centres de données, l'argent et les patrons de la tech à la White House.",
+    "metaDescription": "Le bilan IA de fin d'année de The Verge dit que les modèles sont devenus plus performants et que les agents sont arrivés…",
+    "keywords": [
+      "agents ia",
+      "bilan ia the verge",
+      "centres de données ia",
+      "hayden field",
+      "patrons tech white house"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Verge a publié un bilan de fin d'année sur l'IA, dans lequel Hayden Field, journaliste principale sur l'IA, répond aux questions du public sur l'IA et sur la façon dont le média en traite [s1]. Le média parle d'une année où l'IA est passée des robots conversationnels aux agents [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Seul l'extrait de The Verge est disponible. Tout ce qui suit relève donc du récit de ce média, sans confirmation indépendante. The Verge dit que les modèles sont devenus beaucoup plus performants et que le public s'est davantage fâché au sujet des centres de données, de l'argent en jeu et des grands patrons de la technologie alignés à la White House [s1].",
+          "Le média décrit aussi le passage d'Anthropic d'une « sleepy enterprise company » à une entreprise publique. Il écrit que Jensen Huang, de Nvidia, après avoir été le visage de l'industrie, est devenu la vedette d'une audience du Congrès [s1]. Il ajoute qu'un nouveau Congrès a promis de demander des comptes à l'industrie technologique [s1].",
+          "Les animateurs ont aussi fait des prédictions sur la suite, mais l'extrait ne les précise pas [s1]. Aucun détail n'est donné sur d'éventuels projets de loi."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les lecteurs, ce bilan montre un écart grandissant entre ce que l'IA peut faire et ce que les gens en pensent. The Verge relie cette colère aux centres de données, aux sommes considérables et à la proximité des dirigeants de la technologie avec la White House [s1].",
+          "Les sources ne disent pas ce que cela change pour les lecteurs d'un pays en particulier, ni ce que chacun peut faire. Selon The Verge, la nouveauté est qu'un nouveau Congrès affirme maintenant vouloir presser l'industrie de rendre des comptes [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que dit The Verge de l'évolution de l'IA cette année ?",
+        "a": "Selon The Verge, l'IA est passée des robots conversationnels aux agents et les modèles sont devenus bien plus performants. Le média présente ce récit comme le sien, à partir d'un extrait publié."
+      },
+      {
+        "q": "Qui est Hayden Field ?",
+        "a": "Hayden Field est présentée comme journaliste principale sur l'IA à The Verge, qui répond aux questions du public sur l'IA et sur la façon dont le média la couvre."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 248,
+    "fr": 273
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T15:19:44.262Z",
+      "verdict": "done",
+      "notes": [
+        "246 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T15:19:59.310Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canada, United, States.",
+        "Remove the hype word \"shockingly\".",
+        "Too close to The Verge's wording (\"nvidia s jensen huang went from the face of…\") in \"article.known\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T15:20:03.765Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'matters' section says the review points to 'a widening gap between what AI can do and how people feel about it'. The excerpt says models grew more capable and public anger grew, but it does not describe a widening gap. Attribute this framing to the reporter's reading or drop it.",
+        "'Closeness of tech leaders to the White House' and 'tech leaders' ties to government' paraphrase the source's 'tech CEOs lined up at the White House'. Use the source's wording to stay close to the evidence.",
+        "The headline's 'sharper public backlash' is a slight escalation of the source's 'even angrier'. Consider matching the source's language."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T15:20:35.471Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): PDG, Maison-Blanche. House red line (partisan): the charter does not allow it.",
+        "273 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T15:20:44.073Z",
+      "verdict": "done",
+      "notes": [
+        "en: The Verge AI review: agents and public backlash (47)",
+        "fr: Bilan IA de The Verge : agents et colère publique (49)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T15:20:46.691Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/network \"agents\""
+      ]
+    }
+  ]
+}

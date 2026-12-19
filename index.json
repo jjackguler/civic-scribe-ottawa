@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-19T14:21:55.001Z",
+  "updatedAt": "2026-12-19T15:20:46.693Z",
   "items": [
+    {
+      "id": "52fpiq",
+      "slug": {
+        "en": "verge-2026-ai-review-agents-backlash",
+        "fr": "bilan-ia-2026-verge-agents-colere"
+      },
+      "createdAt": "2026-12-19T15:20:46.691Z",
+      "updatedAt": "2026-12-19T15:20:46.691Z",
+      "topic": "infrastructure",
+      "format": "standard",
+      "outlets": [
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-19T15:00:00.000Z"
+      ],
+      "storyIds": [
+        "52fpiq"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "network",
+        "en": {
+          "kicker": "Year-end AI review",
+          "big": "agents",
+          "small": "AI moved from chatbots to agents"
+        },
+        "fr": {
+          "kicker": "Bilan IA 2026",
+          "big": "agents",
+          "small": "L'IA passe des chatbots aux agents"
+        }
+      },
+      "words": 248,
+      "en": {
+        "headline": "The Verge's 2026 AI review: agents arrive as public anger over data centers grows",
+        "dek": "In a year-end episode, Hayden Field says AI moved from chatbots to agents while public anger grew over data centers, money and tech CEOs at the White House.",
+        "news": "The Verge's year-end AI review says models grew more capable and agents arrived, while public anger rose over data centers, money and tech leaders' ties to government.",
+        "matters": "The Verge's review says public frustration with AI centres on data centers, money and close ties between tech CEOs and the White House. It also reports that a new Congress is promising accountability, though no specific measures are named."
+      },
+      "fr": {
+        "headline": "Le bilan IA 2026 de The Verge : les agents arrivent, la colère publique grandit",
+        "dek": "Dans un épisode de fin d'année, Hayden Field affirme que l'IA est passée des robots conversationnels aux agents, tandis que la colère grandissait contre les centres de données, l'argent et les patrons de la tech à la White House.",
+        "news": "Selon le bilan de fin d'année de The Verge, les modèles d'IA sont devenus plus performants et les agents sont arrivés, pendant que la colère du public montait contre les centres de données, l'argent et les liens entre dirigeants de la technologie et pouvoir politique.",
+        "matters": "Selon le bilan de The Verge, la frustration du public envers l'IA tourne autour des centres de données, de l'argent et des liens étroits entre les grands patrons de la technologie et la White House. Le média rapporte aussi qu'un nouveau Congrès promet de rendre des comptes, sans nommer de mesure précise."
+      }
+    },
     {
       "id": "7s57b5",
       "slug": {

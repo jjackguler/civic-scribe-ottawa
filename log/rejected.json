@@ -1,5 +1,16 @@
 [
   {
+    "id": "lqxl9b",
+    "at": "2026-12-19T15:19:30.408Z",
+    "stage": "translator",
+    "headline": "Les caméras dotées d’IA pour surveiller le stationnement arrivent à London",
+    "reasons": [
+      "attempt 1: Too close to ici.radio-canada.ca's wording (\"deux vehicules utilitaires sport seront equipes de cameras qui…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"Selon CBC, une personne doit vérifier chaque infraction possible avant que infor\". Too close to ici.radio-canada.ca's wording (\"d un systeme de reconnaissance automatique des plaques d…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "attempt 3: Too close to ici.radio-canada.ca's wording (\"l evaluation des repercussions sur la vie privee demeure…\") in \"thirty\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1615txu",
     "at": "2026-12-19T14:49:25.978Z",
     "stage": "translator",
