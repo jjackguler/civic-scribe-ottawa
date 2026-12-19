@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-19T12:23:17.707Z",
+  "updatedAt": "2026-12-19T12:52:51.214Z",
   "items": [
+    {
+      "id": "e205we",
+      "slug": {
+        "en": "anthropic-metr-redacted-safety-report",
+        "fr": "anthropic-rapport-metr-caviarde"
+      },
+      "createdAt": "2026-12-19T12:52:51.213Z",
+      "updatedAt": "2026-12-19T12:52:51.213Z",
+      "topic": "policy",
+      "format": "standard",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-18T15:10:36.000Z"
+      ],
+      "storyIds": [
+        "e205we"
+      ],
+      "official": false,
+      "cover": {
+        "color": "lake",
+        "motif": "contours",
+        "en": {
+          "kicker": "UK Parliament",
+          "big": "Anthropic",
+          "small": "faces UK committee pressure over redacted report"
+        },
+        "fr": {
+          "kicker": "Parlement britannique",
+          "big": "Anthropic",
+          "small": "pressé par un comité britannique sur un rapport"
+        }
+      },
+      "words": 152,
+      "en": {
+        "headline": "UK Parliament committee presses Anthropic over redacted METR safety report, The Decoder reports",
+        "dek": "Committee chair Liam Byrne asks for access in a secure setting and has asked Anthropic's UK chief Pip White to testify again, according to The Decoder.",
+        "news": "The Decoder reports that a UK parliamentary committee is pressing Anthropic for METR's redacted safety report and has asked Pip White to testify again. The sources include no response from Anthropic.",
+        "matters": "The sources say nothing about direct effects on the public. What the sources show is that, according to The Decoder, lawmakers are escalating their demand for an AI safety report. The sources give no response from Anthropic."
+      },
+      "fr": {
+        "headline": "Des élus britanniques relancent Anthropic sur un rapport caviardé de METR, selon The Decoder",
+        "dek": "Le président du comité, Liam Byrne, demande un accès en lieu sûr et a convoqué de nouveau Pip White, responsable d'Anthropic au Royaume-Uni, selon The Decoder.",
+        "news": "Selon The Decoder, un comité parlementaire britannique presse Anthropic de remettre le rapport de sécurité caviardé de METR et a demandé à Pip White de témoigner de nouveau. Les sources ne contiennent aucune réponse d'Anthropic.",
+        "matters": "Les sources ne disent rien des effets directs sur la population. Elles montrent seulement que, selon The Decoder, des élus haussent le ton pour obtenir un rapport sur la sécurité de l'IA. Aucune réponse d'Anthropic n'y figure."
+      }
+    },
+    {
+      "id": "1dksekr",
+      "slug": {
+        "en": "neel-nanda-leaves-google-deepmind",
+        "fr": "neel-nanda-quitte-google-deepmind"
+      },
+      "createdAt": "2026-12-19T12:50:42.140Z",
+      "updatedAt": "2026-12-19T12:50:42.140Z",
+      "topic": "policy",
+      "format": "numbers",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-19T11:09:35.000Z"
+      ],
+      "storyIds": [
+        "1dksekr"
+      ],
+      "official": false,
+      "cover": {
+        "color": "lake",
+        "motif": "contours",
+        "en": {
+          "kicker": "AI safety",
+          "big": "Google",
+          "small": "more months may protect us, he warns"
+        },
+        "fr": {
+          "kicker": "Sécurité de l'IA",
+          "big": "Neel",
+          "small": "Neel Nanda a démissionné de la direction de l'équipe"
+        }
+      },
+      "words": 175,
+      "en": {
+        "headline": "Neel Nanda leaves Google Deepmind for METR, warns AI control could slip",
+        "dek": "Neel Nanda, who led interpretability at Google Deepmind, is moving to METR. The Decoder reports he thinks chain-of-thought monitoring may offer only three to 12 more months of protection.",
+        "news": "Neel Nanda has stepped down from leading the interpretability team at Google Deepmind and is moving to METR. The Decoder reports that he warns people could lose control of AI.",
+        "matters": "The sources describe a safety researcher's warning, not a change in any rule. He urges governments to regulate AI while, in his view, there is still time."
+      },
+      "fr": {
+        "headline": "Neel Nanda quitte Google Deepmind pour METR et alerte sur le contrôle de l'IA",
+        "dek": "Neel Nanda, qui dirigeait l'interprétabilité chez Google Deepmind, passe à METR. Selon The Decoder, il presse les gouvernements de réglementer l'IA tant qu'il est encore temps, à son avis.",
+        "news": "Neel Nanda a quitté la direction de l'équipe d'interprétabilité de Google Deepmind et rejoint METR. The Decoder rapporte qu'il met en garde contre une perte de contrôle de l'IA.",
+        "matters": "Les sources décrivent l'avertissement d'un chercheur en sécurité, non un changement de règle. Il presse les gouvernements de réglementer l'IA tant qu'il est encore temps, selon lui."
+      }
+    },
+    {
+      "id": "60m3fy",
+      "slug": {
+        "en": "nemotron-transcribe-arabic-prompt-errors",
+        "fr": "nemotron-transcribe-consigne-arabe-erreurs"
+      },
+      "createdAt": "2026-12-19T12:49:25.891Z",
+      "updatedAt": "2026-12-19T12:49:25.891Z",
+      "topic": "infrastructure",
+      "format": "numbers",
+      "outlets": [
+        "Hugging Face"
+      ],
+      "times": [
+        "2026-12-18T05:00:13.000Z"
+      ],
+      "storyIds": [
+        "60m3fy"
+      ],
+      "official": true,
+      "cover": {
+        "color": "signal",
+        "motif": "dots",
+        "en": {
+          "kicker": "Speech AI",
+          "big": "19.9%",
+          "small": "fewer transcription errors with Arabic prompts"
+        },
+        "fr": {
+          "kicker": "IA vocale",
+          "big": "19,9 %",
+          "small": "moins d'erreurs avec des consignes en arabe"
+        }
+      },
+      "words": 256,
+      "en": {
+        "headline": "Hugging Face says Arabic prompts cut Nemotron 3.5 Transcribe errors by 19.9%",
+        "dek": "In a test on 6,189 Arabic clips, NVIDIA's speech model made fewer word errors when told in Arabic to use Arabic script, according to Hugging Face's own write-up.",
+        "news": "Hugging Face says NVIDIA Nemotron 3.5 Transcribe had a 19.9% lower word error rate on Arabic audio when its instruction was written in Arabic rather than English.",
+        "matters": "The source suggests that for Arabic transcription, the language of the instruction given to a speech tool can change accuracy. People using such tools may want to test both versions."
+      },
+      "fr": {
+        "headline": "Hugging Face : des consignes en arabe réduiraient de 19,9 % les erreurs de Nemotron 3.5 Transcribe",
+        "dek": "Lors d'un test sur 6 189 extraits en arabe, le modèle vocal de NVIDIA a commis moins d'erreurs de mots quand on lui demandait en arabe d'utiliser l'écriture arabe, selon le compte rendu de Hugging Face.",
+        "news": "Hugging Face affirme que NVIDIA Nemotron 3.5 Transcribe a obtenu un taux d'erreur par mot inférieur de 19,9 % sur de l'audio en arabe quand la consigne était rédigée en arabe plutôt qu'en anglais.",
+        "matters": "Selon la source, pour la transcription en arabe, la langue de la consigne donnée à un outil vocal peut modifier la précision. Les personnes qui utilisent ces outils voudront peut-être tester les deux versions."
+      }
+    },
     {
       "id": "14zaz13",
       "slug": {

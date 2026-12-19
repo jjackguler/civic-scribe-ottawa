@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "id": "1dksekr",
+  "slug": {
+    "en": "neel-nanda-leaves-google-deepmind",
+    "fr": "neel-nanda-quitte-google-deepmind"
+  },
+  "createdAt": "2026-12-19T12:50:42.140Z",
+  "updatedAt": "2026-12-19T12:50:42.140Z",
+  "topic": "policy",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "publishedAt": "2026-12-19T11:09:35.000Z",
+      "storyId": "1dksekr",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "contours",
+    "en": {
+      "kicker": "AI safety",
+      "big": "Google",
+      "small": "more months may protect us, he warns"
+    },
+    "fr": {
+      "kicker": "Sécurité de l'IA",
+      "big": "Neel",
+      "small": "Neel Nanda a démissionné de la direction de l'équipe"
+    }
+  },
+  "en": {
+    "headline": "Neel Nanda leaves Google Deepmind for METR, warns AI control could slip",
+    "news": "Neel Nanda has stepped down from leading the interpretability team at Google Deepmind and is moving to METR. The Decoder reports that he warns people could lose control of AI.",
+    "thirty": [
+      "Neel Nanda has resigned as head of Google Deepmind's interpretability team.",
+      "He warns that a way of watching AI reasoning may protect us for only three to 12 more months.",
+      "He is joining METR and wants governments to act on AI regulation."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Neel Nanda says humans could lose control of AI, according to The Decoder.",
+        "by": "Neel Nanda",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Nanda believes that checking a model's written-out reasoning, known as chain-of-thought monitoring, could stay useful for just three to 12 more months. The Decoder reports his reason: more capable models carry out more of their reasoning internally.",
+        "by": "Neel Nanda",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Nanda calls on governments to act while he thinks there is still time to regulate AI, The Decoder reports.",
+        "by": "Neel Nanda",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether Google Deepmind has responded to the resignation.",
+      "When Nanda's move to METR takes effect.",
+      "What evidence supports the three-to-12-month estimate."
+    ],
+    "matters": "The sources describe a safety researcher's warning, not a change in any rule. He urges governments to regulate AI while, in his view, there is still time.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A senior safety researcher at Google Deepmind, Neel Nanda, has quit. He led the team that works on interpretability, meaning efforts to understand what happens inside AI models. [s1]",
+        "He warns people could lose control of AI. One way to watch models is to read their step-by-step reasoning, called chain-of-thought. He thinks that may work for only three to 12 more months, as models reason more internally. He wants governments to act. [s1]"
+      ],
+      "standard": [
+        "Neel Nanda, who led the interpretability team at Google Deepmind, has resigned, according to The Decoder. He is moving to METR. [s1]",
+        "Only this one outlet is cited here, so other outlets have not confirmed the account. [s1]",
+        "The Decoder reports that Nanda left with a warning that people could lose control of AI. [s1]",
+        "He thinks chain-of-thought monitoring may give only another three to 12 months of protection. He says the reason is that smarter models do more of their reasoning internally. [s1]",
+        "The Decoder also says he is calling on governments to act while he believes there is still time to regulate AI. [s1]",
+        "The excerpt does not say how Google Deepmind responded, when he leaves, or what the estimate rests on. [s1]",
+        "The report is about a view held by a researcher who worked on understanding how AI models operate. He argues that the window for oversight may be short and that governments should act. [s1]",
+        "The sources describe no new law or policy. What is different now is that a senior safety researcher has made this public call. [s1]"
+      ],
+      "expert": [
+        "The Decoder reports that Nanda, head of interpretability at Google Deepmind, resigned for METR. [s1]",
+        "He urges governments to regulate while there is time. [s1]"
+      ]
+    },
+    "seoTitle": "Neel Nanda leaves Google Deepmind, warns on AI control",
+    "dek": "Neel Nanda, who led interpretability at Google Deepmind, is moving to METR. The Decoder reports he thinks chain-of-thought monitoring may offer only three to 12 more months of protection.",
+    "metaDescription": "The Decoder reports Neel Nanda is leaving Google Deepmind for METR and warns that people could lose control of AI. Here is what the report says.",
+    "keywords": [
+      "neel nanda",
+      "google deepmind",
+      "metr",
+      "ai control",
+      "interpretability",
+      "chain-of-thought monitoring"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Neel Nanda, who led the interpretability team at Google Deepmind, has resigned, according to The Decoder. He is moving to METR. [s1]",
+          "Only this one outlet is cited here, so other outlets have not confirmed the account. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The Decoder reports that Nanda left with a warning that people could lose control of AI. [s1]",
+          "He thinks chain-of-thought monitoring may give only another three to 12 months of protection. He says the reason is that smarter models do more of their reasoning internally. [s1]",
+          "The Decoder also says he is calling on governments to act while he believes there is still time to regulate AI. [s1]",
+          "The excerpt does not say how Google Deepmind responded, when he leaves, or what the estimate rests on. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The report is about a view held by a researcher who worked on understanding how AI models operate. He argues that the window for oversight may be short and that governments should act. [s1]",
+          "The sources describe no new law or policy. What is different now is that a senior safety researcher has made this public call. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who is Neel Nanda?",
+        "a": "According to The Decoder, he led the interpretability team at Google Deepmind and is moving to METR."
+      },
+      {
+        "q": "What does he warn about?",
+        "a": "He warns that people could lose control of AI and thinks chain-of-thought monitoring may give only another three to 12 months of protection, because smarter models do more of their reasoning internally."
+      },
+      {
+        "q": "Have other outlets confirmed this?",
+        "a": "No. Only The Decoder is cited, so other outlets have not confirmed the account."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Neel Nanda quitte Google Deepmind pour METR et alerte sur le contrôle de l'IA",
+    "news": "Neel Nanda a quitté la direction de l'équipe d'interprétabilité de Google Deepmind et rejoint METR. The Decoder rapporte qu'il met en garde contre une perte de contrôle de l'IA.",
+    "thirty": [
+      "Neel Nanda a démissionné de la direction de l'équipe d'interprétabilité de Google Deepmind.",
+      "Il avertit qu'une façon de surveiller le raisonnement de l'IA pourrait protéger encore seulement trois à 12 mois.",
+      "Il se joint à METR et souhaite que les gouvernements agissent en matière de réglementation de l'IA."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Neel Nanda affirme que les humains pourraient perdre le contrôle de l'IA, selon The Decoder.",
+        "by": "Neel Nanda",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Nanda croit que la surveillance du raisonnement écrit d'un modèle, appelée surveillance de la chaîne de pensée (chain-of-thought monitoring), pourrait rester utile seulement trois à 12 mois de plus. Selon The Decoder, il l'explique ainsi : les modèles plus per",
+        "by": "Neel Nanda",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Nanda demande aux gouvernements d'agir tant qu'il estime qu'il est encore temps de réglementer l'IA, rapporte The Decoder.",
+        "by": "Neel Nanda",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si Google Deepmind a réagi à cette démission.",
+      "La date à laquelle le départ de Nanda pour METR prend effet.",
+      "Les données qui appuient l'estimation de trois à 12 mois."
+    ],
+    "matters": "Les sources décrivent l'avertissement d'un chercheur en sécurité, non un changement de règle. Il presse les gouvernements de réglementer l'IA tant qu'il est encore temps, selon lui.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Neel Nanda, chercheur principal en sécurité chez Google Deepmind, a quitté son poste. Il dirigeait l'équipe d'interprétabilité, soit les efforts pour comprendre ce qui se passe à l'intérieur des modèles d'IA. [s1]",
+        "Il avertit que les humains pourraient perdre le contrôle de l'IA. Une façon de surveiller les modèles consiste à lire leur raisonnement étape par étape, la chaîne de pensée. Selon lui, cette méthode pourrait servir encore trois à 12 mois seulement, car les modèles raisonnent de plus en plus à l'interne. Il souhaite que les gouvernements agissent. [s1]"
+      ],
+      "standard": [
+        "Neel Nanda, qui dirigeait l'équipe d'interprétabilité de Google Deepmind, a démissionné, selon The Decoder. Il passe à METR. [s1]",
+        "Ce récit repose sur un seul média; d'autres n'ont pas confirmé la version. [s1]",
+        "The Decoder rapporte que Nanda est parti en avertissant que les humains pourraient perdre le contrôle de l'IA. [s1]",
+        "Il estime que la surveillance de la chaîne de pensée pourrait offrir encore trois à 12 mois de protection seulement. Il en donne la raison: des modèles plus intelligents font davantage de leur raisonnement à l'interne. [s1]",
+        "The Decoder ajoute qu'il demande aux gouvernements d'agir tant qu'il croit qu'il est encore temps de réglementer l'IA. [s1]",
+        "L'extrait ne précise pas comment Google Deepmind a réagi, quand il part, ni sur quoi repose l'estimation. [s1]",
+        "Le reportage porte sur le point de vue d'un chercheur qui travaillait à comprendre le fonctionnement des modèles d'IA. Il soutient que la période de surveillance possible pourrait être courte et que les gouvernements devraient agir. [s1]",
+        "Les sources ne décrivent aucune nouvelle loi ni politique. Ce qui change, c'est qu'un chercheur en sécurité d'expérience lance publiquement cet appel. [s1]"
+      ],
+      "expert": [
+        "The Decoder rapporte que Nanda, responsable de l'interprétabilité chez Google Deepmind, a démissionné pour METR. [s1]",
+        "Il presse les gouvernements de réglementer tant qu'il est temps. [s1]"
+      ]
+    },
+    "seoTitle": "Neel Nanda quitte Google Deepmind et alerte sur l'IA",
+    "dek": "Neel Nanda, qui dirigeait l'interprétabilité chez Google Deepmind, passe à METR. Selon The Decoder, il presse les gouvernements de réglementer l'IA tant qu'il est encore temps, à son avis.",
+    "metaDescription": "Selon The Decoder, Neel Nanda quitte Google Deepmind pour METR et avertit que les humains pourraient perdre le contrôle de l'IA.",
+    "keywords": [
+      "neel nanda",
+      "google deepmind",
+      "metr",
+      "contrôle de l'ia",
+      "interprétabilité",
+      "surveillance de la chaîne de pensée"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Neel Nanda, qui dirigeait l'équipe d'interprétabilité de Google Deepmind, a démissionné, selon The Decoder. Il passe à METR. [s1]",
+          "Ce récit repose sur un seul média; d'autres n'ont pas confirmé la version. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The Decoder rapporte que Nanda est parti en avertissant que les humains pourraient perdre le contrôle de l'IA. [s1]",
+          "Il estime que la surveillance de la chaîne de pensée pourrait offrir encore trois à 12 mois de protection seulement. Il en donne la raison: des modèles plus intelligents font davantage de leur raisonnement à l'interne. [s1]",
+          "The Decoder ajoute qu'il demande aux gouvernements d'agir tant qu'il croit qu'il est encore temps de réglementer l'IA. [s1]",
+          "L'extrait ne précise pas comment Google Deepmind a réagi, quand il part, ni sur quoi repose l'estimation. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Le reportage porte sur le point de vue d'un chercheur qui travaillait à comprendre le fonctionnement des modèles d'IA. Il soutient que la période de surveillance possible pourrait être courte et que les gouvernements devraient agir. [s1]",
+          "Les sources ne décrivent aucune nouvelle loi ni politique. Ce qui change, c'est qu'un chercheur en sécurité d'expérience lance publiquement cet appel. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qui est Neel Nanda?",
+        "a": "Selon The Decoder, il dirigeait l'équipe d'interprétabilité de Google Deepmind et passe à METR."
+      },
+      {
+        "q": "De quoi met-il en garde?",
+        "a": "Il avertit que les humains pourraient perdre le contrôle de l'IA et estime que la surveillance de la chaîne de pensée ne offrirait que trois à 12 mois de protection supplémentaires, car des modèles plus intelligents font davantage de leur raisonnement à l'interne."
+      },
+      {
+        "q": "D'autres médias ont-ils confirmé?",
+        "a": "Non. Seul The Decoder est cité, donc d'autres médias n'ont pas confirmé ce récit."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 175,
+    "fr": 178
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:49:34.048Z",
+      "verdict": "done",
+      "notes": [
+        "181 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:49:55.079Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"This is his estimate, not an established fact.\".",
+        "Too close to The Decoder's wording (\"neel nanda head of google deepmind s interpretability team…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"chain of thought monitoring may offer only another three…\") in \"expert\": say it in our own words, or quote and attribute it.",
+        "trimmed 1 sentence(s) that still failed:",
+        "cut: \"His stated view is that chain-of-thought monitoring may offer only another three to 12 months of protection as models do\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:49:59.872Z",
+      "verdict": "pass",
+      "notes": [
+        "The story rests on one outlet (s1, The Decoder) and the excerpt is partial. Say so in the body, as the draft already does, and check the original report before publishing.",
+        "The headline states the warning as fact. Attribute it in the headline or dek, for example 'Nanda warns...' rather than 'warns AI control could slip'.",
+        "Drop 'senior' from 'senior safety researcher' unless a source confirms his seniority beyond leading the interpretability team.",
+        "The 'matters' line that 'the window for oversight may be short' is a paraphrase of Nanda's view. Keep it clearly attributed to him so it is not read as the newsroom's own assessment.",
+        "Keep the explanation of chain-of-thought monitoring neutral, and say that the three-to-12-month estimate is Nanda's and its basis is unknown from the excerpt."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:50:29.061Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Selon lui, cela pourrait ne fonctionner que de trois à 12 mois de plus, car les \".",
+        "178 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:50:37.823Z",
+      "verdict": "done",
+      "notes": [
+        "en: Neel Nanda leaves Google Deepmind, warns on AI control (54)",
+        "fr: Neel Nanda quitte Google Deepmind et alerte sur l'IA (52)",
+        "fr dek dropped (not in the sources: denial not in the sources: \"Selon The Decoder, il estime que la surveillance de la chaîne de pensée ne proté\")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:50:42.140Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: lake/contours \"Google\"",
+        "en big word not from the reporting: used \"Google\"",
+        "fr big word not from the reporting: used \"Neel\""
+      ]
+    }
+  ]
+}

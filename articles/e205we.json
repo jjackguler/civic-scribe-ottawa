@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "id": "e205we",
+  "slug": {
+    "en": "anthropic-metr-redacted-safety-report",
+    "fr": "anthropic-rapport-metr-caviarde"
+  },
+  "createdAt": "2026-12-19T12:52:51.213Z",
+  "updatedAt": "2026-12-19T12:52:51.213Z",
+  "topic": "policy",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+      "publishedAt": "2026-12-18T15:10:36.000Z",
+      "storyId": "e205we",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "contours",
+    "en": {
+      "kicker": "UK Parliament",
+      "big": "Anthropic",
+      "small": "faces UK committee pressure over redacted report"
+    },
+    "fr": {
+      "kicker": "Parlement britannique",
+      "big": "Anthropic",
+      "small": "pressé par un comité britannique sur un rapport"
+    }
+  },
+  "en": {
+    "headline": "UK Parliament committee presses Anthropic over redacted METR safety report, The Decoder reports",
+    "news": "The Decoder reports that a UK parliamentary committee is pressing Anthropic for METR's redacted safety report and has asked Pip White to testify again. The sources include no response from Anthropic.",
+    "thirty": [
+      "The Decoder says a UK parliamentary committee wants METR's redacted safety report on Anthropic.",
+      "Chair Liam Byrne asks for access in a secure reading room, the outlet says.",
+      "The Decoder says Anthropic's UK chief Pip White is called back to testify."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder says Anthropic earlier declined to give the report to lawmakers and would not let them look at it in confidence. The sources contain no response from Anthropic.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder says Liam Byrne, who chairs the committee, is asking to see the report in a secure reading room.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether Anthropic will now allow access to the report.",
+      "When Pip White is due to testify.",
+      "What the redacted sections of the METR report contain.",
+      "What Anthropic says about the committee's request."
+    ],
+    "matters": "The sources say nothing about direct effects on the public. What the sources show is that, according to The Decoder, lawmakers are escalating their demand for an AI safety report. The sources give no response from Anthropic.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A committee of UK lawmakers wants to read a safety report about Anthropic, an AI company. The report was written by a group called METR, and parts of it were blacked out. [s1]",
+        "The committee chair, Liam Byrne, asks to read it in a secure room. He has also asked Anthropic's UK head, Pip White, to come back and answer questions. The Decoder says Anthropic earlier refused to share it, and the sources give no comment from the company. [s1]"
+      ],
+      "standard": [
+        "The UK Parliament is increasing pressure on Anthropic over a redacted safety report from METR, according to The Decoder, the only outlet in this summary. [s1]",
+        "This account rests on a single outlet, so it is not confirmed by others. The Decoder says Anthropic earlier refused to hand over the report. It also says the company refused to let lawmakers review it in confidence. [s1]",
+        "The excerpt does not say what the report contains, why parts were redacted, or when White is due to appear. It also does not give Anthropic's own response or explanation. [s1]",
+        "The sources do not describe effects on the public. According to The Decoder, lawmakers are seeking to examine safety information about an AI developer. Anthropic's side is not given. [s1]",
+        "People who want to follow how oversight of AI companies works may watch whether the secure reading room request is accepted. The sources do not say how this will resolve. [s1]"
+      ],
+      "expert": [
+        "The Decoder reports that the committee chair, Liam Byrne, seeks access to METR's redacted safety report via a secure reading room and has recalled Pip White, Anthropic's UK chief, to testify. [s1]",
+        "Per the same outlet, Anthropic previously declined both to hand over the report and to allow confidential review by lawmakers. No second outlet is available to corroborate this, and no Anthropic response is given. [s1]"
+      ]
+    },
+    "seoTitle": "Anthropic faces UK committee over redacted METR report",
+    "dek": "Committee chair Liam Byrne asks for access in a secure setting and has asked Anthropic's UK chief Pip White to testify again, according to The Decoder.",
+    "metaDescription": "A UK parliamentary committee presses Anthropic over METR's redacted safety report and asks Pip White to testify again, per The Decoder.",
+    "keywords": [
+      "anthropic",
+      "metr safety report",
+      "uk parliament committee",
+      "ai safety oversight",
+      "pip white"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The UK Parliament is increasing pressure on Anthropic over a redacted safety report from METR, according to The Decoder, the only outlet in this summary. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "This account rests on a single outlet, so it is not confirmed by others. The Decoder says Anthropic earlier refused to hand over the report. It also says the company refused to let lawmakers review it in confidence. [s1]",
+          "The excerpt does not say what the report contains, why parts were redacted, or when White is due to appear. It also does not give Anthropic's own response or explanation. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources do not describe effects on the public. According to The Decoder, lawmakers are seeking to examine safety information about an AI developer. Anthropic's side is not given. [s1]",
+          "People who want to follow how oversight of AI companies works may watch whether the secure reading room request is accepted. The sources do not say how this will resolve. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who is pressing Anthropic?",
+        "a": "According to The Decoder, a UK parliamentary committee is pressing Anthropic for METR's redacted safety report."
+      },
+      {
+        "q": "Has Anthropic responded?",
+        "a": "The sources include no response from Anthropic, and the excerpt does not give its explanation."
+      },
+      {
+        "q": "What is still unknown?",
+        "a": "The excerpt does not say what the report contains, why parts were redacted, or when Pip White is due to appear."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Des élus britanniques relancent Anthropic sur un rapport caviardé de METR, selon The Decoder",
+    "news": "Selon The Decoder, un comité parlementaire britannique presse Anthropic de remettre le rapport de sécurité caviardé de METR et a demandé à Pip White de témoigner de nouveau. Les sources ne contiennent aucune réponse d'Anthropic.",
+    "thirty": [
+      "Selon The Decoder, un comité parlementaire britannique veut le rapport de sécurité caviardé de METR sur Anthropic.",
+      "Le président, Liam Byrne, demande à le consulter dans une salle de lecture sécurisée, indique le média.",
+      "The Decoder affirme que Pip White, responsable d'Anthropic au royaume-Uni, est rappelée à témoigner."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder affirme qu'Anthropic a déjà refusé de remettre le rapport aux élus et qu'elle ne leur a pas permis de le consulter sous couvert de confidentialité. Les sources ne contiennent aucune réponse d'Anthropic.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder affirme que Liam Byrne, qui préside le comité, demande à voir le rapport dans une salle de lecture sécurisée.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si Anthropic autorisera désormais l'accès au rapport.",
+      "La date à laquelle Pip White doit témoigner.",
+      "Le contenu des passages caviardés du rapport de METR.",
+      "La position d'Anthropic sur la demande du comité."
+    ],
+    "matters": "Les sources ne disent rien des effets directs sur la population. Elles montrent seulement que, selon The Decoder, des élus haussent le ton pour obtenir un rapport sur la sécurité de l'IA. Aucune réponse d'Anthropic n'y figure.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un comité d'élus britanniques veut lire un rapport de sécurité sur Anthropic, une entreprise d'IA. Le rapport a été rédigé par un groupe appelé METR, et certains passages ont été noircis. [s1]",
+        "Le président du comité, Liam Byrne, demande à le lire dans une salle sécurisée. Il a aussi demandé à la responsable d'Anthropic au Royaume-Uni, Pip White, de revenir répondre aux questions. The Decoder affirme qu'Anthropic a déjà refusé de le partager, et les sources ne contiennent aucun commentaire de l'entreprise. [s1]"
+      ],
+      "standard": [
+        "Des élus britanniques accentuent la pression sur Anthropic au sujet d'un rapport de sécurité caviardé de METR, d'après The Decoder, seul média de ce résumé. [s1]",
+        "Ce récit repose sur un seul média; il n'est donc pas confirmé par d'autres. The Decoder affirme qu'Anthropic a déjà refusé de remettre le rapport. Le média ajoute que l'entreprise a aussi refusé que les élus l'examinent sous couvert de confidentialité. [s1]",
+        "L'extrait ne précise pas ce que contient le rapport, pourquoi des passages ont été caviardés, ni quand Mme White doit comparaître. Il ne rapporte pas non plus la réponse ou l'explication d'Anthropic. [s1]",
+        "Les sources ne décrivent pas d'effets sur la population. Selon The Decoder, des élus cherchent à examiner des renseignements de sécurité sur un développeur d'IA. La version d'Anthropic n'est pas donnée. [s1]",
+        "Les personnes qui suivent la surveillance des entreprises d'IA pourront observer si la demande de salle de lecture sécurisée est acceptée. Les sources n'indiquent pas comment la situation évoluera. [s1]"
+      ],
+      "expert": [
+        "The Decoder rapporte que le président du comité, Liam Byrne, réclame l'accès au rapport de sécurité caviardé de METR dans une salle de lecture sécurisée et qu'il a rappelé Pip White, responsable d'Anthropic au Royaume-Uni, à témoigner. [s1]",
+        "Selon le même média, Anthropic a auparavant refusé à la fois de remettre le rapport et d'en permettre un examen confidentiel par les élus. Aucun second média ne permet de corroborer ces faits, et aucune réponse d'Anthropic n'est fournie. [s1]"
+      ]
+    },
+    "seoTitle": "Anthropic face à un comité britannique sur le rapport METR",
+    "dek": "Le président du comité, Liam Byrne, demande un accès en lieu sûr et a convoqué de nouveau Pip White, responsable d'Anthropic au Royaume-Uni, selon The Decoder.",
+    "metaDescription": "Un comité parlementaire britannique presse Anthropic sur le rapport caviardé de METR et demande à Pip White de témoigner de nouveau, selon The Decoder.",
+    "keywords": [
+      "anthropic",
+      "rapport de sécurité metr",
+      "comité parlementaire britannique",
+      "supervision de l'ia",
+      "pip white"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Des élus britanniques accentuent la pression sur Anthropic au sujet d'un rapport de sécurité caviardé de METR, d'après The Decoder, seul média de ce résumé. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Ce récit repose sur un seul média; il n'est donc pas confirmé par d'autres. The Decoder affirme qu'Anthropic a déjà refusé de remettre le rapport. Le média ajoute que l'entreprise a aussi refusé que les élus l'examinent sous couvert de confidentialité. [s1]",
+          "L'extrait ne précise pas ce que contient le rapport, pourquoi des passages ont été caviardés, ni quand Mme White doit comparaître. Il ne rapporte pas non plus la réponse ou l'explication d'Anthropic. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les sources ne décrivent pas d'effets sur la population. Selon The Decoder, des élus cherchent à examiner des renseignements de sécurité sur un développeur d'IA. La version d'Anthropic n'est pas donnée. [s1]",
+          "Les personnes qui suivent la surveillance des entreprises d'IA pourront observer si la demande de salle de lecture sécurisée est acceptée. Les sources n'indiquent pas comment la situation évoluera. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qui presse Anthropic ?",
+        "a": "Selon The Decoder, un comité parlementaire britannique presse Anthropic de remettre le rapport de sécurité caviardé de METR."
+      },
+      {
+        "q": "Anthropic a-t-elle répondu ?",
+        "a": "Les sources ne contiennent aucune réponse d'Anthropic, et l'extrait ne donne pas son explication."
+      },
+      {
+        "q": "Qu'est-ce qui reste inconnu ?",
+        "a": "L'extrait ne précise pas ce que contient le rapport, pourquoi des passages ont été caviardés, ni quand Pip White doit comparaître."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 152,
+    "fr": 158
+  },
+  "lens": [
+    "democracy",
+    "safety"
+  ],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:51:38.565Z",
+      "verdict": "done",
+      "notes": [
+        "186 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:51:53.163Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Readers.",
+        "Too close to The Decoder's wording (\"committee chair liam byrne wants access to the report…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"has called anthropic s uk chief pip white back…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "trimmed 2 sentence(s) that still failed:",
+        "cut: \"It adds that he has called Anthropic's UK chief, Pip White, back to testify. [s1]\"",
+        "cut: \"The Decoder says committee chair Liam Byrne wants to see the report in a secure reading room.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:52:06.383Z",
+      "verdict": "fixed",
+      "notes": [
+        "The 'matters' section states as fact that Anthropic 'has so far withheld' the report and is 'declining to share it'. The only source for this is The Decoder, a single outlet, and the article itself says it is uncorroborated. Without attribution, this presents one party's claim as certain.",
+        "The headline states the committee is pressing Anthropic without attribution. The underlying claim rests on a single unconfirmed outlet.",
+        "Anthropic is named in accusations that it refused to hand over the report and refused confidential review, but the article gives no Anthropic response and says the sources offer no explanation from the company."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:52:10.434Z",
+      "verdict": "pass",
+      "notes": [
+        "Every factual claim traces to the single source s1 and is attributed to The Decoder, which is appropriate. Keep that attribution in the headline and dek.",
+        "The story rests on one outlet. Say so clearly in the body, as the known section already does.",
+        "The 'matters' lines are thin on human impact. The sources give no effect on the public, so stating that plainly is correct. Avoid adding impact claims that the sources don't support.",
+        "Anthropic's side is missing. The article notes that no response is given, which is fair. If Anthropic comments later, add it.",
+        "The text repeats the same facts across headline, dek, news, known, plain and expert sections. Trim the duplication before publishing.",
+        "'The only outlet in this summary' is an odd phrase for readers. Replace it with 'a single outlet' or similar."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:52:36.771Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Parlement.",
+        "158 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:52:48.128Z",
+      "verdict": "done",
+      "notes": [
+        "en: Anthropic faces UK committee over redacted METR report (54)",
+        "fr: Anthropic face à un comité britannique sur le rapport METR (58)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:52:51.213Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: lake/contours \"Anthropic\""
+      ]
+    }
+  ]
+}

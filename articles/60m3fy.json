@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "id": "60m3fy",
+  "slug": {
+    "en": "nemotron-transcribe-arabic-prompt-errors",
+    "fr": "nemotron-transcribe-consigne-arabe-erreurs"
+  },
+  "createdAt": "2026-12-19T12:49:25.891Z",
+  "updatedAt": "2026-12-19T12:49:25.891Z",
+  "topic": "infrastructure",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Hugging Face",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "storyId": "60m3fy",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "dots",
+    "en": {
+      "kicker": "Speech AI",
+      "big": "19.9%",
+      "small": "fewer transcription errors with Arabic prompts"
+    },
+    "fr": {
+      "kicker": "IA vocale",
+      "big": "19,9 %",
+      "small": "moins d'erreurs avec des consignes en arabe"
+    }
+  },
+  "en": {
+    "headline": "Hugging Face says Arabic prompts cut Nemotron 3.5 Transcribe errors by 19.9%",
+    "news": "Hugging Face says NVIDIA Nemotron 3.5 Transcribe had a 19.9% lower word error rate on Arabic audio when its instruction was written in Arabic rather than English.",
+    "thirty": [
+      "Hugging Face tested NVIDIA's Nemotron 3.5 Transcribe on Arabic speech.",
+      "Hugging Face says the same instruction in Arabic gave 19.9% fewer word errors than in English.",
+      "Hugging Face says that in one case, the English prompt produced Tamil script instead of Arabic."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Hugging Face says word error rate on the 6,189-clip SADA test set was 19.9% lower with the Arabic instruction.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face says follow-up experiments showed both the instruction language and its wording contributed to the improvement.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face says a separate check on all six Open Universal Arabic ASR Leaderboard test sets also found fewer errors with the Arabic instruction. It notes the English and Arabic runs used different hardware.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether other outlets or NVIDIA have reproduced the result.",
+      "How much of the gain comes from language versus wording, which the excerpt does not break down.",
+      "Whether the effect holds for languages other than Arabic."
+    ],
+    "matters": "The source suggests that for Arabic transcription, the language of the instruction given to a speech tool can change accuracy. People using such tools may want to test both versions.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Transcription tools listen to audio and write down what is said. Hugging Face tested one from NVIDIA, called Nemotron 3.5 Transcribe, on Arabic recordings [s1].",
+        "The tool takes a written instruction. When that instruction was in Arabic, it made 19.9% fewer word mistakes than with the same instruction in English, Hugging Face says [s1]. In one case, the English version produced Tamil script [s1]."
+      ],
+      "standard": [
+        "Hugging Face, in a post on its own platform, says the language of the instruction given to NVIDIA Nemotron 3.5 Transcribe affects how well it transcribes Arabic speech [s1]. On the 6,189-clip SADA test set, it reports a word error rate 19.9% lower with an Arabic instruction than with an English one [s1].",
+        "Only Hugging Face has reported this, so the findings are its own claims and have not been confirmed by other outlets here. The company says the audio, model weights, decoding settings and scorer stayed fixed, and only the instruction changed [s1]. It says follow-up experiments showed that both the instruction language and its wording contributed [s1].",
+        "Hugging Face describes one recording where the English prompt produced text in Tamil script, while the Arabic prompt gave a transcript that matched the reference after normalization [s1]. It also says a separate check on all six Open Universal Arabic ASR Leaderboard test sets found fewer errors with the Arabic instruction, but the English and Arabic runs used different hardware [s1].",
+        "The post describes the model as instruction-following: a speech encoder turns audio into embeddings, and a language model writes the transcript from those and the user's text instruction [s1]. The excerpt does not say how the gain splits between language and wording.",
+        "For people who rely on Arabic transcription tools, the post points to a practical step: the instruction is part of the setup, and writing it in Arabic may give fewer errors [s1]. Wrong writing systems, such as the Tamil script example, are easy to spot, while subtler errors need a fixed scorer [s1]."
+      ],
+      "expert": [
+        "Hugging Face reports a 19.9% lower WER with an Arabic instruction on the 6,189-clip SADA test set, with audio, weights, decoding settings and scorer fixed [s1]. Follow-ups indicate both instruction language and wording contribute [s1].",
+        "Across the six Open Universal Arabic ASR Leaderboard sets (46,757 clips, roughly 60 hours), the Arabic instruction also gave lower error rates, but English and Arabic runs used different hardware, which limits the comparison [s1]."
+      ]
+    },
+    "seoTitle": "Nemotron 3.5 Transcribe: Arabic prompt cuts errors 19.9%",
+    "dek": "In a test on 6,189 Arabic clips, NVIDIA's speech model made fewer word errors when told in Arabic to use Arabic script, according to Hugging Face's own write-up.",
+    "metaDescription": "Hugging Face reports Nemotron 3.5 Transcribe had 19.9% fewer word errors on Arabic audio with an Arabic instruction. Only its own claims so far.",
+    "keywords": [
+      "nemotron 3.5 transcribe",
+      "arabic speech recognition",
+      "hugging face",
+      "arabic transcription",
+      "word error rate"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Hugging Face, in a post on its own platform, says the language of the instruction given to NVIDIA Nemotron 3.5 Transcribe affects how well it transcribes Arabic speech [s1]. On the 6,189-clip SADA test set, it reports a word error rate 19.9% lower with an Arabic instruction than with an English one [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only Hugging Face has reported this, so the findings are its own claims and have not been confirmed by other outlets here. The company says the audio, model weights, decoding settings and scorer stayed fixed, and only the instruction changed [s1]. It says follow-up experiments showed that both the instruction language and its wording contributed [s1].",
+          "Hugging Face describes one recording where the English prompt produced text in Tamil script, while the Arabic prompt gave a transcript that matched the reference after normalization [s1]. It also says a separate check on all six Open Universal Arabic ASR Leaderboard test sets found fewer errors with the Arabic instruction, but the English and Arabic runs used different hardware [s1].",
+          "The post describes the model as instruction-following: a speech encoder turns audio into embeddings, and a language model writes the transcript from those and the user's text instruction [s1]. The excerpt does not say how the gain splits between language and wording."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who rely on Arabic transcription tools, the post points to a practical step: the instruction is part of the setup, and writing it in Arabic may give fewer errors [s1]. Wrong writing systems, such as the Tamil script example, are easy to spot, while subtler errors need a fixed scorer [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much lower was the error rate?",
+        "a": "Hugging Face reports a word error rate 19.9% lower with an Arabic instruction than with an English one, on the 6,189-clip SADA test set."
+      },
+      {
+        "q": "Has this been independently confirmed?",
+        "a": "Only Hugging Face has reported these findings, so they are its own claims and have not been confirmed by other outlets in this article."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/prompting",
+        "label": "Prompting: ask better, get better"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Hugging Face : des consignes en arabe réduiraient de 19,9 % les erreurs de Nemotron 3.5 Transcribe",
+    "news": "Hugging Face affirme que NVIDIA Nemotron 3.5 Transcribe a obtenu un taux d'erreur par mot inférieur de 19,9 % sur de l'audio en arabe quand la consigne était rédigée en arabe plutôt qu'en anglais.",
+    "thirty": [
+      "Hugging Face a testé Nemotron 3.5 Transcribe, de NVIDIA, sur de la parole en arabe.",
+      "Hugging Face affirme que la même consigne en arabe a donné 19,9 % moins d'erreurs de mots qu'en anglais.",
+      "Hugging Face affirme que, dans un cas, la consigne en anglais a produit de l'écriture tamoule au lieu de l'arabe."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Hugging Face affirme que le taux d'erreur par mot sur le jeu de test SADA, soit 6 189 extraits, était inférieur de 19,9 % avec la consigne en arabe.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face affirme que des expériences de suivi ont montré que la langue de la consigne et sa formulation contribuaient toutes deux à l'amélioration.",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Hugging Face affirme qu'une vérification distincte sur les six jeux de test de l'Open Universal Arabic ASR Leaderboard a aussi révélé moins d'erreurs avec la consigne en arabe. L'entreprise précise que les essais en anglais et en arabe ont utilisé du matériel ",
+        "by": "Hugging Face",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "On ignore si d'autres médias ou NVIDIA ont reproduit le résultat.",
+      "On ignore quelle part du gain tient à la langue et laquelle à la formulation; l'extrait ne le détaille pas.",
+      "On ignore si l'effet se maintient pour d'autres langues que l'arabe."
+    ],
+    "matters": "Selon la source, pour la transcription en arabe, la langue de la consigne donnée à un outil vocal peut modifier la précision. Les personnes qui utilisent ces outils voudront peut-être tester les deux versions.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un outil de transcription écoute de l'audio et écrit ce qui est dit. Hugging Face a testé celui de NVIDIA, Nemotron 3.5 Transcribe, sur des enregistrements en arabe [s1].",
+        "L'outil reçoit une consigne écrite. Quand elle était en arabe, il a fait 19,9 % moins d'erreurs de mots qu'avec la même consigne en anglais, affirme Hugging Face [s1]. Dans un cas, la version anglaise a produit de l'écriture tamoule [s1]."
+      ],
+      "standard": [
+        "Dans un billet publié sur sa propre plateforme, Hugging Face affirme que la langue de la consigne donnée à NVIDIA Nemotron 3.5 Transcribe influe sur la qualité de la transcription de l'arabe parlé [s1]. Sur le jeu de test SADA, composé de 6 189 extraits, elle rapporte un taux d'erreur par mot inférieur de 19,9 % avec une consigne en arabe qu'avec une consigne en anglais [s1].",
+        "Seule Hugging Face a rapporté ces résultats; ce sont donc ses propres affirmations, qu'aucun autre média n'a confirmées ici. L'entreprise indique que l'audio, les poids du modèle, les réglages de décodage et l'outil de notation sont restés fixes, et que seule la consigne a changé [s1]. Elle dit que des expériences de suivi ont montré que la langue de la consigne et sa formulation y ont contribué [s1].",
+        "Hugging Face décrit un enregistrement pour lequel la consigne en anglais a produit du texte en écriture tamoule, alors que la consigne en arabe a donné une transcription conforme à la référence après normalisation [s1]. Elle ajoute qu'une vérification distincte sur les six jeux de test de l'Open Universal Arabic ASR Leaderboard a aussi montré moins d'erreurs avec la consigne en arabe, mais que les essais en anglais et en arabe ont utilisé du matériel différent [s1].",
+        "Le billet décrit le modèle comme obéissant à des instructions: un encodeur vocal transforme l'audio en représentations numériques, puis un modèle de langage rédige la transcription à partir de celles-ci et de la consigne écrite de l'utilisateur [s1]. L'extrait ne précise pas comment le gain se répartit entre langue et formulation.",
+        "Pour les personnes qui se servent d'outils de transcription en arabe, le billet suggère une démarche concrète: la consigne fait partie du réglage, et la rédiger en arabe pourrait réduire les erreurs [s1]. Une mauvaise écriture, comme dans l'exemple de l'écriture tamoule, se repère facilement, tandis que les écarts plus subtils exigent un outil de notation fixe [s1]."
+      ],
+      "expert": [
+        "Hugging Face rapporte un taux d'erreur par mot (WER) inférieur de 19,9 % avec une consigne en arabe sur le jeu SADA de 6 189 extraits, l'audio, les poids, les réglages de décodage et l'outil de notation étant fixes [s1]. Les essais de suivi indiquent que la langue de la consigne et sa formulation y contribuent [s1].",
+        "Sur les six jeux de l'Open Universal Arabic ASR Leaderboard (46 757 extraits, environ 60 heures), la consigne en arabe a aussi donné des taux d'erreur plus bas, mais les essais en anglais et en arabe ont utilisé du matériel différent, ce qui limite la comparaison [s1]."
+      ]
+    },
+    "seoTitle": "Nemotron 3.5 Transcribe : 19,9 % d'erreurs en moins en arabe",
+    "dek": "Lors d'un test sur 6 189 extraits en arabe, le modèle vocal de NVIDIA a commis moins d'erreurs de mots quand on lui demandait en arabe d'utiliser l'écriture arabe, selon le compte rendu de Hugging Face.",
+    "metaDescription": "Hugging Face affirme que Nemotron 3.5 Transcribe fait 19,9 % d'erreurs de mots en moins sur l'audio arabe avec une consigne en arabe. Affirmations non…",
+    "keywords": [
+      "nemotron 3.5 transcribe",
+      "reconnaissance vocale arabe",
+      "hugging face",
+      "transcription arabe",
+      "taux d'erreur par mot"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Dans un billet publié sur sa propre plateforme, Hugging Face affirme que la langue de la consigne donnée à NVIDIA Nemotron 3.5 Transcribe influe sur la qualité de la transcription de l'arabe parlé [s1]. Sur le jeu de test SADA, composé de 6 189 extraits, elle rapporte un taux d'erreur par mot inférieur de 19,9 % avec une consigne en arabe qu'avec une consigne en anglais [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Seule Hugging Face a rapporté ces résultats; ce sont donc ses propres affirmations, qu'aucun autre média n'a confirmées ici. L'entreprise indique que l'audio, les poids du modèle, les réglages de décodage et l'outil de notation sont restés fixes, et que seule la consigne a changé [s1]. Elle dit que des expériences de suivi ont montré que la langue de la consigne et sa formulation y ont contribué [s1].",
+          "Hugging Face décrit un enregistrement pour lequel la consigne en anglais a produit du texte en écriture tamoule, alors que la consigne en arabe a donné une transcription conforme à la référence après normalisation [s1]. Elle ajoute qu'une vérification distincte sur les six jeux de test de l'Open Universal Arabic ASR Leaderboard a aussi montré moins d'erreurs avec la consigne en arabe, mais que les essais en anglais et en arabe ont utilisé du matériel différent [s1].",
+          "Le billet décrit le modèle comme obéissant à des instructions: un encodeur vocal transforme l'audio en représentations numériques, puis un modèle de langage rédige la transcription à partir de celles-ci et de la consigne écrite de l'utilisateur [s1]. L'extrait ne précise pas comment le gain se répartit entre langue et formulation."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les personnes qui se servent d'outils de transcription en arabe, le billet suggère une démarche concrète: la consigne fait partie du réglage, et la rédiger en arabe pourrait réduire les erreurs [s1]. Une mauvaise écriture, comme dans l'exemple de l'écriture tamoule, se repère facilement, tandis que les écarts plus subtils exigent un outil de notation fixe [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "De combien le taux d'erreur est-il inférieur ?",
+        "a": "Hugging Face rapporte un taux d'erreur par mot inférieur de 19,9 % avec une consigne en arabe qu'avec une consigne en anglais, sur le jeu de test SADA de 6 189 extraits."
+      },
+      {
+        "q": "Ces résultats ont-ils été confirmés de façon indépendante ?",
+        "a": "Seule Hugging Face a rapporté ces résultats; ce sont ses propres affirmations, qu'aucun autre média n'a confirmées dans cet article."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/prompting",
+        "label": "Les requêtes : mieux demander, mieux obtenir"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 256,
+    "fr": 311
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:48:09.734Z",
+      "verdict": "done",
+      "notes": [
+        "256 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:48:22.660Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Speech-to-text.",
+        "Too close to Hugging Face's wording (\"six open universal arabic asr leaderboard test sets also showed lower error…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:48:41.075Z",
+      "verdict": "fixed",
+      "notes": [
+        "The headline states the 19.9% reduction as fact, but the only source is Hugging Face's own post about NVIDIA's model. The figure is a single-party claim and the headline gives no attribution.",
+        "The 'thirty' summary says the Arabic instruction 'gave 19.9% fewer word errors' as established fact. The source reports a relative word error rate reduction on one test set, self-reported and not independently confirmed."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:48:45.404Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline says the prompts 'cut errors by 19.9%', but the source reports a 19.9% relative reduction in word error rate, not percentage points. Consider 'cut word error rate by 19.9%' to make the measure clear.",
+        "The article rightly flags that these are Hugging Face's own findings, unconfirmed by other outlets, and that the leaderboard comparison used different hardware. Keep these caveats in any summary or social post.",
+        "The 'matters' line about practical steps is hedged ('may give fewer errors'). Keep that hedging; avoid turning it into advice that the sources don't give."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:49:15.278Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: missing fields: matters (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+        "311 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:49:23.636Z",
+      "verdict": "done",
+      "notes": [
+        "en: Nemotron 3.5 Transcribe: Arabic prompt cuts errors 19.9% (56)",
+        "fr: Nemotron 3.5 Transcribe : 19,9 % d'erreurs en moins en arabe (60)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:49:25.891Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/dots \"19.9%\""
+      ]
+    }
+  ]
+}
