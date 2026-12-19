@@ -1,5 +1,27 @@
 [
   {
+    "id": "15nxanw",
+    "at": "2026-12-19T14:21:04.433Z",
+    "stage": "copy",
+    "headline": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+    "reasons": [
+      "Too close to IEEE Spectrum's wording (\"deepfake video impersonation scams on social media cost consumers…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to IEEE Spectrum's wording (\"the chairman of an italian private bank mistakenly transferred…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "mnv2sf",
+    "at": "2026-12-19T14:19:37.028Z",
+    "stage": "translator",
+    "headline": "Sept députés saskatchewanais liés financièrement à des projets de compagnies d’IA",
+    "reasons": [
+      "attempt 1: Too close to ici.radio-canada.ca's wording (\"des investissements lies au futur centre de donnees de…\") in \"article.news\": say it in our own words, or quote and attribute it. Too close to quebecnouvelles.com's wording (\"qu aucun de ses deputes n a d investissements…\") in \"thirty\": say it in our own words, or quote and attribute it. Too close to Radio-Canada's wording (\"quatre deputes ont investi dans nvidia qui investit dans…\") in \"confirmed\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Not in the sources (names or numbers): Assemblée. Too close to ici.radio-canada.ca's wording (\"whip en chef du gouvernement et depute de la…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "attempt 3: Too close to ici.radio-canada.ca's wording (\"des investissements lies au futur centre de donnees de…\") in \"article.news\": say it in our own words, or quote and attribute it. Too close to quebecnouvelles.com's wording (\"qu aucun de ses deputes n a d investissements…\") in \"thirty\": say it in our own words, or quote and attribute it. Too close to Radio-Canada's wording (\"quatre deputes ont investi dans nvidia qui investit dans…\") in \"confirmed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "okyrex",
     "at": "2026-12-19T13:49:21.947Z",
     "stage": "copy",

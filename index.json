@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-19T13:21:05.704Z",
+  "updatedAt": "2026-12-19T14:21:55.001Z",
   "items": [
+    {
+      "id": "7s57b5",
+      "slug": {
+        "en": "verge-opinion-ai-grand-theft-auto-vi",
+        "fr": "verge-opinion-ia-grand-theft-auto-vi"
+      },
+      "createdAt": "2026-12-19T14:21:54.999Z",
+      "updatedAt": "2026-12-19T14:21:54.999Z",
+      "topic": "applications",
+      "format": "standard",
+      "outlets": [
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-19T14:00:00.000Z"
+      ],
+      "storyIds": [
+        "7s57b5"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "orbit",
+        "en": {
+          "kicker": "Opinion on AI",
+          "big": "craft",
+          "small": "of Grand Theft Auto VI, says The Verge"
+        },
+        "fr": {
+          "kicker": "Avis sur l'IA",
+          "big": "savoir-faire",
+          "small": "de Grand Theft Auto VI, dit The Verge"
+        }
+      },
+      "words": 212,
+      "en": {
+        "headline": "The Verge argues AI cannot make a game like Grand Theft Auto VI",
+        "dek": "In an opinion piece, The Verge says the year's biggest cultural release stands out because people made it, and questions AI-industry claims that the technology could recreate it.",
+        "news": "The Verge says Grand Theft Auto VI, a record US launch, shows human craft, and doubts AI could recreate it with little human input.",
+        "matters": "The sources say nothing about direct effects on people. The piece argues that human creative work remains central to a major game, against claims that AI could replace it."
+      },
+      "fr": {
+        "headline": "The Verge soutient que l’IA ne peut pas créer un jeu comme Grand Theft Auto VI",
+        "dek": "Dans un texte d’opinion, The Verge affirme que la sortie culturelle phare de l’année se distingue parce que des humains l’ont conçue, et met en doute les prétentions de l’industrie de l’IA.",
+        "news": "The Verge dit que Grand Theft Auto VI, plus important lancement américain, illustre le savoir-faire humain, et doute que l’IA puisse le recréer avec peu d’apport humain.",
+        "matters": "Les sources ne disent rien des effets directs sur les gens. Le texte soutient que le travail créatif humain demeure au cœur d’un jeu majeur, contre les prétentions voulant que l’IA puisse le remplacer."
+      }
+    },
+    {
+      "id": "5qtep6",
+      "slug": {
+        "en": "anthropic-rattle-research-language-verified-code",
+        "fr": "anthropic-rattle-langage-recherche-code-verifie"
+      },
+      "createdAt": "2026-12-19T14:20:44.032Z",
+      "updatedAt": "2026-12-19T14:20:44.032Z",
+      "topic": "responsible",
+      "format": "explainer",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-19T14:17:14.000Z"
+      ],
+      "storyIds": [
+        "5qtep6"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "circuit",
+        "en": {
+          "kicker": "Research language",
+          "big": "Rattle",
+          "small": "a research language, not for production use"
+        },
+        "fr": {
+          "kicker": "Langage de recherche",
+          "big": "Rattle",
+          "small": "un langage de recherche, pas pour la production"
+        }
+      },
+      "words": 143,
+      "en": {
+        "headline": "Anthropic releases Rattle, a research language designed to verify code down to machine level",
+        "dek": "The Decoder reports Rattle is a Rust-inspired language designed to check code correctness down to machine code. It is a research project, not meant for production use.",
+        "news": "According to The Decoder, Anthropic released Rattle, a Rust-inspired research language designed to formally verify code correctness down to machine code, and it is not for production use.",
+        "matters": "The source says nothing about direct effects on ordinary people. What is different now is that a research language exists that is designed to make the safety of AI-written code provable, but it is not meant for real products."
+      },
+      "fr": {
+        "headline": "Anthropic lance Rattle, un langage de recherche pour vérifier le code jusqu'au niveau machine",
+        "dek": "Selon The Decoder, Rattle est un langage inspiré de Rust qui vise à vérifier l'exactitude du code jusqu'au code machine. Il s'agit d'un projet de recherche, non destiné à la production.",
+        "news": "Selon The Decoder, Anthropic a lancé Rattle, un langage de recherche inspiré de Rust, conçu pour vérifier formellement l'exactitude du code jusqu'au code machine. Il n'est pas destiné à un usage en production.",
+        "matters": "La source ne dit rien des effets directs sur la population. Ce qui change, c'est qu'il existe désormais un langage de recherche conçu pour rendre démontrable la sûreté du code écrit par l'IA, mais il n'est pas destiné à des produits réels."
+      }
+    },
     {
       "id": "1vw2hxs",
       "slug": {

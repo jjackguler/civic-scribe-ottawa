@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "id": "5qtep6",
+  "slug": {
+    "en": "anthropic-rattle-research-language-verified-code",
+    "fr": "anthropic-rattle-langage-recherche-code-verifie"
+  },
+  "createdAt": "2026-12-19T14:20:44.032Z",
+  "updatedAt": "2026-12-19T14:20:44.032Z",
+  "topic": "responsible",
+  "format": "explainer",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "publishedAt": "2026-12-19T14:17:14.000Z",
+      "storyId": "5qtep6",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "circuit",
+    "en": {
+      "kicker": "Research language",
+      "big": "Rattle",
+      "small": "a research language, not for production use"
+    },
+    "fr": {
+      "kicker": "Langage de recherche",
+      "big": "Rattle",
+      "small": "un langage de recherche, pas pour la production"
+    }
+  },
+  "en": {
+    "headline": "Anthropic releases Rattle, a research language designed to verify code down to machine level",
+    "news": "According to The Decoder, Anthropic released Rattle, a Rust-inspired research language designed to formally verify code correctness down to machine code, and it is not for production use.",
+    "thirty": [
+      "Anthropic has released a programming language called Rattle, The Decoder reports.",
+      "It is Rust-inspired and designed to verify code correctness down to machine code.",
+      "The Decoder says it is a research project, explicitly not for production use."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder reports that Anthropic has put out Rattle, a language inspired by Rust and designed to check formally that code is correct, down to the level of machine code.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder says Rattle is explicitly not intended for production use.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether Rattle will later be developed for production use.",
+      "How the verification works in practice and how well it performs.",
+      "Whether others outside Anthropic will adopt or test the language."
+    ],
+    "matters": "The source says nothing about direct effects on ordinary people. What is different now is that a research language exists that is designed to make the safety of AI-written code provable, but it is not meant for real products.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Anthropic, an AI company, has released a new programming language called Rattle, according to The Decoder. [s1] A programming language is a set of rules people use to tell computers what to do.",
+        "Rattle is designed to prove that code is correct, right down to the machine-level instructions a computer runs. [s1] It is a research experiment, not a tool for everyday software. [s1]"
+      ],
+      "standard": [
+        "According to The Decoder, Anthropic has released Rattle, a programming language inspired by Rust. [s1] The outlet says its goal is to prove, by formal methods, that code is correct at every level, including machine code. [s1]",
+        "Only one outlet is cited here, so the details below rest on The Decoder's report alone. [s1]",
+        "The Decoder describes Rattle as a research project. [s1] It says the project looks ahead to a future in which AI models write most of the code, and where the safety of that code needs to be provable. [s1]",
+        "The Decoder frames Rattle around a concern about trust: if AI models write most software, people will want proof that the code is safe. [s1] The excerpt gives no timeline and no direct impact on users or businesses.",
+        "For now, the change is limited to research. The Decoder says Rattle is not intended for production use. [s1]"
+      ],
+      "expert": [
+        "The Decoder describes Rattle as a Rust-inspired language designed for formal verification of correctness down to machine code. [s1] It frames the work as aimed at a future where AI models write most code and safety must be provable. [s1]"
+      ]
+    },
+    "seoTitle": "Anthropic's Rattle: research language for verified code",
+    "dek": "The Decoder reports Rattle is a Rust-inspired language designed to check code correctness down to machine code. It is a research project, not meant for production use.",
+    "metaDescription": "Anthropic released Rattle, a Rust-inspired research language for formally verifying code down to machine code. Not meant for production…",
+    "keywords": [
+      "anthropic rattle",
+      "rust-inspired programming language",
+      "formal verification",
+      "verified code",
+      "ai-written code safety"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "According to The Decoder, Anthropic has released Rattle, a programming language inspired by Rust. [s1] The outlet says its goal is to prove, by formal methods, that code is correct at every level, including machine code. [s1]",
+          "Only one outlet is cited here, so the details below rest on The Decoder's report alone. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The Decoder describes Rattle as a research project. [s1] It says the project looks ahead to a future in which AI models write most of the code, and where the safety of that code needs to be provable. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The Decoder frames Rattle around a concern about trust: if AI models write most software, people will want proof that the code is safe. [s1] The excerpt gives no timeline and no direct impact on users or businesses.",
+          "For now, the change is limited to research. The Decoder says Rattle is not intended for production use. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Rattle?",
+        "a": "Rattle is a Rust-inspired programming language that Anthropic released as a research project, according to The Decoder."
+      },
+      {
+        "q": "Is Rattle ready for production use?",
+        "a": "No. The Decoder says Rattle is not intended for production use."
+      },
+      {
+        "q": "What is Rattle's goal?",
+        "a": "Its goal is to prove, by formal methods, that code is correct at every level, including machine code."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/labs",
+        "label": "AI Labs: learn AI step by step"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Anthropic lance Rattle, un langage de recherche pour vérifier le code jusqu'au niveau machine",
+    "news": "Selon The Decoder, Anthropic a lancé Rattle, un langage de recherche inspiré de Rust, conçu pour vérifier formellement l'exactitude du code jusqu'au code machine. Il n'est pas destiné à un usage en production.",
+    "thirty": [
+      "Anthropic a lancé un langage de programmation nommé Rattle, rapporte The Decoder.",
+      "Inspiré de rust, il vise à vérifier l'exactitude du code jusqu'au code machine.",
+      "Selon The Decoder, c'est un projet de recherche, explicitement non destiné à la production."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder rapporte qu'Anthropic a publié Rattle, un langage inspiré de Rust, conçu pour vérifier de façon formelle que le code est exact, jusqu'au niveau du code machine.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder affirme que Rattle n'est explicitement pas destiné à un usage en production.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "On ignore si Rattle sera développé plus tard en vue d'un usage en production.",
+      "On ne sait pas comment la vérification fonctionne concrètement ni quelle est sa performance.",
+      "On ignore si des acteurs extérieurs à Anthropic adopteront ou mettront à l'essai le langage."
+    ],
+    "matters": "La source ne dit rien des effets directs sur la population. Ce qui change, c'est qu'il existe désormais un langage de recherche conçu pour rendre démontrable la sûreté du code écrit par l'IA, mais il n'est pas destiné à des produits réels.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Anthropic, une entreprise d'IA, a lancé un nouveau langage de programmation appelé Rattle, selon The Decoder. [s1] Un langage de programmation est un ensemble de règles qui permet de dire à un ordinateur quoi faire.",
+        "Rattle est conçu pour prouver que le code est exact, jusqu'aux instructions de niveau machine qu'un ordinateur exécute. [s1] Il s'agit d'une expérience de recherche, non d'un outil pour les logiciels courants. [s1]"
+      ],
+      "standard": [
+        "Selon The Decoder, Anthropic a lancé Rattle, un langage de programmation inspiré de Rust. [s1] Le média indique que son but est de prouver, par des méthodes formelles, que le code est exact à tous les niveaux, y compris le code machine. [s1]",
+        "Un seul média est cité ici: les détails ci-dessous reposent donc sur le seul reportage de The Decoder. [s1]",
+        "The Decoder décrit Rattle comme un projet de recherche. [s1] Il précise que le projet se tourne vers un avenir où les modèles d'IA écriraient l'essentiel du code, et où la sûreté de ce code devrait pouvoir être démontrée. [s1]",
+        "The Decoder présente Rattle sous l'angle de la confiance: si les modèles d'IA écrivent la plupart des logiciels, on voudra avoir la preuve que le code est sûr. [s1] L'extrait ne donne aucun échéancier ni aucune incidence directe sur les utilisateurs ou les entreprises.",
+        "Pour l'instant, le changement se limite à la recherche. The Decoder affirme que Rattle n'est pas destiné à la production. [s1]"
+      ],
+      "expert": [
+        "The Decoder décrit Rattle comme un langage inspiré de Rust, conçu pour la vérification formelle de l'exactitude jusqu'au code machine. [s1] Le média présente ces travaux comme destinés à un avenir où les modèles d'IA écrivent la majorité du code et où la sûreté doit être démontrable. [s1]"
+      ]
+    },
+    "seoTitle": "Rattle d'Anthropic, langage de recherche pour code vérifié",
+    "dek": "Selon The Decoder, Rattle est un langage inspiré de Rust qui vise à vérifier l'exactitude du code jusqu'au code machine. Il s'agit d'un projet de recherche, non destiné à la production.",
+    "metaDescription": "Anthropic lance Rattle, un langage de recherche inspiré de Rust pour vérifier le code jusqu'au code machine. Pas pour la production, selon The Decoder.",
+    "keywords": [
+      "anthropic rattle",
+      "langage inspiré de rust",
+      "vérification formelle",
+      "code vérifié",
+      "sûreté du code généré par ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Selon The Decoder, Anthropic a lancé Rattle, un langage de programmation inspiré de Rust. [s1] Le média indique que son but est de prouver, par des méthodes formelles, que le code est exact à tous les niveaux, y compris le code machine. [s1]",
+          "Un seul média est cité ici: les détails ci-dessous reposent donc sur le seul reportage de The Decoder. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The Decoder décrit Rattle comme un projet de recherche. [s1] Il précise que le projet se tourne vers un avenir où les modèles d'IA écriraient l'essentiel du code, et où la sûreté de ce code devrait pouvoir être démontrée. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The Decoder présente Rattle sous l'angle de la confiance: si les modèles d'IA écrivent la plupart des logiciels, on voudra avoir la preuve que le code est sûr. [s1] L'extrait ne donne aucun échéancier ni aucune incidence directe sur les utilisateurs ou les entreprises.",
+          "Pour l'instant, le changement se limite à la recherche. The Decoder affirme que Rattle n'est pas destiné à la production. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'est-ce que Rattle?",
+        "a": "Rattle est un langage de programmation inspiré de Rust, lancé par Anthropic comme projet de recherche, selon The Decoder."
+      },
+      {
+        "q": "Rattle est-il prêt pour la production?",
+        "a": "Non. Selon The Decoder, Rattle n'est pas destiné à un usage en production."
+      },
+      {
+        "q": "Quel est l'objectif de Rattle?",
+        "a": "Son objectif est de prouver, par des méthodes formelles, que le code est exact à tous les niveaux, y compris le code machine."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/labs",
+        "label": "Labos IA : apprendre l'IA pas à pas"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 143,
+    "fr": 160
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T14:19:51.867Z",
+      "verdict": "done",
+      "notes": [
+        "177 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T14:20:05.657Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canada, denial not in the sources: \"Rattle is not meant to run real products, according to The Decoder.\".",
+        "Too close to The Decoder's wording (\"anthropic has released rattle a rust inspired programming language…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"the research project targets a future where ai models…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"The Decoder says the research project targets a future where AI models write most code and its safety needs to be provab\"",
+        "cut: \"The outlet states Rattle is explicitly not intended for production use. [s1] The excerpt gives no detail on the proof sy\"",
+        "cut: \"The Decoder states that Rattle is explicitly not intended for production use. [s1] The excerpt does not say how the veri\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T14:20:16.972Z",
+      "verdict": "fixed",
+      "notes": [
+        "The headline states as fact that Rattle \"verifies code down to machine level\", but the only source says the language is \"designed to\" do this and the article's own unknowns say how well it works is unknown. A design aim from one outlet is presented as an accomplished capability."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T14:20:20.693Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'matters' paragraph says Rattle is 'designed to make the safety of AI-written code provable.' The source only says its target is a future where AI-written code's safety must be provable. Attribute it to The Decoder or reword it to match the source.",
+        "The article already notes that it rests on one outlet. Consider adding that the excerpt gives no detail on how verification works, so readers know the description is not independently checked.",
+        "The plain-language line 'Rattle is designed to prove that code is correct' is close to the source's wording, but attributing it to The Decoder would match the house standard for single-source claims."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T14:20:30.889Z",
+      "verdict": "pass",
+      "notes": [
+        "160 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T14:20:40.336Z",
+      "verdict": "done",
+      "notes": [
+        "en: Anthropic's Rattle: research language for verified code (55)",
+        "fr: Rattle d'Anthropic, langage de recherche pour code vérifié (58)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T14:20:44.032Z",
+      "verdict": "done",
+      "notes": [
+        "format: explainer",
+        "cover: night/circuit \"Rattle\""
+      ]
+    }
+  ]
+}
