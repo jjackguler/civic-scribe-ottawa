@@ -44,7 +44,7 @@ export const Route = createFileRoute("/news")({
     return seoHead(match, {
       title: section
         ? { en: `${section.label.en}: AI news — ${SITE.name}`, fr: `${section.label.fr} : actualité IA — ${SITE.name}` }
-        : { en: `AI news, live — ${SITE.name}`, fr: `Actualité IA en direct — ${SITE.name}` },
+        : { en: `Latest AI news, updated all day — ${SITE.name}`, fr: `Dernières nouvelles sur l'IA, en continu — ${SITE.name}` },
       description: section ? SECTION_ABOUT[section.id] : ALL_ABOUT,
       canonicalSearch: section ? `?section=${section.id}` : "",
       breadcrumbs: [

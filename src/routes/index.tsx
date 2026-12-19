@@ -46,10 +46,11 @@ export const Route = createFileRoute("/")({
   },
   head: ({ match }) =>
     seoHead(match, {
-      title: { en: `${SITE.name}: ${SITE.openDesk.subtitle.en}`, fr: `${SITE.name} : ${SITE.openDesk.subtitle.fr}` },
+      // Search Console: "ai news" was the top query (323 impressions, 0 clicks) and the old title never said it.
+      title: { en: `AI news today, from Canada and the world — ${SITE.name}`, fr: `Actualité de l'IA aujourd'hui, au Canada et ailleurs — ${SITE.name}` },
       description: {
-        en: "An Open Desk newsroom from Ottawa: what AI companies say about jobs and AI, recorded, tested against the evidence and signed by a named editor, in English and French.",
-        fr: "Une rédaction Open Desk à Ottawa : ce que disent les entreprises d'IA sur l'emploi, consigné, vérifié et signé par un responsable nommé, en français et en anglais.",
+        en: "The day's artificial intelligence news in plain language, from Ottawa: what happened, what the sources show and what it means for people. Free, in English and French.",
+        fr: "L'actualité de l'intelligence artificielle en langage clair, depuis Ottawa : ce qui s'est passé, ce que montrent les sources et ce que ça change pour les gens. Gratuit, en français et en anglais.",
       },
       jsonLd: locale => [organizationLd(locale), websiteLd(locale)],
     }),
