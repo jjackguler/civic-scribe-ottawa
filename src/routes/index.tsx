@@ -8,7 +8,7 @@ import { AdSlot } from "@/components/AdSlot";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { LiveHero, ownDate, type HeroSlide, type OwnItem } from "@/components/LiveHero";
 import { TodayLauncher } from "@/components/Today";
-import { originalSection, slimOriginals } from "@/lib/originals-types";
+import { isSirJack, originalSection, slimOriginals } from "@/lib/originals-types";
 import { DispatchRail } from "@/components/Dispatch";
 import { NewsroomLead } from "@/components/NewsroomLead";
 import { FromOurDesk } from "@/components/StudioCards";
@@ -19,6 +19,7 @@ import { LabsBand } from "@/components/Labs";
 import { YoungLabBand } from "@/components/YoungLab";
 import { WeekSheetBand } from "@/components/WeekSheet";
 import { EightyEight } from "@/components/EightyEight";
+import { SirJackBand } from "@/components/SirJackBand";
 import { usePulse, getPulseFast, trendMatch, type PulsePayload } from "@/lib/pulse";
 import { useOriginals, getOriginalsFast } from "@/lib/originals";
 import { getDispatchesFast } from "@/lib/dispatch";
@@ -109,7 +110,8 @@ function Home() {
   // our newest videos, with one of our newsroom's articles in every other slot. Other outlets' events
   // only stand in while our own lists are empty.
   const ownAll = [...(originals?.items ?? [])].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
-  const stageVideos = ownAll.slice(0, 4);
+  // Sir Jack cases have their own band under 88 seconds, so they are not repeated here.
+  const stageVideos = ownAll.filter(o => !isSirJack(o)).slice(0, 4);
   const stageArticles = articles.slice(0, articles.length >= 5 ? 2 : 1);
   const ownStage: HeroSlide[] = stageVideos.flatMap((o, i) => [
     { kind: "original" as const, original: o },
@@ -123,7 +125,7 @@ function Home() {
   // Beside the stage: the rest of our own work, newest first, at most two from any one shelf.
   const perShelf = new Map<string, number>();
   const columnVideos = ownAll.filter(o => {
-    if (stageVideos.includes(o)) return false;
+    if (stageVideos.includes(o) || isSirJack(o)) return false;
     const shelf = originalSection(o), k = perShelf.get(shelf) ?? 0;
     if (k >= 2) return false;
     perShelf.set(shelf, k + 1);
@@ -164,6 +166,9 @@ function Home() {
 
       {/* 88 seconds (owner request, 10 Nov 2026): the AI day in 88 s, our newsroom first. */}
       <EightyEight initialNews={initial} initialNewsroom={newsroom} originals={ownAll} className="container-mw my-8" />
+
+      {/* The Sir Jack Files: our video series, newest cases (owner, 19 Dec 2026). */}
+      <SirJackBand originals={ownAll} className="mb-8" />
 
       {/* The stage: our own videos and articles, the first edition's hero. */}
       {slides.length === 0 ? (

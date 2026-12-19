@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "my-setup-ai-agents-run-marketing",
+  "status": "attributed",
+  "title": {
+    "en": "\"AI agents run my whole marketing\": the tools are real, the revenue isn't shown",
+    "fr": "« Des agents IA gèrent tout mon marketing » : les outils existent, les revenus ne sont pas montrés"
+  },
+  "claim": {
+    "en": "A widely shared post says an app makes $10,000 a month and AI agents run all of its marketing.",
+    "fr": "Une publication très partagée affirme qu'une application rapporte 10 000 $ par mois et que des agents IA gèrent tout son marketing."
+  },
+  "real": {
+    "en": "AI agents can draft, schedule and publish social posts through tools built for that, and the post is labelled as a paid partnership.",
+    "fr": "Des agents IA peuvent rédiger, programmer et publier des messages grâce à des outils conçus pour cela, et la publication est signalée comme partenariat rémunéré."
+  },
+  "wrong": {
+    "en": "No app is named and no revenue data is shown. The partnership is with the posting tool the post recommends, so the claim is also that tool's sales pitch. What a person still decides is not shown.",
+    "fr": "Aucune application n'est nommée et aucune donnée de revenus n'est montrée. Le partenariat lie la publication à l'outil qu'elle recommande : l'affirmation est aussi l'argument de vente de cet outil. La part de décision humaine n'est pas montrée."
+  },
+  "firstSeen": {
+    "platform": "X",
+    "date": "2026-12-15"
+  },
+  "sources": [
+    {
+      "name": "The original post on X",
+      "url": "https://x.com/nestymee/status/2132822999074271277",
+      "independent": false
+    }
+  ],
+  "checkedAt": "2026-12-19",
+  "approvedBy": "Cem (Jack) Guler"
+}
