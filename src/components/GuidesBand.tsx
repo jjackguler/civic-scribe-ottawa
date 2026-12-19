@@ -30,7 +30,7 @@ export function GuidesBand({ className = "", limit = 6 }: { className?: string; 
       />
       <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 list-none p-0 m-0">
         {guides.map((h, n) => (
-          <li key={h.slug} className="rise" data-reveal="" style={{ "--delay": `${(n % 3) * 70}ms` } as React.CSSProperties}>
+          <li key={h.slug} className={`rise${n >= 3 ? " hidden sm:block" : ""}`} data-reveal="" style={{ "--delay": `${(n % 3) * 70}ms` } as React.CSSProperties}>
             <Link to="/guides/$slug" params={{ slug: h.slug }} className="lift group flex h-full flex-col border border-line bg-surface hover:border-ink">
               <span className="flex items-center justify-between gap-3 bg-[#0B2A2F] px-4 py-2.5 text-[0.78rem] font-bold">
                 <span className="text-[#F5C400]">{fr ? "Guide" : "Guide"}</span>

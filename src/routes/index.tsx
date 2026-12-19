@@ -182,7 +182,7 @@ function Home() {
       <GuidesBand className="container-mw mt-12" />
 
       {/* Young Lab: the part of the site real readers (classrooms) use most (Cloudflare, Dec 2026), so it sits high. */}
-      <div className="mt-14"><YoungLabBand /></div>
+      <div className="mt-14"><YoungLabBand editorial /></div>
 
       {/* The week in AI, robotics and tech: the editor's picks in the house format (docs/editorial-concept.md). Hidden when stale. */}
       <WeekSheetBand className="container-mw mt-12" />
@@ -201,7 +201,7 @@ function Home() {
       <FromOurDesk className="container-mw mt-12" />
 
       {/* Our newsroom's summaries (the lead above is left out) and dispatches. */}
-      <NewsroomLead initial={newsroom} exclude={stageArticles.map(a => a.id)} className="container-mw mt-12" />
+      <NewsroomLead initial={newsroom} exclude={[...stageArticles, ...columnArticles].map(a => a.id)} className="container-mw mt-12" />
 
       {/* Dispatches are listed only until the newsroom publishes (their pages then redirect to its articles). */}
       {articles.length === 0 && <DispatchRail initial={dispatches} className="container-mw mt-12" />}
@@ -241,7 +241,7 @@ function Home() {
               ))}
             </div>
             <aside className="min-w-0 grid gap-6 content-start lg:border-l lg:border-line lg:pl-8">
-              <LatestRail stories={newestFirst} fetchedAt={data?.fetchedAt} limit={6} />
+              <LatestRail stories={newestFirst.filter(s => !used.has(s.id))} fetchedAt={data?.fetchedAt} limit={6} />
               <AdSlot size="mpu" placement="home-right" />
             </aside>
           </div>
