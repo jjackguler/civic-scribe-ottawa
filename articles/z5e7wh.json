@@ -1,0 +1,384 @@
+{
+  "version": 1,
+  "id": "z5e7wh",
+  "slug": {
+    "en": "openai-skydive-voice-control-chatgpt-windows",
+    "fr": "openai-skydive-commande-vocale-chatgpt-windows"
+  },
+  "createdAt": "2026-12-19T01:18:26.687Z",
+  "updatedAt": "2026-12-19T01:18:26.687Z",
+  "topic": "agents",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Verge",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "publishedAt": "2026-12-18T23:04:08.000Z",
+      "storyId": "z5e7wh",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/learn/start-in-30-minutes",
+      "title": {
+        "en": "Start using AI in 30 minutes",
+        "fr": "Commencer avec l'IA en 30 minutes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "night",
+    "motif": "orbit",
+    "en": {
+      "kicker": "AI agents",
+      "big": "Skydive",
+      "small": "voice control now runs on ChatGPT for Windows"
+    },
+    "fr": {
+      "kicker": "Agents IA",
+      "big": "Skydive",
+      "small": "la commande vocale arrive sur ChatGPT Windows"
+    }
+  },
+  "en": {
+    "headline": "OpenAI says Skydive voice control is now in ChatGPT for Windows",
+    "news": "OpenAI announced that Skydive, a voice control mode for computers, now runs on the Windows ChatGPT desktop app, with a temporary trial on two more plans.",
+    "thirty": [
+      "OpenAI says Skydive voice control is now on ChatGPT for Windows.",
+      "It launched on macOS earlier this week, for Pro and Business Premium plans.",
+      "Until January 2nd, Plus and Business Standard users can try it one hour weekly."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI says Skydive, its voice control mode for computers, has reached Windows through the ChatGPT desktop app. It reached macOS earlier this week.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says subscribers to ChatGPT Plus and Business Standard can try Skydive free for one hour per week until January 2nd.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI has promoted Skydive's speed, according to The Verge.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "How Skydive performs in everyday use, since the excerpt gives only OpenAI's claims.",
+      "Whether the trial will be extended or Skydive will be added permanently to cheaper plans.",
+      "Whether and when Skydive is available to users in Canada."
+    ],
+    "matters": "People on Windows with a ChatGPT Plus or Business Standard plan can test voice control of their computer for a limited time. The excerpt does not say what the feature costs after the trial for those plans.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI, the maker of ChatGPT, has added a feature called Skydive to its Windows app. It lets you speak to your computer to control what it does. [s1]",
+        "It was first released on Mac for the Pro plan, which starts at $100 per month, and for Business Premium. Until January 2nd, people on the $20 Plus plan and the Business Standard plan can try it free for one hour each week. [s1]"
+      ],
+      "standard": [
+        "OpenAI has launched its Skydive voice control mode on the ChatGPT desktop app for Windows, according to The Verge, which says OpenAI announced it on the day of publication [s1].",
+        "The mode first arrived on macOS earlier in the same week, The Verge reports [s1].",
+        "Only The Verge is in the sources for this story, so none of it is confirmed by a second outlet. The Verge reports that Skydive lets people use their voice to control what they are doing on their computer, and that OpenAI has promoted its speed [s1].",
+        "The excerpt does not describe how well Skydive works, what tasks it handles, or what happens after January 2nd for the cheaper plans. [s1]",
+        "The source says Plus ($20 per month) and Business Standard subscribers can try Skydive free for one hour per week until January 2nd, while Pro starts at $100 per month [s1].",
+        "The source says nothing about availability or pricing in Canada, or about privacy and safety questions around a tool that acts on a computer. [s1]",
+        "ChatGPT, Claude, Gemini, Copilot and Le Chat all have free plans and can handle everyday tasks [b1]."
+      ],
+      "expert": [
+        "The Verge reports that Skydive, a voice control mode for computers, expanded from macOS to the ChatGPT desktop app for Windows. It was first limited to Pro (from $100 per month) and Business Premium [s1].",
+        "The temporary access is a trial: one hour per week, free, for Plus ($20 per month) and Business Standard, ending January 2nd. The excerpt gives no latency figures or technical details behind the speed claim [s1]."
+      ]
+    },
+    "seoTitle": "OpenAI Skydive voice control arrives in ChatGPT for Windows",
+    "dek": "According to The Verge, OpenAI announced that its Skydive voice mode is in the ChatGPT desktop app for Windows. A limited weekly trial applies to Plus and Business Standard plans until January 2nd.",
+    "metaDescription": "The Verge reports OpenAI's Skydive voice control is now in ChatGPT for Windows, with a weekly free trial on Plus and Business Standard until January 2nd.",
+    "keywords": [
+      "skydive voice control",
+      "chatgpt windows app",
+      "chatgpt plus trial",
+      "openai voice mode"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI has launched its Skydive voice control mode on the ChatGPT desktop app for Windows, according to The Verge, which says OpenAI announced it on the day of publication [s1].",
+          "The mode first arrived on macOS earlier in the same week, The Verge reports [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only The Verge is in the sources for this story, so none of it is confirmed by a second outlet. The Verge reports that Skydive lets people use their voice to control what they are doing on their computer, and that OpenAI has promoted its speed [s1].",
+          "The excerpt does not describe how well Skydive works, what tasks it handles, or what happens after January 2nd for the cheaper plans. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The source says Plus ($20 per month) and Business Standard subscribers can try Skydive free for one hour per week until January 2nd, while Pro starts at $100 per month [s1].",
+          "The source says nothing about availability or pricing in Canada, or about privacy and safety questions around a tool that acts on a computer. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "ChatGPT, Claude, Gemini, Copilot and Le Chat all have free plans and can handle everyday tasks [b1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Skydive available in ChatGPT for Windows?",
+        "a": "According to The Verge, OpenAI announced that Skydive is in the ChatGPT desktop app for Windows, after first arriving on macOS earlier the same week."
+      },
+      {
+        "q": "How long is the trial for Plus and Business Standard?",
+        "a": "The source says Plus and Business Standard subscribers can try Skydive free for one hour per week until January 2nd."
+      },
+      {
+        "q": "What does the source leave unanswered?",
+        "a": "The source does not describe how well Skydive works or what happens after January 2nd, and it says nothing about availability or pricing in Canada."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      },
+      {
+        "path": "/learn/ai-in-everyday-life",
+        "label": "What AI can do for your everyday life"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI dit que la commande vocale Skydive est maintenant dans ChatGPT pour Windows",
+    "news": "OpenAI a annoncé que Skydive, un mode de commande vocale pour ordinateurs, fonctionne maintenant dans l'application de bureau ChatGPT pour Windows, avec un essai temporaire sur deux autres forfaits.",
+    "thirty": [
+      "OpenAI dit que la commande vocale Skydive est maintenant offerte dans ChatGPT pour Windows.",
+      "Elle a été lancée sur macOS plus tôt cette semaine, pour les forfaits Pro et Business Premium.",
+      "Jusqu'au 2 janvier, les abonnés Plus et Business Standard peuvent l'essayer une heure par semaine."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI affirme que Skydive, son mode de commande vocale pour ordinateurs, est arrivé sur Windows par l'application de bureau ChatGPT. Il était arrivé sur macOS plus tôt cette semaine.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que les abonnés à ChatGPT Plus et à Business Standard peuvent essayer Skydive gratuitement une heure par semaine jusqu'au 2 janvier.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI a vanté la rapidité de Skydive, selon The Verge.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Le rendement de Skydive à l'usage, puisque l'extrait ne rapporte que les affirmations d'OpenAI.",
+      "Si l'essai sera prolongé ou si Skydive sera ajouté de façon permanente aux forfaits moins chers.",
+      "Si Skydive est offert aux utilisateurs au Canada, et à quel moment."
+    ],
+    "matters": "Les personnes qui utilisent Windows avec un forfait ChatGPT Plus ou Business Standard peuvent tester la commande vocale de leur ordinateur pour une période limitée. L'extrait n'indique pas combien coûtera la fonction après l'essai pour ces forfaits.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI, qui crée ChatGPT, a ajouté une fonction appelée Skydive à son application pour Windows. Elle permet de parler à son ordinateur pour lui dicter ce qu'il doit faire. [s1]",
+        "La fonction a d'abord été lancée sur Mac pour le forfait Pro, qui commence à 100 $ par mois, et pour Business Premium. Jusqu'au 2 janvier, les abonnés au forfait Plus à 20 $ et au forfait Business Standard peuvent l'essayer gratuitement une heure par semaine. [s1]"
+      ],
+      "standard": [
+        "OpenAI a lancé son mode de commande vocale Skydive dans l'application de bureau ChatGPT pour Windows, selon The Verge, qui précise que l'annonce a été faite le jour de la publication [s1].",
+        "Le mode était d'abord arrivé sur macOS plus tôt la même semaine, rapporte The Verge [s1].",
+        "Seul The Verge figure parmi les sources de ce dossier; aucun autre média ne confirme donc les faits. The Verge rapporte que Skydive permet de commander son ordinateur à la voix et qu'OpenAI a vanté sa rapidité [s1].",
+        "L'extrait ne décrit ni la qualité du fonctionnement de Skydive, ni les tâches qu'il prend en charge, ni ce qui se passera après le 2 janvier pour les forfaits moins chers. [s1]",
+        "Selon la source, les abonnés à Plus (20 $ par mois) et à Business Standard peuvent essayer Skydive gratuitement une heure par semaine jusqu'au 2 janvier, alors que le forfait Pro commence à 100 $ par mois [s1].",
+        "La source ne dit rien de la disponibilité ni des prix au Canada, ni des questions de vie privée et de sécurité que soulève un outil qui agit sur un ordinateur. [s1]",
+        "ChatGPT, Claude, Gemini, Copilot et Le Chat ont tous une version gratuite et gèrent bien les tâches courantes [b1]."
+      ],
+      "expert": [
+        "The Verge rapporte que Skydive, un mode de commande vocale pour ordinateurs, est passé de macOS à l'application de bureau ChatGPT pour Windows. Il était d'abord réservé aux forfaits Pro (à partir de 100 $ par mois) et Business Premium [s1].",
+        "L'accès temporaire prend la forme d'un essai: une heure par semaine, gratuite, pour Plus (20 $ par mois) et Business Standard, jusqu'au 2 janvier. L'extrait ne donne aucune donnée sur la latence ni aucun détail technique derrière l'affirmation sur la rapidité [s1]."
+      ]
+    },
+    "seoTitle": "OpenAI lance la commande vocale Skydive sur ChatGPT Windows",
+    "dek": "Selon The Verge, OpenAI a annoncé que son mode vocal Skydive est offert dans l'application de bureau ChatGPT pour Windows. Un essai hebdomadaire limité s'applique aux forfaits Plus et Business Standard jusqu'au 2 janvier.",
+    "metaDescription": "Selon The Verge, la commande vocale Skydive d'OpenAI est offerte dans ChatGPT pour Windows, avec un essai hebdomadaire jusqu'au 2 janvier.",
+    "keywords": [
+      "commande vocale skydive",
+      "application chatgpt windows",
+      "essai chatgpt plus",
+      "mode vocal openai"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI a lancé son mode de commande vocale Skydive dans l'application de bureau ChatGPT pour Windows, selon The Verge, qui précise que l'annonce a été faite le jour de la publication [s1].",
+          "Le mode était d'abord arrivé sur macOS plus tôt la même semaine, rapporte The Verge [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Seul The Verge figure parmi les sources de ce dossier; aucun autre média ne confirme donc les faits. The Verge rapporte que Skydive permet de commander son ordinateur à la voix et qu'OpenAI a vanté sa rapidité [s1].",
+          "L'extrait ne décrit ni la qualité du fonctionnement de Skydive, ni les tâches qu'il prend en charge, ni ce qui se passera après le 2 janvier pour les forfaits moins chers. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Selon la source, les abonnés à Plus (20 $ par mois) et à Business Standard peuvent essayer Skydive gratuitement une heure par semaine jusqu'au 2 janvier, alors que le forfait Pro commence à 100 $ par mois [s1].",
+          "La source ne dit rien de la disponibilité ni des prix au Canada, ni des questions de vie privée et de sécurité que soulève un outil qui agit sur un ordinateur. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "ChatGPT, Claude, Gemini, Copilot et Le Chat ont tous une version gratuite et gèrent bien les tâches courantes [b1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Skydive est-il offert dans ChatGPT pour Windows?",
+        "a": "Selon The Verge, OpenAI a annoncé que Skydive est dans l'application de bureau ChatGPT pour Windows, après être d'abord arrivé sur macOS plus tôt la même semaine."
+      },
+      {
+        "q": "Combien dure l'essai pour les forfaits Plus et Business Standard?",
+        "a": "Selon la source, les abonnés à Plus et à Business Standard peuvent essayer Skydive gratuitement une heure par semaine jusqu'au 2 janvier."
+      },
+      {
+        "q": "Que laisse sans réponse la source?",
+        "a": "La source ne décrit ni la qualité de Skydive ni ce qui se passera après le 2 janvier, et elle ne dit rien de la disponibilité ou des prix au Canada."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      },
+      {
+        "path": "/learn/ai-in-everyday-life",
+        "label": "Ce que l'IA peut faire au quotidien"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 182,
+    "fr": 198
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:17:33.808Z",
+      "verdict": "done",
+      "notes": [
+        "254 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:17:43.104Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to The Verge's wording (\"now available on the chatgpt desktop app for windows…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Verge's wording (\"launched for pro plans which start at 100 per…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"According to The Verge, Skydive first launched for Pro plans, which start at $100 per month, and for Business Premium us\"",
+        "cut: \"Until January 2nd, ChatGPT Plus subscribers ($20 per month) and Business Standard subscribers can try Skydive for free f\"",
+        "cut: \"OpenAI is now opening access to cheaper plans for a limited time.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:18:00.047Z",
+      "verdict": "fixed",
+      "notes": [
+        "The article promotes a product: the headline and dek lead with OpenAI's free trial, and the 'matters' section calls it 'a short, free chance to try' the tool. This is salesmanship, not neutral reporting.",
+        "The plain-language summary says the feature was first released 'on the most expensive plans'. The source gives only Pro's starting price ($100) and does not rank the plans by cost.",
+        "The 'matters' section suggests the tool may help people who find typing and mouse use hard. The article admits the source does not say this, but it still presents an unsupported impact on people."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:18:04.630Z",
+      "verdict": "pass",
+      "notes": [
+        "Single-source story: the piece correctly says only The Verge reports it. Keep that caveat visible in the final copy.",
+        "The headline states the Windows launch as fact. Attributing it to OpenAI in the headline, as it does, is the right approach.",
+        "The 'speed' claim is attributed to OpenAI's promotion. Keep it framed as a company claim, since the excerpt gives no performance evidence.",
+        "Consider explaining what 'Business Premium' and 'Business Standard' are, or noting that the excerpt does not define them, so readers can judge who the trial affects.",
+        "Background b1 is not cited in the news copy. If it is used, cite it explicitly so the general-purpose AI comparison is not read as part of the Skydive reporting."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:18:14.777Z",
+      "verdict": "pass",
+      "notes": [
+        "198 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:18:24.130Z",
+      "verdict": "done",
+      "notes": [
+        "en: OpenAI Skydive voice control arrives in ChatGPT for Windows (59)",
+        "fr: OpenAI lance la commande vocale Skydive sur ChatGPT Windows (59)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:18:26.686Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/orbit \"Skydive\""
+      ]
+    }
+  ]
+}

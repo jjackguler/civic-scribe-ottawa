@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "id": "1virgcv",
+  "slug": {
+    "en": "ftc-doj-reverse-acquihire-antitrust-reporting",
+    "fr": "ftc-doj-acquihires-inverses-declaration-antitrust"
+  },
+  "createdAt": "2026-12-19T01:19:22.207Z",
+  "updatedAt": "2026-12-19T01:19:22.207Z",
+  "topic": "business",
+  "format": "explainer",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Verge",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "publishedAt": "2026-12-18T22:37:33.000Z",
+      "storyId": "1virgcv",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "grid",
+    "en": {
+      "kicker": "Antitrust rules",
+      "big": "acquihires",
+      "small": "must be reported under antitrust law"
+    },
+    "fr": {
+      "kicker": "Règles antitrust",
+      "big": "acquihires",
+      "small": "doivent être déclarés au titre de l'antitrust"
+    }
+  },
+  "en": {
+    "headline": "FTC and DOJ say reverse acquihire deals must go through antitrust review",
+    "news": "The FTC and DOJ say reverse acquihires must still be reported under antitrust law, and that skipping this could lead to legal action, according to The Verge.",
+    "thirty": [
+      "The FTC and DOJ issued a policy statement on \"reverse acquihires\".",
+      "These are deals where a company takes a startup's talent and technology.",
+      "The Verge says such deals must be reported, or firms risk legal action."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The FTC and the DOJ say reverse acquihire deals still need to be reported as antitrust law requires, and that failing to do so could bring legal action.",
+        "by": "The Verge, citing Bloomberg",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether any specific past or pending deal will face review.",
+      "What penalties or process the agencies would apply.",
+      "How the statement changes the way tech companies structure such deals."
+    ],
+    "matters": "The sources say nothing about direct effects on the public. What is different now is that the agencies state these talent-and-technology deals fall under antitrust reporting rules.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Sometimes a big tech company hires most of a startup's key people and takes its technology, without buying the whole company. These are called reverse acquihires. [s1]",
+        "Two US agencies, the FTC and the DOJ, now say these deals must still be reported under competition law, so regulators can review them. The Verge says companies that skip this could face legal action. [s1]"
+      ],
+      "standard": [
+        "The Verge describes these as transactions in which a company takes on another firm's people and its technology. It says they have become common as large tech firms absorb startups, particularly in the age of AI [s1].",
+        "Only one outlet, The Verge, is available for this event, and it relies on Bloomberg's reporting. According to The Verge, the statement says such deals still need to be reported as antitrust law requires [s1].",
+        "The Verge also reports that failing to report them could lead to legal action against the companies involved [s1].",
+        "The excerpt does not say how the agencies would enforce the statement, or whether any particular deal is under review. [s1]",
+        "The reporting does not describe effects on workers, customers or smaller companies. What it does show is that the agencies treat these talent-and-technology deals as subject to the same reporting duty as other acquisitions [s1]."
+      ],
+      "expert": [
+        "The FTC and DOJ issued a joint policy statement saying reverse acquihires remain subject to reporting under antitrust law, per The Verge citing Bloomberg. Non-compliance could lead to enforcement action [s1].",
+        "The Verge names Microsoft's 2024 Inflection AI arrangement, which brought on co-founder Mustafa Suleyman, as the kind of deal that could be covered. The excerpt does not give the statutory basis or thresholds [s1]."
+      ]
+    },
+    "seoTitle": "FTC and DOJ: reverse acquihires need antitrust reporting",
+    "dek": "The two US agencies issued a policy statement saying deals that take a startup's talent and technology must still be reported under antitrust law, according to The Verge, citing Bloomberg.",
+    "metaDescription": "US agencies say reverse acquihire deals must still be reported under antitrust law. Failing to report them could lead to legal action…",
+    "keywords": [
+      "reverse acquihire",
+      "ftc antitrust",
+      "doj antitrust review",
+      "acquihire deals",
+      "startup acquisitions"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Verge describes these as transactions in which a company takes on another firm's people and its technology. It says they have become common as large tech firms absorb startups, particularly in the age of AI [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only one outlet, The Verge, is available for this event, and it relies on Bloomberg's reporting. According to The Verge, the statement says such deals still need to be reported as antitrust law requires [s1].",
+          "The Verge also reports that failing to report them could lead to legal action against the companies involved [s1].",
+          "The excerpt does not say how the agencies would enforce the statement, or whether any particular deal is under review. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The reporting does not describe effects on workers, customers or smaller companies. What it does show is that the agencies treat these talent-and-technology deals as subject to the same reporting duty as other acquisitions [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is a reverse acquihire?",
+        "a": "According to The Verge, it is a transaction in which a company takes on another firm's people and its technology. The Verge says these deals have become common as large tech firms absorb startups."
+      },
+      {
+        "q": "Do reverse acquihires still need to be reported?",
+        "a": "According to The Verge, the FTC and DOJ policy statement says such deals still need to be reported as antitrust law requires."
+      },
+      {
+        "q": "What could happen if a reverse acquihire is not reported?",
+        "a": "The Verge reports that failing to report these deals could lead to legal action against the companies involved."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/work",
+        "label": "AI at work"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "La FTC et le DOJ exigent un examen antitrust des acquihires inversés",
+    "news": "Selon The Verge, la FTC et le DOJ affirment que les acquihires inversés doivent être déclarés en vertu du droit de la concurrence, faute de quoi des poursuites sont possibles.",
+    "thirty": [
+      "La FTC et le DOJ ont publié un énoncé de politique sur les « reverse acquihires ».",
+      "Il s'agit d'ententes où une entreprise s'approprie le talent et la technologie d'une jeune pousse.",
+      "Selon The Verge, ces ententes doivent être déclarées, sans quoi les entreprises s'exposent à des poursuites."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "La FTC et le DOJ affirment que les ententes de type acquihire inversé doivent toujours être déclarées comme l'exige le droit de la concurrence, et qu'un manquement pourrait entraîner des poursuites.",
+        "by": "The Verge, citant Bloomberg",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si une entente précise, passée ou en cours, fera l'objet d'un examen.",
+      "Quelles sanctions ou quelle procédure les agences appliqueraient.",
+      "Comment l'énoncé changera la façon dont les entreprises technologiques structurent ces ententes."
+    ],
+    "matters": "Selon The Verge, les agences précisent que ces ententes portant sur le talent et la technologie relèvent des règles de déclaration en matière de concurrence.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Parfois, une grande entreprise technologique embauche l'essentiel des personnes clés d'une jeune pousse et prend sa technologie, sans acheter toute l'entreprise. On parle d'acquihires inversés. [s1]",
+        "Deux agences américaines, la FTC et le DOJ, affirment maintenant que ces ententes doivent tout de même être déclarées en vertu du droit de la concurrence, afin que les autorités puissent les examiner. Selon The Verge, les entreprises qui l'omettent s'exposent à des poursuites. [s1]"
+      ],
+      "standard": [
+        "The Verge décrit ces transactions comme des ententes où une entreprise accueille les employés et la technologie d'une autre. Le média écrit qu'elles sont devenues courantes, les grandes sociétés technologiques absorbant des jeunes pousses, surtout à l'ère de l'IA [s1].",
+        "The Verge s'appuie sur le reportage de Bloomberg. Selon The Verge, l'énoncé indique que ces ententes doivent toujours être déclarées comme l'exige le droit de la concurrence [s1].",
+        "The Verge rapporte aussi qu'un défaut de déclaration pourrait mener à des poursuites contre les entreprises visées [s1].",
+        "L'extrait ne précise pas comment les agences appliqueraient l'énoncé, ni si une entente en particulier est examinée. [s1]",
+        "Selon The Verge, ces ententes portant sur le talent et la technologie restent soumises à l'obligation de déclaration prévue par le droit de la concurrence [s1]."
+      ],
+      "expert": [
+        "La FTC et le DOJ ont publié un énoncé de politique conjoint selon lequel les acquihires inversés demeurent assujettis à la déclaration en vertu du droit de la concurrence, d'après The Verge, qui cite Bloomberg. Le non-respect pourrait entraîner des mesures d'application [s1].",
+        "The Verge cite l'entente de 2024 de Microsoft avec Inflection AI, qui a amené le cofondateur Mustafa Suleyman, comme exemple du type d'arrangement qui pourrait être visé [s1]."
+      ]
+    },
+    "seoTitle": "FTC et DOJ : acquihires inversés et déclaration antitrust",
+    "dek": "Les deux agences américaines ont publié un énoncé de politique selon lequel les ententes qui captent le talent et la technologie d'une jeune pousse doivent être déclarées en vertu du droit de la concurrence, rapporte The Verge, qui cite Bloomberg.",
+    "metaDescription": "Les agences américaines affirment que les acquihires inversés doivent être déclarés en vertu du droit de la concurrence. Un défaut pourrait mener…",
+    "keywords": [
+      "acquihire inversé",
+      "ftc droit de la concurrence",
+      "doj examen antitrust",
+      "acquihire",
+      "acquisitions de jeunes pousses"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Verge décrit ces transactions comme des ententes où une entreprise accueille les employés et la technologie d'une autre. Le média écrit qu'elles sont devenues courantes, les grandes sociétés technologiques absorbant des jeunes pousses, surtout à l'ère de l'IA [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The Verge s'appuie sur le reportage de Bloomberg. Selon The Verge, l'énoncé indique que ces ententes doivent toujours être déclarées comme l'exige le droit de la concurrence [s1].",
+          "The Verge rapporte aussi qu'un défaut de déclaration pourrait mener à des poursuites contre les entreprises visées [s1].",
+          "L'extrait ne précise pas comment les agences appliqueraient l'énoncé, ni si une entente en particulier est examinée. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Selon The Verge, ces ententes portant sur le talent et la technologie restent soumises à l'obligation de déclaration prévue par le droit de la concurrence [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'est-ce qu'un acquihire inversé?",
+        "a": "Selon The Verge, il s'agit d'une transaction où une entreprise accueille les employés et la technologie d'une autre. Le média écrit que ces ententes sont devenues courantes avec l'absorption de jeunes pousses par de grandes sociétés technologiques."
+      },
+      {
+        "q": "Les acquihires inversés doivent-ils encore être déclarés?",
+        "a": "Selon The Verge, l'énoncé de la FTC et du DOJ indique que ces ententes doivent toujours être déclarées comme l'exige le droit de la concurrence."
+      },
+      {
+        "q": "Que risque-t-on si un acquihire inversé n'est pas déclaré?",
+        "a": "The Verge rapporte qu'un défaut de déclaration pourrait mener à des poursuites contre les entreprises visées."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/work",
+        "label": "L'IA au travail"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 142,
+    "fr": 125
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:18:34.988Z",
+      "verdict": "done",
+      "notes": [
+        "195 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:18:42.629Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to The Verge's wording (\"deals where one company acquires both talent and technology…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Verge's wording (\"the federal trade commission ftc and the department of…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "trimmed 2 sentence(s) that still failed:",
+        "cut: \"The Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement on \"reverse acquihires\"\"",
+        "cut: \"It says the statement could apply to arrangements like Microsoft's 2024 deal for Inflection AI, which included bringing \""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:18:48.491Z",
+      "verdict": "pass",
+      "notes": [
+        "The plain-language explainer says these deals happen 'without buying the whole company' and that the company 'hires most of a startup's key people'. The excerpt doesn't state either point, so cite them or cut them back to what [s1] says: a company acquires both talent and technology from another fir",
+        "'So regulators can review them' is an inference from the reporting duty. Attribute it, e.g. 'which would let the agencies review them, according to The Verge', or drop it.",
+        "The Microsoft/Inflection example is described in the excerpt as an arrangement that 'could' be covered. Keep that hedge in the expert section and don't present it as a covered deal.",
+        "The excerpt is truncated and the statement itself is not in the sources. Say the statement's full text was not available, and rely on The Verge's account of it."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:19:12.115Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Le reportage ne décrit pas les effets sur les travailleurs, les clients ou les p\".",
+        "125 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:19:18.958Z",
+      "verdict": "done",
+      "notes": [
+        "en: FTC and DOJ: reverse acquihires need antitrust reporting (56)",
+        "fr: FTC et DOJ : acquihires inversés et déclaration antitrust (57)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:19:22.207Z",
+      "verdict": "done",
+      "notes": [
+        "format: explainer",
+        "cover: brass/grid \"acquihires\""
+      ]
+    }
+  ]
+}

@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-19T01:13:30.232Z",
+  "updatedAt": "2026-12-19T01:19:22.208Z",
   "items": [
+    {
+      "id": "1virgcv",
+      "slug": {
+        "en": "ftc-doj-reverse-acquihire-antitrust-reporting",
+        "fr": "ftc-doj-acquihires-inverses-declaration-antitrust"
+      },
+      "createdAt": "2026-12-19T01:19:22.207Z",
+      "updatedAt": "2026-12-19T01:19:22.207Z",
+      "topic": "business",
+      "format": "explainer",
+      "outlets": [
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-18T22:37:33.000Z"
+      ],
+      "storyIds": [
+        "1virgcv"
+      ],
+      "official": false,
+      "cover": {
+        "color": "brass",
+        "motif": "grid",
+        "en": {
+          "kicker": "Antitrust rules",
+          "big": "acquihires",
+          "small": "must be reported under antitrust law"
+        },
+        "fr": {
+          "kicker": "Règles antitrust",
+          "big": "acquihires",
+          "small": "doivent être déclarés au titre de l'antitrust"
+        }
+      },
+      "words": 142,
+      "en": {
+        "headline": "FTC and DOJ say reverse acquihire deals must go through antitrust review",
+        "dek": "The two US agencies issued a policy statement saying deals that take a startup's talent and technology must still be reported under antitrust law, according to The Verge, citing Bloomberg.",
+        "news": "The FTC and DOJ say reverse acquihires must still be reported under antitrust law, and that skipping this could lead to legal action, according to The Verge.",
+        "matters": "The sources say nothing about direct effects on the public. What is different now is that the agencies state these talent-and-technology deals fall under antitrust reporting rules."
+      },
+      "fr": {
+        "headline": "La FTC et le DOJ exigent un examen antitrust des acquihires inversés",
+        "dek": "Les deux agences américaines ont publié un énoncé de politique selon lequel les ententes qui captent le talent et la technologie d'une jeune pousse doivent être déclarées en vertu du droit de la concurrence, rapporte The Verge, qui cite Bloomberg.",
+        "news": "Selon The Verge, la FTC et le DOJ affirment que les acquihires inversés doivent être déclarés en vertu du droit de la concurrence, faute de quoi des poursuites sont possibles.",
+        "matters": "Selon The Verge, les agences précisent que ces ententes portant sur le talent et la technologie relèvent des règles de déclaration en matière de concurrence."
+      }
+    },
+    {
+      "id": "z5e7wh",
+      "slug": {
+        "en": "openai-skydive-voice-control-chatgpt-windows",
+        "fr": "openai-skydive-commande-vocale-chatgpt-windows"
+      },
+      "createdAt": "2026-12-19T01:18:26.687Z",
+      "updatedAt": "2026-12-19T01:18:26.687Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-18T23:04:08.000Z"
+      ],
+      "storyIds": [
+        "z5e7wh"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "orbit",
+        "en": {
+          "kicker": "AI agents",
+          "big": "Skydive",
+          "small": "voice control now runs on ChatGPT for Windows"
+        },
+        "fr": {
+          "kicker": "Agents IA",
+          "big": "Skydive",
+          "small": "la commande vocale arrive sur ChatGPT Windows"
+        }
+      },
+      "words": 182,
+      "en": {
+        "headline": "OpenAI says Skydive voice control is now in ChatGPT for Windows",
+        "dek": "According to The Verge, OpenAI announced that its Skydive voice mode is in the ChatGPT desktop app for Windows. A limited weekly trial applies to Plus and Business Standard plans until January 2nd.",
+        "news": "OpenAI announced that Skydive, a voice control mode for computers, now runs on the Windows ChatGPT desktop app, with a temporary trial on two more plans.",
+        "matters": "People on Windows with a ChatGPT Plus or Business Standard plan can test voice control of their computer for a limited time. The excerpt does not say what the feature costs after the trial for those plans."
+      },
+      "fr": {
+        "headline": "OpenAI dit que la commande vocale Skydive est maintenant dans ChatGPT pour Windows",
+        "dek": "Selon The Verge, OpenAI a annoncé que son mode vocal Skydive est offert dans l'application de bureau ChatGPT pour Windows. Un essai hebdomadaire limité s'applique aux forfaits Plus et Business Standard jusqu'au 2 janvier.",
+        "news": "OpenAI a annoncé que Skydive, un mode de commande vocale pour ordinateurs, fonctionne maintenant dans l'application de bureau ChatGPT pour Windows, avec un essai temporaire sur deux autres forfaits.",
+        "matters": "Les personnes qui utilisent Windows avec un forfait ChatGPT Plus ou Business Standard peuvent tester la commande vocale de leur ordinateur pour une période limitée. L'extrait n'indique pas combien coûtera la fonction après l'essai pour ces forfaits."
+      }
+    },
     {
       "id": "o6g1h7",
       "slug": {

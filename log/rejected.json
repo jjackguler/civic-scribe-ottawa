@@ -1,5 +1,19 @@
 [
   {
+    "id": "1fxyypw",
+    "at": "2026-12-19T01:17:22.849Z",
+    "stage": "copy",
+    "headline": "Could Hardwired Hardware Pause Frontier AI Development?",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada.",
+      "Paragraph 4 of \"known\" has no [sN] source marker.",
+      "Too close to IEEE Spectrum's wording (\"open letter calling for a six month halt to…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to TechCrunch's wording (\"wall street projects trillion dollar revenues for anthropic even…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to IEEE Spectrum's wording (\"a group of more than two dozen researchers has…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "dge7uj",
     "at": "2026-12-19T01:09:59.551Z",
     "stage": "copy",
