@@ -507,3 +507,10 @@ Spotify or Apple Podcasts yet; the owner does that.
   `public/img/topics/`), picked by keywords on the English headline and text, no photo twice in one reel, with an
   "Illustrative photo: author, licence · Wikimedia Commons" credit. The desk card is only a last fallback now.
   Wikimedia blocks non-standard thumbnail sizes from bots: download 1280px thumbs, slowly.
+
+## Standards desk: background passages and one rewrite (28 Nov 2026, merged 19 Dec 2026)
+- The standards desk now gets our background passages (`background`), so a [bN] sentence is no longer failed as
+  "not among the sources" (it killed every Canadian compute-fund story on 27 Nov).
+- A standards failure (not the mechanical gate) gets one rewrite on its reasons (`standardsRewrite` in roles.ts:
+  attribute one party's figures, say when sources disagree, cut unsupported consequences, never add facts),
+  which must pass the copy desk's checks, then a second standards reading. Fail again and the event is turned down.
