@@ -51,7 +51,7 @@ export type GlossaryTerm = {
   related: string[];
   links?: TermLink[];
   /**
-   * Search-result title and description, when the default ("What is X? AI glossary")
+   * Search-result title and description, when the default ("X: what it means, with an example", see termTitle)
    * does not match what people search for. Title up to 60 characters, description up to 155.
    */
   seo?: { title?: Bi; description?: Bi };
