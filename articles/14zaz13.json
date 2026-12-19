@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "id": "14zaz13",
+  "slug": {
+    "en": "chatgpt-live-video-intelligent-ui",
+    "fr": "chatgpt-video-en-direct-intelligent-ui"
+  },
+  "createdAt": "2026-12-19T12:23:17.705Z",
+  "updatedAt": "2026-12-19T12:23:17.705Z",
+  "topic": "agents",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "storyId": "l63zwj",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "TechCrunch",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "storyId": "otrppr",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "The Decoder",
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+      "publishedAt": "2026-12-18T17:43:37.000Z",
+      "storyId": "14zaz13",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b3",
+      "path": "/learn/ai-in-everyday-life",
+      "title": {
+        "en": "What AI can do for your everyday life",
+        "fr": "Ce que l'IA peut faire au quotidien"
+      }
+    }
+  ],
+  "cover": {
+    "color": "night",
+    "motif": "orbit",
+    "en": {
+      "kicker": "Voice and video",
+      "big": "GPT-Live-1.2",
+      "small": "replaces Advanced Voice Mode with live video"
+    },
+    "fr": {
+      "kicker": "Voix et vidéo",
+      "big": "GPT-Live-1.2",
+      "small": "remplace Advanced Voice Mode et traite la vidéo"
+    }
+  },
+  "en": {
+    "headline": "OpenAI adds live video to ChatGPT voice and builds Intelligent UI for answers",
+    "news": "OpenAI is replacing Advanced Voice Mode with GPT-Live-1.2, which processes live video, and says it built Intelligent UI so ChatGPT can answer with custom interfaces.",
+    "thirty": [
+      "OpenAI replaces Advanced Voice Mode with a model called GPT-Live-1.2.",
+      "ChatGPT can respond to live camera video and shared screens, outlets report.",
+      "OpenAI also describes Intelligent UI, which builds visual, interactive answers beyond plain text."
+    ],
+    "confirmed": [
+      {
+        "text": "ChatGPT can now take live video from a phone camera and respond to what it sees.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "OpenAI says it built Intelligent UI, a system that lets ChatGPT answer with a user interface designed for each answer.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says the project required three new pieces in ChatGPT's response stack: a compiler on the server, a runtime on the client and renderers for each platform. It calls this among its largest updates to the response system since launch.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder reports that ChatGPT is getting 15 new voices and that developers can reach full-duplex video through the API.",
+        "by": "The Decoder",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether live video is available to free users or only to paid plans.",
+      "When Intelligent UI reaches all users.",
+      "Whether Intelligent UI and GPT-Live-1.2 are formally linked."
+    ],
+    "matters": "People can now show ChatGPT what is around them through a phone camera and get answers based on it, per TechCrunch. The sources do not say what this costs or who gets it first.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI has updated ChatGPT so it can watch live video from your phone camera or a shared screen and answer as it sees things. It also replaces the older voice mode with a new model, GPT-Live-1.2, and adds 15 voices [s3] [s2].",
+        "OpenAI also says it built Intelligent UI. Instead of only text, ChatGPT can reply with a diagram or a small tool made for your question [s1]."
+      ],
+      "standard": [
+        "TechCrunch reports that OpenAI has added live video chat to ChatGPT. Users can show the assistant their surroundings through a phone camera and get answers based on what it sees [s2].",
+        "The Decoder says OpenAI has replaced Advanced Voice Mode with a voice model called GPT-Live-1.2, which natively processes live video. According to The Decoder, ChatGPT can now answer in real time about camera footage or a shared screen [s3].",
+        "Both outlets describe live video in ChatGPT [s2,s3]. The Decoder adds that ChatGPT is getting 15 new voices and that developers can now reach full-duplex video through the API [s3]. Full-duplex means the model can listen and speak at once.",
+        "In a separate post, OpenAI staff Andrew Chen and Ethan Kay describe Intelligent UI. OpenAI says it lets ChatGPT answer with an interface designed for that answer, such as a diagram or a tool, instead of text alone [s1]. OpenAI says Markdown, the earlier default format, is limited to text and basic formatting [s1].",
+        "OpenAI says the work needed a compiler on the server, a runtime on the client and renderers built for each platform [s1]. The excerpts do not say when Intelligent UI rolls out or whether it is tied to GPT-Live-1.2.",
+        "For people using ChatGPT, the shift is from typing questions to showing and speaking them. OpenAI says answers can also become interactive tools, not only text [s1]. The sources do not state pricing, availability or privacy terms for camera and screen sharing.",
+        "Live captions, read-aloud voices and image descriptions are now built into phones and assistants, and they help people with low vision, hearing loss or dyslexia [b3]."
+      ],
+      "expert": [
+        "The Decoder reports GPT-Live-1.2 replaces Advanced Voice Mode, natively processes live video, and exposes full-duplex video through the API, with 15 new voices [s3]. TechCrunch describes phone-camera video chat [s2].",
+        "OpenAI's engineering post describes Intelligent UI: a new response format replacing Markdown as default, supported by a server-side compiler, a client runtime and platform-native renderers [s1]."
+      ]
+    },
+    "seoTitle": "OpenAI adds live video to ChatGPT, builds Intelligent UI",
+    "dek": "According to The Decoder, OpenAI has replaced Advanced Voice Mode with GPT-Live-1.2, which handles live video. A separate OpenAI post describes Intelligent UI, which builds visual answers.",
+    "metaDescription": "OpenAI adds live video to ChatGPT voice with GPT-Live-1.2 and describes Intelligent UI, which lets ChatGPT answer with interactive interfaces.",
+    "keywords": [
+      "chatgpt live video",
+      "gpt-live-1.2",
+      "openai intelligent ui",
+      "chatgpt voice mode",
+      "chatgpt camera"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "TechCrunch reports that OpenAI has added live video chat to ChatGPT. Users can show the assistant their surroundings through a phone camera and get answers based on what it sees [s2].",
+          "The Decoder says OpenAI has replaced Advanced Voice Mode with a voice model called GPT-Live-1.2, which natively processes live video. According to The Decoder, ChatGPT can now answer in real time about camera footage or a shared screen [s3]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Both outlets describe live video in ChatGPT [s2,s3]. The Decoder adds that ChatGPT is getting 15 new voices and that developers can now reach full-duplex video through the API [s3]. Full-duplex means the model can listen and speak at once.",
+          "In a separate post, OpenAI staff Andrew Chen and Ethan Kay describe Intelligent UI. OpenAI says it lets ChatGPT answer with an interface designed for that answer, such as a diagram or a tool, instead of text alone [s1]. OpenAI says Markdown, the earlier default format, is limited to text and basic formatting [s1].",
+          "OpenAI says the work needed a compiler on the server, a runtime on the client and renderers built for each platform [s1]. The excerpts do not say when Intelligent UI rolls out or whether it is tied to GPT-Live-1.2."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people using ChatGPT, the shift is from typing questions to showing and speaking them. OpenAI says answers can also become interactive tools, not only text [s1]. The sources do not state pricing, availability or privacy terms for camera and screen sharing."
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Live captions, read-aloud voices and image descriptions are now built into phones and assistants, and they help people with low vision, hearing loss or dyslexia [b3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can ChatGPT now use live video?",
+        "a": "According to TechCrunch, users can show the assistant their surroundings through a phone camera and get answers based on what it sees. The Decoder says ChatGPT can also answer in real time about camera footage or a shared screen."
+      },
+      {
+        "q": "What is Intelligent UI?",
+        "a": "OpenAI says Intelligent UI lets ChatGPT answer with an interface designed for that answer, such as a diagram or a tool, instead of text alone."
+      },
+      {
+        "q": "Are pricing and availability confirmed?",
+        "a": "The sources do not state pricing, availability or privacy terms for camera and screen sharing."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI ajoute la vidéo en direct à la voix de ChatGPT et crée Intelligent UI pour ses réponses",
+    "news": "OpenAI remplace Advanced Voice Mode par GPT-Live-1.2, qui traite la vidéo en direct, et affirme avoir conçu Intelligent UI pour que ChatGPT réponde avec des interfaces sur mesure.",
+    "thirty": [
+      "OpenAI remplace Advanced Voice Mode par un modèle appelé GPT-Live-1.2.",
+      "ChatGPT peut réagir à la vidéo en direct d'une caméra et aux écrans partagés, selon les médias.",
+      "OpenAI décrit aussi Intelligent UI, qui crée des réponses visuelles et interactives au-delà du texte."
+    ],
+    "confirmed": [
+      {
+        "text": "ChatGPT peut désormais recevoir la vidéo en direct de la caméra d'un cellulaire et répondre à ce qu'il voit.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "OpenAI affirme avoir conçu Intelligent UI, un système qui permet à ChatGPT de répondre avec une interface pensée pour chaque réponse.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que le projet a exigé trois nouveaux éléments dans la chaîne de réponse de ChatGPT : un compilateur côté serveur, un environnement d'exécution côté client et des moteurs de rendu pour chaque plateforme. Elle y voit l'une de ses plus importantes ",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder rapporte que ChatGPT recevra 15 nouvelles voix et que les développeurs peuvent accéder à la vidéo en duplex intégral par l'API.",
+        "by": "The Decoder",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si la vidéo en direct est offerte aux utilisateurs gratuits ou seulement aux forfaits payants.",
+      "Quand Intelligent UI sera offert à tous les utilisateurs.",
+      "Si Intelligent UI et GPT-Live-1.2 sont officiellement liés."
+    ],
+    "matters": "Les gens peuvent maintenant montrer à ChatGPT ce qui les entoure avec la caméra de leur cellulaire et obtenir des réponses fondées sur ces images, selon TechCrunch. Les sources n'indiquent ni le coût ni qui y aura accès en premier.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI a mis à jour ChatGPT pour qu'il puisse regarder la vidéo en direct de la caméra de votre cellulaire ou d'un écran partagé et répondre au fur et à mesure. Elle remplace aussi l'ancien mode vocal par un nouveau modèle, GPT-Live-1.2, et ajoute 15 voix [s3] [s2].",
+        "OpenAI affirme aussi avoir conçu Intelligent UI. Au lieu de texte seulement, ChatGPT peut répondre avec un schéma ou un petit outil fait pour votre question [s1]."
+      ],
+      "standard": [
+        "TechCrunch rapporte qu'OpenAI a ajouté le clavardage vidéo en direct à ChatGPT. Les utilisateurs peuvent montrer leur environnement à l'assistant avec la caméra de leur cellulaire et obtenir des réponses fondées sur ce qu'il voit [s2].",
+        "Selon The Decoder, OpenAI a remplacé Advanced Voice Mode par un modèle vocal appelé GPT-Live-1.2, qui traite nativement la vidéo en direct. ChatGPT peut désormais répondre en temps réel à ce que montre la caméra ou un écran partagé [s3].",
+        "Les deux médias décrivent la vidéo en direct dans ChatGPT [s2,s3]. The Decoder ajoute que ChatGPT recevra 15 nouvelles voix et que les développeurs ont désormais accès à la vidéo en duplex intégral par l'API [s3]. Le duplex intégral signifie que le modèle peut écouter et parler en même temps.",
+        "Dans un autre article, Andrew Chen et Ethan Kay, de l'équipe d'OpenAI, décrivent Intelligent UI. Selon OpenAI, ce système permet à ChatGPT de répondre avec une interface conçue pour cette réponse, comme un schéma ou un outil, plutôt qu'avec du texte seulement [s1]. OpenAI affirme que Markdown, le format par défaut jusqu'ici, se limite au texte et à une mise en forme de base [s1].",
+        "OpenAI indique que ce travail a exigé un compilateur côté serveur, un environnement d'exécution côté client et des moteurs de rendu propres à chaque plateforme [s1]. Les extraits ne précisent pas quand Intelligent UI sera déployé ni s'il est lié à GPT-Live-1.2.",
+        "Pour les utilisateurs de ChatGPT, on passe de la question tapée à la question montrée et dite à voix haute. OpenAI affirme que les réponses peuvent aussi devenir des outils interactifs, et pas seulement du texte [s1]. Les sources ne donnent ni prix, ni disponibilité, ni conditions de confidentialité pour le partage de la caméra et de l'écran.",
+        "Les sous-titres en direct, la lecture à voix haute et la description d'images sont intégrés aux téléphones et aux assistants. Ils aident les personnes malvoyantes, malentendantes ou dyslexiques [b3]."
+      ],
+      "expert": [
+        "The Decoder rapporte que GPT-Live-1.2 remplace Advanced Voice Mode, traite nativement la vidéo en direct et donne accès à la vidéo en duplex intégral par l'API, avec 15 nouvelles voix [s3]. TechCrunch décrit un clavardage vidéo par la caméra du cellulaire [s2].",
+        "L'article technique d'OpenAI décrit Intelligent UI: un nouveau format de réponse qui remplace Markdown par défaut, soutenu par un compilateur côté serveur, un environnement d'exécution côté client et des moteurs de rendu natifs à chaque plateforme [s1]."
+      ]
+    },
+    "seoTitle": "OpenAI ajoute la vidéo en direct à ChatGPT, Intelligent UI",
+    "dek": "Selon The Decoder, OpenAI remplace le mode vocal avancé par GPT-Live-1.2, qui traite la vidéo en direct. Un autre article d'OpenAI décrit Intelligent UI, qui crée des réponses visuelles.",
+    "metaDescription": "OpenAI ajoute la vidéo en direct à la voix de ChatGPT avec GPT-Live-1.2 et décrit Intelligent UI, pour des réponses interactives.",
+    "keywords": [
+      "chatgpt vidéo en direct",
+      "gpt-live-1.2",
+      "openai intelligent ui",
+      "mode vocal chatgpt",
+      "chatgpt caméra"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "TechCrunch rapporte qu'OpenAI a ajouté le clavardage vidéo en direct à ChatGPT. Les utilisateurs peuvent montrer leur environnement à l'assistant avec la caméra de leur cellulaire et obtenir des réponses fondées sur ce qu'il voit [s2].",
+          "Selon The Decoder, OpenAI a remplacé Advanced Voice Mode par un modèle vocal appelé GPT-Live-1.2, qui traite nativement la vidéo en direct. ChatGPT peut désormais répondre en temps réel à ce que montre la caméra ou un écran partagé [s3]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Les deux médias décrivent la vidéo en direct dans ChatGPT [s2,s3]. The Decoder ajoute que ChatGPT recevra 15 nouvelles voix et que les développeurs ont désormais accès à la vidéo en duplex intégral par l'API [s3]. Le duplex intégral signifie que le modèle peut écouter et parler en même temps.",
+          "Dans un autre article, Andrew Chen et Ethan Kay, de l'équipe d'OpenAI, décrivent Intelligent UI. Selon OpenAI, ce système permet à ChatGPT de répondre avec une interface conçue pour cette réponse, comme un schéma ou un outil, plutôt qu'avec du texte seulement [s1]. OpenAI affirme que Markdown, le format par défaut jusqu'ici, se limite au texte et à une mise en forme de base [s1].",
+          "OpenAI indique que ce travail a exigé un compilateur côté serveur, un environnement d'exécution côté client et des moteurs de rendu propres à chaque plateforme [s1]. Les extraits ne précisent pas quand Intelligent UI sera déployé ni s'il est lié à GPT-Live-1.2."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les utilisateurs de ChatGPT, on passe de la question tapée à la question montrée et dite à voix haute. OpenAI affirme que les réponses peuvent aussi devenir des outils interactifs, et pas seulement du texte [s1]. Les sources ne donnent ni prix, ni disponibilité, ni conditions de confidentialité pour le partage de la caméra et de l'écran."
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Les sous-titres en direct, la lecture à voix haute et la description d'images sont intégrés aux téléphones et aux assistants. Ils aident les personnes malvoyantes, malentendantes ou dyslexiques [b3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "ChatGPT peut-il maintenant utiliser la vidéo en direct?",
+        "a": "Selon TechCrunch, les utilisateurs peuvent montrer leur environnement à l'assistant avec la caméra de leur cellulaire et obtenir des réponses fondées sur ce qu'il voit. The Decoder indique aussi qu'il peut répondre en temps réel à propos de la caméra ou d'un écran partagé."
+      },
+      {
+        "q": "Qu'est-ce qu'Intelligent UI?",
+        "a": "Selon OpenAI, Intelligent UI permet à ChatGPT de répondre avec une interface conçue pour cette réponse, comme un schéma ou un outil, plutôt qu'avec du texte seulement."
+      },
+      {
+        "q": "Le prix et la disponibilité sont-ils confirmés?",
+        "a": "Les sources ne donnent ni prix, ni disponibilité, ni conditions de confidentialité pour le partage de la caméra et de l'écran."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 262,
+    "fr": 311
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:22:30.956Z",
+      "verdict": "done",
+      "notes": [
+        "259 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:22:39.603Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to OpenAI's wording (\"a new server side compiler a client runtime and platform native renderers…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "Too close to The Decoder's wording (\"to what it sees on camera or on a…\") in \"article.news\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:22:44.148Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'plain' section cites [s2] for the 15 new voices, but only The Decoder [s3] mentions voices. Drop [s2] from that citation.",
+        "The 'expert' section says Intelligent UI is 'replacing Markdown as default'. OpenAI's excerpt only says Markdown was the default for ChatGPT's first few years, so attribute the replacement to OpenAI or soften it to 'moving beyond Markdown'.",
+        "The headline and dek state the live-video launch as fact. That is supported by [s2] and [s3], but naming The Decoder or TechCrunch in the headline or first line would make the sourcing clearer.",
+        "The 'matters' line that the shift is 'from typing questions to showing and speaking them' is interpretation. Attribute it or present it as one reading of the features."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T12:23:05.556Z",
+      "verdict": "pass",
+      "notes": [
+        "311 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:23:14.207Z",
+      "verdict": "done",
+      "notes": [
+        "en: OpenAI adds live video to ChatGPT, builds Intelligent UI (56)",
+        "fr: OpenAI ajoute la vidéo en direct à ChatGPT, Intelligent UI (58)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T12:23:17.705Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/orbit \"GPT-Live-1.2\""
+      ]
+    }
+  ]
+}

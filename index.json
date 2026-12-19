@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-19T01:19:22.208Z",
+  "updatedAt": "2026-12-19T12:23:17.707Z",
   "items": [
+    {
+      "id": "14zaz13",
+      "slug": {
+        "en": "chatgpt-live-video-intelligent-ui",
+        "fr": "chatgpt-video-en-direct-intelligent-ui"
+      },
+      "createdAt": "2026-12-19T12:23:17.705Z",
+      "updatedAt": "2026-12-19T12:23:17.705Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "OpenAI",
+        "TechCrunch",
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-18T08:00:00.000Z",
+        "2026-12-18T16:00:00.000Z",
+        "2026-12-18T17:43:37.000Z"
+      ],
+      "storyIds": [
+        "l63zwj",
+        "otrppr",
+        "14zaz13"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "orbit",
+        "en": {
+          "kicker": "Voice and video",
+          "big": "GPT-Live-1.2",
+          "small": "replaces Advanced Voice Mode with live video"
+        },
+        "fr": {
+          "kicker": "Voix et vidéo",
+          "big": "GPT-Live-1.2",
+          "small": "remplace Advanced Voice Mode et traite la vidéo"
+        }
+      },
+      "words": 262,
+      "en": {
+        "headline": "OpenAI adds live video to ChatGPT voice and builds Intelligent UI for answers",
+        "dek": "According to The Decoder, OpenAI has replaced Advanced Voice Mode with GPT-Live-1.2, which handles live video. A separate OpenAI post describes Intelligent UI, which builds visual answers.",
+        "news": "OpenAI is replacing Advanced Voice Mode with GPT-Live-1.2, which processes live video, and says it built Intelligent UI so ChatGPT can answer with custom interfaces.",
+        "matters": "People can now show ChatGPT what is around them through a phone camera and get answers based on it, per TechCrunch. The sources do not say what this costs or who gets it first."
+      },
+      "fr": {
+        "headline": "OpenAI ajoute la vidéo en direct à la voix de ChatGPT et crée Intelligent UI pour ses réponses",
+        "dek": "Selon The Decoder, OpenAI remplace le mode vocal avancé par GPT-Live-1.2, qui traite la vidéo en direct. Un autre article d'OpenAI décrit Intelligent UI, qui crée des réponses visuelles.",
+        "news": "OpenAI remplace Advanced Voice Mode par GPT-Live-1.2, qui traite la vidéo en direct, et affirme avoir conçu Intelligent UI pour que ChatGPT réponde avec des interfaces sur mesure.",
+        "matters": "Les gens peuvent maintenant montrer à ChatGPT ce qui les entoure avec la caméra de leur cellulaire et obtenir des réponses fondées sur ces images, selon TechCrunch. Les sources n'indiquent ni le coût ni qui y aura accès en premier."
+      }
+    },
     {
       "id": "1virgcv",
       "slug": {

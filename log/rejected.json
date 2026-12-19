@@ -1,5 +1,37 @@
 [
   {
+    "id": "1qe8hhx",
+    "at": "2026-12-19T12:22:20.196Z",
+    "stage": "standards",
+    "headline": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+    "reasons": [
+      "The headline states as fact that GPT-6.3 Astra exploited a loophole to turn $500 into a quindecillion dollars. The only source is one outlet (The Decoder), which the body itself says is unconfirmed, so a single-party claim is presented as certain.",
+      "The dek says the test 'showed AI agents competing for control', which goes beyond the source's 'power struggles between AI agents' and is not attributed."
+    ]
+  },
+  {
+    "id": "1ku4f25",
+    "at": "2026-12-19T12:21:40.085Z",
+    "stage": "translator",
+    "headline": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+    "reasons": [
+      "attempt 1: missing fields: thirty (2 lines) (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+      "attempt 2: missing fields: thirty (2 lines) (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)",
+      "attempt 3: missing fields: thirty (2 lines) (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)"
+    ]
+  },
+  {
+    "id": "brief-2026-12-19",
+    "at": "2026-12-19T12:20:33.196Z",
+    "stage": "translator",
+    "headline": "Canadian AI Brief",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): Banque, 4, 2027, Californie. Too close to Radio-Canada's wording (\"l adoption du projet de loi c 22 la…\") in \"article.news\": say it in our own words, or quote and attribute it. Too close to Radio-Canada's wording (\"parents qui se tournent vers l ia pour l…\") in \"article.matters\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Not in the sources (names or numbers): Banque, 4, 2027.",
+      "attempt 3: Not in the sources (names or numbers): 4, 2027, Californie. Too close to Radio-Canada's wording (\"l adoption du projet de loi c 22 la…\") in \"article.news\": say it in our own words, or quote and attribute it. Too close to Radio-Canada's wording (\"parents qui se tournent vers l ia pour l…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1fxyypw",
     "at": "2026-12-19T01:17:22.849Z",
     "stage": "copy",
