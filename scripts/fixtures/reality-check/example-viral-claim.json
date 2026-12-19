@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "id": "example-viral-claim",
+  "status": "refuted",
+  "title": { "en": "No, this example video is not real", "fr": "Non, cette vidéo d'exemple n'est pas réelle" },
+  "claim": { "en": "An example claim spreading on social media.", "fr": "Une affirmation d'exemple qui circule." },
+  "real": { "en": "The background is real footage.", "fr": "L'arrière-plan est réel." },
+  "wrong": { "en": "The event itself was generated with AI.", "fr": "L'événement a été généré par IA." },
+  "firstSeen": { "platform": "TikTok", "date": "2026-06" },
+  "sources": [{ "name": "Example fact-checker", "url": "https://example.org/check", "independent": true }],
+  "checkedAt": "2026-12-19",
+  "approvedBy": "Example Editor"
+}

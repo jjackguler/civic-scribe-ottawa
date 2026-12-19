@@ -21,6 +21,7 @@ import type { NewsroomSummary } from "./newsroom-types";
 import { ORIGINALS_MANIFEST_URL, originalPublishable, videoSlug, type OriginalsManifest } from "./originals-types";
 import { STUDIO, studioRecent, type StudioDispatch } from "./studio";
 import { LEDGER, lastChange } from "./ledger";
+import { REALITY_CHECK } from "./reality-check";
 
 // XML 1.0 forbids most control characters; one in a feed item would break the whole file.
 const esc = (s: string) =>
@@ -146,6 +147,7 @@ export async function buildSitemap(): Promise<string> {
 
   // The Open Desk Ledger: the list once the first record is signed, and every record.
   if (LEDGER.length) entries.push({ path: "/ledger", changefreq: "daily", priority: "0.9", lastmod: lastChange(LEDGER[0]).slice(0, 10) });
+  if (REALITY_CHECK.length) entries.push({ path: "/reality-check", changefreq: "daily", priority: "0.8", lastmod: REALITY_CHECK[0].checkedAt });
   for (const r of LEDGER) entries.push({ path: `/ledger/${r.id}`, changefreq: "weekly", priority: "0.8", lastmod: lastChange(r).slice(0, 10) });
 
   const articles = await currentArticles();

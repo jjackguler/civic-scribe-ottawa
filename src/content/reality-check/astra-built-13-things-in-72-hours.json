@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "id": "astra-built-13-things-in-72-hours",
+  "status": "attributed",
+  "stamp": {
+    "en": "Real demos, missing context",
+    "fr": "Démos réelles, contexte absent"
+  },
+  "title": {
+    "en": "\"Astra built it in 72 hours\": the demos are real, the framing isn't",
+    "fr": "« Astra l'a construit en 72 heures » : les démos sont réelles, pas le récit"
+  },
+  "claim": {
+    "en": "A viral carousel says GPT-6.3 Astra built 13 games, films and tools in under 72 hours, often from one prompt.",
+    "fr": "Un carrousel viral affirme que GPT-6.3 Astra a construit 13 jeux, films et outils en moins de 72 heures, souvent en une seule requête."
+  },
+  "real": {
+    "en": "Ten of the 13 demos trace back to a real post by the person who made them. OpenAI released the model on 11 December 2026 with new sound and video abilities.",
+    "fr": "Dix des 13 démos renvoient à une vraie publication de la personne qui les a faites. OpenAI a lancé le modèle le 11 décembre 2026, avec de nouvelles capacités audio et vidéo."
+  },
+  "wrong": {
+    "en": "All ten are the makers' own reports; nobody else has tested them. Three could not be traced at all. Several also used Unreal Engine, Blender and other AI tools over many hours, and the post went up about 92 hours after launch, not under 72.",
+    "fr": "Les dix reposent sur les déclarations de leurs auteurs; personne d'autre ne les a testées. Trois sont introuvables. Plusieurs ont aussi utilisé Unreal Engine, Blender et d'autres outils d'IA pendant de longues heures, et la publication est parue environ 92 heures après le lancement, pas moins de 72."
+  },
+  "firstSeen": {
+    "platform": "Instagram",
+    "date": "2026-12-15"
+  },
+  "sources": [
+    {
+      "name": "MacRumors (OpenAI announcement)",
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+      "independent": true
+    },
+    {
+      "name": "CarExpert",
+      "url": "https://www.carexpert.com.au/car-news/mechanics-not-safe-from-ai-as-chatgpt-correctly-identifies-car-faults",
+      "independent": true
+    },
+    {
+      "name": "A maker's post on X (Unreal, Blender, fal, 18 hours)",
+      "url": "https://x.com/kevin_t_ngo/status/2132139799821820360",
+      "independent": false
+    }
+  ],
+  "checkedAt": "2026-12-19",
+  "approvedBy": null
+}

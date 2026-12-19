@@ -6,6 +6,16 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Viral Check (19 Dec 2026, branch `claude/viral-check`)
+- `/reality-check`: fast checks on viral AI images, videos and claims. Entries are data in
+  `src/content/reality-check/<id>.json` (schema `src/lib/reality-check-schema.ts`, CI
+  `scripts/reality-check-test.ts`). Results use the ledger's five Open Desk statuses; "refuted" shows
+  as a red FALSE stamp. We name the claim, never the account; copy that calls people liars/frauds fails CI.
+- An entry goes live only when a named human editor signs `approvedBy`; `null` = draft, off the site.
+  The page, sitemap entry and menu link appear once the first entry is signed.
+- House rules apply: no politics or political figures, nothing upsetting, no faces. Front-page slot:
+  the front-page redesign thread adds it after merge.
+
 ## AI assistants (6 Dec 2026)
 - Goal: be found and cited by ChatGPT, Claude, Gemini and Perplexity. `public/robots.txt` names their
   search and training bots (OAI-SearchBot, GPTBot, Claude-SearchBot, ClaudeBot, PerplexityBot,
