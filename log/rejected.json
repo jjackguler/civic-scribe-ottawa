@@ -1,5 +1,26 @@
 [
   {
+    "id": "1ybh2p",
+    "at": "2026-12-19T16:19:04.130Z",
+    "stage": "reporter",
+    "headline": "Groove Technology Solutions Named a Utah Business Best Companies to Work For Winner for the Eighth Time",
+    "reasons": [
+      "skip: Press release about a workplace award for a property technology company in Utah; no AI angle and no Canadian relevance, and the reporting offers too little to support a useful article."
+    ]
+  },
+  {
+    "id": "ha0laj",
+    "at": "2026-12-19T16:19:03.152Z",
+    "stage": "copy",
+    "headline": "Local Models’ Shrinking Footprint: Alibaba's Qwen4-32B-A3B shifts memory onto hard drive, fits on laptop",
+    "reasons": [
+      "Not in the sources (names or numbers): SSD, 4, 6, 8, GB.",
+      "Too close to The Batch's wording (\"outscores all other open weights models under 50 billion…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Batch's wording (\"under 50 billion parameters on artificial analysis intelligence index…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "lqxl9b",
     "at": "2026-12-19T15:19:30.408Z",
     "stage": "translator",
