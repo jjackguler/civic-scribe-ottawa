@@ -17,6 +17,8 @@ import { LedgerFront } from "@/components/Ledger";
 import { LEDGER } from "@/lib/ledger";
 import { LabsBand } from "@/components/Labs";
 import { YoungLabBand } from "@/components/YoungLab";
+import { GuidesBand } from "@/components/GuidesBand";
+import { ViralCheckBand } from "@/components/ViralCheckBand";
 import { WeekSheetBand } from "@/components/WeekSheet";
 import { EightyEight } from "@/components/EightyEight";
 import { SirJackBand } from "@/components/SirJackBand";
@@ -47,10 +49,11 @@ export const Route = createFileRoute("/")({
   },
   head: ({ match }) =>
     seoHead(match, {
-      title: { en: `${SITE.name}: ${SITE.openDesk.subtitle.en}`, fr: `${SITE.name} : ${SITE.openDesk.subtitle.fr}` },
+      // Search Console: "ai news" was the top query (323 impressions, 0 clicks) and the old title never said it.
+      title: { en: `AI news today, from Canada and the world — ${SITE.name}`, fr: `Actualité de l'IA aujourd'hui, au Canada et ailleurs — ${SITE.name}` },
       description: {
-        en: "An Open Desk newsroom from Ottawa: what AI companies say about jobs and AI, recorded, tested against the evidence and signed by a named editor, in English and French.",
-        fr: "Une rédaction Open Desk à Ottawa : ce que disent les entreprises d'IA sur l'emploi, consigné, vérifié et signé par un responsable nommé, en français et en anglais.",
+        en: "The day's artificial intelligence news in plain language, from Ottawa: what happened, what the sources show and what it means for people. Free, in English and French.",
+        fr: "L'actualité de l'intelligence artificielle en langage clair, depuis Ottawa : ce qui s'est passé, ce que montrent les sources et ce que ça change pour les gens. Gratuit, en français et en anglais.",
       },
       jsonLd: locale => [organizationLd(locale), websiteLd(locale)],
     }),
@@ -182,7 +185,16 @@ function Home() {
         <LiveHero slides={slides} latest={newestFirst} own={ownColumn} />
       )}
 
-      {/* The week in AI, robotics and tech: the editor's picks in the house format (docs/editorial-concept.md). */}
+      {/* Explained: the evergreen guides people search for (Search Console, Dec 2026), newest first. */}
+      <GuidesBand className="container-mw mt-12" />
+
+      {/* Viral Check: signed checks of viral AI posts (hidden while none is signed). */}
+      <ViralCheckBand className="container-mw mt-14" />
+
+      {/* Young Lab: the part of the site real readers (classrooms) use most (Cloudflare, Dec 2026), so it sits high. */}
+      <div className="mt-14"><YoungLabBand editorial /></div>
+
+      {/* The week in AI, robotics and tech: the editor's picks in the house format (docs/editorial-concept.md). Hidden when stale. */}
       <WeekSheetBand className="container-mw mt-12" />
 
       {/* Newsletter right after the week (28 Nov 2026 audit): the best AI news brands ask for the email early. */}
@@ -199,10 +211,8 @@ function Home() {
       <FromOurDesk className="container-mw mt-12" />
 
       {/* Our newsroom's summaries (the lead above is left out) and dispatches. */}
-      <NewsroomLead initial={newsroom} exclude={stageArticles.map(a => a.id)} className="container-mw mt-12" />
+      <NewsroomLead initial={newsroom} exclude={[...stageArticles, ...columnArticles].map(a => a.id)} className="container-mw mt-12" />
 
-      {/* Young Lab: the part of the site real readers (classrooms) use most. */}
-      <div className="mt-14"><YoungLabBand /></div>
       {/* Dispatches are listed only until the newsroom publishes (their pages then redirect to its articles). */}
       {articles.length === 0 && <DispatchRail initial={dispatches} className="container-mw mt-12" />}
 
@@ -241,7 +251,7 @@ function Home() {
               ))}
             </div>
             <aside className="min-w-0 grid gap-6 content-start lg:border-l lg:border-line lg:pl-8">
-              <LatestRail stories={newestFirst} fetchedAt={data?.fetchedAt} limit={6} />
+              <LatestRail stories={newestFirst.filter(s => !used.has(s.id))} fetchedAt={data?.fetchedAt} limit={6} />
               <AdSlot size="mpu" placement="home-right" />
             </aside>
           </div>

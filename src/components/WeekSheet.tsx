@@ -39,10 +39,15 @@ export function SheetStory({ item, n }: { item: SheetItem; n?: number }) {
 }
 
 /** Front-page band: the latest Week Sheet, three stories and a link to the rest. */
+const STALE_AFTER_DAYS = 10;
+
 export function WeekSheetBand({ className = "" }: { className?: string }) {
   const { locale } = useLocale();
   const fr = locale === "fr";
   const e = latestSheet();
+  // A news front page must not lead with a week that ended long ago: the band steps aside ten days
+  // after the edition's Sunday and comes back with the next edition. /week keeps every edition.
+  if (Date.now() - Date.parse(`${e.to}T23:59:59-05:00`) > STALE_AFTER_DAYS * 86_400_000) return null;
   return (
     <section className={className} aria-labelledby="week-sheet">
       <ZoneHead

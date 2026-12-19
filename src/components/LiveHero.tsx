@@ -221,6 +221,18 @@ function OriginalStage({ o, onPlayingChange }: { o: Original; onPlayingChange: (
   const { locale } = useLocale();
   const fr = locale === "fr";
   const previewOk = usePreviewOk();
+  // The silent preview is a large file. It waits until the page has finished loading and the
+  // browser is idle, and stays off when the reader asked to save data or the connection is slow.
+  const [afterLoad, setAfterLoad] = useState(false);
+  useEffect(() => {
+    const c = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+    if (c?.saveData || /(^|-)2g$|^3g$/.test(c?.effectiveType ?? "")) return;
+    let idle = 0;
+    const go = () => { const ric = (window as Window & { requestIdleCallback?: (f: () => void, o?: { timeout: number }) => number }).requestIdleCallback; idle = ric ? ric(() => setAfterLoad(true), { timeout: 3000 }) : window.setTimeout(() => setAfterLoad(true), 1500); };
+    if (document.readyState === "complete") go(); else window.addEventListener("load", go, { once: true });
+    return () => { window.removeEventListener("load", go); window.clearTimeout(idle); };
+  }, []);
+  const preview = previewOk && afterLoad;
   const [sound, setSound] = useState(false);
   const vid = useRef<HTMLVideoElement>(null);
 
@@ -228,7 +240,7 @@ function OriginalStage({ o, onPlayingChange }: { o: Original; onPlayingChange: (
     const v = vid.current;
     setSound(true);
     onPlayingChange(true);
-    if (v) { v.muted = false; v.currentTime = 0; v.controls = true; v.loop = false; v.play().catch(() => {}); }
+    if (v) { if (!v.getAttribute("src") && o.fileUrl) v.src = o.fileUrl; v.muted = false; v.currentTime = 0; v.controls = true; v.loop = false; v.play().catch(() => {}); }
   };
 
   // Landscape films (the cinema specials) sit wide beside a narrower column of text.
@@ -264,13 +276,13 @@ function OriginalStage({ o, onPlayingChange }: { o: Original; onPlayingChange: (
             {o.fileUrl ? (
               <video
                 ref={vid}
-                src={o.fileUrl}
+                src={preview || sound ? o.fileUrl : undefined}
                 poster={o.posterUrl}
                 muted
                 loop
                 playsInline
-                autoPlay={previewOk}
-                preload={previewOk ? "auto" : "none"}
+                autoPlay={preview}
+                preload={preview ? "auto" : "none"}
                 onEnded={() => onPlayingChange(false)}
                 onPause={e => { if (sound && e.currentTarget.paused) onPlayingChange(false); }}
                 onPlay={() => { if (sound) onPlayingChange(true); }}

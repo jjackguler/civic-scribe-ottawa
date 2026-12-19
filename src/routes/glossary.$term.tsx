@@ -4,7 +4,7 @@ import { useLocale } from "@/lib/locale-context";
 import { loadGlossary, viewTerm, GLOSSARY_UPDATED } from "@/lib/glossary";
 import { hubMeta } from "@/lib/hubs";
 import { SITE } from "@/lib/site";
-import { seoHead, absUrl } from "@/lib/seo";
+import { seoHead, absUrl, TITLE_MAX } from "@/lib/seo";
 
 export const Route = createFileRoute("/glossary/$term")({
   loader: async ({ params }) => {
@@ -17,7 +17,7 @@ export const Route = createFileRoute("/glossary/$term")({
     const d = loaderData;
     if (!d) return seoHead(match, { title: SITE.name, description: SITE.description, noindex: true });
     return seoHead(match, {
-      title: d.t.seo?.title ?? { en: `What is ${d.en.term}? AI glossary — ${SITE.name}`, fr: `${d.fr.term} : définition — ${SITE.name}` },
+      title: d.t.seo?.title ?? termTitle(d.en.term, d.fr.term),
       description: d.t.seo?.description ?? { en: d.en.short, fr: d.fr.short },
       modifiedTime: GLOSSARY_UPDATED,
       breadcrumbs: [{ name: { en: "Glossary", fr: "Glossaire" }, path: "/glossary" }, { name: { en: d.en.term, fr: d.fr.term }, path: `/glossary/${d.t.slug}` }],
@@ -29,6 +29,15 @@ export const Route = createFileRoute("/glossary/$term")({
   },
   component: Term,
 });
+
+/** The longest default search title that fits in 60 characters, so no glossary title ends in "…". */
+function termTitle(en: string, fr: string) {
+  const first = (c: string[]) => c.find(t => t.length <= TITLE_MAX) ?? c[c.length - 1];
+  return {
+    en: first([`${en}: what it means, with an example — ${SITE.name}`, `${en}: what it means, with an example`, `${en}: meaning and example`, `${en}: meaning`, en]),
+    fr: first([`${fr} : définition simple et exemple — ${SITE.name}`, `${fr} : définition simple et exemple`, `${fr} : définition et exemple`, `${fr} : définition`, fr]),
+  };
+}
 
 function Term() {
   const d = Route.useLoaderData();

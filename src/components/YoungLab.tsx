@@ -407,7 +407,7 @@ export function PrintPortal({ children }: { children: ReactNode }) {
  *   <YoungLabBand />
  * It reads only the visitor's own stamps from this browser.
  */
-export function YoungLabBand() {
+export function YoungLabBand({ editorial = false }: { editorial?: boolean } = {}) {
   const { pick, t } = useT();
   const hydrated = useHydrated();
   const { state } = useYoungProgress();
@@ -417,6 +417,40 @@ export function YoungLabBand() {
     { to: "/labs/young/makers", tone: "coral", title: pick(GROUP.makers.title), sub: pick(GROUP.makers.ages), Icon: Workflow },
     { to: "/labs/young/grown-ups", tone: "mint", title: t("Parents & teachers", "Parents et enseignants"), sub: t("Objectives and printables", "Objectifs et fiches"), Icon: HeartHandshake },
   ];
+  // On the front page the band speaks the paper's language (serif, hairlines, house colours);
+  // the playful Young Lab look stays inside /labs/young, where children land.
+  if (editorial) return (
+    <section aria-labelledby="young-band-title" className="container-mw">
+      <div className="border-t-[3px] border-ink pt-6 grid gap-8 lg:grid-cols-12">
+        <div className="lg:col-span-5">
+          <p className="kicker">{t("Young Lab · for classrooms", "Jeune Labo · pour la classe")}</p>
+          <h2 id="young-band-title" className="hl text-[1.9rem] sm:text-[2.3rem] leading-[1.08] mt-2">
+            {t("How does AI work? Nine games that show it", "Comment marche l'IA? Neuf jeux pour le montrer")}
+          </h2>
+          <p className="font-serif text-[1.08rem] leading-relaxed text-muted-ink mt-3 max-w-[36rem]">
+            {t("For ages 8 to 17: sort, teach a machine, spot fakes, build a bot. No account, and nothing typed ever leaves the device.", "Pour les 8 à 17 ans : trier, entraîner une machine, repérer les faux, bâtir un robot. Pas de compte, et rien de ce qu'on écrit ne quitte l'appareil.")}
+          </p>
+          <div className="mt-4 flex flex-wrap items-center gap-4">
+            <Link to="/labs/young" className="press inline-flex items-center gap-2 bg-ink text-paper font-semibold px-4 py-2.5 hover:bg-night">{t("Open Young Lab", "Ouvrir le Jeune Labo")} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+            {n > 0 && <Link to="/labs/young/passport" className="text-lake font-semibold hover:underline">{t(`${n} of ${ACTIVITIES.length} stamps`, `${n} tampons sur ${ACTIVITIES.length}`)}</Link>}
+          </div>
+        </div>
+        <ul className="lg:col-span-7 grid sm:grid-cols-3 border-t border-line sm:border-t-0 sm:divide-x divide-line">
+          {doors.map(d => (
+            <li key={d.to}>
+              <Link to={d.to} className="group flex sm:flex-col gap-3 py-4 sm:py-1 sm:px-5 h-full border-b border-line sm:border-b-0">
+                <d.Icon className="h-6 w-6 text-brass-ink shrink-0" aria-hidden="true" />
+                <span className="min-w-0">
+                  <span className="block hl text-[1.3rem] leading-tight group-hover:underline">{d.title}</span>
+                  <span className="block text-[0.92rem] text-muted-ink mt-1">{d.sub}</span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
   return (
     <section aria-labelledby="young-band-title" className="yl yl-band border-y-[3px] border-ink">
       <div className="container-mw py-10 sm:py-14">

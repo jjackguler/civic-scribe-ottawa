@@ -19,6 +19,24 @@ import type { DispatchSource } from "../../src/lib/dispatch-types";
 import { pickBackground } from "./library";
 import type { Event } from "./roles";
 import { DEFAULT_DIRECTIVES, bannedBy, focusHits, torontoClock, type Directives } from "./directives";
+import { NEWS_SOURCES } from "../../src/lib/news-sources";
+import { AI_RE } from "../../src/lib/classify";
+
+/** General feeds (wires, all-tech, government): they file about everything, so their AI matches need a second look. */
+const GENERAL = new Set(NEWS_SOURCES.filter(s => !s.aiOnly).map(s => s.id));
+const AI_ALL = new RegExp(AI_RE.source, "gi");
+/**
+ * A whole article needs a story that is about AI, not one that mentions it once. General feeds
+ * (press-release wires, all-tech feeds) let in releases whose boilerplate says "AI" in passing,
+ * such as an engineering firm's acquisition. Passes when any source is not a general feed, a headline
+ * names AI, or the reporting mentions it at least three times.
+ */
+export function aboutAi(group: Story[]): boolean {
+  if (group.some(s => !GENERAL.has(s.sourceId))) return true;
+  if (group.some(s => AI_RE.test(s.title))) return true;
+  const text = group.map(s => `${s.title} ${s.summary ?? ""}`).join(" ");
+  return (text.match(AI_ALL)?.length ?? 0) >= 3;
+}
 
 /**
  * `loneOutlets`: for each outlet, when we last published an article built from that outlet alone
@@ -139,6 +157,7 @@ export function pickEvents(stories: Story[], seen: Seen, now = Date.now(), d: Di
   const consider = (id: string, lead: Story, group: Story[], minChars: number) => {
     const gate = editorialGate({ title: lead.title, summary: lead.summary });
     if (!gate.ok) return skipped.push({ id, title: lead.title, why: `charter gate (${gate.reason})` });
+    if (!aboutAi(group)) return skipped.push({ id, title: lead.title, why: "not about AI: only general feeds, no AI in a headline, fewer than three mentions in the reporting" });
     const upset = upsettingReasons(textOf(group));
     if (upset.length) return skipped.push({ id, title: lead.title, why: `house rule, could upset or harm people (${upset.join(", ")})` });
     const banned = bannedBy(textOf(group), d);
