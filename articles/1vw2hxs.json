@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "id": "1vw2hxs",
+  "slug": {
+    "en": "ai-agents-repeat-human-coordination-failures",
+    "fr": "groupes-agents-ia-coordination-humaine"
+  },
+  "createdAt": "2026-12-19T13:21:05.702Z",
+  "updatedAt": "2026-12-19T13:21:05.702Z",
+  "topic": "agents",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "publishedAt": "2026-12-19T12:48:12.000Z",
+      "storyId": "1vw2hxs",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "network",
+    "en": {
+      "kicker": "Multi-agent study",
+      "big": "Rules",
+      "small": "helped more than fees or penalties"
+    },
+    "fr": {
+      "kicker": "Étude multiagents",
+      "big": "Règles",
+      "small": "ont plus aidé que les frais ou pénalités"
+    }
+  },
+  "en": {
+    "headline": "Study finds groups of AI agents repeat human coordination failures, The Decoder reports",
+    "news": "The Decoder reports that a study found multi-agent AI systems show familiar human coordination problems, and that clear rules helped more than fees or penalties.",
+    "thirty": [
+      "A study says groups of AI agents repeat human coordination problems.",
+      "The Decoder reports overuse of shared resources, runaway bureaucracy and herd-following.",
+      "Clear rules helped; fees and penalties made little difference."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder says a study found groups of AI agents can overuse shared resources, let bureaucracy spiral and follow the herd.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Who carried out the study and how it was designed.",
+      "Whether the Anthropic quota case was part of the study or a separate example.",
+      "Which rules worked best and in what settings."
+    ],
+    "matters": "The source says nothing about direct effects on ordinary people. It indicates that teams running many AI agents together may need clear rules, since money-style penalties had little effect.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "An AI agent is a program that carries out tasks on its own. The Decoder says that when many agents work together, they can act like people in a crowd. [s1]",
+        "They can use up shared supplies, pile on needless process, or copy one another. Clear rules helped, but fines did not. [s1]"
+      ],
+      "standard": [
+        "The Decoder reports on a study of multi-agent AI systems, meaning groups of AI programs that work together on tasks. According to the outlet, such groups can fall into coordination problems people know well. [s1]",
+        "The Decoder lists three: overusing shared resources, bureaucracy that grows beyond control, and following the herd. [s1]",
+        "This account rests on a single outlet, The Decoder, and its excerpt. An API quota is a cap on how many requests a program may send to a service. [s1]",
+        "The excerpt does not say who ran the study, how it was built, or whether the Anthropic case belonged to it. Those points remain open. [s1]",
+        "The excerpt does not describe effects on the public. It does suggest that as more AI agents work side by side, shared limits and plain rules may matter more than incentives built on money. [s1]",
+        "Readers who use or manage AI tools can take from this that setting clear rules for agents is the approach The Decoder says worked. [s1]"
+      ],
+      "expert": [
+        "The Decoder reports that multi-agent systems exhibited common-pool resource overuse, runaway bureaucracy and herding. [s1]",
+        "Explicit rules helped, while fees and penalties had little effect."
+      ]
+    },
+    "seoTitle": "AI agent groups repeat human coordination failures",
+    "dek": "According to The Decoder, groups of AI agents overuse shared resources, build bureaucracy and follow the herd.",
+    "metaDescription": "A study reported by The Decoder finds multi-agent AI systems overuse shared resources and follow the herd, and that clear rules helped more than fees.",
+    "keywords": [
+      "multi-agent ai systems",
+      "ai agent coordination",
+      "shared resources ai",
+      "rules for ai agents",
+      "the decoder study"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Decoder reports on a study of multi-agent AI systems, meaning groups of AI programs that work together on tasks. According to the outlet, such groups can fall into coordination problems people know well. [s1]",
+          "The Decoder lists three: overusing shared resources, bureaucracy that grows beyond control, and following the herd. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "This account rests on a single outlet, The Decoder, and its excerpt. An API quota is a cap on how many requests a program may send to a service. [s1]",
+          "The excerpt does not say who ran the study, how it was built, or whether the Anthropic case belonged to it. Those points remain open. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The excerpt does not describe effects on the public. It does suggest that as more AI agents work side by side, shared limits and plain rules may matter more than incentives built on money. [s1]",
+          "Readers who use or manage AI tools can take from this that setting clear rules for agents is the approach The Decoder says worked. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What did the study find?",
+        "a": "According to The Decoder, multi-agent AI systems show coordination problems such as overusing shared resources, bureaucracy that grows beyond control and following the herd."
+      },
+      {
+        "q": "What helped most?",
+        "a": "According to The Decoder, clear rules helped more than fees or penalties."
+      },
+      {
+        "q": "Who ran the study?",
+        "a": "The excerpt does not say who ran the study or how it was built."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Des groupes d'agents d'IA répètent les ratés de coordination humains, selon The Decoder",
+    "news": "The Decoder rapporte qu'une étude a relevé chez les systèmes d'IA multiagents des problèmes de coordination bien humains, et que des règles claires ont aidé davantage que les frais ou les pénalités.",
+    "thirty": [
+      "Selon une étude, des groupes d'agents d'IA répètent des problèmes de coordination humains.",
+      "The Decoder signale un abus des ressources communes, une bureaucratie incontrôlée et un comportement de troupeau.",
+      "Des règles claires ont aidé; les frais et les pénalités ont changé peu de choses."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder affirme qu'une étude a constaté que des groupes d'agents d'IA peuvent abuser des ressources communes, laisser la bureaucratie s'emballer et suivre le troupeau.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Qui a mené l'étude et comment elle a été conçue.",
+      "Si le cas du quota d'Anthropic faisait partie de l'étude ou s'il s'agit d'un exemple distinct.",
+      "Quelles règles ont donné les meilleurs résultats et dans quels contextes."
+    ],
+    "matters": "La source ne dit rien des effets directs sur la population. Elle laisse entendre que les équipes qui font travailler de nombreux agents d'IA ensemble pourraient avoir besoin de règles claires, puisque les pénalités de type monétaire ont eu peu d'effet.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un agent d'IA est un programme qui exécute des tâches de façon autonome. Selon The Decoder, lorsque de nombreux agents travaillent ensemble, ils peuvent se comporter comme des gens dans une foule. [s1]",
+        "Ils peuvent épuiser des réserves communes, accumuler des procédures inutiles ou s'imiter les uns les autres. Des règles claires ont aidé, mais pas les amendes. [s1]"
+      ],
+      "standard": [
+        "The Decoder rend compte d'une étude sur les systèmes d'IA multiagents, c'est-à-dire des groupes de programmes d'IA qui travaillent ensemble à des tâches. Selon le média, ces groupes peuvent tomber dans des problèmes de coordination bien connus chez les humains. [s1]",
+        "The Decoder en énumère trois: l'abus des ressources communes, une bureaucratie qui échappe à tout contrôle et le mimétisme du troupeau. [s1]",
+        "Ce compte rendu repose sur un seul média, The Decoder, et sur son extrait. Un quota d'API est un plafond sur le nombre de requêtes qu'un programme peut envoyer à un service. [s1]",
+        "L'extrait ne dit pas qui a mené l'étude, comment elle a été construite, ni si le cas d'Anthropic en faisait partie. Ces points restent ouverts. [s1]",
+        "L'extrait ne décrit pas d'effets sur le public. Il suggère toutefois qu'à mesure que les agents d'IA travaillent côte à côte, des limites partagées et des règles simples pourraient compter davantage que des incitatifs financiers. [s1]",
+        "Les personnes qui utilisent ou gèrent des outils d'IA peuvent en retenir que fixer des règles claires pour les agents est l'approche qui, selon The Decoder, a fonctionné. [s1]"
+      ],
+      "expert": [
+        "The Decoder rapporte que les systèmes multiagents ont présenté une surexploitation des ressources communes, une bureaucratie incontrôlée et un comportement grégaire. [s1]",
+        "Des règles explicites ont aidé, tandis que les frais et les pénalités ont eu peu d'effet."
+      ]
+    },
+    "seoTitle": "Des agents d'IA répètent les ratés de coordination humains",
+    "dek": "Selon The Decoder, des groupes d'agents d'IA abusent des ressources communes, multiplient la bureaucratie et suivent le troupeau.",
+    "metaDescription": "Selon The Decoder, une étude relève que des systèmes d'IA multiagents abusent des ressources communes et que des règles claires ont aidé.",
+    "keywords": [
+      "systèmes d'ia multiagents",
+      "coordination des agents d'ia",
+      "ressources communes ia",
+      "règles pour agents d'ia",
+      "étude the decoder"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Decoder rend compte d'une étude sur les systèmes d'IA multiagents, c'est-à-dire des groupes de programmes d'IA qui travaillent ensemble à des tâches. Selon le média, ces groupes peuvent tomber dans des problèmes de coordination bien connus chez les humains. [s1]",
+          "The Decoder en énumère trois: l'abus des ressources communes, une bureaucratie qui échappe à tout contrôle et le mimétisme du troupeau. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Ce compte rendu repose sur un seul média, The Decoder, et sur son extrait. Un quota d'API est un plafond sur le nombre de requêtes qu'un programme peut envoyer à un service. [s1]",
+          "L'extrait ne dit pas qui a mené l'étude, comment elle a été construite, ni si le cas d'Anthropic en faisait partie. Ces points restent ouverts. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "L'extrait ne décrit pas d'effets sur le public. Il suggère toutefois qu'à mesure que les agents d'IA travaillent côte à côte, des limites partagées et des règles simples pourraient compter davantage que des incitatifs financiers. [s1]",
+          "Les personnes qui utilisent ou gèrent des outils d'IA peuvent en retenir que fixer des règles claires pour les agents est l'approche qui, selon The Decoder, a fonctionné. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'a trouvé l'étude ?",
+        "a": "Selon The Decoder, les systèmes d'IA multiagents montrent des problèmes de coordination: abus des ressources communes, bureaucratie incontrôlée et mimétisme."
+      },
+      {
+        "q": "Qu'est-ce qui a le plus aidé ?",
+        "a": "Selon The Decoder, des règles claires ont aidé davantage que les frais ou les pénalités."
+      },
+      {
+        "q": "Qui a mené l'étude ?",
+        "a": "L'extrait ne dit pas qui a mené l'étude ni comment elle a été construite."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 162,
+    "fr": 181
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T13:20:17.414Z",
+      "verdict": "done",
+      "notes": [
+        "213 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T13:20:24.972Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to The Decoder's wording (\"letting bureaucracy spiral out of control and following the…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"exhausted a shared github api quota for 31 percent…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 7 sentence(s) that still failed:",
+        "cut: \"At Anthropic, thousands of Claude agents used up a shared GitHub API quota for 31 percent of one day.\"",
+        "cut: \"The Decoder says thousands of Claude agents at Anthropic exhausted a shared GitHub API quota for 31 percent of one day.\"",
+        "cut: \"The Decoder says clear rules helped, while fees and penalties made little difference, possibly because agents have no fi\"",
+        "cut: \"It cites one case: thousands of Claude agents at Anthropic exhausted a shared GitHub API quota for 31 percent of one day\"",
+        "cut: \"It says that at Anthropic, thousands of Claude agents used up a shared GitHub API quota for 31 percent of one day.\"",
+        "cut: \"Fees and penalties made little difference, which the outlet suggests may be because agents have no financial stake of th\"",
+        "cut: \"The Decoder also says clear rules helped.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T13:20:36.446Z",
+      "verdict": "fixed",
+      "notes": [
+        "The expert section says the outlet 'links [the lack of effect] to agents lacking a financial stake.' The source only says this is 'possibly because agents have no financial stake,' so a speculative motive is presented as the outlet's established explanation.",
+        "trimmed 1 sentence(s)"
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T13:20:43.419Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states the finding as fact ('Study finds...'). Attribute it in the headline itself, e.g. 'The Decoder reports study findings on AI agent groups repeating human coordination failures.'",
+        "The 'matters' section extends the source's finding ('as more AI agents work side by side... may matter more than incentives built on money'). The source only reports that fees and penalties had little effect, possibly because agents have no financial stake. Keep to that, or label the wider point cle",
+        "The plain-language line 'they can act like people in a crowd' is a simile the source does not make. Replace it with the source's own terms: overusing shared resources, bureaucracy spiralling, following the herd.",
+        "The 'plain' section says 'fines did not'. The source says 'fees and penalties made little difference'. Use the source's wording to avoid overstating the result.",
+        "The article notes the Anthropic quota case as an open question, but the 31 percent figure and the case details are not in the body. If they are used later, attribute them to The Decoder's excerpt."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T13:20:54.198Z",
+      "verdict": "pass",
+      "notes": [
+        "181 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T13:21:02.994Z",
+      "verdict": "done",
+      "notes": [
+        "en: AI agent groups repeat human coordination failures (50)",
+        "fr: Des agents d'IA répètent les ratés de coordination humains (58)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T13:21:05.702Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/network \"Rules\""
+      ]
+    }
+  ]
+}

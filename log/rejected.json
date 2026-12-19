@@ -1,5 +1,34 @@
 [
   {
+    "id": "1hf9997",
+    "at": "2026-12-19T13:20:08.651Z",
+    "stage": "reporter",
+    "headline": "Our favorite Installer things of 2026",
+    "reasons": [
+      "skip: The only source is a newsletter roundup of personal recommendations from The Verge. It reports no AI news event and gives too little information for a 120-word article."
+    ]
+  },
+  {
+    "id": "1u8qz5h",
+    "at": "2026-12-19T13:20:07.726Z",
+    "stage": "translator",
+    "headline": "Carrier Connect Data Solutions Adds 2.75 Megawatt Data Center in North York, Toronto; Brings Portfolio to 8 Data Centers",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): 17, 1, 2027, denial not in the sources: \"Carrier Connect affirme que la transaction ajoute environ 23 % à sa capacité éle\".",
+      "attempt 2: Not in the sources (names or numbers): 17, 1, 2027.",
+      "attempt 3: Not in the sources (names or numbers): 17, 1, 2027, denial not in the sources: \"Carrier Connect affirme que la transaction ajoute environ 23 % à sa capacité ali\"."
+    ]
+  },
+  {
+    "id": "k31zyh",
+    "at": "2026-12-19T13:18:32.728Z",
+    "stage": "reporter",
+    "headline": "Alerte aux cybermenaces",
+    "reasons": [
+      "skip: The sources are a show listing from one broadcaster (Radio-Canada, on two domains). They name topics such as cyberthreats, bill C-22 and AI literacy training, but give no facts about any single event."
+    ]
+  },
+  {
     "id": "ihm8qd",
     "at": "2026-12-19T12:51:30.271Z",
     "stage": "standards",

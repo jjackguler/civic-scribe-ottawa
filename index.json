@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-19T12:52:51.214Z",
+  "updatedAt": "2026-12-19T13:21:05.704Z",
   "items": [
+    {
+      "id": "1vw2hxs",
+      "slug": {
+        "en": "ai-agents-repeat-human-coordination-failures",
+        "fr": "groupes-agents-ia-coordination-humaine"
+      },
+      "createdAt": "2026-12-19T13:21:05.702Z",
+      "updatedAt": "2026-12-19T13:21:05.702Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-19T12:48:12.000Z"
+      ],
+      "storyIds": [
+        "1vw2hxs"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "network",
+        "en": {
+          "kicker": "Multi-agent study",
+          "big": "Rules",
+          "small": "helped more than fees or penalties"
+        },
+        "fr": {
+          "kicker": "Étude multiagents",
+          "big": "Règles",
+          "small": "ont plus aidé que les frais ou pénalités"
+        }
+      },
+      "words": 162,
+      "en": {
+        "headline": "Study finds groups of AI agents repeat human coordination failures, The Decoder reports",
+        "dek": "According to The Decoder, groups of AI agents overuse shared resources, build bureaucracy and follow the herd.",
+        "news": "The Decoder reports that a study found multi-agent AI systems show familiar human coordination problems, and that clear rules helped more than fees or penalties.",
+        "matters": "The source says nothing about direct effects on ordinary people. It indicates that teams running many AI agents together may need clear rules, since money-style penalties had little effect."
+      },
+      "fr": {
+        "headline": "Des groupes d'agents d'IA répètent les ratés de coordination humains, selon The Decoder",
+        "dek": "Selon The Decoder, des groupes d'agents d'IA abusent des ressources communes, multiplient la bureaucratie et suivent le troupeau.",
+        "news": "The Decoder rapporte qu'une étude a relevé chez les systèmes d'IA multiagents des problèmes de coordination bien humains, et que des règles claires ont aidé davantage que les frais ou les pénalités.",
+        "matters": "La source ne dit rien des effets directs sur la population. Elle laisse entendre que les équipes qui font travailler de nombreux agents d'IA ensemble pourraient avoir besoin de règles claires, puisque les pénalités de type monétaire ont eu peu d'effet."
+      }
+    },
     {
       "id": "e205we",
       "slug": {
