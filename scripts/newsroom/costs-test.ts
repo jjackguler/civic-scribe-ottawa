@@ -5,7 +5,7 @@
  */
 import assert from "node:assert/strict";
 import { geminiMaxOutput, liveModels, resolveConfig, RunBudget, withRetry } from "./models";
-import { parseAttempts } from "./attempts";
+import { parseAttempts, triesToday, MAX_TRIES_PER_DAY } from "./attempts";
 
 let passed = 0; const failures: string[] = [];
 async function test(name: string, fn: () => void | Promise<void>) {
@@ -80,6 +80,10 @@ await test("today's count is kept", () => assert.equal(parseAttempts('{"date":"2
 await test("yesterday's count resets", () => assert.equal(parseAttempts('{"date":"2026-10-09","count":40}', "2026-10-10").count, 0));
 await test("a broken file stops paid generation", () => assert.throws(() => parseAttempts("{oops", "2026-10-10")));
 await test("a missing file starts a new counter", () => assert.equal(parseAttempts(null, "2026-10-10").count, 0));
+await test("a stuck event is counted per id so it can be rested", () => {
+  const a = parseAttempts('{"date":"2026-10-10","count":3,"ids":["x","y","x"]}', "2026-10-10");
+  assert.equal(triesToday(a, "x"), 2); assert.equal(triesToday(a, "y"), 1); assert.ok(triesToday(a, "x") >= MAX_TRIES_PER_DAY);
+});
 await test("a future counter stops clock rollback bypass", () => assert.throws(() => parseAttempts('{"date":"2026-10-11","count":40}', "2026-10-10")));
 
 console.log("real request adapter, with a fake transport");

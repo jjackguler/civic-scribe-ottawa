@@ -6,6 +6,11 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Stuck event guard (19 Dec 2026)
+- 15-19 Dec the desk published nothing: one event (`1k0nnvu`) failed without an outcome on every run, was picked
+  again each time and used 29 of the 40 daily attempts. `run.ts` now rests an event after `MAX_TRIES_PER_DAY` (2)
+  starts in a UTC day (`triesToday` in `attempts.ts`).
+
 ## AI assistants (6 Dec 2026)
 - Goal: be found and cited by ChatGPT, Claude, Gemini and Perplexity. `public/robots.txt` names their
   search and training bots (OAI-SearchBot, GPTBot, Claude-SearchBot, ClaudeBot, PerplexityBot,

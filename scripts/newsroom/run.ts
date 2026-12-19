@@ -25,7 +25,7 @@ import { appendFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { humanLens } from "../../src/lib/editorial";
 import { countWords, uniqueSlug, type NewsroomArticle, type NewsroomCopy, type RoleNote } from "../../src/lib/newsroom-types";
-import { loadAttempts, recordAttempt, releaseAttempt } from "./attempts";
+import { loadAttempts, recordAttempt, releaseAttempt, triesToday, MAX_TRIES_PER_DAY } from "./attempts";
 import { cannedModels, illustrate, liveModels, type Models } from "./models";
 import { LINKS, loadGlossary } from "./library";
 import { pickBrief, pickEvents, type Skip } from "./pick";
@@ -275,6 +275,9 @@ async function main() {
     if (models.failure || models.usage.capped) break;
     if (published >= room) { log(`Daily target reached (${publishedToday + published} of ${directives.target.max}): the rest wait.`); break; }
     if (store.has(e.id)) continue;
+    // An event that keeps failing without an outcome (no rejection on record) was picked again every run and
+    // used up the whole daily cap on its own (18 Dec 2026: 29 tries of one event). Give it a rest until tomorrow.
+    if (triesToday(attempts, e.id) >= MAX_TRIES_PER_DAY) { log(`skip ${e.id}: already tried ${triesToday(attempts, e.id)} times today without an outcome`); continue; }
     log(`\n▸ ${e.id}: ${e.brief ? `${e.brief.title.en} (${e.sources.length} stories)` : e.sources[0]?.title} (${new Set(e.sources.map(s => s.outlet)).size} outlet(s)${e.sources.some(s => s.official) ? ", official" : ""}${e.gathered ? `, ${e.gathered} gathered` : ""}${e.region === "canada" ? ", Canada" : ""})`);
     const tokensBefore = models.usage.inTokens + models.usage.outTokens;
     await recordAttempt(STORE, attempts, e.id);
