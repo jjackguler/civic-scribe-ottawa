@@ -31,6 +31,14 @@ export async function recordAttempt(dir: string, a: Attempts, id: string) {
   Object.assign(a, next);
 }
 
+/** Events that failed without an outcome (model or infrastructure errors) are tried at most this often a day. */
+export const MAX_TRIES_PER_DAY = 2;
+
+/** How many times this event was started today. A stuck event must not use up the whole daily cap. */
+export function triesToday(a: Attempts, id: string): number {
+  return a.ids.filter(x => x === id).length;
+}
+
 /** Gives back an attempt that never reached the model (the provider was busy and billed nothing). */
 export async function releaseAttempt(dir: string, a: Attempts, id: string) {
   const i = a.ids.lastIndexOf(id);
