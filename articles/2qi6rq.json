@@ -1,0 +1,407 @@
+{
+  "version": 1,
+  "id": "2qi6rq",
+  "slug": {
+    "en": "openai-researchers-oversight-agent-decisions",
+    "fr": "openai-supervision-agents-ia-chercheurs"
+  },
+  "createdAt": "2026-12-19T01:12:21.443Z",
+  "updatedAt": "2026-12-19T01:12:21.443Z",
+  "topic": "agents",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "storyId": "2qi6rq",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b3",
+      "path": "/learn/use-ai-safely",
+      "title": {
+        "en": "Use AI safely: accuracy, privacy and scams",
+        "fr": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "signal",
+    "motif": "dots",
+    "en": {
+      "kicker": "Agent oversight",
+      "big": "51 percent",
+      "small": "picked right, against 33 percent by chance"
+    },
+    "fr": {
+      "kicker": "Supervision des agents",
+      "big": "51 %",
+      "small": "bonnes réponses, contre 33 % au hasard"
+    }
+  },
+  "en": {
+    "headline": "OpenAI says its researchers often miss what AI agents decide in research",
+    "news": "OpenAI says its researchers picked the right answer on their agent's most important decisions 51 percent of the time, against a 33 percent random baseline.",
+    "thirty": [
+      "OpenAI studied how its researchers oversee AI agents that help run research.",
+      "Codex's research design decisions rose 16× from April to November, OpenAI says.",
+      "On key decisions, researchers matched what the agent did 51 percent of the time."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI says the number of research design decisions made by Codex rose 16× from April to November, excluding bulk workflows, against an 8× rise in traffic.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says that on the decisions researchers rated most important to get right, they identified their agent's actions correctly 51 percent of the time, where random guessing would score 33 percent.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says researchers who joined recently answered fewer questions about internal research systems than longer-tenured colleagues.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says employees in charge of consequential decisions told it that agents helped them gather information while they kept accountability for the final decision.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether researchers outside OpenAI see the same results.",
+      "How many researchers took part in the quiz.",
+      "How the 51 percent figure changes as agents take on more work."
+    ],
+    "matters": "The sources only describe OpenAI's own research staff. OpenAI says researchers can struggle to understand what their agents decide, and it links human understanding to safety and alignment risks.",
+    "timeline": [
+      {
+        "when": "April to November",
+        "text": "OpenAI says Codex research design decisions increased 16×, against 8× traffic growth.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "OpenAI uses AI \"agents\" (programs that carry out tasks on their own) to help with its research. It says these agents now make more of the choices about how experiments are designed [s1].",
+        "The company tested its staff on what their agent had done. On the choices they called most important, they got it right 51 percent of the time, where pure guessing would give 33 percent [s1]. OpenAI says this shows why humans must stay in the loop [s1]."
+      ],
+      "standard": [
+        "OpenAI published a post on 2026-12-18 titled \"Staying in the loop: Measuring human oversight of agent-mediated AI research\" [s1]. In it, the company says people must stay in control of the future, including how AI is developed [s1].",
+        "OpenAI says its agents do more than run experiments. It says they increasingly make design decisions that affect what the research tests and how results should be read [s1].",
+        "This account comes from OpenAI alone, so every figure below is the company's own claim. OpenAI says that, excluding bulk workflows, the number of research design decisions made by Codex grew 16× from April to November, while traffic grew 8× [s1].",
+        "To test oversight, OpenAI says it asked its researchers multiple-choice questions about what their agent did in a recent Codex session. For the decisions the researchers rated most important, they chose the correct answer 51 percent of the time, against 33 percent for random guessing, according to OpenAI [s1]. It also says recent hires answered fewer questions about internal research systems than longer-serving staff, and that it wants to see how this changes [s1].",
+        "OpenAI also reports a positive finding: employees making consequential decisions said agents helped them collect relevant information while they kept accountability for the final call [s1]. The excerpt does not say how many people were surveyed or whether outside groups have checked the results.",
+        "OpenAI says that scaling model capabilities without growing human understanding risks handing key decisions about AI to AI itself, and that evidence-based choices on safety and alignment help reduce loss-of-control risks [s1].",
+        "OpenAI says researchers can struggle to understand the decisions their agents make, and that agents can also enable better oversight [s1].",
+        "Readers using AI tools can apply a similar caution: treat answers as a starting point and confirm anything important with an official source [b3]."
+      ],
+      "expert": [
+        "OpenAI reports that, excluding bulk workflows, research design decisions made by Codex rose 16× from April to November, versus an 8× increase in traffic [s1].",
+        "In a multiple-choice quiz on a recent Codex session, researchers scored 51 percent on decisions they personally rated most important, with a 33 percent random baseline. Newer staff answered fewer questions on internal research systems than longer-tenured staff [s1]. Sample size and method are not given in the excerpt."
+      ]
+    },
+    "seoTitle": "OpenAI says researchers miss many agent research decisions",
+    "dek": "In its own post, OpenAI says researchers correctly identified their agent's most important decisions 51 percent of the time. It says agents now make more research design choices.",
+    "metaDescription": "OpenAI says its researchers picked the right answer on key agent decisions 51% of the time…",
+    "keywords": [
+      "openai research agents",
+      "human oversight ai",
+      "codex research decisions",
+      "ai agent oversight",
+      "ai research accountability"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI published a post on 2026-12-18 titled \"Staying in the loop: Measuring human oversight of agent-mediated AI research\" [s1]. In it, the company says people must stay in control of the future, including how AI is developed [s1].",
+          "OpenAI says its agents do more than run experiments. It says they increasingly make design decisions that affect what the research tests and how results should be read [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "This account comes from OpenAI alone, so every figure below is the company's own claim. OpenAI says that, excluding bulk workflows, the number of research design decisions made by Codex grew 16× from April to November, while traffic grew 8× [s1].",
+          "To test oversight, OpenAI says it asked its researchers multiple-choice questions about what their agent did in a recent Codex session. For the decisions the researchers rated most important, they chose the correct answer 51 percent of the time, against 33 percent for random guessing, according to OpenAI [s1]. It also says recent hires answered fewer questions about internal research systems than longer-serving staff, and that it wants to see how this changes [s1].",
+          "OpenAI also reports a positive finding: employees making consequential decisions said agents helped them collect relevant information while they kept accountability for the final call [s1]. The excerpt does not say how many people were surveyed or whether outside groups have checked the results."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "OpenAI says that scaling model capabilities without growing human understanding risks handing key decisions about AI to AI itself, and that evidence-based choices on safety and alignment help reduce loss-of-control risks [s1].",
+          "OpenAI says researchers can struggle to understand the decisions their agents make, and that agents can also enable better oversight [s1]."
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Readers using AI tools can apply a similar caution: treat answers as a starting point and confirm anything important with an official source [b3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How often did OpenAI's researchers pick the correct answer?",
+        "a": "According to OpenAI, researchers chose the correct answer on the decisions they rated most important 51 percent of the time, against 33 percent for random guessing."
+      },
+      {
+        "q": "How much did agent design decisions grow, according to OpenAI?",
+        "a": "OpenAI says research design decisions made by Codex grew 16 times from April to November, excluding bulk workflows, while traffic grew 8 times."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI affirme que ses chercheurs saisissent mal les décisions clés de leurs agents d'IA",
+    "news": "OpenAI affirme que ses chercheurs ont choisi la bonne réponse sur les décisions les plus importantes de leur agent dans 51 % des cas, contre 33 % pour un choix au hasard.",
+    "thirty": [
+      "OpenAI a étudié comment ses chercheurs supervisent les agents d'IA qui aident à mener la recherche.",
+      "Selon OpenAI, les décisions de conception de recherche prises par Codex ont été multipliées par 16 d'avril à novembre.",
+      "Sur les décisions clés, les chercheurs ont relevé ce qu'avait fait l'agent dans 51 % des cas."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI affirme que le nombre de décisions de conception de recherche prises par Codex a été multiplié par 16 d'avril à novembre, hors flux de travail en masse, alors que le trafic a été multiplié par 8.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que, sur les décisions que les chercheurs jugeaient les plus importantes à bien comprendre, ils ont correctement cerné les gestes de leur agent dans 51 % des cas, alors qu'un choix au hasard donnerait 33 %.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que les chercheurs arrivés récemment ont répondu à moins de questions sur les systèmes de recherche internes que leurs collègues en poste depuis plus longtemps.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que des employés chargés de décisions importantes lui ont dit que les agents les aidaient à recueillir de l'information, tout en gardant la responsabilité de la décision finale.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si des chercheurs extérieurs à OpenAI observent les mêmes résultats.",
+      "Combien de chercheurs ont participé au questionnaire.",
+      "Comment ce taux de 51 % évoluera à mesure que les agents assumeront plus de tâches."
+    ],
+    "matters": "Les sources ne décrivent que le personnel de recherche d'OpenAI. L'entreprise dit que ses chercheurs peinent parfois à comprendre ce que décident leurs agents, et elle relie la compréhension humaine aux risques pour la sécurité et l'alignement.",
+    "timeline": [
+      {
+        "when": "D'avril à novembre",
+        "text": "OpenAI dit que les décisions de conception de recherche de Codex ont été multipliées par 16, contre 8 pour le trafic.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "OpenAI utilise des « agents » d'IA (des programmes qui exécutent des tâches de façon autonome) pour l'aider dans sa recherche. Elle dit que ces agents font désormais plus de choix sur la conception des expériences [s1].",
+        "L'entreprise a testé son personnel sur ce que son agent avait fait. Sur les choix jugés les plus importants, les chercheurs ont eu la bonne réponse dans 51 % des cas, alors que le hasard donnerait 33 % [s1]. OpenAI dit que cela montre pourquoi les humains doivent rester dans la boucle [s1]."
+      ],
+      "standard": [
+        "OpenAI a publié le 2026-12-18 un billet intitulé « Staying in the loop: Measuring human oversight of agent-mediated AI research » [s1]. L'entreprise y écrit que les humains doivent garder le contrôle de l'avenir, y compris de la façon dont l'IA est développée [s1].",
+        "OpenAI dit que ses agents ne se contentent pas de mener des expériences. Selon elle, ils prennent de plus en plus de décisions de conception qui touchent ce que la recherche teste et la manière d'interpréter les résultats [s1].",
+        "Ce récit provient uniquement d'OpenAI; tous les chiffres ci-dessous sont donc des affirmations de l'entreprise. OpenAI dit que, hors flux de travail en masse, le nombre de décisions de conception de recherche prises par Codex a été multiplié par 16 d'avril à novembre, tandis que le trafic l'a été par 8 [s1].",
+        "Pour mesurer la supervision, OpenAI dit avoir posé à ses chercheurs des questions à choix multiples sur ce que leur agent avait fait lors d'une récente séance avec Codex. Pour les décisions jugées les plus importantes par les chercheurs, ceux-ci ont choisi la bonne réponse dans 51 % des cas, contre 33 % pour un choix au hasard, selon OpenAI [s1]. L'entreprise ajoute que les recrues récentes ont répondu à moins de questions sur les systèmes de recherche internes que le personnel plus ancien, et qu'elle veut voir comment cela évoluera [s1].",
+        "OpenAI rapporte aussi un constat positif: des employés qui prennent des décisions importantes ont dit que les agents les aidaient à recueillir l'information pertinente, tout en leur laissant la responsabilité de la décision finale [s1]. L'extrait ne précise pas combien de personnes ont été sondées ni si des groupes externes ont vérifié les résultats.",
+        "OpenAI dit que développer les capacités des modèles sans accroître la compréhension humaine risque de confier à l'IA elle-même les décisions clés qui la façonnent. Selon elle, des choix fondés sur des données probantes, notamment en matière de sécurité et d'alignement, aident à réduire les risques de perte de contrôle [s1].",
+        "OpenAI dit que les chercheurs peuvent avoir du mal à comprendre les décisions de leurs agents, et que les agents peuvent aussi permettre une meilleure supervision [s1].",
+        "Les personnes qui utilisent des outils d'IA peuvent appliquer une prudence semblable: considérer une réponse comme un point de départ et confirmer tout ce qui est important auprès d'une source officielle [b3]."
+      ],
+      "expert": [
+        "OpenAI rapporte que, hors flux de travail en masse, les décisions de conception de recherche prises par Codex ont été multipliées par 16 d'avril à novembre, contre une hausse de 8 fois du trafic [s1].",
+        "Lors d'un questionnaire à choix multiples sur une récente séance avec Codex, les chercheurs ont obtenu 51 % sur les décisions qu'ils jugeaient eux-mêmes les plus importantes, pour une base aléatoire de 33 %. Le personnel récent a répondu à moins de questions sur les systèmes de recherche internes que le personnel plus ancien [s1]. L'extrait ne donne ni la taille de l'échantillon ni la méthode."
+      ]
+    },
+    "seoTitle": "OpenAI affirme que ses chercheurs saisissent mal",
+    "dek": "Dans son billet, OpenAI indique que ses chercheurs ont bien cerné les décisions les plus importantes de leur agent dans 51 % des cas. Elle dit que les agents font davantage de choix de conception.",
+    "metaDescription": "Selon OpenAI, ses chercheurs ont correctement identifié 51 % des décisions clés de leurs agents…",
+    "keywords": [
+      "agents de recherche openai",
+      "supervision humaine ia",
+      "codex décisions recherche",
+      "contrôle agents ia",
+      "responsabilité recherche ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI a publié le 2026-12-18 un billet intitulé « Staying in the loop: Measuring human oversight of agent-mediated AI research » [s1]. L'entreprise y écrit que les humains doivent garder le contrôle de l'avenir, y compris de la façon dont l'IA est développée [s1].",
+          "OpenAI dit que ses agents ne se contentent pas de mener des expériences. Selon elle, ils prennent de plus en plus de décisions de conception qui touchent ce que la recherche teste et la manière d'interpréter les résultats [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Ce récit provient uniquement d'OpenAI; tous les chiffres ci-dessous sont donc des affirmations de l'entreprise. OpenAI dit que, hors flux de travail en masse, le nombre de décisions de conception de recherche prises par Codex a été multiplié par 16 d'avril à novembre, tandis que le trafic l'a été par 8 [s1].",
+          "Pour mesurer la supervision, OpenAI dit avoir posé à ses chercheurs des questions à choix multiples sur ce que leur agent avait fait lors d'une récente séance avec Codex. Pour les décisions jugées les plus importantes par les chercheurs, ceux-ci ont choisi la bonne réponse dans 51 % des cas, contre 33 % pour un choix au hasard, selon OpenAI [s1]. L'entreprise ajoute que les recrues récentes ont répondu à moins de questions sur les systèmes de recherche internes que le personnel plus ancien, et qu'elle veut voir comment cela évoluera [s1].",
+          "OpenAI rapporte aussi un constat positif: des employés qui prennent des décisions importantes ont dit que les agents les aidaient à recueillir l'information pertinente, tout en leur laissant la responsabilité de la décision finale [s1]. L'extrait ne précise pas combien de personnes ont été sondées ni si des groupes externes ont vérifié les résultats."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "OpenAI dit que développer les capacités des modèles sans accroître la compréhension humaine risque de confier à l'IA elle-même les décisions clés qui la façonnent. Selon elle, des choix fondés sur des données probantes, notamment en matière de sécurité et d'alignement, aident à réduire les risques de perte de contrôle [s1].",
+          "OpenAI dit que les chercheurs peuvent avoir du mal à comprendre les décisions de leurs agents, et que les agents peuvent aussi permettre une meilleure supervision [s1]."
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Les personnes qui utilisent des outils d'IA peuvent appliquer une prudence semblable: considérer une réponse comme un point de départ et confirmer tout ce qui est important auprès d'une source officielle [b3]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "À quelle fréquence les chercheurs d'OpenAI ont-ils choisi la bonne réponse ?",
+        "a": "Selon OpenAI, les chercheurs ont choisi la bonne réponse sur les décisions jugées les plus importantes dans 51 % des cas, contre 33 % pour un choix au hasard."
+      },
+      {
+        "q": "De combien les décisions de conception des agents ont-elles augmenté, selon OpenAI ?",
+        "a": "OpenAI affirme que les décisions de conception de recherche prises par Codex ont été multipliées par 16 d'avril à novembre, hors flux de travail en masse, tandis que le trafic a été multiplié par 8."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 293,
+    "fr": 377
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:11:16.047Z",
+      "verdict": "done",
+      "notes": [
+        "301 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:11:25.312Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): ChatGPT.",
+        "Too close to OpenAI's wording (\"researchers correctly selected what their agent had done 51 percent of the…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:11:44.990Z",
+      "verdict": "fixed",
+      "notes": [
+        "The 'matters' section claims that relying on agents 'can leave people less sure what was decided on their behalf'. The source says researchers 'can struggle to understand' agent decisions and that agents 'enable better oversight'. It does not link reliance on agents to people being less sure, so thi"
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:11:51.144Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline's \"often miss\" overstates the figure. The 51 percent result means about half of the most important decisions were answered correctly, which is close to chance-plus. Consider \"OpenAI says its researchers identified only about half of their agent's most important decisions.\"",
+        "The dek drops the qualifier that the decisions were ones researchers personally rated most important. Restore it so readers know the 51 percent applies to that subset.",
+        "The plain-language summary says the test \"shows why humans must stay in the loop.\" The source makes a broader case for human oversight rather than presenting this quiz as proof. Attribute it to OpenAI's argument: \"OpenAI argues this points to the need for humans to stay in the loop.\"",
+        "Say plainly in the body that the quiz's sample size, method and independent verification are not given in the excerpt. The article partly does this, but it should appear near the headline figures.",
+        "The background line about treating AI answers as a starting point is general guidance, not evidence about OpenAI's study. Keep it clearly separate from the reporting on the study."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:12:06.162Z",
+      "verdict": "pass",
+      "notes": [
+        "377 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:12:18.108Z",
+      "verdict": "done",
+      "notes": [
+        "en: OpenAI says researchers miss many agent research decisions (58)",
+        "fr: OpenAI affirme que ses chercheurs saisissent mal (48)",
+        "fr seoTitle dropped (not in the sources: Chercheurs)",
+        "fr seoTitle clipped to 60 characters"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:12:21.443Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/dots \"51 percent\""
+      ]
+    }
+  ]
+}

@@ -1,6 +1,162 @@
 {
-  "updatedAt": "2026-12-15T11:39:13.528Z",
+  "updatedAt": "2026-12-19T01:13:30.232Z",
   "items": [
+    {
+      "id": "o6g1h7",
+      "slug": {
+        "en": "google-gemini-helium-lighter-ai-model",
+        "fr": "google-gemini-helium-modele-ia-leger"
+      },
+      "createdAt": "2026-12-19T01:13:30.231Z",
+      "updatedAt": "2026-12-19T01:13:30.231Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "OpenAI",
+        "Ars Technica",
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-18T00:00:00.000Z",
+        "2026-12-18T16:33:45.000Z",
+        "2026-12-18T18:34:29.000Z"
+      ],
+      "storyIds": [
+        "15zmev4",
+        "1gg0js7",
+        "o6g1h7"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "orbit",
+        "en": {
+          "kicker": "AI models",
+          "big": "Helium",
+          "small": "Google's lighter model, fewer tokens"
+        },
+        "fr": {
+          "kicker": "Modèles d'IA",
+          "big": "Helium",
+          "small": "Google : moins de jetons, même prix"
+        }
+      },
+      "words": 142,
+      "en": {
+        "headline": "Google launches Gemini Helium, a lighter AI model to replace Gemini 4 Hydrogen",
+        "dek": "Google says Helium scores 55 on the Artificial Analysis Intelligence Index, five points above Hydrogen, at unchanged pricing. It will eventually replace the model launched a month earlier.",
+        "news": "Google released Gemini Helium, a lightweight model it says uses fewer tokens than Gemini 4 Hydrogen, at unchanged pricing, according to Ars Technica and The Decoder.",
+        "matters": "For people using Gemini through apps or paid access, Ars Technica says fewer tokens means savings on a usage quota or API spend. The figures come from Google."
+      },
+      "fr": {
+        "headline": "Google lance Gemini Helium, un modèle d'IA plus léger qui remplacera Gemini 4 Hydrogen",
+        "dek": "Google affirme que Helium obtient 55 à l'Artificial Analysis Intelligence Index, cinq points de plus qu'Hydrogen, à prix inchangé. Il remplacera à terme le modèle lancé un mois plus tôt.",
+        "news": "Google a lancé Gemini Helium, un modèle léger qui, selon l'entreprise, utilise moins de jetons que Gemini 4 Hydrogen, sans changement de prix, rapportent Ars Technica et The Decoder.",
+        "matters": "Pour les personnes qui utilisent Gemini par des applications ou un accès payant, Ars Technica indique que moins de jetons signifie des économies sur le quota d'utilisation ou les dépenses d'API. Les chiffres viennent de Google."
+      }
+    },
+    {
+      "id": "2qi6rq",
+      "slug": {
+        "en": "openai-researchers-oversight-agent-decisions",
+        "fr": "openai-supervision-agents-ia-chercheurs"
+      },
+      "createdAt": "2026-12-19T01:12:21.443Z",
+      "updatedAt": "2026-12-19T01:12:21.443Z",
+      "topic": "agents",
+      "format": "numbers",
+      "outlets": [
+        "OpenAI"
+      ],
+      "times": [
+        "2026-12-18T11:30:00.000Z"
+      ],
+      "storyIds": [
+        "2qi6rq"
+      ],
+      "official": true,
+      "cover": {
+        "color": "signal",
+        "motif": "dots",
+        "en": {
+          "kicker": "Agent oversight",
+          "big": "51 percent",
+          "small": "picked right, against 33 percent by chance"
+        },
+        "fr": {
+          "kicker": "Supervision des agents",
+          "big": "51 %",
+          "small": "bonnes réponses, contre 33 % au hasard"
+        }
+      },
+      "words": 293,
+      "en": {
+        "headline": "OpenAI says its researchers often miss what AI agents decide in research",
+        "dek": "In its own post, OpenAI says researchers correctly identified their agent's most important decisions 51 percent of the time. It says agents now make more research design choices.",
+        "news": "OpenAI says its researchers picked the right answer on their agent's most important decisions 51 percent of the time, against a 33 percent random baseline.",
+        "matters": "The sources only describe OpenAI's own research staff. OpenAI says researchers can struggle to understand what their agents decide, and it links human understanding to safety and alignment risks."
+      },
+      "fr": {
+        "headline": "OpenAI affirme que ses chercheurs saisissent mal les décisions clés de leurs agents d'IA",
+        "dek": "Dans son billet, OpenAI indique que ses chercheurs ont bien cerné les décisions les plus importantes de leur agent dans 51 % des cas. Elle dit que les agents font davantage de choix de conception.",
+        "news": "OpenAI affirme que ses chercheurs ont choisi la bonne réponse sur les décisions les plus importantes de leur agent dans 51 % des cas, contre 33 % pour un choix au hasard.",
+        "matters": "Les sources ne décrivent que le personnel de recherche d'OpenAI. L'entreprise dit que ses chercheurs peinent parfois à comprendre ce que décident leurs agents, et elle relie la compréhension humaine aux risques pour la sécurité et l'alignement."
+      }
+    },
+    {
+      "id": "q3izx5",
+      "slug": {
+        "en": "mistral-5-flash-nano-open-models",
+        "fr": "mistral-5-flash-nano-modeles-ouverts"
+      },
+      "createdAt": "2026-12-19T01:11:04.863Z",
+      "updatedAt": "2026-12-19T01:11:04.863Z",
+      "topic": "research",
+      "format": "numbers",
+      "outlets": [
+        "TechCrunch",
+        "Wired",
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-17T18:29:37.000Z",
+        "2026-12-17T18:42:51.000Z",
+        "2026-12-18T11:49:29.000Z"
+      ],
+      "storyIds": [
+        "12a6xhw",
+        "1szftdm",
+        "q3izx5"
+      ],
+      "official": false,
+      "cover": {
+        "color": "signal",
+        "motif": "dots",
+        "en": {
+          "kicker": "Open-weight models",
+          "big": "40",
+          "small": "scored on the Artificial Analysis Intelligence Index"
+        },
+        "fr": {
+          "kicker": "Modèles ouverts",
+          "big": "40",
+          "small": "points à l'indice Artificial Analysis pour Flash"
+        }
+      },
+      "words": 245,
+      "en": {
+        "headline": "Mistral releases two smaller open-weight models, Mistral 5 Flash and Nano",
+        "dek": "The French lab's new models score above its larger Large 4 on one index, The Decoder reports. Wired says they trail Chinese models in power, and Mistral is betting on price.",
+        "news": "French AI lab Mistral released two open-weight models, Mistral 5 Flash and Nano. The outlets describe them as smaller models that compete with Chinese rivals.",
+        "matters": "The sources do not describe effects on ordinary people. What is new is another open-weight option from outside China, which Wired says Mistral is pricing to compete."
+      },
+      "fr": {
+        "headline": "Mistral lance deux modèles ouverts plus petits, Mistral 5 Flash et Nano",
+        "dek": "Les nouveaux modèles du laboratoire français dépassent son Large 4 sur un indice, rapporte The Decoder. Selon Wired, ils sont moins puissants que les modèles chinois, et Mistral mise sur le prix.",
+        "news": "Le laboratoire français d'IA Mistral a lancé deux modèles à poids ouverts, Mistral 5 Flash et Nano. Les médias les décrivent comme des modèles plus petits, en concurrence avec les rivaux chinois.",
+        "matters": "Les sources ne décrivent pas d'effets sur la population. La nouveauté est une autre option à poids ouverts venue de l'extérieur de la Chine, dont Mistral veut, selon Wired, faire un produit concurrentiel par son prix."
+      }
+    },
     {
       "id": "2uem76",
       "slug": {

@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "id": "q3izx5",
+  "slug": {
+    "en": "mistral-5-flash-nano-open-models",
+    "fr": "mistral-5-flash-nano-modeles-ouverts"
+  },
+  "createdAt": "2026-12-19T01:11:04.863Z",
+  "updatedAt": "2026-12-19T01:11:04.863Z",
+  "topic": "research",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "TechCrunch",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "publishedAt": "2026-12-17T18:29:37.000Z",
+      "storyId": "12a6xhw",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "Wired",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "publishedAt": "2026-12-17T18:42:51.000Z",
+      "storyId": "1szftdm",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "The Decoder",
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+      "publishedAt": "2026-12-18T11:49:29.000Z",
+      "storyId": "q3izx5",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "dots",
+    "en": {
+      "kicker": "Open-weight models",
+      "big": "40",
+      "small": "scored on the Artificial Analysis Intelligence Index"
+    },
+    "fr": {
+      "kicker": "Modèles ouverts",
+      "big": "40",
+      "small": "points à l'indice Artificial Analysis pour Flash"
+    }
+  },
+  "en": {
+    "headline": "Mistral releases two smaller open-weight models, Mistral 5 Flash and Nano",
+    "news": "French AI lab Mistral released two open-weight models, Mistral 5 Flash and Nano. The outlets describe them as smaller models that compete with Chinese rivals.",
+    "thirty": [
+      "Mistral has released two open-weight models: Mistral 5 Flash and Nano.",
+      "Flash scored 40 on the Artificial Analysis Intelligence Index, The Decoder says.",
+      "Wired says Chinese models are stronger, but Mistral argues lower prices make up for it."
+    ],
+    "confirmed": [
+      {
+        "text": "Mistral released two new open-weight models that are smaller than its earlier flagship and aimed at competing with Chinese open models.",
+        "src": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Mistral says its price point makes up for the models being less powerful than Chinese offerings.",
+        "by": "Mistral (as reported by Wired)",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "The Decoder, citing the Artificial Analysis analysis, says Flash scored 40 points, 14 more than Large 4, making it the strongest open model built outside China.",
+        "by": "Artificial Analysis (as reported by The Decoder)",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "TechCrunch says the models match Chinese competitors on performance and efficiency.",
+        "by": "TechCrunch",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "How much the models cost to run compared with Chinese alternatives.",
+      "Whether the models can close the gap with top closed models from OpenAI, Anthropic and Google."
+    ],
+    "matters": "The sources do not describe effects on ordinary people. What is new is another open-weight option from outside China, which Wired says Mistral is pricing to compete.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Mistral, a French AI company, has released two new AI models called Mistral 5 Flash and Nano. They are \"open-weight\", which means the model's inner settings are shared so others can use them. [s1,s3]",
+        "Wired says Chinese models are still more powerful, but Mistral says its models cost less. A test called the Artificial Analysis Intelligence Index gave Flash 40 points, The Decoder reports. [s2,s3]"
+      ],
+      "standard": [
+        "French AI startup Mistral has released two open-weight models, according to TechCrunch. The Decoder names them as Mistral 5 Flash and Nano. [s1,s3]",
+        "TechCrunch says the two models are smaller and highly capable, and that they match Chinese competitors on performance and efficiency. It says Mistral is aiming to lead the AI frontier. [s1]",
+        "The outlets agree on the basic facts: two new open-weight models, smaller in size, in competition with Chinese open models. [s1,s2,s3]",
+        "Their accounts of how the models compare differ in emphasis. Wired reports that the models are not as powerful as Chinese offerings, and that Mistral says the lower price makes up for that. TechCrunch says they match Chinese models on performance and efficiency. [s1,s2]",
+        "The Decoder reports that Flash got 40 points on the Artificial Analysis Intelligence Index, which is 14 above Mistral's flagship Large 4. Large 4 is the bigger model. By that analysis, Flash is the strongest open model outside China. [s3]",
+        "The Decoder also says a wide gap remains between Flash and the top closed models from OpenAI, Anthropic and Google. Pricing figures are not given in the excerpts. [s3]",
+        "The sources do not spell out what this means for users. They do show that open-weight models, whose settings are published for others to use, now include a lower-cost option from a lab outside China, according to Wired. [s2]",
+        "People weighing tools should note that the strongest claims come from Mistral's own price argument and one third-party index, and that closed models still lead. [s2,s3]"
+      ],
+      "expert": [
+        "The Decoder reports Mistral 5 Flash scored 40 on the Artificial Analysis Intelligence Index, 14 points above Large 4, and calls it the strongest open model outside China. [s3]",
+        "Accounts differ: TechCrunch says the models match Chinese competitors on performance and efficiency, while Wired says they are less powerful and compete on price. [s1,s2]"
+      ]
+    },
+    "seoTitle": "Mistral releases Mistral 5 Flash and Nano open models",
+    "dek": "The French lab's new models score above its larger Large 4 on one index, The Decoder reports. Wired says they trail Chinese models in power, and Mistral is betting on price.",
+    "metaDescription": "Mistral's two new open-weight models, Mistral 5 Flash and Nano, are smaller and aim to compete with Chinese rivals. Here is what the reports say.",
+    "keywords": [
+      "mistral 5 flash",
+      "mistral nano",
+      "open-weight models",
+      "mistral ai",
+      "chinese open models"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "French AI startup Mistral has released two open-weight models, according to TechCrunch. The Decoder names them as Mistral 5 Flash and Nano. [s1,s3]",
+          "TechCrunch says the two models are smaller and highly capable, and that they match Chinese competitors on performance and efficiency. It says Mistral is aiming to lead the AI frontier. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The outlets agree on the basic facts: two new open-weight models, smaller in size, in competition with Chinese open models. [s1,s2,s3]",
+          "Their accounts of how the models compare differ in emphasis. Wired reports that the models are not as powerful as Chinese offerings, and that Mistral says the lower price makes up for that. TechCrunch says they match Chinese models on performance and efficiency. [s1,s2]",
+          "The Decoder reports that Flash got 40 points on the Artificial Analysis Intelligence Index, which is 14 above Mistral's flagship Large 4. Large 4 is the bigger model. By that analysis, Flash is the strongest open model outside China. [s3]",
+          "The Decoder also says a wide gap remains between Flash and the top closed models from OpenAI, Anthropic and Google. Pricing figures are not given in the excerpts. [s3]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources do not spell out what this means for users. They do show that open-weight models, whose settings are published for others to use, now include a lower-cost option from a lab outside China, according to Wired. [s2]",
+          "People weighing tools should note that the strongest claims come from Mistral's own price argument and one third-party index, and that closed models still lead. [s2,s3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are Mistral 5 Flash and Nano?",
+        "a": "They are two open-weight models from the French AI startup Mistral. The outlets describe them as smaller models that compete with Chinese rivals."
+      },
+      {
+        "q": "How did Mistral 5 Flash score?",
+        "a": "The Decoder reports that Flash got 40 points on the Artificial Analysis Intelligence Index, which is 14 points above Mistral's larger Large 4."
+      },
+      {
+        "q": "Do the sources give pricing?",
+        "a": "The excerpts do not give pricing figures. Wired reports that Mistral says the lower price makes up for the models being less powerful than Chinese offerings."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Mistral lance deux modèles ouverts plus petits, Mistral 5 Flash et Nano",
+    "news": "Le laboratoire français d'IA Mistral a lancé deux modèles à poids ouverts, Mistral 5 Flash et Nano. Les médias les décrivent comme des modèles plus petits, en concurrence avec les rivaux chinois.",
+    "thirty": [
+      "Mistral a lancé deux modèles à poids ouverts : Mistral 5 Flash et Nano.",
+      "Flash a obtenu 40 points à l'Artificial Analysis Intelligence Index, selon The Decoder.",
+      "Selon Wired, les modèles chinois sont plus puissants, mais Mistral soutient que ses prix compensent l'écart."
+    ],
+    "confirmed": [
+      {
+        "text": "Mistral a lancé deux nouveaux modèles à poids ouverts, plus petits que son précédent modèle vedette et destinés à concurrencer les modèles ouverts chinois.",
+        "src": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Mistral affirme que son prix compense le fait que ses modèles sont moins puissants que les offres chinoises.",
+        "by": "Mistral (selon Wired)",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "The Decoder, citant l'analyse d'Artificial Analysis, indique que Flash a obtenu 40 points, soit 14 de plus que Large 4, ce qui en ferait le modèle ouvert le plus performant conçu hors de Chine.",
+        "by": "Artificial Analysis (selon The Decoder)",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "TechCrunch affirme que les modèles égalent les concurrents chinois sur le plan de la performance et de l'efficacité.",
+        "by": "TechCrunch",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Combien coûte l'exploitation de ces modèles par rapport aux solutions chinoises.",
+      "Si ces modèles peuvent combler l'écart avec les meilleurs modèles fermés d'OpenAI, d'Anthropic et de Google."
+    ],
+    "matters": "Les sources ne décrivent pas d'effets sur la population. La nouveauté est une autre option à poids ouverts venue de l'extérieur de la Chine, dont Mistral veut, selon Wired, faire un produit concurrentiel par son prix.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Mistral, une entreprise française d'IA, a lancé deux nouveaux modèles d'IA appelés Mistral 5 Flash et Nano. Ils sont dits « à poids ouverts », ce qui signifie que leurs paramètres internes sont partagés pour que d'autres puissent les utiliser. [s1,s3]",
+        "Selon Wired, les modèles chinois restent plus puissants, mais Mistral affirme que les siens coûtent moins cher. Un test appelé Artificial Analysis Intelligence Index a donné 40 points à Flash, rapporte The Decoder. [s2,s3]"
+      ],
+      "standard": [
+        "La jeune pousse française d'IA Mistral a lancé deux modèles à poids ouverts, selon TechCrunch. The Decoder les nomme Mistral 5 Flash et Nano. [s1,s3]",
+        "TechCrunch affirme que ces deux modèles sont plus petits, très performants, et qu'ils égalent les concurrents chinois sur le plan de la performance et de l'efficacité. Selon le média, Mistral veut prendre la tête de la frontière de l'IA. [s1]",
+        "Les médias s'entendent sur l'essentiel: deux nouveaux modèles à poids ouverts, de plus petite taille, en concurrence avec les modèles ouverts chinois. [s1,s2,s3]",
+        "Leurs comparaisons ne mettent pas le même accent. Wired rapporte que les modèles sont moins puissants que les offres chinoises et que Mistral juge son prix plus bas suffisant pour compenser. TechCrunch affirme qu'ils égalent les modèles chinois sur la performance et l'efficacité. [s1,s2]",
+        "The Decoder rapporte que Flash a obtenu 40 points à l'Artificial Analysis Intelligence Index, soit 14 de plus que Large 4, le modèle vedette de Mistral. Large 4 est le plus gros modèle. Selon cette analyse, Flash est le modèle ouvert le plus performant hors de Chine. [s3]",
+        "The Decoder ajoute qu'un large écart subsiste entre Flash et les meilleurs modèles fermés d'OpenAI, d'Anthropic et de Google. Les extraits ne donnent aucun chiffre sur les prix. [s3]",
+        "Les sources n'expliquent pas ce que cela change pour les utilisateurs. Elles montrent toutefois que les modèles à poids ouverts, dont les paramètres sont publiés pour que d'autres puissent les utiliser, comptent maintenant une option moins chère issue d'un laboratoire hors de Chine, selon Wired. [s2]",
+        "Les personnes qui comparent des outils doivent noter que les affirmations les plus fortes reposent sur l'argument de prix de Mistral et sur un seul indice externe, et que les modèles fermés gardent l'avance. [s2,s3]"
+      ],
+      "expert": [
+        "The Decoder rapporte que Mistral 5 Flash a obtenu 40 points à l'Artificial Analysis Intelligence Index, soit 14 de plus que Large 4, et le qualifie de modèle ouvert le plus performant hors de Chine. [s3]",
+        "Les récits divergent: TechCrunch affirme que les modèles égalent les concurrents chinois sur la performance et l'efficacité, tandis que Wired les dit moins puissants et concurrentiels par le prix. [s1,s2]"
+      ]
+    },
+    "seoTitle": "Mistral lance les modèles ouverts Mistral 5 Flash et Nano",
+    "dek": "Les nouveaux modèles du laboratoire français dépassent son Large 4 sur un indice, rapporte The Decoder. Selon Wired, ils sont moins puissants que les modèles chinois, et Mistral mise sur le prix.",
+    "metaDescription": "Deux nouveaux modèles à poids ouverts de Mistral, Mistral 5 Flash et Nano…",
+    "keywords": [
+      "mistral 5 flash",
+      "mistral nano",
+      "modèles à poids ouverts",
+      "mistral ai",
+      "modèles ouverts chinois"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "La jeune pousse française d'IA Mistral a lancé deux modèles à poids ouverts, selon TechCrunch. The Decoder les nomme Mistral 5 Flash et Nano. [s1,s3]",
+          "TechCrunch affirme que ces deux modèles sont plus petits, très performants, et qu'ils égalent les concurrents chinois sur le plan de la performance et de l'efficacité. Selon le média, Mistral veut prendre la tête de la frontière de l'IA. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Les médias s'entendent sur l'essentiel: deux nouveaux modèles à poids ouverts, de plus petite taille, en concurrence avec les modèles ouverts chinois. [s1,s2,s3]",
+          "Leurs comparaisons ne mettent pas le même accent. Wired rapporte que les modèles sont moins puissants que les offres chinoises et que Mistral juge son prix plus bas suffisant pour compenser. TechCrunch affirme qu'ils égalent les modèles chinois sur la performance et l'efficacité. [s1,s2]",
+          "The Decoder rapporte que Flash a obtenu 40 points à l'Artificial Analysis Intelligence Index, soit 14 de plus que Large 4, le modèle vedette de Mistral. Large 4 est le plus gros modèle. Selon cette analyse, Flash est le modèle ouvert le plus performant hors de Chine. [s3]",
+          "The Decoder ajoute qu'un large écart subsiste entre Flash et les meilleurs modèles fermés d'OpenAI, d'Anthropic et de Google. Les extraits ne donnent aucun chiffre sur les prix. [s3]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les sources n'expliquent pas ce que cela change pour les utilisateurs. Elles montrent toutefois que les modèles à poids ouverts, dont les paramètres sont publiés pour que d'autres puissent les utiliser, comptent maintenant une option moins chère issue d'un laboratoire hors de Chine, selon Wired. [s2]",
+          "Les personnes qui comparent des outils doivent noter que les affirmations les plus fortes reposent sur l'argument de prix de Mistral et sur un seul indice externe, et que les modèles fermés gardent l'avance. [s2,s3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que sont Mistral 5 Flash et Nano ?",
+        "a": "Ce sont deux modèles à poids ouverts de la jeune pousse française d'IA Mistral. Les médias les décrivent comme des modèles plus petits, en concurrence avec les rivaux chinois."
+      },
+      {
+        "q": "Quel score a obtenu Mistral 5 Flash ?",
+        "a": "The Decoder rapporte que Flash a obtenu 40 points à l'Artificial Analysis Intelligence Index, soit 14 points de plus que Large 4, le modèle plus grand de Mistral."
+      },
+      {
+        "q": "Les sources donnent-elles les prix ?",
+        "a": "Les extraits ne donnent aucun chiffre sur les prix. Selon Wired, Mistral affirme que son prix plus bas compense le fait que les modèles sont moins puissants que les offres chinoises."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 245,
+    "fr": 282
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:10:09.778Z",
+      "verdict": "done",
+      "notes": [
+        "259 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:10:31.204Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Readers.",
+        "Too close to TechCrunch's wording (\"models that rival chinese competitors on performance and efficiency…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "Too close to The Decoder's wording (\"flash scored 40 points on the artificial analysis intelligence…\") in \"article.known\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:10:36.151Z",
+      "verdict": "pass",
+      "notes": [
+        "The dek's \"Mistral is betting on price\" paraphrases Wired's point that Mistral argues price makes up for weaker performance. Attributing it directly to Mistral would be fairer.",
+        "Keep the single-index caveat visible wherever \"strongest open model outside China\" appears, since the claim rests on one Artificial Analysis score reported by The Decoder.",
+        "\"Lower-cost option\" in the matters section rests on Wired's description of a price point. Say that no pricing figures are given in the sources."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:10:51.716Z",
+      "verdict": "pass",
+      "notes": [
+        "282 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:11:01.167Z",
+      "verdict": "done",
+      "notes": [
+        "en: Mistral releases Mistral 5 Flash and Nano open models (53)",
+        "fr: Mistral lance les modèles ouverts Mistral 5 Flash et Nano (57)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:11:04.863Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/dots \"40\""
+      ]
+    }
+  ]
+}

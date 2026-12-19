@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "id": "o6g1h7",
+  "slug": {
+    "en": "google-gemini-helium-lighter-ai-model",
+    "fr": "google-gemini-helium-modele-ia-leger"
+  },
+  "createdAt": "2026-12-19T01:13:30.231Z",
+  "updatedAt": "2026-12-19T01:13:30.231Z",
+  "topic": "agents",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "OpenAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "storyId": "15zmev4",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "Ars Technica",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "publishedAt": "2026-12-18T16:33:45.000Z",
+      "storyId": "1gg0js7",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "The Decoder",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "publishedAt": "2026-12-18T18:34:29.000Z",
+      "storyId": "o6g1h7",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "orbit",
+    "en": {
+      "kicker": "AI models",
+      "big": "Helium",
+      "small": "Google's lighter model, fewer tokens"
+    },
+    "fr": {
+      "kicker": "Modèles d'IA",
+      "big": "Helium",
+      "small": "Google : moins de jetons, même prix"
+    }
+  },
+  "en": {
+    "headline": "Google launches Gemini Helium, a lighter AI model to replace Gemini 4 Hydrogen",
+    "news": "Google released Gemini Helium, a lightweight model it says uses fewer tokens than Gemini 4 Hydrogen, at unchanged pricing, according to Ars Technica and The Decoder.",
+    "thirty": [
+      "Google has launched Gemini Helium, a lightweight AI model.",
+      "Google says it improves modestly on Gemini 4 Hydrogen and uses fewer tokens.",
+      "Helium will eventually replace Hydrogen across Google's AI products."
+    ],
+    "confirmed": [
+      {
+        "text": "Google launched Gemini Helium as a faster, cheaper model aimed at coding and everyday work.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Google says Helium scores 55 on the Artificial Analysis Intelligence Index, five points above Hydrogen, with pricing unchanged.",
+        "by": "Google",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Google says coding tasks finish up to twice as fast as with Hydrogen.",
+        "by": "Google",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Google says Helium in high mode matches Hydrogen in xhigh mode while using fewer tokens.",
+        "by": "Google",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "When Helium will fully replace Gemini 4 Hydrogen across Google's products.",
+      "Whether independent tests will confirm Google's speed and cost figures."
+    ],
+    "matters": "For people using Gemini through apps or paid access, Ars Technica says fewer tokens means savings on a usage quota or API spend. The figures come from Google.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google has released a new AI model called Gemini Helium. It is a smaller, quicker model meant for everyday jobs like writing code and running routine tasks. [s3]",
+        "Google says it works a bit better than the model it replaces and uses fewer tokens, the small pieces of text that AI usage is measured in. Prices stay the same, so the same quota should go further. [s2]"
+      ],
+      "standard": [
+        "Google has released Gemini Helium, a lightweight AI model, according to Ars Technica. The outlet says it will eventually replace Gemini 4 Hydrogen, which launched a month earlier, across Google's AI ecosystem. [s2]",
+        "The Decoder presents Helium as a faster, cheaper model. It names coding, routine workflows and AI agents working in parallel as its uses. [s3]",
+        "Both outlets report the launch and its focus on speed and lower cost. [s2] [s3] Ars Technica reports Google says Helium scores 55 on the Artificial Analysis Intelligence Index, a five-point rise over Hydrogen, and that pricing stays the same. [s2]",
+        "The sources do not give a date for the full replacement of Hydrogen. [s2]",
+        "Ars Technica says fewer tokens means less drain on a usage quota or API spend compared with the last lightweight Gemini model. [s2] Readers who use Gemini tools may notice this, though the figures are Google's claims."
+      ],
+      "expert": [
+        "Ars Technica reports Google's claims: an Artificial Analysis Intelligence Index score of 55 (up five points from Hydrogen), coding tasks up to twice as fast, and high-mode output equal to Hydrogen xhigh with fewer tokens, at unchanged pricing. [s2]"
+      ]
+    },
+    "seoTitle": "Google Gemini Helium: lighter AI model replaces Hydrogen",
+    "dek": "Google says Helium scores 55 on the Artificial Analysis Intelligence Index, five points above Hydrogen, at unchanged pricing. It will eventually replace the model launched a month earlier.",
+    "metaDescription": "Google released Gemini Helium, a lightweight model it says uses fewer tokens than Gemini 4 Hydrogen, at unchanged pricing…",
+    "keywords": [
+      "gemini helium",
+      "gemini 4 hydrogen",
+      "lightweight ai model",
+      "gemini model pricing",
+      "ai tokens"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google has released Gemini Helium, a lightweight AI model, according to Ars Technica. The outlet says it will eventually replace Gemini 4 Hydrogen, which launched a month earlier, across Google's AI ecosystem. [s2]",
+          "The Decoder presents Helium as a faster, cheaper model. It names coding, routine workflows and AI agents working in parallel as its uses. [s3]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Both outlets report the launch and its focus on speed and lower cost. [s2] [s3] Ars Technica reports Google says Helium scores 55 on the Artificial Analysis Intelligence Index, a five-point rise over Hydrogen, and that pricing stays the same. [s2]",
+          "The sources do not give a date for the full replacement of Hydrogen. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Ars Technica says fewer tokens means less drain on a usage quota or API spend compared with the last lightweight Gemini model. [s2] Readers who use Gemini tools may notice this, though the figures are Google's claims."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does Google say Gemini Helium does better?",
+        "a": "Google says Helium uses fewer tokens than Gemini 4 Hydrogen at unchanged pricing and scores 55 on the Artificial Analysis Intelligence Index, five points above Hydrogen. These are Google's claims."
+      },
+      {
+        "q": "When will Helium replace Hydrogen?",
+        "a": "Helium will eventually replace Gemini 4 Hydrogen across Google's AI ecosystem, but the sources do not give a date for the full switch."
+      },
+      {
+        "q": "What is Helium suited for?",
+        "a": "The Decoder names coding, routine workflows and AI agents working in parallel as its uses."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Google lance Gemini Helium, un modèle d'IA plus léger qui remplacera Gemini 4 Hydrogen",
+    "news": "Google a lancé Gemini Helium, un modèle léger qui, selon l'entreprise, utilise moins de jetons que Gemini 4 Hydrogen, sans changement de prix, rapportent Ars Technica et The Decoder.",
+    "thirty": [
+      "Google a lancé Gemini Helium, un modèle d'IA léger.",
+      "Google affirme qu'il améliore modestement Gemini 4 Hydrogen et utilise moins de jetons.",
+      "Helium finira par remplacer Hydrogen dans l'ensemble des produits d'IA de Google."
+    ],
+    "confirmed": [
+      {
+        "text": "Google a lancé Gemini Helium, un modèle plus rapide et moins cher, destiné à la programmation et au travail courant.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Google affirme que Helium obtient 55 à l'Artificial Analysis Intelligence Index, cinq points de plus qu'Hydrogen, avec des prix inchangés.",
+        "by": "Google",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Google affirme que les tâches de programmation se terminent jusqu'à deux fois plus vite qu'avec Hydrogen.",
+        "by": "Google",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Google affirme que Helium en mode high produit des résultats équivalents à Hydrogen en mode xhigh, en utilisant moins de jetons.",
+        "by": "Google",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "La date à laquelle Helium remplacera entièrement Gemini 4 Hydrogen dans les produits de Google.",
+      "La confirmation, ou non, des chiffres de vitesse et de coût de Google par des tests indépendants."
+    ],
+    "matters": "Pour les personnes qui utilisent Gemini par des applications ou un accès payant, Ars Technica indique que moins de jetons signifie des économies sur le quota d'utilisation ou les dépenses d'API. Les chiffres viennent de Google.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google a lancé un nouveau modèle d'IA appelé Gemini Helium. C'est un modèle plus petit et plus rapide, conçu pour des tâches courantes comme écrire du code et exécuter des tâches de routine. [s3]",
+        "Google affirme qu'il fonctionne un peu mieux que le modèle qu'il remplace et qu'il utilise moins de jetons, les petits morceaux de texte avec lesquels l'usage de l'IA est mesuré. Selon Google, les prix restent les mêmes. Ars Technica ajoute que cela permet d'économiser sur le quota d'utilisation ou les dépenses d'API. [s2]"
+      ],
+      "standard": [
+        "Google a lancé Gemini Helium, un modèle d'IA léger, selon Ars Technica. Le média précise qu'il finira par remplacer Gemini 4 Hydrogen, lancé un mois plus tôt, dans l'ensemble de l'écosystème d'IA de Google. [s2]",
+        "The Decoder présente Helium comme un modèle plus rapide et moins cher. Il cite la programmation, les flux de travail courants et les agents d'IA qui travaillent en parallèle comme usages. [s3]",
+        "Les deux médias rapportent le lancement et l'accent mis sur la vitesse et la baisse des coûts. [s2] [s3] Ars Technica rapporte que Google affirme que Helium obtient 55 à l'Artificial Analysis Intelligence Index, soit cinq points de plus qu'Hydrogen, et que les prix restent les mêmes. [s2]",
+        "Les sources ne donnent aucune date pour le remplacement complet d'Hydrogen. [s2]",
+        "Ars Technica écrit que moins de jetons permet de moins puiser dans un quota d'utilisation ou dans les dépenses d'API, par rapport au dernier modèle Gemini léger. [s2] Les utilisateurs d'outils Gemini pourraient le remarquer, mais les chiffres sont des affirmations de Google."
+      ],
+      "expert": [
+        "Ars Technica rapporte les affirmations de Google: un score de 55 à l'Artificial Analysis Intelligence Index (cinq points de plus qu'Hydrogen), des tâches de programmation jusqu'à deux fois plus rapides, et des résultats en mode high équivalents à ceux d'Hydrogen en mode xhigh avec moins de jetons, à prix inchangés. [s2]"
+      ]
+    },
+    "seoTitle": "Google Gemini Helium : modèle d'IA plus léger",
+    "dek": "Google affirme que Helium obtient 55 à l'Artificial Analysis Intelligence Index, cinq points de plus qu'Hydrogen, à prix inchangé. Il remplacera à terme le modèle lancé un mois plus tôt.",
+    "metaDescription": "Google a lancé Gemini Helium, un modèle léger qui, selon l'entreprise, utilise moins de jetons que Gemini 4 Hydrogen, sans changement de prix…",
+    "keywords": [
+      "gemini helium",
+      "gemini 4 hydrogen",
+      "modèle d'ia léger",
+      "prix gemini",
+      "jetons ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google a lancé Gemini Helium, un modèle d'IA léger, selon Ars Technica. Le média précise qu'il finira par remplacer Gemini 4 Hydrogen, lancé un mois plus tôt, dans l'ensemble de l'écosystème d'IA de Google. [s2]",
+          "The Decoder présente Helium comme un modèle plus rapide et moins cher. Il cite la programmation, les flux de travail courants et les agents d'IA qui travaillent en parallèle comme usages. [s3]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Les deux médias rapportent le lancement et l'accent mis sur la vitesse et la baisse des coûts. [s2] [s3] Ars Technica rapporte que Google affirme que Helium obtient 55 à l'Artificial Analysis Intelligence Index, soit cinq points de plus qu'Hydrogen, et que les prix restent les mêmes. [s2]",
+          "Les sources ne donnent aucune date pour le remplacement complet d'Hydrogen. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Ars Technica écrit que moins de jetons permet de moins puiser dans un quota d'utilisation ou dans les dépenses d'API, par rapport au dernier modèle Gemini léger. [s2] Les utilisateurs d'outils Gemini pourraient le remarquer, mais les chiffres sont des affirmations de Google."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que dit Google de Gemini Helium ?",
+        "a": "Google affirme que Helium utilise moins de jetons que Gemini 4 Hydrogen à prix inchangé et obtient 55 à l'Artificial Analysis Intelligence Index, cinq points de plus qu'Hydrogen. Ce sont des affirmations de Google."
+      },
+      {
+        "q": "Quand Helium remplacera-t-il Hydrogen ?",
+        "a": "Helium remplacera à terme Gemini 4 Hydrogen dans l'ensemble de l'écosystème d'IA de Google, mais les sources ne donnent pas de date pour le remplacement complet."
+      },
+      {
+        "q": "À quoi Helium est-il destiné ?",
+        "a": "The Decoder cite la programmation, les flux de travail courants et les agents d'IA travaillant en parallèle comme usages."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 142,
+    "fr": 163
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:12:30.712Z",
+      "verdict": "done",
+      "notes": [
+        "204 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:12:45.936Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): 2, 2x, denial not in the sources: \"Those savings are Google's claim and are not yet independently shown.\".",
+        "Paragraph 3 of \"known\" has no [sN] source marker.",
+        "Too close to The Decoder's wording (\"model for coding routine workflows and ai agents that…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"at its highest reasoning setting helium matches claude opus…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"The Decoder reports that at its highest reasoning setting Helium matches Claude Opus 5.5 on that index at about a third \"",
+        "cut: \"Google also says coding tasks finish up to twice as fast, and that high mode output equals Hydrogen's xhigh mode while u\"",
+        "cut: \"The excerpt does not say who made that comparison. [s3]\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:12:53.460Z",
+      "verdict": "pass",
+      "notes": [
+        "The dek says Helium 'will gradually replace' Hydrogen, but the sources say only 'eventually' and give no timeline. Drop 'gradually' to match the sources.",
+        "The headline states the replacement as settled. Consider 'to eventually replace' or attributing the plan to Google.",
+        "The plain-language line 'the same quota should go further' projects a savings outcome from Google's unverified token claim. Attribute it to Google or Ars Technica, or soften it to 'could'.",
+        "The Decoder's claim that Helium matches Claude Opus 5.5 at about a third of the cost is absent. Either include it, attributed to The Decoder, or leave it out deliberately, since the figure is a comparison, not Google's own claim.",
+        "Stating that the speed and cost figures come from Google, and that independent tests have not yet confirmed them, is a good balance. Keep it in the body near the figures."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-19T01:13:16.657Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Les prix ne changent pas, donc un même quota devrait durer plus longtemps.\".",
+        "163 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:13:27.494Z",
+      "verdict": "done",
+      "notes": [
+        "en: Google Gemini Helium: lighter AI model replaces Hydrogen (56)",
+        "fr: Google Gemini Helium : modèle d'IA plus léger (45)",
+        "en metaDescription dropped (not in the sources: Sources)",
+        "fr metaDescription dropped (not in the sources: denial not in the sources: \"Aucune date de remplacement est donnée.\")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-19T01:13:30.231Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/orbit \"Helium\""
+      ]
+    }
+  ]
+}

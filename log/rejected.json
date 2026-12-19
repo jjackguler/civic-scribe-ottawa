@@ -1,5 +1,20 @@
 [
   {
+    "id": "dge7uj",
+    "at": "2026-12-19T01:09:59.551Z",
+    "stage": "copy",
+    "headline": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+    "reasons": [
+      "Remove the hype word \"unprecedented\".",
+      "Too close to Wired's wording (\"up to 100 million for scientists to pursue biology…\") in \"confirmed\": say it in our own words, or quote and attribute it.",
+      "Too close to The Verge's wording (\"is offering up to 100 million in grants to…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Remove the hype word \"unprecedented\".",
+      "Too close to Wired's wording (\"not everyone is excited about ai systems setting research…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to The Verge's wording (\"to analyze publicly available genomics data and suggest new…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "paw66n",
     "at": "2026-12-19T00:49:15.329Z",
     "stage": "reporter",
