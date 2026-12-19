@@ -11,6 +11,16 @@ directives file, morning Canadian AI Brief, Output watch issue).
   again each time and used 29 of the 40 daily attempts. `run.ts` now rests an event after `MAX_TRIES_PER_DAY` (2)
   starts in a UTC day (`triesToday` in `attempts.ts`).
 
+## Viral Check (19 Dec 2026, branch `claude/viral-check`)
+- `/reality-check`: fast checks on viral AI images, videos and claims. Entries are data in
+  `src/content/reality-check/<id>.json` (schema `src/lib/reality-check-schema.ts`, CI
+  `scripts/reality-check-test.ts`). Results use the ledger's five Open Desk statuses; "refuted" shows
+  as a red FALSE stamp. We name the claim, never the account; copy that calls people liars/frauds fails CI.
+- An entry goes live only when a named human editor signs `approvedBy`; `null` = draft, off the site.
+  The page, sitemap entry and menu link appear once the first entry is signed.
+- House rules apply: no politics or political figures, nothing upsetting, no faces. Front-page slot:
+  the front-page redesign thread adds it after merge.
+
 ## AI assistants (6 Dec 2026)
 - Goal: be found and cited by ChatGPT, Claude, Gemini and Perplexity. `public/robots.txt` names their
   search and training bots (OAI-SearchBot, GPTBot, Claude-SearchBot, ClaudeBot, PerplexityBot,
@@ -499,3 +509,23 @@ Spotify or Apple Podcasts yet; the owner does that.
   section bar and the full menu, and `LedgerFront` is not shown on the front page. Everything comes back on its
   own when the first OD record is committed. /ledger itself, the footer link and the Open Desk band stay.
 - Audit and plan: `AI-Broadsheet/reports/rakip-kiyas-ve-duzeltme-plani-2026-11-28.md` in the AI News project files.
+
+## Sir Jack band and 88 seconds photos (19 Dec 2026, branch `claude/sir-jack-band-88-photos`)
+- Owner: "we had great videos, show the Sir Jack Files; 88 seconds is bland, give it real images, never people".
+  Generated video is back for this series only: Sir Jack #16 and #17 are 3D cases animated with Google Flow (Veo),
+  labelled in their credits and on /sir-jack ("Sir Jack's code"). #18 (recruits lured to a war) is uploaded to
+  `media` but not listed: war stories are off the site unless the owner says otherwise.
+- Front page: `SirJackBand` (newest 4 vertical cases) sits under 88 seconds; Sir Jack cases no longer repeat
+  in the stage or its side column.
+- 88 seconds: a slide with no video of ours and no rights-cleared publisher photo gets a real topic photo from
+  `src/lib/topic-images.ts` (37 Wikimedia Commons photos, CC0/PD/CC BY/CC BY-SA, no people, 1280x720 in
+  `public/img/topics/`), picked by keywords on the English headline and text, no photo twice in one reel, with an
+  "Illustrative photo: author, licence · Wikimedia Commons" credit. The desk card is only a last fallback now.
+  Wikimedia blocks non-standard thumbnail sizes from bots: download 1280px thumbs, slowly.
+
+## Standards desk: background passages and one rewrite (28 Nov 2026, merged 19 Dec 2026)
+- The standards desk now gets our background passages (`background`), so a [bN] sentence is no longer failed as
+  "not among the sources" (it killed every Canadian compute-fund story on 27 Nov).
+- A standards failure (not the mechanical gate) gets one rewrite on its reasons (`standardsRewrite` in roles.ts:
+  attribute one party's figures, say when sources disagree, cut unsupported consequences, never add facts),
+  which must pass the copy desk's checks, then a second standards reading. Fail again and the event is turned down.
