@@ -495,6 +495,19 @@ Spotify or Apple Podcasts yet; the owner does that.
   own when the first OD record is committed. /ledger itself, the footer link and the Open Desk band stay.
 - Audit and plan: `AI-Broadsheet/reports/rakip-kiyas-ve-duzeltme-plani-2026-11-28.md` in the AI News project files.
 
+## Sir Jack band and 88 seconds photos (19 Dec 2026, branch `claude/sir-jack-band-88-photos`)
+- Owner: "we had great videos, show the Sir Jack Files; 88 seconds is bland, give it real images, never people".
+  Generated video is back for this series only: Sir Jack #16 and #17 are 3D cases animated with Google Flow (Veo),
+  labelled in their credits and on /sir-jack ("Sir Jack's code"). #18 (recruits lured to a war) is uploaded to
+  `media` but not listed: war stories are off the site unless the owner says otherwise.
+- Front page: `SirJackBand` (newest 4 vertical cases) sits under 88 seconds; Sir Jack cases no longer repeat
+  in the stage or its side column.
+- 88 seconds: a slide with no video of ours and no rights-cleared publisher photo gets a real topic photo from
+  `src/lib/topic-images.ts` (37 Wikimedia Commons photos, CC0/PD/CC BY/CC BY-SA, no people, 1280x720 in
+  `public/img/topics/`), picked by keywords on the English headline and text, no photo twice in one reel, with an
+  "Illustrative photo: author, licence · Wikimedia Commons" credit. The desk card is only a last fallback now.
+  Wikimedia blocks non-standard thumbnail sizes from bots: download 1280px thumbs, slowly.
+
 ## Standards desk: background passages and one rewrite (28 Nov 2026, merged 19 Dec 2026)
 - The standards desk now gets our background passages (`background`), so a [bN] sentence is no longer failed as
   "not among the sources" (it killed every Canadian compute-fund story on 27 Nov).
