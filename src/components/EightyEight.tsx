@@ -35,6 +35,7 @@ import {
 import type { Locale } from "@/lib/i18n";
 import { deskOf, deskOfSummary, deskLabel, type DeskId } from "@/lib/desks";
 import { NewsroomCover } from "./NewsroomCover";
+import { topicImageFor, topicImageUrl, type TopicImage } from "@/lib/topic-images";
 import type { Cover, CoverColor, CoverMotif } from "@/lib/newsroom-types";
 import {
   originalPublishable,
@@ -53,13 +54,15 @@ type Flag = "breaking" | "developing" | null;
  * What the slide shows beside the words (owner, 27 Nov 2026: "no picture, no video, it looks bad").
  * Our own explainer video on the same story first; then the newsroom piece's house cover; then a
  * photo only where the publisher's terms allow it (rights.ts keeps `image` for those alone);
- * otherwise a designed card in the desk's colours. Never another publisher's photo without leave,
- * never a generated picture.
+ * otherwise a real topic photo from our licensed library (owner, 19 Dec 2026: "88 seconds looks
+ * bland, no images"; see topic-images.ts), with its credit. The designed desk card stays only as
+ * the last fallback. Never another publisher's photo without leave, never a photo of people.
  */
 export type Visual =
   | { kind: "video"; original: Original }
   | { kind: "cover"; cover: Cover; label?: string }
-  | { kind: "photo"; url: string; outlet: string };
+  | { kind: "photo"; url: string; outlet: string }
+  | { kind: "topic"; image: TopicImage };
 
 export type Slide = {
   id: string;
@@ -76,6 +79,8 @@ export type Slide = {
   visual: Visual;
   /** Article slug (ours) or story id (watch). */
   target: { to: "/article/$slug"; slug: string } | { to: "/story/$id"; id: string };
+  /** English headline and text, used only to pick a topic photo. */
+  match?: { headline: string; text: string };
 };
 
 const COPY = {
@@ -253,6 +258,7 @@ function buildSlides(
       at: a.createdAt,
       visual: video ? { kind: "video", original: video } : { kind: "cover", cover: a.cover },
       target: { to: "/article/$slug", slug: a.slug[locale] },
+      match: { headline: a.en.headline, text: `${a.en.dek ?? ""} ${a.en.news ?? ""}` },
     };
   };
   const fromStory = (s: Story, outlets: string[], at: string, flag: Flag): Slide => {
@@ -280,6 +286,7 @@ function buildSlides(
       at,
       visual,
       target: { to: "/story/$id", id: s.id },
+      match: { headline: s.title, text: s.summary ?? "" },
     };
   };
 
@@ -330,6 +337,19 @@ function buildSlides(
     c.stories.forEach((s) => used.add(s.id));
     const lead = c.stories.find((s) => s.lang === locale) ?? c.lead;
     out.push(fromStory(lead, [...new Set(c.stories.map((s) => s.source))], c.latest, null));
+  }
+  // Every slide without our video or a publisher photo gets a topic photo, no photo twice in a reel.
+  const taken = new Set<string>();
+  for (const s of out) {
+    if (s.visual.kind !== "cover") continue;
+    const image = topicImageFor(
+      s.match?.headline ?? s.headline,
+      s.match?.text ?? s.what,
+      s.desk,
+      taken,
+    );
+    taken.add(image.id);
+    s.visual = { kind: "topic", image };
   }
   return out;
 }
@@ -820,6 +840,46 @@ function SlideVisual({
         {!compact && (
           <figcaption className="absolute bottom-0 right-0 bg-black/70 px-2 py-1 text-[0.7rem] text-white/80">
             Photo: {v.outlet}
+          </figcaption>
+        )}
+      </figure>
+    );
+  }
+
+  if (v.kind === "topic") {
+    const im = v.image;
+    return (
+      <figure className={box}>
+        <img
+          src={topicImageUrl(im)}
+          alt={compact ? "" : im.alt}
+          width={1280}
+          height={720}
+          loading="lazy"
+          decoding="async"
+          className={`h-full w-full object-cover ${active ? "eighty-drift" : ""}`}
+        />
+        {!compact && (
+          <figcaption className="absolute bottom-0 right-0 max-w-full truncate bg-black/70 px-2 py-1 text-[0.7rem] text-white/80">
+            {fr ? "Photo d'illustration : " : "Illustrative photo: "}
+            <a
+              href={im.page}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline-offset-2 hover:underline"
+            >
+              {im.author}
+            </a>
+            {", "}
+            <a
+              href={im.licenseUrl}
+              target="_blank"
+              rel="noopener noreferrer license"
+              className="underline-offset-2 hover:underline"
+            >
+              {im.license}
+            </a>
+            {" · Wikimedia Commons"}
           </figcaption>
         )}
       </figure>

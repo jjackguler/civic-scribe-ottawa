@@ -494,3 +494,16 @@ Spotify or Apple Podcasts yet; the owner does that.
   section bar and the full menu, and `LedgerFront` is not shown on the front page. Everything comes back on its
   own when the first OD record is committed. /ledger itself, the footer link and the Open Desk band stay.
 - Audit and plan: `AI-Broadsheet/reports/rakip-kiyas-ve-duzeltme-plani-2026-11-28.md` in the AI News project files.
+
+## Sir Jack band and 88 seconds photos (19 Dec 2026, branch `claude/sir-jack-band-88-photos`)
+- Owner: "we had great videos, show the Sir Jack Files; 88 seconds is bland, give it real images, never people".
+  Generated video is back for this series only: Sir Jack #16 and #17 are 3D cases animated with Google Flow (Veo),
+  labelled in their credits and on /sir-jack ("Sir Jack's code"). #18 (recruits lured to a war) is uploaded to
+  `media` but not listed: war stories are off the site unless the owner says otherwise.
+- Front page: `SirJackBand` (newest 4 vertical cases) sits under 88 seconds; Sir Jack cases no longer repeat
+  in the stage or its side column.
+- 88 seconds: a slide with no video of ours and no rights-cleared publisher photo gets a real topic photo from
+  `src/lib/topic-images.ts` (37 Wikimedia Commons photos, CC0/PD/CC BY/CC BY-SA, no people, 1280x720 in
+  `public/img/topics/`), picked by keywords on the English headline and text, no photo twice in one reel, with an
+  "Illustrative photo: author, licence · Wikimedia Commons" credit. The desk card is only a last fallback now.
+  Wikimedia blocks non-standard thumbnail sizes from bots: download 1280px thumbs, slowly.
