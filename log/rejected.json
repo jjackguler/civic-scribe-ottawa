@@ -1,5 +1,48 @@
 [
   {
+    "id": "okyrex",
+    "at": "2026-12-19T13:49:21.947Z",
+    "stage": "copy",
+    "headline": "Google Drops the Awkward Silence: Gemini Live 4 and Live Translate 4 respond more quickly than competitors",
+    "reasons": [
+      "Too close to The Batch's wording (\"new voice model can start talking in under half…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Batch's wording (\"on google s own tests both models begin speaking…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "ar1nbi",
+    "at": "2026-12-19T13:49:02.750Z",
+    "stage": "copy",
+    "headline": "OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada, Readers, U.S, denial not in the sources: \"This is the letter's opinion, not an established fact.\".",
+      "No words in ALL CAPS in the headline.",
+      "Too close to The Batch's wording (\"open models in ways that have nothing to do…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "No words in ALL CAPS in the headline.",
+      "Too close to The Batch's wording (\"the trace act introduced in congress on december 9…\") in \"dek\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "1h6my3k",
+    "at": "2026-12-19T13:48:33.393Z",
+    "stage": "reporter",
+    "headline": "Local Models’ Shrinking Footprint: Alibaba's Qwen4-32B-A3B shifts memory onto hard drive, fits on laptop",
+    "reasons": [
+      "skip: The two sources report different events: Alibaba's Qwen4 release (The Batch) and Meta's Muse Glimmer 1.5 release (The Decoder). Each is covered by a single outlet and they cannot be merged into one ev"
+    ]
+  },
+  {
+    "id": "1nboh6u",
+    "at": "2026-12-19T13:48:31.249Z",
+    "stage": "reporter",
+    "headline": "Kaleris Wins Cold Chain Award in The Supply Chainer’s 2026 Awards",
+    "reasons": [
+      "skip: Single press-release wire item about a supply chain software award. It does not mention AI, has no stated impact for people in Canada, and is mostly promotional."
+    ]
+  },
+  {
     "id": "1hf9997",
     "at": "2026-12-19T13:20:08.651Z",
     "stage": "reporter",
