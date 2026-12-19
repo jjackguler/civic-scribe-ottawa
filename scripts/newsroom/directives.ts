@@ -75,7 +75,7 @@ const int = (v: string | undefined, lo: number, hi: number): number | null => {
 };
 
 /** Reads the directives text. Never throws: a broken line keeps that setting's default and adds a warning. */
-export function parseDirectives(md: string | null, from = "newsroom/DIRECTIVES.md"): Directives {
+export function parseDirectives(md: string | null, from = "newsroom/DIRECTIVES.md", now = new Date()): Directives {
   const d = clone(DEFAULT_DIRECTIVES);
   if (md === null || !md.trim()) { d.warnings.push("directives file missing or empty: using the defaults"); return d; }
   d.from = from;
@@ -94,6 +94,13 @@ export function parseDirectives(md: string | null, from = "newsroom/DIRECTIVES.m
     const min = int(t.get("min"), 0, 50), max = int(t.get("max"), 1, 50);
     if (min === null) w.push(`daily target: min "${t.get("min") ?? ""}" is not a number from 0 to 50; using ${d.target.min}`); else d.target.min = min;
     if (max === null) w.push(`daily target: max "${t.get("max") ?? ""}" is not a number from 1 to 50; using ${d.target.max}`); else d.target.max = max;
+    // A temporary higher max with an end time (owner, 19 Dec 2026: catch up on 15-19 Dec). After `until`, the normal max applies again by itself.
+    const tmax = t.get("temporary max"), until = t.get("until");
+    if (tmax !== undefined || until !== undefined) {
+      const n = int(tmax, 1, 50), end = until ? Date.parse(until) : NaN;
+      if (n === null || Number.isNaN(end)) w.push(`daily target: "temporary max" needs a number from 1 to 50 and "until" an ISO time (2026-12-22T00:00Z); ignored`);
+      else if (now.getTime() < end) d.target.max = n;
+    }
     if (d.target.max < d.target.min) { w.push(`daily target: max ${d.target.max} is below min ${d.target.min}; using max = min`); d.target.max = d.target.min; }
   }
 
@@ -121,9 +128,9 @@ export function parseDirectives(md: string | null, from = "newsroom/DIRECTIVES.m
 
 export const DIRECTIVES_PATH = fileURLToPath(new URL("../../newsroom/DIRECTIVES.md", import.meta.url));
 
-export async function loadDirectives(path = DIRECTIVES_PATH): Promise<Directives> {
+export async function loadDirectives(path = DIRECTIVES_PATH, now = new Date()): Promise<Directives> {
   const raw = await readFile(path, "utf8").catch(() => null);
-  return parseDirectives(raw);
+  return parseDirectives(raw, undefined, now);
 }
 
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");

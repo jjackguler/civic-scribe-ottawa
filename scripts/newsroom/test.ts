@@ -349,10 +349,13 @@ test("a surname ending in -ly is a name, not an adverb (Connolly, Reilly)", () =
 });
 
 console.log("owner's directives (newsroom/DIRECTIVES.md)");
-const DIR = await loadDirectives();
+// Read as it will stand once any temporary target has ended, so the checks below stay true during one.
+const DIR = await loadDirectives(undefined, new Date("2100-01-01T00:00Z"));
+const DIR_NOW = await loadDirectives();
 test("the repository's directives file reads cleanly", () => {
   assert.equal(DIR.from, "newsroom/DIRECTIVES.md");
   assert.deepEqual(DIR.warnings, []);
+  assert.deepEqual(DIR_NOW.warnings, []);
   assert.ok(DIR.focus.length >= 3 && DIR.focus[0].keywords.includes("Canada"), JSON.stringify(DIR.focus[0]));
   assert.ok(DIR.banned.length >= 1);
   assert.deepEqual(DIR.target, { min: 3, max: 5 });
@@ -361,6 +364,12 @@ test("the repository's directives file reads cleanly", () => {
   assert.deepEqual([DIR.brief.fromHour, DIR.brief.toHour, DIR.brief.minStories, DIR.brief.maxStories], [6, 11, 3, 6]);
 });
 test("a missing file or a broken line falls back to the defaults, with a warning", () => {
+  {
+    const md = "## Daily target\n- min: 3\n- max: 5\n- temporary max: 15\n- until: 2026-12-22T00:00Z\n";
+    assert.equal(parseDirectives(md, "x", new Date("2026-12-20T12:00Z")).target.max, 15, "temporary max applies before until");
+    assert.equal(parseDirectives(md, "x", new Date("2026-12-22T00:00Z")).target.max, 5, "normal max again after until");
+    assert.ok(parseDirectives("## Daily target\n- max: 5\n- temporary max: 15\n- until: soon\n").warnings.some(x => x.includes("temporary max")), "a bad until is ignored with a warning");
+  }
   const none = parseDirectives(null);
   assert.equal(none.from, "defaults");
   assert.deepEqual(none.target, DEFAULT_DIRECTIVES.target);
