@@ -17,6 +17,8 @@ import { LedgerFront } from "@/components/Ledger";
 import { LEDGER } from "@/lib/ledger";
 import { LabsBand } from "@/components/Labs";
 import { YoungLabBand } from "@/components/YoungLab";
+import { GuidesBand } from "@/components/GuidesBand";
+import { ViralCheckBand } from "@/components/ViralCheckBand";
 import { WeekSheetBand } from "@/components/WeekSheet";
 import { EightyEight } from "@/components/EightyEight";
 import { SirJackBand } from "@/components/SirJackBand";
@@ -182,7 +184,16 @@ function Home() {
         <LiveHero slides={slides} latest={newestFirst} own={ownColumn} />
       )}
 
-      {/* The week in AI, robotics and tech: the editor's picks in the house format (docs/editorial-concept.md). */}
+      {/* Explained: the evergreen guides people search for (Search Console, Dec 2026), newest first. */}
+      <GuidesBand className="container-mw mt-12" />
+
+      {/* Viral Check: signed checks of viral AI posts (hidden while none is signed). */}
+      <ViralCheckBand className="container-mw mt-14" />
+
+      {/* Young Lab: the part of the site real readers (classrooms) use most (Cloudflare, Dec 2026), so it sits high. */}
+      <div className="mt-14"><YoungLabBand editorial /></div>
+
+      {/* The week in AI, robotics and tech: the editor's picks in the house format (docs/editorial-concept.md). Hidden when stale. */}
       <WeekSheetBand className="container-mw mt-12" />
 
       {/* Newsletter right after the week (28 Nov 2026 audit): the best AI news brands ask for the email early. */}
@@ -199,10 +210,8 @@ function Home() {
       <FromOurDesk className="container-mw mt-12" />
 
       {/* Our newsroom's summaries (the lead above is left out) and dispatches. */}
-      <NewsroomLead initial={newsroom} exclude={stageArticles.map(a => a.id)} className="container-mw mt-12" />
+      <NewsroomLead initial={newsroom} exclude={[...stageArticles, ...columnArticles].map(a => a.id)} className="container-mw mt-12" />
 
-      {/* Young Lab: the part of the site real readers (classrooms) use most. */}
-      <div className="mt-14"><YoungLabBand /></div>
       {/* Dispatches are listed only until the newsroom publishes (their pages then redirect to its articles). */}
       {articles.length === 0 && <DispatchRail initial={dispatches} className="container-mw mt-12" />}
 
@@ -241,7 +250,7 @@ function Home() {
               ))}
             </div>
             <aside className="min-w-0 grid gap-6 content-start lg:border-l lg:border-line lg:pl-8">
-              <LatestRail stories={newestFirst} fetchedAt={data?.fetchedAt} limit={6} />
+              <LatestRail stories={newestFirst.filter(s => !used.has(s.id))} fetchedAt={data?.fetchedAt} limit={6} />
               <AdSlot size="mpu" placement="home-right" />
             </aside>
           </div>
