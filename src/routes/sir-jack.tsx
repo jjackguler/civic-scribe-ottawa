@@ -113,7 +113,7 @@ function SirJackPage() {
           <ul className="font-serif text-[1.08rem] leading-relaxed list-disc pl-5 space-y-1.5">
             <li>{fr ? "Chaque nom, chiffre et citation vient d'une source nommée, listée à la fin de la vidéo." : "Every name, number and quote comes from a named source, listed at the end of the video."}</li>
             <li>{fr ? "Les estimations sont dites « environ » ; les contestations sont attribuées." : "Estimates are said as estimates; disputes are attributed."}</li>
-            <li>{fr ? "Voix synthétique d'un catalogue (jamais une voix clonée), illustrations dessinées en code : les silhouettes ne représentent pas les personnes de l'affaire." : "A stock synthetic voice (never a clone) and illustrations drawn in code: silhouettes never depict the people in the case."}</li>
+            <li>{fr ? "Voix synthétique d'un catalogue (jamais une voix clonée). Les premières affaires sont dessinées en code ; depuis le n° 16, Sir Jack est animé en 3D par IA, ce qui est indiqué sous chaque vidéo. Aucune image ne montre les personnes de l'affaire." : "A stock synthetic voice (never a clone). Early cases are drawn in code; from case #16, Sir Jack is animated in 3D with AI, and each video says so. No picture ever shows the people in the case."}</li>
             <li>{fr ? "Une erreur? Elle est corrigée en public." : "A mistake? It's corrected in public."} <Link to="/corrections" className="text-lake font-semibold hover:underline">{fr ? "Corrections" : "Corrections"}</Link></li>
           </ul>
         </div>

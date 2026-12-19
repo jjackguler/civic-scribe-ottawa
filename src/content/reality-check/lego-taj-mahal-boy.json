@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "lego-taj-mahal-boy",
+  "status": "refuted",
+  "title": {
+    "en": "No, a five-year-old didn't smash a $100,000 LEGO Taj Mahal",
+    "fr": "Non, un enfant de cinq ans n'a pas détruit un Taj Mahal LEGO de 100 000 $"
+  },
+  "claim": {
+    "en": "A video shows a boy destroying a $100,000 LEGO Taj Mahal while his mother refuses to pay.",
+    "fr": "Une vidéo montre un garçon qui détruit un Taj Mahal LEGO de 100 000 $, et sa mère refuse de payer."
+  },
+  "real": {
+    "en": "Some background shots are real footage, reused from a content creator who says it was taken without permission.",
+    "fr": "Certains plans d'arrière-plan sont réels, repris à un créateur de contenu qui dit ne pas avoir donné son accord."
+  },
+  "wrong": {
+    "en": "The story itself is AI-generated. One TikTok copy carries an \"AI-generated media\" label, and a detector pointed to a video-generation model. The clip has circulated since June 2026.",
+    "fr": "L'histoire elle-même est générée par IA. Une copie sur TikTok porte la mention « contenu généré par IA », et un détecteur a désigné un modèle de génération vidéo. La vidéo circule depuis juin 2026."
+  },
+  "firstSeen": {
+    "platform": "TikTok",
+    "date": "2026-06"
+  },
+  "sources": [
+    {
+      "name": "Lead Stories",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-5-year-old-boy-destroying-100000-dollar-lego-taj-mahal-masterpiece-it-is-ai-generated.html",
+      "independent": true
+    }
+  ],
+  "checkedAt": "2026-12-19",
+  "approvedBy": "Cem (Jack) Guler"
+}

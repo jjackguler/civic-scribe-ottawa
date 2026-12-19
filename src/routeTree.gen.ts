@@ -36,6 +36,7 @@ import { Route as PodcastRouteImport } from './routes/podcast'
 import { Route as PodcastDotxmlRouteImport } from './routes/podcast[.]xml'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as QuizRouteImport } from './routes/quiz'
+import { Route as RealityCheckRouteImport } from './routes/reality-check'
 import { Route as RssDotxmlRouteImport } from './routes/rss[.]xml'
 import { Route as SavedRouteImport } from './routes/saved'
 import { Route as SearchRouteImport } from './routes/search'
@@ -236,6 +237,11 @@ const PrivacyRoute = PrivacyRouteImport.update({
 const QuizRoute = QuizRouteImport.update({
   id: '/quiz',
   path: '/quiz',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RealityCheckRoute = RealityCheckRouteImport.update({
+  id: '/reality-check',
+  path: '/reality-check',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RssDotxmlRoute = RssDotxmlRouteImport.update({
@@ -597,6 +603,7 @@ export interface FileRoutesByFullPath {
   '/podcast.xml': typeof PodcastDotxmlRoute
   '/privacy': typeof PrivacyRoute
   '/quiz': typeof QuizRoute
+  '/reality-check': typeof RealityCheckRoute
   '/rss.xml': typeof RssDotxmlRoute
   '/saved': typeof SavedRoute
   '/search': typeof SearchRoute
@@ -692,6 +699,7 @@ export interface FileRoutesByTo {
   '/podcast.xml': typeof PodcastDotxmlRoute
   '/privacy': typeof PrivacyRoute
   '/quiz': typeof QuizRoute
+  '/reality-check': typeof RealityCheckRoute
   '/rss.xml': typeof RssDotxmlRoute
   '/saved': typeof SavedRoute
   '/search': typeof SearchRoute
@@ -788,6 +796,7 @@ export interface FileRoutesById {
   '/podcast.xml': typeof PodcastDotxmlRoute
   '/privacy': typeof PrivacyRoute
   '/quiz': typeof QuizRoute
+  '/reality-check': typeof RealityCheckRoute
   '/rss.xml': typeof RssDotxmlRoute
   '/saved': typeof SavedRoute
   '/search': typeof SearchRoute
@@ -885,6 +894,7 @@ export interface FileRouteTypes {
     | '/podcast.xml'
     | '/privacy'
     | '/quiz'
+    | '/reality-check'
     | '/rss.xml'
     | '/saved'
     | '/search'
@@ -980,6 +990,7 @@ export interface FileRouteTypes {
     | '/podcast.xml'
     | '/privacy'
     | '/quiz'
+    | '/reality-check'
     | '/rss.xml'
     | '/saved'
     | '/search'
@@ -1075,6 +1086,7 @@ export interface FileRouteTypes {
     | '/podcast.xml'
     | '/privacy'
     | '/quiz'
+    | '/reality-check'
     | '/rss.xml'
     | '/saved'
     | '/search'
@@ -1171,6 +1183,7 @@ export interface RootRouteChildren {
   PodcastDotxmlRoute: typeof PodcastDotxmlRoute
   PrivacyRoute: typeof PrivacyRoute
   QuizRoute: typeof QuizRoute
+  RealityCheckRoute: typeof RealityCheckRoute
   RssDotxmlRoute: typeof RssDotxmlRoute
   SavedRoute: typeof SavedRoute
   SearchRoute: typeof SearchRoute
@@ -1428,6 +1441,13 @@ declare module '@tanstack/react-router' {
       path: '/quiz'
       fullPath: '/quiz'
       preLoaderRoute: typeof QuizRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reality-check': {
+      id: '/reality-check'
+      path: '/reality-check'
+      fullPath: '/reality-check'
+      preLoaderRoute: typeof RealityCheckRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/rss.xml': {
@@ -1923,6 +1943,7 @@ const rootRouteChildren: RootRouteChildren = {
   PodcastDotxmlRoute: PodcastDotxmlRoute,
   PrivacyRoute: PrivacyRoute,
   QuizRoute: QuizRoute,
+  RealityCheckRoute: RealityCheckRoute,
   RssDotxmlRoute: RssDotxmlRoute,
   SavedRoute: SavedRoute,
   SearchRoute: SearchRoute,

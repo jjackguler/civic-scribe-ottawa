@@ -9,6 +9,7 @@ import { SITE } from "@/lib/site";
 import { ThemeToggle } from "./Motion";
 import { STUDIO } from "@/lib/studio";
 import { LEDGER } from "@/lib/ledger";
+import { REALITY_CHECK } from "@/lib/reality-check";
 import { localePath } from "@/lib/seo";
 import type { Bi } from "@/lib/i18n";
 
@@ -38,6 +39,7 @@ const GROUPS: { title: Bi; items: Item[] }[] = [
     title: { en: "News", fr: "Actualités" },
     items: [
       ...(LEDGER.length ? [{ label: SITE.openDesk.ledger, to: "/ledger" }] : []),
+      ...(REALITY_CHECK.length ? [{ label: { en: "Viral Check: what's true", fr: "Vérif virale : le vrai du faux" }, to: "/reality-check" }] : []),
       { label: { en: "What is Open Desk?", fr: "Qu'est-ce qu'Open Desk?" }, to: "/open-desk" },
       { label: { en: "The Open Desk manifesto", fr: "Le manifeste Open Desk" }, to: "/manifesto" },
       { label: { en: "Latest AI news", fr: "Dernières nouvelles" }, to: "/news" },
