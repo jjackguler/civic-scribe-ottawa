@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-19T00:30:00.000Z",
+ "updatedAt": "2026-12-19T16:03:41.015Z",
  "items": [
+  {
+   "id": "202612191603-the-verge-s-2026-ai-review-agents-arrive-public-anger-grows",
+   "kind": "explainer",
+   "publishedAt": "2026-12-19T16:03:41.015Z",
+   "title": "The Verge's 2026 AI review: agents arrive, public anger grows",
+   "summary": "The Verge's year-end review says AI moved from chatbots to agents while public anger grew over data centers, money and tech CEOs at the White House.",
+   "durationSec": 62,
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    }
+   ],
+   "transcript": "The Verge has published its end-of-year review of AI. It calls 2026 the year AI got better, and the backlash got worse. Senior AI reporter Hayden Field answers audience questions. The outlet says AI moved from chatbots to agents. In the outlet's telling, AI moved from chatbots to agents. The models became far more capable. The Verge says public anger grew over data centers, the money involved and tech CEOs lined up at the White House. Only The Verge's own excerpt is available. Everything here is that outlet's account, without independent confirmation. The outlet adds that a new Democratic Congress has promised to make the tech industry answer for its actions. Details of any planned legislation are not given. The hosts also made predictions about what comes next. The excerpt does not say what they are. AI got better, the backlash got worse. Sources: The Verge.",
+   "voice": "ElevenLabs (George - Warm, Captivating Storyteller)",
+   "aiImages": false,
+   "credits": "Archive photos (public domain, via Wikimedia Commons): Western Union PBX operator, 1943 (Esther Bubley). Newspaper pages (public domain, via Wikimedia Commons): The Echo, Enniscorthy, 14 August 1920; Record and Chronicle, Denton, Texas, 4 August 1910. Music: “NocturChillMach 60” by kennysvoice (CC0, Freesound). Sound effects (CC0, Freesound): megashroom, CVLTIV8R, afleetingspeck, sramse, Veridiansunrise, saturdaysoundguy, PerMagnusLindborg, buzzatsea, keweldog, BennettFilmTeacher, Squidems, toddcircle. Narration: AI voice, ElevenLabs (George - Warm, Captivating Storyteller).",
+   "origin": {
+    "kind": "newsroom",
+    "articleId": "52fpiq"
+   },
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@021b8916a259cddd93eeacb07cf45f68dba4025d/originals/files/202612191603-the-verge-s-2026-ai-review-agents-arrive-public-anger-grows.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@021b8916a259cddd93eeacb07cf45f68dba4025d/originals/files/202612191603-the-verge-s-2026-ai-review-agents-arrive-public-anger-grows.jpg"
+  },
   {
    "id": "202612180602-sir-jack-17",
    "kind": "explainer",
