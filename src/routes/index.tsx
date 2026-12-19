@@ -18,6 +18,7 @@ import { LEDGER } from "@/lib/ledger";
 import { LabsBand } from "@/components/Labs";
 import { YoungLabBand } from "@/components/YoungLab";
 import { GuidesBand } from "@/components/GuidesBand";
+import { ViralCheckBand } from "@/components/ViralCheckBand";
 import { WeekSheetBand } from "@/components/WeekSheet";
 import { EightyEight } from "@/components/EightyEight";
 import { SirJackBand } from "@/components/SirJackBand";
@@ -185,6 +186,9 @@ function Home() {
 
       {/* Explained: the evergreen guides people search for (Search Console, Dec 2026), newest first. */}
       <GuidesBand className="container-mw mt-12" />
+
+      {/* Viral Check: signed checks of viral AI posts (hidden while none is signed). */}
+      <ViralCheckBand className="container-mw mt-14" />
 
       {/* Young Lab: the part of the site real readers (classrooms) use most (Cloudflare, Dec 2026), so it sits high. */}
       <div className="mt-14"><YoungLabBand editorial /></div>
