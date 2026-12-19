@@ -1,5 +1,43 @@
 [
   {
+    "id": "8k1y3u",
+    "at": "2026-12-19T00:17:43.440Z",
+    "stage": "standards",
+    "headline": "Agentic AI is exposing the cost of Canada’s open banking delays",
+    "reasons": [
+      "The background line \"Canada's privacy law already applies to personal information entered into AI tools\" cites [b1], which is not among the supplied sources. It is an unsourced legal claim, so it breaks the rule that facts come only from the supplied sources."
+    ]
+  },
+  {
+    "id": "19dif5",
+    "at": "2026-12-19T00:17:18.315Z",
+    "stage": "standards",
+    "headline": "The business case for bringing AI computing in-house",
+    "reasons": [
+      "The headline states as fact that local AI hardware 'can cut startups' cloud costs', but the only source says Lin sees an opportunity and gives no savings evidence; the article's own unknowns section admits this.",
+      "The background section includes claims with no basis in the supplied sources: that most AI assistants have a training opt-out under 'Settings → Data controls or Privacy', and a referral to NRC IRAP. Only s1 was supplied, so these facts are unsourced.",
+      "The story rests almost entirely on a vendor's sales director promoting his company's products, and the excerpt is cut off before describing the EdgeMesa N AI+; the piece leans toward promotion rather than independent evidence."
+    ]
+  },
+  {
+    "id": "16s6i86",
+    "at": "2026-12-19T00:16:42.216Z",
+    "stage": "standards",
+    "headline": "Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving",
+    "reasons": [
+      "The 'background' section says researchers can seek AI funding through CIFAR programs and a university research office, citing [b1]. No such source is supplied and the claim is not in the BetaKit excerpt, so it is invented content."
+    ]
+  },
+  {
+    "id": "1k0nnvu",
+    "at": "2026-12-19T00:16:19.919Z",
+    "stage": "standards",
+    "headline": "Cohere breaks into AI coding with new North Code platform",
+    "reasons": [
+      "The 'background' paragraph cites an internal page ('Build with AI APIs', ref [b3]) and states what it compares (OpenAI, Gemini and Claude). Neither the page nor its content is among the supplied sources, so this is an unsourced claim, which the charter does not allow."
+    ]
+  },
+  {
     "id": "1ym4r8p",
     "at": "2026-12-15T11:38:30.781Z",
     "stage": "standards",
