@@ -1,5 +1,23 @@
 [
   {
+    "id": "yixd02",
+    "at": "2026-12-20T15:21:30.299Z",
+    "stage": "copy",
+    "headline": "Claude finds logic bugs in Rust, macOS, Caliptra and eBPF",
+    "reasons": [
+      "Not in the sources (names or numbers): TOCTOU.",
+      "Too close to geekiki.com's wording (\"blind setting with no information about the bug agentic…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to mlq.ai's wording (\"marius fleischer alex matrosov nicholas carlini and milad nasr…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to The Decoder's wording (\"previously unknown vulnerabilities in macos the linux kernel the…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to oossa.com's wording (\"the available details do not establish whether the results…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to agentic code…'s wording (\"anthropic s frontier red team published a study on…\") in \"thirty\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to geekiki.com's wording (\"when the violated invariant was supplied informal proofs reached…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to mlq.ai's wording (\"researchers marius fleischer alex matrosov nicholas carlini and milad…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to The Decoder's wording (\"in macos the linux kernel the rust compiler and…\") in \"dek\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "4laq1t",
     "at": "2026-12-20T14:31:23.171Z",
     "stage": "copy",
