@@ -1,5 +1,19 @@
 [
   {
+    "id": "umhlf",
+    "at": "2026-12-20T00:49:52.571Z",
+    "stage": "copy",
+    "headline": "OpenAI's AI agents took on more research decisions while humans lost track",
+    "reasons": [
+      "Not in the sources (names or numbers): denial not in the sources: \"They do not describe effects on the public.\".",
+      "Paragraph 3 of \"known\" has no [sN] source marker.",
+      "Paragraph 2 of \"matters\" has no [sN] source marker.",
+      "Too close to The Decoder's wording (\"openai s ai system codex made 16 times as…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Decoder's wording (\"openai s ai system codex made 16 times as…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "8hk1xo",
     "at": "2026-12-20T00:20:06.925Z",
     "stage": "copy",
