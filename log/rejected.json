@@ -1,5 +1,31 @@
 [
   {
+    "id": "1lwa4z8",
+    "at": "2026-12-20T12:21:12.185Z",
+    "stage": "copy",
+    "headline": "New study: Workers worried AI will erase their profession are more likely to justify unethical behavior and act out at work",
+    "reasons": [
+      "Not in the sources (names or numbers): Canadian, Canada.",
+      "Too close to PsyPost's wording (\"employees who worry that artificial intelligence could make their…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to PsyPost's wording (\"the pattern was strongest in industries heavily exposed to…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "wl3ihm",
+    "at": "2026-12-20T12:20:46.601Z",
+    "stage": "copy",
+    "headline": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+    "reasons": [
+      "Not in the sources (names or numbers): ChatGPT, denial not in the sources: \"According to The Decoder, it has not been peer-reviewed.\".",
+      "Paragraph 3 of \"known\" has no [sN] source marker.",
+      "Too close to The Decoder's wording (\"openai says an internal ai model has produced a…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to The Verge's wording (\"verified it would add to a growing series of…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Decoder's wording (\"a proof of the weak form of the birch…\") in \"expert\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "l2sl4v",
     "at": "2026-12-20T11:21:02.237Z",
     "stage": "copy",

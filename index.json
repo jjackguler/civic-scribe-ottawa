@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-20T10:51:06.225Z",
+  "updatedAt": "2026-12-20T12:22:14.620Z",
   "items": [
+    {
+      "id": "1le9bvo",
+      "slug": {
+        "en": "neil-lawrence-ai-rule-based-reasoning",
+        "fr": "neil-lawrence-ia-raisonnement-regles"
+      },
+      "createdAt": "2026-12-20T12:22:14.618Z",
+      "updatedAt": "2026-12-20T12:22:14.618Z",
+      "topic": "health",
+      "format": "standard",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-20T11:56:11.000Z"
+      ],
+      "storyIds": [
+        "1le9bvo"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "waves",
+        "en": {
+          "kicker": "Research view",
+          "big": "logic",
+          "small": "AI can now handle nearly all abstract reasoning"
+        },
+        "fr": {
+          "kicker": "Regard de chercheur",
+          "big": "logique",
+          "small": "l'IA gère presque tout raisonnement abstrait"
+        }
+      },
+      "words": 140,
+      "en": {
+        "headline": "Neil Lawrence of Cambridge says AI can now do nearly all rule-based reasoning",
+        "dek": "Lawrence says healthcare, education and social care are harder areas for AI, and faults governments for following science fiction, according to The Decoder.",
+        "news": "Cambridge AI researcher Neil Lawrence says AI has reached the point where it can carry out nearly all abstract, rule-based reasoning, and that the harder test is social intelligence, The Decoder reports.",
+        "matters": "The sources say nothing about direct effects on individuals. Lawrence names social intelligence, and the use of AI in healthcare, education and social care, as the real challenge."
+      },
+      "fr": {
+        "headline": "Neil Lawrence, de Cambridge : l'IA peut presque tout raisonnement fondé sur des règles",
+        "dek": "Lawrence juge plus difficiles la santé, l'éducation et les soins sociaux, et reproche aux gouvernements de suivre la science-fiction, selon The Decoder.",
+        "news": "Selon The Decoder, Neil Lawrence, chercheur en IA à Cambridge, affirme que l'IA peut désormais effectuer presque tout raisonnement abstrait fondé sur des règles, et que l'épreuve la plus difficile est l'intelligence sociale.",
+        "matters": "Les sources ne disent rien des effets directs sur les personnes. Lawrence désigne l'intelligence sociale, ainsi que l'usage de l'IA en santé, en éducation et en soins sociaux, comme le vrai défi."
+      }
+    },
     {
       "id": "denhtv",
       "slug": {

@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "id": "1le9bvo",
+  "slug": {
+    "en": "neil-lawrence-ai-rule-based-reasoning",
+    "fr": "neil-lawrence-ia-raisonnement-regles"
+  },
+  "createdAt": "2026-12-20T12:22:14.618Z",
+  "updatedAt": "2026-12-20T12:22:14.618Z",
+  "topic": "health",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+      "publishedAt": "2026-12-20T11:56:11.000Z",
+      "storyId": "1le9bvo",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "waves",
+    "en": {
+      "kicker": "Research view",
+      "big": "logic",
+      "small": "AI can now handle nearly all abstract reasoning"
+    },
+    "fr": {
+      "kicker": "Regard de chercheur",
+      "big": "logique",
+      "small": "l'IA gère presque tout raisonnement abstrait"
+    }
+  },
+  "en": {
+    "headline": "Neil Lawrence of Cambridge says AI can now do nearly all rule-based reasoning",
+    "news": "Cambridge AI researcher Neil Lawrence says AI has reached the point where it can carry out nearly all abstract, rule-based reasoning, and that the harder test is social intelligence, The Decoder reports.",
+    "thirty": [
+      "Neil Lawrence of Cambridge says AI can handle abstract, logical thinking.",
+      "He says the real challenge is social intelligence and useful care.",
+      "He says governments follow science fiction instead of real problems."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Neil Lawrence says machines can now handle \"almost any abstract deductive thinking\" that humans have done.",
+        "by": "Neil Lawrence",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Lawrence says the real challenge is social intelligence and how AI can help in healthcare, education and social care.",
+        "by": "Neil Lawrence",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Lawrence says governments indulge in a \"Situation Room complex\" and take cues from science fiction instead of tackling real problems.",
+        "by": "Neil Lawrence",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether Lawrence names specific governments or policies.",
+      "How AI could be applied in healthcare, education or social care, in his view.",
+      "What evidence he offers for his assessment."
+    ],
+    "matters": "The sources say nothing about direct effects on individuals. Lawrence names social intelligence, and the use of AI in healthcare, education and social care, as the real challenge.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A Cambridge AI researcher, Neil Lawrence, says computers can now do almost any kind of abstract, step-by-step reasoning that people have done. This is his view, as reported by The Decoder. [s1]",
+        "He says the harder question is whether AI can help with real human needs such as health, schools and social care. He says governments focus too much on science-fiction ideas. [s1]"
+      ],
+      "standard": [
+        "Neil Lawrence, a Cambridge AI researcher, has taken stock of what AI can do, according to The Decoder. The outlet says he holds that AI can now do nearly all abstract, rule-based reasoning. [s1]",
+        "The Decoder is the only outlet supplied for this event, so the account rests on its summary of his views. [s1]",
+        "No facts are confirmed by more than one outlet. The claims below are Lawrence's, as relayed by The Decoder. [s1]",
+        "The excerpt does not say which governments he means, what evidence he gives, or what he proposes. [s1]",
+        "Lawrence points to healthcare, education and social care as areas where the question of how AI can help remains. These are services many people rely on. [s1]",
+        "His criticism is that government attention goes to science-fiction scenarios rather than real problems. The sources do not say how this would change any policy. [s1]"
+      ],
+      "expert": [
+        "The Decoder reports Lawrence's view that AI can handle \"almost any abstract deductive thinking\" humans have done. He identifies social intelligence as the remaining challenge. [s1]",
+        "He describes a government \"Situation Room complex\" and cites healthcare, education and social care as areas needing real-world application. The excerpt gives no data or methods. [s1]"
+      ]
+    },
+    "seoTitle": "Neil Lawrence says AI excels at rule-based reasoning",
+    "dek": "Lawrence says healthcare, education and social care are harder areas for AI, and faults governments for following science fiction, according to The Decoder.",
+    "metaDescription": "Cambridge AI researcher Neil Lawrence says AI can handle nearly all rule-based reasoning; healthcare, education and social care remain the harder test.",
+    "keywords": [
+      "neil lawrence",
+      "ai reasoning",
+      "cambridge ai researcher",
+      "ai in healthcare and education",
+      "ai social care"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Neil Lawrence, a Cambridge AI researcher, has taken stock of what AI can do, according to The Decoder. The outlet says he holds that AI can now do nearly all abstract, rule-based reasoning. [s1]",
+          "The Decoder is the only outlet supplied for this event, so the account rests on its summary of his views. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "No facts are confirmed by more than one outlet. The claims below are Lawrence's, as relayed by The Decoder. [s1]",
+          "The excerpt does not say which governments he means, what evidence he gives, or what he proposes. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Lawrence points to healthcare, education and social care as areas where the question of how AI can help remains. These are services many people rely on. [s1]",
+          "His criticism is that government attention goes to science-fiction scenarios rather than real problems. The sources do not say how this would change any policy. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does Neil Lawrence say AI can now do?",
+        "a": "According to The Decoder, Lawrence holds that AI can now do nearly all abstract, rule-based reasoning. The Decoder is the only outlet supplied for this account."
+      },
+      {
+        "q": "Which areas does Lawrence say remain harder for AI?",
+        "a": "He points to healthcare, education and social care as areas where the question of how AI can help remains open. Many people rely on these services."
+      },
+      {
+        "q": "Which governments does he criticise, and what does he propose?",
+        "a": "The excerpt does not say which governments he means or what he proposes. It only says he faults government attention on science-fiction scenarios rather than real problems."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/ai-in-everyday-life",
+        "label": "What AI can do for your everyday life"
+      },
+      {
+        "path": "/labs/educators",
+        "label": "AI for educators and parents"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Neil Lawrence, de Cambridge : l'IA peut presque tout raisonnement fondé sur des règles",
+    "news": "Selon The Decoder, Neil Lawrence, chercheur en IA à Cambridge, affirme que l'IA peut désormais effectuer presque tout raisonnement abstrait fondé sur des règles, et que l'épreuve la plus difficile est l'intelligence sociale.",
+    "thirty": [
+      "Neil Lawrence, de Cambridge, dit que l'IA peut mener une pensée abstraite et logique.",
+      "Selon lui, le vrai défi est l'intelligence sociale et l'utilité concrète des soins.",
+      "Il affirme que les gouvernements suivent la science-fiction plutôt que les vrais problèmes."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Neil Lawrence affirme que les machines peuvent maintenant effectuer « presque toute pensée déductive abstraite » dont les humains ont été capables.",
+        "by": "Neil Lawrence",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Selon Lawrence, le vrai défi est l'intelligence sociale et la façon dont l'IA peut aider en santé, en éducation et en soins sociaux.",
+        "by": "Neil Lawrence",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Lawrence affirme que les gouvernements cèdent à un « Situation Room complex » et s'inspirent de la science-fiction plutôt que de s'attaquer aux vrais problèmes.",
+        "by": "Neil Lawrence",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "On ignore si Lawrence nomme des gouvernements ou des politiques précis.",
+      "On ignore comment l'IA pourrait, selon lui, être appliquée en santé, en éducation ou en soins sociaux.",
+      "On ignore quels éléments de preuve il avance à l'appui de son évaluation."
+    ],
+    "matters": "Les sources ne disent rien des effets directs sur les personnes. Lawrence désigne l'intelligence sociale, ainsi que l'usage de l'IA en santé, en éducation et en soins sociaux, comme le vrai défi.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Neil Lawrence, chercheur en IA à Cambridge, affirme que les ordinateurs peuvent maintenant faire presque tout le raisonnement abstrait, étape par étape, que les humains ont fait. C'est son point de vue, rapporté par The Decoder. [s1]",
+        "Selon lui, la question plus difficile est de savoir si l'IA peut répondre à de vrais besoins humains, comme la santé, les écoles et les soins sociaux. Il dit que les gouvernements s'attardent trop aux idées tirées de la science-fiction. [s1]"
+      ],
+      "standard": [
+        "Neil Lawrence, chercheur en IA à Cambridge, a fait le point sur ce que l'IA sait faire, selon The Decoder. Le média indique qu'il estime que l'IA peut désormais réaliser presque tout raisonnement abstrait fondé sur des règles. [s1]",
+        "The Decoder est le seul média fourni pour cet événement. Le récit repose donc sur son résumé des propos du chercheur. [s1]",
+        "Aucun fait n'est confirmé par plus d'un média. Les affirmations ci-dessous sont celles de Lawrence, rapportées par The Decoder. [s1]",
+        "L'extrait ne précise pas de quels gouvernements il parle, ni quelles preuves il donne, ni ce qu'il propose. [s1]",
+        "Lawrence cite la santé, l'éducation et les soins sociaux comme des domaines où la question de l'aide que l'IA peut apporter reste entière. Beaucoup de gens dépendent de ces services. [s1]",
+        "Il reproche aux gouvernements de porter leur attention sur des scénarios de science-fiction plutôt que sur les vrais problèmes. Les sources n'indiquent pas en quoi cela changerait une politique. [s1]"
+      ],
+      "expert": [
+        "The Decoder rapporte l'opinion de Lawrence selon laquelle l'IA peut traiter « presque toute pensée déductive abstraite » dont les humains ont été capables. Il désigne l'intelligence sociale comme le défi qui demeure. [s1]",
+        "Il décrit chez les gouvernements un « Situation Room complex » et cite la santé, l'éducation et les soins sociaux comme des domaines qui exigent une application concrète. L'extrait ne fournit ni données ni méthodes. [s1]"
+      ]
+    },
+    "seoTitle": "Neil Lawrence : l'IA excelle en raisonnement par règles",
+    "dek": "Lawrence juge plus difficiles la santé, l'éducation et les soins sociaux, et reproche aux gouvernements de suivre la science-fiction, selon The Decoder.",
+    "metaDescription": "Neil Lawrence, chercheur à Cambridge, dit que l'IA peut presque tout raisonnement fondé sur des règles ; santé, éducation et soins restent plus difficiles.",
+    "keywords": [
+      "neil lawrence",
+      "raisonnement ia",
+      "chercheur ia cambridge",
+      "ia santé éducation",
+      "ia soins sociaux"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Neil Lawrence, chercheur en IA à Cambridge, a fait le point sur ce que l'IA sait faire, selon The Decoder. Le média indique qu'il estime que l'IA peut désormais réaliser presque tout raisonnement abstrait fondé sur des règles. [s1]",
+          "The Decoder est le seul média fourni pour cet événement. Le récit repose donc sur son résumé des propos du chercheur. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Aucun fait n'est confirmé par plus d'un média. Les affirmations ci-dessous sont celles de Lawrence, rapportées par The Decoder. [s1]",
+          "L'extrait ne précise pas de quels gouvernements il parle, ni quelles preuves il donne, ni ce qu'il propose. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Lawrence cite la santé, l'éducation et les soins sociaux comme des domaines où la question de l'aide que l'IA peut apporter reste entière. Beaucoup de gens dépendent de ces services. [s1]",
+          "Il reproche aux gouvernements de porter leur attention sur des scénarios de science-fiction plutôt que sur les vrais problèmes. Les sources n'indiquent pas en quoi cela changerait une politique. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que dit Neil Lawrence que l'IA peut désormais faire ?",
+        "a": "Selon The Decoder, Lawrence estime que l'IA peut désormais réaliser presque tout raisonnement abstrait fondé sur des règles. The Decoder est le seul média fourni pour ce récit."
+      },
+      {
+        "q": "Quels domaines restent plus difficiles pour l'IA selon Lawrence ?",
+        "a": "Il cite la santé, l'éducation et les soins sociaux, où la question de l'aide que l'IA peut apporter reste entière. Beaucoup de gens dépendent de ces services."
+      },
+      {
+        "q": "Quels gouvernements critique-t-il, et que propose-t-il ?",
+        "a": "L'extrait ne précise ni les gouvernements visés ni ce qu'il propose. Il reproche seulement à ces gouvernements de suivre des scénarios de science-fiction plutôt que les vrais problèmes."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/ai-in-everyday-life",
+        "label": "Ce que l'IA peut faire au quotidien"
+      },
+      {
+        "path": "/labs/educators",
+        "label": "L'IA pour le personnel enseignant et les parents"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 140,
+    "fr": 155
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T12:21:20.980Z",
+      "verdict": "done",
+      "notes": [
+        "201 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T12:21:29.501Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to The Decoder's wording (\"machines can now handle almost any abstract logical thinking…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"is social intelligence and the question of how ai…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"He says the real challenge is social intelligence, and the question of how AI can actually help in healthcare, education\"",
+        "cut: \"He also says governments indulge in a \"Situation Room complex\" and prefer to take their cues from science fiction instea\"",
+        "cut: \"Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T12:21:43.359Z",
+      "verdict": "fixed",
+      "notes": [
+        "The headline states as fact that \"AI now handles abstract logic\", but the only source (s1) gives this as Lawrence's personal view, relayed by The Decoder. It is a single party's claim presented as settled.",
+        "The plain-language summary says computers \"can now do almost any kind of abstract, step-by-step reasoning\" without attribution to Lawrence, again presenting his assessment as established fact.",
+        "The matters section says Lawrence \"argues the focus should move to practical uses\", which goes beyond the excerpt, where he only names social intelligence as the remaining challenge."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T12:21:48.813Z",
+      "verdict": "pass",
+      "notes": [
+        "The story rests on one outlet (The Decoder) and says so. Keep that visible in the body, and consider noting that Lawrence's evidence and the named governments are unknown.",
+        "The headline states Lawrence's view as a plain 'says' claim. That is acceptable, but the dek should keep the attribution as close to the claim as possible.",
+        "The article says governments are 'focusing too much on science-fiction ideas'. This is Lawrence's criticism, and the sources give no government response. Say that no response was sought or supplied.",
+        "Use the source's wording ('almost any abstract, logical thinking process'). The article's 'nearly all' and 'almost any abstract, step-by-step reasoning' are close paraphrases, not exact quotes.",
+        "The 'matters' line that services 'many people rely on' is general context rather than a sourced impact. Keep it framed as context, and do not add claims about effects on individuals."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T12:21:59.726Z",
+      "verdict": "pass",
+      "notes": [
+        "155 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T12:22:10.418Z",
+      "verdict": "done",
+      "notes": [
+        "en: Neil Lawrence says AI excels at rule-based reasoning (52)",
+        "fr: Neil Lawrence : l'IA excelle en raisonnement par règles (55)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T12:22:14.618Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/waves \"logic\""
+      ]
+    }
+  ]
+}
