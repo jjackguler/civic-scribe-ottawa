@@ -1,5 +1,16 @@
 [
   {
+    "id": "27kd2i",
+    "at": "2026-12-20T13:21:03.729Z",
+    "stage": "copy",
+    "headline": "Maybe your AI setup doesn't need a whole team of agents after all",
+    "reasons": [
+      "Too close to The Decoder's wording (\"researchers at the university of cambridge and google cloud…\") in \"news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Decoder's wording (\"researchers at the university of cambridge and google cloud…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1lwa4z8",
     "at": "2026-12-20T12:21:12.185Z",
     "stage": "copy",
