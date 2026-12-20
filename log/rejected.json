@@ -1,5 +1,20 @@
 [
   {
+    "id": "l2sl4v",
+    "at": "2026-12-20T11:21:02.237Z",
+    "stage": "copy",
+    "headline": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+    "reasons": [
+      "Not in the sources (names or numbers): 14, Canada, denial not in the sources: \"Pro subscribers in Europe do not have it yet.\".",
+      "Too close to the-decoder.com's wording (\"on the screen moves the pointer clicks types and…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to The Decoder's wording (\"much faster computer control to the chatgpt macos and…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to analyticsinsight.net's wording (\"replaces repeated screenshots with live video of the screen…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 14.",
+      "Too close to the-decoder.com's wording (\"openai says skydive is more than 10 times as…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1xocq68",
     "at": "2026-12-20T01:54:57.929Z",
     "stage": "reporter",
