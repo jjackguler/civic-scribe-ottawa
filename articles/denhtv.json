@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "id": "denhtv",
+  "slug": {
+    "en": "china-world-ai-cooperation-organization-shanghai",
+    "fr": "china-world-ai-cooperation-shanghai"
+  },
+  "createdAt": "2026-12-20T10:51:06.223Z",
+  "updatedAt": "2026-12-20T10:51:06.223Z",
+  "topic": "research",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+      "publishedAt": "2026-12-20T10:35:53.000Z",
+      "storyId": "denhtv",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "network",
+    "en": {
+      "kicker": "AI cooperation",
+      "big": "300",
+      "small": "delegates attend the Shanghai launch"
+    },
+    "fr": {
+      "kicker": "Coopération en IA",
+      "big": "300",
+      "small": "délégués assistent au lancement à Shanghai"
+    }
+  },
+  "en": {
+    "headline": "China's World AI Cooperation Organization opens in Shanghai with about 300 delegates",
+    "news": "The Decoder reports that China's World AI Cooperation Organization has officially launched in Shanghai, with about 300 delegates attending and Beijing pledging support to member countries.",
+    "thirty": [
+      "China's World AI Cooperation Organization has started operating in Shanghai.",
+      "About 300 delegates attended, according to The Decoder.",
+      "Beijing pledges members help with AI training, language data and open-source work."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder says Beijing has pledged to help member countries with AI model training, language databases and an open-source ecosystem.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which countries have joined as members.",
+      "How much funding or technical support Beijing will provide.",
+      "How the organization will be governed and make decisions."
+    ],
+    "matters": "The sources say nothing about direct effects on people in Canada. What is different now is that a new China-backed body exists to offer AI support to member countries, according to one outlet.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "China has launched a new international group in Shanghai, called the World AI Cooperation Organization. About 300 delegates attended, says The Decoder. [s1]",
+        "Beijing has pledged to help member countries train AI models, build databases of language data and develop open-source tools, meaning software that anyone can use and change. [s1]"
+      ],
+      "standard": [
+        "The Decoder reports that China's \"World AI Cooperation Organization\" has officially begun operations in Shanghai. About 300 delegates attended the launch, according to the outlet. [s1]",
+        "The Decoder is the only outlet in the material provided, so none of these details has been confirmed by a second source here. [s1]",
+        "According to The Decoder, Beijing has pledged to help member countries with AI model training, language databases and an open-source ecosystem. Open-source means the software and its code are shared so others can use and adapt them. [s1]",
+        "The Decoder says the organization strengthens Beijing's standing in the Global South and offers an alternative to the Western way of governing AI. That is the outlet's assessment, not a statement from the organization. [s1]",
+        "The excerpt does not say which countries are members, what the support is worth, or how the body will be run. [s1]",
+        "The excerpt does not describe any direct effect on people in Canada or elsewhere. It points to a contest over who shapes the rules and tools of AI, with training help and shared language data offered to member countries. [s1]",
+        "Anyone following AI governance can watch for details on membership and the terms of the promised support, which the report does not yet give. [s1]"
+      ],
+      "expert": [
+        "The Decoder reports the launch of the \"World AI Cooperation Organization\" in Shanghai with about 300 delegates. Promised support covers model training, language databases and an open-source ecosystem. [s1]",
+        "The outlet frames the body as a Beijing-led alternative to Western approaches to AI governance, aimed at the Global South. This is its characterization; no charter, membership list or funding figures appear in the excerpt. [s1]"
+      ]
+    },
+    "seoTitle": "World AI Cooperation Organization opens in Shanghai",
+    "dek": "According to The Decoder, Beijing has pledged help to member countries on AI model training, language data and open-source tools. The outlet says the body strengthens China's Global South position.",
+    "metaDescription": "The Decoder reports China's World AI Cooperation Organization has begun work in Shanghai, with Beijing pledging training and open-source help to members.",
+    "keywords": [
+      "world ai cooperation organization",
+      "china ai cooperation shanghai",
+      "china ai open-source",
+      "global south ai"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Decoder reports that China's \"World AI Cooperation Organization\" has officially begun operations in Shanghai. About 300 delegates attended the launch, according to the outlet. [s1]",
+          "The Decoder is the only outlet in the material provided, so none of these details has been confirmed by a second source here. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "According to The Decoder, Beijing has pledged to help member countries with AI model training, language databases and an open-source ecosystem. Open-source means the software and its code are shared so others can use and adapt them. [s1]",
+          "The Decoder says the organization strengthens Beijing's standing in the Global South and offers an alternative to the Western way of governing AI. That is the outlet's assessment, not a statement from the organization. [s1]",
+          "The excerpt does not say which countries are members, what the support is worth, or how the body will be run. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The excerpt does not describe any direct effect on people in Canada or elsewhere. It points to a contest over who shapes the rules and tools of AI, with training help and shared language data offered to member countries. [s1]",
+          "Anyone following AI governance can watch for details on membership and the terms of the promised support, which the report does not yet give. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many delegates attended the launch?",
+        "a": "According to The Decoder, about 300 delegates attended the launch in Shanghai."
+      },
+      {
+        "q": "What support has Beijing pledged?",
+        "a": "According to The Decoder, Beijing has pledged to help member countries with AI model training, language databases and an open-source ecosystem."
+      },
+      {
+        "q": "Which countries are members?",
+        "a": "The excerpt does not say which countries are members or what the promised support is worth."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "La World AI Cooperation Organization lance ses activités à Shanghai devant quelque 300 délégués",
+    "news": "The Decoder rapporte que la World AI Cooperation Organization, soutenue par la Chine, a officiellement démarré ses activités à Shanghai. Environ 300 délégués y assistaient, et Beijing promet son appui aux pays membres.",
+    "thirty": [
+      "La World AI Cooperation Organization a commencé ses activités à Shanghai.",
+      "Environ 300 délégués étaient présents, selon The Decoder.",
+      "Beijing promet aux membres de l'aide pour l'entraînement de l'IA, les données linguistiques et le code source ouvert."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder affirme que Beijing a promis d'aider les pays membres à entraîner des modèles d'IA, à constituer des bases de données linguistiques et à développer un écosystème à code source ouvert.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quels pays ont adhéré à titre de membres.",
+      "L'ampleur du financement ou de l'aide technique que fournira Beijing.",
+      "Le mode de gouvernance de l'organisme et sa façon de prendre des décisions."
+    ],
+    "matters": "Les sources ne disent rien des effets directs pour les gens au Canada. Ce qui change, selon un seul média, c'est qu'il existe désormais un organisme appuyé par la Chine qui offre un soutien en IA aux pays membres.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "La Chine a lancé à Shanghai un nouveau groupe international, la World AI Cooperation Organization. Environ 300 délégués y assistaient, selon The Decoder. [s1]",
+        "Beijing promet d'aider les pays membres à entraîner des modèles d'IA, à bâtir des bases de données linguistiques et à développer des outils à code source ouvert, c'est-à-dire des logiciels que tout le monde peut utiliser et modifier. [s1]"
+      ],
+      "standard": [
+        "The Decoder rapporte que la «World AI Cooperation Organization» de la Chine a officiellement lancé ses activités à Shanghai. Selon le média, environ 300 délégués assistaient au lancement. [s1]",
+        "The Decoder est le seul média dans les documents fournis. Aucun de ces détails n'est donc confirmé ici par une deuxième source. [s1]",
+        "Selon The Decoder, Beijing a promis d'aider les pays membres à entraîner des modèles d'IA, à bâtir des bases de données linguistiques et à développer un écosystème à code source ouvert. Un logiciel à code source ouvert est un logiciel dont le code est partagé pour que d'autres puissent l'utiliser et l'adapter. [s1]",
+        "The Decoder affirme que l'organisme renforce la position de Beijing dans le Global South et qu'il fait contrepoids à l'approche occidentale de la gouvernance de l'IA. Il s'agit de l'évaluation du média, non d'une déclaration de l'organisme. [s1]",
+        "L'extrait ne dit pas quels pays sont membres, quelle est la valeur de l'aide promise ni comment l'organisme sera dirigé. [s1]",
+        "L'extrait ne décrit aucun effet direct sur les gens au Canada ou ailleurs. Il évoque une rivalité pour déterminer qui façonne les règles et les outils de l'IA, avec une aide à l'entraînement et des données linguistiques partagées offertes aux pays membres. [s1]",
+        "Les personnes qui suivent la gouvernance de l'IA peuvent surveiller les précisions à venir sur l'adhésion et sur les conditions de l'aide promise, que le reportage ne donne pas encore. [s1]"
+      ],
+      "expert": [
+        "The Decoder rapporte le lancement de la «World AI Cooperation Organization» à Shanghai devant environ 300 délégués. L'appui promis couvre l'entraînement de modèles, les bases de données linguistiques et un écosystème à code source ouvert. [s1]",
+        "Le média présente l'organisme comme une solution de rechange, menée par Beijing, aux approches occidentales de gouvernance de l'IA, tournée vers le Global South. C'est sa caractérisation; l'extrait ne contient ni charte, ni liste de membres, ni chiffres de financement. [s1]"
+      ]
+    },
+    "seoTitle": "World AI Cooperation Organization ouvre à Shanghai",
+    "dek": "Selon The Decoder, Beijing promet une aide aux pays membres pour l'entraînement de modèles d'IA, les bases de données linguistiques et les outils à code source ouvert. Le média dit que l'organisme renforce la position chinoise dans le Global South.",
+    "metaDescription": "Selon The Decoder, la World AI Cooperation Organization a débuté à Shanghai, avec des promesses d'aide de Beijing en entraînement et en code ouvert.",
+    "keywords": [
+      "world ai cooperation organization",
+      "chine ia coopération shanghai",
+      "ia code source ouvert chine",
+      "ia global south"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Decoder rapporte que la «World AI Cooperation Organization» de la Chine a officiellement lancé ses activités à Shanghai. Selon le média, environ 300 délégués assistaient au lancement. [s1]",
+          "The Decoder est le seul média dans les documents fournis. Aucun de ces détails n'est donc confirmé ici par une deuxième source. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Selon The Decoder, Beijing a promis d'aider les pays membres à entraîner des modèles d'IA, à bâtir des bases de données linguistiques et à développer un écosystème à code source ouvert. Un logiciel à code source ouvert est un logiciel dont le code est partagé pour que d'autres puissent l'utiliser et l'adapter. [s1]",
+          "The Decoder affirme que l'organisme renforce la position de Beijing dans le Global South et qu'il fait contrepoids à l'approche occidentale de la gouvernance de l'IA. Il s'agit de l'évaluation du média, non d'une déclaration de l'organisme. [s1]",
+          "L'extrait ne dit pas quels pays sont membres, quelle est la valeur de l'aide promise ni comment l'organisme sera dirigé. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "L'extrait ne décrit aucun effet direct sur les gens au Canada ou ailleurs. Il évoque une rivalité pour déterminer qui façonne les règles et les outils de l'IA, avec une aide à l'entraînement et des données linguistiques partagées offertes aux pays membres. [s1]",
+          "Les personnes qui suivent la gouvernance de l'IA peuvent surveiller les précisions à venir sur l'adhésion et sur les conditions de l'aide promise, que le reportage ne donne pas encore. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de délégués ont assisté au lancement ?",
+        "a": "Selon The Decoder, environ 300 délégués assistaient au lancement à Shanghai."
+      },
+      {
+        "q": "Quelle aide Beijing a-t-il promise ?",
+        "a": "Selon The Decoder, Beijing a promis d'aider les pays membres pour l'entraînement de modèles d'IA, les bases de données linguistiques et un écosystème à code source ouvert."
+      },
+      {
+        "q": "Quels pays sont membres ?",
+        "a": "L'extrait ne dit pas quels pays sont membres ni quelle est la valeur de l'aide promise."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 203,
+    "fr": 231
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T10:50:10.109Z",
+      "verdict": "done",
+      "notes": [
+        "208 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T10:50:24.459Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Readers.",
+        "Too close to The Decoder's wording (\"beijing has promised member countries help training ai models…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T10:50:27.869Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states the launch and the delegate count as fact. Attribute them to The Decoder, or add that this is a single-outlet report, to match the body text.",
+        "The 'matters' line that 'a contest over who shapes the rules and tools of AI' is under way is an interpretation. Present it as The Decoder's framing of a counterweight to Western AI governance, as the known section already does.",
+        "Say plainly in the body that the launch rests on one outlet and no official statement from the organization or Beijing is cited."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T10:50:53.214Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Organisation, Pékin, Sud.",
+        "231 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T10:51:03.743Z",
+      "verdict": "done",
+      "notes": [
+        "en: World AI Cooperation Organization opens in Shanghai (51)",
+        "fr: World AI Cooperation Organization ouvre à Shanghai (50)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T10:51:06.223Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: lake/network \"300\""
+      ]
+    }
+  ]
+}

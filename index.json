@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-19T15:20:46.693Z",
+  "updatedAt": "2026-12-20T10:51:06.225Z",
   "items": [
+    {
+      "id": "denhtv",
+      "slug": {
+        "en": "china-world-ai-cooperation-organization-shanghai",
+        "fr": "china-world-ai-cooperation-shanghai"
+      },
+      "createdAt": "2026-12-20T10:51:06.223Z",
+      "updatedAt": "2026-12-20T10:51:06.223Z",
+      "topic": "research",
+      "format": "numbers",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-20T10:35:53.000Z"
+      ],
+      "storyIds": [
+        "denhtv"
+      ],
+      "official": false,
+      "cover": {
+        "color": "lake",
+        "motif": "network",
+        "en": {
+          "kicker": "AI cooperation",
+          "big": "300",
+          "small": "delegates attend the Shanghai launch"
+        },
+        "fr": {
+          "kicker": "Coopération en IA",
+          "big": "300",
+          "small": "délégués assistent au lancement à Shanghai"
+        }
+      },
+      "words": 203,
+      "en": {
+        "headline": "China's World AI Cooperation Organization opens in Shanghai with about 300 delegates",
+        "dek": "According to The Decoder, Beijing has pledged help to member countries on AI model training, language data and open-source tools. The outlet says the body strengthens China's Global South position.",
+        "news": "The Decoder reports that China's World AI Cooperation Organization has officially launched in Shanghai, with about 300 delegates attending and Beijing pledging support to member countries.",
+        "matters": "The sources say nothing about direct effects on people in Canada. What is different now is that a new China-backed body exists to offer AI support to member countries, according to one outlet."
+      },
+      "fr": {
+        "headline": "La World AI Cooperation Organization lance ses activités à Shanghai devant quelque 300 délégués",
+        "dek": "Selon The Decoder, Beijing promet une aide aux pays membres pour l'entraînement de modèles d'IA, les bases de données linguistiques et les outils à code source ouvert. Le média dit que l'organisme renforce la position chinoise dans le Global South.",
+        "news": "The Decoder rapporte que la World AI Cooperation Organization, soutenue par la Chine, a officiellement démarré ses activités à Shanghai. Environ 300 délégués y assistaient, et Beijing promet son appui aux pays membres.",
+        "matters": "Les sources ne disent rien des effets directs pour les gens au Canada. Ce qui change, selon un seul média, c'est qu'il existe désormais un organisme appuyé par la Chine qui offre un soutien en IA aux pays membres."
+      }
+    },
     {
       "id": "52fpiq",
       "slug": {
