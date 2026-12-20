@@ -1,0 +1,411 @@
+{
+  "version": 1,
+  "id": "i83mqs",
+  "slug": {
+    "en": "pew-survey-americans-ai-advancing-too-quickly",
+    "fr": "sondage-pew-americains-ia-trop-vite"
+  },
+  "createdAt": "2026-12-20T19:22:24.737Z",
+  "updatedAt": "2026-12-20T19:22:24.737Z",
+  "topic": "society",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "pewresearch.org",
+      "title": "🤖 What we learned about AI this year",
+      "url": "https://www.pewresearch.org/newsletter/weekly-roundup/weekly-12-19-26/",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "storyId": "web-i83mqs",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "magica.com",
+      "title": "Pew survey finds Americans more negative about AI in 2026",
+      "url": "https://magica.com/news/pew-americans-ai-views-more-negative-2026",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "storyId": "web-i0s6wu",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "Pew Research Center",
+      "title": "🤖 What we learned about AI this year",
+      "url": "https://www.pewresearch.org/newsletter/weekly-roundup/weekly-12-19-26/",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "storyId": "i83mqs",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "tickernews.co",
+      "title": "U.S. worries about AI rise in 2026, Pew survey shows",
+      "url": "https://tickernews.co/views-of-ai-turn-more-negative-with-young-adults-leading-concerns/",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "storyId": "web-14hm81o",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/learn/use-ai-safely",
+      "title": {
+        "en": "Use AI safely: accuracy, privacy and scams",
+        "fr": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "signal",
+    "motif": "dots",
+    "en": {
+      "kicker": "AI survey",
+      "big": "72%",
+      "small": "of Americans say AI is advancing too quickly"
+    },
+    "fr": {
+      "kicker": "Sondage sur l'IA",
+      "big": "72 %",
+      "small": "des Américains jugent que l'IA progresse trop vite"
+    }
+  },
+  "en": {
+    "headline": "Pew survey finds more Americans say AI is advancing too quickly",
+    "news": "Pew Research Center says 72% of Americans think AI is moving too fast, a rise of 9 percentage points, while 15% say the pace is about right.",
+    "thirty": [
+      "Pew Research Center looked back at its 2026 surveys on AI.",
+      "72% of Americans say AI is advancing too quickly, up 9 points.",
+      "Tickernews.co reports 45% expect a negative effect on society in 20 years."
+    ],
+    "confirmed": [
+      {
+        "text": "72% of Americans say AI is advancing too quickly, a rise of 9 percentage points from earlier in the year, and 15% say the pace is about right.",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Pew Research Center says its surveys this year covered how Americans use chatbots and what they think of data centers.",
+        "by": "Pew Research Center",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Tickernews.co reports that 45% of Americans expect a negative impact on society over 20 years, and puts the figure at 40% earlier in 2026.",
+        "by": "tickernews.co",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether Americans support any specific limits on AI.",
+      "What policy or commercial effects the shift in opinion will have.",
+      "How people outside the United States view the pace of AI."
+    ],
+    "matters": "The surveys show growing unease among Americans about how fast AI is moving. According to magica.com, they do not show support for specific restrictions.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Pew Research Center, a group that runs public opinion surveys, says more Americans now feel AI is moving too fast. 72% say so, up 9 points this year. [s1,s3]",
+        "Tickernews.co reports that 45% expect AI to harm society over the next 20 years, up from 40%. Magica.com says the survey does not show which rules people want. [s4,s2]"
+      ],
+      "standard": [
+        "Pew Research Center published a year-end roundup of its AI research on 19 December 2026. It says Americans increasingly think AI is advancing too quickly. [s1,s3]",
+        "The roundup says 72% of Americans hold this view, a rise of 9 percentage points since earlier this year. A much smaller share, 15%, say the pace is about right. [s1,s3]",
+        "Pew says its surveys this year looked at how Americans use chatbots and what they think about data centers. [s1]",
+        "Tickernews.co reports a related figure: 45% of Americans now expect AI to have a harmful effect on society over the next 20 years, against 40% earlier in 2026. Pew's roundup, as excerpted, does not mention this figure. [s4]",
+        "Magica.com says most Americans want more control over AI. It adds that the survey does not show support for particular restrictions, and does not establish policy or commercial consequences. [s2]",
+        "The findings point to broad unease and a wish for more say over how AI is used, according to magica.com. [s2]",
+        "The sources are about Americans only. They do not show what people want done about AI. [s1,s2]",
+        "Most AI assistants have a setting to stop chats being used for training, found under Settings → Data controls or Privacy. [b1]"
+      ],
+      "expert": [
+        "Pew reports 72% saying AI is advancing too quickly (+9 points year to date) versus 15% saying the pace is about right. [s1,s3]",
+        "Tickernews.co cites 45% expecting a negative societal impact within 20 years, up from 40%. Magica.com cautions the data does not establish support for specific restrictions. [s4,s2]"
+      ]
+    },
+    "seoTitle": "Americans see AI advancing too fast, Pew survey finds",
+    "dek": "Pew Research Center says 72% of Americans think AI is advancing too quickly, up 9 points this year. Tickernews.co separately reports that 45% expect a negative impact on society over 20 years.",
+    "metaDescription": "Pew says 72% of Americans think AI is advancing too quickly, up 9 points. See what the survey covers and what it does not show.",
+    "keywords": [
+      "pew survey ai",
+      "americans ai opinion",
+      "ai advancing too quickly",
+      "public opinion ai 2026",
+      "ai data centers americans"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Pew Research Center published a year-end roundup of its AI research on 19 December 2026. It says Americans increasingly think AI is advancing too quickly. [s1,s3]",
+          "The roundup says 72% of Americans hold this view, a rise of 9 percentage points since earlier this year. A much smaller share, 15%, say the pace is about right. [s1,s3]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Pew says its surveys this year looked at how Americans use chatbots and what they think about data centers. [s1]",
+          "Tickernews.co reports a related figure: 45% of Americans now expect AI to have a harmful effect on society over the next 20 years, against 40% earlier in 2026. Pew's roundup, as excerpted, does not mention this figure. [s4]",
+          "Magica.com says most Americans want more control over AI. It adds that the survey does not show support for particular restrictions, and does not establish policy or commercial consequences. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The findings point to broad unease and a wish for more say over how AI is used, according to magica.com. [s2]",
+          "The sources are about Americans only. They do not show what people want done about AI. [s1,s2]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Most AI assistants have a setting to stop chats being used for training, found under Settings → Data controls or Privacy. [b1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What share of Americans say AI is advancing too quickly?",
+        "a": "Pew Research Center says 72% of Americans hold this view, up 9 percentage points since earlier this year, while 15% say the pace is about right."
+      },
+      {
+        "q": "What does the Tickernews.co figure say?",
+        "a": "Tickernews.co reports that 45% of Americans expect AI to have a harmful effect on society over the next 20 years, up from 40% earlier in 2026. Pew's roundup, as excerpted, does not mention this figure."
+      },
+      {
+        "q": "Does the survey show what Americans want done about AI?",
+        "a": "The sources do not show what people want done about AI. Magica.com says most Americans want more control over it, but the survey does not show support for particular restrictions."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Sondage Pew : plus d'Américains jugent que l'IA progresse trop vite",
+    "news": "Le Pew Research Center indique que 72 % des Américains trouvent que l'IA va trop vite, en hausse de 9 points de pourcentage, tandis que 15 % jugent le rythme approprié.",
+    "thirty": [
+      "Le Pew Research Center a fait le bilan de ses sondages de 2026 sur l'IA.",
+      "Selon lui, 72 % des américains jugent que l'IA avance trop vite, soit 9 points de plus.",
+      "Tickernews.co rapporte que 45 % s'attendent à un effet négatif sur la société dans 20 ans."
+    ],
+    "confirmed": [
+      {
+        "text": "72 % des Américains estiment que l'IA progresse trop rapidement, une hausse de 9 points de pourcentage depuis le début de l'année, et 15 % jugent le rythme approprié.",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Le Pew Research Center affirme que ses sondages de l'année ont porté sur l'usage des robots conversationnels par les Américains et sur leur opinion des centres de données.",
+        "by": "Pew Research Center",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Tickernews.co rapporte que 45 % des Américains s'attendent à un effet négatif de l'IA sur la société d'ici 20 ans, contre 40 % plus tôt en 2026.",
+        "by": "tickernews.co",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si les Américains appuient des limites précises à l'IA.",
+      "Quels effets politiques ou commerciaux ce changement d'opinion aura.",
+      "Comment les gens hors des États-Unis perçoivent le rythme de l'IA."
+    ],
+    "matters": "Les sondages montrent un malaise croissant chez les Américains devant la vitesse de l'IA. Selon magica.com, ils ne montrent pas d'appui à des restrictions précises.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Le Pew Research Center, un organisme qui mène des sondages d'opinion, indique que plus d'Américains trouvent que l'IA va trop vite. Ils sont 72 % à le dire, soit 9 points de plus cette année. [s1,s3]",
+        "Tickernews.co rapporte que 45 % s'attendent à ce que l'IA nuise à la société d'ici 20 ans, contre 40 % auparavant. Magica.com affirme que le sondage ne montre pas quelles règles les gens souhaitent. [s4,s2]"
+      ],
+      "standard": [
+        "Le Pew Research Center a publié le 19 décembre 2026 un bilan de fin d'année de ses recherches sur l'IA. Il affirme que les Américains jugent de plus en plus que l'IA avance trop vite. [s1,s3]",
+        "Selon ce bilan, 72 % des Américains partagent cet avis, soit 9 points de pourcentage de plus que plus tôt cette année. Une part beaucoup plus faible, 15 %, estime que le rythme est approprié. [s1,s3]",
+        "Pew indique que ses sondages de l'année ont porté sur l'usage des robots conversationnels par les Américains et sur leur opinion des centres de données. [s1]",
+        "Tickernews.co rapporte un chiffre connexe: 45 % des Américains s'attendent maintenant à ce que l'IA ait un effet nuisible sur la société au cours des 20 prochaines années, contre 40 % plus tôt en 2026. Le bilan de Pew, dans l'extrait disponible, ne mentionne pas ce chiffre. [s4]",
+        "Magica.com affirme que la plupart des Américains veulent plus de contrôle sur l'IA. Le site ajoute que le sondage ne montre pas d'appui à des restrictions particulières et n'établit pas de conséquences politiques ou commerciales. [s2]",
+        "Selon magica.com, les résultats indiquent un malaise répandu et un désir d'avoir davantage son mot à dire sur l'usage de l'IA. [s2]",
+        "Les sources portent uniquement sur les Américains. Elles ne montrent pas ce que les gens souhaitent qu'on fasse au sujet de l'IA. [s1,s2]",
+        "La plupart des assistants d'IA offrent un réglage pour empêcher que les conversations servent à l'entraînement, dans Paramètres → Données ou Confidentialité. [b1]"
+      ],
+      "expert": [
+        "Pew rapporte que 72 % jugent que l'IA avance trop rapidement (+9 points depuis le début de l'année), contre 15 % qui estiment le rythme approprié. [s1,s3]",
+        "Tickernews.co cite 45 % de répondants qui s'attendent à un effet négatif sur la société d'ici 20 ans, contre 40 % auparavant. Magica.com avertit que les données n'établissent pas d'appui à des restrictions précises. [s4,s2]"
+      ]
+    },
+    "seoTitle": "Américains jugent l'IA trop rapide, sondage Pew",
+    "dek": "Selon le Pew Research Center, 72 % des Américains estiment que l'IA avance trop rapidement, soit 9 points de plus cette année. Tickernews.co rapporte par ailleurs que 45 % prévoient un effet négatif sur la société d'ici 20 ans.",
+    "metaDescription": "Selon Pew, 72 % des Américains jugent l'IA trop rapide, en hausse de 9 points. Ce que le sondage couvre et ce qu'il ne montre pas.",
+    "keywords": [
+      "sondage pew ia",
+      "américains intelligence artificielle",
+      "rythme progrès ia",
+      "opinion publique ia",
+      "pew research ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Le Pew Research Center a publié le 19 décembre 2026 un bilan de fin d'année de ses recherches sur l'IA. Il affirme que les Américains jugent de plus en plus que l'IA avance trop vite. [s1,s3]",
+          "Selon ce bilan, 72 % des Américains partagent cet avis, soit 9 points de pourcentage de plus que plus tôt cette année. Une part beaucoup plus faible, 15 %, estime que le rythme est approprié. [s1,s3]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Pew indique que ses sondages de l'année ont porté sur l'usage des robots conversationnels par les Américains et sur leur opinion des centres de données. [s1]",
+          "Tickernews.co rapporte un chiffre connexe: 45 % des Américains s'attendent maintenant à ce que l'IA ait un effet nuisible sur la société au cours des 20 prochaines années, contre 40 % plus tôt en 2026. Le bilan de Pew, dans l'extrait disponible, ne mentionne pas ce chiffre. [s4]",
+          "Magica.com affirme que la plupart des Américains veulent plus de contrôle sur l'IA. Le site ajoute que le sondage ne montre pas d'appui à des restrictions particulières et n'établit pas de conséquences politiques ou commerciales. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Selon magica.com, les résultats indiquent un malaise répandu et un désir d'avoir davantage son mot à dire sur l'usage de l'IA. [s2]",
+          "Les sources portent uniquement sur les Américains. Elles ne montrent pas ce que les gens souhaitent qu'on fasse au sujet de l'IA. [s1,s2]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "La plupart des assistants d'IA offrent un réglage pour empêcher que les conversations servent à l'entraînement, dans Paramètres → Données ou Confidentialité. [b1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quelle part des Américains juge que l'IA avance trop vite ?",
+        "a": "Le Pew Research Center indique que 72 % des Américains partagent cet avis, soit 9 points de pourcentage de plus que plus tôt cette année, tandis que 15 % jugent le rythme approprié."
+      },
+      {
+        "q": "Que dit le chiffre de Tickernews.co ?",
+        "a": "Tickernews.co rapporte que 45 % des Américains s'attendent à un effet nuisible de l'IA sur la société au cours des 20 prochaines années, contre 40 % plus tôt en 2026. Le bilan de Pew, dans l'extrait disponible, ne mentionne pas ce chiffre."
+      },
+      {
+        "q": "Le sondage montre-t-il ce que les Américains veulent qu'on fasse de l'IA ?",
+        "a": "Les sources ne montrent pas ce que les gens souhaitent qu'on fasse au sujet de l'IA. Magica.com affirme que la plupart des Américains veulent plus de contrôle, mais le sondage ne montre pas d'appui à des restrictions particulières."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 196,
+    "fr": 237
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T19:21:17.382Z",
+      "verdict": "done",
+      "notes": [
+        "193 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T19:21:37.961Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canadians.",
+        "Too close to pewresearch.org's wording (\"up 9 percentage points from earlier this year far…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "Too close to Pew Research Center's wording (\"up 9 percentage points from earlier this year far…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "Too close to tickernews.co's wording (\"45 of americans say ai will have a somewhat…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to tickernews.co's wording (\"have a somewhat or very negative impact on society…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 1 sentence(s) that still failed:",
+        "cut: \"tickernews.co reports that 45% of Americans now expect AI to have a somewhat or very negative impact on society over the\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T19:21:54.312Z",
+      "verdict": "fixed",
+      "notes": [
+        "The headline says \"more expect harm\" as a finding, but the only source for the 45% harm figure and its rise from 40% is tickernews.co (s4). Pew's roundup (s1, s3) does not mention it, so one outlet's figure is presented as a established trend."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T19:21:59.531Z",
+      "verdict": "pass",
+      "notes": [
+        "The 45% and 40% figures rest only on tickernews.co (s4), and the Pew roundup does not mention them. The article attributes them correctly, but the dek places them next to Pew's finding. Consider giving the Tickernews figure less prominence, or saying more plainly that Pew does not report it.",
+        "The 'Most Americans want more control' point comes from magica.com (s2) alone. It is attributed correctly, but it is a secondary reading of the survey, so it should stay clearly labelled as magica.com's interpretation.",
+        "The background passage on chat-training settings (b1) has no bearing on the story. Leaving it out would keep the piece focused."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T19:22:13.585Z",
+      "verdict": "pass",
+      "notes": [
+        "237 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T19:22:22.346Z",
+      "verdict": "done",
+      "notes": [
+        "en: Americans see AI advancing too fast, Pew survey finds (53)",
+        "fr: Américains jugent l'IA trop rapide, sondage Pew (47)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T19:22:24.737Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/dots \"72%\""
+      ]
+    }
+  ]
+}

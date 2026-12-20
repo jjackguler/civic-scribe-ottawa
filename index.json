@@ -1,6 +1,63 @@
 {
-  "updatedAt": "2026-12-20T16:52:09.293Z",
+  "updatedAt": "2026-12-20T19:22:24.740Z",
   "items": [
+    {
+      "id": "i83mqs",
+      "slug": {
+        "en": "pew-survey-americans-ai-advancing-too-quickly",
+        "fr": "sondage-pew-americains-ia-trop-vite"
+      },
+      "createdAt": "2026-12-20T19:22:24.737Z",
+      "updatedAt": "2026-12-20T19:22:24.737Z",
+      "topic": "society",
+      "format": "numbers",
+      "outlets": [
+        "pewresearch.org",
+        "magica.com",
+        "Pew Research Center",
+        "tickernews.co"
+      ],
+      "times": [
+        "2026-12-19T12:00:00.000Z",
+        "2026-12-19T12:00:00.000Z",
+        "2026-12-19T12:00:00.000Z",
+        "2026-12-19T12:00:00.000Z"
+      ],
+      "storyIds": [
+        "web-i83mqs",
+        "web-i0s6wu",
+        "i83mqs",
+        "web-14hm81o"
+      ],
+      "official": false,
+      "cover": {
+        "color": "signal",
+        "motif": "dots",
+        "en": {
+          "kicker": "AI survey",
+          "big": "72%",
+          "small": "of Americans say AI is advancing too quickly"
+        },
+        "fr": {
+          "kicker": "Sondage sur l'IA",
+          "big": "72 %",
+          "small": "des Américains jugent que l'IA progresse trop vite"
+        }
+      },
+      "words": 196,
+      "en": {
+        "headline": "Pew survey finds more Americans say AI is advancing too quickly",
+        "dek": "Pew Research Center says 72% of Americans think AI is advancing too quickly, up 9 points this year. Tickernews.co separately reports that 45% expect a negative impact on society over 20 years.",
+        "news": "Pew Research Center says 72% of Americans think AI is moving too fast, a rise of 9 percentage points, while 15% say the pace is about right.",
+        "matters": "The surveys show growing unease among Americans about how fast AI is moving. According to magica.com, they do not show support for specific restrictions."
+      },
+      "fr": {
+        "headline": "Sondage Pew : plus d'Américains jugent que l'IA progresse trop vite",
+        "dek": "Selon le Pew Research Center, 72 % des Américains estiment que l'IA avance trop rapidement, soit 9 points de plus cette année. Tickernews.co rapporte par ailleurs que 45 % prévoient un effet négatif sur la société d'ici 20 ans.",
+        "news": "Le Pew Research Center indique que 72 % des Américains trouvent que l'IA va trop vite, en hausse de 9 points de pourcentage, tandis que 15 % jugent le rythme approprié.",
+        "matters": "Les sondages montrent un malaise croissant chez les Américains devant la vitesse de l'IA. Selon magica.com, ils ne montrent pas d'appui à des restrictions précises."
+      }
+    },
     {
       "id": "zn3jkj",
       "slug": {
