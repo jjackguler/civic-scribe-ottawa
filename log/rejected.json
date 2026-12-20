@@ -1,5 +1,16 @@
 [
   {
+    "id": "4laq1t",
+    "at": "2026-12-20T14:31:23.171Z",
+    "stage": "copy",
+    "headline": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+    "reasons": [
+      "Too close to The Decoder's wording (\"openai s models wrote inference code for etched chips…\") in \"news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Decoder's wording (\"openai s models wrote inference code for etched chips…\") in \"thirty\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1nt12yr",
     "at": "2026-12-20T13:50:51.722Z",
     "stage": "copy",
