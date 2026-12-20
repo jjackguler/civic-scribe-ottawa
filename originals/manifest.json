@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-19T16:03:41.015Z",
+ "updatedAt": "2026-12-20T00:04:28.543Z",
  "items": [
+  {
+   "id": "202612200004-the-verge-argues-ai-cannot-make-a-game-like-grand-theft-auto",
+   "kind": "explainer",
+   "publishedAt": "2026-12-20T00:04:28.543Z",
+   "title": "The Verge argues AI cannot make a game like Grand Theft Auto VI",
+   "summary": "In an opinion piece, The Verge says Grand Theft Auto VI stands out because people made it, and that there is no evidence AI could recreate it.",
+   "durationSec": 70,
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+    }
+   ],
+   "transcript": "The Verge has published an opinion piece on Grand Theft Auto VI and artificial intelligence. Its argument is that AI can't make a game like it. The piece appeared on December 19, 2026. It calls the game the year's biggest and most influential piece of culture. The Verge says the game is notable largely because of who made it. In its telling, people made it. The Verge says the game is a huge technical achievement. It also says the game is full of small, deliberate touches. One example: a human designer seems to have foreseen what players would do. The designer added a small reward for exploring and experimenting. The Verge says people working in AI seem to believe the technology could recreate the game with little human input. It says there is no evidence for that. This is one outlet's opinion, not findings confirmed by others. The excerpt does not name the AI people or describe their claims in detail. Human ingenuity and creativity are at the centre of this argument. Follow AI Broadsheet. Sources: The Verge.",
+   "voice": "ElevenLabs (George - Warm, Captivating Storyteller)",
+   "aiImages": false,
+   "credits": "Archive photos (public domain, via Wikimedia Commons): Max Liebermann, self-portrait at the easel, 1925. Newspaper pages (public domain, via Wikimedia Commons): The Echo, Enniscorthy, 14 August 1920; Record and Chronicle, Denton, Texas, 4 August 1910. Music: “Program Music Loop” by gerudobombshell (CC0, Freesound). Sound effects (CC0, Freesound): megashroom, CVLTIV8R, afleetingspeck, sramse, Veridiansunrise, saturdaysoundguy, PerMagnusLindborg, buzzatsea, keweldog, Squidems, BennettFilmTeacher, Spaghetto87. Narration: AI voice, ElevenLabs (George - Warm, Captivating Storyteller).",
+   "origin": {
+    "kind": "newsroom",
+    "articleId": "7s57b5"
+   },
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@c6b427df58ee26b7c85dff41dc0e4995428d7f3f/originals/files/202612200004-the-verge-argues-ai-cannot-make-a-game-like-grand-theft-auto.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@c6b427df58ee26b7c85dff41dc0e4995428d7f3f/originals/files/202612200004-the-verge-argues-ai-cannot-make-a-game-like-grand-theft-auto.jpg"
+  },
   {
    "id": "202612191603-the-verge-s-2026-ai-review-agents-arrive-public-anger-grows",
    "kind": "explainer",
