@@ -1,5 +1,28 @@
 [
   {
+    "id": "8hk1xo",
+    "at": "2026-12-20T00:20:06.925Z",
+    "stage": "copy",
+    "headline": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada.",
+      "No words in ALL CAPS in the headline.",
+      "Too close to The Batch's wording (\"to stifle open models in ways that have nothing…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "No words in ALL CAPS in the headline.",
+      "Too close to The Batch's wording (\"the trace act introduced in congress on december 9…\") in \"news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "bqfs0g",
+    "at": "2026-12-20T00:19:40.451Z",
+    "stage": "reporter",
+    "headline": "Patrick Huard : l’art vivant face à l’IA",
+    "reasons": [
+      "skip: The sources are a single three-minute Radio-Canada video listing, repeated by two aggregator pages. They give one sentence of content, too little for 120 words of real information."
+    ]
+  },
+  {
     "id": "1ybh2p",
     "at": "2026-12-19T16:19:04.130Z",
     "stage": "reporter",
