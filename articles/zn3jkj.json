@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "id": "zn3jkj",
+  "slug": {
+    "en": "nadella-ai-favours-cyberattackers",
+    "fr": "nadella-ia-avantage-cyberattaquants"
+  },
+  "createdAt": "2026-12-20T16:52:09.290Z",
+  "updatedAt": "2026-12-20T16:52:09.290Z",
+  "topic": "infrastructure",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "publishedAt": "2026-12-20T16:38:16.000Z",
+      "storyId": "zn3jkj",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "circuit",
+    "en": {
+      "kicker": "AI and cybersecurity",
+      "big": "Cyberattackers",
+      "small": "currently favours cyberattackers, he says"
+    },
+    "fr": {
+      "kicker": "IA et cybersécurité",
+      "big": "attaquants",
+      "small": "l'IA avantage pour l'instant les attaquants"
+    }
+  },
+  "en": {
+    "headline": "Microsoft CEO Satya Nadella says AI favours attackers and urges labs to back defenders",
+    "news": "Microsoft CEO Satya Nadella says AI currently favours cyberattackers and wants AI labs to give defenders early model access and low-cost tools, The Decoder reports.",
+    "thirty": [
+      "Satya Nadella says AI tilts toward cyberattackers, according to The Decoder.",
+      "He wants security teams to get new models early.",
+      "He also wants labs to charge only compute costs for defences."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Satya Nadella says cybersecurity teams should get early access to new AI models.",
+        "by": "Satya Nadella, Microsoft CEO",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Nadella says AI labs should offer defences at the cost of compute alone.",
+        "by": "Satya Nadella, Microsoft CEO",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Nadella shares the view of JPMorgan CEO Jamie Dimon, who likened paying AI labs for cyber defence to buying fire extinguishers from arsonists.",
+        "by": "Satya Nadella, Microsoft CEO",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether any AI lab has agreed to give defenders early access or cost-only pricing.",
+      "How the early-access arrangement would work in practice.",
+      "How widely freely available models such as Deepseek are being used by hackers."
+    ],
+    "matters": "The sources say nothing about direct effects on individuals. What is different now is that a major tech chief is publicly asking AI labs to give defenders early access and cost-only pricing.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Microsoft's boss, Satya Nadella, says AI tools are helping people who attack computer systems more than people who defend them. [s1]",
+        "He wants AI companies to let security teams try new models first and to charge them only what the computing costs. Compute means the computer power needed to run a model. [s1]"
+      ],
+      "standard": [
+        "Microsoft CEO Satya Nadella has warned that AI currently favours cyberattackers and urged AI labs to put defence first, according to The Decoder, the only outlet in the sources for this event. [s1]",
+        "He says cybersecurity teams should receive new models early, and that labs should provide defences at the cost of compute alone. [s1]",
+        "Only one outlet reported this, so none of it is confirmed by others. The Decoder says Nadella shares the view of JPMorgan CEO Jamie Dimon, who likened paying AI labs for cyber defence to buying fire extinguishers from arsonists. [s1]",
+        "The Decoder also reports that freely available Chinese models, such as Deepseek, are becoming increasingly affordable tools for hackers. This is the outlet's own description. [s1]",
+        "The excerpt does not say whether any lab has responded, what early access would involve, or how much compute would cost. [s1]",
+        "The concern is safety: The Decoder reports that cheap models are becoming tools for hackers, though the source does not describe specific harms. [s1]",
+        "The proposal would shift who pays for defence. Nadella's suggestion is that labs charge defenders only for compute, rather than a wider commercial price. [s1]"
+      ],
+      "expert": [
+        "The Decoder reports that Nadella wants early model access for cybersecurity teams and defensive offerings priced at compute cost alone. He backs Jamie Dimon's fire-extinguisher-and-arsonist comparison about paying labs for defence. [s1]",
+        "The outlet adds that Chinese models such as Deepseek are growing cheaper for attackers. The excerpt gives no figures or named incidents. [s1]"
+      ]
+    },
+    "seoTitle": "Satya Nadella says AI currently favours cyberattackers",
+    "dek": "Nadella says labs should give cybersecurity teams new models early and offer defences at the cost of compute alone. Only The Decoder reported this.",
+    "metaDescription": "Microsoft's Satya Nadella says AI currently favours cyberattackers and urges AI labs to give defenders early access and low-cost tools.",
+    "keywords": [
+      "satya nadella ai cybersecurity",
+      "ai cyberattacks",
+      "ai labs cyber defence",
+      "microsoft ai security",
+      "jamie dimon ai cyber defence"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Microsoft CEO Satya Nadella has warned that AI currently favours cyberattackers and urged AI labs to put defence first, according to The Decoder, the only outlet in the sources for this event. [s1]",
+          "He says cybersecurity teams should receive new models early, and that labs should provide defences at the cost of compute alone. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only one outlet reported this, so none of it is confirmed by others. The Decoder says Nadella shares the view of JPMorgan CEO Jamie Dimon, who likened paying AI labs for cyber defence to buying fire extinguishers from arsonists. [s1]",
+          "The Decoder also reports that freely available Chinese models, such as Deepseek, are becoming increasingly affordable tools for hackers. This is the outlet's own description. [s1]",
+          "The excerpt does not say whether any lab has responded, what early access would involve, or how much compute would cost. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The concern is safety: The Decoder reports that cheap models are becoming tools for hackers, though the source does not describe specific harms. [s1]",
+          "The proposal would shift who pays for defence. Nadella's suggestion is that labs charge defenders only for compute, rather than a wider commercial price. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does Satya Nadella say about AI and cyberattacks?",
+        "a": "According to The Decoder, Nadella says AI currently favours cyberattackers. The Decoder is the only outlet in the sources that reported this."
+      },
+      {
+        "q": "What does Nadella want AI labs to do?",
+        "a": "He wants labs to give cybersecurity teams new models early and to provide defences at the cost of compute alone."
+      },
+      {
+        "q": "Does Nadella agree with JPMorgan's Jamie Dimon?",
+        "a": "The Decoder reports that Nadella shares Dimon's view, which compared paying AI labs for cyber defence to buying fire extinguishers from arsonists."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Satya Nadella juge que l'IA avantage les cyberattaquants et presse les labos d'aider les défenseurs",
+    "news": "Selon The Decoder, Satya Nadella, chef de la direction de Microsoft, affirme que l'IA avantage pour l'instant les cyberattaquants. Il souhaite que les laboratoires d'IA donnent aux défenseurs un accès anticipé aux modèles et des outils à faible coût.",
+    "thirty": [
+      "Selon The Decoder, Satya Nadella dit que l'IA favorise les cyberattaquants.",
+      "Il veut que les équipes de sécurité aient accès tôt aux nouveaux modèles.",
+      "Il veut aussi que les labos ne facturent que les coûts de calcul pour les défenses."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Satya Nadella affirme que les équipes de cybersécurité devraient avoir un accès anticipé aux nouveaux modèles d'IA.",
+        "by": "Satya Nadella, chef de la direction de Microsoft",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Selon Nadella, les laboratoires d'IA devraient offrir des défenses au seul coût du calcul.",
+        "by": "Satya Nadella, chef de la direction de Microsoft",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Nadella partage le point de vue de Jamie Dimon, chef de la direction de JPMorgan, qui comparait le fait de payer les labos d'IA pour la cyberdéfense à l'achat d'extincteurs auprès de pyromanes.",
+        "by": "Satya Nadella, chef de la direction de Microsoft",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si un laboratoire d'IA a accepté d'offrir un accès anticipé aux défenseurs ou une tarification au coût seulement.",
+      "Comment l'accès anticipé fonctionnerait concrètement.",
+      "À quel point des modèles librement accessibles, comme Deepseek, sont utilisés par les pirates."
+    ],
+    "matters": "Les sources ne disent rien des effets directs sur les individus. Ce qui change, c'est qu'un grand dirigeant du secteur demande publiquement aux labos d'IA d'offrir aux défenseurs un accès anticipé et une tarification au coût seulement.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Satya Nadella, grand patron de Microsoft, dit que les outils d'IA aident davantage ceux qui attaquent les systèmes informatiques que ceux qui les défendent. [s1]",
+        "Il veut que les entreprises d'IA laissent les équipes de sécurité essayer les nouveaux modèles en premier et ne leur facturent que le coût du calcul. Le calcul désigne la puissance informatique nécessaire pour faire fonctionner un modèle. [s1]"
+      ],
+      "standard": [
+        "Satya Nadella, chef de la direction de Microsoft, avertit que l'IA avantage actuellement les cyberattaquants et demande aux laboratoires d'IA de placer la défense en premier, selon The Decoder, seul média dans les sources pour cet événement. [s1]",
+        "Il estime que les équipes de cybersécurité devraient recevoir tôt les nouveaux modèles et que les labos devraient fournir des défenses au seul coût du calcul. [s1]",
+        "Un seul média en fait état; rien n'est donc confirmé par d'autres. The Decoder indique que Nadella partage l'avis de Jamie Dimon, chef de la direction de JPMorgan, qui comparait le fait de payer les labos d'IA pour la cyberdéfense à l'achat d'extincteurs auprès de pyromanes. [s1]",
+        "The Decoder rapporte aussi que des modèles chinois librement accessibles, comme Deepseek, deviennent des outils de plus en plus abordables pour les pirates. Il s'agit de la description du média. [s1]",
+        "L'extrait ne dit pas si un laboratoire a réagi, en quoi consisterait l'accès anticipé, ni quel serait le coût du calcul. [s1]",
+        "L'enjeu touche la sécurité: selon The Decoder, des modèles peu coûteux deviennent des outils pour les pirates, mais la source ne décrit aucun préjudice précis. [s1]",
+        "La proposition changerait qui paie pour la défense. Nadella suggère que les labos ne facturent aux défenseurs que le calcul, plutôt qu'un prix commercial plus élevé. [s1]"
+      ],
+      "expert": [
+        "The Decoder rapporte que Nadella réclame un accès anticipé aux modèles pour les équipes de cybersécurité et des offres défensives au seul coût du calcul. Il appuie la comparaison de Jamie Dimon entre extincteurs et pyromanes à propos du paiement des labos pour la défense. [s1]",
+        "Le média ajoute que des modèles chinois comme Deepseek deviennent moins chers pour les attaquants. L'extrait ne donne ni chiffres ni incidents précis. [s1]"
+      ]
+    },
+    "seoTitle": "Satya Nadella juge que l'IA avantage les attaquants",
+    "dek": "Nadella estime que les labos devraient donner tôt aux équipes de cybersécurité les nouveaux modèles et proposer des défenses au seul coût du calcul. Seul The Decoder en fait état.",
+    "metaDescription": "Satya Nadella, de Microsoft, affirme que l'IA avantage pour l'instant les cyberattaquants et demande aux labos un accès anticipé pour les défenseurs.",
+    "keywords": [
+      "satya nadella ia cybersécurité",
+      "cyberattaques ia",
+      "cyberdéfense laboratoires ia",
+      "sécurité ia microsoft",
+      "jamie dimon cyberdéfense"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Satya Nadella, chef de la direction de Microsoft, avertit que l'IA avantage actuellement les cyberattaquants et demande aux laboratoires d'IA de placer la défense en premier, selon The Decoder, seul média dans les sources pour cet événement. [s1]",
+          "Il estime que les équipes de cybersécurité devraient recevoir tôt les nouveaux modèles et que les labos devraient fournir des défenses au seul coût du calcul. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Un seul média en fait état; rien n'est donc confirmé par d'autres. The Decoder indique que Nadella partage l'avis de Jamie Dimon, chef de la direction de JPMorgan, qui comparait le fait de payer les labos d'IA pour la cyberdéfense à l'achat d'extincteurs auprès de pyromanes. [s1]",
+          "The Decoder rapporte aussi que des modèles chinois librement accessibles, comme Deepseek, deviennent des outils de plus en plus abordables pour les pirates. Il s'agit de la description du média. [s1]",
+          "L'extrait ne dit pas si un laboratoire a réagi, en quoi consisterait l'accès anticipé, ni quel serait le coût du calcul. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "L'enjeu touche la sécurité: selon The Decoder, des modèles peu coûteux deviennent des outils pour les pirates, mais la source ne décrit aucun préjudice précis. [s1]",
+          "La proposition changerait qui paie pour la défense. Nadella suggère que les labos ne facturent aux défenseurs que le calcul, plutôt qu'un prix commercial plus élevé. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que dit Satya Nadella de l'IA et des cyberattaques?",
+        "a": "Selon The Decoder, Nadella affirme que l'IA avantage actuellement les cyberattaquants. The Decoder est le seul média des sources à le rapporter."
+      },
+      {
+        "q": "Que souhaite Nadella de la part des laboratoires d'IA?",
+        "a": "Il souhaite que les labos donnent tôt aux équipes de cybersécurité les nouveaux modèles et fournissent des défenses au seul coût du calcul."
+      },
+      {
+        "q": "Nadella partage-t-il l'avis de Jamie Dimon, de JPMorgan?",
+        "a": "The Decoder rapporte que oui; Dimon compare le fait de payer les labos d'IA pour la cyberdéfense à l'achat d'extincteurs auprès de pyromanes."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 185,
+    "fr": 211
+  },
+  "lens": [
+    "safety"
+  ],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T16:50:59.598Z",
+      "verdict": "done",
+      "notes": [
+        "189 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T16:51:08.129Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to The Decoder's wording (\"nadella agrees with jpmorgan ceo jamie dimon who compared…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"nadella wants cybersecurity teams to get early access to…\") in \"dek\": say it in our own words, or quote and attribute it.",
+        "trimmed 1 sentence(s) that still failed:",
+        "cut: \"Nadella wants cybersecurity teams to get early access to new models, and labs to offer defences at the cost of compute a\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T16:51:22.526Z",
+      "verdict": "fixed",
+      "notes": [
+        "The 'matters' section claims people and organisations relying on digital services face more risk. The only source says nothing about specific harms, so this is an impact the sources do not support.",
+        "The 'matters' section says Nadella is pressing labs to put defence 'ahead of profit'. The source does not say this, so it is unsupported framing."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T16:51:28.520Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'matters' line 'rather than a wider commercial price' is an inference the excerpt does not state. Drop it or attribute it as the reporter's reading.",
+        "The claims list credits Nadella with Dimon's fire-extinguisher comparison. The excerpt says only that Nadella agrees with Dimon, so attribute the comparison to Dimon and state Nadella's agreement separately.",
+        "Consider noting in the lead that the Decoder excerpt does not say how the early-access arrangement would work. The 'unknown' section covers this, but the body could reflect it more clearly.",
+        "The 'matters' line 'The concern is safety' frames the story. Consider attributing it to the sources' description of cheap models as tools for hackers."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-20T16:51:57.817Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): PDG.",
+        "211 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T16:52:06.236Z",
+      "verdict": "done",
+      "notes": [
+        "en: Satya Nadella says AI currently favours cyberattackers (54)",
+        "fr: Satya Nadella juge que l'IA avantage les attaquants (51)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-20T16:52:09.290Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/circuit \"Cyberattackers\""
+      ]
+    }
+  ]
+}

@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-20T12:22:14.620Z",
+  "updatedAt": "2026-12-20T16:52:09.293Z",
   "items": [
+    {
+      "id": "zn3jkj",
+      "slug": {
+        "en": "nadella-ai-favours-cyberattackers",
+        "fr": "nadella-ia-avantage-cyberattaquants"
+      },
+      "createdAt": "2026-12-20T16:52:09.290Z",
+      "updatedAt": "2026-12-20T16:52:09.290Z",
+      "topic": "infrastructure",
+      "format": "standard",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-20T16:38:16.000Z"
+      ],
+      "storyIds": [
+        "zn3jkj"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "circuit",
+        "en": {
+          "kicker": "AI and cybersecurity",
+          "big": "Cyberattackers",
+          "small": "currently favours cyberattackers, he says"
+        },
+        "fr": {
+          "kicker": "IA et cybersécurité",
+          "big": "attaquants",
+          "small": "l'IA avantage pour l'instant les attaquants"
+        }
+      },
+      "words": 185,
+      "en": {
+        "headline": "Microsoft CEO Satya Nadella says AI favours attackers and urges labs to back defenders",
+        "dek": "Nadella says labs should give cybersecurity teams new models early and offer defences at the cost of compute alone. Only The Decoder reported this.",
+        "news": "Microsoft CEO Satya Nadella says AI currently favours cyberattackers and wants AI labs to give defenders early model access and low-cost tools, The Decoder reports.",
+        "matters": "The sources say nothing about direct effects on individuals. What is different now is that a major tech chief is publicly asking AI labs to give defenders early access and cost-only pricing."
+      },
+      "fr": {
+        "headline": "Satya Nadella juge que l'IA avantage les cyberattaquants et presse les labos d'aider les défenseurs",
+        "dek": "Nadella estime que les labos devraient donner tôt aux équipes de cybersécurité les nouveaux modèles et proposer des défenses au seul coût du calcul. Seul The Decoder en fait état.",
+        "news": "Selon The Decoder, Satya Nadella, chef de la direction de Microsoft, affirme que l'IA avantage pour l'instant les cyberattaquants. Il souhaite que les laboratoires d'IA donnent aux défenseurs un accès anticipé aux modèles et des outils à faible coût.",
+        "matters": "Les sources ne disent rien des effets directs sur les individus. Ce qui change, c'est qu'un grand dirigeant du secteur demande publiquement aux labos d'IA d'offrir aux défenseurs un accès anticipé et une tarification au coût seulement."
+      }
+    },
     {
       "id": "1le9bvo",
       "slug": {
