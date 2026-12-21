@@ -1,0 +1,432 @@
+{
+  "version": 1,
+  "id": "4q2ygm",
+  "slug": {
+    "en": "peterson-technology-partners-workplace-award",
+    "fr": "peterson-technology-partners-prix-milieu-travail"
+  },
+  "createdAt": "2026-12-21T04:23:59.960Z",
+  "updatedAt": "2026-12-21T04:23:59.960Z",
+  "topic": "applications",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "GlobeNewswire",
+      "title": "Peterson Technology Partners Named One of America’s Best Workplaces for 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/20/3424829/0/en/peterson-technology-partners-named-one-of-america-s-best-workplaces-for-2027.html",
+      "publishedAt": "2026-12-20T19:54:00.000Z",
+      "storyId": "4q2ygm",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/learn/small-business-first-steps",
+      "title": {
+        "en": "AI for small business: five first steps",
+        "fr": "L'IA pour les petites entreprises : cinq premiers pas"
+      }
+    },
+    {
+      "key": "b3",
+      "path": "/learn/use-ai-safely",
+      "title": {
+        "en": "Use AI safely: accuracy, privacy and scams",
+        "fr": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "spruce",
+    "motif": "rings",
+    "en": {
+      "kicker": "Workplace awards",
+      "big": "Award",
+      "small": "company says it was named a best workplace"
+    },
+    "fr": {
+      "kicker": "Milieu de travail",
+      "big": "Prix",
+      "small": "dit avoir été nommée meilleur milieu de travail"
+    }
+  },
+  "en": {
+    "headline": "Peterson Technology Partners says Best Companies Group named it a 2027 Best Workplace",
+    "news": "Peterson Technology Partners says in a news release that Best Companies Group named it one of America's Best Workplaces for 2027, and it describes its AI tools.",
+    "thirty": [
+      "Peterson Technology Partners says it earned a Best Companies Group workplace award.",
+      "The company says AI agents support its recruiting, outreach and sales work.",
+      "Only the company's own release describes the award and the tools."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Peterson Technology Partners says Best Companies Group named it one of America's Best Workplaces for 2027, as it nears its 29th anniversary.",
+        "by": "Peterson Technology Partners",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Peterson Technology Partners says its AI agent Rebecca assists its technical recruiters, and its AI agent Olivia handles voice AI outreach.",
+        "by": "Peterson Technology Partners",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Peterson Technology Partners says its newest tool, Neo, is an AI revenue platform that pairs external market buying signals with internal account intelligence.",
+        "by": "Peterson Technology Partners",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Founder and CEO Nick Shah says the recognition reflects the company's culture and the collaboration at its heart.",
+        "by": "Nick Shah, Peterson Technology Partners",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether any outlet other than the company has confirmed the award.",
+      "How the AI tools affect recruiters' jobs or candidates' experience.",
+      "How many organizations were evaluated for the award."
+    ],
+    "matters": "The sources say nothing about effects on workers or job seekers. The release shows one staffing firm using AI agents in recruiting and outreach while saying human expertise still matters.",
+    "timeline": [
+      {
+        "when": "December 20, 2026",
+        "text": "PTP announces the award in a GlobeNewswire release.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "A staffing company says it won an award for being a good place to work. It made the announcement in its own news release. [s1]",
+        "The company also says it uses AI agents, which are software helpers that do tasks on their own. One helps recruiters, one makes voice calls, and one looks for sales signals. [s1]"
+      ],
+      "standard": [
+        "Peterson Technology Partners (PTP), based in Park Ridge, says it has been named one of America's Best Workplaces for 2027 by Best Companies Group. The company made the announcement in a news release distributed by GlobeNewswire on December 20, 2026. [s1]",
+        "PTP describes itself as an AI-first global IT staffing, consulting and technology solutions company. [s1]",
+        "Only the company's own release reports this news, so nothing here is independently confirmed. The release says the award recognizes workplace culture and employment practices. It says the evaluation draws on earlier Best Companies Group recognitions, employee feedback, company policies, practices and demographics. [s1]",
+        "PTP says the honour adds to earlier workplace awards. It lists Crain's Best Places to Work in Chicago for five years in a row, a Great Place To Work certification, and Best of Staffing awards. [s1]",
+        "Nick Shah, PTP's founder and CEO, says in the release that the recognition reflects the culture behind the firm's work of connecting talented people with opportunities. [s1]",
+        "The release also describes PTP's AI tools. It says Rebecca assists technical recruiters, Olivia handles voice AI outreach, and Neo is an AI revenue platform that matches market buying signals with internal account intelligence. PTP says it still stresses human expertise and strong partnerships. [s1]",
+        "The excerpt does not say how the award rankings were set or how many firms were compared. [s1]",
+        "For people who work in or deal with recruiting, the release shows AI agents being used in parts of the job, such as recruiter support and outreach. PTP says people remain central to its approach. [s1]",
+        "The sources give no evidence on how these tools affect workers or candidates. Readers should treat the claims as the company's own. [s1]",
+        "Small teams weighing similar tools can start by listing repetitive tasks. [b1]",
+        "Scammers can copy a voice from a short clip, so it helps to hang up and call back on a known number if a call asks for urgent money. [b3]"
+      ],
+      "expert": [
+        "The release, issued by PTP via GlobeNewswire, names Best Companies Group as the awarding body for America's Best Workplaces for 2027. It says the process builds on prior Best Companies Group recognitions and weighs employee feedback, policies, practices and demographics across company-size groupings. [s1]",
+        "PTP lists Rebecca (recruitment agent), Olivia (voice AI outreach) and Neo (an AI revenue platform combining external buying signals with internal account intelligence). It also says it partners with companies on AI automation. [s1]"
+      ]
+    },
+    "seoTitle": "Peterson Technology Partners named a 2027 Best Workplace",
+    "dek": "The IT staffing firm says it was named one of America's Best Workplaces for 2027. In a news release, it also describes AI agents it uses in recruiting, outreach and sales.",
+    "metaDescription": "Peterson Technology Partners says Best Companies Group named it a 2027 Best Workplace. Only the company's own release reports this, so it is unconfirmed.",
+    "keywords": [
+      "peterson technology partners",
+      "best workplaces 2027",
+      "best companies group",
+      "ai staffing firm",
+      "it staffing park ridge"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Peterson Technology Partners (PTP), based in Park Ridge, says it has been named one of America's Best Workplaces for 2027 by Best Companies Group. The company made the announcement in a news release distributed by GlobeNewswire on December 20, 2026. [s1]",
+          "PTP describes itself as an AI-first global IT staffing, consulting and technology solutions company. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only the company's own release reports this news, so nothing here is independently confirmed. The release says the award recognizes workplace culture and employment practices. It says the evaluation draws on earlier Best Companies Group recognitions, employee feedback, company policies, practices and demographics. [s1]",
+          "PTP says the honour adds to earlier workplace awards. It lists Crain's Best Places to Work in Chicago for five years in a row, a Great Place To Work certification, and Best of Staffing awards. [s1]",
+          "Nick Shah, PTP's founder and CEO, says in the release that the recognition reflects the culture behind the firm's work of connecting talented people with opportunities. [s1]",
+          "The release also describes PTP's AI tools. It says Rebecca assists technical recruiters, Olivia handles voice AI outreach, and Neo is an AI revenue platform that matches market buying signals with internal account intelligence. PTP says it still stresses human expertise and strong partnerships. [s1]",
+          "The excerpt does not say how the award rankings were set or how many firms were compared. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who work in or deal with recruiting, the release shows AI agents being used in parts of the job, such as recruiter support and outreach. PTP says people remain central to its approach. [s1]",
+          "The sources give no evidence on how these tools affect workers or candidates. Readers should treat the claims as the company's own. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Small teams weighing similar tools can start by listing repetitive tasks. [b1]",
+          "Scammers can copy a voice from a short clip, so it helps to hang up and call back on a known number if a call asks for urgent money. [b3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who gave Peterson Technology Partners the award?",
+        "a": "The company says Best Companies Group named it one of America's Best Workplaces for 2027, according to its news release."
+      },
+      {
+        "q": "Has the award been independently confirmed?",
+        "a": "No. Only the company's own release reports this news, so nothing in the article is independently confirmed."
+      },
+      {
+        "q": "Which AI tools does the company describe?",
+        "a": "The release says Rebecca assists technical recruiters, Olivia handles voice AI outreach, and Neo is an AI revenue platform. The company says it still stresses human expertise."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/work",
+        "label": "AI at work"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Peterson Technology Partners affirme figurer parmi les meilleurs milieux de travail 2027",
+    "news": "Peterson Technology Partners affirme, dans un communiqué, que Best Companies Group l'a nommée parmi les meilleurs milieux de travail d'Amérique pour 2027, et elle présente ses outils d'IA.",
+    "thirty": [
+      "Peterson Technology Partners dit avoir reçu un prix de Best Companies Group pour son milieu de travail.",
+      "L'entreprise affirme que des agents d'IA soutiennent son recrutement, sa sollicitation et ses ventes.",
+      "Seul le communiqué de l'entreprise décrit le prix et les outils."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Peterson Technology Partners affirme que Best Companies Group l'a nommée parmi les meilleurs milieux de travail d'Amérique pour 2027, alors qu'elle approche de son 29e anniversaire.",
+        "by": "Peterson Technology Partners",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Peterson Technology Partners affirme que son agent d'IA Rebecca assiste ses recruteurs techniques et que son agent d'IA Olivia s'occupe de la sollicitation par IA vocale.",
+        "by": "Peterson Technology Partners",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Peterson Technology Partners affirme que son outil le plus récent, Neo, est une plateforme de revenus fondée sur l'IA, qui associe les signaux d'achat du marché externe aux renseignements internes sur les comptes.",
+        "by": "Peterson Technology Partners",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Le fondateur et chef de la direction, Nick Shah, affirme que cette reconnaissance reflète la culture de l'entreprise et la collaboration qui en est le cœur.",
+        "by": "Nick Shah, Peterson Technology Partners",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si un média autre que l'entreprise a confirmé le prix.",
+      "L'effet de ces outils d'IA sur le travail des recruteurs ou sur l'expérience des candidats.",
+      "Le nombre d'organisations évaluées pour ce prix."
+    ],
+    "matters": "Les sources ne disent rien des effets sur les travailleurs ou les personnes en recherche d'emploi. Le communiqué montre une firme de recrutement qui utilise des agents d'IA tout en soutenant que l'expertise humaine demeure importante.",
+    "timeline": [
+      {
+        "when": "20 décembre 2026",
+        "text": "PTP annonce le prix dans un communiqué de GlobeNewswire.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Une entreprise de recrutement dit avoir reçu un prix pour la qualité de son milieu de travail. Elle l'a annoncé dans son propre communiqué. [s1]",
+        "Elle affirme aussi utiliser des agents d'IA, c'est-à-dire des logiciels qui accomplissent des tâches de façon autonome. L'un aide les recruteurs, un autre fait des appels vocaux et un troisième repère des signaux de vente. [s1]"
+      ],
+      "standard": [
+        "Peterson Technology Partners (PTP), établie à Park Ridge, affirme avoir été nommée parmi les meilleurs milieux de travail d'Amérique pour 2027 par Best Companies Group. L'entreprise a fait cette annonce dans un communiqué diffusé par GlobeNewswire le 20 décembre 2026. [s1]",
+        "PTP se décrit comme une entreprise mondiale de recrutement en TI, de services-conseils et de solutions technologiques axée d'abord sur l'IA. [s1]",
+        "Seul le communiqué de l'entreprise rapporte cette nouvelle; rien ici n'est confirmé de façon indépendante. Selon le communiqué, le prix souligne la culture de travail et les pratiques d'emploi. L'évaluation s'appuie sur des reconnaissances antérieures de Best Companies Group, sur les commentaires des employés, ainsi que sur les politiques, les pratiques et les données démographiques de l'entreprise. [s1]",
+        "PTP indique que cette distinction s'ajoute à d'autres prix de milieu de travail. Elle cite Crain's Best Places to Work in Chicago cinq années de suite, une certification Great Place To Work et des prix Best of Staffing. [s1]",
+        "Nick Shah, fondateur et chef de la direction de PTP, affirme dans le communiqué que cette reconnaissance reflète la culture qui soutient le travail de la firme, soit de mettre en relation des gens de talent et des occasions. [s1]",
+        "Le communiqué décrit aussi les outils d'IA de PTP. Rebecca assisterait les recruteurs techniques, Olivia s'occuperait de la sollicitation par IA vocale, et Neo serait une plateforme de revenus fondée sur l'IA qui associe les signaux d'achat du marché aux renseignements internes sur les comptes. PTP dit continuer d'insister sur l'expertise humaine et les partenariats solides. [s1]",
+        "L'extrait ne précise pas comment le classement du prix a été établi ni combien d'entreprises ont été comparées. [s1]",
+        "Pour les gens qui travaillent en recrutement ou qui y ont affaire, le communiqué montre des agents d'IA utilisés dans certaines tâches, comme le soutien aux recruteurs et la sollicitation. PTP affirme que les personnes demeurent au centre de son approche. [s1]",
+        "Les sources ne donnent aucune preuve de l'effet de ces outils sur les travailleurs ou les candidats. Il faut considérer ces affirmations comme celles de l'entreprise. [s1]",
+        "Les petites équipes qui songent à des outils semblables peuvent commencer par dresser la liste de leurs tâches répétitives. [b1]",
+        "Des fraudeurs peuvent copier une voix à partir d'un court extrait; si un appel réclame de l'argent de toute urgence, il est utile de raccrocher et de rappeler un numéro connu. [b3]"
+      ],
+      "expert": [
+        "Le communiqué, publié par PTP par l'entremise de GlobeNewswire, désigne Best Companies Group comme l'organisme qui décerne le prix America's Best Workplaces for 2027. Il indique que le processus s'appuie sur des reconnaissances antérieures de Best Companies Group et prend en compte les commentaires des employés, les politiques, les pratiques et les données démographiques, selon des groupes de taille d'entreprise. [s1]",
+        "PTP cite Rebecca (agent de recrutement), Olivia (sollicitation par IA vocale) et Neo (une plateforme de revenus fondée sur l'IA qui combine signaux d'achat externes et renseignements internes sur les comptes). Elle ajoute s'associer à des entreprises pour l'automatisation par l'IA. [s1]"
+      ]
+    },
+    "seoTitle": "Peterson Technology Partners, milieu de travail 2027",
+    "dek": "L'entreprise de recrutement en TI affirme figurer parmi les meilleurs milieux de travail d'Amérique pour 2027. Dans un communiqué, elle décrit aussi les agents d'IA qu'elle utilise en recrutement, en sollicitation et en vente.",
+    "metaDescription": "Peterson Technology Partners affirme avoir été nommée par Best Companies Group. Seul son communiqué rapporte la nouvelle, sans confirmation indépendante.",
+    "keywords": [
+      "peterson technology partners",
+      "meilleurs milieux de travail 2027",
+      "best companies group",
+      "recrutement en ti",
+      "agents d'ia recrutement"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Peterson Technology Partners (PTP), établie à Park Ridge, affirme avoir été nommée parmi les meilleurs milieux de travail d'Amérique pour 2027 par Best Companies Group. L'entreprise a fait cette annonce dans un communiqué diffusé par GlobeNewswire le 20 décembre 2026. [s1]",
+          "PTP se décrit comme une entreprise mondiale de recrutement en TI, de services-conseils et de solutions technologiques axée d'abord sur l'IA. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Seul le communiqué de l'entreprise rapporte cette nouvelle; rien ici n'est confirmé de façon indépendante. Selon le communiqué, le prix souligne la culture de travail et les pratiques d'emploi. L'évaluation s'appuie sur des reconnaissances antérieures de Best Companies Group, sur les commentaires des employés, ainsi que sur les politiques, les pratiques et les données démographiques de l'entreprise. [s1]",
+          "PTP indique que cette distinction s'ajoute à d'autres prix de milieu de travail. Elle cite Crain's Best Places to Work in Chicago cinq années de suite, une certification Great Place To Work et des prix Best of Staffing. [s1]",
+          "Nick Shah, fondateur et chef de la direction de PTP, affirme dans le communiqué que cette reconnaissance reflète la culture qui soutient le travail de la firme, soit de mettre en relation des gens de talent et des occasions. [s1]",
+          "Le communiqué décrit aussi les outils d'IA de PTP. Rebecca assisterait les recruteurs techniques, Olivia s'occuperait de la sollicitation par IA vocale, et Neo serait une plateforme de revenus fondée sur l'IA qui associe les signaux d'achat du marché aux renseignements internes sur les comptes. PTP dit continuer d'insister sur l'expertise humaine et les partenariats solides. [s1]",
+          "L'extrait ne précise pas comment le classement du prix a été établi ni combien d'entreprises ont été comparées. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les gens qui travaillent en recrutement ou qui y ont affaire, le communiqué montre des agents d'IA utilisés dans certaines tâches, comme le soutien aux recruteurs et la sollicitation. PTP affirme que les personnes demeurent au centre de son approche. [s1]",
+          "Les sources ne donnent aucune preuve de l'effet de ces outils sur les travailleurs ou les candidats. Il faut considérer ces affirmations comme celles de l'entreprise. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Les petites équipes qui songent à des outils semblables peuvent commencer par dresser la liste de leurs tâches répétitives. [b1]",
+          "Des fraudeurs peuvent copier une voix à partir d'un court extrait; si un appel réclame de l'argent de toute urgence, il est utile de raccrocher et de rappeler un numéro connu. [b3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qui a décerné le prix à Peterson Technology Partners?",
+        "a": "L'entreprise affirme que Best Companies Group l'a nommée parmi les meilleurs milieux de travail d'Amérique pour 2027, selon son communiqué."
+      },
+      {
+        "q": "Le prix a-t-il été confirmé de façon indépendante?",
+        "a": "Non. Seul le communiqué de l'entreprise rapporte la nouvelle, et rien n'est confirmé de façon indépendante."
+      },
+      {
+        "q": "Quels outils d'IA l'entreprise décrit-elle?",
+        "a": "Le communiqué indique que Rebecca assiste les recruteurs techniques, qu'Olivia gère la sollicitation par IA vocale et que Neo est une plateforme de revenus fondée sur l'IA. L'entreprise dit continuer d'insister sur l'expertise humaine."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/work",
+        "label": "L'IA au travail"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 316,
+    "fr": 386
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T04:22:44.396Z",
+      "verdict": "done",
+      "notes": [
+        "312 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T04:22:59.543Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Illinois.",
+        "Too close to GlobeNewswire's wording (\"five consecutive years great place to work certification and best of staffing…\") in \"article.known\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T04:23:19.795Z",
+      "verdict": "fixed",
+      "notes": [
+        "The 'matters' section says the release shows AI agents doing 'candidate matching support' for recruiting. The source says only that Rebecca assists technical recruiters and that Neo identifies market buying signals for sales. Candidate matching is not in the sources, so this is an unsupported claim "
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T04:23:24.682Z",
+      "verdict": "pass",
+      "notes": [
+        "The plain-language section says 'One helps recruiters, one makes voice calls, and one looks for sales signals' as fact. Add 'the company says' so the claims stay attributed to the release.",
+        "The expert section's description of the recruiters as 'highly experienced' repeats the company's own wording. Attribute it to PTP or drop the adjective.",
+        "The 'matters' section says the release 'shows AI agents being used'. Keep that framing, since it describes the company's stated use, not any measured effect on workers or candidates.",
+        "Background passages b1 and b3 are not used in the article body. Remove them from the working notes or cite them only where they support a sentence."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T04:23:45.517Z",
+      "verdict": "pass",
+      "notes": [
+        "386 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T04:23:54.684Z",
+      "verdict": "done",
+      "notes": [
+        "en: Peterson Technology Partners named a 2027 Best Workplace (56)",
+        "fr: Peterson Technology Partners, milieu de travail 2027 (52)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T04:23:59.960Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: spruce/rings \"Award\""
+      ]
+    }
+  ]
+}

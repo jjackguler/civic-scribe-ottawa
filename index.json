@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-21T03:23:31.514Z",
+  "updatedAt": "2026-12-21T04:23:59.963Z",
   "items": [
+    {
+      "id": "4q2ygm",
+      "slug": {
+        "en": "peterson-technology-partners-workplace-award",
+        "fr": "peterson-technology-partners-prix-milieu-travail"
+      },
+      "createdAt": "2026-12-21T04:23:59.960Z",
+      "updatedAt": "2026-12-21T04:23:59.960Z",
+      "topic": "applications",
+      "format": "standard",
+      "outlets": [
+        "GlobeNewswire"
+      ],
+      "times": [
+        "2026-12-20T19:54:00.000Z"
+      ],
+      "storyIds": [
+        "4q2ygm"
+      ],
+      "official": true,
+      "cover": {
+        "color": "spruce",
+        "motif": "rings",
+        "en": {
+          "kicker": "Workplace awards",
+          "big": "Award",
+          "small": "company says it was named a best workplace"
+        },
+        "fr": {
+          "kicker": "Milieu de travail",
+          "big": "Prix",
+          "small": "dit avoir été nommée meilleur milieu de travail"
+        }
+      },
+      "words": 316,
+      "en": {
+        "headline": "Peterson Technology Partners says Best Companies Group named it a 2027 Best Workplace",
+        "dek": "The IT staffing firm says it was named one of America's Best Workplaces for 2027. In a news release, it also describes AI agents it uses in recruiting, outreach and sales.",
+        "news": "Peterson Technology Partners says in a news release that Best Companies Group named it one of America's Best Workplaces for 2027, and it describes its AI tools.",
+        "matters": "The sources say nothing about effects on workers or job seekers. The release shows one staffing firm using AI agents in recruiting and outreach while saying human expertise still matters."
+      },
+      "fr": {
+        "headline": "Peterson Technology Partners affirme figurer parmi les meilleurs milieux de travail 2027",
+        "dek": "L'entreprise de recrutement en TI affirme figurer parmi les meilleurs milieux de travail d'Amérique pour 2027. Dans un communiqué, elle décrit aussi les agents d'IA qu'elle utilise en recrutement, en sollicitation et en vente.",
+        "news": "Peterson Technology Partners affirme, dans un communiqué, que Best Companies Group l'a nommée parmi les meilleurs milieux de travail d'Amérique pour 2027, et elle présente ses outils d'IA.",
+        "matters": "Les sources ne disent rien des effets sur les travailleurs ou les personnes en recherche d'emploi. Le communiqué montre une firme de recrutement qui utilise des agents d'IA tout en soutenant que l'expertise humaine demeure importante."
+      }
+    },
     {
       "id": "ym1cpf",
       "slug": {
