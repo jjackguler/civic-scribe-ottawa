@@ -1,5 +1,21 @@
 [
   {
+    "id": "1voa6fo",
+    "at": "2026-12-21T11:24:50.824Z",
+    "stage": "copy",
+    "headline": "OpenAI's Skydive Lets ChatGPT Drive Your Mac by Voice: What It Sees, What OpenAI Keeps and What Admins Can't Yet Control",
+    "reasons": [
+      "Not in the sources (names or numbers): 10x.",
+      "Too close to captaincompliance.com's wording (\"launched skydive a feature in the chatgpt desktop app…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to stockanalysis.com's wording (\"skydive more than 10 times faster than the computer…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to betanews.com's wording (\"the same usage pool that covers chatgpt and codex…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to venturebeat.com's wording (\"macos screen recording and accessibility permissions rather than full…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to captaincompliance.com's wording (\"skydive a feature in the chatgpt desktop app for…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to stockanalysis.com's wording (\"openai says windows support and access for pro users…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1slruvr",
     "at": "2026-12-21T02:22:20.243Z",
     "stage": "standards",
