@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "id": "1qsgg1r",
+  "slug": {
+    "en": "transluce-chatbot-safety-testing-barriers",
+    "fr": "transluce-tests-securite-robots-conversationnels"
+  },
+  "createdAt": "2026-12-21T17:54:21.683Z",
+  "updatedAt": "2026-12-21T17:54:21.683Z",
+  "topic": "society",
+  "format": "people",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+      "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+      "publishedAt": "2026-12-21T17:47:33.000Z",
+      "storyId": "1qsgg1r",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/learn/start-in-30-minutes",
+      "title": {
+        "en": "Start using AI in 30 minutes",
+        "fr": "Commencer avec l'IA en 30 minutes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "spruce",
+    "motif": "rings",
+    "en": {
+      "kicker": "Safety testing",
+      "big": "12",
+      "small": "AI chatbot services block independent safety tests"
+    },
+    "fr": {
+      "kicker": "Tests de sécurité",
+      "big": "12",
+      "small": "services de robots conversationnels freinent les tests"
+    }
+  },
+  "en": {
+    "headline": "Transluce says all 12 chatbot services it studied make outside safety testing harder",
+    "news": "Transluce says each of the 12 AI chatbot services it studied makes independent safety testing harder, through both legal and technical barriers, according to The Decoder.",
+    "thirty": [
+      "Transluce examined 12 AI chatbot services for barriers to outside safety testing.",
+      "All 12 had legal and technical barriers, The Decoder reports.",
+      "Transluce wants legal protections for independent testers, citing children and vulnerable users."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Transluce says each of the 12 AI chatbot services it studied makes independent safety testing harder, through legal and technical barriers.",
+        "by": "Transluce",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Transluce says the services together serve more than a billion daily users.",
+        "by": "Transluce",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which 12 services were examined and what barriers each one uses.",
+      "How Transluce measured the safety gap between consumer apps and APIs.",
+      "Whether any company or lawmaker has responded."
+    ],
+    "matters": "The sources say more children and other vulnerable people are turning to chatbots, while outside testers face barriers to checking mental health risks. Transluce wants legal protection for that testing.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A group called Transluce checked 12 popular AI chatbot services. It says all 12 make it hard for outside experts to test whether the chatbots are safe for mental health. [s1]",
+        "These tests matter because more children and other vulnerable people use chatbots. Transluce wants laws that protect the people who run such tests. [s1]"
+      ],
+      "standard": [
+        "Transluce, a group that examines AI systems, says each of the 12 chatbot services it studied makes independent safety testing harder, through legal and technical barriers, according to The Decoder. [s1]",
+        "The Decoder, the only outlet supplied for this event, reports that the study focuses on tests for mental health risks. [s1]",
+        "Only one outlet reported this, so every finding below rests on The Decoder's account of Transluce's study. Transluce says the 12 services together serve more than a billion daily users. [s1]",
+        "Transluce points to a growing number of children and other vulnerable people using chatbots. [s1] If outside testers cannot check these tools, mental health risks may be harder to find and report. This is Transluce's argument, as relayed by The Decoder. [s1]",
+        "The sources do not say what families or users can do now, or whether any rule change is planned. [s1]",
+        "Separate guidance on this site advises people not to paste health records or other private information into AI tools. [b1]"
+      ],
+      "expert": [
+        "Per The Decoder, Transluce examined 12 chatbot services and found legal and technical barriers to independent safety testing in every case; the services together have over a billion daily users. [s1]",
+        "Transluce also reports that consumer apps are in some cases less safe than the same developers' APIs, and calls for legal protections for independent testers. [s1] Methods and service names are not given in the excerpt. [s1]"
+      ]
+    },
+    "seoTitle": "Transluce: chatbot services make safety testing harder",
+    "dek": "Transluce says each service it studied sets legal and technical barriers to independent testers. The Decoder, the only outlet supplied, reports the study focuses on mental health risks.",
+    "metaDescription": "Transluce says 12 AI chatbot services make independent mental health safety testing harder. The sources do not say whether rules will change.",
+    "keywords": [
+      "ai chatbot safety testing",
+      "transluce study",
+      "chatbot mental health risks",
+      "independent ai testing"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Transluce, a group that examines AI systems, says each of the 12 chatbot services it studied makes independent safety testing harder, through legal and technical barriers, according to The Decoder. [s1]",
+          "The Decoder, the only outlet supplied for this event, reports that the study focuses on tests for mental health risks. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only one outlet reported this, so every finding below rests on The Decoder's account of Transluce's study. Transluce says the 12 services together serve more than a billion daily users. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Transluce points to a growing number of children and other vulnerable people using chatbots. [s1] If outside testers cannot check these tools, mental health risks may be harder to find and report. This is Transluce's argument, as relayed by The Decoder. [s1]",
+          "The sources do not say what families or users can do now, or whether any rule change is planned. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Separate guidance on this site advises people not to paste health records or other private information into AI tools. [b1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What did Transluce find?",
+        "a": "Transluce says each of the 12 chatbot services it studied makes independent safety testing harder, through legal and technical barriers."
+      },
+      {
+        "q": "Do the sources say whether rules will change?",
+        "a": "No. The sources do not say what users can do now or whether any rule change is planned."
+      },
+      {
+        "q": "Why does Transluce say this matters?",
+        "a": "Transluce points to a growing number of children and other vulnerable people using chatbots, and argues that mental health risks may be harder to find and report if outside testers cannot check these tools."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Transluce : 12 services de robots conversationnels compliquent les tests indépendants",
+    "news": "Transluce affirme que chacun des 12 services de robots conversationnels qu'il a étudiés complique les tests de sécurité indépendants, par des obstacles à la fois juridiques et techniques, selon The Decoder.",
+    "thirty": [
+      "Transluce a examiné 12 services de robots conversationnels d'IA pour repérer les obstacles aux tests de sécurité externes.",
+      "Les 12 comportent des obstacles juridiques et techniques, rapporte The Decoder.",
+      "Transluce demande des protections légales pour les testeurs indépendants, en invoquant les enfants et les utilisateurs vulnérables."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Transluce affirme que chacun des 12 services de robots conversationnels d'IA étudiés complique les tests de sécurité indépendants, par des obstacles juridiques et techniques.",
+        "by": "Transluce",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Transluce affirme que ces services servent ensemble plus d'un milliard d'utilisateurs par jour.",
+        "by": "Transluce",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quels sont les 12 services examinés et quels obstacles chacun impose.",
+      "Comment Transluce a mesuré l'écart de sécurité entre les applications grand public et les API.",
+      "Si une entreprise ou un législateur a réagi."
+    ],
+    "matters": "Selon les sources, de plus en plus d'enfants et d'autres personnes vulnérables se tournent vers les robots conversationnels, alors que les testeurs externes se heurtent à des obstacles pour vérifier les risques pour la santé mentale. Transluce souhaite que ces tests soient protégés par la loi.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un groupe appelé Transluce a examiné 12 services populaires de robots conversationnels d'IA. Il affirme que les 12 rendent difficile pour des experts externes de vérifier si ces outils sont sûrs pour la santé mentale. [s1]",
+        "Ces tests comptent, parce que de plus en plus d'enfants et d'autres personnes vulnérables utilisent ces robots. Transluce souhaite des lois qui protègent les personnes qui mènent ces tests. [s1]"
+      ],
+      "standard": [
+        "Transluce, un groupe qui examine les systèmes d'IA, affirme que chacun des 12 services de robots conversationnels qu'il a étudiés complique les tests de sécurité indépendants, par des obstacles juridiques et techniques, selon The Decoder. [s1]",
+        "The Decoder, seul média fourni pour cet événement, rapporte que l'étude porte sur les tests visant les risques pour la santé mentale. [s1]",
+        "Un seul média a rapporté cette information; toutes les conclusions ci-dessous reposent donc sur le compte rendu de The Decoder au sujet de l'étude de Transluce. Transluce affirme que les 12 services comptent ensemble plus d'un milliard d'utilisateurs par jour. [s1]",
+        "Transluce souligne qu'un nombre croissant d'enfants et d'autres personnes vulnérables utilisent les robots conversationnels. [s1] Si des testeurs externes ne peuvent pas vérifier ces outils, les risques pour la santé mentale pourraient être plus difficiles à repérer et à signaler. C'est l'argument de Transluce, tel que relayé par The Decoder. [s1]",
+        "Les sources ne disent pas ce que les familles ou les utilisateurs peuvent faire dès maintenant, ni si un changement de règles est prévu. [s1]",
+        "Un guide de notre site conseille de ne jamais coller de renseignements médicaux ou d'autres données privées dans un outil d'IA. [b1]"
+      ],
+      "expert": [
+        "Selon The Decoder, Transluce a examiné 12 services de robots conversationnels et a relevé dans chaque cas des obstacles juridiques et techniques aux tests de sécurité indépendants; ensemble, les services comptent plus d'un milliard d'utilisateurs par jour. [s1]",
+        "Transluce indique aussi que les applications grand public sont parfois moins sûres que les API des mêmes développeurs, et réclame des protections légales pour les testeurs indépendants. [s1] L'extrait ne précise ni la méthode ni le nom des services. [s1]"
+      ]
+    },
+    "seoTitle": "Transluce : des obstacles aux tests de sécurité de l'IA",
+    "dek": "Transluce affirme que chacun des services étudiés dresse des obstacles juridiques et techniques devant les testeurs indépendants. The Decoder, seul média fourni, rapporte que l'étude porte sur la santé mentale.",
+    "metaDescription": "Transluce affirme que 12 services de robots conversationnels compliquent les tests indépendants sur la santé mentale. Les sources ne disent pas si…",
+    "keywords": [
+      "tests de sécurité ia",
+      "robots conversationnels santé mentale",
+      "étude transluce",
+      "audit indépendant ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Transluce, un groupe qui examine les systèmes d'IA, affirme que chacun des 12 services de robots conversationnels qu'il a étudiés complique les tests de sécurité indépendants, par des obstacles juridiques et techniques, selon The Decoder. [s1]",
+          "The Decoder, seul média fourni pour cet événement, rapporte que l'étude porte sur les tests visant les risques pour la santé mentale. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Un seul média a rapporté cette information; toutes les conclusions ci-dessous reposent donc sur le compte rendu de The Decoder au sujet de l'étude de Transluce. Transluce affirme que les 12 services comptent ensemble plus d'un milliard d'utilisateurs par jour. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Transluce souligne qu'un nombre croissant d'enfants et d'autres personnes vulnérables utilisent les robots conversationnels. [s1] Si des testeurs externes ne peuvent pas vérifier ces outils, les risques pour la santé mentale pourraient être plus difficiles à repérer et à signaler. C'est l'argument de Transluce, tel que relayé par The Decoder. [s1]",
+          "Les sources ne disent pas ce que les familles ou les utilisateurs peuvent faire dès maintenant, ni si un changement de règles est prévu. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Un guide de notre site conseille de ne jamais coller de renseignements médicaux ou d'autres données privées dans un outil d'IA. [b1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'a constaté Transluce ?",
+        "a": "Transluce affirme que chacun des 12 services de robots conversationnels étudiés complique les tests de sécurité indépendants, par des obstacles juridiques et techniques."
+      },
+      {
+        "q": "Les sources indiquent-elles si les règles vont changer ?",
+        "a": "Non. Les sources ne disent pas ce que les utilisateurs peuvent faire dès maintenant, ni si un changement de règles est prévu."
+      },
+      {
+        "q": "Pourquoi Transluce juge-t-il cela important ?",
+        "a": "Transluce souligne qu'un nombre croissant d'enfants et de personnes vulnérables utilisent les robots conversationnels, et que les risques pour la santé mentale pourraient être plus difficiles à repérer si des testeurs externes ne peuvent pas vérifier ces outils."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 158,
+    "fr": 191
+  },
+  "lens": [
+    "health",
+    "safety"
+  ],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T17:53:47.482Z",
+      "verdict": "done",
+      "notes": [
+        "209 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T17:53:55.896Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to The Decoder's wording (\"examined put up legal and technical barriers to independent…\") in \"news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"in some cases consumer apps are less safe than…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 4 sentence(s) that still failed:",
+        "cut: \"Transluce says that in some cases consumer apps are less safe than their developer APIs.\"",
+        "cut: \"Transluce calls for legal protections for independent testers, especially as more children and other vulnerable people t\"",
+        "cut: \"Transluce also says that in some cases consumer apps are less safe than the developer APIs, the interfaces that let prog\"",
+        "cut: \"Transluce is calling for legal protections for independent testers. [s1] The excerpt does not name the services, describ\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T17:54:00.763Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states Transluce's finding as fact. Consider 'Transluce says 12 AI chatbot services block independent mental health safety tests' so the attribution sits in the headline itself.",
+        "Every finding rests on one outlet (The Decoder). The article says so, which is correct. Keep that caveat in any update.",
+        "The article does not say whether any named company was asked for comment or responded. Since no companies are named, this is not an unfairness issue, but add a line if they are identified later.",
+        "The background note about not pasting health records is unrelated to the story. Consider dropping it or linking it clearly as separate advice."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T17:54:12.084Z",
+      "verdict": "pass",
+      "notes": [
+        "191 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T17:54:19.834Z",
+      "verdict": "done",
+      "notes": [
+        "en: Transluce: chatbot services make safety testing harder (54)",
+        "fr: Transluce : des obstacles aux tests de sécurité de l'IA (55)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T17:54:21.683Z",
+      "verdict": "done",
+      "notes": [
+        "format: people",
+        "cover: spruce/rings \"12\""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "id": "12gnway",
+  "slug": {
+    "en": "openai-gpt-ada-voyager-partners",
+    "fr": "openai-gpt-ada-programme-voyager"
+  },
+  "createdAt": "2026-12-21T17:55:30.604Z",
+  "updatedAt": "2026-12-21T17:55:30.604Z",
+  "topic": "robotics",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+      "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+      "publishedAt": "2026-12-21T17:38:31.000Z",
+      "storyId": "12gnway",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b3",
+      "path": "/labs/build",
+      "title": {
+        "en": "Build with AI APIs",
+        "fr": "Créer avec les API d'IA"
+      }
+    }
+  ],
+  "cover": {
+    "color": "lake",
+    "motif": "grid",
+    "en": {
+      "kicker": "Restricted access",
+      "big": "GPT-Ada",
+      "small": "research model limited to chosen partners"
+    },
+    "fr": {
+      "kicker": "Accès restreint",
+      "big": "GPT-Ada",
+      "small": "modèle de recherche réservé à des partenaires choisis"
+    }
+  },
+  "en": {
+    "headline": "OpenAI limits new GPT-Ada research model to select Voyager partners",
+    "news": "OpenAI is limiting its GPT-Ada research model to chosen partners in a new program called Voyager, The Decoder reports. OpenAI points to cybersecurity risks.",
+    "thirty": [
+      "OpenAI started a program called Voyager for models still in development.",
+      "GPT-Ada is first, and only select partners can use it.",
+      "OpenAI says the model could speed AI work and poses cybersecurity risks."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI says GPT-Ada can improve AI hardware and software, create 3D environments, and take on real-world tasks such as controlling robots.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which partners have been given access to GPT-Ada.",
+      "When, or whether, the model will be available more widely.",
+      "How the model performs on the tasks OpenAI describes."
+    ],
+    "matters": "The sources say nothing about direct effects on ordinary people. They say only that access to the model is limited to chosen partners.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI has a new research model called GPT-Ada. Only a few chosen partners can use it, through a program called Voyager. [s1]",
+        "OpenAI says the model can help improve AI hardware and software, build 3D worlds and control robots. The company says it is holding back access because the model could speed up AI development and poses significant cybersecurity risks. Cybersecurity means protecting computer systems from break-ins. [s1]"
+      ],
+      "standard": [
+        "OpenAI has started a program called Voyager that lets select partners use AI models still in development, according to The Decoder. The first model in the program is GPT-Ada. [s1]",
+        "The Decoder is the only outlet supplied for this event, and its account relies on what OpenAI says about the model. Nothing here has been confirmed by other outlets. [s1]",
+        "According to OpenAI, as relayed by The Decoder, GPT-Ada can work on AI hardware and software and create 3D environments. OpenAI also says it can take on real-world tasks such as controlling robots. [s1]",
+        "OpenAI says it is keeping access limited for now. Its stated reasons are that GPT-Ada could speed up AI development across the board and that it carries significant cybersecurity risks. [s1]",
+        "The excerpt does not name the Voyager partners, give a date for wider release, or offer any test results for the model's abilities. These points remain open. [s1]",
+        "The practical point in the excerpt is that access to GPT-Ada sits with partners OpenAI selects. [s1]",
+        "Those who want to work with current AI models can look at how to call a model from their own code through the OpenAI, Gemini and Claude APIs. [b3]"
+      ],
+      "expert": [
+        "The Decoder reports that Voyager gives select partners access to models still in development, with GPT-Ada first. Per OpenAI, the model can work on AI hardware and software, create 3D environments and take on real-world tasks such as robot control. [s1]",
+        "OpenAI gives two reasons for restricted access: possible acceleration of AI development across the board and significant cybersecurity risks. No benchmarks, partner names or release timeline appear in the excerpt. [s1]"
+      ]
+    },
+    "seoTitle": "OpenAI limits GPT-Ada to Voyager partners",
+    "dek": "OpenAI's Voyager program gives chosen partners early access to models in development, starting with GPT-Ada. The company cites cybersecurity risks and faster AI development.",
+    "metaDescription": "OpenAI is limiting its GPT-Ada research model to chosen Voyager partners, citing cybersecurity risks. The Decoder is the only source so far.",
+    "keywords": [
+      "gpt-ada",
+      "openai voyager program",
+      "openai research model",
+      "ai cybersecurity risks"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI has started a program called Voyager that lets select partners use AI models still in development, according to The Decoder. The first model in the program is GPT-Ada. [s1]",
+          "The Decoder is the only outlet supplied for this event, and its account relies on what OpenAI says about the model. Nothing here has been confirmed by other outlets. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "According to OpenAI, as relayed by The Decoder, GPT-Ada can work on AI hardware and software and create 3D environments. OpenAI also says it can take on real-world tasks such as controlling robots. [s1]",
+          "OpenAI says it is keeping access limited for now. Its stated reasons are that GPT-Ada could speed up AI development across the board and that it carries significant cybersecurity risks. [s1]",
+          "The excerpt does not name the Voyager partners, give a date for wider release, or offer any test results for the model's abilities. These points remain open. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The practical point in the excerpt is that access to GPT-Ada sits with partners OpenAI selects. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Those who want to work with current AI models can look at how to call a model from their own code through the OpenAI, Gemini and Claude APIs. [b3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who can access GPT-Ada?",
+        "a": "For now, access is limited to partners OpenAI selects through its Voyager program. The excerpt does not name those partners."
+      },
+      {
+        "q": "Why is OpenAI restricting access?",
+        "a": "OpenAI says GPT-Ada could speed up AI development across the board and carries significant cybersecurity risks."
+      },
+      {
+        "q": "When will GPT-Ada be widely released?",
+        "a": "The article gives no date for a wider release."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI réserve son nouveau modèle de recherche GPT-Ada à des partenaires du programme Voyager",
+    "news": "OpenAI limite son modèle de recherche GPT-Ada à des partenaires choisis, dans un nouveau programme appelé Voyager, rapporte The Decoder. OpenAI évoque des risques de cybersécurité.",
+    "thirty": [
+      "OpenAI a lancé un programme appelé Voyager pour des modèles encore en développement.",
+      "GPT-Ada est le premier, et seuls des partenaires choisis peuvent l'utiliser.",
+      "OpenAI affirme que le modèle pourrait accélérer le travail en IA et qu'il pose des risques de cybersécurité."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI affirme que GPT-Ada peut améliorer le matériel et les logiciels d'IA, créer des environnements 3D et réaliser des tâches du monde réel, comme commander des robots.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quels partenaires ont reçu l'accès à GPT-Ada.",
+      "Quand le modèle sera offert plus largement, ou s'il le sera.",
+      "Comment le modèle se comporte pour les tâches décrites par OpenAI."
+    ],
+    "matters": "Les sources ne disent rien des effets directs sur le grand public. Elles indiquent seulement que l'accès au modèle est limité à des partenaires choisis.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI a un nouveau modèle de recherche appelé GPT-Ada. Seuls quelques partenaires choisis peuvent l'utiliser, par l'entremise d'un programme nommé Voyager. [s1]",
+        "OpenAI affirme que le modèle peut aider à améliorer le matériel et les logiciels d'IA, à bâtir des mondes en 3D et à commander des robots. L'entreprise retient l'accès parce que le modèle pourrait accélérer le développement de l'IA et pose d'importants risques de cybersécurité. La cybersécurité consiste à protéger les systèmes informatiques contre les intrusions. [s1]"
+      ],
+      "standard": [
+        "OpenAI a lancé un programme appelé Voyager, qui permet à des partenaires choisis d'utiliser des modèles d'IA encore en développement, selon The Decoder. Le premier modèle du programme est GPT-Ada. [s1]",
+        "The Decoder est le seul média fourni pour cet événement, et son compte rendu repose sur ce que dit OpenAI du modèle. Rien de tout cela n'a été confirmé par d'autres médias. [s1]",
+        "Selon OpenAI, citée par The Decoder, GPT-Ada peut travailler sur le matériel et les logiciels d'IA et créer des environnements 3D. OpenAI ajoute qu'il peut réaliser des tâches du monde réel, comme commander des robots. [s1]",
+        "OpenAI dit limiter l'accès pour l'instant. Elle explique que GPT-Ada pourrait accélérer le développement de l'IA sur tous les fronts et qu'il comporte d'importants risques de cybersécurité. [s1]",
+        "L'extrait ne nomme pas les partenaires de Voyager, ne donne pas de date pour une diffusion plus large et ne présente aucun résultat de test sur les capacités du modèle. Ces points restent sans réponse. [s1]",
+        "Le point concret dans l'extrait est que l'accès à GPT-Ada relève de partenaires choisis par OpenAI. [s1]",
+        "Pour travailler avec les modèles d'IA actuels, il est possible d'apprendre à appeler un modèle depuis son propre code grâce aux API d'OpenAI, de Gemini et de Claude. [b3]"
+      ],
+      "expert": [
+        "The Decoder rapporte que Voyager donne à des partenaires choisis accès à des modèles encore en développement, GPT-Ada étant le premier. Selon OpenAI, le modèle peut travailler sur le matériel et les logiciels d'IA, créer des environnements 3D et réaliser des tâches du monde réel, comme la commande de robots. [s1]",
+        "OpenAI donne deux raisons à l'accès restreint: une possible accélération du développement de l'IA sur tous les fronts et d'importants risques de cybersécurité. Aucun test de performance, nom de partenaire ou calendrier de diffusion n'apparaît dans l'extrait. [s1]"
+      ]
+    },
+    "seoTitle": "OpenAI réserve GPT-Ada aux partenaires Voyager",
+    "dek": "Le programme Voyager d'OpenAI ouvre aux partenaires choisis un accès anticipé à des modèles en développement, dont GPT-Ada. L'entreprise cite des risques de cybersécurité.",
+    "metaDescription": "OpenAI limite GPT-Ada à des partenaires du programme Voyager, citant des risques de cybersécurité. Seul The Decoder rapporte l'information pour l'instant.",
+    "keywords": [
+      "gpt-ada",
+      "programme voyager openai",
+      "modèle de recherche openai",
+      "risques cybersécurité ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI a lancé un programme appelé Voyager, qui permet à des partenaires choisis d'utiliser des modèles d'IA encore en développement, selon The Decoder. Le premier modèle du programme est GPT-Ada. [s1]",
+          "The Decoder est le seul média fourni pour cet événement, et son compte rendu repose sur ce que dit OpenAI du modèle. Rien de tout cela n'a été confirmé par d'autres médias. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Selon OpenAI, citée par The Decoder, GPT-Ada peut travailler sur le matériel et les logiciels d'IA et créer des environnements 3D. OpenAI ajoute qu'il peut réaliser des tâches du monde réel, comme commander des robots. [s1]",
+          "OpenAI dit limiter l'accès pour l'instant. Elle explique que GPT-Ada pourrait accélérer le développement de l'IA sur tous les fronts et qu'il comporte d'importants risques de cybersécurité. [s1]",
+          "L'extrait ne nomme pas les partenaires de Voyager, ne donne pas de date pour une diffusion plus large et ne présente aucun résultat de test sur les capacités du modèle. Ces points restent sans réponse. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Le point concret dans l'extrait est que l'accès à GPT-Ada relève de partenaires choisis par OpenAI. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Pour travailler avec les modèles d'IA actuels, il est possible d'apprendre à appeler un modèle depuis son propre code grâce aux API d'OpenAI, de Gemini et de Claude. [b3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qui peut accéder à GPT-Ada ?",
+        "a": "Pour l'instant, l'accès est réservé aux partenaires choisis par OpenAI dans le cadre de son programme Voyager. L'extrait ne les nomme pas."
+      },
+      {
+        "q": "Pourquoi OpenAI restreint-elle l'accès ?",
+        "a": "OpenAI affirme que GPT-Ada pourrait accélérer le développement de l'IA sur tous les fronts et qu'il comporte d'importants risques de cybersécurité."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 192,
+    "fr": 203
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T17:54:30.980Z",
+      "verdict": "done",
+      "notes": [
+        "236 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T17:54:49.261Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Readers, ChatGPT, denial not in the sources: \"What is different now is that this model is not publicly available, and access i\", denial not in the sources: \"For readers in Canada and elsewhere, the practical change is that GPT-Ada is not\", denial not in the sources: \"It is not open to everyone.\".",
+        "Too close to The Decoder's wording (\"gives select partners access to ai models still in…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"is limiting access for now because gpt ada could…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 1 sentence(s) that still failed:",
+        "cut: \"OpenAI says it is limiting access for now because GPT-Ada could accelerate AI development across the board and poses sig\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T17:55:02.735Z",
+      "verdict": "fixed",
+      "notes": [
+        "The 'matters' section says 'For people in Canada and elsewhere' that access sits with OpenAI-selected partners. No source mentions Canada or any effect on Canadians, so this claims an impact on people that the sources do not support.",
+        "trimmed 1 sentence(s)"
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T17:55:07.801Z",
+      "verdict": "pass",
+      "notes": [
+        "The dek calls Voyager 'early access'. The source says only 'access to AI models still in development', so consider that wording to avoid implying a promised later release.",
+        "The headline states the restriction as fact. It rests on a single non-official outlet, so consider attributing it, e.g. 'OpenAI limits...', with The Decoder named in the first paragraph.",
+        "The background item on calling AI APIs from code (b3) has no bearing on the story. Consider dropping it.",
+        "All claims about GPT-Ada's abilities and the cybersecurity and acceleration reasons are correctly attributed to OpenAI. Keep that attribution in any edits, since no independent source confirms them."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T17:55:19.536Z",
+      "verdict": "pass",
+      "notes": [
+        "203 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T17:55:27.879Z",
+      "verdict": "done",
+      "notes": [
+        "en: OpenAI limits GPT-Ada to Voyager partners (41)",
+        "fr: OpenAI réserve GPT-Ada aux partenaires Voyager (46)",
+        "fr faq dropped (not in the sources: denial not in the sources: \"article ne donne aucune date pour une diffusion plus large.\")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T17:55:30.603Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: lake/grid \"GPT-Ada\""
+      ]
+    }
+  ]
+}

@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-21T15:56:21.483Z",
+  "updatedAt": "2026-12-21T17:55:30.605Z",
   "items": [
+    {
+      "id": "12gnway",
+      "slug": {
+        "en": "openai-gpt-ada-voyager-partners",
+        "fr": "openai-gpt-ada-programme-voyager"
+      },
+      "createdAt": "2026-12-21T17:55:30.604Z",
+      "updatedAt": "2026-12-21T17:55:30.604Z",
+      "topic": "robotics",
+      "format": "standard",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-21T17:38:31.000Z"
+      ],
+      "storyIds": [
+        "12gnway"
+      ],
+      "official": false,
+      "cover": {
+        "color": "lake",
+        "motif": "grid",
+        "en": {
+          "kicker": "Restricted access",
+          "big": "GPT-Ada",
+          "small": "research model limited to chosen partners"
+        },
+        "fr": {
+          "kicker": "Accès restreint",
+          "big": "GPT-Ada",
+          "small": "modèle de recherche réservé à des partenaires choisis"
+        }
+      },
+      "words": 192,
+      "en": {
+        "headline": "OpenAI limits new GPT-Ada research model to select Voyager partners",
+        "dek": "OpenAI's Voyager program gives chosen partners early access to models in development, starting with GPT-Ada. The company cites cybersecurity risks and faster AI development.",
+        "news": "OpenAI is limiting its GPT-Ada research model to chosen partners in a new program called Voyager, The Decoder reports. OpenAI points to cybersecurity risks.",
+        "matters": "The sources say nothing about direct effects on ordinary people. They say only that access to the model is limited to chosen partners."
+      },
+      "fr": {
+        "headline": "OpenAI réserve son nouveau modèle de recherche GPT-Ada à des partenaires du programme Voyager",
+        "dek": "Le programme Voyager d'OpenAI ouvre aux partenaires choisis un accès anticipé à des modèles en développement, dont GPT-Ada. L'entreprise cite des risques de cybersécurité.",
+        "news": "OpenAI limite son modèle de recherche GPT-Ada à des partenaires choisis, dans un nouveau programme appelé Voyager, rapporte The Decoder. OpenAI évoque des risques de cybersécurité.",
+        "matters": "Les sources ne disent rien des effets directs sur le grand public. Elles indiquent seulement que l'accès au modèle est limité à des partenaires choisis."
+      }
+    },
+    {
+      "id": "1qsgg1r",
+      "slug": {
+        "en": "transluce-chatbot-safety-testing-barriers",
+        "fr": "transluce-tests-securite-robots-conversationnels"
+      },
+      "createdAt": "2026-12-21T17:54:21.683Z",
+      "updatedAt": "2026-12-21T17:54:21.683Z",
+      "topic": "society",
+      "format": "people",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-21T17:47:33.000Z"
+      ],
+      "storyIds": [
+        "1qsgg1r"
+      ],
+      "official": false,
+      "cover": {
+        "color": "spruce",
+        "motif": "rings",
+        "en": {
+          "kicker": "Safety testing",
+          "big": "12",
+          "small": "AI chatbot services block independent safety tests"
+        },
+        "fr": {
+          "kicker": "Tests de sécurité",
+          "big": "12",
+          "small": "services de robots conversationnels freinent les tests"
+        }
+      },
+      "words": 158,
+      "en": {
+        "headline": "Transluce says all 12 chatbot services it studied make outside safety testing harder",
+        "dek": "Transluce says each service it studied sets legal and technical barriers to independent testers. The Decoder, the only outlet supplied, reports the study focuses on mental health risks.",
+        "news": "Transluce says each of the 12 AI chatbot services it studied makes independent safety testing harder, through both legal and technical barriers, according to The Decoder.",
+        "matters": "The sources say more children and other vulnerable people are turning to chatbots, while outside testers face barriers to checking mental health risks. Transluce wants legal protection for that testing."
+      },
+      "fr": {
+        "headline": "Transluce : 12 services de robots conversationnels compliquent les tests indépendants",
+        "dek": "Transluce affirme que chacun des services étudiés dresse des obstacles juridiques et techniques devant les testeurs indépendants. The Decoder, seul média fourni, rapporte que l'étude porte sur la santé mentale.",
+        "news": "Transluce affirme que chacun des 12 services de robots conversationnels qu'il a étudiés complique les tests de sécurité indépendants, par des obstacles à la fois juridiques et techniques, selon The Decoder.",
+        "matters": "Selon les sources, de plus en plus d'enfants et d'autres personnes vulnérables se tournent vers les robots conversationnels, alors que les testeurs externes se heurtent à des obstacles pour vérifier les risques pour la santé mentale. Transluce souhaite que ces tests soient protégés par la loi."
+      }
+    },
     {
       "id": "1vshu9j",
       "slug": {
