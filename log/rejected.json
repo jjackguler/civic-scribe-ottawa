@@ -1,5 +1,28 @@
 [
   {
+    "id": "w1liy3",
+    "at": "2026-12-21T20:55:54.814Z",
+    "stage": "copy",
+    "headline": "Robots build solar farms as US solar power growth faces labor shortage",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada, Canadian.",
+      "Too close to Ars Technica's wording (\"total us solar power installations are expected to double…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to Ars Technica's wording (\"chris shelton ceo and co founder of maximo robotics…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "1udizbj",
+    "at": "2026-12-21T20:55:29.709Z",
+    "stage": "translator",
+    "headline": "Google’s 70 most helpful tips and prompts of 2026",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Aucun test indépendant ni réaction externe est fourni.\".",
+      "attempt 2: Not in the sources (names or numbers): CV.",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"Aucun test indépendant ni aucune réaction externe est inclus.\"."
+    ]
+  },
+  {
     "id": "14z5v0m",
     "at": "2026-12-21T19:55:27.969Z",
     "stage": "copy",
