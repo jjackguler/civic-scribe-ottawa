@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-21T19:56:58.083Z",
+  "updatedAt": "2026-12-21T20:25:05.955Z",
   "items": [
+    {
+      "id": "xg9o7s",
+      "slug": {
+        "en": "google-deletes-cloud-post-ai-search-traffic",
+        "fr": "google-supprime-billet-cloud-recherche-ia"
+      },
+      "createdAt": "2026-12-21T20:25:05.953Z",
+      "updatedAt": "2026-12-21T20:25:05.953Z",
+      "topic": "applications",
+      "format": "standard",
+      "outlets": [
+        "The Decoder",
+        "TechCrunch"
+      ],
+      "times": [
+        "2026-12-21T10:52:47.000Z",
+        "2026-12-21T20:14:47.000Z"
+      ],
+      "storyIds": [
+        "1oj2u85",
+        "xg9o7s"
+      ],
+      "official": false,
+      "cover": {
+        "color": "brass",
+        "motif": "grid",
+        "en": {
+          "kicker": "Editorial lapse",
+          "big": "Google",
+          "small": "deleted a Cloud blog post on AI search"
+        },
+        "fr": {
+          "kicker": "Écart éditorial",
+          "big": "Google",
+          "small": "a supprimé un billet de Cloud sur l'IA"
+        }
+      },
+      "words": 157,
+      "en": {
+        "headline": "Google deletes Cloud blog post on AI answers and web traffic, calls it an 'editorial lapse'",
+        "dek": "Google says the post was framed too broadly and did not reflect the official guidance of its Search team. TechCrunch reports the company blamed an 'editorial lapse' for it.",
+        "news": "Google deleted a Cloud blog post about AI search and falling site traffic; the company says it did not reflect its Search team's official guidance.",
+        "matters": "The sources give no direct effect on readers. What is different now is that a Google Cloud post on AI answers and site traffic was published and pulled, and Google has given its view of it."
+      },
+      "fr": {
+        "headline": "Google retire un billet Cloud sur l'IA et le trafic web, citant un « écart éditorial »",
+        "dek": "Google affirme que le billet était formulé de façon trop large et ne reflétait pas les consignes officielles de son équipe Search. TechCrunch rapporte que l'entreprise y voit un « écart éditorial ».",
+        "news": "Google a supprimé un billet du blogue de Cloud sur la recherche par IA et la baisse du trafic des sites; l'entreprise affirme qu'il ne reflétait pas les consignes officielles de son équipe Search.",
+        "matters": "Les sources n'indiquent aucun effet direct sur les lecteurs. Ce qui change, c'est qu'un billet de Google Cloud sur les réponses de l'IA et le trafic des sites a été publié puis retiré, et que Google a exposé sa position."
+      }
+    },
     {
       "id": "w2n9pm",
       "slug": {

@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "id": "xg9o7s",
+  "slug": {
+    "en": "google-deletes-cloud-post-ai-search-traffic",
+    "fr": "google-supprime-billet-cloud-recherche-ia"
+  },
+  "createdAt": "2026-12-21T20:25:05.953Z",
+  "updatedAt": "2026-12-21T20:25:05.953Z",
+  "topic": "applications",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+      "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+      "publishedAt": "2026-12-21T10:52:47.000Z",
+      "storyId": "1oj2u85",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "TechCrunch",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "publishedAt": "2026-12-21T20:14:47.000Z",
+      "storyId": "xg9o7s",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "grid",
+    "en": {
+      "kicker": "Editorial lapse",
+      "big": "Google",
+      "small": "deleted a Cloud blog post on AI search"
+    },
+    "fr": {
+      "kicker": "Écart éditorial",
+      "big": "Google",
+      "small": "a supprimé un billet de Cloud sur l'IA"
+    }
+  },
+  "en": {
+    "headline": "Google deletes Cloud blog post on AI answers and web traffic, calls it an 'editorial lapse'",
+    "news": "Google deleted a Cloud blog post about AI search and falling site traffic; the company says it did not reflect its Search team's official guidance.",
+    "thirty": [
+      "Two Google Cloud employees wrote a post on AI answers and website traffic.",
+      "Google deleted it and called it an 'editorial lapse'.",
+      "Google says the post did not reflect its Search team's official guidance."
+    ],
+    "confirmed": [
+      {
+        "text": "A Google Cloud blog post about AI search and its effect on websites was published and then deleted.",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Google says the deleted post was framed too broadly and did not reflect its Search team's official guidance.",
+        "by": "Google",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "The Decoder says the post admitted what Google officially denies.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether Google's Search team disputes the post's claims about traffic or only its framing.",
+      "Why the post was removed, beyond the company's 'editorial lapse' explanation.",
+      "How much traffic websites have actually lost, since the excerpts give no figures."
+    ],
+    "matters": "The sources give no direct effect on readers. What is different now is that a Google Cloud post on AI answers and site traffic was published and pulled, and Google has given its view of it.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google has a cloud business, and two of its workers wrote a blog post saying that AI answers are weakening the old bargain of the web. In that bargain, websites let search engines read their pages, and search engines send visitors back. [s1]",
+        "Google took the post down. It says the post was too broad and did not match what its Search team officially says. [s2]"
+      ],
+      "standard": [
+        "Google deleted a blog post from its Google Cloud unit that discussed AI search and declines in website traffic, according to TechCrunch and The Decoder. [s1,s2]",
+        "TechCrunch reports that Google blamed an 'editorial lapse' for the post. [s2]",
+        "The Decoder adds that this is something Google officially denies. [s1]",
+        "According to TechCrunch, Google says the post was framed too broadly and did not reflect the official guidance of its Search team. [s2]",
+        "The excerpts do not say when the post went up, how long it stayed online, or what traffic data, if any, it cited. [s1,s2]",
+        "For website owners and publishers, the dispute touches a basic question: whether AI answers send visitors to their pages or replace the visit. The sources show Google's Cloud writers and its official position pulling in different directions, as The Decoder describes it. [s1,s2]",
+        "The sources do not say how this affects readers or publishers. They show only that the company has publicly distanced itself from the post. [s2]"
+      ],
+      "expert": [
+        "The Decoder describes the deleted Google Cloud post as acknowledging that AI answer engines pull content directly from sites rather than linking, which it says undermines a 25-year-old deal between sites and search engines. [s1]",
+        "TechCrunch reports Google's explanation: an 'editorial lapse', with the post framed too broadly and not reflecting Search team guidance. The outlets differ in emphasis: The Decoder says it admits what Google denies, while Google says it was not official. [s1,s2]"
+      ]
+    },
+    "seoTitle": "Google deletes Cloud post on AI search and web traffic",
+    "dek": "Google says the post was framed too broadly and did not reflect the official guidance of its Search team. TechCrunch reports the company blamed an 'editorial lapse' for it.",
+    "metaDescription": "Google deleted a Cloud blog post on AI search and falling site traffic, saying it was framed too broadly and did not reflect Search team guidance.",
+    "keywords": [
+      "google cloud blog post",
+      "google ai search",
+      "ai answers web traffic",
+      "google editorial lapse",
+      "google search guidance"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google deleted a blog post from its Google Cloud unit that discussed AI search and declines in website traffic, according to TechCrunch and The Decoder. [s1,s2]",
+          "TechCrunch reports that Google blamed an 'editorial lapse' for the post. [s2]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The Decoder adds that this is something Google officially denies. [s1]",
+          "According to TechCrunch, Google says the post was framed too broadly and did not reflect the official guidance of its Search team. [s2]",
+          "The excerpts do not say when the post went up, how long it stayed online, or what traffic data, if any, it cited. [s1,s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For website owners and publishers, the dispute touches a basic question: whether AI answers send visitors to their pages or replace the visit. The sources show Google's Cloud writers and its official position pulling in different directions, as The Decoder describes it. [s1,s2]",
+          "The sources do not say how this affects readers or publishers. They show only that the company has publicly distanced itself from the post. [s2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why did Google delete the blog post?",
+        "a": "According to TechCrunch, Google blamed an 'editorial lapse' and says the post was framed too broadly and did not reflect the official guidance of its Search team."
+      },
+      {
+        "q": "When was the post published and how long was it online?",
+        "a": "The sources do not say when the post went up, how long it stayed online, or what traffic data, if any, it cited."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Google retire un billet Cloud sur l'IA et le trafic web, citant un « écart éditorial »",
+    "news": "Google a supprimé un billet du blogue de Cloud sur la recherche par IA et la baisse du trafic des sites; l'entreprise affirme qu'il ne reflétait pas les consignes officielles de son équipe Search.",
+    "thirty": [
+      "Deux employés de Google Cloud ont écrit un billet sur les réponses de l'IA et le trafic des sites web.",
+      "Google l'a supprimé et a parlé d'un « écart éditorial ».",
+      "Google affirme que le billet ne reflétait pas les consignes officielles de son équipe Search."
+    ],
+    "confirmed": [
+      {
+        "text": "Un billet du blogue de Google Cloud sur la recherche par IA et ses effets sur les sites Web a été publié, puis supprimé.",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Google affirme que le billet supprimé était formulé de façon trop large et ne reflétait pas les consignes officielles de son équipe Search.",
+        "by": "Google",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "The Decoder soutient que le billet admettait ce que Google nie officiellement.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Reste à savoir si l'équipe Search de Google conteste les affirmations du billet sur le trafic ou seulement leur cadrage.",
+      "On ignore pourquoi le billet a été retiré, au-delà de l'explication de l'« écart éditorial » avancée par l'entreprise.",
+      "On ne sait pas quelle part de trafic les sites ont réellement perdue, les extraits ne donnant aucun chiffre."
+    ],
+    "matters": "Les sources n'indiquent aucun effet direct sur les lecteurs. Ce qui change, c'est qu'un billet de Google Cloud sur les réponses de l'IA et le trafic des sites a été publié puis retiré, et que Google a exposé sa position.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google exploite une activité d'infonuagique, et deux de ses employés y ont écrit un billet de blogue selon lequel les réponses de l'IA affaiblissent le vieux marché conclu sur le Web. Dans cette entente, les sites laissent les moteurs de recherche lire leurs pages, et ceux-ci leur renvoient des visiteurs. [s1]",
+        "Google a retiré le billet. L'entreprise dit qu'il était trop général et ne correspondait pas à ce que son équipe Search affirme officiellement. [s2]"
+      ],
+      "standard": [
+        "Google a supprimé un billet de blogue de son unité Google Cloud portant sur la recherche par IA et la baisse du trafic des sites Web, selon TechCrunch et The Decoder. [s1,s2]",
+        "TechCrunch rapporte que Google a attribué le billet à un « écart éditorial ». [s2]",
+        "The Decoder ajoute que le billet reconnaît une réalité que Google nie officiellement. [s1]",
+        "Selon TechCrunch, Google affirme que le billet était formulé de façon trop large et ne reflétait pas les consignes officielles de son équipe Search. [s2]",
+        "Les extraits ne disent pas quand le billet a été mis en ligne, combien de temps il est resté accessible, ni quelles données de trafic il citait, le cas échéant. [s1,s2]",
+        "Pour les propriétaires de sites et les éditeurs, le litige touche une question de fond: les réponses de l'IA envoient-elles des visiteurs vers leurs pages ou remplacent-elles la visite? Selon The Decoder, les rédacteurs de Google Cloud et la position officielle de Google ne vont pas dans le même sens. [s1,s2]",
+        "Les sources ne précisent pas les conséquences pour les lecteurs ou les éditeurs. Elles montrent seulement que l'entreprise a pris publiquement ses distances avec le billet. [s2]"
+      ],
+      "expert": [
+        "The Decoder décrit le billet supprimé de Google Cloud comme un aveu: les moteurs de réponses par IA puisent le contenu directement dans les sites plutôt que d'y renvoyer par des liens, ce qui, selon lui, mine une entente vieille de 25 ans entre les sites et les moteurs de recherche. [s1]",
+        "TechCrunch rapporte l'explication de Google: un « écart éditorial », avec un cadrage trop large qui ne reflétait pas les consignes de l'équipe Search. Les deux médias ne mettent pas le même accent: The Decoder dit que le billet admet ce que Google nie, tandis que Google affirme qu'il n'avait rien d'officiel. [s1,s2]"
+      ]
+    },
+    "seoTitle": "Google retire un billet Cloud sur l'IA et le trafic web",
+    "dek": "Google affirme que le billet était formulé de façon trop large et ne reflétait pas les consignes officielles de son équipe Search. TechCrunch rapporte que l'entreprise y voit un « écart éditorial ».",
+    "metaDescription": "Google a supprimé un billet de Cloud sur la recherche IA et la baisse du trafic des sites…",
+    "keywords": [
+      "billet google cloud",
+      "recherche ia google",
+      "trafic web ia",
+      "google écart éditorial",
+      "consignes google search"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google a supprimé un billet de blogue de son unité Google Cloud portant sur la recherche par IA et la baisse du trafic des sites Web, selon TechCrunch et The Decoder. [s1,s2]",
+          "TechCrunch rapporte que Google a attribué le billet à un « écart éditorial ». [s2]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The Decoder ajoute que le billet reconnaît une réalité que Google nie officiellement. [s1]",
+          "Selon TechCrunch, Google affirme que le billet était formulé de façon trop large et ne reflétait pas les consignes officielles de son équipe Search. [s2]",
+          "Les extraits ne disent pas quand le billet a été mis en ligne, combien de temps il est resté accessible, ni quelles données de trafic il citait, le cas échéant. [s1,s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les propriétaires de sites et les éditeurs, le litige touche une question de fond: les réponses de l'IA envoient-elles des visiteurs vers leurs pages ou remplacent-elles la visite? Selon The Decoder, les rédacteurs de Google Cloud et la position officielle de Google ne vont pas dans le même sens. [s1,s2]",
+          "Les sources ne précisent pas les conséquences pour les lecteurs ou les éditeurs. Elles montrent seulement que l'entreprise a pris publiquement ses distances avec le billet. [s2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Pourquoi Google a-t-elle supprimé le billet?",
+        "a": "Selon TechCrunch, Google attribue le billet à un « écart éditorial » et affirme qu'il était formulé de façon trop large et ne reflétait pas les consignes officielles de son équipe Search."
+      },
+      {
+        "q": "Quand le billet a-t-il été publié et combien de temps est-il resté en ligne?",
+        "a": "Les sources ne précisent pas quand le billet a été mis en ligne, combien de temps il est resté accessible, ni quelles données de trafic il citait, le cas échéant."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 157,
+    "fr": 186
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T20:24:09.707Z",
+      "verdict": "done",
+      "notes": [
+        "200 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T20:24:35.316Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canadian.",
+        "Paragraph 4 of \"known\" has no [sN] source marker.",
+        "Paragraph 2 of \"matters\" has no [sN] source marker.",
+        "Too close to The Decoder's wording (\"the 25 year old deal between websites and search…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"the 25 year old deal between websites and search…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 4 sentence(s) that still failed:",
+        "cut: \"The Decoder says the post's two Google Cloud authors acknowledged that the 25-year-old deal between websites and search \"",
+        "cut: \"In its account, they acknowledged that the 25-year-old deal between websites and search engines is falling apart.\"",
+        "cut: \"The reason, it says, is that AI answer engines pull content directly from sites instead of linking to them. [s1]\"",
+        "cut: \"The Decoder says two Google Cloud employees wrote the post.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T20:24:39.415Z",
+      "verdict": "pass",
+      "notes": [
+        "In the plain-language section, attribute the claim that AI answers are weakening the web's search bargain to the deleted post's authors or to The Decoder, rather than stating it as the article's own finding.",
+        "The 'matters' paragraph says the dispute 'touches' publishers' core question. Keep that framing, and make clear the sources do not measure any actual traffic loss.",
+        "Consider naming the two Google Cloud employees' roles and the post's publication date and duration online if the sources supply them. The excerpts do not, so the article correctly says so."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T20:24:51.263Z",
+      "verdict": "pass",
+      "notes": [
+        "186 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T20:25:02.710Z",
+      "verdict": "done",
+      "notes": [
+        "en: Google deletes Cloud post on AI search and web traffic (54)",
+        "fr: Google retire un billet Cloud sur l'IA et le trafic web (55)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T20:25:05.953Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/grid \"Google\""
+      ]
+    }
+  ]
+}
