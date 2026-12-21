@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "id": "lntn3k",
+  "slug": {
+    "en": "yearbib-strava-recap-tool",
+    "fr": "yearbib-outil-bilan-strava"
+  },
+  "createdAt": "2026-12-21T21:55:53.337Z",
+  "updatedAt": "2026-12-21T21:55:53.337Z",
+  "topic": "data",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Ars Technica",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "publishedAt": "2026-12-21T21:44:38.000Z",
+      "storyId": "lntn3k",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "bars",
+    "en": {
+      "kicker": "Data and subscriptions",
+      "big": "Yearbib",
+      "small": "turns exported Strava data into shareable cards"
+    },
+    "fr": {
+      "kicker": "Données et abonnements",
+      "big": "Yearbib",
+      "small": "transforme les données Strava en cartes à partager"
+    }
+  },
+  "en": {
+    "headline": "Developer builds Yearbib, a tool for Strava recaps that sit behind a paywall",
+    "news": "Om Lahore built Yearbib, a browser-based tool that turns exported Strava data into shareable recap cards, after Strava kept its \"Year in Sport\" behind a subscription, Ars Technica reports.",
+    "thirty": [
+      "Strava's \"Year in Sport\" recap is limited to paying subscribers, Ars Technica reports.",
+      "Om Lahore of Mumbai built Yearbib, which reads a Strava .ZIP export.",
+      "It makes recap-style cards that people can share on social media."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Ars Technica says Strava's annual \"Year in Sport\" recaps are available only to subscribers, as they were last year, at $80/year in the US.",
+        "by": "Ars Technica",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether Strava has responded to Yearbib or similar tools.",
+      "How many people have used Yearbib so far.",
+      "What the subscription costs outside the US.",
+      "Whether Yearbib costs anything to use."
+    ],
+    "matters": "The source does not say how well it works or what it costs.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Strava is a fitness app. Each year it offers a recap of your activity, called \"Year in Sport\", but only to people who pay for a subscription, which costs $80/year in the US. [s1]",
+        "A developer in Mumbai, Om Lahore, built a web tool called Yearbib. You export your data from Strava as a.ZIP file, and the tool turns it into cards you can share online. [s1]"
+      ],
+      "standard": [
+        "Ars Technica reports that some users are building their own versions of Strava's annual \"Year in Sport\" recap, which is again limited to people with subscriptions. [s1]",
+        "One of them is Om Lahore of Mumbai, India, who created a browser-based tool called Yearbib. [s1]",
+        "Only one outlet, Ars Technica, is the source for this account, so none of it is confirmed by others. According to Ars Technica, the subscription costs $80/year in the US, and the recaps were also subscriber-only last year. [s1]",
+        "Ars Technica says Yearbib takes the.ZIP file of data exported from Strava and places it into a set of recap-style cards that are easy to share on social media. [s1]",
+        "Lahore said he is not a Strava user. According to Ars Technica, he learned that the end-of-year animation package now needs a subscription, and that inspired him to build the tool. [s1]",
+        "The excerpt does not say whether Strava has commented, how many people use Yearbib, what Yearbib costs, or how the tool handles users' data. [s1]",
+        "The story shows frustration among some Strava users over a recap feature that sits behind a paywall, and one developer's response to it. [s1]"
+      ],
+      "expert": [
+        "Ars Technica describes Yearbib as a browser-based tool that ingests the.ZIP export from Strava and renders recap-style cards for social sharing. [s1]",
+        "The outlet frames it as a case of users building their own alternative to a paywalled feature. It gives no technical detail on how Yearbib was built or whether AI tools were used. [s1]"
+      ]
+    },
+    "seoTitle": "Yearbib: Strava recap tool built after paywall change",
+    "dek": "Om Lahore of Mumbai made a browser tool that turns Strava's exported .ZIP data into shareable recap cards, according to Ars Technica. Strava's \"Year in Sport\" now requires a subscription.",
+    "metaDescription": "Om Lahore built Yearbib, a browser tool that turns exported Strava data into shareable recap cards after Strava limited its annual recap to subscribers.",
+    "keywords": [
+      "yearbib",
+      "strava year in sport",
+      "strava recap",
+      "strava subscription",
+      "strava data export"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Ars Technica reports that some users are building their own versions of Strava's annual \"Year in Sport\" recap, which is again limited to people with subscriptions. [s1]",
+          "One of them is Om Lahore of Mumbai, India, who created a browser-based tool called Yearbib. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only one outlet, Ars Technica, is the source for this account, so none of it is confirmed by others. According to Ars Technica, the subscription costs $80/year in the US, and the recaps were also subscriber-only last year. [s1]",
+          "Ars Technica says Yearbib takes the.ZIP file of data exported from Strava and places it into a set of recap-style cards that are easy to share on social media. [s1]",
+          "Lahore said he is not a Strava user. According to Ars Technica, he learned that the end-of-year animation package now needs a subscription, and that inspired him to build the tool. [s1]",
+          "The excerpt does not say whether Strava has commented, how many people use Yearbib, what Yearbib costs, or how the tool handles users' data. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The story shows frustration among some Strava users over a recap feature that sits behind a paywall, and one developer's response to it. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Yearbib?",
+        "a": "Yearbib is a browser-based tool, built by Om Lahore of Mumbai, that turns Strava's exported .ZIP data into recap-style cards that are easy to share on social media."
+      },
+      {
+        "q": "How much does the Strava subscription cost?",
+        "a": "According to Ars Technica, the subscription costs $80 a year in the US, and the recaps were also subscriber-only last year."
+      },
+      {
+        "q": "Does the article say how Yearbib handles user data?",
+        "a": "No. The excerpt does not say how the tool handles users' data, how many people use it, or what it costs."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Un développeur crée Yearbib, un outil pour les bilans Strava réservés aux abonnés",
+    "news": "Om Lahore a créé Yearbib, un outil qui fonctionne dans le navigateur et transforme les données exportées de Strava en cartes de bilan à partager, après que Strava a réservé son « Year in Sport » aux abonnés, rapporte Ars Technica.",
+    "thirty": [
+      "Le bilan « Year in Sport » de Strava est réservé aux abonnés payants, rapporte Ars Technica.",
+      "Om Lahore, de Mumbai, a créé Yearbib, qui lit un fichier .ZIP exporté de Strava.",
+      "L'outil produit des cartes de style bilan que l'on peut partager sur les réseaux sociaux."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Selon Ars Technica, les bilans annuels « Year in Sport » de Strava ne sont offerts qu'aux abonnés, comme l'an dernier, au coût de 80 $ par an aux États-Unis.",
+        "by": "Ars Technica",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si Strava a réagi à Yearbib ou à des outils semblables.",
+      "Combien de personnes ont utilisé Yearbib jusqu'ici.",
+      "Le prix de l'abonnement hors des États-Unis.",
+      "Si l'utilisation de Yearbib est payante."
+    ],
+    "matters": "La source ne précise ni la qualité du fonctionnement de l'outil ni son coût.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Strava est une application de conditionnement physique. Chaque année, elle propose un bilan de votre activité, le « Year in Sport », mais seulement aux abonnés payants, au coût de 80 $ par an aux États-Unis. [s1]",
+        "Un développeur de Mumbai, Om Lahore, a créé un outil appelé Yearbib, qui fonctionne dans le navigateur. On exporte ses données de Strava sous forme de fichier.ZIP, et l'outil les transforme en cartes à partager en ligne. [s1]"
+      ],
+      "standard": [
+        "Ars Technica rapporte que certains utilisateurs conçoivent leur propre version du bilan annuel « Year in Sport » de Strava, de nouveau réservé aux abonnés. [s1]",
+        "Parmi eux, Om Lahore, de Mumbai, en Inde, a créé un outil appelé Yearbib, qui fonctionne dans le navigateur. [s1]",
+        "Ce récit repose sur une seule source, Ars Technica, et rien n'est donc confirmé par d'autres médias. Selon Ars Technica, l'abonnement coûte 80 $ par an aux États-Unis, et les bilans étaient aussi réservés aux abonnés l'an dernier. [s1]",
+        "Ars Technica affirme que Yearbib prend le fichier.ZIP de données exporté de Strava et le présente sous forme de cartes de style bilan, faciles à partager sur les réseaux sociaux. [s1]",
+        "Om Lahore a dit qu'il n'utilise pas Strava. Selon Ars Technica, il a appris que l'ensemble d'animations de fin d'année exige maintenant un abonnement, ce qui l'a incité à créer l'outil. [s1]",
+        "L'extrait ne dit pas si Strava a commenté, combien de personnes utilisent Yearbib, combien l'outil coûte ni comment il traite les données des utilisateurs. [s1]",
+        "Cette histoire montre la frustration de certains utilisateurs de Strava devant une fonction de bilan payante, et la réponse d'un développeur. [s1]"
+      ],
+      "expert": [
+        "Ars Technica décrit Yearbib comme un outil fonctionnant dans le navigateur, qui ingère l'exportation.ZIP de Strava et produit des cartes de style bilan pour le partage social. [s1]",
+        "Le média y voit des utilisateurs qui bâtissent leur propre solution de rechange à une fonction payante. Il ne donne aucun détail technique sur la conception de Yearbib ni sur un éventuel recours à des outils d'IA. [s1]"
+      ]
+    },
+    "seoTitle": "Yearbib : outil de bilan Strava après le passage payant",
+    "dek": "Om Lahore, de Mumbai, a conçu un outil qui transforme les données exportées de Strava en cartes de bilan à partager, selon Ars Technica. Le « Year in Sport » de Strava exige désormais un abonnement.",
+    "metaDescription": "Om Lahore a créé Yearbib, un outil qui transforme les données Strava exportées en cartes de bilan à partager, après la réservation du bilan aux abonnés.",
+    "keywords": [
+      "yearbib",
+      "strava year in sport",
+      "bilan strava",
+      "abonnement strava",
+      "export données strava"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Ars Technica rapporte que certains utilisateurs conçoivent leur propre version du bilan annuel « Year in Sport » de Strava, de nouveau réservé aux abonnés. [s1]",
+          "Parmi eux, Om Lahore, de Mumbai, en Inde, a créé un outil appelé Yearbib, qui fonctionne dans le navigateur. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Ce récit repose sur une seule source, Ars Technica, et rien n'est donc confirmé par d'autres médias. Selon Ars Technica, l'abonnement coûte 80 $ par an aux États-Unis, et les bilans étaient aussi réservés aux abonnés l'an dernier. [s1]",
+          "Ars Technica affirme que Yearbib prend le fichier.ZIP de données exporté de Strava et le présente sous forme de cartes de style bilan, faciles à partager sur les réseaux sociaux. [s1]",
+          "Om Lahore a dit qu'il n'utilise pas Strava. Selon Ars Technica, il a appris que l'ensemble d'animations de fin d'année exige maintenant un abonnement, ce qui l'a incité à créer l'outil. [s1]",
+          "L'extrait ne dit pas si Strava a commenté, combien de personnes utilisent Yearbib, combien l'outil coûte ni comment il traite les données des utilisateurs. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Cette histoire montre la frustration de certains utilisateurs de Strava devant une fonction de bilan payante, et la réponse d'un développeur. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'est-ce que Yearbib ?",
+        "a": "Yearbib est un outil qui fonctionne dans le navigateur, conçu par Om Lahore, de Mumbai, qui transforme les données Strava exportées au format .ZIP en cartes de bilan faciles à partager sur les réseaux sociaux."
+      },
+      {
+        "q": "Combien coûte l'abonnement Strava ?",
+        "a": "Selon Ars Technica, l'abonnement coûte 80 $ par an aux États-Unis, et les bilans étaient aussi réservés aux abonnés l'an dernier."
+      },
+      {
+        "q": "L'article indique-t-il comment Yearbib traite les données des utilisateurs ?",
+        "a": "Non. L'extrait ne dit pas comment l'outil traite les données des utilisateurs, combien de personnes l'utilisent, ni combien il coûte."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 187,
+    "fr": 185
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T21:54:52.062Z",
+      "verdict": "done",
+      "notes": [
+        "252 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T21:55:01.143Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"Strava users who do not want to pay $80/year in the US can try a free outside to\".",
+        "Too close to Ars Technica's wording (\"when he learned that strava s end of year…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Not in the sources (names or numbers): denial not in the sources: \"People who do not want to pay for a subscription can try an outside tool that bu\".",
+        "Too close to Ars Technica's wording (\"end of year animation package now requires a subscription…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 2 sentence(s) that still failed:",
+        "cut: \"People who do not want to pay for a subscription can try an outside tool that builds shareable recap cards from their ow\"",
+        "cut: \"Om Lahore says he is not a Strava user and was inspired to build Yearbib when he learned the end-of-year animation packa\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T21:55:15.333Z",
+      "verdict": "fixed",
+      "notes": [
+        "The headline calls Yearbib a \"free tool\", and the body implies it costs nothing to use. The only source (s1) never says whether Yearbib is free, so this is an unsupported factual claim.",
+        "The \"matters\" section says the tool offers recaps \"for people who want a recap without paying\". That depends on the same unsupported claim that the tool is free.",
+        "trimmed 1 sentence(s)"
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T21:55:20.295Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'plain' section calls Strava 'a fitness app' and cites [s1], but the excerpt never says this. Either attribute it to general knowledge or remove it, since facts must come from the supplied sources.",
+        "The story has no Strava response. The article correctly lists this as unknown, but it should say plainly that Strava's side was not obtained, so readers know the company has not been asked or has not replied.",
+        "The 'matters' line says the story 'shows frustration among some Strava users'. The source reports one developer's frustration and says only that 'some users' acted. Keep the wording to what Ars Technica reports.",
+        "Several figures and names rest on a single outlet. The article acknowledges this in places, so keep that caveat in the body and the dek.",
+        "If AI tools helped write this article, label it and check it against the source as the charter requires."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T21:55:41.718Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Web.",
+        "185 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T21:55:50.687Z",
+      "verdict": "done",
+      "notes": [
+        "en: Yearbib: Strava recap tool built after paywall change (53)",
+        "fr: Yearbib : outil de bilan Strava après le passage payant (55)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T21:55:53.337Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/bars \"Yearbib\""
+      ]
+    }
+  ]
+}

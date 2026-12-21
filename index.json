@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-21T20:25:05.955Z",
+  "updatedAt": "2026-12-21T21:55:53.339Z",
   "items": [
+    {
+      "id": "lntn3k",
+      "slug": {
+        "en": "yearbib-strava-recap-tool",
+        "fr": "yearbib-outil-bilan-strava"
+      },
+      "createdAt": "2026-12-21T21:55:53.337Z",
+      "updatedAt": "2026-12-21T21:55:53.337Z",
+      "topic": "data",
+      "format": "standard",
+      "outlets": [
+        "Ars Technica"
+      ],
+      "times": [
+        "2026-12-21T21:44:38.000Z"
+      ],
+      "storyIds": [
+        "lntn3k"
+      ],
+      "official": false,
+      "cover": {
+        "color": "brass",
+        "motif": "bars",
+        "en": {
+          "kicker": "Data and subscriptions",
+          "big": "Yearbib",
+          "small": "turns exported Strava data into shareable cards"
+        },
+        "fr": {
+          "kicker": "Données et abonnements",
+          "big": "Yearbib",
+          "small": "transforme les données Strava en cartes à partager"
+        }
+      },
+      "words": 187,
+      "en": {
+        "headline": "Developer builds Yearbib, a tool for Strava recaps that sit behind a paywall",
+        "dek": "Om Lahore of Mumbai made a browser tool that turns Strava's exported .ZIP data into shareable recap cards, according to Ars Technica. Strava's \"Year in Sport\" now requires a subscription.",
+        "news": "Om Lahore built Yearbib, a browser-based tool that turns exported Strava data into shareable recap cards, after Strava kept its \"Year in Sport\" behind a subscription, Ars Technica reports.",
+        "matters": "The source does not say how well it works or what it costs."
+      },
+      "fr": {
+        "headline": "Un développeur crée Yearbib, un outil pour les bilans Strava réservés aux abonnés",
+        "dek": "Om Lahore, de Mumbai, a conçu un outil qui transforme les données exportées de Strava en cartes de bilan à partager, selon Ars Technica. Le « Year in Sport » de Strava exige désormais un abonnement.",
+        "news": "Om Lahore a créé Yearbib, un outil qui fonctionne dans le navigateur et transforme les données exportées de Strava en cartes de bilan à partager, après que Strava a réservé son « Year in Sport » aux abonnés, rapporte Ars Technica.",
+        "matters": "La source ne précise ni la qualité du fonctionnement de l'outil ni son coût."
+      }
+    },
     {
       "id": "xg9o7s",
       "slug": {

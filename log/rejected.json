@@ -1,5 +1,20 @@
 [
   {
+    "id": "d3fr3d",
+    "at": "2026-12-21T21:54:42.202Z",
+    "stage": "copy",
+    "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada, denial not in the sources: \"Paid prices per token do not rise with the new models, and free users now get So\".",
+      "\"our sources\" claims the reporting as ours: this is a summary of the outlets' reporting, so attribute it to them.",
+      "Paragraph 3 of \"known\" has no [sN] source marker.",
+      "Paragraph 2 of \"matters\" has no [sN] source marker.",
+      "Too close to The Decoder's wording (\"claude opus 5 6 and sonnet 5 6 at…\") in \"headline\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Decoder's wording (\"claude opus 5 6 and sonnet 5 6 at…\") in \"headline\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1b9yd9m",
     "at": "2026-12-21T21:25:08.692Z",
     "stage": "translator",
