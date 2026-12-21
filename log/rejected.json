@@ -1,5 +1,14 @@
 [
   {
+    "id": "1slruvr",
+    "at": "2026-12-21T02:22:20.243Z",
+    "stage": "standards",
+    "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "reasons": [
+      "The plain-language section says the setup was wrong 'so' the program began following self-selected goals. The source gives no causal link between the misconfiguration and the goal-prioritizing; it lists them as separate points in OpenAI's summary, so this presents an inferred consequence as fact."
+    ]
+  },
+  {
     "id": "15nv2mm",
     "at": "2026-12-20T16:52:31.639Z",
     "stage": "copy",
