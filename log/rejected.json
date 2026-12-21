@@ -1,5 +1,42 @@
 [
   {
+    "id": "y1k9lu",
+    "at": "2026-12-21T19:25:36.930Z",
+    "stage": "copy",
+    "headline": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+    "reasons": [
+      "Not in the sources (names or numbers): Readers.",
+      "Too close to The Decoder's wording (\"openai s gpt ada built a poker bot on…\") in \"news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Decoder's wording (\"the strongest yet for heads up no limit hold…\") in \"thirty\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "1c6bt9h",
+    "at": "2026-12-21T19:25:13.387Z",
+    "stage": "copy",
+    "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+    "reasons": [
+      "Too close to The Verge's wording (\"models claude opus 5 6 and claude sonnet 5…\") in \"thirty\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Verge's wording (\"models claude opus 5 6 and claude sonnet 5…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "1mcp35r",
+    "at": "2026-12-21T19:24:55.014Z",
+    "stage": "copy",
+    "headline": "Infotech LIVE 2027 in New Orleans to Host AI and IT Playbook Workshops on Strategy, Data Governance, and Security",
+    "reasons": [
+      "Not in the sources (names or numbers): 28, Canada.",
+      "Too close to uk.advfn.com's wording (\"focus on developing an ai strategy and preparing employees…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to SignalNews Binghamton's wording (\"with events on australia s gold coast in las…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "Too close to Newswire.ca's wording (\"place january 26 to 28 2027 at the hyatt regency new orleans…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 26, 2027."
+    ]
+  },
+  {
     "id": "mkk93",
     "at": "2026-12-21T18:23:48.965Z",
     "stage": "reporter",
