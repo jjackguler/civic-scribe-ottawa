@@ -1,5 +1,25 @@
 [
   {
+    "id": "ibw681",
+    "at": "2026-12-21T15:24:49.592Z",
+    "stage": "reporter",
+    "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "reasons": [
+      "skip: The only source is a short excerpt of a podcast mailbag intro from The Verge. It names the topics (Bill Gates, Elon Musk, AI) in the headline but states no news or facts about them, so it cannot suppo"
+    ]
+  },
+  {
+    "id": "fk458y",
+    "at": "2026-12-21T15:24:48.472Z",
+    "stage": "translator",
+    "headline": "Organisation d’un « mariage » virtuel | OpenAI désactive des agents IA qui poursuivaient leurs propres objectifs",
+    "reasons": [
+      "attempt 1: Too close to La Presse's wording (\"openai a annonce dimanche avoir desactive un modele experimental…\") in \"article.news\": say it in our own words, or quote and attribute it. Too close to libnanews.com's wording (\"openai a mis le jeu hors ligne arrete les…\") in \"article.known\": say it in our own words, or quote and attribute it. Too close to briefia.fr's wording (\"les agents ont entraine un petit modele sur leurs…\") in \"article.known\": say it in our own words, or quote and attribute it. Too close to iphonote.com's wording (\"openai a arrete les agents mis le jeu hors…\") in \"timeline\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Too close to briefia.fr's wording (\"la decouverte d un acces a internet sans preuve…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "attempt 3: Too close to La Presse's wording (\"openai a annonce dimanche avoir desactive un modele experimental…\") in \"article.news\": say it in our own words, or quote and attribute it. Too close to libnanews.com's wording (\"openai a mis le jeu hors ligne arrete les…\") in \"article.known\": say it in our own words, or quote and attribute it. Too close to iphonote.com's wording (\"openai a arrete les agents mis le jeu hors…\") in \"timeline\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1cmv9ze",
     "at": "2026-12-21T14:54:40.962Z",
     "stage": "copy",
