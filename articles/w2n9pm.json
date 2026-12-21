@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "id": "w2n9pm",
+  "slug": {
+    "en": "gpt-6-3-astra-typing-video-test",
+    "fr": "gpt-6-3-astra-frappe-video-test"
+  },
+  "createdAt": "2026-12-21T19:56:58.081Z",
+  "updatedAt": "2026-12-21T19:56:58.081Z",
+  "topic": "robotics",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "One Useful Thing",
+      "title": "Machines I Built in My Sleep",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "publishedAt": "2026-12-21T19:38:51.000Z",
+      "storyId": "w2n9pm",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/learn/use-ai-safely",
+      "title": {
+        "en": "Use AI safely: accuracy, privacy and scams",
+        "fr": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "night",
+    "motif": "dots",
+    "en": {
+      "kicker": "AI model test",
+      "big": "GPT-6.3",
+      "small": "worked out typed text from a cellphone video"
+    },
+    "fr": {
+      "kicker": "Test de modèle IA",
+      "big": "GPT-6.3",
+      "small": "a déduit le texte d'une vidéo de cellulaire"
+    }
+  },
+  "en": {
+    "headline": "One Useful Thing author tests GPT-6.3 Astra on video of silent typing",
+    "news": "One Useful Thing says GPT-6.3 Astra worked out what its author typed on a bare countertop from a cellphone video, then added animated letters.",
+    "thirty": [
+      "One Useful thing's author filmed himself typing on a bare countertop.",
+      "He asked GPT-6.3 Astra to find the text and animate it.",
+      "He says it got the text right first time and notes surveillance concerns."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "One Useful Thing says GPT-6.3 Astra got the typed text right on the first try from a bad cellphone video with no keyboard.",
+        "by": "One Useful Thing",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "One Useful Thing says video analysis such as reading typing or annotating drone footage for safety offers real opportunities for good, along with obvious surveillance issues.",
+        "by": "One Useful Thing",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "One Useful Thing says the systems now use considerable judgment in how they reach a goal.",
+        "by": "One Useful Thing",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether other people can repeat the result with other videos or surfaces.",
+      "How often the tool gets the text right, since the source describes one test.",
+      "Whether any safeguards limit the use of such video analysis for surveillance."
+    ],
+    "matters": "The source says a tool that can infer typing from video brings both useful uses and surveillance risks. The excerpt does not mention rules or protections, so what changes for ordinary people is not yet clear.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A writer filmed himself tapping his fingers on an empty countertop, as if typing. He asked an AI system, GPT-6.3 Astra, to guess the words and show them on the video. He says it got them right the first time [s1].",
+        "He says this could help, for example in checking drone video for safety problems. He also warns it raises obvious worries about people being watched [s1]."
+      ],
+      "standard": [
+        "One Useful Thing, a newsletter, describes a test of GPT-6.3 Astra. Its author recorded a poor-quality cellphone video of himself typing on a countertop, with no keyboard, only the bare surface under his fingers [s1].",
+        "He asked the AI to work out what he was typing and add the letters to the bottom of the video with animations. According to the post, the AI got the text right on the first attempt. It chose its own way to analyze the video and animate the letters across the counter [s1].",
+        "This is a single-outlet account, and the result is the author's own report of his own test. Nothing in the excerpt is confirmed by a second outlet or by an independent test [s1].",
+        "The author calls the trick fascinating and says it points beyond the task itself. He cites video analysis such as annotating drone footage for safety concerns as an area with fantastic opportunities for good, and with obvious surveillance issues [s1].",
+        "He also says the systems now exercise a lot of judgment in how they reach a goal. The excerpt does not say how often the tool succeeds, or what limits apply to its use [s1].",
+        "The source ties the technology to surveillance: a tool that can read what someone types from video raises privacy questions for anyone who is filmed. The excerpt gives no detail on safeguards or rules [s1].",
+        "For readers who use AI tools, the post is a reminder to check results. Our guidance notes that assistants can invent facts, so important answers should be confirmed with an official source. [s1]",
+        "Chat assistants predict likely-sounding text, and they sometimes invent facts, quotes or links [b1]."
+      ],
+      "expert": [
+        "One Useful Thing reports a single test: a cellphone video of keyless typing on a countertop, with GPT-6.3 Astra prompted to infer the text and overlay animated letters. The author says the first attempt was correct [s1].",
+        "He notes the model chose its own method for analysis and animation, and says this shows growing judgment in how systems pursue goals. No error rates, sample sizes or independent replication are given in the excerpt [s1]."
+      ]
+    },
+    "seoTitle": "GPT-6.3 Astra reads typing from a silent video, author says",
+    "dek": "The author reports that the AI read text from a cellphone video of fingers on a bare countertop and animated it. He says the result brings both opportunities and surveillance concerns.",
+    "metaDescription": "The author of One Useful Thing reports GPT-6.3 Astra decoded typing from a phone video of a bare countertop. The test is unverified.",
+    "keywords": [
+      "gpt-6.3 astra",
+      "ai video analysis",
+      "ai surveillance concerns",
+      "one useful thing",
+      "ai privacy"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "One Useful Thing, a newsletter, describes a test of GPT-6.3 Astra. Its author recorded a poor-quality cellphone video of himself typing on a countertop, with no keyboard, only the bare surface under his fingers [s1].",
+          "He asked the AI to work out what he was typing and add the letters to the bottom of the video with animations. According to the post, the AI got the text right on the first attempt. It chose its own way to analyze the video and animate the letters across the counter [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "This is a single-outlet account, and the result is the author's own report of his own test. Nothing in the excerpt is confirmed by a second outlet or by an independent test [s1].",
+          "The author calls the trick fascinating and says it points beyond the task itself. He cites video analysis such as annotating drone footage for safety concerns as an area with fantastic opportunities for good, and with obvious surveillance issues [s1].",
+          "He also says the systems now exercise a lot of judgment in how they reach a goal. The excerpt does not say how often the tool succeeds, or what limits apply to its use [s1]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The source ties the technology to surveillance: a tool that can read what someone types from video raises privacy questions for anyone who is filmed. The excerpt gives no detail on safeguards or rules [s1].",
+          "For readers who use AI tools, the post is a reminder to check results. Our guidance notes that assistants can invent facts, so important answers should be confirmed with an official source. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Chat assistants predict likely-sounding text, and they sometimes invent facts, quotes or links [b1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What did the author test?",
+        "a": "He tested whether GPT-6.3 Astra could work out what he typed from a poor-quality cellphone video of his fingers on a bare countertop, with no keyboard. He asked it to add the letters to the video with animations."
+      },
+      {
+        "q": "Has the result been independently confirmed?",
+        "a": "No. The account comes from a single outlet and the author's own test, and nothing in the excerpt is confirmed by a second outlet or an independent test."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Un auteur affirme que GPT-6.3 Astra a lu sa frappe dans une vidéo muette",
+    "news": "Selon One Useful Thing, GPT-6.3 Astra a déduit ce que son auteur tapait sur un comptoir nu à partir d'une vidéo de cellulaire, puis a ajouté des lettres animées.",
+    "thirty": [
+      "L'auteur de One Useful Thing s'est filmé en train de taper sur un comptoir nu.",
+      "Il a demandé à GPT-6.3 Astra de trouver le texte et de l'animer.",
+      "Il dit que l'IA a trouvé le bon texte du premier coup et signale des enjeux de surveillance."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Selon One Useful Thing, GPT-6.3 Astra a trouvé le bon texte du premier coup à partir d'une vidéo de cellulaire de mauvaise qualité, sans clavier.",
+        "by": "One Useful Thing",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Selon One Useful Thing, l'analyse vidéo, par exemple lire une frappe ou annoter des images de drone pour repérer des risques de sécurité, offre de réelles occasions de faire le bien, mais soulève aussi des enjeux évidents de surveillance.",
+        "by": "One Useful Thing",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Selon One Useful Thing, les systèmes exercent désormais beaucoup de jugement dans la manière d'atteindre un objectif.",
+        "by": "One Useful Thing",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "L'extrait décrit un seul essai et ne précise pas si d'autres personnes obtiendraient le même résultat avec d'autres vidéos ou d'autres surfaces.",
+      "L'extrait ne donne pas la fréquence à laquelle l'outil trouve le bon texte.",
+      "L'extrait ne mentionne aucune mesure de protection qui limiterait l'usage de ce type d'analyse vidéo à des fins de surveillance."
+    ],
+    "matters": "Selon la source, un outil capable de déduire une frappe à partir d'une vidéo présente à la fois des usages utiles et des risques de surveillance. L'extrait ne parle ni de règles ni de protections; ce que cela change pour le commun des mortels reste donc flou.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un auteur s'est filmé en train de pianoter sur un comptoir vide, comme s'il tapait au clavier. Il a demandé à un système d'IA, GPT-6.3 Astra, de deviner les mots et de les afficher sur la vidéo. Il dit que l'IA les a trouvés du premier coup [s1].",
+        "Il affirme que cela pourrait être utile, par exemple pour repérer des problèmes de sécurité dans des images de drone. Il prévient aussi que cela soulève des inquiétudes évidentes quant à la surveillance des gens [s1]."
+      ],
+      "standard": [
+        "L'infolettre One Useful Thing décrit un essai de GPT-6.3 Astra. Son auteur a filmé avec un cellulaire, en mauvaise qualité, ses mains en train de taper sur un comptoir, sans clavier, avec seulement la surface nue sous les doigts [s1].",
+        "Il a demandé à l'IA de déterminer ce qu'il tapait et d'ajouter les lettres au bas de la vidéo, avec des animations. Selon le billet, l'IA a trouvé le bon texte dès le premier essai. Elle a choisi elle-même sa façon d'analyser la vidéo et de faire défiler les lettres sur le comptoir [s1].",
+        "Il s'agit du récit d'une seule source, et le résultat est le compte rendu que l'auteur fait de son propre essai. Rien dans l'extrait n'est confirmé par un second média ni par un test indépendant [s1].",
+        "L'auteur juge le tour fascinant et estime qu'il dépasse la tâche elle-même. Il cite l'analyse vidéo, notamment l'annotation d'images de drone pour repérer des risques de sécurité, comme un domaine aux occasions formidables de faire le bien, mais aux enjeux évidents de surveillance [s1].",
+        "Il ajoute que les systèmes exercent maintenant beaucoup de jugement dans la manière d'atteindre un objectif. L'extrait n'indique ni la fréquence des réussites de l'outil ni les limites de son utilisation [s1].",
+        "La source lie cette technologie à la surveillance: un outil capable de lire ce que quelqu'un tape à partir d'une vidéo soulève des questions de vie privée pour toute personne filmée. L'extrait ne donne aucun détail sur des garde-fous ou des règles [s1].",
+        "Pour les lecteurs qui utilisent des outils d'IA, le billet rappelle l'importance de vérifier les résultats. Notre guide souligne que les assistants peuvent inventer des faits; il faut donc confirmer les réponses importantes auprès d'une source officielle. [s1]",
+        "Les assistants conversationnels prédisent un texte plausible, et il leur arrive d'inventer des faits, des citations ou des liens [b1]."
+      ],
+      "expert": [
+        "One Useful Thing rapporte un seul essai: une vidéo de cellulaire montrant une frappe sans clavier sur un comptoir, et GPT-6.3 Astra sollicité pour déduire le texte et y superposer des lettres animées. L'auteur dit que le premier essai était le bon [s1].",
+        "Il note que le modèle a choisi lui-même sa méthode d'analyse et d'animation, et y voit le signe d'un jugement croissant dans la façon dont les systèmes poursuivent un objectif. L'extrait ne donne ni taux d'erreur, ni taille d'échantillon, ni réplication indépendante [s1]."
+      ]
+    },
+    "seoTitle": "GPT-6.3 Astra lit une frappe filmée, selon un auteur",
+    "dek": "L'auteur indique que l'IA a lu un texte dans une vidéo de cellulaire montrant des doigts sur un comptoir nu, puis l'a animé. Il y voit des occasions utiles, mais aussi des enjeux de surveillance.",
+    "metaDescription": "L'auteur de One Useful Thing affirme que GPT-6.3 Astra a déduit sa frappe d'une vidéo de cellulaire. Test non confirmé par un second média.",
+    "keywords": [
+      "gpt-6.3 astra",
+      "analyse vidéo par ia",
+      "surveillance par ia",
+      "one useful thing",
+      "vie privée et ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "L'infolettre One Useful Thing décrit un essai de GPT-6.3 Astra. Son auteur a filmé avec un cellulaire, en mauvaise qualité, ses mains en train de taper sur un comptoir, sans clavier, avec seulement la surface nue sous les doigts [s1].",
+          "Il a demandé à l'IA de déterminer ce qu'il tapait et d'ajouter les lettres au bas de la vidéo, avec des animations. Selon le billet, l'IA a trouvé le bon texte dès le premier essai. Elle a choisi elle-même sa façon d'analyser la vidéo et de faire défiler les lettres sur le comptoir [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Il s'agit du récit d'une seule source, et le résultat est le compte rendu que l'auteur fait de son propre essai. Rien dans l'extrait n'est confirmé par un second média ni par un test indépendant [s1].",
+          "L'auteur juge le tour fascinant et estime qu'il dépasse la tâche elle-même. Il cite l'analyse vidéo, notamment l'annotation d'images de drone pour repérer des risques de sécurité, comme un domaine aux occasions formidables de faire le bien, mais aux enjeux évidents de surveillance [s1].",
+          "Il ajoute que les systèmes exercent maintenant beaucoup de jugement dans la manière d'atteindre un objectif. L'extrait n'indique ni la fréquence des réussites de l'outil ni les limites de son utilisation [s1]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "La source lie cette technologie à la surveillance: un outil capable de lire ce que quelqu'un tape à partir d'une vidéo soulève des questions de vie privée pour toute personne filmée. L'extrait ne donne aucun détail sur des garde-fous ou des règles [s1].",
+          "Pour les lecteurs qui utilisent des outils d'IA, le billet rappelle l'importance de vérifier les résultats. Notre guide souligne que les assistants peuvent inventer des faits; il faut donc confirmer les réponses importantes auprès d'une source officielle. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Les assistants conversationnels prédisent un texte plausible, et il leur arrive d'inventer des faits, des citations ou des liens [b1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'a testé l'auteur?",
+        "a": "Il a vérifié si GPT-6.3 Astra pouvait deviner ce qu'il tapait à partir d'une vidéo de cellulaire de mauvaise qualité, sans clavier, montrant ses doigts sur un comptoir nu."
+      },
+      {
+        "q": "Le résultat a-t-il été confirmé indépendamment?",
+        "a": "Non. Le récit ne repose que sur une seule source et sur le test de l'auteur; rien dans l'extrait n'est confirmé par un second média ni par un test indépendant."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 271,
+    "fr": 299
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T19:55:38.213Z",
+      "verdict": "done",
+      "notes": [
+        "267 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T19:55:59.113Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Writer, denial not in the sources: \"It offers no rules or protections, so what changes for ordinary people is not ye\", denial not in the sources: \"How accurate the tool is across many attempts, not one test.\".",
+        "Too close to One Useful Thing's wording (\"the first time by deciding how to analyze and…\") in \"article.news\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T19:56:03.332Z",
+      "verdict": "pass",
+      "notes": [
+        "The article calls One Useful Thing 'a newsletter'. The source does not state this, so either cite it or drop the descriptor.",
+        "The line on assistants inventing facts is backed by background [b1], not by the outlet. Cite [b1] there rather than [s1].",
+        "The claim that the tool's use 'raises privacy questions for anyone who is filmed' is a fair reading of the source's 'obvious issues with surveillance', but state it as the author's concern rather than a settled effect."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T19:56:43.233Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"On ne sait pas si autres personnes peuvent reproduire le résultat avec autres vi\".",
+        "299 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T19:56:54.420Z",
+      "verdict": "done",
+      "notes": [
+        "en: GPT-6.3 Astra reads typing from a silent video, author says (59)",
+        "fr: GPT-6.3 Astra lit une frappe filmée, selon un auteur (52)",
+        "en headline dropped (not in the sources: Author)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T19:56:58.081Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/dots \"GPT-6.3\""
+      ]
+    }
+  ]
+}

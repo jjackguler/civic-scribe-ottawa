@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "id": "1lvdf6g",
+  "slug": {
+    "en": "openai-anthropic-selective-model-access",
+    "fr": "openai-anthropic-acces-selectif-modeles-ia"
+  },
+  "createdAt": "2026-12-21T19:55:00.620Z",
+  "updatedAt": "2026-12-21T19:55:00.620Z",
+  "topic": "research",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Globe and Mail",
+      "title": "OpenAI to offer select firms, researchers access to its powerful internal AI models",
+      "url": "https://www.theglobeandmail.com/world/article-openai-offers-some-firms-access-to-internal-ai-models/",
+      "publishedAt": "2026-12-21T14:16:02.000Z",
+      "storyId": "zjq8vp",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "The Decoder",
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "publishedAt": "2026-12-21T19:28:37.000Z",
+      "storyId": "1lvdf6g",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b2",
+      "path": "/learn/find-ai-funding",
+      "title": {
+        "en": "How to find AI funding in Canada",
+        "fr": "Trouver du financement en IA au Canada"
+      }
+    }
+  ],
+  "cover": {
+    "color": "brass",
+    "motif": "waves",
+    "en": {
+      "kicker": "Selective access",
+      "big": "OpenAI",
+      "small": "plans to open internal models to select firms"
+    },
+    "fr": {
+      "kicker": "Accès sélectif",
+      "big": "OpenAI",
+      "small": "prévoit d'ouvrir ses modèles internes à certaines firmes"
+    }
+  },
+  "en": {
+    "headline": "OpenAI and Anthropic weigh selective access to unreleased AI models for firms and researchers",
+    "news": "OpenAI plans to give select firms and researchers access to powerful internal models, according to The Globe and Mail. The Decoder, citing Axios, says OpenAI and Anthropic are discussing exclusive deals, some worth nine figures.",
+    "thirty": [
+      "OpenAI plans to open its powerful internal AI models to select firms and researchers, says The Globe and Mail.",
+      "The Decoder, citing Axios, says OpenAI and Anthropic discuss exclusive deals, some worth nine figures.",
+      "The Decoder says the result could be a two-tier system of access."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Globe and Mail reports that OpenAI will offer select firms and researchers access to its powerful internal AI models.",
+        "by": "The Globe and Mail",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder, citing Axios, says OpenAI and Anthropic are discussing exclusive arrangements with chosen partners for unreleased frontier AI models. It says some potential deals are worth nine figures.",
+        "by": "The Decoder, citing Axios",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "The Globe and Mail says industry has urged OpenAI and Anthropic to share their models more widely. The argument is that this could help study the risks and benefits.",
+        "by": "The Globe and Mail",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which firms and researchers would get access, and on what terms.",
+      "Whether the nine-figure deals are agreed or still only talks.",
+      "How the access would be priced or limited."
+    ],
+    "matters": "The sources do not describe direct effects on ordinary people. Access to the most powerful models may be limited to selected partners, which The Decoder says could create a two-tier system.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI and Anthropic are AI companies. The Globe and Mail says OpenAI will let a few companies and researchers use its internal models. [s1]",
+        "The Decoder, citing Axios, says the two companies are also discussing exclusive deals, some worth nine figures. It warns this could split access into two tiers. [s2]"
+      ],
+      "standard": [
+        "The Globe and Mail reports that OpenAI will offer select firms and researchers access to its powerful internal AI models. [s1]",
+        "The Decoder, in a separate report, says OpenAI and Anthropic are reportedly discussing exclusive access to unreleased frontier AI models with chosen partners. It attributes this to Axios. [s2]",
+        "Only the outlets' own accounts are available here, and neither is confirmed by the companies in these excerpts. The Globe and Mail says industry has been urging OpenAI and Anthropic to make their models available more widely. [s1]",
+        "The Globe and Mail says the argument is that wider access could help research into the risks and the benefits. [s1]",
+        "The Decoder, citing Axios, says some of the potential deals are worth nine figures. It warns that access to the most powerful AI could end up split into two tiers. [s2]",
+        "The reporting raises a question about who can study the most capable AI systems. The Globe and Mail notes the argument that wider access could help research on risks and benefits. [s1]",
+        "The Decoder raises the concern that only some groups may get access to the most powerful models. The sources say nothing more about effects on people in Canada or elsewhere. [s2]",
+        "For researchers in Canada, CIFAR programs and a university research office are listed as funding routes. [b2]"
+      ],
+      "expert": [
+        "The Globe and Mail reports OpenAI will offer select firms and researchers access to internal models, following industry calls for broader access for risk and benefit research. [s1]",
+        "The Decoder, relaying Axios, describes talks by OpenAI and Anthropic on exclusive access to unreleased frontier models, with some potential deals at nine figures. The two outlets differ in emphasis: research access versus exclusive commercial arrangements. [s2]"
+      ]
+    },
+    "seoTitle": "OpenAI and Anthropic weigh selective access to AI models",
+    "dek": "The Globe and Mail says OpenAI will offer select firms and researchers its internal models. The Decoder, citing Axios, says some deals under discussion could be worth nine figures.",
+    "metaDescription": "OpenAI and Anthropic are reportedly discussing selective access to unreleased AI models. Here is what the Globe and Mail and The Decoder report…",
+    "keywords": [
+      "openai",
+      "anthropic",
+      "unreleased ai models",
+      "selective ai access",
+      "frontier ai models"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Globe and Mail reports that OpenAI will offer select firms and researchers access to its powerful internal AI models. [s1]",
+          "The Decoder, in a separate report, says OpenAI and Anthropic are reportedly discussing exclusive access to unreleased frontier AI models with chosen partners. It attributes this to Axios. [s2]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only the outlets' own accounts are available here, and neither is confirmed by the companies in these excerpts. The Globe and Mail says industry has been urging OpenAI and Anthropic to make their models available more widely. [s1]",
+          "The Globe and Mail says the argument is that wider access could help research into the risks and the benefits. [s1]",
+          "The Decoder, citing Axios, says some of the potential deals are worth nine figures. It warns that access to the most powerful AI could end up split into two tiers. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The reporting raises a question about who can study the most capable AI systems. The Globe and Mail notes the argument that wider access could help research on risks and benefits. [s1]",
+          "The Decoder raises the concern that only some groups may get access to the most powerful models. The sources say nothing more about effects on people in Canada or elsewhere. [s2]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "For researchers in Canada, CIFAR programs and a university research office are listed as funding routes. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Have the companies confirmed these deals?",
+        "a": "No. The sources are the outlets' own accounts, and neither is confirmed by the companies in these excerpts."
+      },
+      {
+        "q": "Why is wider access being argued for?",
+        "a": "The Globe and Mail says industry has been urging OpenAI and Anthropic to make their models available more widely, on the argument that it could help research into the risks and the benefits."
+      },
+      {
+        "q": "How large could the deals be?",
+        "a": "The Decoder, citing Axios, says some of the potential deals are worth nine figures."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/find-ai-funding",
+        "label": "How to find AI funding in Canada"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI et Anthropic envisagent un accès sélectif à des modèles d'IA non publiés pour des firmes",
+    "news": "OpenAI prévoit donner à certaines firmes et à des chercheurs l'accès à de puissants modèles internes, selon The Globe and Mail. The Decoder, citant Axios, affirme qu'OpenAI et Anthropic discutent d'ententes exclusives, dont certaines atteindraient neuf chiffres.",
+    "thirty": [
+      "OpenAI prévoit ouvrir ses puissants modèles d'IA internes à certaines firmes et à des chercheurs, selon The Globe and Mail.",
+      "The Decoder, citant Axios, affirme qu'OpenAI et Anthropic discutent d'ententes exclusives, dont certaines atteindraient neuf chiffres.",
+      "Selon The Decoder, il pourrait en résulter un accès à deux vitesses."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Globe and Mail rapporte qu'OpenAI offrira à certaines firmes et à des chercheurs l'accès à ses puissants modèles d'IA internes.",
+        "by": "The Globe and Mail",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder, citant Axios, affirme qu'OpenAI et Anthropic discutent d'ententes exclusives avec des partenaires choisis pour des modèles d'IA de pointe non publiés. Le média ajoute que certaines ententes potentielles atteindraient neuf chiffres.",
+        "by": "The Decoder, citant Axios",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "The Globe and Mail indique que l'industrie presse OpenAI et Anthropic de partager leurs modèles plus largement. L'argument est que cela pourrait aider à étudier les risques et les avantages.",
+        "by": "The Globe and Mail",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quelles firmes et quels chercheurs auraient accès aux modèles, et à quelles conditions.",
+      "Si les ententes de neuf chiffres sont conclues ou encore à l'étape de discussions.",
+      "Comment l'accès serait tarifé ou limité."
+    ],
+    "matters": "Les sources ne décrivent pas d'effets directs sur la population. L'accès aux modèles les plus puissants pourrait être réservé à des partenaires choisis, ce qui, selon The Decoder, créerait un système à deux vitesses.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI et Anthropic sont des entreprises d'IA. Selon The Globe and Mail, OpenAI laissera quelques entreprises et des chercheurs utiliser ses modèles internes. [s1]",
+        "The Decoder, citant Axios, affirme que les deux entreprises discutent aussi d'ententes exclusives, dont certaines atteindraient neuf chiffres. Le média prévient que l'accès pourrait se diviser en deux niveaux. [s2]"
+      ],
+      "standard": [
+        "The Globe and Mail rapporte qu'OpenAI offrira à certaines firmes et à des chercheurs l'accès à ses puissants modèles d'IA internes. [s1]",
+        "The Decoder, dans un autre article, affirme qu'OpenAI et Anthropic discuteraient d'un accès exclusif à des modèles d'IA de pointe non publiés avec des partenaires choisis. Le média attribue cette information à Axios. [s2]",
+        "Seuls les récits des médias sont disponibles ici, et les extraits ne montrent aucune confirmation de la part des entreprises. The Globe and Mail indique que l'industrie presse OpenAI et Anthropic de rendre leurs modèles accessibles plus largement. [s1]",
+        "Selon The Globe and Mail, l'argument est qu'un accès élargi pourrait aider la recherche sur les risques et les avantages. [s1]",
+        "The Decoder, citant Axios, affirme que certaines des ententes potentielles atteindraient neuf chiffres. Le média prévient que l'accès à l'IA la plus puissante pourrait se diviser en deux niveaux. [s2]",
+        "Ces informations soulèvent la question de savoir qui pourra étudier les systèmes d'IA les plus performants. The Globe and Mail évoque l'argument voulant qu'un accès élargi aide la recherche sur les risques et les avantages. [s1]",
+        "The Decoder souligne que seuls certains groupes pourraient avoir accès aux modèles les plus puissants. Les sources n'en disent pas davantage sur les effets au Canada ou ailleurs. [s2]",
+        "Pour les chercheurs au Canada, les programmes du CIFAR et le bureau de la recherche d'une université figurent parmi les voies de financement. [b2]"
+      ],
+      "expert": [
+        "The Globe and Mail rapporte qu'OpenAI offrira à certaines firmes et à des chercheurs l'accès à des modèles internes, après des appels de l'industrie à un accès élargi pour la recherche sur les risques et les avantages. [s1]",
+        "The Decoder, relayant Axios, décrit des pourparlers entre OpenAI et Anthropic sur un accès exclusif à des modèles de pointe non publiés, certaines ententes potentielles atteignant neuf chiffres. Les deux médias n'insistent pas sur les mêmes aspects: l'accès pour la recherche d'un côté, les ententes commerciales exclusives de l'autre. [s2]"
+      ]
+    },
+    "seoTitle": "OpenAI et Anthropic envisagent un accès sélectif à l'IA",
+    "dek": "Selon The Globe and Mail, OpenAI offrira à certaines firmes et à des chercheurs l'accès à ses modèles internes. The Decoder, citant Axios, affirme que certaines ententes en discussion pourraient atteindre neuf chiffres.",
+    "metaDescription": "OpenAI et Anthropic discuteraient d'un accès sélectif à des modèles d'IA non publiés. Voici ce que rapportent The Globe and Mail et The Decoder…",
+    "keywords": [
+      "openai",
+      "anthropic",
+      "modèles d'ia non publiés",
+      "accès sélectif ia",
+      "modèles d'ia de pointe"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Globe and Mail rapporte qu'OpenAI offrira à certaines firmes et à des chercheurs l'accès à ses puissants modèles d'IA internes. [s1]",
+          "The Decoder, dans un autre article, affirme qu'OpenAI et Anthropic discuteraient d'un accès exclusif à des modèles d'IA de pointe non publiés avec des partenaires choisis. Le média attribue cette information à Axios. [s2]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Seuls les récits des médias sont disponibles ici, et les extraits ne montrent aucune confirmation de la part des entreprises. The Globe and Mail indique que l'industrie presse OpenAI et Anthropic de rendre leurs modèles accessibles plus largement. [s1]",
+          "Selon The Globe and Mail, l'argument est qu'un accès élargi pourrait aider la recherche sur les risques et les avantages. [s1]",
+          "The Decoder, citant Axios, affirme que certaines des ententes potentielles atteindraient neuf chiffres. Le média prévient que l'accès à l'IA la plus puissante pourrait se diviser en deux niveaux. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Ces informations soulèvent la question de savoir qui pourra étudier les systèmes d'IA les plus performants. The Globe and Mail évoque l'argument voulant qu'un accès élargi aide la recherche sur les risques et les avantages. [s1]",
+          "The Decoder souligne que seuls certains groupes pourraient avoir accès aux modèles les plus puissants. Les sources n'en disent pas davantage sur les effets au Canada ou ailleurs. [s2]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Pour les chercheurs au Canada, les programmes du CIFAR et le bureau de la recherche d'une université figurent parmi les voies de financement. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Les entreprises ont-elles confirmé ces ententes?",
+        "a": "Non. Les sources sont les récits des médias, et aucun n'est confirmé par les entreprises dans ces extraits."
+      },
+      {
+        "q": "Pourquoi plaide-t-on pour un accès plus large?",
+        "a": "Selon The Globe and Mail, l'industrie presse OpenAI et Anthropic de rendre leurs modèles plus accessibles, au motif qu'un accès élargi pourrait aider la recherche sur les risques et les avantages."
+      },
+      {
+        "q": "De quelle ampleur pourraient être ces ententes?",
+        "a": "The Decoder, citant Axios, affirme que certaines des ententes potentielles atteindraient neuf chiffres."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/find-ai-funding",
+        "label": "Trouver du financement en IA au Canada"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 212,
+    "fr": 227
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T19:54:03.506Z",
+      "verdict": "done",
+      "notes": [
+        "226 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T19:54:30.338Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"OpenAI and Anthropic build very powerful AI systems, and some are not yet releas\".",
+        "Paragraph 3 of \"known\" has no [sN] source marker.",
+        "Too close to The Globe and Mail's wording (\"that access could boost research on potential risks and…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to The Decoder's wording (\"openai and anthropic are reportedly in talks with select…\") in \"article.news\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T19:54:35.664Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states as fact that OpenAI and Anthropic are weighing selective access. Both claims come from reports, so the headline should signal that, for example by adding 'reportedly'.",
+        "The 'known' paragraph says neither report is confirmed by the companies. The excerpts don't show whether the companies commented, so say only that the companies' responses aren't in the supplied excerpts.",
+        "Background [b2] on CIFAR and university research offices is not used in the news. Keep it out of the story unless it is clearly labelled as a separate practical resource."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T19:54:49.478Z",
+      "verdict": "pass",
+      "notes": [
+        "227 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T19:54:57.057Z",
+      "verdict": "done",
+      "notes": [
+        "en: OpenAI and Anthropic weigh selective access to AI models (56)",
+        "fr: OpenAI et Anthropic envisagent un accès sélectif à l'IA (55)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T19:55:00.620Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/waves \"OpenAI\""
+      ]
+    }
+  ]
+}

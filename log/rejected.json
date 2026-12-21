@@ -1,5 +1,17 @@
 [
   {
+    "id": "14z5v0m",
+    "at": "2026-12-21T19:55:27.969Z",
+    "stage": "copy",
+    "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+    "reasons": [
+      "Not in the sources (names or numbers): Researchers.",
+      "Too close to The Verge's wording (\"models claude opus 5 6 and claude sonnet 5…\") in \"thirty\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Verge's wording (\"claude opus 5 6 and claude sonnet 5 6…\") in \"news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "y1k9lu",
     "at": "2026-12-21T19:25:36.930Z",
     "stage": "copy",

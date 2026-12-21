@@ -1,6 +1,105 @@
 {
-  "updatedAt": "2026-12-21T17:55:30.605Z",
+  "updatedAt": "2026-12-21T19:56:58.083Z",
   "items": [
+    {
+      "id": "w2n9pm",
+      "slug": {
+        "en": "gpt-6-3-astra-typing-video-test",
+        "fr": "gpt-6-3-astra-frappe-video-test"
+      },
+      "createdAt": "2026-12-21T19:56:58.081Z",
+      "updatedAt": "2026-12-21T19:56:58.081Z",
+      "topic": "robotics",
+      "format": "standard",
+      "outlets": [
+        "One Useful Thing"
+      ],
+      "times": [
+        "2026-12-21T19:38:51.000Z"
+      ],
+      "storyIds": [
+        "w2n9pm"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "dots",
+        "en": {
+          "kicker": "AI model test",
+          "big": "GPT-6.3",
+          "small": "worked out typed text from a cellphone video"
+        },
+        "fr": {
+          "kicker": "Test de modèle IA",
+          "big": "GPT-6.3",
+          "small": "a déduit le texte d'une vidéo de cellulaire"
+        }
+      },
+      "words": 271,
+      "en": {
+        "headline": "One Useful Thing author tests GPT-6.3 Astra on video of silent typing",
+        "dek": "The author reports that the AI read text from a cellphone video of fingers on a bare countertop and animated it. He says the result brings both opportunities and surveillance concerns.",
+        "news": "One Useful Thing says GPT-6.3 Astra worked out what its author typed on a bare countertop from a cellphone video, then added animated letters.",
+        "matters": "The source says a tool that can infer typing from video brings both useful uses and surveillance risks. The excerpt does not mention rules or protections, so what changes for ordinary people is not yet clear."
+      },
+      "fr": {
+        "headline": "Un auteur affirme que GPT-6.3 Astra a lu sa frappe dans une vidéo muette",
+        "dek": "L'auteur indique que l'IA a lu un texte dans une vidéo de cellulaire montrant des doigts sur un comptoir nu, puis l'a animé. Il y voit des occasions utiles, mais aussi des enjeux de surveillance.",
+        "news": "Selon One Useful Thing, GPT-6.3 Astra a déduit ce que son auteur tapait sur un comptoir nu à partir d'une vidéo de cellulaire, puis a ajouté des lettres animées.",
+        "matters": "Selon la source, un outil capable de déduire une frappe à partir d'une vidéo présente à la fois des usages utiles et des risques de surveillance. L'extrait ne parle ni de règles ni de protections; ce que cela change pour le commun des mortels reste donc flou."
+      }
+    },
+    {
+      "id": "1lvdf6g",
+      "slug": {
+        "en": "openai-anthropic-selective-model-access",
+        "fr": "openai-anthropic-acces-selectif-modeles-ia"
+      },
+      "createdAt": "2026-12-21T19:55:00.620Z",
+      "updatedAt": "2026-12-21T19:55:00.620Z",
+      "topic": "research",
+      "format": "standard",
+      "outlets": [
+        "The Globe and Mail",
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-21T14:16:02.000Z",
+        "2026-12-21T19:28:37.000Z"
+      ],
+      "storyIds": [
+        "zjq8vp",
+        "1lvdf6g"
+      ],
+      "official": false,
+      "cover": {
+        "color": "brass",
+        "motif": "waves",
+        "en": {
+          "kicker": "Selective access",
+          "big": "OpenAI",
+          "small": "plans to open internal models to select firms"
+        },
+        "fr": {
+          "kicker": "Accès sélectif",
+          "big": "OpenAI",
+          "small": "prévoit d'ouvrir ses modèles internes à certaines firmes"
+        }
+      },
+      "words": 212,
+      "en": {
+        "headline": "OpenAI and Anthropic weigh selective access to unreleased AI models for firms and researchers",
+        "dek": "The Globe and Mail says OpenAI will offer select firms and researchers its internal models. The Decoder, citing Axios, says some deals under discussion could be worth nine figures.",
+        "news": "OpenAI plans to give select firms and researchers access to powerful internal models, according to The Globe and Mail. The Decoder, citing Axios, says OpenAI and Anthropic are discussing exclusive deals, some worth nine figures.",
+        "matters": "The sources do not describe direct effects on ordinary people. Access to the most powerful models may be limited to selected partners, which The Decoder says could create a two-tier system."
+      },
+      "fr": {
+        "headline": "OpenAI et Anthropic envisagent un accès sélectif à des modèles d'IA non publiés pour des firmes",
+        "dek": "Selon The Globe and Mail, OpenAI offrira à certaines firmes et à des chercheurs l'accès à ses modèles internes. The Decoder, citant Axios, affirme que certaines ententes en discussion pourraient atteindre neuf chiffres.",
+        "news": "OpenAI prévoit donner à certaines firmes et à des chercheurs l'accès à de puissants modèles internes, selon The Globe and Mail. The Decoder, citant Axios, affirme qu'OpenAI et Anthropic discutent d'ententes exclusives, dont certaines atteindraient neuf chiffres.",
+        "matters": "Les sources ne décrivent pas d'effets directs sur la population. L'accès aux modèles les plus puissants pourrait être réservé à des partenaires choisis, ce qui, selon The Decoder, créerait un système à deux vitesses."
+      }
+    },
     {
       "id": "12gnway",
       "slug": {
