@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "id": "1onev3d",
+  "slug": {
+    "en": "verge-essay-ai-talk-speaker-interests",
+    "fr": "essai-verge-ia-interets-locuteur"
+  },
+  "createdAt": "2026-12-21T12:24:03.194Z",
+  "updatedAt": "2026-12-21T12:24:03.194Z",
+  "topic": "tech",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Verge",
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "storyId": "1onev3d",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "paper",
+    "motif": "rules",
+    "en": {
+      "kicker": "Essay on AI",
+      "big": "AI",
+      "small": "talk mostly reflects the speaker's interests"
+    },
+    "fr": {
+      "kicker": "Essai sur l'IA",
+      "big": "IA",
+      "small": "reflètent surtout les intérêts de celui qui parle"
+    }
+  },
+  "en": {
+    "headline": "The Verge essay argues AI talk often reflects the speaker's own interests",
+    "news": "The Verge published an essay arguing that people who talk about AI mostly see themselves, citing Zuckerberg, Amodei, Altman, Huang, Musk and Karp.",
+    "thirty": [
+      "The Verge ran an essay on how people talk about AI.",
+      "Its argument: speakers mostly see their own wants and interests in the technology.",
+      "It names several tech chiefs, and says ordinary people do it too."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Verge says most people who talk about AI see only themselves in it.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Verge says the habit is not limited to rich and famous figures, and mentions a programmer friend.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "What the rest of the essay says beyond the excerpt, including the programmer friend's story.",
+      "Whether the named executives agree with the essay's description of them."
+    ],
+    "matters": "The sources describe no direct change for ordinary people. The essay invites readers to notice that views on AI, including their own, may reflect personal interests.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "The Verge, a technology news site, ran an essay with a simple idea. When people talk about AI, they tend to picture what they personally want or need. [s1]",
+        "It gives examples from well-known tech leaders and says ordinary people do it as well. The excerpt we have is short, so the full argument is not shown here. [s1]"
+      ],
+      "standard": [
+        "The Verge published an opinion essay titled \"When we look at AI all we see is ourselves\" on 21 December 2026. It argues that people who discuss AI mostly end up describing themselves. [s1]",
+        "The excerpt available is short and cuts off partway through the piece. Everything below is the essay's argument, as The Verge presents it. [s1]",
+        "The essay gives examples. In its telling, Mark Zuckerberg pictures a future where AI runs parts of his personal and family life. It says Dario Amodei and Sam Altman picture a \"god-machine\" that makes them the most powerful men on Earth. [s1]",
+        "It also says Jensen Huang insists that selling Nvidia chips to China is good, and that Elon Musk thinks data centers in space are the answer to AI. It says Alex Karp has described his company as \"anti-woke\" and as \"progressive\", depending on who holds power. [s1]",
+        "The essay says this is not only a habit of the rich and famous. It mentions a friend who is a programmer, but the excerpt ends before the story is told. [s1]",
+        "This is a single outlet's opinion, not a finding confirmed by others. The named executives are not quoted in the excerpt. [s1]",
+        "The excerpt does not describe effects on workers, families or consumers. Its point is about how to read claims: when someone describes what AI will do, the description may reflect their own situation. [s1]",
+        "For readers in Canada, the sources say nothing specific. The essay does suggest that people weigh big promises about AI with the speaker's interests in mind. [s1]"
+      ],
+      "expert": [
+        "The excerpt is an opinion essay, not reporting. It attributes self-interested framings to Zuckerberg (automating personal and family life), Amodei and Altman (a \"god-machine\"), Huang (Nvidia chip sales to China), Musk (data centers in space) and Karp (\"anti-woke\" and \"progressive\" branding). [s1]",
+        "The excerpt is truncated and gives no data, quotes from the named executives, or responses. [s1]"
+      ]
+    },
+    "seoTitle": "The Verge essay: AI talk often reflects the speaker",
+    "dek": "An opinion essay in The Verge argues that tech leaders' visions of AI often mirror their own wants and positions. It says the habit is not limited to the rich and famous.",
+    "metaDescription": "A Verge opinion essay says people who discuss AI often describe themselves. It cites Zuckerberg, Amodei, Altman, Huang…",
+    "keywords": [
+      "ai opinion essay",
+      "the verge ai essay",
+      "tech leaders ai vision",
+      "sam altman ai",
+      "elon musk ai data centers"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Verge published an opinion essay titled \"When we look at AI all we see is ourselves\" on 21 December 2026. It argues that people who discuss AI mostly end up describing themselves. [s1]",
+          "The excerpt available is short and cuts off partway through the piece. Everything below is the essay's argument, as The Verge presents it. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The essay gives examples. In its telling, Mark Zuckerberg pictures a future where AI runs parts of his personal and family life. It says Dario Amodei and Sam Altman picture a \"god-machine\" that makes them the most powerful men on Earth. [s1]",
+          "It also says Jensen Huang insists that selling Nvidia chips to China is good, and that Elon Musk thinks data centers in space are the answer to AI. It says Alex Karp has described his company as \"anti-woke\" and as \"progressive\", depending on who holds power. [s1]",
+          "The essay says this is not only a habit of the rich and famous. It mentions a friend who is a programmer, but the excerpt ends before the story is told. [s1]",
+          "This is a single outlet's opinion, not a finding confirmed by others. The named executives are not quoted in the excerpt. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The excerpt does not describe effects on workers, families or consumers. Its point is about how to read claims: when someone describes what AI will do, the description may reflect their own situation. [s1]",
+          "For readers in Canada, the sources say nothing specific. The essay does suggest that people weigh big promises about AI with the speaker's interests in mind. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does the essay argue?",
+        "a": "It argues that people who discuss AI mostly end up describing themselves. It presents this as a point about how to read claims about AI."
+      },
+      {
+        "q": "Which executives does the essay cite?",
+        "a": "It cites Mark Zuckerberg, Dario Amodei, Sam Altman, Jensen Huang, Elon Musk and Alex Karp."
+      },
+      {
+        "q": "Is this a confirmed finding?",
+        "a": "No. It is one outlet's opinion, and the named executives are not quoted in the excerpt."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      },
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Essai du Verge : les propos sur l'IA reflètent surtout les intérêts de celui qui parle",
+    "news": "The Verge a publié un essai selon lequel les gens qui parlent d'IA y voient surtout eux-mêmes. Il cite Zuckerberg, Amodei, Altman, Huang, Musk et Karp.",
+    "thirty": [
+      "The Verge a publié un essai sur la façon dont on parle d'IA.",
+      "Sa thèse : ceux qui en parlent y voient surtout leurs propres désirs et intérêts.",
+      "Il nomme plusieurs patrons de la techno et dit que les gens ordinaires font de même."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Selon The Verge, la plupart des gens qui parlent d'IA n'y voient que leur propre reflet.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Selon The Verge, il n'y a pas que les riches et les célèbres qui font cela; l'essai évoque un ami programmeur.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Ce que dit le reste de l'essai au-delà de l'extrait, y compris l'histoire de l'ami programmeur.",
+      "Si les dirigeants nommés sont d'accord avec la description que l'essai fait d'eux."
+    ],
+    "matters": "Les sources ne décrivent aucun changement direct pour le commun des mortels. L'essai invite les lecteurs à remarquer que les opinions sur l'IA, y compris les leurs, peuvent refléter des intérêts personnels.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "The Verge, un site d'information sur la technologie, a publié un essai à l'idée simple. Quand les gens parlent d'IA, ils ont tendance à imaginer ce qu'ils veulent ou ce dont ils ont besoin eux-mêmes. [s1]",
+        "Il donne des exemples tirés de dirigeants connus de la techno et dit que les gens ordinaires font pareil. L'extrait dont nous disposons est court; l'argumentaire complet n'y figure donc pas. [s1]"
+      ],
+      "standard": [
+        "The Verge a publié le 21 décembre 2026 un essai d'opinion intitulé « When we look at AI all we see is ourselves ». Il soutient que les gens qui discutent d'IA finissent surtout par se décrire eux-mêmes. [s1]",
+        "L'extrait disponible est court et s'interrompt en plein milieu du texte. Tout ce qui suit relève de l'argumentaire de l'essai, tel que The Verge le présente. [s1]",
+        "L'essai donne des exemples. Selon lui, Mark Zuckerberg imagine un avenir où l'IA gère une partie de sa vie personnelle et familiale. Il affirme que Dario Amodei et Sam Altman imaginent une « god-machine » qui fait d'eux les hommes les plus puissants du monde. [s1]",
+        "Il ajoute que Jensen Huang insiste sur le fait que vendre des puces Nvidia à la Chine est une bonne chose, et qu'Elon Musk croit que des centres de données dans l'espace sont la solution à l'IA. Il écrit qu'Alex Karp a présenté son entreprise tantôt comme « anti-woke », tantôt comme « progressive », selon qui occupe le pouvoir. [s1]",
+        "L'essai affirme qu'il n'y a pas que les riches et les célèbres qui agissent ainsi. Il mentionne un ami programmeur, mais l'extrait s'arrête avant le récit. [s1]",
+        "Il s'agit de l'opinion d'un seul média, et non d'une conclusion confirmée par d'autres. Les dirigeants nommés ne sont pas cités dans l'extrait. [s1]",
+        "L'extrait ne décrit pas d'effets sur les travailleurs, les familles ou les consommateurs. Son propos porte sur la façon de lire les affirmations: quand quelqu'un décrit ce que l'IA fera, sa description peut refléter sa propre situation. [s1]",
+        "Pour les lecteurs au Canada, les sources ne disent rien de précis. L'essai suggère toutefois de peser les grandes promesses sur l'IA en gardant à l'esprit les intérêts de celui qui les fait. [s1]"
+      ],
+      "expert": [
+        "L'extrait est un essai d'opinion, et non un reportage. Il attribue des cadrages intéressés à Zuckerberg (automatiser sa vie personnelle et familiale), à Amodei et Altman (une « god-machine »), à Huang (la vente de puces Nvidia à la Chine), à Musk (des centres de données dans l'espace) et à Karp (une image « anti-woke » et « progressive »). [s1]",
+        "L'extrait est tronqué et ne contient ni données, ni citations des dirigeants nommés, ni réactions. [s1]"
+      ]
+    },
+    "seoTitle": "Essai du Verge : les propos sur l'IA révèlent le parleur",
+    "dek": "Un texte d'opinion du Verge soutient que les visions de l'IA des dirigeants techno reflètent souvent leurs désirs et leur position. Il ajoute que ce travers ne touche pas seulement les riches et les célèbres.",
+    "metaDescription": "Un essai d'opinion du Verge affirme que ceux qui parlent d'IA se décrivent souvent eux-mêmes. Il cite Zuckerberg, Amodei, Altman, Huang, Musk et Karp.",
+    "keywords": [
+      "essai ia opinion",
+      "the verge ia essai",
+      "dirigeants technologiques ia",
+      "sam altman ia",
+      "elon musk centres de données"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Verge a publié le 21 décembre 2026 un essai d'opinion intitulé « When we look at AI all we see is ourselves ». Il soutient que les gens qui discutent d'IA finissent surtout par se décrire eux-mêmes. [s1]",
+          "L'extrait disponible est court et s'interrompt en plein milieu du texte. Tout ce qui suit relève de l'argumentaire de l'essai, tel que The Verge le présente. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "L'essai donne des exemples. Selon lui, Mark Zuckerberg imagine un avenir où l'IA gère une partie de sa vie personnelle et familiale. Il affirme que Dario Amodei et Sam Altman imaginent une « god-machine » qui fait d'eux les hommes les plus puissants du monde. [s1]",
+          "Il ajoute que Jensen Huang insiste sur le fait que vendre des puces Nvidia à la Chine est une bonne chose, et qu'Elon Musk croit que des centres de données dans l'espace sont la solution à l'IA. Il écrit qu'Alex Karp a présenté son entreprise tantôt comme « anti-woke », tantôt comme « progressive », selon qui occupe le pouvoir. [s1]",
+          "L'essai affirme qu'il n'y a pas que les riches et les célèbres qui agissent ainsi. Il mentionne un ami programmeur, mais l'extrait s'arrête avant le récit. [s1]",
+          "Il s'agit de l'opinion d'un seul média, et non d'une conclusion confirmée par d'autres. Les dirigeants nommés ne sont pas cités dans l'extrait. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "L'extrait ne décrit pas d'effets sur les travailleurs, les familles ou les consommateurs. Son propos porte sur la façon de lire les affirmations: quand quelqu'un décrit ce que l'IA fera, sa description peut refléter sa propre situation. [s1]",
+          "Pour les lecteurs au Canada, les sources ne disent rien de précis. L'essai suggère toutefois de peser les grandes promesses sur l'IA en gardant à l'esprit les intérêts de celui qui les fait. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que soutient l'essai ?",
+        "a": "Il soutient que les gens qui discutent d'IA finissent surtout par se décrire eux-mêmes. Il présente cela comme une façon de lire les affirmations sur l'IA."
+      },
+      {
+        "q": "Quels dirigeants l'essai cite-t-il ?",
+        "a": "Il cite Mark Zuckerberg, Dario Amodei, Sam Altman, Jensen Huang, Elon Musk et Alex Karp."
+      },
+      {
+        "q": "S'agit-il d'une conclusion confirmée ?",
+        "a": "Non. Il s'agit de l'opinion d'un seul média, et les dirigeants nommés ne sont pas cités dans l'extrait."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      },
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 254,
+    "fr": 280
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T12:23:07.331Z",
+      "verdict": "done",
+      "notes": [
+        "247 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T12:23:13.878Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to The Verge's wording (\"mark zuckerberg imagines automating his personal and family life…\") in \"article.known\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T12:23:19.557Z",
+      "verdict": "pass",
+      "notes": [
+        "The named executives (Zuckerberg, Amodei, Altman, Huang, Musk, Karp) are characterised only through the essay. Say plainly that the excerpt gives no response from them, and that the story did not seek one, so readers can see the other side is missing.",
+        "The Karp claim that he calls his company 'anti-woke' and 'progressive' depending on who holds power is a pointed accusation of opportunism. Keep it clearly attributed to the essay and avoid adopting its tone.",
+        "The essay's sarcasm ('not coincidentally', 'actually') should not be carried into the article's own voice.",
+        "The programmer friend is mentioned but the excerpt cuts off, so the article should not imply the friend's story supports the wider claim."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T12:23:51.648Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Terre, denial not in the sources: \"Selon The Verge, ce réflexe ne se limite pas aux riches et aux célèbres, et essa\".",
+        "280 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T12:23:59.677Z",
+      "verdict": "done",
+      "notes": [
+        "en: The Verge essay: AI talk often reflects the speaker (51)",
+        "fr: Essai du Verge : les propos sur l'IA révèlent le parleur (56)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T12:24:03.194Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: paper/rules \"AI\""
+      ]
+    }
+  ]
+}

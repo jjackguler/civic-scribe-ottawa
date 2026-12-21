@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-21T11:32:34.327Z",
+  "updatedAt": "2026-12-21T12:24:03.196Z",
   "items": [
+    {
+      "id": "1onev3d",
+      "slug": {
+        "en": "verge-essay-ai-talk-speaker-interests",
+        "fr": "essai-verge-ia-interets-locuteur"
+      },
+      "createdAt": "2026-12-21T12:24:03.194Z",
+      "updatedAt": "2026-12-21T12:24:03.194Z",
+      "topic": "tech",
+      "format": "standard",
+      "outlets": [
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-21T12:00:00.000Z"
+      ],
+      "storyIds": [
+        "1onev3d"
+      ],
+      "official": false,
+      "cover": {
+        "color": "paper",
+        "motif": "rules",
+        "en": {
+          "kicker": "Essay on AI",
+          "big": "AI",
+          "small": "talk mostly reflects the speaker's interests"
+        },
+        "fr": {
+          "kicker": "Essai sur l'IA",
+          "big": "IA",
+          "small": "reflètent surtout les intérêts de celui qui parle"
+        }
+      },
+      "words": 254,
+      "en": {
+        "headline": "The Verge essay argues AI talk often reflects the speaker's own interests",
+        "dek": "An opinion essay in The Verge argues that tech leaders' visions of AI often mirror their own wants and positions. It says the habit is not limited to the rich and famous.",
+        "news": "The Verge published an essay arguing that people who talk about AI mostly see themselves, citing Zuckerberg, Amodei, Altman, Huang, Musk and Karp.",
+        "matters": "The sources describe no direct change for ordinary people. The essay invites readers to notice that views on AI, including their own, may reflect personal interests."
+      },
+      "fr": {
+        "headline": "Essai du Verge : les propos sur l'IA reflètent surtout les intérêts de celui qui parle",
+        "dek": "Un texte d'opinion du Verge soutient que les visions de l'IA des dirigeants techno reflètent souvent leurs désirs et leur position. Il ajoute que ce travers ne touche pas seulement les riches et les célèbres.",
+        "news": "The Verge a publié un essai selon lequel les gens qui parlent d'IA y voient surtout eux-mêmes. Il cite Zuckerberg, Amodei, Altman, Huang, Musk et Karp.",
+        "matters": "Les sources ne décrivent aucun changement direct pour le commun des mortels. L'essai invite les lecteurs à remarquer que les opinions sur l'IA, y compris les leurs, peuvent refléter des intérêts personnels."
+      }
+    },
     {
       "id": "abduplex26",
       "slug": {
