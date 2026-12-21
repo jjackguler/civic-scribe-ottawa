@@ -1,5 +1,16 @@
 [
   {
+    "id": "1b9yd9m",
+    "at": "2026-12-21T21:25:08.692Z",
+    "stage": "translator",
+    "headline": "When AI can outthink us, what still makes humans special?",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): Université.",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"Il écrit que Notre Dame a décrit le don, dans un communiqué, comme le plus impor\".",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"Dans un communiqué, Notre Dame a décrit ce don comme le plus important jamais ac\"."
+    ]
+  },
+  {
     "id": "w1liy3",
     "at": "2026-12-21T20:55:54.814Z",
     "stage": "copy",
