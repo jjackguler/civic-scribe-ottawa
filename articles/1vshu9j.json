@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "id": "1vshu9j",
+  "slug": {
+    "en": "canada-quantum-champions-phase-2",
+    "fr": "champions-quantiques-canadiens-phase-2"
+  },
+  "createdAt": "2026-12-21T15:56:21.481Z",
+  "updatedAt": "2026-12-21T15:56:21.481Z",
+  "topic": "policy",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Ministre de l'IA et de l'Innovation numérique",
+      "title": "Le Canada amorce la prochaine phase du Programme des champions quantiques canadiens en vue de renforcer les capacités de calcul souveraines",
+      "url": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-amorce-la-prochaine-phase-du-programme-des-champions-quantiques-canadiens-en-vue-de-renforcer-les-capacites-de-calcul-souveraines.html",
+      "publishedAt": "2026-12-21T15:30:10.000Z",
+      "storyId": "1vshu9j",
+      "official": true,
+      "lang": "fr"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "contours",
+    "en": {
+      "kicker": "Quantum computing",
+      "big": "200",
+      "small": "million in proposed quantum-firm funding"
+    },
+    "fr": {
+      "kicker": "Informatique quantique",
+      "big": "200",
+      "small": "millions proposés pour des entreprises quantiques"
+    }
+  },
+  "en": {
+    "headline": "Ottawa proposes up to $200 million for phase 2 of quantum champions program",
+    "news": "Ottawa annonce la phase 2 du Programme des champions quantiques canadiens, avec des contributions proposées pouvant aller jusqu'à 200 millions de dollars pour des entreprises d'informatique quantique.",
+    "thirty": [
+      "Ottawa lance la phase 2 du Programme des champions quantiques canadiens.",
+      "Le gouvernement propose jusqu'à 200 millions de dollars en contributions à des entreprises d'informatique quantique.",
+      "Selon lui, l'objectif est une informatique quantique insensible aux défaillances et une capacité souveraine au Canada."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Le ministre de l'Intelligence artificielle et de l'Innovation numérique affirme que le Canada amorce la phase 2 du Programme des champions quantiques canadiens, annoncée par Evan Solomon et Mélanie Joly le 21 décembre 2026.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quelles entreprises recevraient du financement.",
+      "À quel moment l'argent proposé serait versé.",
+      "Comment l'argent serait réparti entre les entreprises."
+    ],
+    "matters": "Les sources décrivent un investissement fédéral proposé, non un paiement effectué.",
+    "timeline": [
+      {
+        "when": "Le 21 décembre 2026",
+        "text": "Evan Solomon et Mélanie Joly annoncent à Ottawa la phase 2 du Programme des champions quantiques canadiens.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Le gouvernement fédéral dit lancer une deuxième phase d'un programme destiné à soutenir des entreprises canadiennes d'informatique quantique.",
+        "Ottawa propose de verser jusqu'à 200 millions de dollars à ces entreprises. Il dit vouloir qu'elles restent au pays, avec leur talent et leur propriété intellectuelle. [s1]"
+      ],
+      "standard": [
+        "L'annonce date du 21 décembre 2026, à Ottawa, selon un communiqué du ministère. [s1]",
+        "Evan Solomon, ministre de l'Intelligence artificielle et de l'Innovation numérique, et Mélanie Joly, ministre de l'Industrie, ont fait l'annonce. Le gouvernement présente le programme comme une initiative clé de la Stratégie industrielle de défense. [s1]",
+        "Il s'agit d'une annonce du gouvernement sur ses propres projets: les détails sont donc ses déclarations. Il dit vouloir donner suite à la phase 1 par des contributions pouvant aller jusqu'à 200 millions de dollars. Le communiqué parle d'un investissement proposé. [s1]",
+        "Selon le gouvernement, le financement aiderait à conserver au pays des entreprises d'informatique quantique de premier ordre. Il dit que ces entreprises mettent au point une informatique quantique insensible aux défaillances, et que l'argent accroîtrait la compétitivité économique du Canada. [s1]",
+        "Le communiqué indique que l'informatique quantique pourrait transformer les industries, renforcer la sécurité nationale et résoudre des problèmes hors de portée des ordinateurs actuels les plus avancés. L'extrait mentionne aussi la cybersécurité, mais le texte s'interrompt. [s1]",
+        "L'extrait ne dit pas quelles entreprises seraient financées, comment l'argent serait réparti ni quand il serait versé. [s1]",
+        "Pour les gens au Canada, le communiqué présente le plan comme un moyen de garder l'innovation, le talent et la propriété intellectuelle dans le pays, alors que les pays rivalisent en technologies quantiques. Ce sont des objectifs annoncés par le gouvernement. [s1]",
+        "Les sources n'indiquent aucun effet direct sur les ménages ou les travailleurs. Ce qui change, c'est l'annonce d'une deuxième phase, avec un plafond de financement proposé de 200 millions de dollars. [s1]"
+      ],
+      "expert": [
+        "Le communiqué indique que la phase 2 du Programme des champions quantiques canadiens prévoirait des contributions pouvant aller jusqu'à 200 millions de dollars, à la suite de la phase 1. Elle vise des entreprises qui mettent au point une informatique quantique insensible aux défaillances et se rattache à la Stratégie industrielle de défense. [s1]",
+        "Le gouvernement parle de capacité souveraine et de maintien au pays du talent et de la propriété intellectuelle. L'extrait ne donne ni les critères d'admissibilité ni le mode de répartition. [s1]"
+      ]
+    },
+    "seoTitle": "Ottawa proposes up to $200 million for phase 2 of quantum",
+    "dek": "Le gouvernement fédéral propose jusqu'à 200 millions de dollars en contributions pour garder au pays des entreprises d'informatique quantique, selon le ministère responsable de l'IA et de l'Innovation numérique.",
+    "metaDescription": "Ottawa annonce la phase 2 du Programme des champions quantiques canadiens…",
+    "keywords": [
+      "quantum computing canada",
+      "canadian quantum champions program",
+      "quantum funding canada",
+      "evan solomon",
+      "defence industrial strategy"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "L'annonce date du 21 décembre 2026, à Ottawa, selon un communiqué du ministère. [s1]",
+          "Evan Solomon, ministre de l'Intelligence artificielle et de l'Innovation numérique, et Mélanie Joly, ministre de l'Industrie, ont fait l'annonce. Le gouvernement présente le programme comme une initiative clé de la Stratégie industrielle de défense. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Il s'agit d'une annonce du gouvernement sur ses propres projets: les détails sont donc ses déclarations. Il dit vouloir donner suite à la phase 1 par des contributions pouvant aller jusqu'à 200 millions de dollars. Le communiqué parle d'un investissement proposé. [s1]",
+          "Selon le gouvernement, le financement aiderait à conserver au pays des entreprises d'informatique quantique de premier ordre. Il dit que ces entreprises mettent au point une informatique quantique insensible aux défaillances, et que l'argent accroîtrait la compétitivité économique du Canada. [s1]",
+          "Le communiqué indique que l'informatique quantique pourrait transformer les industries, renforcer la sécurité nationale et résoudre des problèmes hors de portée des ordinateurs actuels les plus avancés. L'extrait mentionne aussi la cybersécurité, mais le texte s'interrompt. [s1]",
+          "L'extrait ne dit pas quelles entreprises seraient financées, comment l'argent serait réparti ni quand il serait versé. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les gens au Canada, le communiqué présente le plan comme un moyen de garder l'innovation, le talent et la propriété intellectuelle dans le pays, alors que les pays rivalisent en technologies quantiques. Ce sont des objectifs annoncés par le gouvernement. [s1]",
+          "Les sources n'indiquent aucun effet direct sur les ménages ou les travailleurs. Ce qui change, c'est l'annonce d'une deuxième phase, avec un plafond de financement proposé de 200 millions de dollars. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much funding is proposed?",
+        "a": "The government proposes contributions of up to $200 million under phase 2 of the program, according to its announcement dated 21 December 2026."
+      },
+      {
+        "q": "Which companies will receive the funding?",
+        "a": "The source does not say which companies would be funded, how the money would be divided, or when it would be paid."
+      },
+      {
+        "q": "Does this directly affect households or workers?",
+        "a": "The sources identify no direct effect on households or workers. The government presents the plan as a way to keep innovation, talent and intellectual property in Canada."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/find-ai-funding",
+        "label": "How to find AI funding in Canada"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Ottawa propose jusqu'à 200 millions de dollars pour la phase 2 du programme des champions quantiques",
+    "news": "Ottawa annonce la phase 2 du Programme des champions quantiques canadiens, avec des contributions proposées pouvant aller jusqu'à 200 millions de dollars pour des entreprises d'informatique quantique.",
+    "thirty": [
+      "Ottawa lance la phase 2 du Programme des champions quantiques canadiens.",
+      "Le gouvernement propose jusqu'à 200 millions de dollars en contributions à des entreprises d'informatique quantique.",
+      "Selon lui, l'objectif est une informatique quantique insensible aux défaillances et une capacité souveraine au Canada."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Le ministre de l'Intelligence artificielle et de l'Innovation numérique affirme que le Canada amorce la phase 2 du Programme des champions quantiques canadiens, annoncée par Evan Solomon et Mélanie Joly le 21 décembre 2026.",
+        "by": "Ministre de l'IA et de l'Innovation numérique",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quelles entreprises recevraient du financement.",
+      "À quel moment l'argent proposé serait versé.",
+      "Comment l'argent serait réparti entre les entreprises."
+    ],
+    "matters": "Les sources décrivent un investissement fédéral proposé, non un paiement effectué.",
+    "timeline": [
+      {
+        "when": "Le 21 décembre 2026",
+        "text": "Evan Solomon et Mélanie Joly annoncent à Ottawa la phase 2 du Programme des champions quantiques canadiens.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Le gouvernement fédéral dit lancer une deuxième phase d'un programme destiné à soutenir des entreprises canadiennes d'informatique quantique.",
+        "Ottawa propose de verser jusqu'à 200 millions de dollars à ces entreprises. Il dit vouloir qu'elles restent au pays, avec leur talent et leur propriété intellectuelle. [s1]"
+      ],
+      "standard": [
+        "L'annonce date du 21 décembre 2026, à Ottawa, selon un communiqué du ministère. [s1]",
+        "Evan Solomon, ministre de l'Intelligence artificielle et de l'Innovation numérique, et Mélanie Joly, ministre de l'Industrie, ont fait l'annonce. Le gouvernement présente le programme comme un élément central de la Stratégie industrielle de défense. [s1]",
+        "Il s'agit d'une annonce du gouvernement sur ses propres projets: les détails sont donc ses déclarations. Il dit vouloir donner suite à la phase 1 par des contributions pouvant aller jusqu'à 200 millions de dollars. Le communiqué parle d'un investissement proposé. [s1]",
+        "Selon le gouvernement, le financement aiderait à garder au pays des entreprises d'informatique quantique de premier plan. Il dit que ces entreprises travaillent à une informatique quantique insensible aux défaillances, et que l'argent accroîtrait la compétitivité économique du Canada. [s1]",
+        "Le communiqué indique que l'informatique quantique pourrait transformer les industries, renforcer la sécurité nationale et résoudre des problèmes hors de portée des ordinateurs actuels les plus avancés. L'extrait mentionne aussi la cybersécurité, mais le texte s'interrompt. [s1]",
+        "L'extrait ne dit pas quelles entreprises seraient financées, comment l'argent serait réparti ni quand il serait versé. [s1]",
+        "Pour les gens au Canada, le communiqué présente le plan comme un moyen de garder l'innovation, le talent et la propriété intellectuelle dans le pays, alors que les pays rivalisent en technologies quantiques. Ce sont des objectifs annoncés par le gouvernement. [s1]",
+        "Les sources n'indiquent aucun effet direct sur les ménages ou les travailleurs. Ce qui change, c'est l'annonce d'une deuxième phase, avec un plafond de financement proposé de 200 millions de dollars. [s1]"
+      ],
+      "expert": [
+        "Le communiqué indique que la phase 2 du Programme des champions quantiques canadiens prévoirait des contributions pouvant aller jusqu'à 200 millions de dollars, à la suite de la phase 1. Elle vise des entreprises qui travaillent à une informatique quantique insensible aux défaillances et se rattache à la Stratégie industrielle de défense. [s1]",
+        "Le gouvernement parle de capacité souveraine et de maintien au pays du talent et de la propriété intellectuelle. L'extrait ne donne ni les critères d'admissibilité ni le mode de répartition. [s1]"
+      ]
+    },
+    "seoTitle": "Champions quantiques canadiens: phase 2 jusqu'à 200 M$",
+    "dek": "Le gouvernement fédéral propose jusqu'à 200 millions de dollars en contributions pour garder au pays des entreprises d'informatique quantique, selon le ministère responsable de l'IA et de l'Innovation numérique.",
+    "metaDescription": "Ottawa annonce la phase 2 du Programme des champions quantiques, avec jusqu'à 200 millions de dollars proposés. Bénéficiaires et calendrier non précisés.",
+    "keywords": [
+      "informatique quantique canada",
+      "financement informatique quantique",
+      "evan solomon",
+      "stratégie industrielle de défense"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "L'annonce date du 21 décembre 2026, à Ottawa, selon un communiqué du ministère. [s1]",
+          "Evan Solomon, ministre de l'Intelligence artificielle et de l'Innovation numérique, et Mélanie Joly, ministre de l'Industrie, ont fait l'annonce. Le gouvernement présente le programme comme un élément central de la Stratégie industrielle de défense. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Il s'agit d'une annonce du gouvernement sur ses propres projets: les détails sont donc ses déclarations. Il dit vouloir donner suite à la phase 1 par des contributions pouvant aller jusqu'à 200 millions de dollars. Le communiqué parle d'un investissement proposé. [s1]",
+          "Selon le gouvernement, le financement aiderait à garder au pays des entreprises d'informatique quantique de premier plan. Il dit que ces entreprises travaillent à une informatique quantique insensible aux défaillances, et que l'argent accroîtrait la compétitivité économique du Canada. [s1]",
+          "Le communiqué indique que l'informatique quantique pourrait transformer les industries, renforcer la sécurité nationale et résoudre des problèmes hors de portée des ordinateurs actuels les plus avancés. L'extrait mentionne aussi la cybersécurité, mais le texte s'interrompt. [s1]",
+          "L'extrait ne dit pas quelles entreprises seraient financées, comment l'argent serait réparti ni quand il serait versé. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les gens au Canada, le communiqué présente le plan comme un moyen de garder l'innovation, le talent et la propriété intellectuelle dans le pays, alors que les pays rivalisent en technologies quantiques. Ce sont des objectifs annoncés par le gouvernement. [s1]",
+          "Les sources n'indiquent aucun effet direct sur les ménages ou les travailleurs. Ce qui change, c'est l'annonce d'une deuxième phase, avec un plafond de financement proposé de 200 millions de dollars. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quel financement est proposé?",
+        "a": "Le gouvernement propose des contributions pouvant aller jusqu'à 200 millions de dollars pour la phase 2 du programme, selon son annonce datée du 21 décembre 2026."
+      },
+      {
+        "q": "Quelles entreprises recevront le financement?",
+        "a": "L'extrait ne dit pas quelles entreprises seraient financées, comment l'argent serait réparti ni quand il serait versé."
+      },
+      {
+        "q": "Cela touche-t-il directement les ménages ou les travailleurs?",
+        "a": "Les sources n'indiquent aucun effet direct sur les ménages ou les travailleurs. Le gouvernement présente le plan comme un moyen de garder l'innovation, le talent et la propriété intellectuelle au Canada."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/find-ai-funding",
+        "label": "Trouver du financement en IA au Canada"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 253,
+    "fr": 252
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T15:55:22.172Z",
+      "verdict": "done",
+      "notes": [
+        "278 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T15:55:43.860Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Quantum, Minister, Digital, Government, Artificial, Industry, Defence, Industrial, Strategy, denial not in the sources: \"These are the government's stated aims, not results.\".",
+        "after the rewrite:",
+        "Not in the sources (names or numbers): denial not in the sources: \"Selon lui, cette technique pourrait résoudre des problèmes que les ordinateurs a\".",
+        "Too close to Ministre de l'IA et de l'Innovation numérique's wording (\"que l innovation le talent et la propriete intellectuelle continuent de se…\") in \"matters\": say it in our own words, or quote and attribute it.",
+        "trimmed 6 sentence(s) that still failed:",
+        "cut: \"Le gouvernement dit vouloir que l'innovation, le talent et la propriété intellectuelle continuent de se développer au Ca\"",
+        "cut: \"Le gouvernement dit entendre fournir, au titre de la phase 2, des contributions pouvant aller jusqu'à 200 millions de do\"",
+        "cut: \"Le gouvernement affirme que l'informatique quantique pourrait mener à des percées en soins de santé, en matériaux de poi\"",
+        "cut: \"Selon lui, cette technique pourrait résoudre des problèmes que les ordinateurs actuels les plus avancés ne peuvent pas r\"",
+        "cut: \"Le gouvernement du Canada annonce le lancement de la phase 2 du Programme des champions quantiques canadiens.\"",
+        "cut: \"Il cite des percées possibles en soins de santé, en matériaux de pointe, en gestion des ressources et en défense.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T15:55:48.886Z",
+      "verdict": "pass",
+      "notes": [
+        "The article rests entirely on one official government release (s1). Consider adding independent expert or industry comment on the program's aims before publication, to meet the independence standard.",
+        "The dek says the program aims to 'garder au pays' companies. The source states this as a government aim, so tie it explicitly to the government, as the body text does.",
+        "The text repeats 'Le gouvernement' and 'Ottawa' several times. Vary the phrasing where it stays accurate."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T15:56:08.292Z",
+      "verdict": "pass",
+      "notes": [
+        "252 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T15:56:17.456Z",
+      "verdict": "done",
+      "notes": [
+        "en: Ottawa proposes up to $200 million for phase 2 of quantum (57)",
+        "fr: Champions quantiques canadiens: phase 2 jusqu'à 200 M$ (54)",
+        "en dek dropped (not in the sources: Digital)",
+        "en seoTitle dropped (not in the sources: 200M)",
+        "en seoTitle clipped to 60 characters",
+        "en metaDescription dropped (not in the sources: Quantum, denial not in the sources: \"Recipients and timing are not yet given.\")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T15:56:21.481Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: lake/contours \"200\""
+      ]
+    }
+  ]
+}
