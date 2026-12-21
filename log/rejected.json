@@ -1,5 +1,16 @@
 [
   {
+    "id": "1cmv9ze",
+    "at": "2026-12-21T14:54:40.962Z",
+    "stage": "copy",
+    "headline": "Instinct is the first AI agent given access to Amazon listings",
+    "reasons": [
+      "Too close to The Verge's wording (\"makes instinct the first third party personal ai assistant…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Verge's wording (\"an approved amazon shopping integration after amazon blocked other…\") in \"expert\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1lk0u1a",
     "at": "2026-12-21T14:23:28.446Z",
     "stage": "copy",
