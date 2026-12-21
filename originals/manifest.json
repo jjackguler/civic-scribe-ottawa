@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-21T11:35:38.104Z",
+ "updatedAt": "2026-12-21T20:29:09.678Z",
  "items": [
+  {
+   "id": "202612212029-a-newsletter-says-gpt-6-3-astra-read-silent-typing-from-vide",
+   "kind": "explainer",
+   "publishedAt": "2026-12-21T20:29:09.678Z",
+   "title": "A newsletter says GPT-6.3 Astra read silent typing from video",
+   "summary": "One Useful Thing reports its author's test of GPT-6.3 Astra reading typed text from a cellphone video, with opportunities and surveillance concerns.",
+   "durationSec": 64,
+   "sources": [
+    {
+     "name": "One Useful Thing",
+     "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+    }
+   ],
+   "transcript": "A newsletter reports that GPT-6.3 Astra read text from a video of fingers typing on a bare countertop. The author calls it fascinating. The post comes from One Useful Thing and describes the author's own test. So far, it is the only source. He filmed himself on a cellphone, in poor quality. He typed on a bare countertop, with no keyboard. He asked the AI to work out what he typed and animate the letters. According to the post, it got the text right on the first attempt. The author says video analysis, such as annotating drone footage for safety, brings fantastic opportunities for good. He also names obvious surveillance issues. This is not independently confirmed. It is the author's own report of his own test. Not known yet: how often the tool gets the text right, whether other videos give the same result, and whether any safeguards exist. Check AI answers with an official source Sources: One Useful Thing.",
+   "voice": "ElevenLabs (George - Warm, Captivating Storyteller)",
+   "aiImages": false,
+   "credits": "Archive photos (public domain, via Wikimedia Commons): Jules Beau, 1902. Newspaper pages (public domain, via Wikimedia Commons): The Echo, Enniscorthy, 14 August 1920; Record and Chronicle, Denton, Texas, 4 August 1910. Music: “Program Music Loop” by gerudobombshell (CC0, Freesound). Sound effects (CC0, Freesound): megashroom, CVLTIV8R, afleetingspeck, sramse, Veridiansunrise, saturdaysoundguy, buzzatsea, keweldog, Squidems, toddcircle, BennettFilmTeacher, Spaghetto87. Narration: AI voice, ElevenLabs (George - Warm, Captivating Storyteller).",
+   "origin": {
+    "kind": "newsroom",
+    "articleId": "w2n9pm"
+   },
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@46bf823aa93fe90cf0bbd64edfda2f6c8892db84/originals/files/202612212029-a-newsletter-says-gpt-6-3-astra-read-silent-typing-from-vide.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@46bf823aa93fe90cf0bbd64edfda2f6c8892db84/originals/files/202612212029-a-newsletter-says-gpt-6-3-astra-read-silent-typing-from-vide.jpg"
+  },
   {
    "id": "202612211135-mars-route",
    "kind": "explainer",
