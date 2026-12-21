@@ -1,5 +1,25 @@
 [
   {
+    "id": "1lk0u1a",
+    "at": "2026-12-21T14:23:28.446Z",
+    "stage": "copy",
+    "headline": "Instinct is the first AI agent given access to Amazon listings",
+    "reasons": [
+      "Too close to The Verge's wording (\"makes instinct the first third party personal ai assistant…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Verge's wording (\"the first third party personal ai assistant to offer…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "zjq8vp",
+    "at": "2026-12-21T14:23:11.187Z",
+    "stage": "reporter",
+    "headline": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+    "reasons": [
+      "skip: The three sources cover three separate OpenAI events: a maths proof claim, a misconfigured experimental model and a plan for outside access. Each is covered by one outlet with little detail, so no sin"
+    ]
+  },
+  {
     "id": "c9b43l",
     "at": "2026-12-21T13:53:38.313Z",
     "stage": "standards",
