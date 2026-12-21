@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-21T04:23:59.963Z",
+  "updatedAt": "2026-12-21T07:23:36.274Z",
   "items": [
+    {
+      "id": "1pd47zd",
+      "slug": {
+        "en": "foxconn-ces-2027-two-booths",
+        "fr": "foxconn-ces-2027-deux-kiosques"
+      },
+      "createdAt": "2026-12-21T07:23:36.270Z",
+      "updatedAt": "2026-12-21T07:23:36.270Z",
+      "topic": "robotics",
+      "format": "standard",
+      "outlets": [
+        "prnewswire.com",
+        "Newswire.ca",
+        "newswire.ca",
+        "uk.advfn.com",
+        "econotimes.com"
+      ],
+      "times": [
+        "2026-12-21T05:35:00.000Z",
+        "2026-12-21T05:35:00.000Z",
+        "2026-12-21T05:35:00.000Z",
+        "2026-12-21T05:35:00.000Z",
+        "2026-12-21T05:35:00.000Z"
+      ],
+      "storyIds": [
+        "web-c5ptba",
+        "1pd47zd",
+        "web-1pd47zd",
+        "web-1qp4f5d",
+        "web-nlqgmy"
+      ],
+      "official": false,
+      "cover": {
+        "color": "brass",
+        "motif": "circuit",
+        "en": {
+          "kicker": "Trade shows",
+          "big": "Foxconn",
+          "small": "will run two booths at CES 2027"
+        },
+        "fr": {
+          "kicker": "Salons professionnels",
+          "big": "Foxconn",
+          "small": "dirigera deux kiosques au CES 2027"
+        }
+      },
+      "words": 194,
+      "en": {
+        "headline": "Foxconn plans two CES 2027 booths on AI, robotics, digital health and EVs",
+        "dek": "Hon Hai Technology Group (Foxconn) says it will exhibit across two booths at CES 2027, a first for the company. One covers AI infrastructure, robotics and digital health; the other covers EV hardware-software integration.",
+        "news": "Foxconn says it will lead two booths at CES 2027. They will show AI infrastructure, robotics, digital health and EV hardware-software integration.",
+        "matters": "The sources describe a trade-show plan only. They say nothing about effects on consumers, patients or workers."
+      },
+      "fr": {
+        "headline": "Foxconn expose dans deux kiosques au CES 2027 : IA, robotique, santé numérique, VE",
+        "dek": "Hon Hai Technology Group (Foxconn) exposera au CES 2027 dans deux kiosques, une première pour l'entreprise. L'un porte sur l'IA, la robotique et la santé numérique; l'autre sur les véhicules électriques.",
+        "news": "Foxconn affirme qu'elle dirigera deux kiosques au CES 2027. Ils présenteront l'infrastructure d'IA, la robotique, la santé numérique et l'intégration matériel-logiciel pour les VE.",
+        "matters": "Les sources décrivent seulement un plan de participation à un salon. Elles ne disent rien des effets sur les consommateurs, les patients ou les travailleurs."
+      }
+    },
     {
       "id": "4q2ygm",
       "slug": {

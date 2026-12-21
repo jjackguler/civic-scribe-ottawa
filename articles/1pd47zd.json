@@ -1,0 +1,432 @@
+{
+  "version": 1,
+  "id": "1pd47zd",
+  "slug": {
+    "en": "foxconn-ces-2027-two-booths",
+    "fr": "foxconn-ces-2027-deux-kiosques"
+  },
+  "createdAt": "2026-12-21T07:23:36.270Z",
+  "updatedAt": "2026-12-21T07:23:36.270Z",
+  "topic": "robotics",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "prnewswire.com",
+      "title": "Hon Hai Technology Group (Foxconn) To Converge On CES 2027 With Automotive, AI, Robotics, Digital Health",
+      "url": "https://www.prnewswire.com/news-releases/hon-hai-technology-group-foxconn-to-converge-on-ces-2027-with-automotive-ai-robotics-digital-health-302972472.html",
+      "publishedAt": "2026-12-21T05:35:00.000Z",
+      "storyId": "web-c5ptba",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "Newswire.ca",
+      "title": "Hon Hai Technology Group (Foxconn) To Converge On CES 2027 With Automotive, AI, Robotics, Digital Health",
+      "url": "https://www.newswire.ca/news-releases/hon-hai-technology-group-foxconn-to-converge-on-ces-2027-with-automotive-ai-robotics-digital-health-850724998.html",
+      "publishedAt": "2026-12-21T05:35:00.000Z",
+      "storyId": "1pd47zd",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "newswire.ca",
+      "title": "Hon Hai Technology Group (Foxconn) To Converge On CES 2027 With Automotive, AI, Robotics, Digital Health",
+      "url": "https://www.newswire.ca/news-releases/hon-hai-technology-group-foxconn-to-converge-on-ces-2027-with-automotive-ai-robotics-digital-health-850724998.html",
+      "publishedAt": "2026-12-21T05:35:00.000Z",
+      "storyId": "web-1pd47zd",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "uk.advfn.com",
+      "title": "Hon Hai Technology Group (Foxconn) To Converge On CES 2027 With Automotive, AI, Robotics, Digital Health",
+      "url": "https://uk.advfn.com/stock-market/share-news/Hon-Hai-Technology-Group-Foxconn-To-Converge-On-CE/99936880",
+      "publishedAt": "2026-12-21T05:35:00.000Z",
+      "storyId": "web-1qp4f5d",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "econotimes.com",
+      "title": "Foxconn Plans Two CES 2027 Exhibits Across AI, Robotics and EVs",
+      "url": "https://econotimes.com/Foxconn-Plans-Two-CES-2027-Exhibits-Across-AI-Robotics-and-EVs-1788312",
+      "publishedAt": "2026-12-21T05:35:00.000Z",
+      "storyId": "web-nlqgmy",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "circuit",
+    "en": {
+      "kicker": "Trade shows",
+      "big": "Foxconn",
+      "small": "will run two booths at CES 2027"
+    },
+    "fr": {
+      "kicker": "Salons professionnels",
+      "big": "Foxconn",
+      "small": "dirigera deux kiosques au CES 2027"
+    }
+  },
+  "en": {
+    "headline": "Foxconn plans two CES 2027 booths on AI, robotics, digital health and EVs",
+    "news": "Foxconn says it will lead two booths at CES 2027. They will show AI infrastructure, robotics, digital health and EV hardware-software integration.",
+    "thirty": [
+      "Foxconn says it will run two booths at CES 2027.",
+      "One booth covers AI infrastructure, robotics and digital health.",
+      "The other covers EV hardware and software; no product details are given."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Foxconn says it leads two booths at CES 2027 for the first time, to demo technologies across smart platforms.",
+        "by": "Hon Hai Technology Group (Foxconn)",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "text": "Foxconn says LVCC North Hall #10715 will show AI infrastructure, robotics and digital health.",
+        "by": "Hon Hai Technology Group (Foxconn)",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Foxconn says LVCC West Hall #5761 will show EV hardware-software integration.",
+        "by": "Hon Hai Technology Group (Foxconn)",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Foxconn says it leads a team that includes Visionbay.ai, its business unit for supercomputing.",
+        "by": "Hon Hai Technology Group (Foxconn)",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Econotimes reports that the Consumer Technology Association's exhibitor directory places Hon Hai at booth 10715 and FIH at booth 5761.",
+        "by": "Econotimes",
+        "src": [
+          "s5"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which specific products and demos Foxconn will show at each booth.",
+      "Whether any of the robotics or digital health technology will reach consumers, and when."
+    ],
+    "matters": "The sources describe a trade-show plan only. They say nothing about effects on consumers, patients or workers.",
+    "timeline": [
+      {
+        "when": "Dec. 21, 2026",
+        "text": "Foxconn issues its release from Taipei announcing the two CES 2027 booths.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Foxconn, a large electronics company, says it will have two display areas at CES 2027, a big technology trade show. It is the first time it will do this [s2,s3].",
+        "One area will show AI infrastructure (the computers and systems that run AI), robots and digital health tools. The other will show how electric vehicle hardware and software work together [s2]."
+      ],
+      "standard": [
+        "Hon Hai Technology Group (Foxconn) says it will exhibit at CES 2027 across two booths, a first for the company. The announcement is dated Dec. 21, 2026 from Taipei [s2,s3].",
+        "The company says the booths will demo technologies across smart platforms. One covers AI infrastructure, robotics and digital health. The other covers EV hardware-software integration [s2].",
+        "Foxconn places the first booth at LVCC North Hall #10715 and the second at LVCC West Hall #5761 [s2]. Econotimes reports that the Consumer Technology Association's directory gives Hon Hai booth 10715 and FIH booth 5761 [s5].",
+        "Foxconn also says it leads a team that includes Visionbay.ai, its dedicated business unit for supercomputing [s1]. The release notes that CES is celebrating its 60th anniversary [s1].",
+        "The sources do not describe individual products or any timeline for sale or deployment. Everything about what will be shown comes from the company's own release [s2].",
+        "The sources give no sign of how this affects consumers, patients or workers. What is new is that a large electronics maker says it will put AI, robotics and digital health on show at CES 2027 [s2].",
+        "Any effect on health care or consumers would depend on products the sources do not yet describe [s2]."
+      ],
+      "expert": [
+        "Foxconn (TWSE:2317) says it will exhibit at CES 2027 at LVCC North Hall #10715 (AI infrastructure, robotics, digital health) and LVCC West Hall #5761 (EV hardware-software integration) [s2,s3].",
+        "The release says the team includes Visionbay.ai, a business unit for supercomputing [s1]. Econotimes reports that the exhibitor directory places Hon Hai at 10715 and FIH at 5761 [s5]. No technical specifications are given [s2]."
+      ]
+    },
+    "seoTitle": "Foxconn to exhibit at CES 2027 in two booths",
+    "dek": "Hon Hai Technology Group (Foxconn) says it will exhibit across two booths at CES 2027, a first for the company. One covers AI infrastructure, robotics and digital health; the other covers EV hardware-software integration.",
+    "metaDescription": "Foxconn says it will show AI infrastructure, robotics, digital health and EV hardware-software integration across two CES 2027 booths.",
+    "keywords": [
+      "foxconn ces 2027",
+      "hon hai technology group",
+      "ces 2027 booths",
+      "ai infrastructure robotics",
+      "foxconn electric vehicles"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Hon Hai Technology Group (Foxconn) says it will exhibit at CES 2027 across two booths, a first for the company. The announcement is dated Dec. 21, 2026 from Taipei [s2,s3].",
+          "The company says the booths will demo technologies across smart platforms. One covers AI infrastructure, robotics and digital health. The other covers EV hardware-software integration [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Foxconn places the first booth at LVCC North Hall #10715 and the second at LVCC West Hall #5761 [s2]. Econotimes reports that the Consumer Technology Association's directory gives Hon Hai booth 10715 and FIH booth 5761 [s5].",
+          "Foxconn also says it leads a team that includes Visionbay.ai, its dedicated business unit for supercomputing [s1]. The release notes that CES is celebrating its 60th anniversary [s1].",
+          "The sources do not describe individual products or any timeline for sale or deployment. Everything about what will be shown comes from the company's own release [s2]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources give no sign of how this affects consumers, patients or workers. What is new is that a large electronics maker says it will put AI, robotics and digital health on show at CES 2027 [s2].",
+          "Any effect on health care or consumers would depend on products the sources do not yet describe [s2]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where will Foxconn's booths be at CES 2027?",
+        "a": "Foxconn places the first booth at LVCC North Hall #10715 and the second at LVCC West Hall #5761. Econotimes reports that the Consumer Technology Association's directory lists Hon Hai booth 10715 and FIH booth 5761."
+      },
+      {
+        "q": "What topics will the Foxconn booths cover?",
+        "a": "One booth covers AI infrastructure, robotics and digital health, and the other covers EV hardware-software integration, according to the company's release."
+      },
+      {
+        "q": "Does the article say when Foxconn's products will be sold?",
+        "a": "No. The sources do not describe individual products or any timeline for sale or deployment."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs",
+        "label": "AI Labs: learn AI step by step"
+      },
+      {
+        "path": "/learn/ai-in-everyday-life",
+        "label": "What AI can do for your everyday life"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Foxconn expose dans deux kiosques au CES 2027 : IA, robotique, santé numérique, VE",
+    "news": "Foxconn affirme qu'elle dirigera deux kiosques au CES 2027. Ils présenteront l'infrastructure d'IA, la robotique, la santé numérique et l'intégration matériel-logiciel pour les VE.",
+    "thirty": [
+      "Foxconn affirme qu'elle tiendra deux kiosques au CES 2027.",
+      "Un kiosque porte sur l'infrastructure d'IA, la robotique et la santé numérique.",
+      "L'autre porte sur le matériel et les logiciels des VE; aucun détail sur les produits n'est donné."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Foxconn affirme qu'elle dirige deux kiosques au CES 2027, une première, pour présenter des technologies sur des plateformes intelligentes.",
+        "by": "Hon Hai Technology Group (Foxconn)",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "text": "Foxconn affirme que le kiosque LVCC North Hall #10715 présentera l'infrastructure d'IA, la robotique et la santé numérique.",
+        "by": "Hon Hai Technology Group (Foxconn)",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Foxconn affirme que le kiosque LVCC West Hall #5761 présentera l'intégration matériel-logiciel pour les VE.",
+        "by": "Hon Hai Technology Group (Foxconn)",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "text": "Foxconn affirme qu'elle dirige une équipe qui comprend Visionbay.ai, son unité d'affaires consacrée au supercalcul.",
+        "by": "Hon Hai Technology Group (Foxconn)",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Econotimes rapporte que le répertoire des exposants de la Consumer Technology Association place Hon Hai au kiosque 10715 et FIH au kiosque 5761.",
+        "by": "Econotimes",
+        "src": [
+          "s5"
+        ]
+      }
+    ],
+    "unknown": [
+      "Les produits et démonstrations précis que Foxconn présentera à chaque kiosque.",
+      "La question de savoir si une technologie de robotique ou de santé numérique atteindra les consommateurs, et quand."
+    ],
+    "matters": "Les sources décrivent seulement un plan de participation à un salon. Elles ne disent rien des effets sur les consommateurs, les patients ou les travailleurs.",
+    "timeline": [
+      {
+        "when": "21 décembre 2026",
+        "text": "Foxconn publie son communiqué depuis Taipei pour annoncer les deux kiosques au CES 2027.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Foxconn, un grand fabricant d'électronique, affirme qu'elle aura deux espaces d'exposition au CES 2027, un grand salon de la technologie. C'est une première pour l'entreprise [s2,s3].",
+        "Un espace présentera l'infrastructure d'IA (les ordinateurs et les systèmes qui font fonctionner l'IA), des robots et des outils de santé numérique. L'autre montrera comment le matériel et les logiciels des véhicules électriques fonctionnent ensemble [s2]."
+      ],
+      "standard": [
+        "Hon Hai Technology Group (Foxconn) affirme qu'elle exposera au CES 2027 dans deux kiosques, une première pour l'entreprise. L'annonce est datée du 21 décembre 2026, à Taipei [s2,s3].",
+        "L'entreprise dit que les kiosques présenteront des technologies sur des plateformes intelligentes. L'un porte sur l'infrastructure d'IA, la robotique et la santé numérique. L'autre porte sur l'intégration matériel-logiciel pour les VE [s2].",
+        "Foxconn situe le premier kiosque au LVCC North Hall #10715 et le second au LVCC West Hall #5761 [s2]. Econotimes rapporte que le répertoire de la Consumer Technology Association attribue à Hon Hai le kiosque 10715 et à FIH le kiosque 5761 [s5].",
+        "Foxconn dit aussi diriger une équipe qui comprend Visionbay.ai, son unité d'affaires consacrée au supercalcul [s1]. Le communiqué souligne que le CES célèbre son 60e anniversaire [s1].",
+        "Les sources ne décrivent aucun produit en particulier ni aucun calendrier de vente ou de déploiement. Tout ce qui concerne ce qui sera présenté vient du communiqué de l'entreprise [s2].",
+        "Les sources n'indiquent pas l'effet de cette annonce sur les consommateurs, les patients ou les travailleurs. La nouveauté est qu'un grand fabricant d'électronique dit qu'il mettra l'IA, la robotique et la santé numérique en vitrine au CES 2027 [s2].",
+        "Tout effet sur les soins de santé ou sur les consommateurs dépendrait de produits que les sources ne décrivent pas encore [s2]."
+      ],
+      "expert": [
+        "Foxconn (TWSE:2317) affirme qu'elle exposera au CES 2027 au LVCC North Hall #10715 (infrastructure d'IA, robotique, santé numérique) et au LVCC West Hall #5761 (intégration matériel-logiciel pour les VE) [s2,s3].",
+        "Le communiqué indique que l'équipe comprend Visionbay.ai, une unité d'affaires consacrée au supercalcul [s1]. Econotimes rapporte que le répertoire des exposants place Hon Hai au 10715 et FIH au 5761 [s5]. Aucune spécification technique n'est donnée [s2]."
+      ]
+    },
+    "seoTitle": "Foxconn expose au CES 2027 dans deux kiosques",
+    "dek": "Hon Hai Technology Group (Foxconn) exposera au CES 2027 dans deux kiosques, une première pour l'entreprise. L'un porte sur l'IA, la robotique et la santé numérique; l'autre sur les véhicules électriques.",
+    "metaDescription": "Foxconn présentera au CES 2027 l'infrastructure d'IA, la robotique, la santé numérique et l'intégration matériel-logiciel pour les VE.",
+    "keywords": [
+      "foxconn ces 2027",
+      "hon hai technology group",
+      "kiosques ces 2027",
+      "robotique et santé numérique",
+      "foxconn véhicules électriques"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Hon Hai Technology Group (Foxconn) affirme qu'elle exposera au CES 2027 dans deux kiosques, une première pour l'entreprise. L'annonce est datée du 21 décembre 2026, à Taipei [s2,s3].",
+          "L'entreprise dit que les kiosques présenteront des technologies sur des plateformes intelligentes. L'un porte sur l'infrastructure d'IA, la robotique et la santé numérique. L'autre porte sur l'intégration matériel-logiciel pour les VE [s2]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Foxconn situe le premier kiosque au LVCC North Hall #10715 et le second au LVCC West Hall #5761 [s2]. Econotimes rapporte que le répertoire de la Consumer Technology Association attribue à Hon Hai le kiosque 10715 et à FIH le kiosque 5761 [s5].",
+          "Foxconn dit aussi diriger une équipe qui comprend Visionbay.ai, son unité d'affaires consacrée au supercalcul [s1]. Le communiqué souligne que le CES célèbre son 60e anniversaire [s1].",
+          "Les sources ne décrivent aucun produit en particulier ni aucun calendrier de vente ou de déploiement. Tout ce qui concerne ce qui sera présenté vient du communiqué de l'entreprise [s2]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les sources n'indiquent pas l'effet de cette annonce sur les consommateurs, les patients ou les travailleurs. La nouveauté est qu'un grand fabricant d'électronique dit qu'il mettra l'IA, la robotique et la santé numérique en vitrine au CES 2027 [s2].",
+          "Tout effet sur les soins de santé ou sur les consommateurs dépendrait de produits que les sources ne décrivent pas encore [s2]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Où se trouveront les kiosques de Foxconn au CES 2027?",
+        "a": "Foxconn situe le premier kiosque au LVCC North Hall #10715 et le second au LVCC West Hall #5761. Econotimes rapporte que le répertoire de la Consumer Technology Association attribue à Hon Hai le kiosque 10715 et à FIH le kiosque 5761."
+      },
+      {
+        "q": "Quels sujets les kiosques de Foxconn couvriront-ils?",
+        "a": "L'un porte sur l'infrastructure d'IA, la robotique et la santé numérique, et l'autre sur l'intégration matériel-logiciel pour les VE, selon le communiqué de l'entreprise."
+      },
+      {
+        "q": "L'article indique-t-il quand les produits de Foxconn seront vendus?",
+        "a": "Non. Les sources ne décrivent aucun produit en particulier ni aucun calendrier de vente ou de déploiement."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs",
+        "label": "Labos IA : apprendre l'IA pas à pas"
+      },
+      {
+        "path": "/learn/ai-in-everyday-life",
+        "label": "Ce que l'IA peut faire au quotidien"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 194,
+    "fr": 212
+  },
+  "lens": [
+    "health"
+  ],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T07:22:44.171Z",
+      "verdict": "done",
+      "notes": [
+        "221 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T07:23:04.341Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Vegas, Canada, Canadian, CTA.",
+        "Paragraph 3 of \"known\" has no [sN] source marker.",
+        "Paragraph 2 of \"matters\" has no [sN] source marker.",
+        "Too close to newswire.ca's wording (\"will exhibit for the first time across two booths…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "Too close to econotimes.com's wording (\"the consumer technology association s exhibitor directory lists hon…\") in \"article.known\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T07:23:08.425Z",
+      "verdict": "pass",
+      "notes": [
+        "The article never explains what FIH is or how it relates to Foxconn. Add a line saying the sources do not state this, or drop the FIH reference.",
+        "The Econotimes booth mapping rests on one outlet's reading of the CTA directory. Keep the 'Econotimes reports' attribution wherever the booth numbers appear.",
+        "The sources do not give the venue city. Avoid adding 'Las Vegas' unless a source states it, although LVCC implies it."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T07:23:23.878Z",
+      "verdict": "pass",
+      "notes": [
+        "212 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T07:23:33.297Z",
+      "verdict": "done",
+      "notes": [
+        "en: Foxconn to exhibit at CES 2027 in two booths (44)",
+        "fr: Foxconn expose au CES 2027 dans deux kiosques (45)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T07:23:36.270Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/circuit \"Foxconn\""
+      ]
+    }
+  ]
+}
