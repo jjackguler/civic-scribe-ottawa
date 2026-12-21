@@ -1,0 +1,232 @@
+{
+  "id": "abmars26",
+  "slug": {
+    "en": "mars-rover-ai-route-digital-twin",
+    "fr": "mars-ia-trajet-jumeau-numerique"
+  },
+  "createdAt": "2026-12-21T11:32:34.326Z",
+  "updatedAt": "2026-12-21T11:32:34.326Z",
+  "topic": "robotics",
+  "format": "explainer",
+  "cover": {
+    "color": "brass",
+    "motif": "orbit",
+    "en": {
+      "kicker": "Mars • Explained",
+      "big": "456 m",
+      "small": "Two drives on Mars"
+    },
+    "fr": {
+      "kicker": "Mars • Décryptage",
+      "big": "456 m",
+      "small": "Deux trajets passés au simulateur"
+    }
+  },
+  "version": 1,
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "NASA/JPL-Caltech",
+      "title": "NASA’s Perseverance Rover Completes First AI-Planned Drive on Mars",
+      "url": "https://www.jpl.nasa.gov/news/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/",
+      "publishedAt": "2026-01-30T00:00:00Z",
+      "storyId": "abmars26src",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "en": {
+    "headline": "Before Perseverance drove on Mars, a virtual rover went first",
+    "seoTitle": "How NASA checked an AI route for its Mars rover",
+    "dek": "For two drives in December 2025, AI picked waypoints. Engineers on Earth tested the commands on a digital copy of the rover.",
+    "metaDescription": "For two drives in December 2025, AI picked waypoints. Engineers on Earth tested the commands on a digital copy of the rover.",
+    "keywords": [
+      "NASA",
+      "Perseverance",
+      "Mars",
+      "digital twin"
+    ],
+    "news": "NASA described two AI-planned drives in January 2026.",
+    "thirty": [
+      "NASA described two AI-planned drives in January 2026.",
+      "NASA says its engineers checked more than 500,000 telemetry variables.",
+      "The two drives covered 456 metres in total."
+    ],
+    "confirmed": [
+      {
+        "text": "NASA described two AI-planned drives in January 2026.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "NASA says its engineers checked more than 500,000 telemetry variables.",
+        "src": [
+          "s1"
+        ],
+        "by": "NASA"
+      }
+    ],
+    "unknown": [
+      "How much staff time would this save on a routine drive?"
+    ],
+    "matters": "On JPL’s map, the planned route and the wheel tracks appear in different colours. Follow the two lines and you can see the distinction between picking a destination and getting there. [s1]",
+    "body": {
+      "plain": [
+        "NASA described two AI-planned drives in January 2026.",
+        "NASA says its engineers checked more than 500,000 telemetry variables.",
+        "The two drives covered 456 metres in total."
+      ],
+      "standard": [
+        "On Dec. 10, 2025, Perseverance travelled 246 metres along the rim of Jezero Crater on Mars. By the time its wheels turned, engineers in California had already run the drive commands through a virtual copy of the rover. [s1]",
+        "The team faces a problem familiar to anyone who has tried to steer by a delayed video feed. By the time you see a rock and send a correction, the vehicle may have moved. The signal delay between Earth and Mars rules out steering with a joystick. [s1]",
+        "In an account published Jan. 30, NASA’s Jet Propulsion Laboratory described how its team used Anthropic’s Claude models to study terrain imagery and choose waypoints. Think of them as pins on a walking map. A pin tells you where to head next. It leaves open the exact track your feet will take. [s1]",
+        "Engineers used the virtual rover, called a digital twin, to check that the commands would work with the flight software. JPL says they checked more than 500,000 telemetry variables. The Dec. 8 drive covered 210 metres. Add the second drive and the total comes to 456 metres. [s1]"
+      ],
+      "expert": [
+        "On Dec. 10, 2025, Perseverance travelled 246 metres along the rim of Jezero Crater on Mars. By the time its wheels turned, engineers in California had already run the drive commands through a virtual copy of the rover. [s1]",
+        "The team faces a problem familiar to anyone who has tried to steer by a delayed video feed. By the time you see a rock and send a correction, the vehicle may have moved. The signal delay between Earth and Mars rules out steering with a joystick. [s1]",
+        "In an account published Jan. 30, NASA’s Jet Propulsion Laboratory described how its team used Anthropic’s Claude models to study terrain imagery and choose waypoints. Think of them as pins on a walking map. A pin tells you where to head next. It leaves open the exact track your feet will take. [s1]",
+        "Engineers used the virtual rover, called a digital twin, to check that the commands would work with the flight software. JPL says they checked more than 500,000 telemetry variables. The Dec. 8 drive covered 210 metres. Add the second drive and the total comes to 456 metres. [s1]"
+      ]
+    },
+    "timeline": [],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "On Dec. 10, 2025, Perseverance travelled 246 metres along the rim of Jezero Crater on Mars. By the time its wheels turned, engineers in California had already run the drive commands through a virtual copy of the rover. [s1]",
+          "The team faces a problem familiar to anyone who has tried to steer by a delayed video feed. By the time you see a rock and send a correction, the vehicle may have moved. The signal delay between Earth and Mars rules out steering with a joystick. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "In an account published Jan. 30, NASA’s Jet Propulsion Laboratory described how its team used Anthropic’s Claude models to study terrain imagery and choose waypoints. Think of them as pins on a walking map. A pin tells you where to head next. It leaves open the exact track your feet will take. [s1]",
+          "Engineers used the virtual rover, called a digital twin, to check that the commands would work with the flight software. JPL says they checked more than 500,000 telemetry variables. The Dec. 8 drive covered 210 metres. Add the second drive and the total comes to 456 metres. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "On JPL’s map, the planned route and the wheel tracks appear in different colours. Follow the two lines and you can see the distinction between picking a destination and getting there. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Was Claude steering from Earth?",
+        "a": "No. The models helped plan the route before the commands went to Mars."
+      }
+    ],
+    "links": []
+  },
+  "fr": {
+    "headline": "Sur Mars, le trajet de Perseverance commence dans un simulateur",
+    "seoTitle": "Comment la NASA a vérifié un trajet proposé par IA",
+    "dek": "Pour deux trajets en décembre 2025, une IA a choisi des points de passage. Sur Terre, des ingénieurs ont testé les commandes sur une copie du robot.",
+    "metaDescription": "Pour deux trajets en décembre 2025, une IA a choisi des points de passage. Sur Terre, des ingénieurs ont testé les commandes sur une copie du robot.",
+    "keywords": [
+      "NASA",
+      "Perseverance",
+      "Mars",
+      "jumeau numérique"
+    ],
+    "news": "La NASA a décrit les deux essais en janvier 2026.",
+    "thirty": [
+      "La NASA a décrit les deux essais en janvier 2026.",
+      "Selon la NASA, les ingénieurs ont vérifié plus de 500 000 variables de télémétrie.",
+      "Le robot a parcouru 456 mètres au total."
+    ],
+    "confirmed": [
+      {
+        "text": "La NASA a décrit les deux essais en janvier 2026.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Selon la NASA, les ingénieurs ont vérifié plus de 500 000 variables de télémétrie.",
+        "src": [
+          "s1"
+        ],
+        "by": "NASA"
+      }
+    ],
+    "unknown": [
+      "Combien de temps cette méthode ferait-elle gagner en usage courant?"
+    ],
+    "matters": "Sur la carte du laboratoire, une couleur indique le trajet prévu et une autre, la trace des roues. En suivant les deux lignes, on voit la marge qui reste entre le choix des repères et le parcours réel. [s1]",
+    "body": {
+      "plain": [
+        "La NASA a décrit les deux essais en janvier 2026.",
+        "Selon la NASA, les ingénieurs ont vérifié plus de 500 000 variables de télémétrie.",
+        "Le robot a parcouru 456 mètres au total."
+      ],
+      "standard": [
+        "Le 10 décembre 2025, Perseverance a parcouru 246 mètres sur le bord du cratère Jezero, sur Mars. Avant le premier tour de roue, des ingénieurs en Californie avaient déjà testé les commandes sur une réplique virtuelle du robot. [s1]",
+        "Imaginez que vous conduisiez à partir d’une vidéo en différé. Le temps de repérer une roche et de corriger la trajectoire, le véhicule a déjà avancé. Entre la Terre et Mars, le délai de transmission empêche le pilotage en temps réel. [s1]",
+        "Dans un bilan publié le 30 janvier, le Jet Propulsion Laboratory de la NASA explique comment son équipe a utilisé les modèles Claude d’Anthropic pour analyser des images du terrain et choisir des points de passage. Comme les repères sur une carte de randonnée, ils indiquent la prochaine destination sans fixer chaque pas. [s1]",
+        "La réplique virtuelle, appelée jumeau numérique, a permis de tester la compatibilité des commandes avec le logiciel de bord. Selon le laboratoire, les ingénieurs ont vérifié plus de 500 000 variables de télémétrie. Aux 210 mètres du 8 décembre se sont ajoutés les 246 mètres du second trajet, soit 456 mètres. [s1]"
+      ],
+      "expert": [
+        "Le 10 décembre 2025, Perseverance a parcouru 246 mètres sur le bord du cratère Jezero, sur Mars. Avant le premier tour de roue, des ingénieurs en Californie avaient déjà testé les commandes sur une réplique virtuelle du robot. [s1]",
+        "Imaginez que vous conduisiez à partir d’une vidéo en différé. Le temps de repérer une roche et de corriger la trajectoire, le véhicule a déjà avancé. Entre la Terre et Mars, le délai de transmission empêche le pilotage en temps réel. [s1]",
+        "Dans un bilan publié le 30 janvier, le Jet Propulsion Laboratory de la NASA explique comment son équipe a utilisé les modèles Claude d’Anthropic pour analyser des images du terrain et choisir des points de passage. Comme les repères sur une carte de randonnée, ils indiquent la prochaine destination sans fixer chaque pas. [s1]",
+        "La réplique virtuelle, appelée jumeau numérique, a permis de tester la compatibilité des commandes avec le logiciel de bord. Selon le laboratoire, les ingénieurs ont vérifié plus de 500 000 variables de télémétrie. Aux 210 mètres du 8 décembre se sont ajoutés les 246 mètres du second trajet, soit 456 mètres. [s1]"
+      ]
+    },
+    "timeline": [],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Le 10 décembre 2025, Perseverance a parcouru 246 mètres sur le bord du cratère Jezero, sur Mars. Avant le premier tour de roue, des ingénieurs en Californie avaient déjà testé les commandes sur une réplique virtuelle du robot. [s1]",
+          "Imaginez que vous conduisiez à partir d’une vidéo en différé. Le temps de repérer une roche et de corriger la trajectoire, le véhicule a déjà avancé. Entre la Terre et Mars, le délai de transmission empêche le pilotage en temps réel. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Dans un bilan publié le 30 janvier, le Jet Propulsion Laboratory de la NASA explique comment son équipe a utilisé les modèles Claude d’Anthropic pour analyser des images du terrain et choisir des points de passage. Comme les repères sur une carte de randonnée, ils indiquent la prochaine destination sans fixer chaque pas. [s1]",
+          "La réplique virtuelle, appelée jumeau numérique, a permis de tester la compatibilité des commandes avec le logiciel de bord. Selon le laboratoire, les ingénieurs ont vérifié plus de 500 000 variables de télémétrie. Aux 210 mètres du 8 décembre se sont ajoutés les 246 mètres du second trajet, soit 456 mètres. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Sur la carte du laboratoire, une couleur indique le trajet prévu et une autre, la trace des roues. En suivant les deux lignes, on voit la marge qui reste entre le choix des repères et le parcours réel. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Claude pilotait-il le robot depuis la Terre?",
+        "a": "Non. Les modèles ont servi à préparer le trajet avant l’envoi des commandes."
+      }
+    ],
+    "links": []
+  },
+  "model": "openai",
+  "words": {
+    "en": 215,
+    "fr": 221
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "OpenAI Codex",
+      "at": "2026-12-21T11:32:34.326Z",
+      "verdict": "done",
+      "notes": [
+        "Bilingual explainer from the named primary source. No independent product test or human sign-off claimed."
+      ]
+    }
+  ]
+}

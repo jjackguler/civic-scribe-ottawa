@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-21T11:24:21.076Z",
+  "updatedAt": "2026-12-21T11:32:34.327Z",
   "items": [
+    {
+      "id": "abduplex26",
+      "slug": {
+        "en": "google-gemini-live-duplex-interruptions",
+        "fr": "google-gemini-live-duplex-interruptions"
+      },
+      "createdAt": "2026-12-21T11:32:34.327Z",
+      "updatedAt": "2026-12-21T11:32:34.327Z",
+      "topic": "applications",
+      "format": "explainer",
+      "cover": {
+        "color": "night",
+        "motif": "waves",
+        "en": {
+          "kicker": "Voice AI",
+          "big": "Mm-hmm",
+          "small": "Whose turn is it?"
+        },
+        "fr": {
+          "kicker": "IA vocale",
+          "big": "Hum hum",
+          "small": "À qui la parole?"
+        }
+      },
+      "outlets": [
+        "Google"
+      ],
+      "times": [
+        "2026-12-16T00:00:00Z"
+      ],
+      "storyIds": [
+        "abduplex26src"
+      ],
+      "official": true,
+      "words": 188,
+      "en": {
+        "headline": "Say “mm-hmm” to an AI. Should it stop talking?",
+        "dek": "Google says its new voice model can keep listening as it speaks. A small test can help you tell whether it knows when to yield.",
+        "news": "Google introduced Gemini Live Duplex 1 on Dec. 16.",
+        "matters": "Here is a listening test you can try without sharing a camera feed. Ask for directions in an imaginary building. Say “mm-hmm” once, then change the entrance. Listen for the first instruction that actually changes. That tells you more than how quickly the voice starts again."
+      },
+      "fr": {
+        "headline": "Quand on dit « hum hum », une IA doit-elle se taire?",
+        "dek": "Google dit que son nouveau modèle vocal écoute tout en parlant. Voici un exercice pour voir s’il sait quand céder la parole.",
+        "news": "Google a présenté Gemini Live Duplex 1 le 16 décembre.",
+        "matters": "Essayez cet exercice sans ouvrir la caméra. Demandez votre chemin dans un édifice imaginaire. Dites « hum hum », puis changez d’entrée. Quelle est la première indication qui change réellement? C’est une façon de voir si le modèle a tenu compte de la correction."
+      }
+    },
+    {
+      "id": "abmars26",
+      "slug": {
+        "en": "mars-rover-ai-route-digital-twin",
+        "fr": "mars-ia-trajet-jumeau-numerique"
+      },
+      "createdAt": "2026-12-21T11:32:34.326Z",
+      "updatedAt": "2026-12-21T11:32:34.326Z",
+      "topic": "robotics",
+      "format": "explainer",
+      "cover": {
+        "color": "brass",
+        "motif": "orbit",
+        "en": {
+          "kicker": "Mars • Explained",
+          "big": "456 m",
+          "small": "Two drives on Mars"
+        },
+        "fr": {
+          "kicker": "Mars • Décryptage",
+          "big": "456 m",
+          "small": "Deux trajets passés au simulateur"
+        }
+      },
+      "outlets": [
+        "NASA/JPL-Caltech"
+      ],
+      "times": [
+        "2026-01-30T00:00:00Z"
+      ],
+      "storyIds": [
+        "abmars26src"
+      ],
+      "official": true,
+      "words": 215,
+      "en": {
+        "headline": "Before Perseverance drove on Mars, a virtual rover went first",
+        "dek": "For two drives in December 2025, AI picked waypoints. Engineers on Earth tested the commands on a digital copy of the rover.",
+        "news": "NASA described two AI-planned drives in January 2026.",
+        "matters": "On JPL’s map, the planned route and the wheel tracks appear in different colours. Follow the two lines and you can see the distinction between picking a destination and getting there. [s1]"
+      },
+      "fr": {
+        "headline": "Sur Mars, le trajet de Perseverance commence dans un simulateur",
+        "dek": "Pour deux trajets en décembre 2025, une IA a choisi des points de passage. Sur Terre, des ingénieurs ont testé les commandes sur une copie du robot.",
+        "news": "La NASA a décrit les deux essais en janvier 2026.",
+        "matters": "Sur la carte du laboratoire, une couleur indique le trajet prévu et une autre, la trace des roues. En suivant les deux lignes, on voit la marge qui reste entre le choix des repères et le parcours réel. [s1]"
+      }
+    },
     {
       "id": "brief-2026-12-21",
       "slug": {

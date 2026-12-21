@@ -1,0 +1,230 @@
+{
+  "id": "abduplex26",
+  "slug": {
+    "en": "google-gemini-live-duplex-interruptions",
+    "fr": "google-gemini-live-duplex-interruptions"
+  },
+  "createdAt": "2026-12-21T11:32:34.327Z",
+  "updatedAt": "2026-12-21T11:32:34.327Z",
+  "topic": "applications",
+  "format": "explainer",
+  "cover": {
+    "color": "night",
+    "motif": "waves",
+    "en": {
+      "kicker": "Voice AI",
+      "big": "Mm-hmm",
+      "small": "Whose turn is it?"
+    },
+    "fr": {
+      "kicker": "IA vocale",
+      "big": "Hum hum",
+      "small": "À qui la parole?"
+    }
+  },
+  "version": 1,
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Google",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "storyId": "abduplex26src",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "en": {
+    "headline": "Say “mm-hmm” to an AI. Should it stop talking?",
+    "seoTitle": "Google Gemini Live Duplex 1 takes on interruptions",
+    "dek": "Google says its new voice model can keep listening as it speaks. A small test can help you tell whether it knows when to yield.",
+    "metaDescription": "Google says its new voice model can keep listening as it speaks. A small test can help you tell whether it knows when to yield.",
+    "keywords": [
+      "Google",
+      "Gemini Live Duplex 1",
+      "voice AI"
+    ],
+    "news": "Google introduced Gemini Live Duplex 1 on Dec. 16.",
+    "thirty": [
+      "Google introduced Gemini Live Duplex 1 on Dec. 16.",
+      "Google says the model can hear a listener while it talks.",
+      "Google listed the Duplex model in AI Studio at launch."
+    ],
+    "confirmed": [
+      {
+        "text": "Google introduced Gemini Live Duplex 1 on Dec. 16.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Google says the model can hear a listener while it talks.",
+        "src": [
+          "s1"
+        ],
+        "by": "Google"
+      }
+    ],
+    "unknown": [
+      "How consistently will it handle overlapping voices in a noisy room?"
+    ],
+    "matters": "Here is a listening test you can try without sharing a camera feed. Ask for directions in an imaginary building. Say “mm-hmm” once, then change the entrance. Listen for the first instruction that actually changes. That tells you more than how quickly the voice starts again.",
+    "body": {
+      "plain": [
+        "Google introduced Gemini Live Duplex 1 on Dec. 16.",
+        "Google says the model can hear a listener while it talks.",
+        "Google listed the Duplex model in AI Studio at launch."
+      ],
+      "standard": [
+        "Try giving someone directions. Halfway through, they say “mm-hmm.” You probably keep going. Now imagine they say “Wait, I’m at the other entrance.” Suddenly the next turn you were about to describe may be wrong. [s1]",
+        "That split-second decision is the problem Google is tackling with Gemini Live Duplex 1, announced Dec. 16. Google says the model can take in speech while generating its own reply. Engineers call that two-way flow full duplex. [s1]",
+        "Google says the model can keep talking through short acknowledgements and can also interject during a debate. The company also says the model can follow a changing camera view while speaking if the user grants access. [s1]",
+        "The name matters if you want to try it. Google listed both Live 1 and Live Duplex 1 in AI Studio. Its mobile app announcement specifically named Live 1. We have not independently tested Duplex. [s1]"
+      ],
+      "expert": [
+        "Try giving someone directions. Halfway through, they say “mm-hmm.” You probably keep going. Now imagine they say “Wait, I’m at the other entrance.” Suddenly the next turn you were about to describe may be wrong. [s1]",
+        "That split-second decision is the problem Google is tackling with Gemini Live Duplex 1, announced Dec. 16. Google says the model can take in speech while generating its own reply. Engineers call that two-way flow full duplex. [s1]",
+        "Google says the model can keep talking through short acknowledgements and can also interject during a debate. The company also says the model can follow a changing camera view while speaking if the user grants access. [s1]",
+        "The name matters if you want to try it. Google listed both Live 1 and Live Duplex 1 in AI Studio. Its mobile app announcement specifically named Live 1. We have not independently tested Duplex. [s1]"
+      ]
+    },
+    "timeline": [],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Try giving someone directions. Halfway through, they say “mm-hmm.” You probably keep going. Now imagine they say “Wait, I’m at the other entrance.” Suddenly the next turn you were about to describe may be wrong. [s1]",
+          "That split-second decision is the problem Google is tackling with Gemini Live Duplex 1, announced Dec. 16. Google says the model can take in speech while generating its own reply. Engineers call that two-way flow full duplex. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Google says the model can keep talking through short acknowledgements and can also interject during a debate. The company also says the model can follow a changing camera view while speaking if the user grants access. [s1]",
+          "The name matters if you want to try it. Google listed both Live 1 and Live Duplex 1 in AI Studio. Its mobile app announcement specifically named Live 1. We have not independently tested Duplex. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Here is a listening test you can try without sharing a camera feed. Ask for directions in an imaginary building. Say “mm-hmm” once, then change the entrance. Listen for the first instruction that actually changes. That tells you more than how quickly the voice starts again."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does the exercise need a camera?",
+        "a": "No. The suggested exercise uses speech alone."
+      }
+    ],
+    "links": []
+  },
+  "fr": {
+    "headline": "Quand on dit « hum hum », une IA doit-elle se taire?",
+    "seoTitle": "Gemini Live Duplex 1 à l’épreuve des interruptions",
+    "dek": "Google dit que son nouveau modèle vocal écoute tout en parlant. Voici un exercice pour voir s’il sait quand céder la parole.",
+    "metaDescription": "Google dit que son nouveau modèle vocal écoute tout en parlant. Voici un exercice pour voir s’il sait quand céder la parole.",
+    "keywords": [
+      "Google",
+      "Gemini Live Duplex 1",
+      "IA vocale"
+    ],
+    "news": "Google a présenté Gemini Live Duplex 1 le 16 décembre.",
+    "thirty": [
+      "Google a présenté Gemini Live Duplex 1 le 16 décembre.",
+      "Selon Google, le modèle peut écouter pendant qu’il parle.",
+      "Google a annoncé sa disponibilité dans AI Studio."
+    ],
+    "confirmed": [
+      {
+        "text": "Google a présenté Gemini Live Duplex 1 le 16 décembre.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Selon Google, le modèle peut écouter pendant qu’il parle.",
+        "src": [
+          "s1"
+        ],
+        "by": "Google"
+      }
+    ],
+    "unknown": [
+      "Comment le modèle réagit-il quand plusieurs voix se croisent dans une pièce bruyante?"
+    ],
+    "matters": "Essayez cet exercice sans ouvrir la caméra. Demandez votre chemin dans un édifice imaginaire. Dites « hum hum », puis changez d’entrée. Quelle est la première indication qui change réellement? C’est une façon de voir si le modèle a tenu compte de la correction.",
+    "body": {
+      "plain": [
+        "Google a présenté Gemini Live Duplex 1 le 16 décembre.",
+        "Selon Google, le modèle peut écouter pendant qu’il parle.",
+        "Google a annoncé sa disponibilité dans AI Studio."
+      ],
+      "standard": [
+        "Vous expliquez le chemin à quelqu’un. La personne dit « hum hum ». Vous continuez. Mais si elle ajoute « Attendez, je suis à l’autre entrée », la prochaine indication risque de l’envoyer dans la mauvaise direction. [s1]",
+        "C’est ce bref instant que Google cherche à mieux gérer avec Gemini Live Duplex 1, présenté le 16 décembre. Selon Google, le modèle peut écouter son interlocuteur pendant qu’il formule sa réponse. Les ingénieurs parlent de communication en duplex intégral. [s1]",
+        "Selon Google, le modèle peut poursuivre sa réponse après un signe d’écoute et intervenir pendant un débat. Selon l’entreprise, si on lui donne accès à la caméra, le modèle peut aussi suivre ce qui change à l’image pendant qu’il parle. [s1]",
+        "Pour faire un essai, vérifiez le nom du modèle. Google a annoncé Live 1 et Live Duplex 1 dans AI Studio. Pour son application mobile, l’entreprise a nommé Live 1. Nous n’avons pas testé Duplex de façon indépendante. [s1]"
+      ],
+      "expert": [
+        "Vous expliquez le chemin à quelqu’un. La personne dit « hum hum ». Vous continuez. Mais si elle ajoute « Attendez, je suis à l’autre entrée », la prochaine indication risque de l’envoyer dans la mauvaise direction. [s1]",
+        "C’est ce bref instant que Google cherche à mieux gérer avec Gemini Live Duplex 1, présenté le 16 décembre. Selon Google, le modèle peut écouter son interlocuteur pendant qu’il formule sa réponse. Les ingénieurs parlent de communication en duplex intégral. [s1]",
+        "Selon Google, le modèle peut poursuivre sa réponse après un signe d’écoute et intervenir pendant un débat. Selon l’entreprise, si on lui donne accès à la caméra, le modèle peut aussi suivre ce qui change à l’image pendant qu’il parle. [s1]",
+        "Pour faire un essai, vérifiez le nom du modèle. Google a annoncé Live 1 et Live Duplex 1 dans AI Studio. Pour son application mobile, l’entreprise a nommé Live 1. Nous n’avons pas testé Duplex de façon indépendante. [s1]"
+      ]
+    },
+    "timeline": [],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Vous expliquez le chemin à quelqu’un. La personne dit « hum hum ». Vous continuez. Mais si elle ajoute « Attendez, je suis à l’autre entrée », la prochaine indication risque de l’envoyer dans la mauvaise direction. [s1]",
+          "C’est ce bref instant que Google cherche à mieux gérer avec Gemini Live Duplex 1, présenté le 16 décembre. Selon Google, le modèle peut écouter son interlocuteur pendant qu’il formule sa réponse. Les ingénieurs parlent de communication en duplex intégral. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Selon Google, le modèle peut poursuivre sa réponse après un signe d’écoute et intervenir pendant un débat. Selon l’entreprise, si on lui donne accès à la caméra, le modèle peut aussi suivre ce qui change à l’image pendant qu’il parle. [s1]",
+          "Pour faire un essai, vérifiez le nom du modèle. Google a annoncé Live 1 et Live Duplex 1 dans AI Studio. Pour son application mobile, l’entreprise a nommé Live 1. Nous n’avons pas testé Duplex de façon indépendante. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Essayez cet exercice sans ouvrir la caméra. Demandez votre chemin dans un édifice imaginaire. Dites « hum hum », puis changez d’entrée. Quelle est la première indication qui change réellement? C’est une façon de voir si le modèle a tenu compte de la correction."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Faut-il activer la caméra pour cet exercice?",
+        "a": "Non. La voix suffit."
+      }
+    ],
+    "links": []
+  },
+  "model": "openai",
+  "words": {
+    "en": 188,
+    "fr": 198
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "OpenAI Codex",
+      "at": "2026-12-21T11:32:34.327Z",
+      "verdict": "done",
+      "notes": [
+        "Bilingual explainer from the named primary source. No independent product test or human sign-off claimed."
+      ]
+    }
+  ]
+}
