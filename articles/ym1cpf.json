@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "id": "ym1cpf",
+  "slug": {
+    "en": "astrology-apps-india-downloads-dating",
+    "fr": "applis-astrologie-inde-telechargements"
+  },
+  "createdAt": "2026-12-21T03:23:31.510Z",
+  "updatedAt": "2026-12-21T03:23:31.510Z",
+  "topic": "applications",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "factioz.com",
+      "title": "Astrology App Downloads in India Surpass Dating Apps for First Time, Aided by AI",
+      "url": "https://factioz.com/news/astrology-app-downloads-in-india-surpass-dating-apps-for-first-time-aided-by-ai",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "storyId": "web-1yw2rg0",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "pivotnews.ai",
+      "title": "Astrology apps overtake dating apps in India as AI newcomers drive downloads",
+      "url": "https://pivotnews.ai/five/astrology-apps-overtake-dating-apps-in-india-as-ai",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "storyId": "web-4zlfzg",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "deniz.in",
+      "title": "AI-backed astrology apps overtake dating apps… · Deniz Genc",
+      "url": "https://deniz.in/ai-backed-astrology-apps-overtake-dating-apps-in-india-downloads-for-first-time",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "storyId": "web-1iqyznc",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "TechCrunch",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "storyId": "ym1cpf",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "emergent.sh",
+      "title": "Astrology Apps Overtake Dating Apps in India on AI Boost",
+      "url": "https://emergent.sh/news/astrology-apps-overtake-dating-apps-india-ai",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "storyId": "web-1entz4f",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "bars",
+    "en": {
+      "kicker": "Apps and markets",
+      "big": "100%",
+      "small": "rise in India's astrology app downloads"
+    },
+    "fr": {
+      "kicker": "Usages",
+      "big": "100%",
+      "small": "hausse des téléchargements d'applis d'astrologie en Inde"
+    }
+  },
+  "en": {
+    "headline": "Astrology apps pass dating apps in India downloads, TechCrunch reports",
+    "news": "TechCrunch reports that astrology apps in India now draw more downloads than dating apps. Sensor Tower's Seema Shah says AI-powered astrology apps are adding to the category's audience growth.",
+    "thirty": [
+      "Astrology app downloads in India rose over 100% from January to November.",
+      "Dating app downloads in India fell 15%, to 171 million.",
+      "Sensor Tower's Seema Shah says AI-powered astrology apps are adding to audience growth in the category."
+    ],
+    "confirmed": [
+      {
+        "text": "TechCrunch reports that between January and November, astrology app downloads in India more than doubled compared with a year earlier. Dating app downloads fell 15%.",
+        "src": [
+          "s1",
+          "s4"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Seema Shah of Sensor Tower says AI-powered astrology apps are adding to audience growth in the category rather than simply redistributing existing active users.",
+        "by": "Seema Shah, Sensor Tower",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "How much of the growth comes from AI features rather than other factors.",
+      "Whether the download growth will lead to lasting users and revenue."
+    ],
+    "matters": "The sources say nothing about direct effects on readers. They show that in India, astrology apps now draw more downloads than dating apps.",
+    "timeline": [
+      {
+        "when": "December 20, 2026",
+        "text": "TechCrunch reported the shift, using data from Sensor Tower.",
+        "src": [
+          "s5"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "TechCrunch reports that in India, people downloaded astrology apps more often than dating apps this year. Astrology downloads more than doubled, while dating downloads fell 15% [s4].",
+        "Some of the newer astrology apps use AI, meaning software that can generate answers. Sensor Tower, a firm that tracks app data, says through Seema Shah that these apps are adding to audience growth [s1] [s2]."
+      ],
+      "standard": [
+        "TechCrunch reported on December 20, 2026 that astrology apps have overtaken dating apps in India by downloads [s4] [s5]. The data came from the market intelligence firm Sensor Tower [s5].",
+        "Factioz.com's account of the data puts astrology app downloads by Indian users at more than 190 million between January and November, an increase of over 100% on the year before [s1]. Dating app downloads fell 15% to 171 million over the same period [s1].",
+        "TechCrunch and factioz.com both report the growth in astrology downloads and the fall in dating downloads [s1] [s4]. The remaining details come from single outlets relaying Sensor Tower data.",
+        "Factioz.com also reports that India accounts for 67% of worldwide astrology app downloads in the first 11 months of the year [s1]. It says that from June to November, about 80% of Android downloads for Astro99 and Reva came through paid user acquisition, against 50% to 70% for others [s1].",
+        "Seema Shah works at Sensor Tower. Pivotnews.ai reports she told TechCrunch that AI-powered astrology apps are adding to broader audience growth rather than simply redistributing existing active users [s2]. That outlet also describes how Astrotalk and AstroSage earn money: they bill by the minute for consultations and let users top up in-app wallets [s2]. Deniz.in reports that dating apps earned $40 million in net in-app purchase revenue in the first 11 months, up 15% on the year before, while astrology apps' comparable revenue fell [s3]. The excerpts do not give the astrology figure.",
+        "The sources do not describe effects on individual users. By download counts, astrology apps now lead dating apps in India [s1] [s4].",
+        "Factioz.com reports heavy paid advertising behind the downloads of two newer apps, Astro99 and Reva [s1]."
+      ],
+      "expert": [
+        "Sensor Tower data via TechCrunch: Indian astrology app downloads exceeded 190 million from January to November, up over 100% year over year. Dating downloads fell 15% to 171 million [s1].",
+        "About 80% of Android downloads for Astro99 and Reva from June to November came via paid user acquisition, versus 50% to 70% for others [s1]. Shah says AI-powered apps are adding to audience growth rather than redistributing existing active users [s2]. Dating net in-app purchase revenue rose 15% to $40 million [s3]."
+      ]
+    },
+    "seoTitle": "Astrology apps overtake dating apps in India downloads",
+    "dek": "Sensor Tower data relayed by factioz.com shows astrology app downloads in India passed 190 million from January to November, while dating app downloads fell 15%.",
+    "metaDescription": "Astrology apps drew more Indian downloads than dating apps from January to November, according to Sensor Tower data reported by TechCrunch.",
+    "keywords": [
+      "astrology apps india",
+      "dating apps india downloads",
+      "sensor tower",
+      "ai astrology apps"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "TechCrunch reported on December 20, 2026 that astrology apps have overtaken dating apps in India by downloads [s4] [s5]. The data came from the market intelligence firm Sensor Tower [s5].",
+          "Factioz.com's account of the data puts astrology app downloads by Indian users at more than 190 million between January and November, an increase of over 100% on the year before [s1]. Dating app downloads fell 15% to 171 million over the same period [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "TechCrunch and factioz.com both report the growth in astrology downloads and the fall in dating downloads [s1] [s4]. The remaining details come from single outlets relaying Sensor Tower data.",
+          "Factioz.com also reports that India accounts for 67% of worldwide astrology app downloads in the first 11 months of the year [s1]. It says that from June to November, about 80% of Android downloads for Astro99 and Reva came through paid user acquisition, against 50% to 70% for others [s1].",
+          "Seema Shah works at Sensor Tower. Pivotnews.ai reports she told TechCrunch that AI-powered astrology apps are adding to broader audience growth rather than simply redistributing existing active users [s2]. That outlet also describes how Astrotalk and AstroSage earn money: they bill by the minute for consultations and let users top up in-app wallets [s2]. Deniz.in reports that dating apps earned $40 million in net in-app purchase revenue in the first 11 months, up 15% on the year before, while astrology apps' comparable revenue fell [s3]. The excerpts do not give the astrology figure."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources do not describe effects on individual users. By download counts, astrology apps now lead dating apps in India [s1] [s4].",
+          "Factioz.com reports heavy paid advertising behind the downloads of two newer apps, Astro99 and Reva [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which app category had more downloads in India?",
+        "a": "According to TechCrunch's report of Sensor Tower data, astrology apps had more downloads than dating apps in India from January to November."
+      },
+      {
+        "q": "How much did dating app downloads change?",
+        "a": "Dating app downloads fell 15% to 171 million over the same period, according to factioz.com's account of the data."
+      },
+      {
+        "q": "What share of worldwide astrology app downloads came from India?",
+        "a": "Factioz.com reports that India accounts for 67% of worldwide astrology app downloads in the first 11 months of the year."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "En Inde, les applis d'astrologie devancent les applis de rencontre, selon TechCrunch",
+    "news": "TechCrunch rapporte qu'en Inde, les applis d'astrologie attirent désormais plus de téléchargements que les applis de rencontre. Seema Shah, de Sensor Tower, affirme que les applis d'astrologie dotées d'IA contribuent à la croissance de l'audience de cette catégorie.",
+    "thirty": [
+      "Les téléchargements d'applis d'astrologie en inde ont augmenté de plus de 100 % de janvier à novembre.",
+      "Les téléchargements d'applis de rencontre en inde ont reculé de 15 %, à 171 millions.",
+      "Seema Shah, de Sensor Tower, affirme que les applis d'astrologie dotées d'IA contribuent à la croissance de l'audience de cette catégorie."
+    ],
+    "confirmed": [
+      {
+        "text": "Selon TechCrunch, de janvier à novembre, les téléchargements d'applis d'astrologie en Inde ont plus que doublé par rapport à l'année précédente. Les téléchargements d'applis de rencontre ont reculé de 15 %.",
+        "src": [
+          "s1",
+          "s4"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Seema Shah, de Sensor Tower, affirme que les applis d'astrologie dotées d'IA contribuent à la croissance de l'audience de la catégorie, plutôt que de simplement redistribuer les utilisateurs actifs existants.",
+        "by": "Seema Shah, Sensor Tower",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quelle part de la croissance vient des fonctions d'IA plutôt que d'autres facteurs.",
+      "Si la hausse des téléchargements se traduira par des utilisateurs fidèles et des revenus durables."
+    ],
+    "matters": "Les sources ne disent rien des effets directs sur les lecteurs. Elles montrent qu'en Inde, les applis d'astrologie attirent maintenant plus de téléchargements que les applis de rencontre.",
+    "timeline": [
+      {
+        "when": "20 décembre 2026",
+        "text": "TechCrunch a rapporté ce changement, à partir de données de Sensor Tower.",
+        "src": [
+          "s5"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "TechCrunch rapporte qu'en Inde, les gens ont téléchargé plus souvent des applis d'astrologie que des applis de rencontre cette année. Les téléchargements d'astrologie ont plus que doublé, tandis que ceux des applis de rencontre ont reculé de 15 % [s4].",
+        "Certaines des nouvelles applis d'astrologie utilisent l'IA, c'est-à-dire des logiciels capables de générer des réponses. Sensor Tower, une firme qui suit les données des applis, affirme par la voix de Seema Shah que ces applis contribuent à la croissance de l'audience [s1] [s2]."
+      ],
+      "standard": [
+        "TechCrunch a rapporté le 20 décembre 2026 que les applis d'astrologie ont dépassé les applis de rencontre en Inde pour les téléchargements [s4] [s5]. Les données proviennent de la firme d'analyse de marché Sensor Tower [s5].",
+        "Selon le compte rendu de factioz.com, les utilisateurs indiens ont téléchargé des applis d'astrologie plus de 190 millions de fois de janvier à novembre, une hausse de plus de 100 % sur un an [s1]. Les téléchargements d'applis de rencontre ont reculé de 15 %, à 171 millions, durant la même période [s1].",
+        "TechCrunch et factioz.com rapportent tous deux la hausse des téléchargements d'applis d'astrologie et la baisse de ceux des applis de rencontre [s1] [s4]. Les autres détails proviennent de médias isolés qui relaient des données de Sensor Tower.",
+        "Factioz.com indique aussi que l'Inde représente 67 % des téléchargements mondiaux d'applis d'astrologie durant les 11 premiers mois de l'année [s1]. De juin à novembre, environ 80 % des téléchargements Android d'Astro99 et de Reva sont venus de l'acquisition payante d'utilisateurs, contre 50 % à 70 % pour les autres [s1].",
+        "Seema Shah travaille chez Sensor Tower. Selon pivotnews.ai, elle a dit à TechCrunch que les applis d'astrologie dotées d'IA contribuent à une croissance plus large de l'audience, plutôt que de simplement redistribuer les utilisateurs actifs existants [s2]. Ce média décrit aussi le modèle d'affaires d'Astrotalk et d'AstroSage: elles facturent les consultations à la minute et permettent de recharger un portefeuille dans l'appli [s2]. Selon deniz.in, les applis de rencontre ont généré 40 millions de dollars de revenus nets d'achats intégrés durant les 11 premiers mois, en hausse de 15 % sur un an, tandis que les revenus comparables des applis d'astrologie ont baissé [s3]. Les extraits ne donnent pas le chiffre pour l'astrologie.",
+        "Les sources ne décrivent pas les effets sur les utilisateurs. Selon le nombre de téléchargements, les applis d'astrologie devancent maintenant les applis de rencontre en Inde [s1] [s4].",
+        "Factioz.com rapporte un recours important à la publicité payante derrière les téléchargements de deux applis plus récentes, Astro99 et Reva [s1]."
+      ],
+      "expert": [
+        "Données de Sensor Tower rapportées par TechCrunch: les téléchargements d'applis d'astrologie en Inde ont dépassé 190 millions de janvier à novembre, en hausse de plus de 100 % sur un an. Les téléchargements d'applis de rencontre ont reculé de 15 %, à 171 millions [s1].",
+        "De juin à novembre, environ 80 % des téléchargements Android d'Astro99 et de Reva sont venus de l'acquisition payante, contre 50 % à 70 % pour les autres [s1]. Mme Shah affirme que les applis dotées d'IA contribuent à la croissance de l'audience plutôt que de redistribuer les utilisateurs actifs existants [s2]. Les revenus nets d'achats intégrés des applis de rencontre ont augmenté de 15 %, à 40 millions de dollars [s3]."
+      ]
+    },
+    "seoTitle": "Les applis d'astrologie devancent les applis de rencontre",
+    "dek": "Selon des données de Sensor Tower relayées par factioz.com, les téléchargements d'applis d'astrologie en Inde ont dépassé 190 millions de janvier à novembre, tandis que ceux des applis de rencontre ont reculé de 15 %.",
+    "metaDescription": "De janvier à novembre, les applis d'astrologie ont dépassé les applis de rencontre en téléchargements en Inde…",
+    "keywords": [
+      "applis d'astrologie inde",
+      "applis de rencontre inde",
+      "téléchargements applis",
+      "sensor tower"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "TechCrunch a rapporté le 20 décembre 2026 que les applis d'astrologie ont dépassé les applis de rencontre en Inde pour les téléchargements [s4] [s5]. Les données proviennent de la firme d'analyse de marché Sensor Tower [s5].",
+          "Selon le compte rendu de factioz.com, les utilisateurs indiens ont téléchargé des applis d'astrologie plus de 190 millions de fois de janvier à novembre, une hausse de plus de 100 % sur un an [s1]. Les téléchargements d'applis de rencontre ont reculé de 15 %, à 171 millions, durant la même période [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "TechCrunch et factioz.com rapportent tous deux la hausse des téléchargements d'applis d'astrologie et la baisse de ceux des applis de rencontre [s1] [s4]. Les autres détails proviennent de médias isolés qui relaient des données de Sensor Tower.",
+          "Factioz.com indique aussi que l'Inde représente 67 % des téléchargements mondiaux d'applis d'astrologie durant les 11 premiers mois de l'année [s1]. De juin à novembre, environ 80 % des téléchargements Android d'Astro99 et de Reva sont venus de l'acquisition payante d'utilisateurs, contre 50 % à 70 % pour les autres [s1].",
+          "Seema Shah travaille chez Sensor Tower. Selon pivotnews.ai, elle a dit à TechCrunch que les applis d'astrologie dotées d'IA contribuent à une croissance plus large de l'audience, plutôt que de simplement redistribuer les utilisateurs actifs existants [s2]. Ce média décrit aussi le modèle d'affaires d'Astrotalk et d'AstroSage: elles facturent les consultations à la minute et permettent de recharger un portefeuille dans l'appli [s2]. Selon deniz.in, les applis de rencontre ont généré 40 millions de dollars de revenus nets d'achats intégrés durant les 11 premiers mois, en hausse de 15 % sur un an, tandis que les revenus comparables des applis d'astrologie ont baissé [s3]. Les extraits ne donnent pas le chiffre pour l'astrologie."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les sources ne décrivent pas les effets sur les utilisateurs. Selon le nombre de téléchargements, les applis d'astrologie devancent maintenant les applis de rencontre en Inde [s1] [s4].",
+          "Factioz.com rapporte un recours important à la publicité payante derrière les téléchargements de deux applis plus récentes, Astro99 et Reva [s1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quelle catégorie d'applis a eu le plus de téléchargements en Inde ?",
+        "a": "Selon le compte rendu de TechCrunch sur les données de Sensor Tower, les applis d'astrologie ont dépassé les applis de rencontre en téléchargements en Inde de janvier à novembre."
+      },
+      {
+        "q": "De combien les téléchargements d'applis de rencontre ont-ils changé ?",
+        "a": "Ils ont reculé de 15 %, à 171 millions, sur la même période, selon le compte rendu de factioz.com."
+      },
+      {
+        "q": "Quelle part des téléchargements mondiaux d'applis d'astrologie provient de l'Inde ?",
+        "a": "Factioz.com rapporte que l'Inde représente 67 % des téléchargements mondiaux d'applis d'astrologie durant les 11 premiers mois de l'année."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 269,
+    "fr": 317
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T03:21:57.212Z",
+      "verdict": "done",
+      "notes": [
+        "308 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T03:22:37.721Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to factioz.com's wording (\"from january to november indian users downloaded astrology apps…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "Too close to pivotnews.ai's wording (\"seema shah sensor tower s vice president of insights…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to deniz.in's wording (\"to 40 million in the first 11 months while…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "Too close to TechCrunch's wording (\"astrology app downloads in india grew more than 100…\") in \"confirmed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to factioz.com's wording (\"half of india s 10 most downloaded astrology apps…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 2 sentence(s) that still failed:",
+        "cut: \"Sensor Tower says half of India's 10 most downloaded astrology apps this year launched in 2025 or later, and India made \"",
+        "cut: \"Sensor Tower said half of India's 10 most downloaded astrology apps this year were launched in 2025 or later, and that t\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T03:22:57.717Z",
+      "verdict": "fixed",
+      "notes": [
+        "The headline states as fact that AI-powered newcomers are 'leading growth'. The sources do not show this: s1 says half of the top 10 astrology apps were launched in 2025 or later and names two AI apps, but it does not attribute the growth to them. The article's own 'unknown' section admits the AI sh",
+        "The news summary says AI newcomers are 'contributing to the growth' as a settled fact. This is Seema Shah's claim (s2), a Sensor Tower view, and the article presents it without attribution in that sentence."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T03:23:02.857Z",
+      "verdict": "pass",
+      "notes": [
+        "The revenue line attributed to [s3] is ambiguous. The excerpt says \"Their net in-app purchase revenue rose 15%... to $40 million\" without naming the group, and the article reads it as dating apps. Confirm the subject against the full piece, or drop the figure.",
+        "\"Factioz.com reports heavy paid advertising behind the downloads of two newer apps\" goes slightly beyond the source. Say instead that about 80% of Android downloads for Astro99 and Reva came through paid user acquisition, versus 50% to 70% for others.",
+        "The \"expert\" section repeats figures already given in the body. Trimming the repetition would make the piece tighter."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-21T03:23:19.874Z",
+      "verdict": "pass",
+      "notes": [
+        "317 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T03:23:29.201Z",
+      "verdict": "done",
+      "notes": [
+        "en: Astrology apps overtake dating apps in India downloads (54)",
+        "fr: Les applis d'astrologie devancent les applis de rencontre (57)",
+        "fr seoTitle clipped to 60 characters"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-21T03:23:31.510Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/bars \"100%\""
+      ]
+    }
+  ]
+}

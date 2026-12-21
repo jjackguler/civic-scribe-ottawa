@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-20T19:22:24.740Z",
+  "updatedAt": "2026-12-21T03:23:31.514Z",
   "items": [
+    {
+      "id": "ym1cpf",
+      "slug": {
+        "en": "astrology-apps-india-downloads-dating",
+        "fr": "applis-astrologie-inde-telechargements"
+      },
+      "createdAt": "2026-12-21T03:23:31.510Z",
+      "updatedAt": "2026-12-21T03:23:31.510Z",
+      "topic": "applications",
+      "format": "numbers",
+      "outlets": [
+        "factioz.com",
+        "pivotnews.ai",
+        "deniz.in",
+        "TechCrunch",
+        "emergent.sh"
+      ],
+      "times": [
+        "2026-12-21T01:00:00.000Z",
+        "2026-12-21T01:00:00.000Z",
+        "2026-12-21T01:00:00.000Z",
+        "2026-12-21T01:00:00.000Z",
+        "2026-12-21T01:00:00.000Z"
+      ],
+      "storyIds": [
+        "web-1yw2rg0",
+        "web-4zlfzg",
+        "web-1iqyznc",
+        "ym1cpf",
+        "web-1entz4f"
+      ],
+      "official": false,
+      "cover": {
+        "color": "signal",
+        "motif": "bars",
+        "en": {
+          "kicker": "Apps and markets",
+          "big": "100%",
+          "small": "rise in India's astrology app downloads"
+        },
+        "fr": {
+          "kicker": "Usages",
+          "big": "100%",
+          "small": "hausse des téléchargements d'applis d'astrologie en Inde"
+        }
+      },
+      "words": 269,
+      "en": {
+        "headline": "Astrology apps pass dating apps in India downloads, TechCrunch reports",
+        "dek": "Sensor Tower data relayed by factioz.com shows astrology app downloads in India passed 190 million from January to November, while dating app downloads fell 15%.",
+        "news": "TechCrunch reports that astrology apps in India now draw more downloads than dating apps. Sensor Tower's Seema Shah says AI-powered astrology apps are adding to the category's audience growth.",
+        "matters": "The sources say nothing about direct effects on readers. They show that in India, astrology apps now draw more downloads than dating apps."
+      },
+      "fr": {
+        "headline": "En Inde, les applis d'astrologie devancent les applis de rencontre, selon TechCrunch",
+        "dek": "Selon des données de Sensor Tower relayées par factioz.com, les téléchargements d'applis d'astrologie en Inde ont dépassé 190 millions de janvier à novembre, tandis que ceux des applis de rencontre ont reculé de 15 %.",
+        "news": "TechCrunch rapporte qu'en Inde, les applis d'astrologie attirent désormais plus de téléchargements que les applis de rencontre. Seema Shah, de Sensor Tower, affirme que les applis d'astrologie dotées d'IA contribuent à la croissance de l'audience de cette catégorie.",
+        "matters": "Les sources ne disent rien des effets directs sur les lecteurs. Elles montrent qu'en Inde, les applis d'astrologie attirent maintenant plus de téléchargements que les applis de rencontre."
+      }
+    },
     {
       "id": "i83mqs",
       "slug": {
