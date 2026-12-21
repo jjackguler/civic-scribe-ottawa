@@ -1,5 +1,14 @@
 [
   {
+    "id": "q3x49q",
+    "at": "2026-12-21T17:23:41.039Z",
+    "stage": "reporter",
+    "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "reasons": [
+      "skip: The sources cover two unrelated events (an OpenAI internal model incident, and the GPT-Ada game-development launch), so they do not support one summary of ONE event."
+    ]
+  },
+  {
     "id": "17w0ms4",
     "at": "2026-12-21T15:55:11.676Z",
     "stage": "translator",
