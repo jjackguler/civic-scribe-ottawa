@@ -73,10 +73,9 @@ export const SITE = {
      */
     general: "hello@aibroadsheet.com",
     editor: "hello@aibroadsheet.com",
-    advertise: "hello@aibroadsheet.com",
   },
   newsletter: {
-    /** The weekly newsletter. Launches with issue #1; founding sponsors are sold on /advertise. */
+    /** The weekly newsletter. Launches with issue #1. */
     name: { en: "AI Broadsheet Weekly", fr: "AI Broadsheet Weekly" },
     frequency: { en: "weekly", fr: "hebdomadaire" },
     /** TODO [NEWSLETTER_PROVIDER], e.g. "Buttondown" or "Beehiiv". Named on /privacy once set. */

@@ -6,6 +6,12 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Advertising removed (21 Dec 2026, branch `claude/remove-ads`)
+- Owner's decision: no ads. Ad slots, AdSense tag and publisher ID, Google's consent script, `/ads.txt`,
+  sponsor links and the media-kit page are gone; `/advertise` redirects to `/about#ownership`.
+- Older notes below and in `docs/ad-readiness.md` / `docs/cmp-release.md` about AdSense are history only.
+- Google Analytics opt-in (`StatsConsent`) is unchanged.
+
 ## Catch-up target (19 Dec 2026)
 - Owner's yes: `newsroom/DIRECTIVES.md` Daily target has `temporary max: 15` `until: 2026-12-22T00:00Z`
   (21 Dec, 7 PM Toronto) to fill the 15-19 Dec gap on the expiring API credit. After that the normal

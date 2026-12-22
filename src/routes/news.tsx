@@ -1,5 +1,5 @@
 import { createFileRoute, Link, redirect } from "@tanstack/react-router";
-import { Fragment, useState } from "react";
+import { useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { PageShell } from "@/components/PageShell";
 import { StoryCard, StoryLink, StoryMeta, storyKicker, TranslatedNote } from "@/components/StoryCard";
@@ -7,7 +7,6 @@ import { keepNames } from "@/components/Dispatch";
 import { LatestRail } from "@/components/LatestRail";
 import { NewsletterPromo } from "@/components/NewsletterBox";
 import { Breadcrumbs } from "@/components/Trust";
-import { AdSlot } from "@/components/AdSlot";
 import {
   getAiNewsFast, useAiNews, byLocale, diversify, display, SECTIONS, SECTION_ABOUT, RELATED_SECTIONS, inSection, isFrontPool, timeAgo, useNow, isDeskId, legacySectionDesk, type SectionId,
   type Story,
@@ -115,11 +114,8 @@ function NewsPage() {
                 {lead.image ? <StoryCard s={lead} variant="hero" eager /> : <TextLead s={lead} showTopic={!section} />}
               </div>
               <div className="grid gap-x-8 sm:grid-cols-2">
-                {rest.slice(0, limit).map((s, i) => (
-                  <Fragment key={s.id}>
-                    {i === 6 && <div className="sm:col-span-2 py-6 border-b border-line"><AdSlot size="leaderboard" placement="section" /></div>}
-                    <div className="py-4 border-b border-line"><StoryCard s={s} variant={s.image ? "row" : "text"} showTopic={!section} /></div>
-                  </Fragment>
+                {rest.slice(0, limit).map(s => (
+                  <div key={s.id} className="py-4 border-b border-line"><StoryCard s={s} variant={s.image ? "row" : "text"} showTopic={!section} /></div>
                 ))}
               </div>
               {rest.length > limit && (
@@ -146,7 +142,6 @@ function NewsPage() {
           )}
           <NewsletterPromo />
           {section && latestElsewhere.length > 0 && <LatestRail stories={latestElsewhere} fetchedAt={data?.fetchedAt} limit={6} />}
-          <AdSlot size="mpu" placement="section" />
         </aside>
       </div>
     </PageShell>

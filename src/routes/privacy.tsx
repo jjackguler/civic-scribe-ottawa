@@ -1,6 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageShell, PageIntro } from "@/components/PageShell";
-import { adsenseReady } from "@/lib/ads";
 import { useLocale } from "@/lib/locale-context";
 import type { Bi } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
@@ -17,7 +16,7 @@ export const Route = createFileRoute("/privacy")({
   head: ({ match }) =>
     seoHead(match, {
       title: { en: `Privacy — ${SITE.name}`, fr: `Confidentialité — ${SITE.name}` },
-      description: { en: `What ${SITE.name} collects (very little), how we use AI models, and what third parties such as YouTube, analytics and advertisers may collect.`, fr: `Ce que ${SITE.name} recueille (très peu), comment nous utilisons les modèles d'IA, et ce que des tiers comme YouTube, l'outil de mesure et les annonceurs peuvent recueillir.` },
+      description: { en: `What ${SITE.name} collects (very little), how we use AI models, and what third parties such as YouTube and analytics may collect.`, fr: `Ce que ${SITE.name} recueille (très peu), comment nous utilisons les modèles d'IA, et ce que des tiers comme YouTube et l'outil de mesure peuvent recueillir.` },
     }),
   component: Privacy,
 });
@@ -38,7 +37,7 @@ function Privacy() {
       id: "statistics",
       h: { en: "Visitor statistics", fr: "Statistiques de visite" },
       p: SITE.cloudflareAnalyticsToken
-        ? { en: "We use Cloudflare Web Analytics to count visits in aggregate (pages, countries, devices, referring sites). It uses no cookies, does not fingerprint you and does not track you across sites. We use the totals to see what readers find useful and to show advertisers real numbers.", fr: "Nous utilisons Cloudflare Web Analytics pour compter les visites de façon globale (pages, pays, appareils, sites d'origine). L'outil n'utilise aucun témoin, ne crée pas d'empreinte numérique et ne vous suit pas d'un site à l'autre. Nous utilisons ces totaux pour savoir ce qui est utile aux lecteurs et montrer de vrais chiffres aux annonceurs." }
+        ? { en: "We use Cloudflare Web Analytics to count visits in aggregate (pages, countries, devices, referring sites). It uses no cookies, does not fingerprint you and does not track you across sites. We use the totals to see what readers find useful.", fr: "Nous utilisons Cloudflare Web Analytics pour compter les visites de façon globale (pages, pays, appareils, sites d'origine). L'outil n'utilise aucun témoin, ne crée pas d'empreinte numérique et ne vous suit pas d'un site à l'autre. Nous utilisons ces totaux pour savoir ce qui est utile aux lecteurs." }
         : { en: "We plan to use Cloudflare Web Analytics, which counts visits in aggregate without cookies or tracking across sites. This page will say when it is switched on.", fr: "Nous prévoyons d'utiliser Cloudflare Web Analytics, qui compte les visites de façon globale, sans témoins ni suivi d'un site à l'autre. Cette page indiquera quand l'outil sera activé." },
     },
     {
@@ -51,9 +50,7 @@ function Privacy() {
     },
     {
       h: { en: "Advertising", fr: "Publicité" },
-      p: adsenseReady()
-        ? { en: "We use Google AdSense. Google and its partners may use cookies or local storage, including for non-personalised ads. Personalised ads may use your visits to this and other sites. Use the consent controls to manage your choices; Google's advertising settings are also available at adssettings.google.com.", fr: "Nous utilisons Google AdSense. Google et ses partenaires peuvent utiliser des témoins ou le stockage local, y compris pour les annonces non personnalisées. Les annonces personnalisées peuvent utiliser vos visites sur ce site et d'autres. Gérez vos choix avec les contrôles de consentement; les paramètres publicitaires de Google sont aussi disponibles sur adssettings.google.com." }
-        : { en: "Google advertising is disabled while our AdSense application and consent integration are reviewed. On eligible newspaper pages we load Google's certified consent-management service through its AdSense tag, with ad requests paused. Google receives the connection information needed to deliver this service and may store your consent choices. Where the service applies, use Privacy choices to manage or withdraw consent. Giving consent does not enable ads during this review. Our own promotions and direct image campaigns do not track you.", fr: "La publicité Google est désactivée pendant l'examen de notre demande AdSense et de l'intégration du consentement. Sur les pages admissibles du journal, nous chargeons le service certifié de gestion du consentement de Google via sa balise AdSense, avec les demandes publicitaires suspendues. Google reçoit les informations de connexion nécessaires et peut conserver vos choix. Lorsque le service s'applique, utilisez Choix de confidentialité pour gérer ou retirer votre consentement. Donner son consentement n'active pas les annonces pendant cet examen. Nos propres promotions et campagnes directes en image ne vous suivent pas." },
+      p: { en: "We carry no advertising and load no advertising code.", fr: "Nous ne diffusons aucune publicité et ne chargeons aucun code publicitaire." },
     },
     {
       id: "newsletter",

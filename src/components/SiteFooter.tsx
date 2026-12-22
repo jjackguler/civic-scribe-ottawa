@@ -84,7 +84,6 @@ export function SiteFooter() {
           <Col title={fr ? "Nous joindre" : "Contact"}>
             <li><Link to="/about" className={link}>{fr ? "À propos" : "About us"}</Link></li>
             <li><Link to="/tips" className={link}>{fr ? "Envoyer un tuyau" : "Send a tip"}</Link></li>
-            <li><Link to="/advertise" className={link}>{fr ? "Commanditaires fondateurs" : "Founding sponsors"}</Link></li>
             {mail && <li><a href={mail} className={link}>{fr ? "Écrire à la rédaction" : "Contact the editor"}</a></li>}
             <li><a href={fr ? "/fr/rss.xml" : "/rss.xml"} className={link}>RSS</a></li>
             {social.length > 0 && (

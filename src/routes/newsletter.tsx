@@ -5,7 +5,6 @@ import { Breadcrumbs, PublishedBy } from "@/components/Trust";
 import { useLocale } from "@/lib/locale-context";
 import type { Bi } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
-import { FOUNDING_SPONSORS } from "@/lib/ads";
 import { seoHead, faqLd } from "@/lib/seo";
 
 const FAQ: { q: Bi; a: Bi }[] = [
@@ -16,10 +15,6 @@ const FAQ: { q: Bi; a: Bi }[] = [
   {
     q: { en: "Is any of it written with AI?", fr: "Une partie est-elle rédigée avec l'IA?" },
     a: { en: "Some items are drafted with AI assistance. Each one is labelled, cites its sources, and is approved by a human editor before it is sent. See How we use AI.", fr: "Certains éléments sont rédigés avec l'aide de l'IA. Chacun est signalé, cite ses sources et est approuvé par un responsable éditorial humain avant l'envoi. Voir Comment nous utilisons l'IA." },
-  },
-  {
-    q: { en: "Will there be sponsors?", fr: "Y aura-t-il des commanditaires?" },
-    a: { en: "Possibly one founding sponsor per issue, clearly labelled and set apart from the journalism. Sponsors never choose or see our coverage in advance.", fr: "Peut-être un commanditaire fondateur par numéro, clairement identifié et séparé du contenu journalistique. Les commanditaires ne choisissent ni ne voient jamais notre couverture à l'avance." },
   },
   {
     q: { en: "How do I stop it?", fr: "Comment me désabonner?" },
@@ -72,14 +67,6 @@ function Newsletter() {
               </li>
             ))}
           </ol>
-          {FOUNDING_SPONSORS.length > 0 && (
-            <div className="mt-6">
-              <h2 className="kicker">{fr ? "Commanditaires fondateurs" : "Founding sponsors"}</h2>
-              <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-semibold">
-                {FOUNDING_SPONSORS.map(s => <li key={s.name}><a href={s.url} rel="noopener sponsored" className="underline hover:text-lake">{s.name}</a></li>)}
-              </ul>
-            </div>
-          )}
           <p className="mt-4 text-[0.9rem] text-muted-ink"><PublishedBy />. {fr ? "Aucun numéro n'a encore été envoyé : le numéro 1 est en préparation." : "No issue has been sent yet: issue #1 is in preparation."}</p>
         </aside>
       </section>
@@ -88,10 +75,6 @@ function Newsletter() {
         <div className="container-mw py-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]">
           <div>
             <h2 className="hl text-[1.8rem]">{fr ? "Questions fréquentes" : "Questions"}</h2>
-            <p className="font-serif text-[1.05rem] text-muted-ink mt-2 max-w-[40ch]">
-              {fr ? "Vous voulez commanditer le numéro 1? " : "Want to sponsor issue #1? "}
-              <Link to="/advertise" className="text-lake font-semibold underline">{fr ? "Commanditaires fondateurs" : "Founding sponsors"}</Link>
-            </p>
           </div>
           <dl className="divide-y divide-line border-y border-line">
             {FAQ.map(f => (

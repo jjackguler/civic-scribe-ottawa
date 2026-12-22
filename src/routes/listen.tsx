@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageShell, PageIntro, ZoneHead } from "@/components/PageShell";
 import { AudioEpisode } from "@/components/Media";
-import { AdSlot } from "@/components/AdSlot";
 import { getMediaFast, useMedia } from "@/lib/media";
 import { MEDIA_SOURCES } from "@/lib/media-sources";
 import { useLocale } from "@/lib/locale-context";
@@ -56,7 +55,6 @@ function ListenPage() {
           )}
         </div>
         <aside className="grid gap-8 content-start">
-          <AdSlot size="mpu" placement="section" />
           <div>
             <ZoneHead title={<span className="text-[1.4rem]">{fr ? "Émissions suivies" : "Shows we follow"}</span>} />
             <ul>

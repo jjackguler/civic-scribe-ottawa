@@ -12,17 +12,14 @@ import { LocaleProvider } from "@/lib/locale-context";
 import { MobileRuntime } from "@/components/MobileApp";
 import mobileCss from "../mobile.css?url";
 import { SITE } from "@/lib/site";
-import { ADSENSE_CLIENT } from "@/lib/ads";
 import { isFrPath } from "@/lib/seo";
 import type { Locale } from "@/lib/i18n";
 
-// Certified Google CMP, with ad requests permanently paused during review.
-const GoogleConsent = lazy(() => import("@/components/GoogleConsent"));
 const StatsConsent = lazy(() => import("@/components/StatsConsent"));
 
 const useFr = () => useRouterState({ select: st => isFrPath(st.location.publicHref ?? st.location.href) });
 
-/** Answers with HTTP 404 (TanStack Start sets the status for unmatched routes and thrown notFound()). No ads here. */
+/** Answers with HTTP 404 (TanStack Start sets the status for unmatched routes and thrown notFound()). */
 function NotFoundComponent() {
   const fr = useFr();
   const href = (p: string) => (fr ? (p === "/" ? "/fr" : `/fr${p}`) : p);
@@ -83,8 +80,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "theme-color", content: "#0B2A2F" },
       { property: "og:site_name", content: SITE.name },
       ...(SITE.social.x ? [{ name: "twitter:site", content: `@${String(SITE.social.x).replace(/\/+$/, "").split("/").pop()}` }] : []),
-      // AdSense site verification without loading any ad code in <head>.
-      ...(ADSENSE_CLIENT ? [{ name: "google-adsense-account", content: ADSENSE_CLIENT }] : []),
     ],
     links: [
       { rel: "preload", href: grotesk, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
@@ -133,7 +128,6 @@ function RootComponent() {
       <LocaleProvider>
         <Outlet />
         <MobileRuntime />
-        <Suspense fallback={null}><GoogleConsent /></Suspense>
         <Suspense fallback={null}><StatsConsent /></Suspense>
       </LocaleProvider>
     </QueryClientProvider>

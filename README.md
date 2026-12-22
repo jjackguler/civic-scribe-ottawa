@@ -1,6 +1,6 @@
 # AI Broadsheet — an Open Desk newsroom
 
-The world's AI newspaper, live, in English and French: news from public publisher feeds filed into topic desks, a front page led by the story most outlets are covering, video, interviews and podcasts, a Canadian AI Ministry tracker, ad positions and a media kit.
+The world's AI newspaper, live, in English and French: news from public publisher feeds filed into topic desks, a front page led by the story most outlets are covering, video, interviews and podcasts, a Canadian AI Ministry tracker.
 
 ## Editing content
 
@@ -15,11 +15,9 @@ The world's AI newspaper, live, in English and French: news from public publishe
 | Social media picks (popular X / LinkedIn posts, added by hand) | `src/lib/social.ts` |
 | Video channels and podcasts | `src/lib/media-sources.ts` |
 | Your own headline for a big story (shown with the original underneath) | `src/lib/desk.ts` |
-| Ads: direct campaigns, Google AdSense IDs | `src/lib/ads.ts` (+ `public/ads.txt` once AdSense approves you) |
 | Owner details, newsletter, contact emails, analytics token, social links (TODO values) | `src/lib/site.ts` |
 | Full story or headline-only per publisher (default: headline-only) | `src/lib/rights.ts` (see `docs/feed-terms.md`) |
 | Buildgena Studio pieces (editor-approved, AI-assisted) | `src/content/studio/<id>.json` → `/desk/<id>` (schema in `src/lib/studio-schema.ts`) |
-| Founding sponsors of the newsletter | `FOUNDING_SPONSORS` in `src/lib/ads.ts` |
 | Corrections log | `src/lib/corrections.ts` |
 | Open Desk Ledger records (one file each, signed by the editor) | `src/content/ledger/OD-NNNN.json` → `/ledger/<id>` (guide: `docs/open-desk.md`) |
 | Interface text (EN/FR) | `src/lib/i18n.ts` |
@@ -43,7 +41,6 @@ If `SITE.newsletter.url` is set in `site.ts`, the sign-up box sends readers to t
 
 ## Docs
 
-- `docs/ad-readiness.md` — what advertising needs, and the owner checklist
 - `docs/feed-terms.md` — what each publisher's feed terms say
 - `docs/proposals.md` — story archive (D1) and global Claude cap (KV), awaiting approval
 - `docs/funding-todo.md` — funding programs to verify before adding
@@ -53,7 +50,7 @@ If `SITE.newsletter.url` is set in `site.ts`, the sign-up box sends readers to t
 - Headlines come only from publishers' public feeds and always link to the original. Headlines are never rewritten; machine translations are labelled and link to the original.
 - Photos are the publisher's own and are credited; if one fails to load, the story shows without a picture.
 - Opinion stays on the Editor's desk and is labelled as opinion.
-- Ads are labelled "Advertisement"; sponsored content is labelled and never placed in the news feed. Full policy: `/standards`.
+- No advertising and no sponsored content. Full policy: `/standards`.
 
 ## How we use Claude
 
