@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageShell, PageIntro, ZoneHead } from "@/components/PageShell";
 import { Showcase, TrendsPanel } from "@/components/Showcase";
-import { AdSlot } from "@/components/AdSlot";
 import { getPulseFast, usePulse } from "@/lib/pulse";
 import { useLocale } from "@/lib/locale-context";
 import { t } from "@/lib/i18n";
@@ -41,12 +40,11 @@ function ShowcasePage() {
           <Showcase pulse={data} limit={10} />
         )}
       </section>
-      <section className="container-mw mt-14 grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
+      <section className="container-mw mt-14">
         <div>
           <ZoneHead title={fr ? "Tendances de recherche" : "Search trends"} />
           {data && <TrendsPanel pulse={data} />}
         </div>
-        <AdSlot size="mpu" placement="section" />
       </section>
       <p className="container-mw meta mt-8 max-w-3xl">
         {fr

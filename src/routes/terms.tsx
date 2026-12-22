@@ -73,16 +73,6 @@ function Terms() {
       }],
     },
     {
-      h: { en: "Advertising", fr: "Publicité" },
-      p: [
-        {
-          en: "Ads are labelled “Advertisement” and sponsored content is labelled “Sponsored”. Advertisers have no say over our coverage.",
-          fr: "Les publicités portent la mention « Publicité » et le contenu commandité la mention « Commandité ». Les annonceurs n'ont aucun droit de regard sur notre couverture.",
-        },
-        <Link key="std" to="/standards" className="text-lake font-semibold hover:underline">{fr ? "Nos normes éditoriales" : "Our editorial standards"}</Link>,
-      ],
-    },
-    {
       h: { en: "Governing law", fr: "Droit applicable" },
       p: [{
         en: "These terms are governed by the laws of the Province of Ontario and the federal laws of Canada that apply there. Any dispute will be heard by the courts of Ontario.",

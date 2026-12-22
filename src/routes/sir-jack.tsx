@@ -3,7 +3,6 @@ import { PageShell } from "@/components/PageShell";
 import { OriginalCard } from "@/components/Originals";
 import { NextCase } from "@/components/SirJack";
 import { NewsletterBox } from "@/components/NewsletterBox";
-import { AdSlot } from "@/components/AdSlot";
 import { getOriginalsFast, useOriginals } from "@/lib/originals";
 import { useLocale } from "@/lib/locale-context";
 import { SITE } from "@/lib/site";
@@ -83,8 +82,6 @@ function SirJackPage() {
         </section>
       )}
 
-      <AdSlot size="leaderboard" placement="section" className="container-mw mt-8" />
-
       <section className="container-mw mt-10">
         {SIR_JACK_SEASONS.map(season => {
           const shelf = all.filter(o => { const n = caseNumber(o) ?? 0; return o.aspect !== "16:9" && n >= season.from && n <= season.to; });
@@ -107,7 +104,7 @@ function SirJackPage() {
         </div>
       </section>
 
-      <section className="container-mw mt-12 grid gap-10 md:grid-cols-2 max-w-6xl">
+      <section className="container-mw mt-12 max-w-6xl">
         <div>
           <h2 className="masthead-serif text-[1.6rem] mb-2">{fr ? "Le code de Sir Jack" : "Sir Jack's code"}</h2>
           <ul className="font-serif text-[1.08rem] leading-relaxed list-disc pl-5 space-y-1.5">
@@ -116,16 +113,6 @@ function SirJackPage() {
             <li>{fr ? "Voix synthétique d'un catalogue (jamais une voix clonée). Les premières affaires sont dessinées en code ; depuis le n° 16, Sir Jack est animé en 3D par IA, ce qui est indiqué sous chaque vidéo. Aucune image ne montre les personnes de l'affaire." : "A stock synthetic voice (never a clone). Early cases are drawn in code; from case #16, Sir Jack is animated in 3D with AI, and each video says so. No picture ever shows the people in the case."}</li>
             <li>{fr ? "Une erreur? Elle est corrigée en public." : "A mistake? It's corrected in public."} <Link to="/corrections" className="text-lake font-semibold hover:underline">{fr ? "Corrections" : "Corrections"}</Link></li>
           </ul>
-        </div>
-        <div className="border-t-[3px] border-brass bg-surface p-6">
-          <p className="text-[0.8rem] font-bold tracking-[0.18em] uppercase text-muted-foreground">{fr ? "Partenariat" : "Partnership"}</p>
-          <h2 className="masthead-serif text-[1.6rem] mt-1">{fr ? "Présentez la prochaine saison" : "Present the next season"}</h2>
-          <p className="font-serif text-[1.05rem] leading-relaxed mt-2">
-            {fr
-              ? "Un seul partenaire par saison, nommé au générique de chaque affaire et sur cette page. Le partenaire ne choisit ni les affaires ni les conclusions."
-              : "One partner per season, named in the opening of every case and on this page. Partners never choose the cases or the conclusions."}
-          </p>
-          <Link to="/advertise" className="inline-flex mt-4 h-11 items-center px-5 rounded-[4px] bg-night text-white font-bold hover:bg-ink">{fr ? "Demander le dossier média" : "Get the media kit"}</Link>
         </div>
       </section>
     </PageShell>

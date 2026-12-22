@@ -4,7 +4,6 @@ import { useMemo } from "react";
 import { PageShell, ZoneHead } from "@/components/PageShell";
 import { LatestRail } from "@/components/LatestRail";
 import { StoryCard, StoryLink, CoverageBadge } from "@/components/StoryCard";
-import { AdSlot } from "@/components/AdSlot";
 import { NewsletterBox } from "@/components/NewsletterBox";
 import { LiveHero, ownDate, type HeroSlide, type OwnItem } from "@/components/LiveHero";
 import { TodayLauncher } from "@/components/Today";
@@ -252,7 +251,6 @@ function Home() {
             </div>
             <aside className="min-w-0 grid gap-6 content-start lg:border-l lg:border-line lg:pl-8">
               <LatestRail stories={newestFirst.filter(s => !used.has(s.id))} fetchedAt={data?.fetchedAt} limit={6} />
-              <AdSlot size="mpu" placement="home-right" />
             </aside>
           </div>
         </section>

@@ -98,12 +98,8 @@ function Ownership() {
               : `, a company in ${pub.city}, ${pub.region}, ${pub.country}, founded by ${SITE.editor.name}.`}
           </p>
           <p>{fr
-            ? "Aujourd'hui, le site n'affiche aucune publicité payante : la publicité Google est désactivée et aucune campagne directe n'est en cours."
-            : "Today the site carries no paid advertising: Google advertising is switched off and no direct campaigns are running."}</p>
-          <p>{fr
-            ? "Les revenus futurs pourraient venir de commanditaires fondateurs de notre infolettre hebdomadaire et d'annonces clairement identifiées, selon des règles publiées. Les commanditaires ne choisissent ni ne voient jamais notre couverture."
-            : "Future revenue may come from founding sponsors of our weekly newsletter and from clearly labelled advertising, under published rules. Sponsors never choose or preview our coverage."}{" "}
-            <Link to="/advertise" className="font-sans font-semibold text-brass underline">{fr ? "Commanditaires fondateurs" : "Founding sponsors"}</Link></p>
+            ? "Le site n'affiche aucune publicité et ne vend aucune commandite."
+            : "The site carries no advertising and sells no sponsorships."}</p>
           <p className="font-sans text-[0.95rem] text-white/80">
             {fr ? "Nos textes « De notre pupitre » sont réalisés dans " : "Our “From our desk” pieces are made in "}
             <a href={SITE.studio.url} rel="noopener" className="font-semibold text-white underline hover:text-brass">{SITE.studio.name}</a>
@@ -152,7 +148,7 @@ function Contact() {
   const fr = locale === "fr";
   const rows: [string, React.ReactNode][] = [
     [fr ? "Rédaction et corrections" : "Editor and corrections", <a key="e" href={`mailto:${SITE.email.editor}`} className="text-lake font-semibold underline">{SITE.email.editor}</a>],
-    [fr ? "Général et commandites" : "General and sponsorship", <a key="g" href={`mailto:${SITE.email.general}`} className="text-lake font-semibold underline">{SITE.email.general}</a>],
+    [fr ? "Général" : "General", <a key="g" href={`mailto:${SITE.email.general}`} className="text-lake font-semibold underline">{SITE.email.general}</a>],
     [fr ? "Tuyaux et propositions" : "Tips and pitches", <Link key="t" to="/tips" className="text-lake font-semibold underline">{fr ? "Envoyer un tuyau" : "Send a tip"}</Link>],
     [fr ? "Éditeur" : "Publisher", <a key="p" href={SITE.publisher.url} rel="noopener" className="text-lake font-semibold underline">{SITE.publisher.name} · buildgena.ca</a>],
   ];

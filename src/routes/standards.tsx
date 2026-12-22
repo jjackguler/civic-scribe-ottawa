@@ -137,7 +137,7 @@ const SECTIONS: { id?: string; alias?: string; h: Bi; p: Bi[] }[] = [
   },
   {
     h: { en: "Editorial independence", fr: "Indépendance éditoriale" },
-    p: [{ en: "Advertisers and sponsors do not choose or change our coverage. Advertising and sponsored material must be clearly identified.", fr: "Les annonceurs et commanditaires ne choisissent ni ne modifient notre couverture. Les publicités et les contenus commandités doivent être clairement identifiés." }],
+    p: [{ en: "AI Broadsheet carries no advertising and no sponsored content. No outside party chooses or changes our coverage.", fr: "AI Broadsheet ne diffuse ni publicité ni contenu commandité. Aucun tiers ne choisit ni ne modifie notre couverture." }],
   },
   {
     h: { en: "Corrections", fr: "Corrections" },

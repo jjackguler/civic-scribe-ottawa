@@ -5,7 +5,6 @@ import { PageShell, ZoneHead } from "@/components/PageShell";
 import { StoryCard, StoryLink, StoryMeta, CoverageBadge, storyKicker } from "@/components/StoryCard";
 import { StoryImage } from "@/components/StoryImage";
 import { ArticleTools } from "@/components/MobileApp";
-import { AdSlot } from "@/components/AdSlot";
 import { LatestRail } from "@/components/LatestRail";
 import { NewsletterBox, NewsletterPromo } from "@/components/NewsletterBox";
 import { ExplainLike12 } from "@/components/YouthKit";
@@ -225,7 +224,6 @@ function StoryPage() {
           <aside className="min-w-0 grid gap-8 content-start [&>*]:min-w-0">
             <LatestRail stories={latest} fetchedAt={data?.fetchedAt} limit={8} />
             <NewsletterPromo />
-            <AdSlot size="mpu" placement="story" />
           </aside>
         </div>
       </article>

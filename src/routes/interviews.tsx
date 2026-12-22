@@ -2,7 +2,6 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { PageShell, PageIntro } from "@/components/PageShell";
 import { InterviewCard } from "@/components/Media";
-import { AdSlot } from "@/components/AdSlot";
 import { getMediaFast, useMedia } from "@/lib/media";
 import { useLocale } from "@/lib/locale-context";
 import { t } from "@/lib/i18n";
@@ -57,12 +56,7 @@ function InterviewsPage() {
         ) : (
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             <div className="md:col-span-2 lg:col-span-3"><InterviewCard m={list[0]} large /></div>
-            {list.slice(1, limit).map((m, i) => (
-              <div key={m.id} className="contents">
-                <InterviewCard m={m} />
-                {i === 3 && <AdSlot size="mpu" placement="section" className="justify-center" />}
-              </div>
-            ))}
+            {list.slice(1, limit).map(m => <InterviewCard key={m.id} m={m} />)}
           </div>
         )}
         {list.length > limit && (

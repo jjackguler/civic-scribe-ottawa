@@ -2,7 +2,6 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
 import { OriginalCard, mmss } from "@/components/Originals";
 import { NewsletterBox } from "@/components/NewsletterBox";
-import { AdSlot } from "@/components/AdSlot";
 import { getOriginalsFast } from "@/lib/originals";
 import { useLocale } from "@/lib/locale-context";
 import { SITE } from "@/lib/site";
@@ -102,8 +101,6 @@ function VideoPage() {
           </div>
         </div>
       </article>
-
-      <AdSlot size="leaderboard" placement="section" className="container-mw mt-10" />
 
       {more.length > 0 && (
         <section className="container-mw mt-10">

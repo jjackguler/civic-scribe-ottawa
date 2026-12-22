@@ -2,7 +2,6 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { PageShell } from "@/components/PageShell";
 import { VideoPlayer, VideoTile, MediaMeta } from "@/components/Media";
-import { AdSlot } from "@/components/AdSlot";
 import { getMediaFast, useMedia } from "@/lib/media";
 import { useLocale } from "@/lib/locale-context";
 import { t } from "@/lib/i18n";
@@ -87,10 +86,9 @@ function WatchPage() {
           <p className="dek">{fr ? "Aucune vidéo dans cette catégorie pour le moment." : "No videos in this category right now."}</p>
         ) : (
           <div className="grid gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
-            {rest.slice(0, limit).map((v, i) => (
-              <div key={v.id} className={i === 5 ? "contents" : ""}>
+            {rest.slice(0, limit).map(v => (
+              <div key={v.id}>
                 <VideoTile v={v} />
-                {i === 5 && <AdSlot size="mpu" placement="watch" className="sm:col-span-2 lg:col-span-1" />}
               </div>
             ))}
           </div>

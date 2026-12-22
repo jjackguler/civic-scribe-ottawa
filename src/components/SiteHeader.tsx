@@ -85,7 +85,6 @@ const GROUPS: { title: Bi; items: Item[] }[] = [
       { label: { en: "About and ownership", fr: "À propos et propriété" }, to: "/about" },
       { label: { en: "Newsletter", fr: "Infolettre" }, to: "/newsletter" },
       { label: { en: "Send a tip", fr: "Envoyer un tuyau" }, to: "/tips" },
-      { label: { en: "Founding sponsors", fr: "Commanditaires fondateurs" }, to: "/advertise" },
     ],
   },
 ];
@@ -141,7 +140,6 @@ export function SiteHeader() {
           <nav aria-label={fr ? "Liens utiles" : "Utility"} className="ml-auto flex items-center gap-4 shrink-0">
             <Link to="/how-we-use-ai" className="hidden lg:inline hover:text-ink hover:underline">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link>
             <Link to="/tips" className="hidden md:inline hover:text-ink hover:underline">{fr ? "Envoyer un tuyau" : "Send a tip"}</Link>
-            <Link to="/advertise" className="hidden md:inline hover:text-ink hover:underline">{fr ? "Commanditaires" : "Sponsor"}</Link>
             <ThemeToggle />
             <a href={otherLang} hrefLang={fr ? "en" : "fr"} lang={fr ? "en" : "fr"} className="font-bold text-ink hover:text-lake">{t("lang", locale)}</a>
           </nav>
