@@ -401,9 +401,12 @@ test("the desks are told the directives, and that they never override the rules 
   assert.match(briefPrompt(DIR.brief.title), /SEVERAL SEPARATE Canadian AI stories/);
 });
 test("the daily target only ever stops work early", () => {
-  assert.equal(targetRoom(0, DIR), 5);
-  assert.equal(targetRoom(4, DIR), 1);
-  assert.equal(targetRoom(7, DIR), 0);
+  // A fixed target, so the owner can change the number in DIRECTIVES.md without touching this check.
+  const d = { target: { min: 3, max: 5 } };
+  assert.equal(targetRoom(0, d), 5);
+  assert.equal(targetRoom(4, d), 1);
+  assert.equal(targetRoom(7, d), 0);
+  assert.equal(targetRoom(0, DIR), DIR.target.max);
 });
 
 console.log("picking events (directives, gathering, the morning brief)");
