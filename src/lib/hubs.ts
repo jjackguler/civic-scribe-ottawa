@@ -56,6 +56,34 @@ export type Hub = HubMeta & {
 
 export const HUBS: HubMeta[] = [
   {
+    slug: "what-is-an-algorithm",
+    title: { en: "What is an algorithm? A plain guide with everyday examples", fr: "Qu'est-ce qu'un algorithme? Guide clair et exemples" },
+    seoTitle: { en: "What is an algorithm? Meaning and simple examples", fr: "Algorithme : définition simple et exemples" },
+    description: {
+      en: "An algorithm is a list of steps, like a recipe. Try one on paper, see how it differs from AI, and learn what to ask when one decides about you.",
+      fr: "Un algorithme est une suite d'étapes, comme une recette. Essayez-en un sur papier, voyez la différence avec l'IA et sachez quoi demander.",
+    },
+    short: { en: "What is an algorithm", fr: "Qu'est-ce qu'un algorithme" },
+    audience: { en: "Everyone", fr: "Tout le monde" },
+    minutes: 6,
+    published: "2026-12-23",
+    updated: "2026-12-23",
+  },
+  {
+    slug: "ai-activities-for-the-classroom",
+    title: { en: "Ten free AI activities for the classroom, with or without screens", fr: "Dix activités gratuites sur l'IA pour la classe, avec ou sans écran" },
+    seoTitle: { en: "10 free AI activities for the classroom, ages 8-17", fr: "10 activités gratuites sur l'IA pour la classe" },
+    description: {
+      en: "Free AI activities for ages 8 to 17: how it learns, how to spot fakes, privacy and fairness. No accounts, 6 to 12 minutes each, with paper versions.",
+      fr: "Activités gratuites sur l'IA pour les 8 à 17 ans : apprentissage, faux, vie privée, équité. Sans compte, 6 à 12 minutes, avec versions papier.",
+    },
+    short: { en: "AI activities for the classroom", fr: "Activités sur l'IA pour la classe" },
+    audience: { en: "Teachers, librarians and parents", fr: "Personnel enseignant, bibliothécaires et parents" },
+    minutes: 6,
+    published: "2026-12-23",
+    updated: "2026-12-23",
+  },
+  {
     slug: "loi-25",
     title: { en: "Quebec's Law 25 (Loi 25) explained: a plain summary", fr: "Loi 25 au Québec : résumé clair, droits et IA" },
     seoTitle: { en: "Quebec Law 25 (Loi 25) explained: summary and AI", fr: "Loi 25 : résumé clair, obligations et IA" },
@@ -148,7 +176,7 @@ export const HUBS: HubMeta[] = [
     audience: { en: "Workers, job seekers and employers", fr: "Travailleurs, chercheurs d'emploi et employeurs" },
     minutes: 14,
     published: "2026-10-09",
-    updated: "2026-10-09",
+    updated: "2026-12-23",
   },
   {
     slug: "ai-and-privacy",
@@ -183,6 +211,8 @@ export const HUBS: HubMeta[] = [
 export const hubMeta = (slug: string) => HUBS.find(h => h.slug === slug);
 
 const LOADERS: Record<string, () => Promise<{ HUB: Hub }>> = {
+  "what-is-an-algorithm": () => import("./hubs/what-is-an-algorithm"),
+  "ai-activities-for-the-classroom": () => import("./hubs/ai-activities-for-the-classroom"),
   "ai-training-data": () => import("./hubs/ai-training-data"),
   "what-is-a-prompt": () => import("./hubs/what-is-a-prompt"),
   "loi-25": () => import("./hubs/loi-25"),

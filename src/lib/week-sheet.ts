@@ -40,6 +40,97 @@ export type SheetEdition = {
 
 export const SHEET_EDITIONS: SheetEdition[] = [
   {
+    id: "2026-w51",
+    from: "2026-11-30",
+    to: "2026-12-20",
+    published: "2026-12-23",
+    intro: {
+      en: "A catch-up edition covering three weeks. Ontario sets a faster AI goal than Ottawa, a free national course opens, and researchers say popular chatbots are hard to test from outside. No robotics story met our bar this time.",
+      fr: "Une édition de rattrapage couvrant trois semaines. L'Ontario se fixe un objectif plus rapide qu'Ottawa, un cours national gratuit ouvre et des chercheurs jugent les robots conversationnels difficiles à tester de l'extérieur. Aucune nouvelle de robotique ne passait la barre cette fois-ci.",
+    },
+    items: [
+      {
+        desk: "canada",
+        headline: { en: "Ontario wants 65% of businesses using AI by 2031", fr: "L'Ontario veut que 65 % des entreprises utilisent l'IA d'ici 2031" },
+        what: {
+          en: "The province published an AI Industrial Strategy and a playbook for data centres on 30 November.",
+          fr: "La province a publié une stratégie industrielle en matière d'IA et un cadre pour les centres de données le 30 novembre.",
+        },
+        facts: [
+          { en: "The 2031 goals are more than 115,000 new AI-related jobs, 500 new AI firms and AI in 65% of businesses (government targets).", fr: "Objectifs pour 2031 : plus de 115 000 nouveaux emplois liés à l'IA, 500 nouvelles entreprises d'IA et l'IA dans 65 % des entreprises (cibles du gouvernement)." },
+          { en: "Ottawa's own goal is 60% by 2034. The latest national figure is 19.2%.", fr: "L'objectif d'Ottawa est de 60 % d'ici 2034. Le plus récent chiffre national est de 19,2 %." },
+          { en: "Ontario also proposes its highest industrial electricity rate for data centres above 1 megawatt.", fr: "L'Ontario propose aussi son tarif d'électricité industriel le plus élevé pour les centres de données de plus de 1 mégawatt." },
+        ],
+        stakes: {
+          en: "If you pay a power bill in Ontario, the data centre rate is the part to watch: the province says it is meant to keep those costs off households.",
+          fr: "Si vous payez l'électricité en Ontario, surveillez le tarif des centres de données : la province dit qu'il vise à épargner ces coûts aux ménages.",
+        },
+        source: { name: "Government of Ontario", url: "https://news.ontario.ca/en/release/1008339/ontario-unveils-its-ai-industrial-strategy-and-data-centre-playbook", date: "2026-11-30" },
+      },
+      {
+        desk: "people",
+        headline: { en: "Ottawa's free AI course is open to everyone", fr: "Le cours gratuit d'Ottawa sur l'IA est ouvert à tous" },
+        what: {
+          en: "AI for All: Essentials for Canadians opened on 14 December, in English and French.",
+          fr: "Le cours national d'introduction à l'IA pour le grand public a ouvert le 14 décembre, en français et en anglais.",
+        },
+        facts: [
+          { en: "It has six chapters, needs no technical background and ends with a digital badge.", fr: "Il compte six chapitres, ne demande aucune connaissance technique et se termine par un badge numérique." },
+          { en: "It was built by the Alberta Machine Intelligence Institute as part of a $13 million federal program.", fr: "Il a été conçu par l'Alberta Machine Intelligence Institute dans un programme fédéral de 13 millions de dollars." },
+        ],
+        stakes: {
+          en: "It covers misinformation, privacy and safe use, not only how to use the tools. No figure has been published yet on how many people have taken it.",
+          fr: "Il traite de désinformation, de vie privée et d'usage prudent, pas seulement des outils. Aucun chiffre n'a encore été publié sur le nombre de participants.",
+        },
+        source: { name: "Government of Canada", url: "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html", date: "2026-12-14" },
+      },
+      {
+        desk: "tech",
+        headline: { en: "All 12 chatbots in a study make outside safety tests harder", fr: "Les 12 robots conversationnels d'une étude compliquent les tests de sécurité externes" },
+        what: {
+          en: "The research group Transluce reported on 15 December on the barriers independent testers face with popular chatbot and companion apps.",
+          fr: "Le groupe de recherche Transluce a publié le 15 décembre une étude sur les obstacles que rencontrent les testeurs indépendants.",
+        },
+        facts: [
+          { en: "All 12 services it studied have legal or technical barriers to rigorous outside testing.", fr: "Les 12 services étudiés imposent des obstacles juridiques ou techniques aux tests externes rigoureux." },
+          { en: "The version offered to developers can differ from the app people use, so tests of one may not describe the other.", fr: "La version offerte aux développeurs peut différer de l'application grand public : tester l'une ne décrit pas forcément l'autre." },
+        ],
+        stakes: {
+          en: "When a company says its chatbot is safe, few outsiders can check. Transluce suggests legal protection for testers.",
+          fr: "Quand une entreprise dit que son robot est sûr, peu de gens de l'extérieur peuvent le vérifier. Transluce propose de protéger légalement les testeurs.",
+        },
+        source: { name: "Transluce", url: "https://transluce.org/barriers", date: "2026-12-15" },
+      },
+      {
+        desk: "ai",
+        headline: { en: "Mistral releases two smaller open models", fr: "Mistral lance deux modèles ouverts plus petits" },
+        what: {
+          en: "The French company released Mistral Nano and Mistral Flash 5 on 17 December, trained with Nvidia.",
+          fr: "L'entreprise française a lancé Mistral Nano et Mistral Flash 5 le 17 décembre, entraînés avec Nvidia.",
+        },
+        facts: [
+          { en: "Nano can run on a single high-end graphics chip.", fr: "Nano peut fonctionner sur une seule puce graphique haut de gamme." },
+          { en: "Mistral says its models refuse harmful requests more often than other open models, based on its own tests.", fr: "Mistral affirme que ses modèles refusent plus souvent les demandes nuisibles que d'autres modèles ouverts, selon ses propres tests." },
+        ],
+        stakes: {
+          en: "Smaller open models let a school, clinic or small firm run AI on its own machines, so its data does not have to leave the building.",
+          fr: "Des modèles ouverts plus petits permettent à une école, une clinique ou une PME d'utiliser l'IA sur ses propres machines, sans que ses données sortent.",
+        },
+        source: { name: "TechCrunch", url: "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/", date: "2026-12-17" },
+      },
+    ],
+    quick: [
+      {
+        desk: "people",
+        text: {
+          en: "In the United States, 72% of adults say AI is advancing too quickly, up from 63% in February, in a Pew Research Center survey.",
+          fr: "Aux États-Unis, 72 % des adultes trouvent que l'IA avance trop vite, contre 63 % en février, selon un sondage du Pew Research Center.",
+        },
+        source: { name: "Pew Research Center", url: "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/" },
+      },
+    ],
+  },
+  {
     id: "2026-w46",
     from: "2026-11-09",
     to: "2026-11-15",

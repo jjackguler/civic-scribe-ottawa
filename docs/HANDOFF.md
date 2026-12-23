@@ -6,6 +6,16 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Original content (23 Dec 2026, branch `claude/original-content`)
+- Working idea, owner asked for more original content: "They said it. Did it happen?" Record the promise, read the
+  document itself, say who it touches in Canada, give a date to check again.
+- New guides `what-is-an-algorithm` and `ai-activities-for-the-classroom`; 2026 figures in `ai-and-jobs-in-canada`;
+  `/week` catch-up edition (30 Nov to 20 Dec).
+- `newsroom/DIRECTIVES.md`: max 3 a day, no "the excerpt" or "the sources" in reader text, no awards or opinion
+  essays, no events older than 30 days. The 19 Dec temporary target is removed (it ended 21 Dec).
+- Ledger drafts OD-0001, OD-0003 and OD-0006 carry evidence read on 23 Dec. They stay drafts until the owner sends
+  the reply requests and signs.
+
 ## Catch-up target (19 Dec 2026)
 - Owner's yes: `newsroom/DIRECTIVES.md` Daily target has `temporary max: 15` `until: 2026-12-22T00:00Z`
   (21 Dec, 7 PM Toronto) to fill the 15-19 Dec gap on the expiring API credit. After that the normal

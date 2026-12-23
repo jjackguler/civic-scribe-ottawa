@@ -360,7 +360,7 @@ test("the repository's directives file reads cleanly", () => {
   assert.deepEqual(DIR_NOW.warnings, []);
   assert.ok(DIR.focus.length >= 3 && DIR.focus[0].keywords.includes("Canada"), JSON.stringify(DIR.focus[0]));
   assert.ok(DIR.banned.length >= 1);
-  assert.deepEqual(DIR.target, { min: 3, max: 5 });
+  assert.deepEqual(DIR.target, { min: 1, max: 3 });
   assert.equal(DIR.brief.on, true);
   assert.equal(DIR.brief.title.en, "Canadian AI Brief");
   assert.deepEqual([DIR.brief.fromHour, DIR.brief.toHour, DIR.brief.minStories, DIR.brief.maxStories], [6, 11, 3, 6]);
@@ -401,9 +401,12 @@ test("the desks are told the directives, and that they never override the rules 
   assert.match(briefPrompt(DIR.brief.title), /SEVERAL SEPARATE Canadian AI stories/);
 });
 test("the daily target only ever stops work early", () => {
-  assert.equal(targetRoom(0, DIR), 5);
-  assert.equal(targetRoom(4, DIR), 1);
-  assert.equal(targetRoom(7, DIR), 0);
+  // A fixed target, so the owner can change the number in DIRECTIVES.md without touching this check.
+  const d = { target: { min: 3, max: 5 } };
+  assert.equal(targetRoom(0, d), 5);
+  assert.equal(targetRoom(4, d), 1);
+  assert.equal(targetRoom(7, d), 0);
+  assert.equal(targetRoom(0, DIR), DIR.target.max);
 });
 
 console.log("picking events (directives, gathering, the morning brief)");

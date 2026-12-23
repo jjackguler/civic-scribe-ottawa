@@ -58,7 +58,7 @@
       "en": "Shopify's total headcount and hiring after April 2025, and whether the rule is applied as described."
     },
     "baseline": {
-      "en": "Shopify's headcount at 31 December 2024, from its 2024 annual report (the editor copies the figure)."
+      "en": "Approximately 8,100 employees worldwide at December 31, 2024 (Shopify's 2024 annual report, Form 10-K)."
     },
     "scope": {
       "en": "Shopify, all teams and countries, April 2025 to the end of 2026."
@@ -73,9 +73,21 @@
       }
     ]
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "title": "Shopify 2025 annual report (Form 10-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm",
+      "publisher": "Shopify, filed with the U.S. Securities and Exchange Commission",
+      "stance": "context",
+      "independent": false,
+      "note": {
+        "en": "Approximately 7,600 employees worldwide at December 31, 2025, about 500 fewer than a year earlier. The filing says the company intends to expand without significant hiring in the near term. It does not say the memo or AI caused the drop."
+      },
+      "addedAt": "2026-12-23"
+    }
+  ],
   "rightOfReply": {
-    "requestedAt": "2026-11-17T15:00:00Z",
+    "requestedAt": "2027-01-05T15:00:00Z",
     "to": "Communications, Shopify",
     "extensions": [],
     "response": null
@@ -83,7 +95,7 @@
   "history": [
     {
       "status": "attributed",
-      "at": "2026-11-17T14:00:00Z",
+      "at": "2027-01-05T14:00:00Z",
       "reason": {
         "en": "Recorded from the memo as quoted by TechCrunch; the editor matches it to the CEO's own post before opening. Nothing tested yet."
       },

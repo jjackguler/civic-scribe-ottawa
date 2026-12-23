@@ -31,6 +31,8 @@ How to write it:
 (Added to the house rules above. Stories that match are skipped before any paid call.)
 
 - Crypto and token prices | keywords: crypto, cryptocurrency, bitcoin, memecoin, token sale, NFT
+- Company awards and rankings | keywords: best workplace, best workplaces, best companies, award winner, named one of, ranked among
+- Opinion essays about AI with no news in them | keywords: opinion piece, essay, podcast recap
 - Celebrity gossip | keywords: celebrity, gossip, dating rumours
 - Stock tips and share-price moves | keywords: stock tip, share price, shares rose, shares fell, stock soared, stock plunged
 
@@ -42,15 +44,17 @@ How to write it:
 - When the sources support it, say what the news means for people in Canada.
 - Every piece answers three things in order: what happened, the facts (names and numbers from the sources), and the human stakes (what it changes for people).
 - Company figures, targets and plans are claims: say whose claim they are.
+- Write for a reader who has never seen our notes. Never write "the excerpt", "the source", "the sources" or "this account". Name the outlet, or leave the sentence out.
+- When a promise, target or deadline is in the story, say what was promised, by whom and by when, so we can check it later.
+- "Unknown" lines are questions a reader would ask, such as the price, the date or who can use it. Never list what our copy of the text left out.
+- If the text shows that the event itself happened more than 30 days ago, return {"skip": true, "reason": "old event"}.
 
 ## Daily target
 
 (Published pieces per day. When `max` is reached the desks stop for the day, which saves money. `min` is what Output watch expects; fewer is a warning, none for 24 hours is a red failure. The daily cost cap, NEWSROOM_DAILY_CAP, still applies and is never raised by this file.)
 
-- min: 3
-- max: 5
-- temporary max: 15
-- until: 2026-12-22T00:00Z
+- min: 1
+- max: 3
 
 ## Morning brief
 
