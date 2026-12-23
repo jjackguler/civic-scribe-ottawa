@@ -600,10 +600,10 @@ html.keeper-calm *, html.keeper-calm *::before, html.keeper-calm *::after { anim
 .yl {
   --yl-sun: #ffd23e;
   --yl-sky: #cfe7ff;
-  --yl-coral: #ff8d75;
-  --yl-mint: #bdebd0;
-  --yl-grape: #e2d8ff;
+  --yl-coral: #ff6f52;
+  --yl-mint: #cdeedb; /* only for "that is right" */
   --yl-cream: #ffffff;
+  --ink: #14171a; --muted-ink: #565d66; --line: #dfe1e4; --lake: #0b5c8f; --spruce: #0a7a4b; --signal: #ffd23e; --signal-ink: #14171a;
   /* Dyslexia-friendly rhythm: generous line height and a touch of letter and word spacing. */
   font-size: 1.0625rem;
   line-height: 1.6;
@@ -614,7 +614,7 @@ html.keeper-calm *, html.keeper-calm *::before, html.keeper-calm *::after { anim
 .yl :focus-visible { outline: 3px solid var(--lake); outline-offset: 3px; }
 /* Headings and cards that receive focus only so screen readers hear what changed. */
 .yl [tabindex="-1"]:focus-visible { outline: none; }
-.yl-title { font-family: var(--font-serif); font-optical-sizing: auto; font-weight: 600; letter-spacing: -0.012em; text-wrap: balance; }
+.yl-title { font-family: var(--font-serif); font-optical-sizing: auto; font-weight: 640; letter-spacing: -0.012em; text-wrap: balance; }
 .yl-band { background: var(--yl-cream); }
 
 /* Chunky cards and buttons */
@@ -663,7 +663,13 @@ html.keeper-calm *, html.keeper-calm *::before, html.keeper-calm *::after { anim
 .yl-tone-sky { background-color: var(--yl-sky); }
 .yl-tone-coral { background-color: var(--yl-coral); }
 .yl-tone-mint { background-color: var(--yl-mint); }
-.yl-tone-grape { background-color: var(--yl-grape); }
+/* Black, the fifth colour: one or two fields on a page, never touching. Buttons on it turn yellow. */
+.yl-tone-ink { background-color: var(--ink); color: #fff; --muted-ink: #c3c8cd; }
+.yl-tone-ink :is([class*="bg-white"], .yl-chip, .yl-btn), .yl-tone-ink .yl-tone-sun { color: var(--ink); }
+.yl-tone-ink [class*="bg-white"] { background-color: #fff; }
+.yl-tone-ink .bg-ink { background-color: #fff; color: var(--ink); }
+.yl-tone-ink .yl-btn--ink { background: var(--yl-sun); border-color: var(--yl-sun); }
+.yl-btn.yl-tone-ink { color: #fff; }
 
 /* Flip cards: both faces share one grid cell, so the card is as tall as its tallest face. */
 .yl-flip { perspective: 1200px; }
@@ -708,7 +714,7 @@ html.keeper-calm *, html.keeper-calm *::before, html.keeper-calm *::after { anim
 .yl-stamp-fill.yl-tone-sky { fill: var(--yl-sky); }
 .yl-stamp-fill.yl-tone-coral { fill: var(--yl-coral); }
 .yl-stamp-fill.yl-tone-mint { fill: var(--yl-mint); }
-.yl-stamp-fill.yl-tone-grape { fill: var(--yl-grape); }
+.yl-stamp-fill.yl-tone-ink { fill: #fff; }
 .yl-stamp-empty { fill: rgba(255,255,255,0.6); }
 .yl-stamp:not(.is-earned) { color: #7d8984; }
 /* Point at a stamp and it presses down; point at a card and its picture answers. */
@@ -907,11 +913,15 @@ a:active > .yl-stamp svg { transform: rotate(-6deg) scale(0.9); }
 
 
 /* Labs, bright look (23 Dec 2026) */
-/* White page, flat fields of yellow, sky and coral, big serif heads. Used by /labs and shared with
-   Young Lab. Every movement answers the reader and stops under reduced motion. */
-.lab { --paper: #fff; --lab-bg: #fff; --lab-sky: #cfe7ff; --lab-on-sky: #14171a; background: var(--lab-bg); }
+/* The new house look: white page, flat fields of yellow and sky, coral for small things, and black in
+   between, each time in another shape (a tab, a heavy rule, one huge number, a photo without colour).
+   Used by /labs and shared with Young Lab. Every movement answers the reader and stops under reduced motion. */
+.lab {
+  --paper: #fff; --lab-bg: #fff; --lab-sky: #cfe7ff; --lab-on-sky: #14171a; background: var(--lab-bg);
+  --ink: #14171a; --muted-ink: #565d66; --line: #dfe1e4; --ice: #eef1f4; --lake: #0b5c8f; --brass-ink: #565d66; --brass: #14171a; --signal: #ffd23e; --signal-ink: #14171a; --night: #14171a;
+}
 .lab, .yl { --lab-sun: #ffd23e; --lab-coral: #ff6f52; --lab-on: #14171a; }
-.lab-h { font-family: var(--font-serif); font-optical-sizing: auto; font-weight: 600; line-height: 1.06; letter-spacing: -0.012em; text-wrap: balance; }
+.lab-h { font-family: var(--font-serif); font-optical-sizing: auto; font-weight: 640; line-height: 1.06; letter-spacing: -0.012em; text-wrap: balance; }
 .lab-band { padding-block: clamp(40px, 5.4vw, 76px); }
 .lab-sky { background: var(--lab-sky); color: var(--lab-on-sky); }
 .lab-sun { background: var(--lab-sun); color: var(--lab-on); }
@@ -936,9 +946,11 @@ a:active > .yl-stamp svg { transform: rotate(-6deg) scale(0.9); }
 .lab-lead h1 { margin-top: 0.7rem; max-width: 12ch; font-size: clamp(2.7rem, 6.4vw, 5.2rem); line-height: 0.98; }
 .lab-lead-dek { margin-top: 1.1rem; max-width: 34rem; font-size: 1.14rem; line-height: 1.5; }
 .lab-pocket { display: flex; flex-direction: column; padding: 20px; background: var(--lab-sky); color: var(--lab-on-sky); }
-.lab-pad { display: block; width: 100%; margin-top: 12px; aspect-ratio: 1.16; border: 2px solid #14171a; background: #fff; touch-action: none; cursor: crosshair; }
+/* black, first shape: a tab across the top, like the ear of a folder */
+.lab-tab { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: -20px -20px 0; padding: 12px 20px 11px; background: #14171a; color: #fff; }
+.lab-pad { display: block; width: 100%; margin-top: 18px; aspect-ratio: 1.16; border: 2px solid #14171a; background: #fff; touch-action: none; cursor: crosshair; }
 .lab-says { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.6rem; min-height: 2.9rem; margin-top: 12px; font-size: 1.08rem; font-weight: 600; }
-.lab-word { font-family: var(--font-serif); font-weight: 600; font-size: 2rem; line-height: 1.1; animation: lab-pop 380ms cubic-bezier(.2,1.6,.4,1) both; }
+.lab-word { font-family: var(--font-serif); font-weight: 640; font-size: 2rem; line-height: 1.1; animation: lab-pop 380ms cubic-bezier(.2,1.6,.4,1) both; }
 .lab-odds { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 6px; }
 .lab-odds li { position: relative; height: 34px; overflow: hidden; border: 2px solid var(--lab-on); background: #fff; color: var(--lab-on); }
 .lab-odds span { position: absolute; inset: 0; transform-origin: left; background: var(--lab-coral); transition: transform 240ms cubic-bezier(.2,.7,.2,1); }
@@ -950,7 +962,7 @@ a:active > .yl-stamp svg { transform: rotate(-6deg) scale(0.9); }
 .lab-bubble { display: block; width: 88px; font-size: 0.88rem; font-weight: 600; line-height: 1.2; text-align: center; }
 .lab-bubble-ring { display: block; width: 76px; height: 76px; margin: 0 auto 8px; padding: 3px; border: 3px solid var(--lab-coral); border-radius: 50%; transition: transform 320ms cubic-bezier(.2,1.7,.4,1), border-color 200ms; }
 .lab-bubble-ring > * { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
-.lab-bubble-ring > span { background: var(--lab-sun); color: var(--lab-on); font: 600 1.8rem/1 var(--font-serif); }
+.lab-bubble-ring > span { background: var(--lab-sun); color: var(--lab-on); font: 640 1.8rem/1 var(--font-serif); }
 .lab-bubble:hover .lab-bubble-ring { transform: rotate(-9deg) scale(1.07); border-color: currentColor; }
 .lab-bubble:active .lab-bubble-ring { transform: scale(0.92); }
 
@@ -977,7 +989,10 @@ a:active > .yl-stamp svg { transform: rotate(-6deg) scale(0.9); }
 .lab-organs a { display: block; width: 100%; aspect-ratio: 1; padding: 2px; border: 2px solid rgba(255,255,255,.35); border-radius: 50%; transition: transform 240ms cubic-bezier(.2,1.7,.4,1), border-color 160ms; }
 .lab-organs img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
 .lab-organs a.is-on { border-color: var(--lab-sun); transform: scale(1.12); }
-.lab-history .lab-through { position: absolute; inset: 0; opacity: 0; transform: scale(1.08); transition: opacity 900ms ease, transform 1600ms cubic-bezier(.2,.7,.2,1); }
+/* a photo from 1921 without its colour; pointing at it brings the colour back, then the street */
+.lab-history .lab-art > img:first-child { filter: grayscale(1) contrast(1.12); transition: filter 500ms; }
+.lab-history:hover .lab-art > img:first-child, .lab-history:focus-within .lab-art > img:first-child { filter: none; }
+.lab-history .lab-through { position: absolute; inset: 0; opacity: 0; transform: scale(1.08); transition: opacity 900ms ease 500ms, transform 1600ms cubic-bezier(.2,.7,.2,1); }
 .lab-history:hover .lab-through, .lab-history:focus-within .lab-through { opacity: 1; transform: none; }
 .lab-guide .lab-art { background: var(--lab-sun); }
 .lab-guide .lab-art > img { position: absolute; width: 58%; height: auto; left: 21%; top: 19%; border: 5px solid #fff; box-shadow: 0 3px 10px rgba(20,23,26,.3); transition: transform 460ms cubic-bezier(.2,1.3,.4,1); }
@@ -996,7 +1011,18 @@ a:active > .yl-stamp svg { transform: rotate(-6deg) scale(0.9); }
 .lab-floats.is-late { animation-delay: -1.5s; }
 .lab-card:hover .lab-sinks { transform: translateY(14px) rotate(7deg); transform-box: fill-box; transform-origin: center; }
 
-.lab-young { background: var(--lab-coral); color: var(--lab-on); }
+/* one number, as big as the page */
+.lab-young { background: #14171a; color: #fff; overflow: hidden; }
+.lab-young .lab-tile { color: var(--lab-on); }
+.lab-young :is(.lab-pill) { color: #fff; }
+.lab-young .lab-pill.is-full { background: var(--lab-sun); border-color: var(--lab-sun); color: var(--lab-on); }
+.lab-count { display: grid; gap: 14px 48px; align-items: end; margin-bottom: clamp(24px, 3.4vw, 44px); }
+.lab-huge { font-family: var(--font-serif); font-weight: 700; font-size: clamp(9rem, 25vw, 21rem); line-height: 0.74; letter-spacing: -0.055em; font-variant-numeric: lining-nums; white-space: nowrap; padding: 0.05em 0 0.08em; }
+.lab-huge small { margin-left: 0.14em; color: var(--lab-coral); font-size: 0.26em; letter-spacing: -0.02em; }
+.lab-young:hover .lab-huge { animation: lab-nudge 420ms cubic-bezier(.2,1.6,.4,1); }
+/* a heavy rule and a thin one, as over an old newspaper column */
+.lab-rule { position: relative; padding-top: 20px; border-top: 12px solid var(--ink); }
+.lab-rule::before { content: ""; position: absolute; left: 0; right: 0; top: 4px; border-top: 2px solid var(--ink); }
 .lab-four { display: grid; grid-auto-flow: column; grid-auto-columns: 78%; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .lab-tile { position: relative; scroll-snap-align: start; background: #fff; transition: transform 320ms cubic-bezier(.2,1.5,.4,1); }
 .lab-tile:hover { transform: translateY(-8px) rotate(-0.8deg); }
@@ -1017,21 +1043,23 @@ a:active > .yl-stamp svg { transform: rotate(-6deg) scale(0.9); }
   .lab-pad { aspect-ratio: 2.1; }
 }
 @media (min-width: 768px) {
+  .lab-count { grid-template-columns: auto minmax(0, 1fr); }
   .lab-row:hover { padding-inline: 18px; background: color-mix(in oklab, var(--lab-sun) 32%, transparent); }
 }
 @media (min-width: 1024px) {
   .lab-hero { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); }
   .lab-four { grid-auto-flow: row; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; }
 }
-:root[data-theme="dark"] .lab { --paper: #12161a; --lab-bg: #12161a; --lab-sky: #17344c; --lab-on-sky: #f3f1ea; }
-:root[data-theme="dark"] .lab-lead, :root[data-theme="dark"] .lab-sun { --ink: #14171a; --surface: #fff; --line: #dcd7cc; --muted-ink: #4a5053; --ice: #ece8df; --brass-ink: #6b4f0e; }
+:root[data-theme="dark"] .lab { --paper: #12161a; --lab-bg: #12161a; --lab-sky: #17344c; --lab-on-sky: #f3f1ea; --ink: #f3f1ea; --muted-ink: #a9b1ba; --line: #333b44; --ice: #1c2329; --surface: #1c2329; --lake: #8fcaf5; --brass-ink: #a9b1ba; --brass: #f3f1ea; }
+:root[data-theme="dark"] .lab-lead, :root[data-theme="dark"] .lab-sun { --ink: #14171a; --surface: #fff; --line: #dcd7cc; --muted-ink: #4a5053; --ice: #ece8df; --brass-ink: #565d66; }
 
 @keyframes lab-pop { from { opacity: 0; transform: rotate(-8deg) scale(1.5); } to { opacity: 1; transform: none; } }
 @keyframes lab-swap { from { opacity: 0.2; transform: scale(1.12) rotate(2deg); } to { opacity: 1; transform: none; } }
+@keyframes lab-nudge { 40% { transform: translateY(-10px) rotate(-1.5deg); } }
 @keyframes lab-bob { from { transform: translateY(-3px) rotate(-2deg); } to { transform: translateY(3px) rotate(2deg); } }
 @media (prefers-reduced-motion: reduce) {
-  .lab-word, .lab-swap, .lab-floats, .lab-boat svg { animation: none !important; }
-  .lab-pill, .lab-pill svg, .lab-bubble-ring, .lab-odds span, .lab-go svg, .lab-organs a, .lab-through, .lab-guide .lab-art > img, .lab-world-pan, .lab-orbit, .lab-sails, .lab-sinks, .lab-tile, .lab-boat, .lab-row { transition: none !important; }
+  .lab-word, .lab-swap, .lab-floats, .lab-boat svg, .lab-young:hover .lab-huge { animation: none !important; }
+  .lab-pill, .lab-pill svg, .lab-bubble-ring, .lab-odds span, .lab-go svg, .lab-organs a, .lab-history .lab-art > img:first-child, .lab-through, .lab-guide .lab-art > img, .lab-world-pan, .lab-orbit, .lab-sails, .lab-sinks, .lab-tile, .lab-boat, .lab-row { transition: none !important; }
   .lab-pill:hover, .lab-pill:active, .lab-pill:hover svg, .lab-bubble:hover .lab-bubble-ring, .lab-tile:hover, .lab-tile:nth-child(even):hover, .lab-card:hover .lab-go svg, .lab-card:hover :is(.lab-orbit, .lab-sails, .lab-sinks) { transform: none; }
 }
 

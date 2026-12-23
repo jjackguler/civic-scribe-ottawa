@@ -91,7 +91,7 @@ function Classroom() {
   const makers = byGroup("makers");
   return (
     <YoungShell>
-      <header className="yl-tone-mint ">
+      <header className="yl-tone-sky">
         <div className="container-mw pt-6 pb-10 sm:pt-8 sm:pb-12">
           <YoungCrumbs />
           <p className="mt-6 inline-flex rounded-full bg-white border-2 border-ink px-3 py-1 font-extrabold">{t("For teachers", "Pour le personnel enseignant")}</p>

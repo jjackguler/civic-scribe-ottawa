@@ -117,7 +117,7 @@ function LabsPage() {
           <p className="kicker mt-1">{fr ? "À lire avec les labos" : "Read alongside Labs"}</p>
           <h2 id="shelf-title" className="lab-h">{fr ? "De l'étagère de l'éditeur" : "From the editor's shelf"}</h2>
         </div>
-        <BookShelf />
+        <BookShelf light />
       </section>
       <div className="h-16" />
       </div>
@@ -136,7 +136,7 @@ function PathsIndex() {
   const { state } = useLabsProgress();
   return (
     <section id="paths" className="container-mw mt-12 sm:mt-16 scroll-mt-20" aria-labelledby="paths-title">
-      <div className="relative">
+      <div className="lab-rule">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <h2 id="paths-title" className="lab-h">{fr ? "Les parcours" : "The paths"}</h2>
           <p className="meta">{fr ? "Dans l'ordre, du débutant au créateur" : "In order, beginner to builder"}</p>

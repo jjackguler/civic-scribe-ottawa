@@ -87,7 +87,7 @@ export function GameEnd({ a }: { a: Activity }) {
         </ul>
       </section>
 
-      <section aria-labelledby={`grownups-${a.id}`} className="yl-card yl-tone-mint p-5 sm:p-6">
+      <section aria-labelledby={`grownups-${a.id}`} className="yl-card yl-tone-sky p-5 sm:p-6">
         <p className="font-extrabold inline-flex items-center gap-2 text-[0.95rem]">
           <GraduationCap className="h-5 w-5" aria-hidden="true" />
           {t("For teachers and parents", "Pour les enseignants et les parents")}

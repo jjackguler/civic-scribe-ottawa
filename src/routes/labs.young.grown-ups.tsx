@@ -74,7 +74,7 @@ function GrownUps() {
 
   return (
     <YoungShell>
-      <header className="yl-tone-mint ">
+      <header className="yl-tone-sky">
         <div className="container-mw pt-6 pb-10 sm:pb-12">
           <YoungCrumbs />
           <h1 className="yl-title yl-in text-[2.5rem] sm:text-[3.6rem] leading-[1] mt-5 max-w-[18ch]">{t("Young Lab for parents and teachers", "Le Jeune Labo pour les parents et les enseignants")}</h1>

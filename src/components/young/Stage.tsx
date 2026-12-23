@@ -51,7 +51,7 @@ export function useCanvas(ref: RefObject<HTMLCanvasElement | null>, paint: Paint
 }
 
 /** House colours for canvases, which cannot read CSS variables by themselves. */
-export const INKS = { ink: "#14181a", paper: "#f7f5f0", cream: "#fff8ea", brass: "#c79a3a", gold: "#d7b54a", sun: "#ffd23f", sky: "#8fd3ff", coral: "#ff9a7a", mint: "#8be3bd", grape: "#cdb8ff", live: "#c8302a", spruce: "#2b6a4e", lake: "#0b6168" } as const;
+export const INKS = { ink: "#14171a", paper: "#f7f5f0", cream: "#fff8ea", brass: "#c79a3a", gold: "#d7b54a", sun: "#ffd23e", sky: "#cfe7ff", coral: "#ff6f52", mint: "#8be3bd", live: "#c8302a", spruce: "#2b6a4e", lake: "#0b6168" } as const;
 export const FACE = '"Schibsted Grotesk", system-ui, sans-serif';
 
 export function BoardButton({ target }: { target: RefObject<HTMLElement | null> }) {

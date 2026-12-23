@@ -12,7 +12,7 @@ const ENOUGH = 8;
 const REWARDS: { id: Reward; tone: string; Icon: typeof Gauge }[] = [
   { id: "fast", tone: "yl-tone-coral", Icon: Gauge },
   { id: "touch", tone: "yl-tone-sun", Icon: Target },
-  { id: "order", tone: "yl-tone-mint", Icon: Flag },
+  { id: "order", tone: "yl-tone-sky", Icon: Flag },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -218,7 +218,7 @@ export function PaperFleet() {
         <p className="mt-2 text-[0.92rem] text-muted-ink">{t("Source: OpenAI, \"Faulty reward functions in the wild\", 21 December 2016.", "Source : OpenAI, « Faulty reward functions in the wild », 21 décembre 2016.")}</p>
         <div className="mt-5">
           <SaveCard file="young-lab-paper-fleet" make={() => ({
-            kicker: t("PAPER FLEET", "LA FLOTTE DE PAPIER"), tone: INKS.mint,
+            kicker: t("PAPER FLEET", "LA FLOTTE DE PAPIER"), tone: INKS.sun,
             title: t("Careful what you ask for.", "Attention à ce que tu demandes."),
             note: t("Thirty-six paper boats learned by trying. They learned what I rewarded, not what I meant.", "Trente-six bateaux de papier ont appris en essayant. Ils ont appris ce que j'ai récompensé, pas ce que je voulais dire."),
             art: (g, x, y, w, h) => { const s = Math.max(w, (h * W) / H); g.save(); g.translate(x - (s - w), y + (h - (s * H) / W) / 2); drawAll(g, s, last, 0, true); g.restore(); },

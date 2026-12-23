@@ -15,7 +15,8 @@ import type { Bi } from "./i18n";
 export const YOUNG_CHECKED = "2026-10-09";
 
 export type Group = "explorers" | "makers";
-export type Tone = "sun" | "sky" | "coral" | "mint" | "grape";
+/** The house colours (new look, 23 Dec 2026). "ink" is the black one: at most one or two on a page. */
+export type Tone = "sun" | "sky" | "coral" | "ink";
 
 export type ActivityId =
   | "ai-or-not" | "teach-the-machine" | "spot-the-fake" | "prompt-kitchen" | "fair-or-unfair"
@@ -70,7 +71,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "teach-the-machine", group: "explorers", n: 2, tone: "mint",
+    id: "teach-the-machine", group: "explorers", n: 2, tone: "sky",
     title: { en: "Teach the machine", fr: "Entraîne la machine" },
     tagline: { en: "Show a tiny robot some fruit and watch it guess. It only knows what you show it.", fr: "Montre des fruits à un petit robot et regarde-le deviner. Il ne connaît que ce que tu lui montres." },
     stamp: { en: "Fair teacher", fr: "Prof équitable" },
@@ -140,7 +141,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "fair-or-unfair", group: "explorers", n: 5, tone: "grape",
+    id: "fair-or-unfair", group: "explorers", n: 5, tone: "ink",
     title: { en: "Fair or unfair?", fr: "Juste ou injuste?" },
     tagline: { en: "Six short stories about machines making choices. You be the judge.", fr: "Six petites histoires de machines qui font des choix. À toi de juger." },
     stamp: { en: "Fairness judge", fr: "Juge de l'équité" },
@@ -186,7 +187,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "paper-fleet", group: "explorers", n: 7, tone: "mint", fresh: true,
+    id: "paper-fleet", group: "explorers", n: 7, tone: "sun", fresh: true,
     title: { en: "Paper fleet", fr: "La flotte de papier" },
     tagline: { en: "36 paper boats learn to sail by trying. You decide what earns points. Careful what you ask for!", fr: "36 bateaux de papier apprennent à naviguer en essayant. Tu décides ce qui rapporte des points. Attention à ce que tu demandes!" },
     stamp: { en: "Harbour master", fr: "Capitaine du port" },
@@ -232,7 +233,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "privacy-check", group: "makers", n: 9, tone: "mint",
+    id: "privacy-check", group: "makers", n: 9, tone: "sky",
     title: { en: "Privacy check-up", fr: "Bilan de confidentialité" },
     tagline: { en: "Eight quick situations. Pick what you'd do, and build your privacy toolkit.", fr: "Huit situations rapides. Choisis ce que tu ferais et monte ta trousse de confidentialité." },
     stamp: { en: "Privacy pro", fr: "Pro de la vie privée" },
@@ -278,7 +279,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "career-paths", group: "makers", n: 11, tone: "grape",
+    id: "career-paths", group: "makers", n: 11, tone: "sky",
     title: { en: "Career paths", fr: "Parcours de carrière" },
     tagline: { en: "Flip through ten jobs that shape AI, many of them not about coding at all.", fr: "Découvre dix métiers qui façonnent l'IA, dont plusieurs sans programmation." },
     stamp: { en: "Future maker", fr: "Bâtisseur d'avenir" },
@@ -298,7 +299,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "claim-check", group: "makers", n: 12, tone: "sky",
+    id: "claim-check", group: "makers", n: 12, tone: "ink",
     title: { en: "Claim check", fr: "Vérifie l'affirmation" },
     tagline: { en: "Companies say big things about their AI. Look at the clues and decide: backed, not yet, or mixed?", fr: "Les entreprises disent de grandes choses sur leur IA. Regarde les indices et décide : prouvé, pas encore, ou mitigé?" },
     stamp: { en: "Claim checker", fr: "Vérificateur" },
@@ -344,7 +345,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "from-static", group: "makers", n: 14, tone: "grape", fresh: true,
+    id: "from-static", group: "makers", n: 14, tone: "sky", fresh: true,
     title: { en: "Picture from static", fr: "Du bruit à l'image" },
     tagline: { en: "Watch a picture climb out of TV snow, then find out why AI draws a fish with two tails.", fr: "Regarde une image sortir de la neige télé, puis découvre pourquoi l'IA dessine un poisson à deux queues." },
     stamp: { en: "Static tamer", fr: "Dompteur de bruit" },

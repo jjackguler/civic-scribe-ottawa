@@ -65,7 +65,7 @@ export function useReducedMotion() {
   return reduce;
 }
 
-const CONFETTI_COLORS = ["var(--signal)", "var(--yl-coral)", "var(--yl-sky)", "var(--yl-mint)", "var(--yl-grape)", "var(--ink)"];
+const CONFETTI_COLORS = ["var(--signal)", "var(--yl-coral)", "var(--yl-sky)", "var(--ink)"];
 type Piece = { id: number; shape: "sq" | "dot" | "tri"; color: string; dx: number; dy: number; up: number; rot: number; delay: number; size: number };
 
 /**
@@ -186,7 +186,7 @@ export function SafetyPromise({ compact = false }: { compact?: boolean }) {
     <ul className={`grid gap-3 ${compact ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-4"}`} aria-label={t("Our promise to you", "Notre promesse")}>
       {items.map(([Icon, title, body]) => (
         <li key={title} className="flex gap-3 items-start rounded-[16px] bg-white border-2 border-ink p-4">
-          <span className="grid place-items-center h-10 w-10 shrink-0 rounded-full yl-tone-mint border-2 border-ink"><Icon className="h-5 w-5" aria-hidden="true" /></span>
+          <span className="grid place-items-center h-10 w-10 shrink-0 rounded-full yl-tone-sun border-2 border-ink"><Icon className="h-5 w-5" aria-hidden="true" /></span>
           <span>
             <span className="block font-extrabold leading-snug">{title}</span>
             <span className="block text-[0.95rem] text-muted-ink leading-snug mt-0.5">{body}</span>
@@ -418,7 +418,7 @@ export function YoungLabBand({ editorial = false }: { editorial?: boolean } = {}
   const doors: { to: "/labs/young/explorers" | "/labs/young/makers" | "/labs/young/grown-ups"; tone: Tone; title: string; sub: string; Icon: LucideIcon }[] = [
     { to: "/labs/young/explorers", tone: "sky", title: pick(GROUP.explorers.title), sub: pick(GROUP.explorers.ages), Icon: Puzzle },
     { to: "/labs/young/makers", tone: "coral", title: pick(GROUP.makers.title), sub: pick(GROUP.makers.ages), Icon: Workflow },
-    { to: "/labs/young/grown-ups", tone: "mint", title: t("Parents & teachers", "Parents et enseignants"), sub: t("Objectives and printables", "Objectifs et fiches"), Icon: HeartHandshake },
+    { to: "/labs/young/grown-ups", tone: "sun", title: t("Parents & teachers", "Parents et enseignants"), sub: t("Objectives and printables", "Objectifs et fiches"), Icon: HeartHandshake },
   ];
   // On the front page the band speaks the paper's language (serif, hairlines, house colours);
   // the playful Young Lab look stays inside /labs/young, where children land.

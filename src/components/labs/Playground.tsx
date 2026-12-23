@@ -165,9 +165,12 @@ export function Playground() {
 
       <section className="lab-band lab-young yl" aria-labelledby="young-title">
         <div className="container-mw">
-          <div className="lab-head">
-            <h2 id="young-title" className="lab-h">{fr ? "Jeune Labo, de 8 à 17 ans" : "Young Lab, ages 8 to 17"}</h2>
-            <p>{fr ? `${ACTIVITIES.length} jeux, un passeport de tampons et des fiches pour la classe. Pas de compte, aucune donnée recueillie.` : `${ACTIVITIES.length} games, a stamp passport and sheets for class. No account, no data collected.`}</p>
+          <div className="lab-count">
+            <p className="lab-huge" aria-hidden="true">{ACTIVITIES.length}<small>{fr ? "jeux" : "games"}</small></p>
+            <div>
+              <h2 id="young-title" className="lab-h">{fr ? "Jeune Labo, de 8 à 17 ans" : "Young Lab, ages 8 to 17"}</h2>
+              <p className="mt-2 text-[1.12rem] leading-relaxed max-w-[34rem]">{fr ? `${ACTIVITIES.length} jeux, un passeport de tampons et des fiches pour la classe. Pas de compte, aucune donnée recueillie.` : `${ACTIVITIES.length} games, a stamp passport and sheets for class. No account, no data collected.`}</p>
+            </div>
           </div>
           <ul className="lab-four">
             {ACTIVITIES.filter(a => a.fresh).map(a => (

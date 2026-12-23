@@ -52,7 +52,7 @@ function PassportPage() {
 
   return (
     <YoungShell>
-      <header className="yl-tone-grape ">
+      <header className="yl-tone-sun">
         <div className="container-mw pt-6 pb-10">
           <YoungCrumbs />
           <h1 className="yl-title yl-in text-[2.6rem] sm:text-[3.6rem] leading-[1] mt-5">{t("My lab passport", "Mon passeport du labo")}</h1>

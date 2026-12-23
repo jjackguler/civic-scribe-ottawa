@@ -152,7 +152,7 @@ function YoungHome() {
           <div className="mt-5"><SafetyPromise /></div>
         </section>
 
-        <section aria-labelledby="grownups" className="yl-card yl-tone-mint p-5 sm:p-7 grid gap-5 md:grid-cols-[1fr_auto] md:items-center">
+        <section aria-labelledby="grownups" className="yl-card yl-tone-sky p-5 sm:p-7 grid gap-5 md:grid-cols-[1fr_auto] md:items-center">
           <div>
             <h2 id="grownups" className="yl-title text-[1.7rem] sm:text-[2rem] leading-tight">{t("For parents and teachers", "Pour les parents et les enseignants")}</h2>
             <p className="mt-2 text-[1.05rem] leading-relaxed max-w-[44rem]">{t("What each game teaches, learning objectives, conversation starters, safety notes and printable activity sheets for unplugged lessons.", "Ce que chaque jeu enseigne, des objectifs d'apprentissage, des pistes de discussion, des notes de sécurité et des fiches à imprimer pour des leçons sans écran.")}</p>

@@ -92,7 +92,7 @@ export function PocketGuesser() {
   const best = top[0];
   return (
     <div className="lab-pocket">
-      <div className="flex items-baseline justify-between gap-3">
+      <div className="lab-tab">
         <h2 className="lab-h text-[1.7rem]">{fr ? "Dessinez. Elle devine." : "Draw. It guesses."}</h2>
         <span className="text-[0.9rem] font-semibold">{fr ? "20 mots" : "20 words"}</span>
       </div>

@@ -104,7 +104,7 @@ export function FromStatic() {
         <p className="mt-2 text-[0.92rem] text-muted-ink">{t("Source for the \"small pieces\" idea: Kamb and Ganguli, Stanford, 2025 (arXiv 2412.20292).", "Source de l'idée des « petits morceaux » : Kamb et Ganguli, Stanford, 2025 (arXiv 2412.20292).")}</p>
         <div className="mt-5">
           <SaveCard file="young-lab-from-static" make={() => ({
-            kicker: t("PICTURE FROM STATIC", "DU BRUIT À L'IMAGE"), tone: INKS.grape,
+            kicker: t("PICTURE FROM STATIC", "DU BRUIT À L'IMAGE"), tone: INKS.coral,
             title: isCopy ? t("Out of pure static, a picture.", "Du bruit pur, une image.") : t(`Nobody drew this ${THING_NAME[thing].en}.`, `Personne n'a dessiné ceci : ${THING_NAME[thing].fr}.`),
             note: t("It came out of pure static, one small step at a time.", "L'image est sortie du bruit pur, un petit pas à la fois."),
             art: (g, x, y, w, h) => {
@@ -155,7 +155,7 @@ export function FromStatic() {
             <div className="mt-3 grid gap-2 sm:grid-cols-3">
               {pieceName.map((n, i) => (
                 <button key={n} type="button" className="yl-tile bg-white !flex flex-col items-center gap-2 text-center" aria-pressed={piece === i} disabled={busy} onClick={() => pickPiece(i)}>
-                  <svg viewBox="0 0 48 48" className="h-12 w-12" aria-hidden="true"><rect x="2" y="2" width="44" height="44" fill="none" stroke="var(--ink)" strokeWidth="3" />{i === 0 ? <rect x="5" y="5" width="38" height="38" fill="var(--yl-grape)" /> : i === 1 ? <rect x="12" y="10" width="23" height="23" fill="var(--yl-grape)" stroke="var(--ink)" strokeWidth="2" /> : <rect x="18" y="16" width="11" height="11" fill="var(--yl-grape)" stroke="var(--ink)" strokeWidth="2" />}</svg>
+                  <svg viewBox="0 0 48 48" className="h-12 w-12" aria-hidden="true"><rect x="2" y="2" width="44" height="44" fill="none" stroke="var(--ink)" strokeWidth="3" />{i === 0 ? <rect x="5" y="5" width="38" height="38" fill="var(--yl-coral)" /> : i === 1 ? <rect x="12" y="10" width="23" height="23" fill="var(--yl-coral)" stroke="var(--ink)" strokeWidth="2" /> : <rect x="18" y="16" width="11" height="11" fill="var(--yl-coral)" stroke="var(--ink)" strokeWidth="2" />}</svg>
                   <span className="font-bold leading-tight">{n}</span>
                 </button>
               ))}

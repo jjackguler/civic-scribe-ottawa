@@ -26,8 +26,11 @@ directives file, morning Canadian AI Brief, Output watch issue).
 - **Look (owner, 23 Dec 2026: "the lab section looks very old", "add small, creative micro-interactions"):** /labs opens
   with a working toy (`src/components/labs/PocketGuesser.tsx`) and picture cards that each answer the pointer in their
   own way (`Playground.tsx`): organs swap, photos fan out, a paper boat sails along the path map. White page, flat
-  yellow, sky and coral fields, Newsreader heads, pill buttons, no hard shadows; CSS under "Labs, bright look".
-  Young Lab uses the same colours. This follows the bright front-page design that was still a preview that day.
+  yellow and sky fields, coral for small things, Newsreader heads, pill buttons, no hard shadows; CSS under "Labs,
+  bright look". Black sits in between, each time in another shape (owner, same day: "keep the orange, use black in
+  between in nice, different ways"): a tab on the drawing pad, one huge "14 games", a heavy double rule over the
+  paths, one photo without its colour. Young Lab tones are sun, sky, coral and ink (black, at most one or two a
+  page); the pale green is only for "that is right". Same palette as the new front page (Stack).
 - Drawings: Quick, Draw! dataset (Google, CC BY 4.0). Word map: GloVe (Stanford, public domain licence). Credits are on the pages.
 
 ## Catch-up target (19 Dec 2026)

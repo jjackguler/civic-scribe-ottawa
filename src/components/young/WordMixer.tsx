@@ -283,7 +283,7 @@ export function WordMixer() {
                 </tr>); })}
             </tbody>
           </table>
-          <div className="yl-card yl-tone-grape p-5">
+          <div className="yl-card yl-tone-sky p-5">
             <p className="yl-title text-[1.35rem] leading-tight">{t("Nobody typed that in.", "Personne n'a écrit ça.")}</p>
             <p className="mt-2 leading-relaxed">{t("It came from the text: people wrote about nurses and engineers in lopsided ways, and the map copied the slant. If a school or a company used this map to sort people, the slant would come along. That is why someone has to look, and why we show it to you.", "Ça vient des textes : on y parle du personnel infirmier et du génie de façon déséquilibrée, et la carte a copié ce penchant. Si une école ou une entreprise s'en servait pour trier des gens, le penchant suivrait. C'est pour ça que quelqu'un doit regarder, et qu'on te le montre.")}</p>
           </div>

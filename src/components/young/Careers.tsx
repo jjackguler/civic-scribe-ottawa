@@ -6,7 +6,7 @@ import { FinishPanel, ICONS, usePlaying, useT } from "@/components/YoungLab";
 
 const A = activityById("career-paths")!;
 const GOAL = 5;
-const TONES = ["yl-tone-sun", "yl-tone-sky", "yl-tone-coral", "yl-tone-mint", "yl-tone-grape"];
+const TONES = ["yl-tone-sun", "yl-tone-sky", "yl-tone-coral", "bg-white", "yl-tone-ink"];
 
 export function Careers() {
   const { pick, t } = useT();

@@ -6,7 +6,7 @@ import { FinishPanel, usePlaying, useT } from "@/components/YoungLab";
 
 const A = activityById("prompt-kitchen")!;
 const SHELVES: Shelf[] = ["role", "task", "detail", "tone"];
-const SHELF_TONE: Record<Shelf, string> = { role: "yl-tone-sky", task: "yl-tone-sun", detail: "yl-tone-mint", tone: "yl-tone-grape" };
+const SHELF_TONE: Record<Shelf, string> = { role: "yl-tone-sky", task: "yl-tone-sun", detail: "bg-white", tone: "yl-tone-coral" };
 
 export function PromptKitchen() {
   const { pick, t } = useT();

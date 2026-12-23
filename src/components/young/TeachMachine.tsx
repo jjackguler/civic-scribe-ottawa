@@ -286,7 +286,7 @@ export function TeachMachine() {
         )}
 
         {phase === "lesson" && (
-          <div className="yl-card yl-deal yl-tone-grape p-5 sm:p-6 mt-4">
+          <div className="yl-card yl-deal yl-tone-sun p-5 sm:p-6 mt-4">
             <p className="text-[1.15rem] leading-relaxed">
               {t("The robot isn't silly. It only knows what it was shown. You showed it red apples only, so it learned that apples are red. A green apple looked more like the lime!", "Le robot n'est pas bête. Il ne connaît que ce qu'on lui a montré. Tu ne lui as montré que des pommes rouges, alors il a appris que les pommes sont rouges. La pomme verte ressemblait plus à la lime!")}
             </p>

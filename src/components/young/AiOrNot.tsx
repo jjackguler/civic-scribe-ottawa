@@ -239,7 +239,7 @@ export function AiOrNot() {
               <p className="yl-title text-[1.8rem] sm:text-[2.2rem] leading-tight mt-5">{pick(item.name)}</p>
               <p className="mt-2 text-[1.1rem] font-semibold">{t("Does it use AI?", "Utilise-t-il l'IA?")}</p>
             </div>
-            <div className={`yl-face yl-face--back yl-card p-6 sm:p-8 flex flex-col items-center text-center justify-center min-h-[300px] ${right ? "yl-tone-mint" : "yl-tone-grape"}`} aria-hidden={!flipped}>
+            <div className={`yl-face yl-face--back yl-card p-6 sm:p-8 flex flex-col items-center text-center justify-center min-h-[300px] ${right ? "yl-tone-mint" : "yl-tone-coral"}`} aria-hidden={!flipped}>
               <span className="inline-flex items-center gap-2 rounded-full bg-white border-2 border-ink px-4 py-1.5 font-extrabold text-[1.05rem]">
                 {right ? <Check className="h-5 w-5" aria-hidden="true" /> : <X className="h-5 w-5" aria-hidden="true" />}
                 {right ? t("You got it!", "Bravo!") : t("Not quite", "Pas tout à fait")}
