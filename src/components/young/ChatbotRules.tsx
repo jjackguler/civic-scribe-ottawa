@@ -30,13 +30,15 @@ export function ChatbotRules() {
     return { id: m.id, fired, ok: reply === m.expect };
   });
 
-  const edit = (k: number, patch: Partial<BotRule>) => { setOutcomes([]); setRules(rs => rs.map((r, n) => (n === k ? { ...r, ...patch } : r))); };
-  const move = (k: number, d: -1 | 1) => { setOutcomes([]); setRules(rs => { const a = [...rs]; const j = k + d; if (j < 0 || j >= a.length) return a; [a[k], a[j]] = [a[j], a[k]]; return a; }); };
-  const remove = (k: number) => { setOutcomes([]); setRules(rs => rs.filter((_, n) => n !== k)); };
+  // Changing a rule stops a test that is still running: its answers belong to the old rules.
+  const reset = () => { if (timer.current) clearTimeout(timer.current); setRunning(null); setOutcomes([]); };
+  const edit = (k: number, patch: Partial<BotRule>) => { reset(); setRules(rs => rs.map((r, n) => (n === k ? { ...r, ...patch } : r))); };
+  const move = (k: number, d: -1 | 1) => { reset(); setRules(rs => { const a = [...rs]; const j = k + d; if (j < 0 || j >= a.length) return a; [a[k], a[j]] = [a[j], a[k]]; return a; }); };
+  const remove = (k: number) => { reset(); setRules(rs => rs.filter((_, n) => n !== k)); };
   const addRule = () => {
     const unused = BOT_KEYWORDS.find(k => !rules.some(r => r.keyword === k.id));
     if (!unused) return;
-    setOutcomes([]);
+    reset();
     setRules(rs => [...rs, { keyword: unused.id, reply: BOT_REPLIES[0].id }]);
   };
 

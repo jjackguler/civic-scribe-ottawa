@@ -803,6 +803,97 @@ html.keeper-calm *, html.keeper-calm *::before, html.keeper-calm *::after { anim
   .yl-lift:hover, .yl-lift:active, .yl-btn:hover, .yl-btn:active, .yl-tile:hover, .yl-bar-btn:hover, .yl-bar-btn:active, .yl-chip:active { transform: none; }
 }
 
+/* Young Lab, animated games */
+/* Doodle guesser, Paper fleet, Word mixer, Picture from static, their previews, and the moving
+   parts added to AI or not? and Teach the machine. Everything here stops under reduced motion. */
+.yl-stage:fullscreen { padding: 2rem; overflow: auto; background: var(--yl-cream); font-size: 1.2rem; }
+.yl-stage:fullscreen .yl-pond canvas, .yl-stage:fullscreen .yl-sky canvas { max-height: 78vh; }
+.yl-word { display: inline-block; padding: 0 0.22em 0.04em; border: 3px solid var(--ink); border-radius: 12px; background: var(--yl-sun); }
+.yl-steps { display: grid; gap: 0.5rem; }
+.yl-steps li { display: grid; grid-template-columns: 1.9rem 1fr; gap: 0.6rem; align-items: start; line-height: 1.35; font-weight: 600; }
+.yl-steps li > span:first-child { display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border: 3px solid var(--ink); border-radius: 999px; background: #fff; font-weight: 900; font-size: 0.95rem; }
+.yl-steps li > span:last-child { padding-top: 0.2rem; }
+.yl-steps li.is-now > span:first-child { background: var(--yl-sun); }
+.yl-steps li.is-done > span:first-child { background: var(--yl-mint); }
+.yl-steps li.is-done { color: var(--muted-ink); }
+.yl-steps li.is-done > span:first-child { color: var(--ink); }
+
+.yl-pad, .yl-pond, .yl-sky, .yl-tray { position: relative; overflow: hidden; border: 3px solid var(--ink); border-radius: 20px; box-shadow: 5px 5px 0 var(--ink); }
+.yl-pad { background: #fffdf6; max-width: 640px; }
+.yl-pad.is-won { box-shadow: 5px 5px 0 var(--spruce); }
+.yl-pad-hint { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 0.4rem; font-weight: 700; color: var(--muted-ink); pointer-events: none; }
+.yl-guess { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; min-height: 46px; padding: 0 0.8rem; overflow: hidden; border: 3px solid var(--ink); border-radius: 12px; background: #fff; }
+.yl-guess-bar { position: absolute; inset: 0; transform-origin: left; background: var(--yl-sun); transition: transform 220ms cubic-bezier(.2,.7,.2,1); }
+.yl-guess-bar.is-target { background: var(--yl-mint); }
+
+.yl-pond { background: #bfe0ea; }
+.yl-pond.is-placing canvas { cursor: crosshair; }
+.yl-pond-note { position: absolute; left: 12px; right: 12px; top: 12px; width: fit-content; padding: 0.35em 0.8em; border: 3px solid var(--ink); border-radius: 12px; background: #fff; font-weight: 700; line-height: 1.35; }
+.yl-bars { display: grid; grid-template-columns: repeat(14, 1fr); gap: 4px; height: 64px; align-items: end; margin-top: 0.4rem; border-bottom: 3px solid var(--ink); }
+.yl-bars > span { height: 100%; transform-origin: bottom; background: rgba(20,24,26,.12); border-radius: 3px 3px 0 0; transition: transform 380ms cubic-bezier(.2,.7,.2,1); }
+.yl-bars > span.is-on { background: var(--yl-coral); }
+
+.yl-sky { background: #12181d; }
+.yl-sum { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.yl-slot { display: inline-grid; place-items: center; min-height: 56px; min-width: 7.5rem; padding: 0 0.9rem; border: 3px dashed var(--ink); border-radius: 14px; font-weight: 700; color: var(--muted-ink); background: rgba(255,255,255,.6); }
+.yl-slot.is-full { border-style: solid; background: #fff; color: var(--ink); font-weight: 850; font-size: 1.2rem; box-shadow: 3px 3px 0 var(--ink); }
+.yl-slot--out.is-full { background: var(--yl-sun); }
+.yl-late { animation: yl-pop 360ms 1150ms cubic-bezier(.2,.7,.2,1) both; }
+.yl-quest { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.25em 0.7em; border: 2.5px dashed var(--ink); border-radius: 999px; font-weight: 700; }
+.yl-quest.is-found { border-style: solid; background: var(--yl-mint); animation: yl-pop 360ms cubic-bezier(.2,.7,.2,1) both; }
+.yl-chip.is-hint { outline: 4px solid var(--yl-coral); outline-offset: 2px; }
+.yl-lean { width: 100%; border-collapse: separate; border-spacing: 0 6px; table-layout: fixed; }
+.yl-lean thead th { font-weight: 800; }
+.yl-lean tbody th { text-align: center; font-weight: 700; padding: 0 0.4rem; overflow-wrap: anywhere; line-height: 1.2; }
+.yl-lean td, .yl-lean thead th { width: 36%; }
+.yl-lean-bar { display: flex; align-items: center; min-width: 3.2rem; height: 34px; padding: 0 0.5rem; border: 3px solid var(--ink); border-radius: 0 10px 10px 0; background: var(--yl-sky); font-size: 0.95rem; }
+.yl-lean-bar.is-left { margin-left: auto; justify-content: flex-end; border-radius: 10px 0 0 10px; background: var(--yl-coral); }
+
+.yl-tray { background: #2a2320; }
+.yl-hero-tray canvas { border: 3px solid var(--ink); border-radius: 20px; box-shadow: 6px 6px 0 var(--ink); transition: transform 180ms ease-out; }
+.yl-hero-tray:hover canvas { transform: rotate(-1deg) translateY(-3px); }
+.yl-album { width: 100%; height: auto; aspect-ratio: 1; border: 2px solid var(--ink); border-radius: 6px; background: #fffdf6; }
+.yl-album.is-match { outline: 4px solid var(--yl-coral); outline-offset: 1px; }
+
+.yl-mini { display: block; width: 100%; aspect-ratio: 16 / 9; border-bottom: 3px solid var(--ink); background: #fffdf6; }
+.yl-mini-draw path { stroke-dasharray: 1; animation: yl-mini-draw 6s ease-in-out infinite; }
+.yl-mini-draw path:nth-child(2) { animation-delay: 0.7s; }
+.yl-mini-draw path:nth-child(3) { animation-delay: 1s; }
+.yl-mini-draw path:nth-child(4) { animation-delay: 1.3s; }
+.yl-mini-bars rect:last-child { transform: scaleX(var(--s)); animation: yl-mini-bar 6s 0.4s ease-in-out infinite; }
+.yl-mini-sail { offset-rotate: auto; animation: yl-mini-sail 3s linear infinite; }
+.yl-mini-sail.is-road { animation-duration: 5.4s; }
+.yl-mini-link path { stroke-dasharray: 1; animation: yl-mini-link 5s ease-in-out infinite; }
+.yl-mini-link path.is-last { animation-delay: 0.5s; }
+.yl-mini-pop { transform-box: fill-box; transform-origin: center; animation: yl-mini-pop 5s 0.9s ease-in-out infinite both; }
+@keyframes yl-mini-draw { 0% { stroke-dashoffset: 1; } 34%, 86% { stroke-dashoffset: 0; opacity: 1; } 96%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes yl-mini-bar { 0% { transform: scaleX(0.12); } 34%, 86% { transform: scaleX(var(--s)); } 100% { transform: scaleX(0.12); } }
+@keyframes yl-mini-sail { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+@keyframes yl-mini-link { 0% { stroke-dashoffset: 1; } 22%, 86% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes yl-mini-pop { 0%, 10% { opacity: 0; transform: scale(0.6); } 20% { opacity: 1; transform: scale(1.08); } 26%, 76% { opacity: 1; transform: none; } 88%, 100% { opacity: 0; transform: none; } }
+
+.yl-inside { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 0.75rem; }
+.yl-inside > span { display: grid; justify-items: center; gap: 0.2rem; width: 168px; font-size: 0.9rem; font-weight: 700; line-height: 1.25; }
+.yl-inside svg { width: 160px; height: 100px; border: 3px solid var(--ink); border-radius: 12px; background: #fff; }
+.yl-inside.is-on .yl-inside-ball { animation: yl-inside-ball 1.86s linear infinite; }
+.yl-inside.is-on .yl-inside-dot { animation: yl-drop 420ms cubic-bezier(.2,.7,.2,1) both; transform-box: fill-box; transform-origin: center; }
+.yl-inside.is-on .yl-inside-line { stroke-dasharray: 1; animation: yl-draw 700ms 900ms ease-out both; }
+.yl-inside.is-on .yl-inside-new { animation: yl-fade 400ms 1500ms ease-out both; }
+@keyframes yl-inside-ball { from { transform: translateX(0); } to { transform: translateX(132px); } }
+.yl-zone { animation: yl-zone 260ms ease-out both; }
+@keyframes yl-zone { from { opacity: 0; } to { opacity: 0.32; } }
+.yl-search { transform-box: fill-box; transform-origin: center; animation: yl-search 900ms cubic-bezier(.3,.6,.3,1) both; }
+@keyframes yl-search { from { transform: scale(0.05); } to { transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .yl-mini-draw path, .yl-mini-bars rect:last-child, .yl-mini-link path, .yl-mini-pop, .yl-late, .yl-quest.is-found,
+  .yl-inside.is-on .yl-inside-ball, .yl-inside.is-on .yl-inside-dot, .yl-inside.is-on .yl-inside-line, .yl-inside.is-on .yl-inside-new, .yl-zone, .yl-search { animation: none !important; }
+  .yl-mini-sail { animation-play-state: paused !important; }
+  .yl-guess-bar, .yl-bars > span, .yl-hero-tray canvas { transition: none !important; }
+  .yl-hero-tray:hover canvas { transform: none; }
+}
+
+
 /* Printing activity sheets and the passport: only the print root, nothing else. */
 #yl-print-root { display: none; }
 .yl-sheet-lines { display: none; }

@@ -66,6 +66,8 @@ function Board({ examples, probe, onTap, tapLabel }: { examples: Labelled[]; pro
     }
     return out;
   }, [examples, both]);
+  // The zones spread out from the example that was just added, so you can see the machine change its mind.
+  const newest = examples[examples.length - 1];
   const svgRef = useRef<SVGSVGElement>(null);
   const tap = (e: React.PointerEvent<SVGSVGElement>) => {
     if (!onTap || !svgRef.current) return;
@@ -86,8 +88,12 @@ function Board({ examples, probe, onTap, tapLabel }: { examples: Labelled[]; pro
           <svg ref={svgRef} viewBox="0 0 100 100" className={`w-full aspect-square rounded-[12px] border-[3px] border-ink bg-[var(--paper)] ${onTap ? "cursor-crosshair touch-manipulation" : ""}`} onPointerDown={onTap ? tap : undefined}
             role="img" aria-label={t(`The robot's board: ${examples.length} examples. Green zone means apple, pink zone means not an apple.`, `Le tableau du robot : ${examples.length} exemples. Zone verte : pomme; zone rose : pas une pomme.`)}>
             {cells.map((c, k) => (
-              <rect key={k} x={6 + c.x * 88} y={6 + (1 - c.y - 1 / 22) * 88} width={88 / 22 + 0.2} height={88 / 22 + 0.2} fill={c.apple ? "var(--yl-mint)" : "var(--yl-coral)"} opacity="0.32" />
+              <rect key={`${k}-${examples.length}-${c.apple}`} className="yl-zone" style={{ animationDelay: `${Math.round(Math.hypot(c.x - newest.x, c.y - newest.y) * 520)}ms` }} x={6 + c.x * 88} y={6 + (1 - c.y - 1 / 22) * 88} width={88 / 22 + 0.2} height={88 / 22 + 0.2} fill={c.apple ? "var(--yl-mint)" : "var(--yl-coral)"} opacity="0.32" />
             ))}
+            {probe?.near && (
+              // it looks outwards in every direction until it meets something it was shown
+              <circle key={`ring-${probe.f.id}`} className="yl-search" cx={px(probe.f.x)} cy={py(probe.f.y)} r={Math.hypot(px(probe.f.x) - px(probe.near.x), py(probe.f.y) - py(probe.near.y))} fill="var(--signal)" fillOpacity="0.16" stroke="var(--ink)" strokeWidth="0.8" strokeDasharray="2 1.6" />
+            )}
             {probe?.near && (
               <line className="yl-draw" pathLength={1} x1={px(probe.f.x)} y1={py(probe.f.y)} x2={px(probe.near.x)} y2={py(probe.near.y)} stroke="var(--ink)" strokeWidth="1.4" strokeDasharray="1" />
             )}

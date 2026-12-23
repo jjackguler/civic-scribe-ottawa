@@ -12,7 +12,7 @@ import {
   AlarmClock, ArrowLeft, ArrowRight, ArrowUpRight, BookOpen, Bot, BrainCircuit, Calculator, ChefHat, Clapperboard, Compass,
   Eye, GraduationCap, HandHeart, HeartHandshake, Images, Keyboard, Languages, Lightbulb, Lock, Mail, Map as MapIcon,
   MessageSquareText, Mic, Microwave, Palette, Puzzle, RotateCcw, Scale, ScanFace, SearchCheck, ShieldCheck, Sparkles,
-  Stamp as StampIcon, Thermometer, TrafficCone, Users, WandSparkles, Workflow, House, Gamepad2, CloudSun, CircleDot, Camera, type LucideIcon,
+  Stamp as StampIcon, Thermometer, TrafficCone, Users, WandSparkles, Workflow, House, Gamepad2, CloudSun, CircleDot, Camera, Grip, Orbit, Pencil, Sailboat, type LucideIcon,
 } from "lucide-react";
 import { PageShell } from "@/components/PageShell";
 import { useLocale } from "@/lib/locale-context";
@@ -37,7 +37,7 @@ export const ICONS: Record<string, LucideIcon> = {
 export const ACTIVITY_ICON: Record<ActivityId, LucideIcon> = {
   "ai-or-not": SearchCheck, "teach-the-machine": BrainCircuit, "spot-the-fake": Eye, "prompt-kitchen": ChefHat,
   "fair-or-unfair": Scale, "next-word": MessageSquareText, "privacy-check": Lock, "chatbot-rules": Workflow, "career-paths": Compass,
-  "claim-check": ShieldCheck,
+  "claim-check": ShieldCheck, "doodle-guess": Pencil, "paper-fleet": Sailboat, "word-mixer": Orbit, "from-static": Grip,
 };
 
 export const toneClass = (t: Tone) => `yl-tone-${t}`;
@@ -425,7 +425,7 @@ export function YoungLabBand({ editorial = false }: { editorial?: boolean } = {}
         <div className="lg:col-span-5">
           <p className="kicker">{t("Young Lab · for classrooms", "Jeune Labo · pour la classe")}</p>
           <h2 id="young-band-title" className="hl text-[1.9rem] sm:text-[2.3rem] leading-[1.08] mt-2">
-            {t("How does AI work? Nine games that show it", "Comment marche l'IA? Neuf jeux pour le montrer")}
+            {t(`How does AI work? ${ACTIVITIES.length} games that show it`, `Comment marche l'IA? ${ACTIVITIES.length} jeux pour le montrer`)}
           </h2>
           <p className="font-serif text-[1.08rem] leading-relaxed text-muted-ink mt-3 max-w-[36rem]">
             {t("For ages 8 to 17: sort, teach a machine, spot fakes, build a bot. No account, and nothing typed ever leaves the device.", "Pour les 8 à 17 ans : trier, entraîner une machine, repérer les faux, bâtir un robot. Pas de compte, et rien de ce qu'on écrit ne quitte l'appareil.")}
@@ -463,7 +463,7 @@ export function YoungLabBand({ editorial = false }: { editorial?: boolean } = {}
               {t("How does AI work? Play and find out.", "Comment marche l'IA? Joue et découvre-le.")}
             </h2>
             <p className="mt-3 text-[1.1rem] leading-relaxed max-w-[36rem]">
-              {t("Nine games for ages 8 to 17: sort, teach a machine, spot fakes, build a bot. No account, and nothing typed ever leaves the device.", "Neuf jeux pour les 8 à 17 ans : trier, entraîner une machine, repérer les faux, bâtir un robot. Pas de compte, et rien de ce qu'on écrit ne quitte l'appareil.")}
+              {t(`${ACTIVITIES.length} games for ages 8 to 17: sort, teach a machine, spot fakes, build a bot. No account, and nothing typed ever leaves the device.`, `${ACTIVITIES.length} jeux pour les 8 à 17 ans : trier, entraîner une machine, repérer les faux, bâtir un robot. Pas de compte, et rien de ce qu'on écrit ne quitte l'appareil.`)}
             </p>
             <div className="mt-5 flex flex-wrap items-center gap-3">
               <Link to="/labs/young" className="yl-btn yl-btn--ink">{t("Open Young Lab", "Ouvrir le Jeune Labo")} <ArrowRight className="h-5 w-5" aria-hidden="true" /></Link>
@@ -499,7 +499,7 @@ export function YoungLabCard() {
       <span className="min-w-0">
         <span className="block font-bold text-[0.95rem]">{t("For ages 8 to 17, and their grown-ups", "Pour les 8 à 17 ans, et leurs adultes")}</span>
         <span className="block yl-title text-[1.8rem] sm:text-[2.1rem] leading-[1.05] mt-1">{t("Young Lab: learn AI by playing", "Jeune Labo : apprendre l'IA en jouant")}</span>
-        <span className="block mt-2 text-[1.05rem] leading-relaxed">{t("Nine in-browser games, a stamp passport and printable sheets for class. No account, no data collected.", "Neuf jeux dans le navigateur, un passeport de tampons et des fiches à imprimer pour la classe. Pas de compte, aucune donnée recueillie.")}</span>
+        <span className="block mt-2 text-[1.05rem] leading-relaxed">{t(`${ACTIVITIES.length} in-browser games, a stamp passport and printable sheets for class. No account, no data collected.`, `${ACTIVITIES.length} jeux dans le navigateur, un passeport de tampons et des fiches à imprimer pour la classe. Pas de compte, aucune donnée recueillie.`)}</span>
       </span>
       <span className="yl-btn yl-btn--ink justify-self-start">{t("Open Young Lab", "Ouvrir le Jeune Labo")} <ArrowRight className="h-5 w-5" aria-hidden="true" /></span>
     </Link>

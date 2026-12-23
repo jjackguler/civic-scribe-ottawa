@@ -3,6 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Clock, Copy, FileText, MessageCircle, MonitorPlay, Pencil, Share2, Sparkles } from "lucide-react";
 import { ACTIVITY_ICON, SafetyPromise, YoungCrumbs, YoungShell, toneClass, useT } from "@/components/YoungLab";
 import { LabGuide } from "@/components/young/LabGuide";
+import { ClassChallenge } from "@/components/young/ClassChallenge";
 import { SITE } from "@/lib/site";
 import { absUrl, publisherRef, seoHead } from "@/lib/seo";
 import { GROUP, byGroup, type Activity } from "@/lib/young-lab";
@@ -111,7 +112,7 @@ function Classroom() {
           <ol className="mt-5 grid gap-4 md:grid-cols-3">
             {[
               { n: 1, icon: MonitorPlay, en: "Pick a game", fr: "Choisissez un jeu", den: "Start with lesson 1 below. Each game is 5 to 12 minutes of play.", dfr: "Commencez par la leçon 1 ci-dessous. Chaque jeu dure de 5 à 12 minutes." },
-              { n: 2, icon: Share2, en: "Share one link", fr: "Partagez un lien", den: "Put it on the board, or copy the student link into Nearpod, Google Classroom or Teams.", dfr: "Affichez-le au tableau, ou collez le lien élève dans Nearpod, Google Classroom ou Teams." },
+              { n: 2, icon: Share2, en: "Share one link", fr: "Partagez un lien", den: "Put it on the board (the newest games have a Big screen button), or copy the student link into Nearpod, Google Classroom or Teams.", dfr: "Affichez-le au tableau (les nouveaux jeux ont un bouton Grand écran), ou collez le lien élève dans Nearpod, Google Classroom ou Teams." },
               { n: 3, icon: MessageCircle, en: "Talk about it", fr: "Discutez-en", den: "The lesson sheet has questions and a paper version. No screens needed.", dfr: "La fiche de leçon contient des questions et une version papier. Sans écran." },
             ].map(s => (
               <li key={s.n} className="yl-card bg-white p-5 flex gap-4 items-start">
@@ -125,9 +126,11 @@ function Classroom() {
           </ol>
         </section>
 
+        <ClassChallenge />
+
         <section aria-labelledby="unit">
-          <h2 id="unit" className="yl-title text-[1.9rem] sm:text-[2.3rem] leading-tight">{t("A five-lesson unit for ages 8 to 12", "Une unité de cinq leçons pour les 8 à 12 ans")}</h2>
-          <p className="mt-1 text-[1.05rem] max-w-[46rem]">{t("Play them in this order: what AI is, how it learns, how to spot fakes, how to ask it well, and whether it's fair.", "Jouez-les dans cet ordre : ce qu'est l'IA, comment elle apprend, repérer les faux, bien lui demander, et est-ce juste.")}</p>
+          <h2 id="unit" className="yl-title text-[1.9rem] sm:text-[2.3rem] leading-tight">{t("A seven-lesson unit for ages 8 to 12", "Une unité de sept leçons pour les 8 à 12 ans")}</h2>
+          <p className="mt-1 text-[1.05rem] max-w-[46rem]">{t("Play them in this order: what AI is, how it learns, how to spot fakes, how to ask it well, whether it's fair, what it sees, and what happens when we reward the wrong thing.", "Jouez-les dans cet ordre : ce qu'est l'IA, comment elle apprend, repérer les faux, bien lui demander, est-ce juste, ce qu'elle voit, et ce qui arrive quand on récompense la mauvaise chose.")}</p>
           <ol className="mt-6 grid gap-5">
             {explorers.map((a, n) => <LessonRow key={a.id} a={a} step={n + 1} />)}
           </ol>

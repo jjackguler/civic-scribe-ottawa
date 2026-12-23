@@ -61,6 +61,33 @@ function shuffle<T>(xs: T[]): T[] {
   return a;
 }
 
+/**
+ * What happens inside, in two seconds. Fixed rule: the same ball takes the same path every time.
+ * Learned: many examples settle into two groups, a line grows between them, and a new one gets a best guess.
+ */
+function Inside({ kind, on }: { kind: Answer; on: boolean }) {
+  const { t } = useT();
+  const learned = [[24, 20], [40, 34], [18, 46], [52, 18], [34, 56], [60, 38], [104, 62], [122, 44], [132, 70], [96, 80], [118, 84], [142, 52]];
+  return (
+    <span className={`yl-inside ${on ? "is-on" : ""}`} aria-hidden="true">
+      {kind !== "ai" && (
+        <span><svg viewBox="0 0 160 100">
+          <path d="M14 50 H52 M96 50 H146" fill="none" stroke="var(--ink)" strokeWidth="4" strokeLinecap="round" />
+          <rect x="52" y="28" width="44" height="44" rx="8" fill="var(--yl-sun)" stroke="var(--ink)" strokeWidth="4" /><path d="M64 42 h20 M64 50 h20 M64 58 h12" stroke="var(--ink)" strokeWidth="3.5" strokeLinecap="round" />
+          {[0, 1, 2].map(i => <circle key={i} r="7" cx="14" cy="50" fill="var(--yl-coral)" stroke="var(--ink)" strokeWidth="3" className="yl-inside-ball" style={{ animationDelay: `${i * 0.62}s` }} />)}
+        </svg>{t("same way every time", "toujours le même chemin")}</span>
+      )}
+      {kind !== "no" && (
+        <span><svg viewBox="0 0 160 100">
+          {learned.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="6" fill={i < 6 ? "var(--yl-sky)" : "var(--yl-coral)"} stroke="var(--ink)" strokeWidth="2.6" className="yl-inside-dot" style={{ animationDelay: `${i * 0.07}s` }} />)}
+          <path pathLength={1} d="M96 6 Q70 52 64 96" fill="none" stroke="var(--ink)" strokeWidth="4" strokeLinecap="round" className="yl-inside-line" />
+          <text x="86" y="40" fontFamily="var(--font-display)" fontWeight="900" fontSize="26" fill="var(--ink)" className="yl-inside-new">?</text>
+        </svg>{t("learned from many examples", "appris de beaucoup d'exemples")}</span>
+      )}
+    </span>
+  );
+}
+
 type Phase = "levels" | "play" | "levelDone" | "done";
 
 export function AiOrNot() {
@@ -218,6 +245,7 @@ export function AiOrNot() {
                 {right ? t("You got it!", "Bravo!") : t("Not quite", "Pas tout à fait")}
               </span>
               <p className="yl-title text-[1.6rem] sm:text-[2rem] leading-tight mt-4">{pick(item.name)}: {verdict(keyOf(item))}</p>
+              <Inside kind={keyOf(item)} on={flipped} />
               <p className="mt-3 text-[1.1rem] leading-relaxed max-w-[30rem]">{pick(item.why)}</p>
             </div>
           </div>

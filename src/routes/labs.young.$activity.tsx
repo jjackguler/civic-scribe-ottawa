@@ -16,6 +16,10 @@ const GAMES: Record<ActivityId, ComponentType> = {
   "privacy-check": lazy(() => import("@/components/young/PrivacyCheck").then(m => ({ default: m.PrivacyCheck }))),
   "chatbot-rules": lazy(() => import("@/components/young/ChatbotRules").then(m => ({ default: m.ChatbotRules }))),
   "career-paths": lazy(() => import("@/components/young/Careers").then(m => ({ default: m.Careers }))),
+  "doodle-guess": lazy(() => import("@/components/young/DoodleGuess").then(m => ({ default: m.DoodleGuess }))),
+  "paper-fleet": lazy(() => import("@/components/young/PaperFleet").then(m => ({ default: m.PaperFleet }))),
+  "word-mixer": lazy(() => import("@/components/young/WordMixer").then(m => ({ default: m.WordMixer }))),
+  "from-static": lazy(() => import("@/components/young/FromStatic").then(m => ({ default: m.FromStatic }))),
   "claim-check": lazy(() => import("@/components/young/ClaimCheck").then(m => ({ default: m.ClaimCheck }))),
 };
 

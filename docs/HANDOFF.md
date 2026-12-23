@@ -6,6 +6,25 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Young Lab: four animated games (23 Dec 2026, branch `claude/young-lab-new-games`)
+- Owner: "make Young Lab more animated and creative, extend it, adapt what is trending or make our own; schools
+  use it". 14 games now. Each new one runs a real, small AI in the page (no server, no accounts, nothing typed or
+  drawn is sent, no generated images), so what children see is the thing itself and not an acted-out animation.
+  - `doodle-guess` (8 to 12): a network guesses the drawing live and shows the 28 x 28 squares it sees. Classroom
+    trend behind it: Google's Quick, Draw!. Ours adds "which part convinced it?" and "fool it".
+  - `paper-fleet` (8 to 12): 36 boats learn by trial and error; the class picks the reward and sees it backfire
+    (our version of the boat race in OpenAI's "Faulty reward functions", 2016).
+  - `word-mixer` (13 to 17): add two words on a real word map (trend: Infinite Craft), then find the habits in it.
+  - `from-static` (13 to 17): a picture climbs out of static; copies versus two-tailed fish (after Kamb and Ganguli,
+    arXiv 2412.20292).
+- Code: engines in `src/lib/young/*.ts` (pure, no React), games in `src/components/young/`, `Stage.tsx` has the shared
+  canvas, "Big screen for class" and card-saving pieces. Data files are made by `scripts/young-lab/build-data.py`.
+- `scripts/young-lab-test.ts` runs in Production checks: if a change stops a game from doing what its page says, CI fails.
+- "Today's class challenge" (`src/lib/young/challenges.ts`) changes once a day by date; no timer, no streak.
+- AI or not? now shows what happens inside (fixed path versus learned dots); Teach the machine shows the search and
+  the zones changing. Fixed: Chatbot rules crashed when a rule was removed while a test was running.
+- Drawings: Quick, Draw! dataset (Google, CC BY 4.0). Word map: GloVe (Stanford, public domain licence). Credits are on the pages.
+
 ## Catch-up target (19 Dec 2026)
 - Owner's yes: `newsroom/DIRECTIVES.md` Daily target has `temporary max: 15` `until: 2026-12-22T00:00Z`
   (21 Dec, 7 PM Toronto) to fill the 15-19 Dec gap on the expiring API credit. After that the normal
