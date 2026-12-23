@@ -1,0 +1,34 @@
+name: Look check (temporary)
+on:
+  push:
+    branches: [claude/front-stack-look-check]
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: mkdir -p out && (npx tsc --noEmit > out/tsc.txt 2>&1; wc -l out/tsc.txt)
+      - run: npm install --no-save --no-audit --no-fund --prefix /tmp/jd jsdom && node scripts/look-check/run.mjs 2>&1 | tee out/clicks.txt || true
+      - run: npm run build > out/build.txt 2>&1 || (tail -40 out/build.txt; exit 1)
+      - run: node scripts/prepare-brief-preview.mjs
+      - name: Serve the build and save the pages as HTML
+        run: |
+          (npx wrangler dev --local --port 8787 --config .output/server/wrangler.json > out/serve.txt 2>&1 &)
+          for i in $(seq 1 40); do curl -sf -o /dev/null http://localhost:8787/ && break; sleep 1; done
+          sleep 12
+          save() { curl -s -m 40 -w "$1 %{http_code} %{size_download} %{time_total}\n" -o "out/$1.html" "http://localhost:8787$2" | tee -a out/codes.txt; }
+          save home / ; save home2 / ; save home-fr /fr ; save article /article/mars-rover-ai-route-digital-twin ; save article-fr /fr/article/mars-ia-trajet-jumeau-numerique
+          save article2 /article/transluce-chatbot-safety-testing-barriers ; save news /news ; save quiz /quiz ; save labs /labs ; save young /labs/young ; save about /about ; save originals /originals ; save sirjack /sir-jack ; save canada /canada ; save saved /saved
+          mkdir -p out/assets && cp .output/public/assets/*.css out/assets/ ; cp .output/public/assets/*.woff2 out/assets/ || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: look
+          path: out
