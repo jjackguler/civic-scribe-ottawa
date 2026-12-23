@@ -360,7 +360,7 @@ test("the repository's directives file reads cleanly", () => {
   assert.deepEqual(DIR_NOW.warnings, []);
   assert.ok(DIR.focus.length >= 3 && DIR.focus[0].keywords.includes("Canada"), JSON.stringify(DIR.focus[0]));
   assert.ok(DIR.banned.length >= 1);
-  assert.deepEqual(DIR.target, { min: 3, max: 5 });
+  assert.deepEqual(DIR.target, { min: 1, max: 3 });
   assert.equal(DIR.brief.on, true);
   assert.equal(DIR.brief.title.en, "Canadian AI Brief");
   assert.deepEqual([DIR.brief.fromHour, DIR.brief.toHour, DIR.brief.minStories, DIR.brief.maxStories], [6, 11, 3, 6]);
