@@ -22,7 +22,7 @@ w.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListen
 w.console.error = (...a) => errors.push(a.map(String).join(" ").slice(0, 300)); w.addEventListener("error", e => errors.push("error: " + e.message));
 w.eval(r.outputFiles[0].text);
 const wait = ms => new Promise(f => setTimeout(f, ms)), $ = s => w.document.querySelector(s), $$ = s => [...w.document.querySelectorAll(s)];
-const ok = (n, v) => console.log(v ? "ok  " : "FAIL", n);
+const seen = {}; const save = () => writeFileSync("out/clicks.json", JSON.stringify(seen)); const ok = (n, v) => { seen[n] = !!v; save(); console.log(v ? "ok  " : "FAIL", n); };
 const click = el => el.dispatchEvent(new w.MouseEvent("click", { bubbles: true, cancelable: true }));
 const btn = t => $$("button").find(b => b.textContent.trim() === t);
 await wait(300);
@@ -48,5 +48,5 @@ click($$(".lk-pen")[0]); await wait(40); ok("clipping on the front", $(".lk-clip
 click(btn("News to me")); await wait(40); ok("learned", $(".lk-mine").textContent.includes("1 new thing"));
 for (let i = 0; i < 3; i++) { click($(".lk-opt")); await wait(60); click($(".lk-why button")); await wait(60); }
 ok("daily stamp", $$(".lk-week .is-done").length === 1 && $(".lk-big").textContent.includes("of 3"));
-console.log("errors", JSON.stringify([...new Set(errors)], null, 1));
+ok("no page errors", errors.length === 0); console.log("errors", JSON.stringify([...new Set(errors)], null, 1));
 process.exit(0);

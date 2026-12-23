@@ -16,7 +16,7 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: mkdir -p out && (npx tsc --noEmit > out/tsc.txt 2>&1; wc -l out/tsc.txt)
       - run: npm install --no-save --no-audit --no-fund --prefix /tmp/jd jsdom && node scripts/look-check/run.mjs 2>&1 | tee out/clicks.txt || true
-      - run: npm run build > out/build.txt 2>&1 || (tail -40 out/build.txt; exit 1)
+      - run: npm run build
       - run: node scripts/prepare-brief-preview.mjs
       - name: Serve the build and save the pages as HTML
         run: |
@@ -27,8 +27,210 @@ jobs:
           save home / ; save home2 / ; save home-fr /fr ; save article /article/mars-rover-ai-route-digital-twin ; save article-fr /fr/article/mars-ia-trajet-jumeau-numerique
           save article2 /article/transluce-chatbot-safety-testing-barriers ; save news /news ; save quiz /quiz ; save labs /labs ; save young /labs/young ; save about /about ; save originals /originals ; save sirjack /sir-jack ; save canada /canada ; save saved /saved
           mkdir -p out/assets && cp .output/public/assets/*.css out/assets/ ; cp .output/public/assets/*.woff2 out/assets/ || true
-      - uses: actions/upload-artifact@v4
+      - name: "types src/components/look/StoryStack"
         if: always()
-        with:
-          name: look
-          path: out
+        run: "! grep -F 'src/components/look/StoryStack' out/tsc.txt"
+      - name: "types src/components/look/YourPage"
+        if: always()
+        run: "! grep -F 'src/components/look/YourPage' out/tsc.txt"
+      - name: "types src/components/look/DailyThree"
+        if: always()
+        run: "! grep -F 'src/components/look/DailyThree' out/tsc.txt"
+      - name: "types src/components/look/OpenQuestions"
+        if: always()
+        run: "! grep -F 'src/components/look/OpenQuestions' out/tsc.txt"
+      - name: "types src/components/look/BigNumber"
+        if: always()
+        run: "! grep -F 'src/components/look/BigNumber' out/tsc.txt"
+      - name: "types src/components/look/Bands"
+        if: always()
+        run: "! grep -F 'src/components/look/Bands' out/tsc.txt"
+      - name: "types src/components/look/ThirtySeconds"
+        if: always()
+        run: "! grep -F 'src/components/look/ThirtySeconds' out/tsc.txt"
+      - name: "types src/components/look/Photo"
+        if: always()
+        run: "! grep -F 'src/components/look/Photo' out/tsc.txt"
+      - name: "types src/lib/look-store"
+        if: always()
+        run: "! grep -F 'src/lib/look-store' out/tsc.txt"
+      - name: "types src/lib/newsroom.ts"
+        if: always()
+        run: "! grep -F 'src/lib/newsroom.ts' out/tsc.txt"
+      - name: "types src/lib/theme"
+        if: always()
+        run: "! grep -F 'src/lib/theme' out/tsc.txt"
+      - name: "types src/routes/index"
+        if: always()
+        run: "! grep -F 'src/routes/index' out/tsc.txt"
+      - name: "types src/components/NewsroomArticle"
+        if: always()
+        run: "! grep -F 'src/components/NewsroomArticle' out/tsc.txt"
+      - name: "types src/components/Si"
+        if: always()
+        run: "! grep -F 'src/components/Si' out/tsc.txt"
+      - name: "types src/components/ViralCheck"
+        if: always()
+        run: "! grep -F 'src/components/ViralCheck' out/tsc.txt"
+      - name: "types src/components/Motion"
+        if: always()
+        run: "! grep -F 'src/components/Motion' out/tsc.txt"
+      - name: "types src/components/EightyEight"
+        if: always()
+        run: "! grep -F 'src/components/EightyEight' out/tsc.txt"
+      - name: "types src/routes/__root"
+        if: always()
+        run: "! grep -F 'src/routes/__root' out/tsc.txt"
+      - name: "click three cards, top one live"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "three cards, top one live"
+      - name: "click eight left"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "eight left"
+      - name: "click seven left"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "seven left"
+      - name: "click kept goes to Saved"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "kept goes to Saved"
+      - name: "click undo"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "undo"
+      - name: "click a short drag keeps the card"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "a short drag keeps the card"
+      - name: "click swipe left skips"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "swipe left skips"
+      - name: "click swipe right keeps"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "swipe right keeps"
+      - name: "click the end"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "the end"
+      - name: "click dealt again"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "dealt again"
+      - name: "click four open questions"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "four open questions"
+      - name: "click bar lifts"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "bar lifts"
+      - name: "click follow shows on top"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "follow shows on top"
+      - name: "click number"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "number"
+      - name: "click another number"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "another number"
+      - name: "click clipping on the front"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "clipping on the front"
+      - name: "click learned"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "learned"
+      - name: "click daily stamp"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "daily stamp"
+      - name: "click no page errors"
+        if: always()
+        run: node -e 'process.exit(JSON.parse(require("fs").readFileSync("out/clicks.json"))[process.argv[1]]?0:1)' "no page errors"
+      - name: "page home has lk-sc"
+        if: always()
+        run: |
+          grep -qF 'lk-sc' out/home.html
+      - name: "page home has lk-num-h"
+        if: always()
+        run: |
+          grep -qF 'lk-num-h' out/home.html
+      - name: "page home has lk-jack"
+        if: always()
+        run: |
+          grep -qF 'lk-jack' out/home.html
+      - name: "page home has lk-ca"
+        if: always()
+        run: |
+          grep -qF 'lk-ca' out/home.html
+      - name: "page home has lk-vir"
+        if: always()
+        run: |
+          grep -qF 'lk-vir' out/home.html
+      - name: "page home has lk-grid"
+        if: always()
+        run: |
+          grep -qF 'lk-grid' out/home.html
+      - name: "page home has lk-open"
+        if: always()
+        run: |
+          grep -qF 'lk-open' out/home.html
+      - name: "page home has id='daily'"
+        if: always()
+        run: |
+          grep -qF 'id="daily"' out/home.html
+      - name: "page home has lk-reel"
+        if: always()
+        run: |
+          grep -qF 'lk-reel' out/home.html
+      - name: "page home has Worth your coffee"
+        if: always()
+        run: |
+          grep -qF 'Worth your coffee' out/home.html
+      - name: "page article has lk-art"
+        if: always()
+        run: |
+          grep -qF 'lk-art' out/article.html
+      - name: "page article has lk-thirty"
+        if: always()
+        run: |
+          grep -qF 'lk-thirty' out/article.html
+      - name: "page article has lk-listen"
+        if: always()
+        run: |
+          grep -qF 'lk-listen' out/article.html
+      - name: "page article has lk-box"
+        if: always()
+        run: |
+          grep -qF 'lk-box' out/article.html
+      - name: "page article has 456"
+        if: always()
+        run: |
+          grep -qF '456' out/article.html
+      - name: "page article-fr has En 30 secondes"
+        if: always()
+        run: |
+          grep -qF 'En 30 secondes' out/article-fr.html
+      - name: "page article-fr has lk-art"
+        if: always()
+        run: |
+          grep -qF 'lk-art' out/article-fr.html
+      - name: "page home-fr has nouvelles, et c"
+        if: always()
+        run: |
+          grep -qF 'nouvelles, et c' out/home-fr.html
+      - name: "page news has lk-foot"
+        if: always()
+        run: |
+          grep -qF 'lk-foot' out/news.html
+      - name: "page quiz has lk-foot"
+        if: always()
+        run: |
+          grep -qF 'lk-foot' out/quiz.html
+      - name: "page labs has lk-foot"
+        if: always()
+        run: |
+          grep -qF 'lk-foot' out/labs.html
+      - name: "page about has lk-foot"
+        if: always()
+        run: |
+          grep -qF 'lk-foot' out/about.html
+      - name: "page canada has lk-foot"
+        if: always()
+        run: |
+          grep -qF 'lk-foot' out/canada.html
+      - name: "all pages answer 200"
+        if: always()
+        run: |
+          cat out/codes.txt; ! grep -v ' 200 ' out/codes.txt
