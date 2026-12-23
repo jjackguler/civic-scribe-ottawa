@@ -11,6 +11,7 @@ import brandFont from "@/assets/bodoni-moda-brand.woff.asset.json";
 import { LocaleProvider } from "@/lib/locale-context";
 import { MobileRuntime } from "@/components/MobileApp";
 import mobileCss from "../mobile.css?url";
+import lookCss from "../look.css?url";
 import { SITE } from "@/lib/site";
 import { ADSENSE_CLIENT } from "@/lib/ads";
 import { isFrPath } from "@/lib/seo";
@@ -80,7 +81,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       // Fallbacks; every page sets its own through seoHead().
       { title: `${SITE.name} — ${SITE.tagline.en}` },
       { name: "description", content: SITE.tagline.en },
-      { name: "theme-color", content: "#0B2A2F" },
+      { name: "theme-color", content: "#FFFFFF" },
       { property: "og:site_name", content: SITE.name },
       ...(SITE.social.x ? [{ name: "twitter:site", content: `@${String(SITE.social.x).replace(/\/+$/, "").split("/").pop()}` }] : []),
       // AdSense site verification without loading any ad code in <head>.
@@ -91,6 +92,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preload", href: newsreader, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: mobileCss },
+      { rel: "stylesheet", href: lookCss },
       { rel: "manifest", href: "/manifest.webmanifest" },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png?v=ink-gold", sizes: "180x180" },

@@ -41,17 +41,17 @@ export function RevealObserver() {
   return null;
 }
 
-const ORDER: ThemeChoice[] = ["system", "light", "dark"];
+const ORDER: ThemeChoice[] = ["light", "dark", "system"];
 const LABEL: Record<ThemeChoice, { en: string; fr: string }> = {
   system: { en: "System", fr: "Système" },
   light: { en: "Light", fr: "Clair" },
   dark: { en: "Dark", fr: "Sombre" },
 };
 
-/** Cycles System → Light → Dark. The icon turns as it changes. */
+/** Cycles Light → Dark → System. The icon turns as it changes. */
 export function ThemeToggle({ className = "" }: { className?: string }) {
   const { locale, pick } = useLocale();
-  const [choice, setChoice] = useState<ThemeChoice>("system");
+  const [choice, setChoice] = useState<ThemeChoice>("light");
   const [spin, setSpin] = useState(0);
   useEffect(() => setChoice(readTheme()), []);
   const next = ORDER[(ORDER.indexOf(choice) + 1) % ORDER.length];

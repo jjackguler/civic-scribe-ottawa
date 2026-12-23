@@ -9,7 +9,8 @@
  * else its desk's default; the credit line under the picture names the photographer and licence.
  *
  * To add a photo: pick one with no people on Commons, save it as 1280x720 JPEG in
- * public/img/topics/, and add an entry below with its exact credit.
+ * public/img/topics/, with WebP copies 960 and 480 pixels wide beside it (<id>-960.webp,
+ * <id>-480.webp), and add an entry below with its exact credit.
  *
  * Pure module: safe on the server and in the browser.
  */
@@ -358,6 +359,8 @@ const DESK_DEFAULT: Record<DeskId, string> = {
 };
 
 export const topicImageUrl = (t: TopicImage) => `/img/topics/${t.id}.jpg`;
+/** The same photo as WebP, 960 or 480 pixels wide: 5 to 100 KB instead of up to 255 KB. */
+export const topicPhotoUrl = (t: TopicImage, width: 960 | 480) => `/img/topics/${t.id}-${width}.webp`;
 
 const norm = (s: string) =>
   ` ${s

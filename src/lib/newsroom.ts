@@ -50,6 +50,42 @@ export const getArticlePage = createServerFn({ method: "GET" })
     }
   });
 
+/** One thing the sources of a recent summary leave open, for the "We don't know yet" band. */
+export type OpenQuestion = { id: string; slug: { en: string; fr: string }; text: { en: string; fr: string } };
+
+/** What a summary leaves open: the first line that reads well alone, or null. */
+export function openQuestionOf(a: Pick<NewsroomArticle, "id" | "slug" | "en" | "fr">): OpenQuestion | null {
+  const en = a.en.unknown ?? [], fr = a.fr.unknown ?? [];
+  if (en.length !== fr.length) return null;
+  const at = en.findIndex((t, i) => /^(Which|Who|When|How many|How much|How often|How long|Whether)\b/.test(t) && t.length <= 110 && !!fr[i] && fr[i].length <= 170 && fr[i] !== t);
+  if (at < 0) return null;
+  const clean = (t: string) => t.replace(/\s*\[[^\]]*\]/g, "").replace(/[.\s]+$/, "").trim();
+  return { id: `${a.id}:${at}`, slug: { en: a.slug.en, fr: a.slug.fr }, text: { en: clean(en[at]), fr: clean(fr[at]) } };
+}
+
+/** Up to four open questions, one per recent summary, newest first. */
+export const getOpenQuestions = createServerFn({ method: "GET" }).handler(async (): Promise<OpenQuestion[]> => {
+  try {
+    const { newestArticles } = await import("./newsroom.server");
+    return (await newestArticles(12)).map(openQuestionOf).filter((x): x is OpenQuestion => !!x).slice(0, 4);
+  } catch {
+    return [];
+  }
+});
+
+export async function getOpenQuestionsFast(ms = 150): Promise<OpenQuestion[] | null> {
+  return Promise.race([getOpenQuestions().catch(() => null), new Promise<null>(r => setTimeout(() => r(null), ms))]);
+}
+
+export function useOpenQuestions(initial?: OpenQuestion[] | null) {
+  return useQuery({
+    queryKey: ["open-questions"],
+    queryFn: () => getOpenQuestions(),
+    initialData: initial?.length ? initial : undefined,
+    staleTime: 15 * 60_000,
+  });
+}
+
 /** For route loaders: never hold the page for long. */
 export async function getNewsroomFast(ms = 1500): Promise<NewsroomList | null> {
   return Promise.race([getNewsroom().catch(() => null), new Promise<null>(r => setTimeout(() => r(null), ms))]);

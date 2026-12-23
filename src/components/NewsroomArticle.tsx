@@ -5,8 +5,8 @@
  *
  * Built from the Dispatch page's parts (DispatchArticle.tsx): "In 30
  * seconds", the reading-depth switch, "Who reported what", Listen, Report an
- * error and Your take. Added here: the byline and AI label, the typographic
- * cover, section headings, our own background pages, FAQ, further reading
+ * error and Your take. Added here: the AI label, a topic photo with its credit,
+ * section headings, our own background pages, FAQ, further reading
  * and related articles.
  */
 import { AiBadge } from "./Trust";
@@ -14,16 +14,18 @@ import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, BookOpen, ExternalLink } from "lucide-react";
 import { useMemo, type ReactNode } from "react";
 import { useLocale } from "@/lib/locale-context";
-import { timeAgo, useNow } from "@/lib/news";
 import { localePath } from "@/lib/seo";
 import { splitMarkers, stripMarkers, type DispatchSource } from "@/lib/dispatch";
-import { BYLINE, FORMAT_LABEL, SECTION_HEADING, type NewsroomArticle, type NewsroomSummary } from "@/lib/newsroom";
+import { FORMAT_LABEL, SECTION_HEADING, openQuestionOf, type NewsroomArticle, type NewsroomSummary } from "@/lib/newsroom";
 import { deskLabel, deskOfSummary } from "@/lib/desks";
 import type { Locale } from "@/lib/i18n";
-import { NewsroomCover, coverEvidence } from "./NewsroomCover";
+import { topicImageFor } from "@/lib/topic-images";
+import { Photo, PhotoCredit } from "./look/Photo";
+import { FollowButton } from "./look/OpenQuestions";
+import { ThirtySecondsPen } from "./look/ThirtySeconds";
 import { NewsroomGrid } from "./NewsroomLead";
 import { keepNames, listOutlets } from "./Dispatch";
-import { Chip, DepthSwitch, EaseHeight, Ledger, Listen, ReportError, ThirtySeconds, clock, useDepth } from "./DispatchArticle";
+import { Chip, DepthSwitch, EaseHeight, Ledger, Listen, ReportError, clock, useDepth } from "./DispatchArticle";
 import { YourTake } from "./YouthKit";
 import { ShareBar } from "./ShareBar";
 import { ArticleTools } from "./MobileApp";
@@ -78,6 +80,9 @@ const COPY = {
     updated: "Mis à jour",
   },
 } as const;
+
+/** The colour of the opening field, by desk. */
+const TONE = { canada: "", ai: "is-coral", robotics: "is-sky", tech: "", people: "is-sky" } as const;
 
 const MODEL = { claude: "Claude", gemini: "Gemini", openai: "OpenAI" } as const;
 
@@ -170,7 +175,9 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
   const { locale } = useLocale();
   const L = COPY[locale];
   const c = a[locale];
-  const now = useNow();
+  const desk = deskOfSummary(a);
+  const photo = topicImageFor(a.en.headline, `${a.en.dek ?? ""} ${a.en.news ?? ""}`, desk);
+  const open = openQuestionOf(a);
   const [depth, setDepth] = useDepth();
   const bySrc = useMemo(() => new Map(a.sources.map(s => [s.key, s])), [a]);
   const bg = useMemo(() => new Map(a.background.map(b => [b.key, { path: b.path, title: b.title[locale] }])), [a, locale]);
@@ -204,47 +211,45 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
 
   return (
     <article lang={locale === "fr" ? "fr-CA" : "en-CA"} className="nr-article">
-      <header className="bg-night text-white">
-        <div className="container-mw pt-7 pb-8 sm:pt-10 sm:pb-11">
-          <p className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[0.85rem] font-bold">
-            <Link to="/dispatch" className="bg-signal text-signal-ink px-2 py-0.5 hover:bg-white">{L.word}</Link>
-            <span className="text-brass">{FORMAT_LABEL[a.format][locale]}</span>
-            <Link to="/how-we-use-ai"><AiBadge kind="summary" dark /></Link>
-            <Link to="/news" search={{ section: deskOfSummary(a) }} className="text-white/70 hover:text-white hover:underline">{deskLabel(deskOfSummary(a), locale)}</Link>
-            <time dateTime={a.createdAt} className="font-semibold text-white/70" suppressHydrationWarning>{timeAgo(a.createdAt, now, locale)}</time>
-          </p>
-          <div className="mt-5 grid gap-x-12 gap-y-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,440px)] lg:items-start">
-            <div className="min-w-0">
-              <h1 className="hl text-[2.05rem] sm:text-[2.9rem] lg:text-[3.45rem] leading-[1.02] max-w-[22ch]">{keepNames(c.headline)}</h1>
-              {c.dek && <p className="mt-5 max-w-[60ch] font-serif text-[1.2rem] sm:text-[1.35rem] leading-snug text-white/90">{c.dek}</p>}
-              <div className="mt-6 border-l-[4px] border-signal pl-4 text-[0.92rem] leading-relaxed">
-                <p>
-                  <Link to="/standards" hash="newsroom" className="font-bold text-white hover:underline">{BYLINE[locale]}</Link>
-                  <span className="text-white/50"> · </span>
-                  <span className="text-white/70">{L.words(a.words[locale])}</span>
-                </p>
-                <p className="text-white/70" suppressHydrationWarning>
-                  {L.published} <time dateTime={a.createdAt}>{longDate(a.createdAt, locale)}</time>
-                  {a.updatedAt.slice(0, 16) !== a.createdAt.slice(0, 16) && <> · {L.updated} <time dateTime={a.updatedAt}>{longDate(a.updatedAt, locale)}</time></>}
-                </p>
-                <p className="mt-1">
-                  <span className="text-white/70">{L.reportedBy} </span>
-                  <a href="#sources" className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white">{listOutlets(outlets, locale)}</a>
-                </p>
-              </div>
-            </div>
-            <div className="grid gap-4 min-w-0">
-              <NewsroomCover cover={a.cover} locale={locale} size="hero" animate className="ring-1 ring-white/15" evidence={coverEvidence(a)} />
-              <Listen d={a} audio={false} text={spoken} />
-            </div>
+      <header>
+        <div className={`lk-art ${TONE[desk]}`}>
+          <div className="lk-tx">
+            <p className="lk-top-line">
+              <Link to="/">{locale === "fr" ? "À la une" : "Front page"}</Link>
+              <Link to="/news" search={{ section: desk }}>{deskLabel(desk, locale)}</Link>
+              <span>{FORMAT_LABEL[a.format][locale]}</span>
+            </p>
+            <h1 className="lk-h">{keepNames(c.headline)}</h1>
+            {c.dek && <p className="lk-intro">{c.dek}</p>}
+            <p className="lk-meta">
+              <Link to="/how-we-use-ai"><AiBadge kind="summary" /></Link>{" "}
+              <time dateTime={a.createdAt} suppressHydrationWarning>{longDate(a.createdAt, locale)}</time>
+              {a.updatedAt.slice(0, 16) !== a.createdAt.slice(0, 16) && <> · {L.updated} <time dateTime={a.updatedAt} suppressHydrationWarning>{longDate(a.updatedAt, locale)}</time></>}
+              {" · "}{L.words(a.words[locale])}<br />
+              {L.reportedBy} <a href="#sources">{listOutlets(outlets, locale)}</a>
+            </p>
           </div>
-          <NewsroomLabel a={a} dark className="mt-7 max-w-[80ch]" />
+          <div className="lk-ph"><Photo image={photo} eager sizes="(max-width: 900px) 100vw, 50vw" /></div>
         </div>
+        <div className="container-mw"><PhotoCredit image={photo} /></div>
       </header>
 
-      <div className="container-mw pt-9 sm:pt-12">
+      <div className="container-mw pt-6 sm:pt-8">
+        <NewsroomLabel a={a} className="max-w-[80ch]" />
         <ArticleTools title={c.headline} summary={c.dek} source={locale === "fr" ? "Résumé de la rédaction d'AI Broadsheet" : "AI Broadsheet newsroom summary"} publishedAt={a.createdAt} />
-        <ThirtySeconds lines={c.thirty} />
+        <div className="grid gap-x-12 gap-y-6 lg:grid-cols-[minmax(0,1fr)_340px] items-start">
+          <ThirtySecondsPen id={a.id} slug={a.slug[locale]} title={c.headline} lines={c.thirty} />
+          <div className="grid gap-6 mt-6">
+            <div className="lk-listen"><Listen d={a} audio={false} text={spoken} /></div>
+            {open && (
+              <div className="lk-box">
+                <h2 className="lk-h">{locale === "fr" ? "On ne le sait pas encore" : "We don't know yet"}</h2>
+                <p>{open.text[locale]}</p>
+                <FollowButton q={open} />
+              </div>
+            )}
+          </div>
+        </div>
       </div>
 
       <div className="container-mw pt-12 sm:pt-14 grid gap-x-12 gap-y-12 lg:grid-cols-[minmax(0,1fr)_340px]">

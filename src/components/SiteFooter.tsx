@@ -15,28 +15,28 @@ export function SiteFooter() {
   const year = new Date().getFullYear();
   const mail = editorMailto();
   const social = ([["LinkedIn", SITE.social.linkedin], ["Instagram", SITE.social.instagram], ["YouTube", SITE.social.youtube], ["X", SITE.social.x], ["Facebook", SITE.social.facebook], ["TikTok", SITE.social.tiktok]] as const).filter(([, href]) => !!href);
-  const link = "text-white/80 hover:text-white hover:underline";
+  const link = "hover:underline underline-offset-4";
   const Col = ({ title, children }: { title: string; children: ReactNode }) => (
     <nav aria-label={title}>
-      <p className="text-[0.72rem] font-bold uppercase tracking-[0.08em] text-brass mb-3">{title}</p>
+      <p className="text-[0.72rem] font-bold uppercase tracking-[0.08em] mb-3">{title}</p>
       <ul className="grid gap-2 text-[0.92rem]">{children}</ul>
     </nav>
   );
   return (
-    <footer className="mt-20 bg-night text-white">
+    <footer className="mt-16 lk-foot">
       <div className="container-mw pt-12 pb-8">
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] items-end border-b border-white/15 pb-10">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] items-end border-b border-current/30 pb-10">
           <div>
-            <Logo inverse />
-            <p className="mt-3 text-[0.8rem] font-bold uppercase tracking-[0.08em] text-brass">{SITE.openDesk.subtitle[locale]}</p>
-            <p className="mt-3 max-w-md font-serif text-[1.15rem] leading-relaxed text-brand-paper/85">{SITE.tagline[locale]}</p>
+            <Logo />
+            <p className="mt-3 text-[0.8rem] font-bold uppercase tracking-[0.08em]">{SITE.openDesk.subtitle[locale]}</p>
+            <p className="mt-3 max-w-md font-serif text-[1.15rem] leading-relaxed">{SITE.tagline[locale]}</p>
           </div>
-          <Link to="/newsletter" className="group justify-self-start lg:justify-self-end flex items-center gap-4 border border-white/25 px-5 py-4 hover:border-brass">
+          <Link to="/newsletter" className="group justify-self-start lg:justify-self-end flex items-center gap-4 border-2 border-current px-5 py-4 hover:bg-white/40">
             <span>
-              <span className="block text-[0.72rem] font-bold uppercase tracking-[0.08em] text-brass">{fr ? "Chaque semaine, gratuit" : "Weekly, free"}</span>
+              <span className="block text-[0.72rem] font-bold uppercase tracking-[0.08em]">{fr ? "Chaque semaine, gratuit" : "Weekly, free"}</span>
               <span className="block font-serif text-[1.3rem] mt-0.5">{SITE.newsletter.name[locale]}</span>
             </span>
-            <ArrowRight className="h-5 w-5 text-brass transition-transform group-hover:translate-x-1" aria-hidden="true" />
+            <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
           </Link>
         </div>
 
@@ -89,28 +89,28 @@ export function SiteFooter() {
             <li><a href={fr ? "/fr/rss.xml" : "/rss.xml"} className={link}>RSS</a></li>
             {social.length > 0 && (
               <li className="pt-2 flex flex-wrap gap-x-3 gap-y-1 text-[0.85rem]" aria-label={fr ? "Suivre" : "Follow"}>
-                {social.map(([label, href]) => <a key={label} href={href} target="_blank" rel="noopener" className="text-white/70 hover:text-brass hover:underline">{label}</a>)}
+                {social.map(([label, href]) => <a key={label} href={href} target="_blank" rel="noopener" className="hover:underline">{label}</a>)}
               </li>
             )}
           </Col>
         </div>
 
         {/* Ownership, stated where every reader can find it. */}
-        <div className="border-t border-white/15 pt-6 grid gap-3 md:grid-cols-[minmax(0,1fr)_auto] md:items-center text-[0.9rem]">
-          <p className="text-white/85">
+        <div className="border-t border-current/30 pt-6 grid gap-3 md:grid-cols-[minmax(0,1fr)_auto] md:items-center text-[0.9rem]">
+          <p>
             {fr ? `${SITE.name} est publié par ` : `${SITE.name} is published by `}
-            <a href={SITE.publisher.url} rel="noopener" className="font-bold text-white underline decoration-brass underline-offset-4 hover:text-brass">{SITE.publisher.name}</a>
+            <a href={SITE.publisher.url} rel="noopener" className="font-bold underline underline-offset-4">{SITE.publisher.name}</a>
             {fr ? `, ${SITE.publisher.city}, ${SITE.publisher.country}. Responsable éditorial : ${SITE.editor.name}.` : `, ${SITE.publisher.city}, ${SITE.publisher.country}. Editor: ${SITE.editor.name}.`}
           </p>
-          <p className="text-white/70">
+          <p>
             {fr ? "Nos outils de rédaction : " : "Our newsroom tools: "}
-            <a href={SITE.studio.url} rel="noopener" className="font-semibold text-white/90 underline hover:text-brass">{SITE.studio.name}</a>
+            <a href={SITE.studio.url} rel="noopener" className="font-semibold underline">{SITE.studio.name}</a>
           </p>
         </div>
-        <div className="mt-5 text-[0.82rem] text-white/60 flex flex-wrap gap-x-6 gap-y-1">
+        <div className="mt-5 text-[0.82rem] flex flex-wrap gap-x-6 gap-y-1">
           <span>© {year} {SITE.publisher.name}</span>
           <span>{fr ? "Les titres, photos et vidéos de tiers appartiennent à leurs éditeurs et renvoient à l'original." : "Third-party headlines, photos and videos belong to their publishers and link to the original."}</span>
-          <a href="https://www.anthropic.com/claude" target="_blank" rel="noopener noreferrer" className="hover:text-white hover:underline">{t("builtWithClaude", locale)}</a>
+          <a href="https://www.anthropic.com/claude" target="_blank" rel="noopener noreferrer" className="hover:underline">{t("builtWithClaude", locale)}</a>
         </div>
       </div>
     </footer>

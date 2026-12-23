@@ -177,18 +177,18 @@ export function SiteHeader() {
       </header>
 
       {/* Section bar: sticky, one row; scrolls sideways on phones. */}
-      <nav aria-label={fr ? "Sections" : "Sections"} className="section-bar sticky top-0 z-40 bg-night text-white shadow-[0_1px_0_rgba(0,0,0,0.25)]">
+      <nav aria-label={fr ? "Sections" : "Sections"} className="section-bar sticky top-0 z-40">
         <div className="container-mw relative">
           <ul className="flex items-stretch h-11 overflow-x-auto no-scrollbar -mx-2 sm:mx-0">
             {BAR.map(n => (
               <li key={pick(n.label)} className="shrink-0">
-                <L n={n} className={`navlink relative h-full inline-flex items-center px-2.5 sm:px-3 text-[0.9rem] font-semibold whitespace-nowrap ${isActive(n) ? "text-white" : "text-white/80 hover:text-white"}`}>
+                <L n={n} className="navlink relative h-full inline-flex items-center px-2.5 sm:px-3 text-[0.9rem] font-semibold whitespace-nowrap">
                   {pick(n.label)}
                 </L>
               </li>
             ))}
             <li ref={desksRef} className="shrink-0 ml-auto hidden lg:block">
-              <button onClick={() => setDesks(d => !d)} aria-expanded={desks} aria-controls="all-desks" className={`h-full inline-flex items-center gap-1 px-3 text-[0.9rem] font-semibold ${desks ? "text-white" : "text-white/80 hover:text-white"}`}>
+              <button onClick={() => setDesks(d => !d)} aria-expanded={desks} aria-controls="all-desks" className="h-full inline-flex items-center gap-1 px-3 text-[0.9rem] font-semibold">
                 {fr ? "Tous les thèmes" : "All desks"} <ChevronDown className={`h-4 w-4 transition-transform ${desks ? "rotate-180" : ""}`} aria-hidden="true" />
               </button>
             </li>
