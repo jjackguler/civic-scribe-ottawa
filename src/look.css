@@ -61,19 +61,19 @@
 .lk-left { font-size: 19px; margin-top: 16px; }
 .lk-left b { font: 640 58px/1 var(--font-serif); margin-right: 4px; font-variant-numeric: lining-nums; }
 .lk-side .lk-btn { min-width: 112px; min-height: 52px; font-size: 18px; }
-.lk-deck { position: relative; height: 620px; width: 100%; max-width: 520px; justify-self: center; }
+.lk-deck { position: relative; height: 650px; width: 100%; max-width: 520px; justify-self: center; }
 .lk-sc { position: absolute; inset: 0; background: #fff; color: #14171a; border: 2px solid var(--on); display: flex; flex-direction: column; touch-action: pan-y; user-select: none; -webkit-user-select: none; transition: transform .28s cubic-bezier(.2,1.3,.4,1); }
 .lk-sc.is-0 { cursor: grab; }
 .lk-sc.is-held { transition: none; cursor: grabbing; }
 .lk-sc.is-1 { transform: rotate(2.6deg) translate(9px, 5px); }
 .lk-sc.is-2 { transform: rotate(-3deg) translate(-9px, 8px); }
-.lk-sc .lk-ph { height: 300px; flex: none; position: relative; }
+.lk-sc .lk-ph { height: 280px; flex: none; position: relative; }
 .lk-sc .lk-ph img { pointer-events: none; }
 .lk-sc .lk-tx { padding: 16px 22px; flex: 1; display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
 .lk-sc .lk-h { font-size: clamp(23px, 2.3vw, 29px); margin-top: 6px; }
 .lk-sc .lk-h a { text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .lk-sc .lk-h a:hover { text-decoration: underline; }
-.lk-dek { margin-top: 10px; font-size: 16.5px; line-height: 1.42; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+.lk-dek { margin-top: 10px; font-size: 16.5px; line-height: 1.42; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .lk-from { margin-top: auto; padding-top: 10px; font-size: 14px; font-weight: 650; }
 .lk-sc .lk-cred { color: #3d444b; margin-top: 2px; }
 .tone-1 .lk-tx { background: #cfe7ff; }
