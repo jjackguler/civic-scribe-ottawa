@@ -13,7 +13,7 @@ export function ClassChallenge() {
   const Icon = ACTIVITY_ICON[a.id];
   return (
     <section aria-labelledby="challenge" className="yl-card yl-tone-grape p-5 sm:p-7 grid gap-5 md:grid-cols-[auto_1fr_auto] md:items-center">
-      <span className="grid place-items-center h-16 w-16 rounded-[18px] bg-white border-[3px] border-ink"><Icon className="h-8 w-8" aria-hidden="true" /></span>
+      <span className="grid place-items-center h-16 w-16 rounded-[18px] bg-white border-2 border-ink"><Icon className="h-8 w-8" aria-hidden="true" /></span>
       <div>
         <h2 id="challenge" className="font-extrabold">{t("Today's class challenge", "Le défi de classe du jour")}</h2>
         <p className="yl-title text-[1.45rem] sm:text-[1.8rem] leading-tight mt-1">{pick(c.ask)}</p>

@@ -31,7 +31,7 @@ function Sheet({ a, onPrint }: { a: Activity; onPrint?: () => void }) {
   return (
     <article id={onPrint ? `sheet-${a.id}` : undefined} className="yl-sheet yl-card bg-white p-5 sm:p-7 scroll-mt-24">
       <div className="flex items-start gap-4">
-        <span className={`grid place-items-center h-14 w-14 shrink-0 rounded-[16px] border-[3px] border-ink ${toneClass(a.tone)}`}><Icon className="h-7 w-7" aria-hidden="true" /></span>
+        <span className={`grid place-items-center h-14 w-14 shrink-0 rounded-[16px] border-2 border-ink ${toneClass(a.tone)}`}><Icon className="h-7 w-7" aria-hidden="true" /></span>
         <div className="min-w-0 flex-1">
           <p className="font-bold text-[0.95rem]">{pick(GROUP[a.group].title)} · {pick(GROUP[a.group].ages)} · <Clock className="inline h-4 w-4 -mt-0.5" aria-hidden="true" /> {t(`about ${a.minutes} min`, `env. ${a.minutes} min`)}</p>
           <h3 className="yl-title text-[1.6rem] leading-tight mt-0.5">{pick(a.title)}</h3>
@@ -74,7 +74,7 @@ function GrownUps() {
 
   return (
     <YoungShell>
-      <header className="yl-tone-mint border-b-[3px] border-ink">
+      <header className="yl-tone-mint ">
         <div className="container-mw pt-6 pb-10 sm:pb-12">
           <YoungCrumbs />
           <h1 className="yl-title yl-in text-[2.5rem] sm:text-[3.6rem] leading-[1] mt-5 max-w-[18ch]">{t("Young Lab for parents and teachers", "Le Jeune Labo pour les parents et les enseignants")}</h1>
@@ -89,10 +89,10 @@ function GrownUps() {
       <div className="container-mw py-10 sm:py-12 grid gap-14">
         <section aria-labelledby="at-a-glance">
           <h2 id="at-a-glance" className="yl-title text-[1.9rem] sm:text-[2.3rem] leading-tight">{t("At a glance", "En un coup d'œil")}</h2>
-          <div className="mt-5 overflow-x-auto rounded-[16px] border-[3px] border-ink bg-white">
+          <div className="mt-5 overflow-x-auto rounded-[16px] border-2 border-ink bg-white">
             <table className="w-full min-w-[640px] text-left">
               <thead className="yl-tone-sun">
-                <tr className="border-b-[3px] border-ink">
+                <tr className="">
                   <th scope="col" className="p-3">{t("Game", "Jeu")}</th>
                   <th scope="col" className="p-3">{t("Ages", "Âge")}</th>
                   <th scope="col" className="p-3">{t("Time", "Durée")}</th>
@@ -138,7 +138,7 @@ function GrownUps() {
             </div>
           </div>
           <div className="yl-card yl-tone-sky p-5 flex gap-4 items-start">
-            <span className="grid place-items-center h-12 w-12 shrink-0 rounded-full bg-white border-[3px] border-ink"><Phone className="h-6 w-6" aria-hidden="true" /></span>
+            <span className="grid place-items-center h-12 w-12 shrink-0 rounded-full bg-white border-2 border-ink"><Phone className="h-6 w-6" aria-hidden="true" /></span>
             <p className="leading-relaxed">
               <strong>{t("If a young person needs to talk: ", "Si un jeune a besoin de parler : ")}</strong>
               {t("in Canada, Kids Help Phone is free and open 24/7 at 1-800-668-6868, or text 686868. The chatbot game teaches this number as its first, most important rule.", "au Canada, Jeunesse, J'écoute est gratuit et ouvert jour et nuit au 1-800-668-6868, ou par texto au 686868. Le jeu du robot enseigne ce numéro comme première règle, la plus importante.")}

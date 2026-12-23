@@ -135,7 +135,7 @@ export function ChatbotRules() {
                 const o = outcomes[n];
                 const reply = o ? (o.fired >= 0 ? pick(BOT_REPLIES.find(r => r.id === rules[o.fired]?.reply)!.text) : pick(BOT_FALLBACK)) : null;
                 return (
-                  <li key={m.id} className={`rounded-[14px] border-[3px] border-ink bg-white p-3 ${o ? "yl-pop" : ""}`}>
+                  <li key={m.id} className={`rounded-[14px] border-2 border-ink bg-white p-3 ${o ? "yl-pop" : ""}`}>
                     <p className="font-bold leading-snug">“{msg(n)}”</p>
                     {o && (
                       <p className="mt-1.5 flex gap-2 items-start text-[0.95rem] leading-snug">
@@ -157,7 +157,7 @@ export function ChatbotRules() {
           <div className="yl-card bg-white p-5">
             <label htmlFor={`${uid}-try`} className="font-extrabold block">{t("Try your own message", "Essaie ton propre message")}</label>
             <p className="text-[0.92rem] text-muted-ink mt-1">{t("Checked right here in your browser. Not saved, not sent.", "Vérifié ici, dans ton navigateur. Ni enregistré, ni envoyé.")}</p>
-            <input id={`${uid}-try`} value={tried} maxLength={100} autoComplete="off" onChange={e => setTried(e.target.value)} placeholder={t("when do you close?", "à quelle heure vous fermez?")} className="mt-2 w-full rounded-[12px] border-[3px] border-ink px-3 min-h-[48px] text-[1.05rem] bg-[var(--paper)]" />
+            <input id={`${uid}-try`} value={tried} maxLength={100} autoComplete="off" onChange={e => setTried(e.target.value)} placeholder={t("when do you close?", "à quelle heure vous fermez?")} className="mt-2 w-full rounded-[12px] border-2 border-ink px-3 min-h-[48px] text-[1.05rem] bg-[var(--paper)]" />
             {triedFired !== null && (
               <p className="mt-3 leading-relaxed" aria-live="polite">
                 <strong>{triedFired >= 0 ? t(`Rule ${triedFired + 1} fires: `, `La règle ${triedFired + 1} s'applique : `) : t("No rule: ", "Aucune règle : ")}</strong>
@@ -171,7 +171,7 @@ export function ChatbotRules() {
         </div>
       </div>
 
-      <aside className="rounded-[20px] border-[3px] border-dashed border-ink p-5 bg-white/70">
+      <aside className="rounded-[20px] border-2 border-dashed border-ink p-5 bg-white/70">
         <p className="font-extrabold">{t("Rules bot or AI chatbot?", "Robot à règles ou robot d'IA?")}</p>
         <p className="mt-1 leading-relaxed">{t("Your bot follows exact rules: it's predictable and you can always see why it answered. AI chatbots guess their answers from patterns: more flexible, but harder to check. Either way, a good bot puts safety first and hands off to a person when it can't help.", "Ton robot suit des règles exactes : il est prévisible et on sait toujours pourquoi il répond. Les robots d'IA devinent leurs réponses à partir de régularités : plus souples, mais plus difficiles à vérifier. Dans les deux cas, un bon robot met la sécurité en premier et passe le relais à une personne quand il ne peut pas aider.")}</p>
       </aside>

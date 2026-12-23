@@ -252,7 +252,7 @@ export function DoodleGuess() {
           <div className="yl-card yl-tone-sun p-5">
             <p className="font-extrabold">{t("What it really sees", "Ce qu'elle voit vraiment")}</p>
             <div className="mt-3 grid grid-cols-[132px_1fr] gap-4 items-start">
-              <canvas ref={eyeRef} className="block w-[132px] h-[132px] rounded-[8px] border-[3px] border-ink" role="img" aria-label={t("Your drawing squeezed into 28 by 28 squares", "Ton dessin réduit à 28 carrés sur 28")} />
+              <canvas ref={eyeRef} className="block w-[132px] h-[132px] rounded-[8px] border-2 border-ink" role="img" aria-label={t("Your drawing squeezed into 28 by 28 squares", "Ton dessin réduit à 28 carrés sur 28")} />
               <div>
                 <p className="text-[0.95rem] leading-snug">{t("28 × 28 squares, light or dark. No colours, no names, no idea what a cat is.", "28 × 28 carrés, clairs ou foncés. Ni couleurs, ni noms, aucune idée de ce qu'est un chat.")}</p>
                 <button type="button" className="yl-chip mt-3" aria-pressed={why} disabled={!shown} onClick={() => setWhy(v => !v)}><Eye className="h-4 w-4" aria-hidden="true" />{t("Which part convinced it?", "Quelle partie l'a convaincue?")}</button>

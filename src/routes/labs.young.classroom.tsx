@@ -60,7 +60,7 @@ function LessonRow({ a, step }: { a: Activity; step: number }) {
     <li className="yl-card bg-white p-5 sm:p-6 grid gap-4 md:grid-cols-[auto_1fr] md:items-start">
       <div className="flex md:flex-col items-center gap-3">
         <span className="yl-step-num">{step}</span>
-        <span className={`grid place-items-center h-14 w-14 rounded-[16px] border-[3px] border-ink ${toneClass(a.tone)}`}><Icon className="h-7 w-7" aria-hidden="true" /></span>
+        <span className={`grid place-items-center h-14 w-14 rounded-[16px] border-2 border-ink ${toneClass(a.tone)}`}><Icon className="h-7 w-7" aria-hidden="true" /></span>
       </div>
       <div className="min-w-0">
         <p className="font-bold text-[0.95rem] inline-flex items-center gap-1.5"><Clock className="h-4 w-4" aria-hidden="true" />{t(`${a.minutes} min of play`, `${a.minutes} min de jeu`)}</p>
@@ -91,10 +91,10 @@ function Classroom() {
   const makers = byGroup("makers");
   return (
     <YoungShell>
-      <header className="yl-tone-mint border-b-[3px] border-ink">
+      <header className="yl-tone-mint ">
         <div className="container-mw pt-6 pb-10 sm:pt-8 sm:pb-12">
           <YoungCrumbs />
-          <p className="mt-6 inline-flex rounded-full bg-white border-[3px] border-ink px-3 py-1 font-extrabold">{t("For teachers", "Pour le personnel enseignant")}</p>
+          <p className="mt-6 inline-flex rounded-full bg-white border-2 border-ink px-3 py-1 font-extrabold">{t("For teachers", "Pour le personnel enseignant")}</p>
           <h1 className="yl-title yl-in text-[2.6rem] sm:text-[3.8rem] leading-[0.98] mt-3 max-w-[16ch]">{t("Teach AI in one class period.", "Enseignez l'IA en une période.")}</h1>
           <p className="mt-3 text-[1.15rem] sm:text-[1.3rem] leading-relaxed max-w-[42rem]">{t("Free, bilingual games. No accounts, no sign-ups, no setup. Share one link and press play.", "Des jeux gratuits et bilingues. Pas de compte, pas d'inscription, rien à installer. Partagez un lien et lancez le jeu.")}</p>
           <div className="mt-6 max-w-[44rem]">
@@ -140,7 +140,7 @@ function Classroom() {
           <h2 id="flow" className="yl-title text-[1.7rem] sm:text-[2rem] leading-tight">{t("A 45-minute lesson", "Une leçon de 45 minutes")}</h2>
           <ol className="mt-5 grid gap-3 sm:grid-cols-5">
             {FLOW.map(f => (
-              <li key={f.en} className="bg-white border-[3px] border-ink rounded-[16px] p-4">
+              <li key={f.en} className="bg-white border-2 border-ink rounded-[16px] p-4">
                 <p className="font-extrabold inline-flex items-center gap-2"><f.icon className="h-5 w-5" aria-hidden="true" />{fr ? f.fr : f.en}</p>
                 <p className="yl-title text-[1.6rem] leading-none mt-2">{f.min} min</p>
                 <p className="mt-2 text-[0.98rem] leading-relaxed">{fr ? f.dfr : f.den}</p>

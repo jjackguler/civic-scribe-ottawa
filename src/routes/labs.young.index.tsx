@@ -52,11 +52,11 @@ function YoungHome() {
     <Link to={g === "explorers" ? "/labs/young/explorers" : "/labs/young/makers"} className={`yl-card yl-lift group block p-5 sm:p-6 ${toneClass(tone)}`}>
       <span className="flex items-baseline justify-between gap-3 flex-wrap">
         <span className="yl-title text-[2rem] sm:text-[2.4rem] leading-none">{pick(GROUP[g].title)}</span>
-        <span className="rounded-full bg-white border-[3px] border-ink px-3 py-0.5 font-extrabold">{pick(GROUP[g].ages)}</span>
+        <span className="rounded-full bg-white border-2 border-ink px-3 py-0.5 font-extrabold">{pick(GROUP[g].ages)}</span>
       </span>
       <span className="block mt-3 text-[1.05rem] leading-relaxed">{pick(GROUP[g].dek)}</span>
-      <span className="mt-4 flex flex-wrap gap-2" aria-hidden="true">
-        {byGroup(g).map(a => { const I = ACTIVITY_ICON[a.id]; return <span key={a.id} className="grid place-items-center h-11 w-11 rounded-[12px] bg-white border-[3px] border-ink"><I className="h-5 w-5" /></span>; })}
+      <span className="yl-icons mt-4 flex flex-wrap gap-2" aria-hidden="true">
+        {byGroup(g).map((a, i) => { const I = ACTIVITY_ICON[a.id]; return <span key={a.id} style={{ ["--i" as string]: i }} className="grid place-items-center h-11 w-11 rounded-[12px] bg-white border-2 border-ink"><I className="h-5 w-5" /></span>; })}
       </span>
       <span className="mt-4 inline-flex items-center gap-2 font-extrabold text-[1.1rem] group-hover:underline underline-offset-4">
         {g === "explorers" ? t("Start exploring", "Commencer l'exploration") : t("Start making", "Commencer à créer")} <ArrowRight className="h-5 w-5" aria-hidden="true" />
@@ -66,12 +66,12 @@ function YoungHome() {
 
   return (
     <YoungShell>
-      <section className="yl-tone-sun border-b-[3px] border-ink overflow-hidden">
+      <section className="yl-tone-sun  overflow-hidden">
         <div className="container-mw pt-6 pb-10 sm:pt-8 sm:pb-14">
           <YoungCrumbs />
           <div className="mt-6 grid gap-8 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
-              <p className="yl-in inline-flex items-center gap-2 rounded-full bg-white border-[3px] border-ink px-3 py-1 font-extrabold">
+              <p className="yl-in inline-flex items-center gap-2 rounded-full bg-white border-2 border-ink px-3 py-1 font-extrabold">
                 {t("Young Lab · ages 8 to 17", "Jeune Labo · 8 à 17 ans")}
               </p>
               <h1 className="yl-title yl-in text-[2.7rem] sm:text-[4rem] lg:text-[4.6rem] leading-[0.98] mt-4 max-w-[13ch]">

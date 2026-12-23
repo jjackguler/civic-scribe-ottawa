@@ -85,7 +85,7 @@ function Board({ examples, probe, onTap, tapLabel }: { examples: Labelled[]; pro
           <span>{t("long", "long")}</span>
         </div>
         <div>
-          <svg ref={svgRef} viewBox="0 0 100 100" className={`w-full aspect-square rounded-[12px] border-[3px] border-ink bg-[var(--paper)] ${onTap ? "cursor-crosshair touch-manipulation" : ""}`} onPointerDown={onTap ? tap : undefined}
+          <svg ref={svgRef} viewBox="0 0 100 100" className={`w-full aspect-square rounded-[12px] border-2 border-ink bg-[var(--paper)] ${onTap ? "cursor-crosshair touch-manipulation" : ""}`} onPointerDown={onTap ? tap : undefined}
             role="img" aria-label={t(`The robot's board: ${examples.length} examples. Green zone means apple, pink zone means not an apple.`, `Le tableau du robot : ${examples.length} exemples. Zone verte : pomme; zone rose : pas une pomme.`)}>
             {cells.map((c, k) => (
               <rect key={`${k}-${examples.length}-${c.apple}`} className="yl-zone" style={{ animationDelay: `${Math.round(Math.hypot(c.x - newest.x, c.y - newest.y) * 520)}ms` }} x={6 + c.x * 88} y={6 + (1 - c.y - 1 / 22) * 88} width={88 / 22 + 0.2} height={88 / 22 + 0.2} fill={c.apple ? "var(--yl-mint)" : "var(--yl-coral)"} opacity="0.32" />
@@ -120,8 +120,8 @@ function Board({ examples, probe, onTap, tapLabel }: { examples: Labelled[]; pro
         </div>
       </div>
       <figcaption className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[0.9rem] font-semibold">
-        <span className="inline-flex items-center gap-1.5"><span className="h-4 w-4 rounded-full border-[3px] border-spruce bg-white" aria-hidden="true" />{t("You said: apple", "Tu as dit : pomme")}</span>
-        <span className="inline-flex items-center gap-1.5"><span className="h-4 w-4 rounded-full border-[3px] border-live bg-white" aria-hidden="true" />{t("You said: not an apple", "Tu as dit : pas une pomme")}</span>
+        <span className="inline-flex items-center gap-1.5"><span className="h-4 w-4 rounded-full border-2 border-spruce bg-white" aria-hidden="true" />{t("You said: apple", "Tu as dit : pomme")}</span>
+        <span className="inline-flex items-center gap-1.5"><span className="h-4 w-4 rounded-full border-2 border-live bg-white" aria-hidden="true" />{t("You said: not an apple", "Tu as dit : pas une pomme")}</span>
         {tapLabel && <span className="text-muted-ink">{tapLabel}</span>}
       </figcaption>
     </figure>
@@ -198,7 +198,7 @@ export function TeachMachine() {
     <div className="grid gap-6 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(320px,440px)] lg:items-start">
       <div className="min-w-0">
         <div className="flex items-center gap-3">
-          <span className="grid place-items-center h-12 w-12 rounded-full bg-white border-[3px] border-ink shrink-0"><Bot className="h-6 w-6" aria-hidden="true" /></span>
+          <span className="grid place-items-center h-12 w-12 rounded-full bg-white border-2 border-ink shrink-0"><Bot className="h-6 w-6" aria-hidden="true" /></span>
           <h2 ref={headRef} tabIndex={-1} className="yl-title text-[1.6rem] sm:text-[1.9rem] leading-tight outline-none">{stepTitle}</h2>
         </div>
 
@@ -232,7 +232,7 @@ export function TeachMachine() {
               </button>
               {!trayDone && <span className="text-[0.95rem] font-semibold">{t(`${tray.filter(f => labelled(f.id)).length} of ${tray.length} taught`, `${tray.filter(f => labelled(f.id)).length} sur ${tray.length} appris`)}</span>}
             </div>
-            <details className="mt-6 rounded-[16px] border-[3px] border-ink bg-white p-4">
+            <details className="mt-6 rounded-[16px] border-2 border-ink bg-white p-4">
               <summary className="font-extrabold cursor-pointer min-h-[44px] flex items-center">{t("Free play: add your own dots", "Jeu libre : ajoute tes propres points")}</summary>
               <p className="mt-2 leading-relaxed">{t("Pick a group, then tap the board to add a dot. Watch the coloured zones move: that's the robot changing its mind.", "Choisis un groupe, puis touche le tableau pour ajouter un point. Regarde les zones bouger : c'est le robot qui change d'idée.")}</p>
               <div className="mt-3 flex flex-wrap gap-2">
@@ -253,7 +253,7 @@ export function TeachMachine() {
               })}
             </div>
             <div key={`${phase}-${ti}`} className="yl-card yl-deal bg-white p-5 mt-3 flex flex-col sm:flex-row gap-5 sm:items-center">
-              <span className="grid place-items-center h-24 w-24 rounded-full yl-tone-sun border-[3px] border-ink shrink-0 self-center"><FruitIcon f={probe} size={64} /></span>
+              <span className="grid place-items-center h-24 w-24 rounded-full yl-tone-sun border-2 border-ink shrink-0 self-center"><FruitIcon f={probe} size={64} /></span>
               <div className="flex-1">
                 <p className="text-[1.05rem] font-semibold">{t("Mystery fruit", "Fruit mystère")} {ti + 1}</p>
                 {!shown ? (
@@ -266,7 +266,7 @@ export function TeachMachine() {
                     <p className="yl-title text-[1.5rem] leading-tight mt-1">
                       {t("Robot says: ", "Le robot dit : ")}{shown.guess ? t("apple!", "pomme!") : t("not an apple!", "pas une pomme!")}
                     </p>
-                    <p className={`mt-2 inline-flex items-center gap-2 rounded-full border-[3px] border-ink px-3 py-1 font-extrabold ${shown.guess === probe.apple ? "yl-tone-mint" : "yl-tone-coral"}`}>
+                    <p className={`mt-2 inline-flex items-center gap-2 rounded-full border-2 border-ink px-3 py-1 font-extrabold ${shown.guess === probe.apple ? "yl-tone-mint" : "yl-tone-coral"}`}>
                       {shown.guess === probe.apple ? <Check className="h-5 w-5" aria-hidden="true" /> : <X className="h-5 w-5" aria-hidden="true" />}
                       {t("It's really a ", "C'est en fait : ")}{pick(probe.name).toLowerCase()}
                     </p>

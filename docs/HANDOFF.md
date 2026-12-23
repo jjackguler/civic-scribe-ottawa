@@ -23,6 +23,11 @@ directives file, morning Canadian AI Brief, Output watch issue).
 - "Today's class challenge" (`src/lib/young/challenges.ts`) changes once a day by date; no timer, no streak.
 - AI or not? now shows what happens inside (fixed path versus learned dots); Teach the machine shows the search and
   the zones changing. Fixed: Chatbot rules crashed when a rule was removed while a test was running.
+- **Look (owner, 23 Dec 2026: "the lab section looks very old", "add small, creative micro-interactions"):** /labs opens
+  with a working toy (`src/components/labs/PocketGuesser.tsx`) and picture cards that each answer the pointer in their
+  own way (`Playground.tsx`): organs swap, photos fan out, a paper boat sails along the path map. White page, flat
+  yellow, sky and coral fields, Newsreader heads, pill buttons, no hard shadows; CSS under "Labs, bright look".
+  Young Lab uses the same colours. This follows the bright front-page design that was still a preview that day.
 - Drawings: Quick, Draw! dataset (Google, CC BY 4.0). Word map: GloVe (Stanford, public domain licence). Credits are on the pages.
 
 ## Catch-up target (19 Dec 2026)

@@ -185,8 +185,8 @@ export function SafetyPromise({ compact = false }: { compact?: boolean }) {
   return (
     <ul className={`grid gap-3 ${compact ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-4"}`} aria-label={t("Our promise to you", "Notre promesse")}>
       {items.map(([Icon, title, body]) => (
-        <li key={title} className="flex gap-3 items-start rounded-[16px] bg-white border-[3px] border-ink p-4">
-          <span className="grid place-items-center h-10 w-10 shrink-0 rounded-full yl-tone-mint border-[3px] border-ink"><Icon className="h-5 w-5" aria-hidden="true" /></span>
+        <li key={title} className="flex gap-3 items-start rounded-[16px] bg-white border-2 border-ink p-4">
+          <span className="grid place-items-center h-10 w-10 shrink-0 rounded-full yl-tone-mint border-2 border-ink"><Icon className="h-5 w-5" aria-hidden="true" /></span>
           <span>
             <span className="block font-extrabold leading-snug">{title}</span>
             <span className="block text-[0.95rem] text-muted-ink leading-snug mt-0.5">{body}</span>
@@ -220,7 +220,7 @@ export function ActivityCard({ a, headingLevel = 3 }: { a: Activity; headingLeve
   return (
     <article className={`yl-card yl-lift relative flex flex-col p-5 ${toneClass(a.tone)}`}>
       <div className="flex items-start justify-between gap-3">
-        <span className="grid place-items-center h-14 w-14 rounded-[16px] bg-white border-[3px] border-ink"><Icon className="h-7 w-7" aria-hidden="true" /></span>
+        <span className="yl-icon grid place-items-center h-14 w-14 rounded-[16px] bg-white border-2 border-ink"><Icon className="h-7 w-7" aria-hidden="true" /></span>
         {earned
           ? <span className="inline-flex items-center gap-1.5 rounded-full bg-ink text-white text-[0.85rem] font-bold px-3 py-1"><StampIcon className="h-4 w-4" aria-hidden="true" />{t("Stamp earned", "Tampon obtenu")}</span>
           : <span className="text-[0.85rem] font-bold bg-white/70 rounded-full px-3 py-1 border-2 border-ink">{t(`About ${a.minutes} min`, `Env. ${a.minutes} min`)}</span>}
@@ -242,21 +242,24 @@ export function ActivityCard({ a, headingLevel = 3 }: { a: Activity; headingLeve
 /* Activity frame and finish                                           */
 /* ------------------------------------------------------------------ */
 
-/** Header band for an activity page. */
-export function ActivityHeader({ a }: { a: Activity }) {
+/** Header band for an activity page. `art` is a small moving picture for the games that have one. */
+export function ActivityHeader({ a, art }: { a: Activity; art?: ReactNode }) {
   const { pick, t } = useT();
   const Icon = ACTIVITY_ICON[a.id];
   return (
-    <header className={`yl-hero-band ${toneClass(a.tone)} border-b-[3px] border-ink`}>
+    <header className={`yl-hero-band ${toneClass(a.tone)}`}>
       <div className="container-mw pt-6 pb-8 sm:pt-8 sm:pb-10">
         <YoungCrumbs group={a.group} />
-        <div className="mt-5 flex items-start gap-4">
-          <span className="yl-in grid place-items-center h-16 w-16 sm:h-20 sm:w-20 shrink-0 rounded-[20px] bg-white border-[3px] border-ink shadow-[4px_4px_0_var(--ink)]"><Icon className="h-8 w-8 sm:h-10 sm:w-10" aria-hidden="true" /></span>
+        <div className={`mt-5 grid gap-6 items-center ${art ? "md:grid-cols-[minmax(0,1fr)_300px]" : ""}`}>
           <div className="min-w-0">
-            <p className="font-bold text-[0.95rem]">{pick(GROUP[a.group].title)} · {pick(GROUP[a.group].ages)} · {t(`about ${a.minutes} minutes`, `environ ${a.minutes} minutes`)}</p>
-            <h1 className="yl-title text-[2.2rem] sm:text-[3rem] leading-[1.02] mt-1">{pick(a.title)}</h1>
-            <p className="mt-2 text-[1.1rem] sm:text-[1.2rem] leading-relaxed max-w-[44rem]">{pick(a.tagline)}</p>
+            <p className="font-bold text-[0.95rem] flex flex-wrap items-center gap-2">
+              <span className="yl-in grid place-items-center h-11 w-11 shrink-0 rounded-full bg-white"><Icon className="h-6 w-6" aria-hidden="true" /></span>
+              {pick(GROUP[a.group].title)} · {pick(GROUP[a.group].ages)} · {t(`about ${a.minutes} minutes`, `environ ${a.minutes} minutes`)}
+            </p>
+            <h1 className="yl-title text-[2.6rem] sm:text-[3.8rem] leading-[0.98] mt-3">{pick(a.title)}</h1>
+            <p className="mt-3 text-[1.1rem] sm:text-[1.2rem] leading-relaxed max-w-[44rem]">{pick(a.tagline)}</p>
           </div>
+          {art && <div className="hidden md:block overflow-hidden rounded-[14px]" aria-hidden="true">{art}</div>}
         </div>
       </div>
     </header>
@@ -289,8 +292,8 @@ export function BreakNudge() {
   }, []);
   if (!show) return null;
   return (
-    <div role="note" className="yl-in mt-6 rounded-[20px] border-[3px] border-ink bg-white p-5 flex flex-col sm:flex-row gap-4 sm:items-center">
-      <span className="grid place-items-center h-14 w-14 shrink-0 rounded-full yl-tone-sky border-[3px] border-ink"><AlarmClock className="h-7 w-7" aria-hidden="true" /></span>
+    <div role="note" className="yl-in mt-6 rounded-[20px] border-2 border-ink bg-white p-5 flex flex-col sm:flex-row gap-4 sm:items-center">
+      <span className="grid place-items-center h-14 w-14 shrink-0 rounded-full yl-tone-sky border-2 border-ink"><AlarmClock className="h-7 w-7" aria-hidden="true" /></span>
       <div className="flex-1">
         <p className="font-extrabold text-[1.15rem]">{done ? t("Great idea. See you soon!", "Bonne idée. À bientôt!") : t("You've done a lot of lab work!", "Tu as beaucoup travaillé au labo!")}</p>
         {!done && <p className="mt-1 leading-relaxed">{t("Brains learn best with breaks. Stretch, drink some water, or tell someone one thing you learned. Your stamps will wait for you.", "Le cerveau apprend mieux avec des pauses. Étire-toi, bois de l'eau ou raconte à quelqu'un une chose apprise. Tes tampons t'attendront.")}</p>}
@@ -362,7 +365,7 @@ export function BackToGroup({ group }: { group: "explorers" | "makers" }) {
 export function BigIdea({ a }: { a: Activity }) {
   const { pick, t } = useT();
   return (
-    <aside className="mt-10 rounded-[20px] border-[3px] border-dashed border-ink p-5 bg-white/70">
+    <aside className="mt-10 rounded-[20px] border-2 border-dashed border-ink p-5 bg-white/70">
       <p className="font-extrabold inline-flex items-center gap-2"><Lightbulb className="h-5 w-5" aria-hidden="true" />{t("The big idea", "La grande idée")}</p>
       <p className="mt-1 text-[1.08rem] leading-relaxed">{pick(a.teaches)}</p>
       <p className="mt-3 text-[0.95rem] text-muted-ink">
@@ -452,11 +455,11 @@ export function YoungLabBand({ editorial = false }: { editorial?: boolean } = {}
     </section>
   );
   return (
-    <section aria-labelledby="young-band-title" className="yl yl-band border-y-[3px] border-ink">
+    <section aria-labelledby="young-band-title" className="yl yl-band border-y-2 border-ink">
       <div className="container-mw py-10 sm:py-14">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5">
-            <p className="inline-flex items-center gap-2 rounded-full bg-white border-[3px] border-ink px-3 py-1 font-extrabold text-[0.95rem]">
+            <p className="inline-flex items-center gap-2 rounded-full bg-white border-2 border-ink px-3 py-1 font-extrabold text-[0.95rem]">
               <Sparkles className="h-4 w-4" aria-hidden="true" /> {t("New in Labs: Young Lab", "Nouveau dans Labs : Jeune Labo")}
             </p>
             <h2 id="young-band-title" className="yl-title text-[2.2rem] sm:text-[2.8rem] leading-[1.02] mt-4">
@@ -474,7 +477,7 @@ export function YoungLabBand({ editorial = false }: { editorial?: boolean } = {}
             {doors.map(d => (
               <li key={d.to}>
                 <Link to={d.to} className={`yl-card yl-lift group flex sm:flex-col gap-4 p-5 h-full ${toneClass(d.tone)}`}>
-                  <span className="grid place-items-center h-14 w-14 shrink-0 rounded-[16px] bg-white border-[3px] border-ink"><d.Icon className="h-7 w-7" aria-hidden="true" /></span>
+                  <span className="grid place-items-center h-14 w-14 shrink-0 rounded-[16px] bg-white border-2 border-ink"><d.Icon className="h-7 w-7" aria-hidden="true" /></span>
                   <span className="min-w-0">
                     <span className="block yl-title text-[1.4rem] leading-tight">{d.title}</span>
                     <span className="block font-semibold mt-1">{d.sub}</span>
@@ -487,22 +490,6 @@ export function YoungLabBand({ editorial = false }: { editorial?: boolean } = {}
         </div>
       </div>
     </section>
-  );
-}
-
-/** A Young Lab link card for /labs. */
-export function YoungLabCard() {
-  const { t } = useT();
-  return (
-    <Link to="/labs/young" className="yl yl-card yl-lift yl-tone-sun group grid gap-5 p-5 sm:p-7 sm:grid-cols-[auto_1fr_auto] sm:items-center">
-      <span className="grid place-items-center h-16 w-16 rounded-[18px] bg-white border-[3px] border-ink"><Sparkles className="h-8 w-8" aria-hidden="true" /></span>
-      <span className="min-w-0">
-        <span className="block font-bold text-[0.95rem]">{t("For ages 8 to 17, and their grown-ups", "Pour les 8 à 17 ans, et leurs adultes")}</span>
-        <span className="block yl-title text-[1.8rem] sm:text-[2.1rem] leading-[1.05] mt-1">{t("Young Lab: learn AI by playing", "Jeune Labo : apprendre l'IA en jouant")}</span>
-        <span className="block mt-2 text-[1.05rem] leading-relaxed">{t(`${ACTIVITIES.length} in-browser games, a stamp passport and printable sheets for class. No account, no data collected.`, `${ACTIVITIES.length} jeux dans le navigateur, un passeport de tampons et des fiches à imprimer pour la classe. Pas de compte, aucune donnée recueillie.`)}</span>
-      </span>
-      <span className="yl-btn yl-btn--ink justify-self-start">{t("Open Young Lab", "Ouvrir le Jeune Labo")} <ArrowRight className="h-5 w-5" aria-hidden="true" /></span>
-    </Link>
   );
 }
 

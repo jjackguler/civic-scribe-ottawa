@@ -54,7 +54,7 @@ export function FairOrUnfair() {
         <RoundDots total={FAIR_CASES.length} at={i} results={results.map(r => (r === null ? null : true))} />
         <article key={c.id} className="yl-card yl-deal yl-tone-grape p-5 sm:p-7 mt-4">
           <div className="flex items-start gap-4">
-            <span className="grid place-items-center h-16 w-16 shrink-0 rounded-[18px] bg-white border-[3px] border-ink"><Icon className="h-8 w-8" aria-hidden="true" /></span>
+            <span className="grid place-items-center h-16 w-16 shrink-0 rounded-[18px] bg-white border-2 border-ink"><Icon className="h-8 w-8" aria-hidden="true" /></span>
             <p ref={storyRef} tabIndex={-1} className="text-[1.15rem] sm:text-[1.25rem] leading-relaxed font-semibold outline-none">{pick(c.story)}</p>
           </div>
         </article>
@@ -66,7 +66,7 @@ export function FairOrUnfair() {
           </div>
         ) : (
           <div className="yl-card yl-deal bg-white p-5 sm:p-6 mt-6" aria-live="polite">
-            <p className={`inline-flex items-center gap-2 rounded-full border-[3px] border-ink px-3 py-1 font-extrabold ${agree ? "yl-tone-mint" : "yl-tone-sun"}`}>
+            <p className={`inline-flex items-center gap-2 rounded-full border-2 border-ink px-3 py-1 font-extrabold ${agree ? "yl-tone-mint" : "yl-tone-sun"}`}>
               {agree ? <Check className="h-5 w-5" aria-hidden="true" /> : <Scale className="h-5 w-5" aria-hidden="true" />}
               {agree ? t("We agree!", "On est d'accord!") : t("Let's think about it together", "Réfléchissons-y ensemble")}
             </p>

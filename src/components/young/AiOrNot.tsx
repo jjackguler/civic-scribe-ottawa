@@ -226,7 +226,7 @@ export function AiOrNot() {
     <div className="grid gap-6 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_360px] lg:items-start">
       <div>
         <div className="flex flex-wrap items-center gap-3 justify-between">
-          <span className={`inline-flex items-center gap-2 rounded-full border-[3px] border-ink px-3 py-1 font-extrabold ${info.tone}`}>
+          <span className={`inline-flex items-center gap-2 rounded-full border-2 border-ink px-3 py-1 font-extrabold ${info.tone}`}>
             {t(`Level ${level}`, `Niveau ${level}`)} · {pick(info.name)}
           </span>
           <button type="button" className="font-bold underline underline-offset-4 decoration-2 min-h-[44px]" onClick={() => setPhase("levels")}>{t("All levels", "Tous les niveaux")}</button>
@@ -235,12 +235,12 @@ export function AiOrNot() {
         <div key={`${item.id}-${i}`} className={`yl-flip ${flipped && !right ? "yl-wiggle" : "yl-deal"} mt-4 ${flipped ? "is-flipped" : ""}`}>
           <div ref={cardRef} tabIndex={-1} className="yl-flip-inner outline-none" aria-label={t(`Card ${i + 1}: ${pick(item.name)}`, `Carte ${i + 1} : ${pick(item.name)}`)}>
             <div className={`yl-face yl-card ${info.tone} p-6 sm:p-8 flex flex-col items-center text-center justify-center min-h-[300px]`} aria-hidden={flipped}>
-              <span key={item.id} className="yl-pop grid place-items-center h-24 w-24 rounded-full bg-white border-[3px] border-ink">{Icon && <Icon className="h-12 w-12" aria-hidden="true" />}</span>
+              <span key={item.id} className="yl-pop grid place-items-center h-24 w-24 rounded-full bg-white border-2 border-ink">{Icon && <Icon className="h-12 w-12" aria-hidden="true" />}</span>
               <p className="yl-title text-[1.8rem] sm:text-[2.2rem] leading-tight mt-5">{pick(item.name)}</p>
               <p className="mt-2 text-[1.1rem] font-semibold">{t("Does it use AI?", "Utilise-t-il l'IA?")}</p>
             </div>
             <div className={`yl-face yl-face--back yl-card p-6 sm:p-8 flex flex-col items-center text-center justify-center min-h-[300px] ${right ? "yl-tone-mint" : "yl-tone-grape"}`} aria-hidden={!flipped}>
-              <span className="inline-flex items-center gap-2 rounded-full bg-white border-[3px] border-ink px-4 py-1.5 font-extrabold text-[1.05rem]">
+              <span className="inline-flex items-center gap-2 rounded-full bg-white border-2 border-ink px-4 py-1.5 font-extrabold text-[1.05rem]">
                 {right ? <Check className="h-5 w-5" aria-hidden="true" /> : <X className="h-5 w-5" aria-hidden="true" />}
                 {right ? t("You got it!", "Bravo!") : t("Not quite", "Pas tout à fait")}
               </span>

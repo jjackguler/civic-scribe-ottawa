@@ -1,6 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { lazy, Suspense, type ComponentType } from "react";
-import { ActivityHeader, BackToGroup, BigIdea, YoungShell } from "@/components/YoungLab";
+import { ActivityHeader, BackToGroup, BigIdea, YoungShell, useT } from "@/components/YoungLab";
+import { Preview } from "@/components/young/Previews";
 import { GameEnd } from "@/components/young/GameEnd";
 import { SITE } from "@/lib/site";
 import { seoHead, absUrl, publisherRef } from "@/lib/seo";
@@ -58,11 +59,12 @@ export const Route = createFileRoute("/labs/young/$activity")({
 
 function ActivityPage() {
   const { id } = Route.useLoaderData();
+  const { fr } = useT();
   const a = activityById(id)!;
   const Game = GAMES[a.id];
   return (
     <YoungShell>
-      <ActivityHeader a={a} />
+      <ActivityHeader a={a} art={a.fresh ? <Preview id={a.id} fr={fr} /> : undefined} />
       <div className="container-mw py-8 sm:py-10">
         <Suspense fallback={<div className="min-h-[24rem]" aria-busy="true" />}>
           <Game key={a.id} />

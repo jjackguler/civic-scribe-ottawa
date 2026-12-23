@@ -66,7 +66,7 @@ export function GameEnd({ a }: { a: Activity }) {
                   params={{ activity: x.id }}
                   className={`yl-card yl-lift group flex items-center gap-4 p-4 ${toneClass(x.tone)}`}
                 >
-                  <span className="grid place-items-center h-12 w-12 shrink-0 rounded-[14px] bg-white border-[3px] border-ink">
+                  <span className="grid place-items-center h-12 w-12 shrink-0 rounded-[14px] bg-white border-2 border-ink">
                     <Icon className="h-6 w-6" aria-hidden="true" />
                   </span>
                   <span className="min-w-0 flex-1">
