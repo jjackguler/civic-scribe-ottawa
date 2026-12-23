@@ -197,7 +197,7 @@ export function DoodleGuess() {
           {phase === "draw" ? <RoundDots total={ROUNDS} at={at} results={results} /> : <p className="font-extrabold">{t("Last round: fool it", "Dernière manche : piège-la")}</p>}
           <h2 ref={headRef} tabIndex={-1} className="yl-title text-[1.9rem] sm:text-[2.4rem] leading-[1.05] mt-2 outline-none">
             {phase === "draw"
-              ? <>{t("Draw a ", "Dessine : ")}<span key={word} className="yl-word yl-pop">{pick(DOODLE_NAME[word])}</span></>
+              ? <>{t("Draw: ", "Dessine : ")}<span key={word} className="yl-word yl-pop">{pick(DOODLE_NAME[word])}</span></>
               : t("Draw something it doesn't know", "Dessine une chose qu'elle ne connaît pas")}
           </h2>
           <p className="mt-2 text-[1.05rem] leading-relaxed">
@@ -246,7 +246,7 @@ export function DoodleGuess() {
                 : <button type="button" className="yl-chip" onClick={() => next(false)}><SkipForward className="h-4 w-4" aria-hidden="true" />{t("Skip this one", "Passer celui-ci")}</button>)
                 : <button type="button" className="yl-btn yl-btn--ink" disabled={!shown} onClick={finish}><Check className="h-5 w-5" aria-hidden="true" />{t("I fooled it", "Je l'ai piégée")}</button>}
             </div>
-            {phase === "trick" && lent && shown && <p className="mt-3 text-[0.95rem]">{t(`That was a ${trickName}, drawn by a player.`, `C'était : ${trickName}, dessinée par quelqu'un.`)}</p>}
+            {phase === "trick" && lent && shown && <p className="mt-3 text-[0.95rem]">{t(`That was: ${trickName}, drawn by a player.`, `C'était : ${trickName}, dessinée par quelqu'un.`)}</p>}
           </div>
 
           <div className="yl-card yl-tone-sun p-5">
