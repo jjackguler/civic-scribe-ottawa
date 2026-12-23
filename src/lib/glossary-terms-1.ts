@@ -141,6 +141,7 @@ export const TERMS: GlossaryTerm[] = [
       fr: "Les algorithmes décident beaucoup de choses en silence : prix, fils d'actualité, limites de crédit. Vous avez le droit de demander sur quoi reposait une décision qui vous concerne, et au Canada certains usages publics doivent être évalués et expliqués.",
     },
     related: ["ai-model", "automated-decision-making", "algorithmic-bias", "explainability"],
+    links: [{ hub: "what-is-an-algorithm" }],
     // Search Console, Oct-Nov 2026: 772 impressions, 0 clicks with the default "What is Algorithm?" title.
     seo: {
       title: {
