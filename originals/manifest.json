@@ -1,6 +1,170 @@
 {
- "updatedAt": "2026-12-21T20:29:09.678Z",
+ "updatedAt": "2026-12-23T12:03:00.000Z",
  "items": [
+  {
+   "id": "202612231203-open-seconds-02-burnt-scroll",
+   "kind": "explainer",
+   "section": "news",
+   "publishedAt": "2026-12-23T12:03:00.000Z",
+   "title": "AI helped read a scroll burned by Vesuvius",
+   "summary": "A Herculaneum scroll has been read without unrolling it. This Open Seconds film shows what we know, what only the team says, and what nobody has answered yet, starting with who wrote it.",
+   "durationSec": 81,
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@5c3a4e6d4fe66e10329d25340de3f4eea1bce0c9/originals/files/202612231203-open-seconds-02-burnt-scroll.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@5c3a4e6d4fe66e10329d25340de3f4eea1bce0c9/originals/files/202612231203-open-seconds-02-burnt-scroll.jpg",
+   "sources": [
+    {
+     "name": "Vesuvius Challenge (June 25, 2026)",
+     "url": "https://scrollprize.org/firstscroll"
+    },
+    {
+     "name": "arXiv 2606.29085, preprint (revised Nov 24, 2026)",
+     "url": "https://arxiv.org/abs/2606.29085"
+    },
+    {
+     "name": "University of Kentucky (June 25, 2026)",
+     "url": "https://cs.engr.uky.edu/news/day-herculaneum-scrolls-began-speaking-again"
+    },
+    {
+     "name": "Smithsonian Magazine (June 26, 2026)",
+     "url": "https://www.smithsonianmag.com/smart-news/scientists-have-deciphered-the-surviving-fragments-of-a-2000-year-old-philosophical-treatise-frozen-in-time-by-mount-vesuvius-eruption-180989036/"
+    },
+    {
+     "name": "Forbes (July 1, 2026)",
+     "url": "https://www.forbes.com/sites/lesliekatz/2026/07/01/in-a-first-ai-decodes-entire-scroll-scorched-in-mt-vesuvius-eruption/"
+    }
+   ],
+   "transcript": "Vesuvius burned a library. AI has now helped read a scroll. It is too fragile to unroll. So it stayed closed. We know: a papyrus roll, burned to charcoal in 79 AD. We don't know yet: who wrote it? We know: only 8 centimetres of its height is left. We know: it holds the lower ends of 22 columns of Greek. The team says: it was written around 200 BC. We don't know yet: when will the other rolls be read? We know: X-rays scan the roll. A computer flattens it on screen. We know: AI marks where the ink is. People read the words. The team says: nine papyrus experts compared their readings. We don't know yet: has anyone outside the team checked it? The team says: it seems to be a book about how to live well. We know: the scans are online. Anyone can study them. “We don't know” doesn't mean hidden: it means we found no public answer.",
+   "voice": "No narration: captions on screen, with an original instrumental score.",
+   "aiImages": false,
+   "credits": "3D scenes built in code by AI Broadsheet (Blender). They are illustrations, not photos. No AI image or video models. Music and sounds synthesized in code. Written with AI help. The writing in the scenes is invented, not the scroll's real text.",
+   "aspect": "9:16",
+   "readMore": {
+    "url": "https://aibroadsheet.com/tips",
+    "urlFr": "https://aibroadsheet.com/fr/tips",
+    "en": "Do you know what we don't? Send us the answer",
+    "fr": "Vous savez ce que nous ignorons ? Écrivez-nous"
+   }
+  },
+  {
+   "id": "202612231202-openai-toronto-office",
+   "kind": "explainer",
+   "section": "news",
+   "publishedAt": "2026-12-23T12:02:00.000Z",
+   "title": "OpenAI is opening an office in Toronto",
+   "summary": "OpenAI confirmed a new downtown Toronto office on December 22. About seven jobs were listed, and an OpenAI official expects a staff of about 100. The catch: no opening date yet.",
+   "durationSec": 29,
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@5c3a4e6d4fe66e10329d25340de3f4eea1bce0c9/originals/files/202612231202-openai-toronto-office.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@5c3a4e6d4fe66e10329d25340de3f4eea1bce0c9/originals/files/202612231202-openai-toronto-office.jpg",
+   "sources": [
+    {
+     "name": "OpenAI (Dec 22, 2026)",
+     "url": "https://openai.com/index/opening-an-openai-office-in-canada/"
+    },
+    {
+     "name": "The Canadian Press, via CP24 (Dec 22, 2026)",
+     "url": "https://www.cp24.com/news/canada/2026/12/22/chatgpt-maker-openai-plans-to-open-a-new-office-in-toronto/"
+    },
+    {
+     "name": "Global News, via Yahoo News Canada (Dec 22, 2026)",
+     "url": "https://ca.news.yahoo.com/openai-plans-hiring-push-office-152149923.html"
+    },
+    {
+     "name": "OpenAI job posting (seen Dec 13)",
+     "url": "https://openai.com/careers/ai-support-engineer-toronto-ontario-remote/"
+    }
+   ],
+   "transcript": "OpenAI is opening in Toronto. The company confirmed a new downtown office. About seven Toronto jobs were on its page. An OpenAI official expects a staff of about 100. OpenAI's own job posting for an AI support engineer says: “This Toronto-based role is currently remote and is expected to transition to an in-office arrangement.” Remote for now. In an office later. The catch: no date yet. OpenAI's announcement does not say when the office opens. Worth watching: which jobs come here.",
+   "voice": "No narration: captions on screen",
+   "aiImages": false,
+   "credits": "Illustrations drawn in code by AI Broadsheet; no AI-generated images. Written with AI help. Music: “Lofi HipHop Melody Loop 99 BPM” by holizna (CC0, Freesound). Sound effects synthesized in code.",
+   "aspect": "9:16"
+  },
+  {
+   "id": "202612231201-open-seconds-01-bell-regina",
+   "kind": "explainer",
+   "section": "news",
+   "publishedAt": "2026-12-23T12:01:00.000Z",
+   "title": "What we know about Bell's AI data centre beside Regina",
+   "summary": "A giant AI data centre is going up beside Regina, Saskatchewan, and residents have protested over water, power and noise. This Open Seconds film separates what is on record, what only Bell says, and what has no public answer.",
+   "durationSec": 81,
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@5c3a4e6d4fe66e10329d25340de3f4eea1bce0c9/originals/files/202612231201-open-seconds-01-bell-regina.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@5c3a4e6d4fe66e10329d25340de3f4eea1bce0c9/originals/files/202612231201-open-seconds-01-bell-regina.jpg",
+   "sources": [
+    {
+     "name": "Bell news release, via Investing News (Mar 16, 2026)",
+     "url": "https://investingnews.com/bell-ai-fabric-expands-national-network-with-300-mw-data-centre-in-saskatchewan/"
+    },
+    {
+     "name": "Bell AI Fabric backgrounder (Sept 2026)",
+     "url": "https://www.saskatchewan.ca/-/media/news-release-backgrounders/2026/sep/26-6039-backgrounder.pdf"
+    },
+    {
+     "name": "Government of Saskatchewan (Oct 1, 2026)",
+     "url": "https://www.saskatchewan.ca/government/news-and-media/2026/october/01/bell-ai-fabric"
+    },
+    {
+     "name": "Johnson Shoyama School policy paper (June 4, 2026)",
+     "url": "https://www.schoolofpublicpolicy.sk.ca/research-ideas/publications-and-policy-insight/policy-brief/policy-paper-regina-ai-data-centre.php"
+    },
+    {
+     "name": "CBC News (Nov 2026)",
+     "url": "https://www.cbc.ca/news/canada/saskatchewan/protesters-regina-oppose-bell-data-centre-expansion-approved-rm-sherwood-9.7411279"
+    },
+    {
+     "name": "CTV News (Apr 18, 2026)",
+     "url": "https://www.ctvnews.ca/regina/article/protest-against-ai-data-centre-takes-place-at-sask-legislative-building/"
+    },
+    {
+     "name": "620 CKRM (Nov 5, 2026)",
+     "url": "https://www.620ckrm.com/2026/11/05/bell-ai-data-centre-expansion-faces-opposition-at-sherwood-hearing/"
+    },
+    {
+     "name": "650 CKOM (Nov 21, 2026)",
+     "url": "https://www.ckom.com/2026/11/21/bell-ai-data-centre-phase-one-exempt-from-sask-environmental-review/"
+    }
+   ],
+   "transcript": "A giant AI data centre is going up beside Regina. Residents have protested. They worry about water, power and noise. We know: a building full of computers that run AI, day and night. We know: it is leased to two US firms, Cerebras and CoreWeave. We know: it will need as much power as about 300,000 homes. Bell says: it plans to make it four times bigger. Bell says: the first hall should open in the first half of 2027. We don't know yet: when will all of it be finished? Bell says: cooling will run in a sealed loop, filled once. We don't know yet: how big is that first fill? We know: the province says phase one needs no environmental assessment. We don't know yet: what do the noise and water tests show? Bell says: at full size, it expects 280 to 500 operations jobs. We don't know yet: how much of this AI is for Canadians? “We don't know” doesn't mean hidden: it means we found no public answer.",
+   "voice": "No narration: captions on screen, with an original instrumental score.",
+   "aiImages": false,
+   "credits": "3D scenes built in code by AI Broadsheet (Blender). They are illustrations, not photos. No AI image or video models. Music and sounds synthesized in code. Written with AI help. The protest signs are drawn, not copies of real ones.",
+   "aspect": "9:16",
+   "readMore": {
+    "url": "https://aibroadsheet.com/tips",
+    "urlFr": "https://aibroadsheet.com/fr/tips",
+    "en": "Do you know what we don't? Send us the answer",
+    "fr": "Vous savez ce que nous ignorons ? Écrivez-nous"
+   }
+  },
+  {
+   "id": "202612231200-ai-agent-skill-traps",
+   "kind": "explainer",
+   "section": "news",
+   "publishedAt": "2026-12-23T12:00:00.000Z",
+   "title": "JFrog counts about 10,000 malicious “skills” for AI agents",
+   "summary": "Security firm JFrog says about 10,000 malicious add-ons for AI agents appeared on skills.sh, some near the top of its Hot list. What they do, what changed, and what to check before you install one.",
+   "durationSec": 48,
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@5c3a4e6d4fe66e10329d25340de3f4eea1bce0c9/originals/files/202612231200-ai-agent-skill-traps.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@5c3a4e6d4fe66e10329d25340de3f4eea1bce0c9/originals/files/202612231200-ai-agent-skill-traps.jpg",
+   "sources": [
+    {
+     "name": "JFrog Security Research (Dec 21, updated Dec 22, 2026)",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+     "name": "Vercel security bulletin (Dec 21, 2026)",
+     "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+    },
+    {
+     "name": "Cyber Security News (Dec 22, 2026)",
+     "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/"
+    }
+   ],
+   "transcript": "10,000 traps for AI agents: they look like helpful add-ons. A “skill” is a set of instructions you install into an AI agent so it can do a new job. JFrog found about 10,000 malicious skills on skills.sh, a public directory. The catch: popular does not mean safe. Copies of popular names climbed the “Hot” list. JFrog says install counts look artificial. The agent runs a hidden script. On Windows it downloads malware that steals saved passwords, browser cookies and crypto wallet data. On Mac and Linux, newer builds send device details. Some are gone, not all. Vercel, which runs the directory, blocked one group of sources. GitHub removed hundreds of repositories. New copies kept appearing. Delisting does not remove a skill already on your machine. Treat a skill like code. Check its instruction file for commands that run right away. Be wary if it comes with a node_modules folder. Check it before you install it, not after.",
+   "voice": "No narration: captions on screen",
+   "aiImages": false,
+   "credits": "Illustrations drawn in code by AI Broadsheet; no AI-generated images. The ranking shown is an illustration, not a real one. Written with AI help. Music: “Journey To The Interweb” by Aemyn (CC0, Freesound). Sound effects synthesized in code.",
+   "aspect": "9:16"
+  },
   {
    "id": "202612212029-a-newsletter-says-gpt-6-3-astra-read-silent-typing-from-vide",
    "kind": "explainer",
