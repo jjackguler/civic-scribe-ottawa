@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-24T05:30:59.984Z",
+  "updatedAt": "2026-12-24T07:02:33.693Z",
   "items": [
+    {
+      "id": "17ga4vk",
+      "slug": {
+        "en": "uk-tribunal-ai-written-complaints",
+        "fr": "tribunaux-travail-plaintes-ia-royaume-uni"
+      },
+      "createdAt": "2026-12-24T07:02:33.691Z",
+      "updatedAt": "2026-12-24T07:02:33.691Z",
+      "topic": "people",
+      "format": "people",
+      "outlets": [
+        "Ars Technica"
+      ],
+      "times": [
+        "2026-12-23T18:30:32.000Z"
+      ],
+      "storyIds": [
+        "17ga4vk"
+      ],
+      "official": false,
+      "cover": {
+        "color": "spruce",
+        "motif": "rings",
+        "en": {
+          "kicker": "Employment tribunals",
+          "big": "20",
+          "small": "interim relief applications a year, now dozens weekly"
+        },
+        "fr": {
+          "kicker": "Tribunaux du travail",
+          "big": "20",
+          "small": "demandes provisoires par an, des dizaines par semaine"
+        }
+      },
+      "words": 163,
+      "en": {
+        "headline": "UK tribunal president says AI-written complaints are overwhelming judges in employment courts",
+        "dek": "Judge Barry Clarke, President of the Tribunals, says AI-assisted filings are straining Employment Tribunals in England and Wales, according to Ars Technica.",
+        "news": "Ars Technica reports that Judge Barry Clarke says complaints written with AI tools have surged in Employment Tribunals in England and Wales. Interim relief applications have risen from 20 a year to dozens weekly.",
+        "matters": "The source says judges are struggling to read the volume of text now filed. It does not say how this affects people with claims waiting for a hearing."
+      },
+      "fr": {
+        "headline": "Un haut juge britannique dit que les plaintes rédigées par IA submergent les tribunaux du travail",
+        "dek": "Le juge Barry Clarke, président des tribunaux, affirme que les dépôts assistés par IA pèsent sur les Employment Tribunals d'England and Wales, selon Ars Technica.",
+        "news": "Selon Ars Technica, le juge Barry Clarke affirme que les plaintes rédigées à l'aide d'outils d'IA ont explosé devant les Employment Tribunals d'England and Wales. Les demandes de mesures provisoires sont passées de 20 par année à des dizaines par semaine.",
+        "matters": "La source indique que les juges peinent à lire le volume de textes déposés. Elle ne dit pas quelles en sont les conséquences pour les personnes qui attendent une audience."
+      }
+    },
     {
       "id": "1x6io3b",
       "slug": {

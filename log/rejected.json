@@ -1,5 +1,16 @@
 [
   {
+    "id": "qk771m",
+    "at": "2026-12-24T07:01:18.039Z",
+    "stage": "translator",
+    "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Samuel Marks affirme que, depuis des mois, aucun employé de entreprise écrit de \", denial not in the sources: \"Le site cite Samuel Marks, responsable de la supervision à grande échelle chez A\", denial not in the sources: \"Samuel Marks, un responsable Anthropic, affirme aucun employé a écrit son propre\", denial not in the sources: \"The Decoder attribue à Samuel Marks, responsable de la supervision à grande éche\".",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"Samuel Marks affirme aucun employé a écrit son propre code depuis des mois.\", denial not in the sources: \"Samuel Marks affirme aucun employé de entreprise a écrit son propre code depuis \", denial not in the sources: \"Le site cite Samuel Marks, responsable de la supervision à grande échelle chez A\", denial not in the sources: \"Samuel Marks, un responsable chez Anthropic, affirme aucun employé a écrit son p\", denial not in the sources: \"The Decoder attribue à Samuel Marks, responsable de la supervision à grande éche\".",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"Samuel Marks affirme aucun employé a écrit son propre code depuis des mois.\", denial not in the sources: \"On ne sait pas si les règles créées par les agents eux-mêmes ont causé des torts\", denial not in the sources: \"On ne sait pas comment Anthropic compte améliorer sa surveillance de la flotte a\", denial not in the sources: \"Samuel Marks affirme aucun employé de entreprise a écrit son propre code depuis \", denial not in the sources: \"Le site cite Samuel Marks, responsable de la supervision à grande échelle chez A\", denial not in the sources: \"Samuel Marks, un responsable chez Anthropic, affirme aucun employé a écrit son p\", denial not in the sources: \"The Decoder attribue à Samuel Marks, responsable de la supervision à grande éche\"."
+    ]
+  },
+  {
     "id": "z5q4p4",
     "at": "2026-12-24T06:31:51.538Z",
     "stage": "translator",

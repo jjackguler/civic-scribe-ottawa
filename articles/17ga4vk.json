@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "id": "17ga4vk",
+  "slug": {
+    "en": "uk-tribunal-ai-written-complaints",
+    "fr": "tribunaux-travail-plaintes-ia-royaume-uni"
+  },
+  "createdAt": "2026-12-24T07:02:33.691Z",
+  "updatedAt": "2026-12-24T07:02:33.691Z",
+  "topic": "people",
+  "format": "people",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Ars Technica",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "publishedAt": "2026-12-23T18:30:32.000Z",
+      "storyId": "17ga4vk",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "spruce",
+    "motif": "rings",
+    "en": {
+      "kicker": "Employment tribunals",
+      "big": "20",
+      "small": "interim relief applications a year, now dozens weekly"
+    },
+    "fr": {
+      "kicker": "Tribunaux du travail",
+      "big": "20",
+      "small": "demandes provisoires par an, des dizaines par semaine"
+    }
+  },
+  "en": {
+    "headline": "UK tribunal president says AI-written complaints are overwhelming judges in employment courts",
+    "news": "Ars Technica reports that Judge Barry Clarke says complaints written with AI tools have surged in Employment Tribunals in England and Wales. Interim relief applications have risen from 20 a year to dozens weekly.",
+    "thirty": [
+      "Judge Barry Clarke leads the Tribunals in England and Wales.",
+      "He says AI-powered complaints are flooding Employment Tribunals, per Ars Technica.",
+      "Interim relief applications rose from 20 a year to dozens each week."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Judge Barry Clarke, President of the Tribunals, says the situation is like \"putting treacle rather than oil into a machine.\"",
+        "by": "Judge Barry Clarke",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Ars Technica reports that applications across Great Britain for interim relief have risen from 20 a year to \"dozens each week.\"",
+        "by": "Ars Technica",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether the rise in filings has lengthened waiting times for workers and employers.",
+      "What steps the tribunals will take to manage AI-written submissions.",
+      "How many of the AI-assisted complaints are valid."
+    ],
+    "matters": "The source says judges are struggling to read the volume of text now filed. It does not say how this affects people with claims waiting for a hearing.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A senior judge in England and Wales says people are using AI to write many more workplace complaints. [s1]",
+        "Interim relief is an urgent, temporary court order. Ars Technica says it is rarely granted, yet requests have grown from 20 a year to dozens each week. [s1]"
+      ],
+      "standard": [
+        "Ars Technica reports that complaints drafted with AI tools have risen sharply at the Employment Tribunals in England and Wales. [s1]",
+        "This account comes from a single outlet, Ars Technica, so none of it is confirmed by others here. [s1]",
+        "Ars Technica says Clarke and fellow judges face more text than they can read, as AI tools produce prose faster than judges can review it. [s1]",
+        "The outlet reports that applications across Great Britain for interim relief, which it describes as complex and rarely granted, have grown from 20 a year to \"dozens each week.\" [s1]",
+        "The excerpt does not say how the tribunals will respond, or how long cases now take. [s1]",
+        "The report points to a pressure on a public body that handles workplace disputes. The excerpt does not describe effects on individual claimants or employers. [s1]",
+        "It shows that AI tools can make filing easier, while the people who must read the filings carry a heavier load. Ars Technica's headline says the judge suggests better prompts. [s1]"
+      ],
+      "expert": [
+        "Ars Technica quotes Judge Barry Clarke, President of the Tribunals, comparing the volume to \"putting treacle rather than oil into a machine.\" [s1]",
+        "The only figure given is for interim relief applications across Great Britain: from 20 a year to \"dozens each week.\" [s1]"
+      ]
+    },
+    "seoTitle": "UK employment tribunals and AI-written complaints",
+    "dek": "Judge Barry Clarke, President of the Tribunals, says AI-assisted filings are straining Employment Tribunals in England and Wales, according to Ars Technica.",
+    "metaDescription": "Per Ars Technica, AI-drafted complaints surge at England and Wales employment tribunals. Interim relief requests rose from 20 a year to dozens weekly.",
+    "keywords": [
+      "ai complaints employment tribunals",
+      "employment tribunals england and wales",
+      "interim relief applications",
+      "barry clarke tribunals",
+      "ai-written legal filings"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Ars Technica reports that complaints drafted with AI tools have risen sharply at the Employment Tribunals in England and Wales. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "This account comes from a single outlet, Ars Technica, so none of it is confirmed by others here. [s1]",
+          "Ars Technica says Clarke and fellow judges face more text than they can read, as AI tools produce prose faster than judges can review it. [s1]",
+          "The outlet reports that applications across Great Britain for interim relief, which it describes as complex and rarely granted, have grown from 20 a year to \"dozens each week.\" [s1]",
+          "The excerpt does not say how the tribunals will respond, or how long cases now take. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The report points to a pressure on a public body that handles workplace disputes. The excerpt does not describe effects on individual claimants or employers. [s1]",
+          "It shows that AI tools can make filing easier, while the people who must read the filings carry a heavier load. Ars Technica's headline says the judge suggests better prompts. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who makes the claim that AI-written complaints are overwhelming tribunals?",
+        "a": "According to Ars Technica, Judge Barry Clarke, President of the Tribunals, says complaints written with AI tools have surged in Employment Tribunals in England and Wales."
+      },
+      {
+        "q": "How much have interim relief applications risen?",
+        "a": "Ars Technica reports that applications for interim relief have grown from 20 a year to dozens each week."
+      },
+      {
+        "q": "Has this been confirmed by other outlets?",
+        "a": "No. The account comes from a single outlet, Ars Technica, and none of it is confirmed by other sources in this report."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/prompting",
+        "label": "Prompting: ask better, get better"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Un haut juge britannique dit que les plaintes rédigées par IA submergent les tribunaux du travail",
+    "news": "Selon Ars Technica, le juge Barry Clarke affirme que les plaintes rédigées à l'aide d'outils d'IA ont explosé devant les Employment Tribunals d'England and Wales. Les demandes de mesures provisoires sont passées de 20 par année à des dizaines par semaine.",
+    "thirty": [
+      "Le juge Barry Clarke dirige les Tribunals d'England and Wales.",
+      "Il dit que des plaintes générées par IA inondent les Employment Tribunals, selon Ars Technica.",
+      "Les demandes de mesures provisoires sont passées de 20 par année à des dizaines chaque semaine."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Le juge Barry Clarke, President of the Tribunals, affirme que la situation revient à « mettre de la mélasse plutôt que de l'huile dans une machine ».",
+        "by": "Judge Barry Clarke",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Selon Ars Technica, les demandes de mesures provisoires (« interim relief ») présentées dans toute la Great Britain sont passées de 20 par année à « des dizaines chaque semaine ».",
+        "by": "Ars Technica",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si la hausse des dépôts a allongé les délais d'attente pour les travailleurs et les employeurs.",
+      "Les mesures que les tribunaux prendront pour gérer les documents rédigés par IA.",
+      "La proportion de plaintes assistées par IA qui sont fondées."
+    ],
+    "matters": "La source indique que les juges peinent à lire le volume de textes déposés. Elle ne dit pas quelles en sont les conséquences pour les personnes qui attendent une audience.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un juge de haut rang d'England and Wales dit que des gens utilisent l'IA pour rédiger beaucoup plus de plaintes liées au travail. [s1]",
+        "Une mesure provisoire (interim relief) est une ordonnance urgente et temporaire d'un tribunal. Selon Ars Technica, elle est rarement accordée, mais les demandes sont passées de 20 par année à des dizaines chaque semaine. [s1]"
+      ],
+      "standard": [
+        "Selon Ars Technica, les plaintes rédigées avec des outils d'IA ont fortement augmenté devant les Employment Tribunals d'England and Wales. [s1]",
+        "Ce récit provient d'un seul média, Ars Technica; rien n'est donc confirmé ici par d'autres sources. [s1]",
+        "Ars Technica affirme que le juge Clarke et ses collègues font face à plus de texte qu'ils ne peuvent en lire, car les outils d'IA produisent de la prose plus vite que les juges ne peuvent l'examiner. [s1]",
+        "Le média rapporte que les demandes de mesures provisoires présentées dans toute la Great Britain, qu'il décrit comme complexes et rarement accordées, sont passées de 20 par année à « des dizaines chaque semaine ». [s1]",
+        "L'extrait ne précise pas comment les tribunaux réagiront, ni combien de temps les dossiers prennent maintenant. [s1]",
+        "Le reportage met en lumière la pression qui pèse sur un organisme public chargé des litiges de travail. L'extrait ne décrit pas les effets sur les plaignants ou les employeurs. [s1]",
+        "Il montre que les outils d'IA peuvent faciliter le dépôt d'une plainte, tandis que ceux qui doivent la lire portent une charge accrue. Le titre d'Ars Technica indique que le juge suggère de meilleures consignes (prompts). [s1]"
+      ],
+      "expert": [
+        "Ars Technica cite le juge Barry Clarke, President of the Tribunals, qui compare la situation à « mettre de la mélasse plutôt que de l'huile dans une machine ». [s1]",
+        "Le seul chiffre fourni concerne les demandes de mesures provisoires dans toute la Great Britain: de 20 par année à « des dizaines chaque semaine ». [s1]"
+      ]
+    },
+    "seoTitle": "Tribunaux du travail britanniques et plaintes rédigées",
+    "dek": "Le juge Barry Clarke, président des tribunaux, affirme que les dépôts assistés par IA pèsent sur les Employment Tribunals d'England and Wales, selon Ars Technica.",
+    "metaDescription": "Selon Ars Technica, les plaintes rédigées par IA explosent en England and Wales. Les mesures provisoires : de 20 par an à des dizaines par semaine.",
+    "keywords": [
+      "plaintes rédigées par ia",
+      "employment tribunals england and wales",
+      "mesures provisoires tribunal du travail",
+      "barry clarke juge",
+      "dépôts juridiques ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Selon Ars Technica, les plaintes rédigées avec des outils d'IA ont fortement augmenté devant les Employment Tribunals d'England and Wales. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Ce récit provient d'un seul média, Ars Technica; rien n'est donc confirmé ici par d'autres sources. [s1]",
+          "Ars Technica affirme que le juge Clarke et ses collègues font face à plus de texte qu'ils ne peuvent en lire, car les outils d'IA produisent de la prose plus vite que les juges ne peuvent l'examiner. [s1]",
+          "Le média rapporte que les demandes de mesures provisoires présentées dans toute la Great Britain, qu'il décrit comme complexes et rarement accordées, sont passées de 20 par année à « des dizaines chaque semaine ». [s1]",
+          "L'extrait ne précise pas comment les tribunaux réagiront, ni combien de temps les dossiers prennent maintenant. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Le reportage met en lumière la pression qui pèse sur un organisme public chargé des litiges de travail. L'extrait ne décrit pas les effets sur les plaignants ou les employeurs. [s1]",
+          "Il montre que les outils d'IA peuvent faciliter le dépôt d'une plainte, tandis que ceux qui doivent la lire portent une charge accrue. Le titre d'Ars Technica indique que le juge suggère de meilleures consignes (prompts). [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qui affirme que les plaintes rédigées par IA submergent les tribunaux ?",
+        "a": "Selon Ars Technica, le juge Barry Clarke, président des tribunaux, affirme que les plaintes rédigées avec des outils d'IA ont fortement augmenté devant les Employment Tribunals d'England and Wales."
+      },
+      {
+        "q": "De combien les demandes de mesures provisoires ont-elles augmenté ?",
+        "a": "Ars Technica rapporte que ces demandes sont passées de 20 par année à des dizaines par semaine."
+      },
+      {
+        "q": "Ce récit a-t-il été confirmé par d'autres médias ?",
+        "a": "Non. Il provient d'un seul média, Ars Technica, et rien n'est confirmé ici par d'autres sources."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/prompting",
+        "label": "Les requêtes : mieux demander, mieux obtenir"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 163,
+    "fr": 188
+  },
+  "lens": [
+    "work"
+  ],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T07:01:25.876Z",
+      "verdict": "done",
+      "notes": [
+        "183 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T07:01:33.016Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to Ars Technica's wording (\"ai powered complaints to the employment tribunals in england…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to Ars Technica's wording (\"judge barry clarke president of the tribunals said this…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+        "trimmed 1 sentence(s) that still failed:",
+        "cut: \"Judge Barry Clarke, President of the Tribunals, said this week that the situation is like \"putting treacle rather than o\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T07:01:44.073Z",
+      "verdict": "fixed",
+      "notes": [
+        "The headline says AI-written complaints are \"slowing employment courts\", but the only source says judges are overwhelmed by the volume of text. It does not say waiting times or case progress have been affected, and the article's own unknowns list says this is unknown."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T07:01:50.143Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states as fact that AI-written complaints are overwhelming judges. The source supports this only as the judge's own description (\"drowning in a sea of words\"). Attribute it, e.g. \"judge says AI-written complaints are overwhelming tribunals.\"",
+        "The 'plain' section defines interim relief as 'an urgent, temporary court order'. No supplied source says this. Either cite a source for the definition or drop it and keep Ars Technica's 'complex and rarely granted'.",
+        "Scope mismatch: the source gives the interim relief figures 'across Great Britain', but the article's news line places them without that scope and the headline and dek say England and Wales. Use the source's geography for the figures.",
+        "The article repeats that 'Ars Technica's headline says the judge suggests better prompts'. Attribute the prompt advice to the judge via Ars Technica's headline, not as a finding."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T07:02:16.591Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Angleterre, Galles, Grande-Bretagne, denial not in the sources: \"On ne sait pas combien de ces plaintes assistées par IA sont valables.\".",
+        "188 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T07:02:30.211Z",
+      "verdict": "done",
+      "notes": [
+        "en: UK employment tribunals and AI-written complaints (49)",
+        "fr: Tribunaux du travail britanniques et plaintes rédigées (54)",
+        "fr seoTitle clipped to 60 characters"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T07:02:33.691Z",
+      "verdict": "done",
+      "notes": [
+        "format: people",
+        "cover: spruce/rings \"20\""
+      ]
+    }
+  ]
+}
