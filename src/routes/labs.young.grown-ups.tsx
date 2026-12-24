@@ -31,7 +31,7 @@ function Sheet({ a, onPrint }: { a: Activity; onPrint?: () => void }) {
   return (
     <article id={onPrint ? `sheet-${a.id}` : undefined} className="yl-sheet yl-card bg-white p-5 sm:p-7 scroll-mt-24">
       <div className="flex items-start gap-4">
-        <span className={`grid place-items-center h-14 w-14 shrink-0 rounded-[16px] border-[3px] border-ink ${toneClass(a.tone)}`}><Icon className="h-7 w-7" aria-hidden="true" /></span>
+        <span className={`grid place-items-center h-14 w-14 shrink-0 rounded-[16px] border-2 border-ink ${toneClass(a.tone)}`}><Icon className="h-7 w-7" aria-hidden="true" /></span>
         <div className="min-w-0 flex-1">
           <p className="font-bold text-[0.95rem]">{pick(GROUP[a.group].title)} · {pick(GROUP[a.group].ages)} · <Clock className="inline h-4 w-4 -mt-0.5" aria-hidden="true" /> {t(`about ${a.minutes} min`, `env. ${a.minutes} min`)}</p>
           <h3 className="yl-title text-[1.6rem] leading-tight mt-0.5">{pick(a.title)}</h3>
@@ -74,11 +74,11 @@ function GrownUps() {
 
   return (
     <YoungShell>
-      <header className="yl-tone-mint border-b-[3px] border-ink">
+      <header className="yl-tone-sky">
         <div className="container-mw pt-6 pb-10 sm:pb-12">
           <YoungCrumbs />
           <h1 className="yl-title yl-in text-[2.5rem] sm:text-[3.6rem] leading-[1] mt-5 max-w-[18ch]">{t("Young Lab for parents and teachers", "Le Jeune Labo pour les parents et les enseignants")}</h1>
-          <p className="mt-3 text-[1.15rem] sm:text-[1.25rem] leading-relaxed max-w-[46rem]">{t("Nine short games that build AI literacy with a human-centred view: how it works, where it falls short, and how to use it with fairness, honesty and care for others. Neither hype nor fear.", "Neuf jeux courts pour développer la littératie en IA dans une perspective centrée sur l'humain : comment elle fonctionne, où elle échoue, et comment l'utiliser avec équité, honnêteté et respect des autres. Ni engouement aveugle ni peur.")}</p>
+          <p className="mt-3 text-[1.15rem] sm:text-[1.25rem] leading-relaxed max-w-[46rem]">{t(`${ACTIVITIES.length} short games that build AI literacy with a human-centred view: how it works, where it falls short, and how to use it with fairness, honesty and care for others. Neither hype nor fear.`, `${ACTIVITIES.length} jeux courts pour développer la littératie en IA dans une perspective centrée sur l'humain : comment elle fonctionne, où elle échoue, et comment l'utiliser avec équité, honnêteté et respect des autres. Ni engouement aveugle ni peur.`)}</p>
           <div className="mt-5 flex flex-wrap gap-3">
             <button type="button" className="yl-btn yl-btn--ink" onClick={() => print(ACTIVITIES.map(a => a.id))}><Printer className="h-5 w-5" aria-hidden="true" />{t(`Print all ${ACTIVITIES.length} sheets`, `Imprimer les ${ACTIVITIES.length} fiches`)}</button>
             <a href="#safety" className="yl-btn"><ShieldCheck className="h-5 w-5" aria-hidden="true" />{t("Safety notes", "Notes de sécurité")}</a>
@@ -89,10 +89,10 @@ function GrownUps() {
       <div className="container-mw py-10 sm:py-12 grid gap-14">
         <section aria-labelledby="at-a-glance">
           <h2 id="at-a-glance" className="yl-title text-[1.9rem] sm:text-[2.3rem] leading-tight">{t("At a glance", "En un coup d'œil")}</h2>
-          <div className="mt-5 overflow-x-auto rounded-[16px] border-[3px] border-ink bg-white">
+          <div className="mt-5 overflow-x-auto rounded-[16px] border-2 border-ink bg-white">
             <table className="w-full min-w-[640px] text-left">
               <thead className="yl-tone-sun">
-                <tr className="border-b-[3px] border-ink">
+                <tr className="">
                   <th scope="col" className="p-3">{t("Game", "Jeu")}</th>
                   <th scope="col" className="p-3">{t("Ages", "Âge")}</th>
                   <th scope="col" className="p-3">{t("Time", "Durée")}</th>
@@ -121,7 +121,8 @@ function GrownUps() {
               <h3 className="font-extrabold text-[1.15rem]">{t("What is stored, and where", "Ce qui est conservé, et où")}</h3>
               <ul className="mt-2 grid gap-2 list-disc pl-5">
                 <li>{t("Only which games were finished, when, and a best score, in this browser's local storage (key \"aib-young-v1\"). A count of games finished this visit (for the break reminder) is forgotten when the tab closes. No name, age, school or location is ever asked for.", "Seulement les jeux terminés, la date et le meilleur score, dans le stockage local du navigateur (clé « aib-young-v1 »). Un compteur des jeux terminés pendant la visite (pour le rappel de pause) s'efface à la fermeture de l'onglet. On ne demande jamais de nom, d'âge, d'école ni de lieu.")}</li>
-                <li>{t("Two games have a text box (Next-word machine and Build your first chatbot). What's typed there is processed by the page itself, is never saved, and is never sent to a server or an AI model.", "Deux jeux ont une zone de texte (La machine à mot suivant et Construis ton premier robot). Ce qu'on y écrit est traité par la page elle-même, n'est jamais enregistré et n'est jamais envoyé à un serveur ni à un modèle d'IA.")}</li>
+                <li>{t("Two games have a text box (Next-word machine and Build your first chatbot), and one has a drawing pad (Doodle guesser). What's typed or drawn there is processed by the page itself, is never saved, and is never sent to a server or an AI model.", "Deux jeux ont une zone de texte (La machine à mot suivant et Construis ton premier robot) et un jeu a une feuille à dessin (Devine mon dessin). Ce qu'on y écrit ou dessine est traité par la page elle-même, n'est jamais enregistré et n'est jamais envoyé à un serveur ni à un modèle d'IA.")}</li>
+                <li>{t("Three games run a small AI system: Doodle guesser, Word mixer and Picture from static. Each one is a file in the page, works on the device and cannot chat. \"Save my card\" makes a picture on the device, with no name on it.", "Trois jeux font tourner un petit système d'IA : Devine mon dessin, Le mélangeur de mots et Du bruit à l'image. Chacun est un fichier dans la page, fonctionne sur l'appareil et ne peut pas clavarder. « Enregistrer ma carte » crée une image sur l'appareil, sans nom.")}</li>
                 <li>{t("No open-ended chat with an AI model, no ads on Young Lab pages, and no embedded videos or widgets from other sites.", "Aucun clavardage libre avec un modèle d'IA, aucune publicité dans le Jeune Labo, et aucune vidéo ni aucun gadget intégré d'autres sites.")}</li>
                 <li>{t("To clear everything: open My passport and choose Clear, or clear this site's data in your browser.", "Pour tout effacer : ouvrez Mon passeport et choisissez Effacer, ou effacez les données du site dans le navigateur.")}</li>
               </ul>
@@ -137,7 +138,7 @@ function GrownUps() {
             </div>
           </div>
           <div className="yl-card yl-tone-sky p-5 flex gap-4 items-start">
-            <span className="grid place-items-center h-12 w-12 shrink-0 rounded-full bg-white border-[3px] border-ink"><Phone className="h-6 w-6" aria-hidden="true" /></span>
+            <span className="grid place-items-center h-12 w-12 shrink-0 rounded-full bg-white border-2 border-ink"><Phone className="h-6 w-6" aria-hidden="true" /></span>
             <p className="leading-relaxed">
               <strong>{t("If a young person needs to talk: ", "Si un jeune a besoin de parler : ")}</strong>
               {t("in Canada, Kids Help Phone is free and open 24/7 at 1-800-668-6868, or text 686868. The chatbot game teaches this number as its first, most important rule.", "au Canada, Jeunesse, J'écoute est gratuit et ouvert jour et nuit au 1-800-668-6868, ou par texto au 686868. Le jeu du robot enseigne ce numéro comme première règle, la plus importante.")}

@@ -67,7 +67,7 @@ export function NextWord() {
               {words.length === 0
                 ? <span className="text-muted-ink text-[1.05rem]">{t("Pick a first word below.", "Choisis un premier mot ci-dessous.")}</span>
                 : words.map((w, n) => (
-                  <span key={n} className={`yl-pop inline-block rounded-[10px] border-[3px] border-ink px-2.5 py-1 text-[1.2rem] font-bold ${n === words.length - 1 && lastPick ? "yl-tone-sun" : "bg-[var(--paper)]"}`}>{w}</span>
+                  <span key={n} className={`yl-pop inline-block rounded-[10px] border-2 border-ink px-2.5 py-1 text-[1.2rem] font-bold ${n === words.length - 1 && lastPick ? "yl-tone-sun" : "bg-[var(--paper)]"}`}>{w}</span>
                 ))}
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
@@ -142,7 +142,7 @@ export function NextWord() {
           <p className="text-[0.95rem] text-muted-ink mt-1">{t("Stays in this tab only: not saved, not sent. Please don't type names or personal details.", "Reste dans cet onglet seulement : ni enregistré, ni envoyé. N'écris pas de noms ni de détails personnels.")}</p>
           <div className="mt-3 flex gap-2">
             <input id={`${uid}-teach`} value={draft} maxLength={120} autoComplete="off" spellCheck onChange={e => setDraft(e.target.value)} onKeyDown={e => { if (e.key === "Enter") teach(); }}
-              placeholder={t("the robot likes to dance .", "le robot aime danser .")} className="min-w-0 flex-1 rounded-[12px] border-[3px] border-ink px-3 min-h-[48px] text-[1.05rem] bg-[var(--paper)]" />
+              placeholder={t("the robot likes to dance .", "le robot aime danser .")} className="min-w-0 flex-1 rounded-[12px] border-2 border-ink px-3 min-h-[48px] text-[1.05rem] bg-[var(--paper)]" />
             <button type="button" className="yl-btn" onClick={teach} aria-label={t("Add sentence", "Ajouter la phrase")}><Plus className="h-5 w-5" aria-hidden="true" /></button>
           </div>
         </div>
