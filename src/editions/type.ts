@@ -91,7 +91,7 @@ function setLines(lines: Word[][], cap: number): Line[] {
     return {
       runs: x, text, wdth, size: r3(size),
       top: /[ÀÂÄÉÈÊËÎÏÔÖÙÛÜ]/.test(text) ? 1.03 : /\$/.test(text) ? 0.93 : /[bdfhklàâäéèêëîïôöùûü]/.test(text) ? 0.86 : 0.81,
-      bottom: /[gjpqyçQ]/.test(text) ? 0.2 : /[,;$€()]/.test(text) ? 0.13 : 0,
+      bottom: /[gjpqyçQ]/.test(text) ? 0.17 : /[,;$€()]/.test(text) ? 0.12 : 0.05,
     };
   });
 }
