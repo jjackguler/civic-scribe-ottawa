@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "id": "e0lppk",
+  "slug": {
+    "en": "friend-ai-pendant-999-monthly-price",
+    "fr": "pendentif-ia-friend-999-par-mois"
+  },
+  "createdAt": "2026-12-24T04:00:38.933Z",
+  "updatedAt": "2026-12-24T04:00:38.933Z",
+  "topic": "business",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "TechCrunch",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "publishedAt": "2026-12-22T21:13:30.000Z",
+      "storyId": "l1x5y1",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "The Verge",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "publishedAt": "2026-12-23T14:03:21.000Z",
+      "storyId": "e0lppk",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "bars",
+    "en": {
+      "kicker": "AI pricing",
+      "big": "$999",
+      "small": "a month for Friend's AI pendant"
+    },
+    "fr": {
+      "kicker": "Tarification IA",
+      "big": "999 $",
+      "small": "par mois pour son pendentif d'IA"
+    }
+  },
+  "en": {
+    "headline": "Friend raises price of its AI pendant to $999 a month and adds shopping features",
+    "news": "Friend has moved its AI pendant to a $999 monthly subscription, and TechCrunch reports that the device can now browse the web and shop for users.",
+    "thirty": [
+      "Friend's AI pendant now costs $999 per month, The Verge reports.",
+      "TechCrunch says the pendant adds web browsing and shopping abilities.",
+      "Existing owners get the first three months free, according to The Verge."
+    ],
+    "confirmed": [
+      {
+        "text": "Friend's AI pendant is now priced at $999 per month, a move to a premium subscription model.",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Avi Schiffmann says Friend has been redesigned as a \"much more premium experience.\"",
+        "by": "Avi Schiffmann, Friend founder (as quoted by The Verge)",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "How many people will pay $999 a month.",
+      "How well the browsing and shopping features work in practice.",
+      "Whether the pendant will be sold or priced differently in Canada."
+    ],
+    "matters": "A wearable AI companion that once cost $129 now costs $999 per month. Existing owners get three months free, according to The Verge.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Friend makes a small wearable pendant with an AI companion inside. It is a gadget you wear that you can talk to. [s2] The company now charges $999 every month for it. [s2]",
+        "TechCrunch says the pendant can now also browse the web and shop for you. [s1] The Verge says people who already own one get three months free. [s2]"
+      ],
+      "standard": [
+        "Friend, the startup behind an AI companionship pendant, has changed the pendant's price to $999 per month, according to The Verge. [s2] TechCrunch describes the change as a shift to a premium subscription model. [s1]",
+        "TechCrunch reports that the pendant is gaining the ability to browse the web and shop, and its headline says the pendant now does errands. [s1]",
+        "Both outlets report the $999 monthly price. [s1,s2] The Verge says the software and pendant hardware package now costs that amount. [s2] It adds that this is a $750 jump from the previous price of $249, and that the pendant originally cost $129. [s2]",
+        "The Verge quotes founder Avi Schiffmann as saying Friend has been redesigned as a \"much more premium experience.\" This is the company's own description. [s2] The Verge also reports that existing pendant owners get the first three months free. [s2]",
+        "The sources do not say how many customers Friend has, how the new features perform, or whether the product is offered in Canada. [s1,s2]",
+        "For existing owners, the change means a much higher cost after the free months, according to The Verge. [s2] New buyers face a price far above the earlier $129 and $249 levels. [s2]",
+        "The sources say nothing about privacy, data handling or safety for a device that browses and shops on a user's behalf. Those questions remain open. [s1,s2]"
+      ],
+      "expert": [
+        "The Verge reports a subscription of $999 per month covering software and hardware, up $750 from $249, with an original price of $129. [s2] TechCrunch frames this as a premium subscription shift with added web browsing and shopping capabilities. [s1]",
+        "The Verge supplies the three-month free offer for existing owners and the founder's \"much more premium experience\" description. [s2] The excerpts give no technical detail on the agent features. [s1,s2]"
+      ]
+    },
+    "seoTitle": "Friend AI pendant priced at $999 a month",
+    "dek": "The startup says it has redesigned the AI companion as a premium product. TechCrunch and The Verge report the new price and that existing owners get three months free.",
+    "metaDescription": "Friend's AI pendant now costs $999 a month and can browse and shop. Existing owners get three months free, The Verge reports.",
+    "keywords": [
+      "friend ai pendant",
+      "ai companion pendant price",
+      "friend ai subscription",
+      "ai shopping assistant wearable"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Friend, the startup behind an AI companionship pendant, has changed the pendant's price to $999 per month, according to The Verge. [s2] TechCrunch describes the change as a shift to a premium subscription model. [s1]",
+          "TechCrunch reports that the pendant is gaining the ability to browse the web and shop, and its headline says the pendant now does errands. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Both outlets report the $999 monthly price. [s1,s2] The Verge says the software and pendant hardware package now costs that amount. [s2] It adds that this is a $750 jump from the previous price of $249, and that the pendant originally cost $129. [s2]",
+          "The Verge quotes founder Avi Schiffmann as saying Friend has been redesigned as a \"much more premium experience.\" This is the company's own description. [s2] The Verge also reports that existing pendant owners get the first three months free. [s2]",
+          "The sources do not say how many customers Friend has, how the new features perform, or whether the product is offered in Canada. [s1,s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For existing owners, the change means a much higher cost after the free months, according to The Verge. [s2] New buyers face a price far above the earlier $129 and $249 levels. [s2]",
+          "The sources say nothing about privacy, data handling or safety for a device that browses and shops on a user's behalf. Those questions remain open. [s1,s2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does the Friend pendant cost now?",
+        "a": "According to The Verge, the software and pendant package now costs $999 per month, up from the previous price of $249."
+      },
+      {
+        "q": "Do existing pendant owners get any free time?",
+        "a": "Yes. According to The Verge, existing pendant owners get the first three months free."
+      },
+      {
+        "q": "How many customers does Friend have?",
+        "a": "The sources do not say how many customers Friend has or how the new features perform."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Friend fait passer son pendentif d'IA à 999 $ par mois et y ajoute des fonctions d'achat",
+    "news": "Friend a fait passer son pendentif d'IA à un abonnement de 999 $ par mois, et TechCrunch rapporte que l'appareil peut désormais naviguer sur le Web et faire des achats pour l'utilisateur.",
+    "thirty": [
+      "Le pendentif d'IA de Friend coûte maintenant 999 $ par mois, rapporte The Verge.",
+      "Selon TechCrunch, le pendentif gagne des fonctions de navigation web et d'achat.",
+      "Les propriétaires actuels ont droit aux trois premiers mois gratuits, selon The Verge."
+    ],
+    "confirmed": [
+      {
+        "text": "Le pendentif d'IA de Friend est maintenant offert à 999 $ par mois, dans le cadre d'un modèle d'abonnement haut de gamme.",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Avi Schiffmann affirme que Friend a été repensé pour devenir une « expérience beaucoup plus haut de gamme » (« much more premium experience »).",
+        "by": "Avi Schiffmann, fondateur de Friend (cité par The Verge)",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Combien de personnes accepteront de payer 999 $ par mois.",
+      "Dans quelle mesure les fonctions de navigation et d'achat fonctionnent bien en pratique.",
+      "Si le pendentif sera vendu ou tarifé autrement au Canada."
+    ],
+    "matters": "Un compagnon d'IA portable qui coûtait 129 $ revient maintenant à 999 $ par mois. Les propriétaires actuels ont droit à trois mois gratuits, selon The Verge.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Friend fabrique un petit pendentif à porter sur soi, qui renferme un compagnon d'IA. C'est un objet que l'on porte et auquel on peut parler. [s2] L'entreprise réclame maintenant 999 $ par mois pour l'utiliser. [s2]",
+        "Selon TechCrunch, le pendentif peut aussi naviguer sur le Web et faire des achats pour vous. [s1] The Verge indique que les personnes qui en possèdent déjà un reçoivent trois mois gratuits. [s2]"
+      ],
+      "standard": [
+        "Friend, la jeune pousse derrière un pendentif de compagnie fondé sur l'IA, a fixé le prix du pendentif à 999 $ par mois, selon The Verge. [s2] TechCrunch décrit ce changement comme un virage vers un modèle d'abonnement haut de gamme. [s1]",
+        "TechCrunch rapporte que le pendentif peut désormais naviguer sur le Web et faire des achats, et son titre précise qu'il s'occupe maintenant de courses et de tâches. [s1]",
+        "Les deux médias rapportent le prix mensuel de 999 $. [s1,s2] Selon The Verge, le forfait combinant logiciel et pendentif coûte maintenant ce montant. [s2] Il s'agit d'une hausse de 750 $ par rapport au prix précédent de 249 $, et le pendentif coûtait à l'origine 129 $, ajoute le média. [s2]",
+        "The Verge cite le fondateur Avi Schiffmann, selon qui Friend a été repensé comme une « much more premium experience ». Il s'agit de la description de l'entreprise elle-même. [s2] The Verge indique aussi que les propriétaires actuels reçoivent les trois premiers mois gratuitement. [s2]",
+        "Les sources ne disent pas combien de clients compte Friend, comment les nouvelles fonctions se comportent, ni si le produit est offert au Canada. [s1,s2]",
+        "Pour les propriétaires actuels, le changement signifie un coût beaucoup plus élevé après les mois gratuits, selon The Verge. [s2] Les nouveaux acheteurs font face à un prix bien supérieur aux niveaux antérieurs de 129 $ et de 249 $. [s2]",
+        "Les sources ne disent rien sur la vie privée, le traitement des données ou la sécurité d'un appareil qui navigue et achète au nom de son utilisateur. Ces questions restent ouvertes. [s1,s2]"
+      ],
+      "expert": [
+        "The Verge rapporte un abonnement de 999 $ par mois couvrant logiciel et matériel, soit 750 $ de plus que les 249 $ précédents, le prix initial étant de 129 $. [s2] TechCrunch présente le tout comme un virage vers l'abonnement haut de gamme, avec navigation Web et achats en prime. [s1]",
+        "The Verge fournit l'offre de trois mois gratuits pour les propriétaires actuels et la description du fondateur, « much more premium experience ». [s2] Les extraits ne donnent aucun détail technique sur les fonctions d'agent. [s1,s2]"
+      ]
+    },
+    "seoTitle": "Pendentif d'IA Friend à 999 $ par mois",
+    "dek": "La jeune pousse dit avoir repensé son compagnon d'IA comme un produit haut de gamme. TechCrunch et The Verge rapportent le nouveau prix et trois mois gratuits pour les propriétaires actuels.",
+    "metaDescription": "Le pendentif d'IA de Friend passe à 999 $ par mois et peut naviguer et acheter. Trois mois gratuits pour les propriétaires actuels, selon The Verge.",
+    "keywords": [
+      "pendentif ia friend",
+      "prix pendentif compagnon ia",
+      "abonnement friend ia",
+      "assistant ia achats"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Friend, la jeune pousse derrière un pendentif de compagnie fondé sur l'IA, a fixé le prix du pendentif à 999 $ par mois, selon The Verge. [s2] TechCrunch décrit ce changement comme un virage vers un modèle d'abonnement haut de gamme. [s1]",
+          "TechCrunch rapporte que le pendentif peut désormais naviguer sur le Web et faire des achats, et son titre précise qu'il s'occupe maintenant de courses et de tâches. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Les deux médias rapportent le prix mensuel de 999 $. [s1,s2] Selon The Verge, le forfait combinant logiciel et pendentif coûte maintenant ce montant. [s2] Il s'agit d'une hausse de 750 $ par rapport au prix précédent de 249 $, et le pendentif coûtait à l'origine 129 $, ajoute le média. [s2]",
+          "The Verge cite le fondateur Avi Schiffmann, selon qui Friend a été repensé comme une « much more premium experience ». Il s'agit de la description de l'entreprise elle-même. [s2] The Verge indique aussi que les propriétaires actuels reçoivent les trois premiers mois gratuitement. [s2]",
+          "Les sources ne disent pas combien de clients compte Friend, comment les nouvelles fonctions se comportent, ni si le produit est offert au Canada. [s1,s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les propriétaires actuels, le changement signifie un coût beaucoup plus élevé après les mois gratuits, selon The Verge. [s2] Les nouveaux acheteurs font face à un prix bien supérieur aux niveaux antérieurs de 129 $ et de 249 $. [s2]",
+          "Les sources ne disent rien sur la vie privée, le traitement des données ou la sécurité d'un appareil qui navigue et achète au nom de son utilisateur. Ces questions restent ouvertes. [s1,s2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien coûte maintenant le pendentif Friend ?",
+        "a": "Selon The Verge, le forfait combinant logiciel et pendentif coûte maintenant 999 $ par mois, contre un prix précédent de 249 $."
+      },
+      {
+        "q": "Les propriétaires actuels ont-ils du temps gratuit ?",
+        "a": "Oui. Selon The Verge, les propriétaires actuels reçoivent les trois premiers mois gratuitement."
+      },
+      {
+        "q": "Combien de clients Friend compte-t-elle ?",
+        "a": "Les sources ne disent pas combien de clients Friend compte, ni comment les nouvelles fonctions se comportent."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 215,
+    "fr": 244
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T04:00:02.553Z",
+      "verdict": "done",
+      "notes": [
+        "213 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T04:00:11.104Z",
+      "verdict": "fixed",
+      "notes": [
+        "Paragraph 3 of \"known\" has no [sN] source marker.",
+        "Paragraph 2 of \"matters\" has no [sN] source marker.",
+        "Too close to TechCrunch's wording (\"the ai companion is adding web browsing and shopping…\") in \"article.news\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T04:00:15.861Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'matters' line says existing owners face 'a much higher cost after the free months'. The Verge gives the three free months and the new price but does not state that owners will pay $999 after them. Attribute this as an inference or cut it.",
+        "The article is not mainly about crypto, celebrity gossip or stock moves, so the owner's directives do not apply.",
+        "Keep the founder's 'much more premium experience' line clearly marked as the company's own description, as the draft already does."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T04:00:29.118Z",
+      "verdict": "pass",
+      "notes": [
+        "244 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T04:00:37.195Z",
+      "verdict": "done",
+      "notes": [
+        "en: Friend AI pendant priced at $999 a month (40)",
+        "fr: Pendentif d'IA Friend à 999 $ par mois (38)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T04:00:38.933Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: brass/bars \"$999\""
+      ]
+    }
+  ]
+}

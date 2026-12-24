@@ -1,0 +1,400 @@
+{
+  "version": 1,
+  "id": "11u83qg",
+  "slug": {
+    "en": "openai-voyager-editable-3d-animation",
+    "fr": "openai-voyager-animation-3d-modifiable"
+  },
+  "createdAt": "2026-12-24T04:02:46.460Z",
+  "updatedAt": "2026-12-24T04:02:46.460Z",
+  "topic": "applications",
+  "format": "explainer",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "OpenAI",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "storyId": "11u83qg",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b3",
+      "path": "/learn/start-in-30-minutes",
+      "title": {
+        "en": "Start using AI in 30 minutes",
+        "fr": "Commencer avec l'IA en 30 minutes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "night",
+    "motif": "orbit",
+    "en": {
+      "kicker": "Creative tools",
+      "big": "Voyager",
+      "small": "writes code to build editable 3D animation"
+    },
+    "fr": {
+      "kicker": "Outils créatifs",
+      "big": "Voyager",
+      "small": "écrit du code pour une animation 3D modifiable"
+    }
+  },
+  "en": {
+    "headline": "OpenAI says a Voyager model can build editable 3D animation with code",
+    "news": "OpenAI says one of its Voyager models writes code and uses professional 3D tools to build animated films, and it is sharing a preview with select partners.",
+    "thirty": [
+      "OpenAI shared a preview of animation made with its Voyager models.",
+      "OpenAI says the model writes code and uses 3D tools to build characters, scenes and cameras.",
+      "OpenAI says artists can edit each element separately; only OpenAI describes this so far."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI says one of its Voyager models can write code and work with professional 3D tools to produce an animated film's characters, environments and camera movements.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says artists can edit each element independently, so they can revisit creative choices, try other directions and keep details they like.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says it used the model to convert an animated film's setting into a game that players can explore, with characters to interact with.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says OpenAI Voyager gives select companies and research organizations earlier access to its most advanced AI capabilities.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether and when the Voyager models will be open to the public.",
+      "How the animation tools perform outside OpenAI's own examples.",
+      "What the program costs, and who the partner companies are."
+    ],
+    "matters": "The sources give no date or price for wider access, so ordinary users cannot try this yet. OpenAI says the aim is to help more people make animation while keeping artists in control of details.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI, the maker of ChatGPT, showed a preview of how artists could make animated films with its AI. [s1] OpenAI says the AI writes computer code and runs professional 3D software to build characters, scenes and camera moves. [s1]",
+        "OpenAI says each piece stays editable, like layers an artist can change later. [s1] Only a few chosen companies and research groups have early access for now. [s1]"
+      ],
+      "standard": [
+        "OpenAI published a post titled \"Animating worlds\" on its own site, previewing how artists can use its most advanced models to make animation. [s1] The company says the work was created by humans using one of its Voyager models. [s1]",
+        "According to OpenAI, it is giving select companies and research organizations earlier access to these capabilities through OpenAI Voyager. [s1] The company names one of the first models in that program, which it says writes code and uses professional 3D tools. [s1]",
+        "The only source is OpenAI itself, so every point below is the company's own account and has not been confirmed by another outlet. [s1]",
+        "OpenAI says the model writes code and uses professional 3D tools to make the characters, environments and camera movements of an animated film. [s1] It says artists can edit each of these parts on their own, which lets them revisit decisions during production and keep details they want. [s1] The company says its models use code to simulate how objects move and how light interacts with materials. [s1]",
+        "OpenAI also says it used the model to convert an animated film's world into a game where players explore and interact with characters. [s1] The post includes code snippets for a draped scarf, a camera shot and a patterned scarf. [s1] The excerpt does not say who the partners are, what access costs, or when others can use the models.",
+        "OpenAI frames the work as helping more people make something beautiful while giving artists precise control, from scene lighting to the timing of a character's smile. [s1] That is the company's claim, and the excerpt offers no independent test of it or comment from working artists.",
+        "For now, access is limited to select Voyager participants. [s1]",
+        "For readers who want to try AI tools today, our guide says ChatGPT, Claude, Gemini, Copilot and Le Chat all have free plans for everyday tasks. [b3]"
+      ],
+      "expert": [
+        "OpenAI describes one Voyager-program model as writing code and driving professional 3D tools to produce characters, environments and camera movements. [s1] It says the outputs are independently editable, and that code is used to simulate object motion and light-material interaction. [s1]",
+        "The post also says the model converted an animated film's 3D world into a playable game. [s1] Shown code references include cloth meshes with normals, a camera function with boom, head and zoom parameters, and an ikat scarf pattern. [s1] No benchmarks or independent evaluation appear in the excerpt."
+      ]
+    },
+    "seoTitle": "OpenAI Voyager model builds editable 3D animation",
+    "dek": "In a post titled \"Animating worlds\", OpenAI says artists can use its Voyager program to make animations whose lighting, timing and other elements stay editable.",
+    "metaDescription": "OpenAI says one of its Voyager models writes code and uses professional 3D tools to build animated films, and it is sharing a preview with select partners.",
+    "keywords": [
+      "openai voyager",
+      "ai 3d animation",
+      "ai animation tools",
+      "editable 3d animation",
+      "openai animation preview"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI published a post titled \"Animating worlds\" on its own site, previewing how artists can use its most advanced models to make animation. [s1] The company says the work was created by humans using one of its Voyager models. [s1]",
+          "According to OpenAI, it is giving select companies and research organizations earlier access to these capabilities through OpenAI Voyager. [s1] The company names one of the first models in that program, which it says writes code and uses professional 3D tools. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The only source is OpenAI itself, so every point below is the company's own account and has not been confirmed by another outlet. [s1]",
+          "OpenAI says the model writes code and uses professional 3D tools to make the characters, environments and camera movements of an animated film. [s1] It says artists can edit each of these parts on their own, which lets them revisit decisions during production and keep details they want. [s1] The company says its models use code to simulate how objects move and how light interacts with materials. [s1]",
+          "OpenAI also says it used the model to convert an animated film's world into a game where players explore and interact with characters. [s1] The post includes code snippets for a draped scarf, a camera shot and a patterned scarf. [s1] The excerpt does not say who the partners are, what access costs, or when others can use the models."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "OpenAI frames the work as helping more people make something beautiful while giving artists precise control, from scene lighting to the timing of a character's smile. [s1] That is the company's claim, and the excerpt offers no independent test of it or comment from working artists.",
+          "For now, access is limited to select Voyager participants. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "For readers who want to try AI tools today, our guide says ChatGPT, Claude, Gemini, Copilot and Le Chat all have free plans for everyday tasks. [b3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who can access the model now?",
+        "a": "OpenAI says it is giving select companies and research organizations earlier access through OpenAI Voyager. The excerpt does not say who the partners are."
+      },
+      {
+        "q": "Can artists edit parts of an animation separately?",
+        "a": "OpenAI says artists can edit characters, environments and camera movements on their own, which lets them revisit decisions during production."
+      },
+      {
+        "q": "Has the claim been independently confirmed?",
+        "a": "No. The only source is OpenAI itself, and no other outlet has confirmed these points."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      },
+      {
+        "path": "/labs/work",
+        "label": "AI at work"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI dit qu'un modèle Voyager crée des animations 3D modifiables grâce au code",
+    "news": "OpenAI affirme qu'un de ses modèles Voyager écrit du code et utilise des outils 3D professionnels pour réaliser des films d'animation, et en présente un aperçu à des partenaires choisis.",
+    "thirty": [
+      "OpenAI a présenté un aperçu d'animations réalisées avec ses modèles Voyager.",
+      "OpenAI affirme que le modèle écrit du code et utilise des outils 3D pour bâtir personnages, décors et caméras.",
+      "OpenAI affirme que les artistes peuvent modifier chaque élément séparément; pour l'instant, seule OpenAI le décrit."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI affirme qu'un de ses modèles Voyager peut écrire du code et travailler avec des outils 3D professionnels pour produire les personnages, les décors et les mouvements de caméra d'un film d'animation.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme que les artistes peuvent modifier chaque élément indépendamment, ce qui leur permet de revoir leurs choix créatifs, d'essayer d'autres directions et de garder les détails qu'ils aiment.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme avoir utilisé le modèle pour transformer l'univers d'un film d'animation en jeu que les joueurs peuvent explorer, avec des personnages avec lesquels interagir.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI affirme qu'OpenAI Voyager donne à certaines entreprises et organisations de recherche un accès anticipé à ses capacités d'IA les plus avancées.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si les modèles Voyager seront ouverts au public, et quand.",
+      "Le rendement des outils d'animation en dehors des exemples d'OpenAI.",
+      "Le coût du programme et l'identité des entreprises partenaires."
+    ],
+    "matters": "Les sources ne donnent ni date ni prix pour un accès élargi; les utilisateurs ordinaires ne peuvent donc pas encore essayer l'outil. OpenAI affirme que son but est d'aider plus de gens à créer de l'animation tout en laissant aux artistes le contrôle des détails.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI, qui a créé ChatGPT, a présenté un aperçu de la façon dont des artistes pourraient réaliser des films d'animation avec son IA. [s1] OpenAI affirme que l'IA écrit du code informatique et fait fonctionner des logiciels 3D professionnels pour bâtir personnages, scènes et mouvements de caméra. [s1]",
+        "OpenAI affirme que chaque élément reste modifiable, un peu comme des couches qu'un artiste peut changer plus tard. [s1] Pour l'instant, seules quelques entreprises et équipes de recherche choisies ont un accès anticipé. [s1]"
+      ],
+      "standard": [
+        "OpenAI a publié sur son propre site un billet intitulé \"Animating worlds\", qui présente un aperçu de la façon dont des artistes peuvent utiliser ses modèles les plus avancés pour créer de l'animation. [s1] L'entreprise affirme que l'œuvre a été créée par des humains à l'aide d'un de ses modèles Voyager. [s1]",
+        "Selon OpenAI, elle donne à certaines entreprises et organisations de recherche un accès anticipé à ces capacités par l'entremise d'OpenAI Voyager. [s1] L'entreprise cite l'un des premiers modèles du programme, qui écrit du code et utilise des outils 3D professionnels, dit-elle. [s1]",
+        "La seule source est OpenAI elle-même; chaque point ci-dessous reflète donc la version de l'entreprise et n'a pas été confirmé par un autre média. [s1]",
+        "OpenAI affirme que le modèle écrit du code et utilise des outils 3D professionnels pour produire les personnages, les décors et les mouvements de caméra d'un film d'animation. [s1] Selon elle, les artistes peuvent modifier chacune de ces parties séparément, ce qui leur permet de revenir sur des décisions en cours de production et de garder les détails voulus. [s1] L'entreprise dit que ses modèles se servent du code pour simuler le mouvement des objets et l'interaction de la lumière avec les matériaux. [s1]",
+        "OpenAI dit aussi avoir utilisé le modèle pour transformer l'univers d'un film d'animation en jeu où les joueurs explorent et interagissent avec des personnages. [s1] Le billet comprend des extraits de code pour une écharpe drapée, un plan de caméra et une écharpe à motif. [s1] L'extrait ne précise pas qui sont les partenaires, combien coûte l'accès ni quand d'autres pourront utiliser les modèles.",
+        "OpenAI présente ce travail comme une façon d'aider plus de gens à créer quelque chose de beau, tout en donnant aux artistes un contrôle précis, de l'éclairage d'une scène au moment du sourire d'un personnage. [s1] Il s'agit de l'affirmation de l'entreprise; l'extrait ne contient ni vérification indépendante ni commentaire d'artistes en exercice.",
+        "Pour l'instant, l'accès est réservé à certains participants de Voyager. [s1]",
+        "Pour les lecteurs qui veulent essayer des outils d'IA dès maintenant, notre guide indique que ChatGPT, Claude, Gemini, Copilot et Le Chat ont tous une version gratuite pour les tâches courantes. [b3]"
+      ],
+      "expert": [
+        "OpenAI décrit un modèle du programme Voyager qui écrit du code et pilote des outils 3D professionnels pour produire personnages, décors et mouvements de caméra. [s1] Elle affirme que les résultats sont modifiables indépendamment et que le code sert à simuler le mouvement des objets et l'interaction entre la lumière et les matériaux. [s1]",
+        "Le billet dit aussi que le modèle a converti le monde 3D d'un film d'animation en jeu jouable. [s1] Les extraits de code montrés mentionnent des maillages de tissu avec normales, une fonction de caméra avec paramètres de bras, de tête et de zoom, et un motif d'écharpe ikat. [s1] L'extrait ne cite ni banc d'essai ni évaluation indépendante."
+      ]
+    },
+    "seoTitle": "Modèle Voyager d'OpenAI pour animation 3D modifiable",
+    "dek": "Dans un billet intitulé \"Animating worlds\", OpenAI affirme que des artistes peuvent utiliser son programme Voyager pour créer des animations dont l'éclairage, le rythme et d'autres éléments restent modifiables.",
+    "metaDescription": "OpenAI affirme qu'un modèle Voyager écrit du code et utilise des outils 3D pour une animation modifiable, en aperçu auprès de partenaires choisis.",
+    "keywords": [
+      "openai voyager",
+      "animation 3d ia",
+      "outils d'animation ia",
+      "animation 3d modifiable",
+      "aperçu openai"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI a publié sur son propre site un billet intitulé \"Animating worlds\", qui présente un aperçu de la façon dont des artistes peuvent utiliser ses modèles les plus avancés pour créer de l'animation. [s1] L'entreprise affirme que l'œuvre a été créée par des humains à l'aide d'un de ses modèles Voyager. [s1]",
+          "Selon OpenAI, elle donne à certaines entreprises et organisations de recherche un accès anticipé à ces capacités par l'entremise d'OpenAI Voyager. [s1] L'entreprise cite l'un des premiers modèles du programme, qui écrit du code et utilise des outils 3D professionnels, dit-elle. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "La seule source est OpenAI elle-même; chaque point ci-dessous reflète donc la version de l'entreprise et n'a pas été confirmé par un autre média. [s1]",
+          "OpenAI affirme que le modèle écrit du code et utilise des outils 3D professionnels pour produire les personnages, les décors et les mouvements de caméra d'un film d'animation. [s1] Selon elle, les artistes peuvent modifier chacune de ces parties séparément, ce qui leur permet de revenir sur des décisions en cours de production et de garder les détails voulus. [s1] L'entreprise dit que ses modèles se servent du code pour simuler le mouvement des objets et l'interaction de la lumière avec les matériaux. [s1]",
+          "OpenAI dit aussi avoir utilisé le modèle pour transformer l'univers d'un film d'animation en jeu où les joueurs explorent et interagissent avec des personnages. [s1] Le billet comprend des extraits de code pour une écharpe drapée, un plan de caméra et une écharpe à motif. [s1] L'extrait ne précise pas qui sont les partenaires, combien coûte l'accès ni quand d'autres pourront utiliser les modèles."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "OpenAI présente ce travail comme une façon d'aider plus de gens à créer quelque chose de beau, tout en donnant aux artistes un contrôle précis, de l'éclairage d'une scène au moment du sourire d'un personnage. [s1] Il s'agit de l'affirmation de l'entreprise; l'extrait ne contient ni vérification indépendante ni commentaire d'artistes en exercice.",
+          "Pour l'instant, l'accès est réservé à certains participants de Voyager. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Pour les lecteurs qui veulent essayer des outils d'IA dès maintenant, notre guide indique que ChatGPT, Claude, Gemini, Copilot et Le Chat ont tous une version gratuite pour les tâches courantes. [b3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qui peut accéder au modèle pour l'instant?",
+        "a": "OpenAI affirme donner un accès anticipé à certaines entreprises et organisations de recherche par l'entremise d'OpenAI Voyager. L'extrait ne précise pas qui sont les partenaires."
+      },
+      {
+        "q": "Les artistes peuvent-ils modifier séparément des parties de l'animation?",
+        "a": "Selon OpenAI, les artistes peuvent modifier les personnages, les décors et les mouvements de caméra séparément, ce qui leur permet de revenir sur des décisions en cours de production."
+      },
+      {
+        "q": "L'affirmation a-t-elle été confirmée de façon indépendante?",
+        "a": "Non. La seule source est OpenAI elle-même, et aucun autre média n'a confirmé ces points."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      },
+      {
+        "path": "/labs/work",
+        "label": "L'IA au travail"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 304,
+    "fr": 350
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T04:00:50.494Z",
+      "verdict": "done",
+      "notes": [
+        "308 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T04:01:16.737Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): GPT-Ada.",
+        "Too close to OpenAI's wording (\"can write code and use professional 3d tools to create the characters…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T04:01:35.178Z",
+      "verdict": "fixed",
+      "notes": [
+        "The headline states OpenAI's own capability claim as established fact (\"builds editable 3D animation with code\"). The only source is OpenAI's promotional post, and the body itself says the claims are unconfirmed, so this presents one party's claim as certain."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T04:01:40.501Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'plain' section says OpenAI is 'the maker of ChatGPT'. No supplied source states this, so either cite a source or drop the clause.",
+        "'Only a few chosen companies and research groups' overstates the source. S1 says 'select companies and research organizations' without giving a number; drop 'a few'.",
+        "The 'like layers an artist can change later' analogy is the desk's own framing. Mark it as explanation, not a description of OpenAI's system.",
+        "The article covers claims that no outside party has tested. Consider adding a line on what working animators and their unions would need to see before the claims can be judged, without implying any impact the sources do not support.",
+        "The matters line that 'ordinary users cannot try this yet' is an inference from 'earlier access' for select participants. Attribute it to OpenAI's announced access model."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T04:02:35.015Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"On ne sait pas si les modèles Voyager seront ouverts au public, ni quand.\".",
+        "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"Le texte OpenAI ne permet pas de savoir comment les outils animation se comporte\".",
+        "350 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T04:02:43.060Z",
+      "verdict": "done",
+      "notes": [
+        "en: OpenAI Voyager model builds editable 3D animation (49)",
+        "fr: Modèle Voyager d'OpenAI pour animation 3D modifiable (52)",
+        "en metaDescription dropped (not in the sources: Company)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T04:02:46.460Z",
+      "verdict": "done",
+      "notes": [
+        "format: explainer",
+        "cover: night/orbit \"Voyager\""
+      ]
+    }
+  ]
+}

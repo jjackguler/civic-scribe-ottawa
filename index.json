@@ -1,6 +1,105 @@
 {
-  "updatedAt": "2026-12-21T21:55:53.339Z",
+  "updatedAt": "2026-12-24T04:02:46.462Z",
   "items": [
+    {
+      "id": "11u83qg",
+      "slug": {
+        "en": "openai-voyager-editable-3d-animation",
+        "fr": "openai-voyager-animation-3d-modifiable"
+      },
+      "createdAt": "2026-12-24T04:02:46.460Z",
+      "updatedAt": "2026-12-24T04:02:46.460Z",
+      "topic": "applications",
+      "format": "explainer",
+      "outlets": [
+        "OpenAI"
+      ],
+      "times": [
+        "2026-12-23T00:00:00.000Z"
+      ],
+      "storyIds": [
+        "11u83qg"
+      ],
+      "official": true,
+      "cover": {
+        "color": "night",
+        "motif": "orbit",
+        "en": {
+          "kicker": "Creative tools",
+          "big": "Voyager",
+          "small": "writes code to build editable 3D animation"
+        },
+        "fr": {
+          "kicker": "Outils créatifs",
+          "big": "Voyager",
+          "small": "écrit du code pour une animation 3D modifiable"
+        }
+      },
+      "words": 304,
+      "en": {
+        "headline": "OpenAI says a Voyager model can build editable 3D animation with code",
+        "dek": "In a post titled \"Animating worlds\", OpenAI says artists can use its Voyager program to make animations whose lighting, timing and other elements stay editable.",
+        "news": "OpenAI says one of its Voyager models writes code and uses professional 3D tools to build animated films, and it is sharing a preview with select partners.",
+        "matters": "The sources give no date or price for wider access, so ordinary users cannot try this yet. OpenAI says the aim is to help more people make animation while keeping artists in control of details."
+      },
+      "fr": {
+        "headline": "OpenAI dit qu'un modèle Voyager crée des animations 3D modifiables grâce au code",
+        "dek": "Dans un billet intitulé \"Animating worlds\", OpenAI affirme que des artistes peuvent utiliser son programme Voyager pour créer des animations dont l'éclairage, le rythme et d'autres éléments restent modifiables.",
+        "news": "OpenAI affirme qu'un de ses modèles Voyager écrit du code et utilise des outils 3D professionnels pour réaliser des films d'animation, et en présente un aperçu à des partenaires choisis.",
+        "matters": "Les sources ne donnent ni date ni prix pour un accès élargi; les utilisateurs ordinaires ne peuvent donc pas encore essayer l'outil. OpenAI affirme que son but est d'aider plus de gens à créer de l'animation tout en laissant aux artistes le contrôle des détails."
+      }
+    },
+    {
+      "id": "e0lppk",
+      "slug": {
+        "en": "friend-ai-pendant-999-monthly-price",
+        "fr": "pendentif-ia-friend-999-par-mois"
+      },
+      "createdAt": "2026-12-24T04:00:38.933Z",
+      "updatedAt": "2026-12-24T04:00:38.933Z",
+      "topic": "business",
+      "format": "numbers",
+      "outlets": [
+        "TechCrunch",
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-22T21:13:30.000Z",
+        "2026-12-23T14:03:21.000Z"
+      ],
+      "storyIds": [
+        "l1x5y1",
+        "e0lppk"
+      ],
+      "official": false,
+      "cover": {
+        "color": "brass",
+        "motif": "bars",
+        "en": {
+          "kicker": "AI pricing",
+          "big": "$999",
+          "small": "a month for Friend's AI pendant"
+        },
+        "fr": {
+          "kicker": "Tarification IA",
+          "big": "999 $",
+          "small": "par mois pour son pendentif d'IA"
+        }
+      },
+      "words": 215,
+      "en": {
+        "headline": "Friend raises price of its AI pendant to $999 a month and adds shopping features",
+        "dek": "The startup says it has redesigned the AI companion as a premium product. TechCrunch and The Verge report the new price and that existing owners get three months free.",
+        "news": "Friend has moved its AI pendant to a $999 monthly subscription, and TechCrunch reports that the device can now browse the web and shop for users.",
+        "matters": "A wearable AI companion that once cost $129 now costs $999 per month. Existing owners get three months free, according to The Verge."
+      },
+      "fr": {
+        "headline": "Friend fait passer son pendentif d'IA à 999 $ par mois et y ajoute des fonctions d'achat",
+        "dek": "La jeune pousse dit avoir repensé son compagnon d'IA comme un produit haut de gamme. TechCrunch et The Verge rapportent le nouveau prix et trois mois gratuits pour les propriétaires actuels.",
+        "news": "Friend a fait passer son pendentif d'IA à un abonnement de 999 $ par mois, et TechCrunch rapporte que l'appareil peut désormais naviguer sur le Web et faire des achats pour l'utilisateur.",
+        "matters": "Un compagnon d'IA portable qui coûtait 129 $ revient maintenant à 999 $ par mois. Les propriétaires actuels ont droit à trois mois gratuits, selon The Verge."
+      }
+    },
     {
       "id": "lntn3k",
       "slug": {
