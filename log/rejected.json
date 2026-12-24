@@ -1,5 +1,27 @@
 [
   {
+    "id": "18ajwij",
+    "at": "2026-12-24T05:00:16.077Z",
+    "stage": "copy",
+    "headline": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada, denial not in the sources: \"According to The Decoder, the credits start as companies use the tokens, and bus\".",
+      "Too close to The Decoder's wording (\"up to 5 000 yuan a month through a…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): denial not in the sources: \"According to The Decoder, the credits apply as companies use the tokens, and bus\".",
+      "Too close to The Decoder's wording (\"5 000 yuan a month through a central cloud…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "mzq2xg",
+    "at": "2026-12-24T04:59:57.104Z",
+    "stage": "reporter",
+    "headline": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+    "reasons": [
+      "skip: The only source is a sponsored article (brought to you by The Lee Company) with a short excerpt. It reports no news event and does not support 120 words of real information."
+    ]
+  },
+  {
     "id": "17y2zfi",
     "at": "2026-12-24T04:30:43.088Z",
     "stage": "standards",
