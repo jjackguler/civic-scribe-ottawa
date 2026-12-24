@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-24T07:02:33.693Z",
+  "updatedAt": "2026-12-24T07:31:03.082Z",
   "items": [
+    {
+      "id": "bqd307",
+      "slug": {
+        "en": "metr-audit-anthropic-internal-ai-agents",
+        "fr": "audit-metr-agents-ia-anthropic"
+      },
+      "createdAt": "2026-12-24T07:31:03.080Z",
+      "updatedAt": "2026-12-24T07:31:03.080Z",
+      "topic": "responsible",
+      "format": "numbers",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-23T11:25:58.000Z"
+      ],
+      "storyIds": [
+        "bqd307"
+      ],
+      "official": false,
+      "cover": {
+        "color": "signal",
+        "motif": "dots",
+        "en": {
+          "kicker": "AI safety audit",
+          "big": "100",
+          "small": "million work logs checked, no serious risk found"
+        },
+        "fr": {
+          "kicker": "Audit de sécurité",
+          "big": "100",
+          "small": "millions de journaux de travail, aucun risque grave"
+        }
+      },
+      "words": 129,
+      "en": {
+        "headline": "METR finds no serious safety risk in Anthropic's internal AI agents, but erratic behaviour",
+        "dek": "The Decoder reports that METR reviewed Anthropic's internal AI systems for more than 10 weeks and found erratic agent behaviour. METR says serious risks remain for future systems.",
+        "news": "According to The Decoder, a 10-week-plus review by METR of Anthropic's internal AI systems found no serious safety risk, though the agents behaved erratically.",
+        "matters": "The sources say independent auditors found no serious safety risk in these internal systems. METR says harder-to-monitor future systems could still pose serious risks."
+      },
+      "fr": {
+        "headline": "METR ne trouve aucun risque grave dans les agents d'IA internes d'Anthropic, mais un comportement erratique",
+        "dek": "The Decoder rapporte que METR a examiné pendant plus de 10 semaines les systèmes d'IA internes d'Anthropic et relevé des comportements erratiques. METR affirme que des risques graves demeurent pour les futurs systèmes.",
+        "news": "Selon The Decoder, un examen de plus de 10 semaines mené par METR sur les systèmes d'IA internes d'Anthropic n'a révélé aucun risque grave pour la sécurité, mais les agents se sont comportés de façon erratique.",
+        "matters": "Selon les sources, des vérificateurs indépendants n'ont trouvé aucun risque grave dans ces systèmes internes. METR affirme que des systèmes futurs, plus difficiles à surveiller, pourraient tout de même poser des risques graves."
+      }
+    },
     {
       "id": "17ga4vk",
       "slug": {
