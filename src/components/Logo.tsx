@@ -1,4 +1,5 @@
 import { SITE } from "@/lib/site";
+import { Nameplate } from "./editions/Nameplate";
 import avatarAsset from "@/assets/ai-broadsheet-avatar.png.asset.json";
 const avatarUrl = new URL(avatarAsset.url, `https://${SITE.domain}`).href;
 
@@ -17,8 +18,7 @@ export function Logo({ compact = false, inverse = false, masthead = false }: { c
     <span className={`inline-flex items-center ${masthead ? "gap-3" : "gap-2.5"}`}>
       <LogoMark size={masthead ? 46 : compact ? 30 : 38} inverse={inverse} />
       <span className={`brand-wordmark leading-none whitespace-nowrap ${inverse ? "text-brand-paper" : "text-brand-ink"} ${masthead ? "text-[2.1rem] lg:text-[2.7rem]" : compact ? "text-[1.5rem]" : "text-[1.9rem]"}`}>
-        {/* Title case with "AI" in gold: in capitals "BROADSHEET" split into "BRO ADSHEET". */}
-        <span className={inverse ? "text-brand-gold" : undefined}>AI</span>{"\u00a0"}Broadsheet
+        <Nameplate />
       </span>
     </span>
   );

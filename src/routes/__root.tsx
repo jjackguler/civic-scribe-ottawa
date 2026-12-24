@@ -15,7 +15,7 @@ import lookCss from "../look.css?url";
 import editionsCss from "../editions.css?url";
 import dayCss from "../day.css?url";
 import paperCss from "../paper.css?url";
-import youngSerif from "../fonts/young-serif-latin-400-normal.woff2?url";
+import inkFont from "../fonts/ink.woff2?url";
 import { SITE } from "@/lib/site";
 import { ADSENSE_CLIENT } from "@/lib/ads";
 import { isFrPath } from "@/lib/seo";
@@ -94,7 +94,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     links: [
       { rel: "preload", href: grotesk, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
       { rel: "preload", href: literata, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
-      { rel: "preload", href: youngSerif, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
+      { rel: "preload", href: inkFont, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: mobileCss },
       { rel: "stylesheet", href: lookCss },

@@ -4,6 +4,7 @@
  * next. The reader picks the shape: lamps, circles drawn by hand, or squares cut from paper.
  * What was watched is remembered in this browser only.
  */
+import { handsHtml } from "./type";
 import { hit } from "./sound";
 
 export type Film = { id: string; title: string; seconds: number; poster: string; video: string; href: string };
@@ -62,7 +63,7 @@ const drop = (i: number, n: number) => Math.round(18 + Math.sin(((i + 0.6) / n) 
 /** `lazy`: the pictures wait until the band is near the screen. */
 export function lampsHtml(films: Film[], locale: Locale = "en", lazy = false): string {
   const L = COPY[locale];
-  return `<div class="w"><div class="lm-top"><button type="button" class="ck" aria-label="${esc(L.clock)}">${clockSvg()}</button><div><h2 class="lm-h" aria-live="polite">${esc(L.lit(films.length))}</h2><p>${esc(L.how)}</p><p class="ck-t"><b></b> ${esc(L.in)}</p></div>
+  return `<div class="w"><div class="lm-top"><button type="button" class="ck" aria-label="${esc(L.clock)}">${clockSvg()}</button><div><h2 class="lm-h" aria-live="polite">${handsHtml(L.lit(films.length))}</h2><p>${esc(L.how)}</p><p class="ck-t"><b></b> ${esc(L.in)}</p></div>
 <div class="lm-pick" role="group" aria-label="${esc(L.shape)}">${SHAPES.map((s, i) => `<button type="button" data-shape="${s}" aria-pressed="${i === 0}" title="${esc(L[s])}" aria-label="${esc(L[s])}"><svg viewBox="0 0 40 40" aria-hidden="true">${s === "lamp" ? `<path d="M15 5h10v8H15zM20 12c-7 0-11 5-11 11s5 12 11 12 11-6 11-12-4-11-11-11z"/>` : s === "ring" ? `<path d="${handRing(4, 14, 20, 20)}"/>` : `<path d="M6 8l27-2 1 28-29-1z"/>`}</svg></button>`).join("")}</div></div>
 <div class="lm-wire"><ul class="lm" data-shape="lamp" style="--n:${films.length}">${films.map((f, i) => `<li style="--y:${drop(i, films.length)}px"><a href="${esc(f.href)}" data-i="${i}">${lampSvg(f, i, lazy)}<span class="lm-t">${esc(f.title)}</span><span class="lm-s">${esc(L.sec(f.seconds))}<i> ${esc(L.on)}</i></span></a></li>`).join("")}</ul></div><button type="button" class="lm-again" hidden>${esc(L.again)}</button></div>`;
 }
@@ -79,7 +80,7 @@ export function mountLamps(root: HTMLElement, films: Film[], o: { locale?: Local
   const seen = new Set<string>(read<string[]>(SEEN, []));
   const count = () => {
     const n = films.filter(f => !seen.has(f.id)).length;
-    head.textContent = L.lit(n);
+    head.innerHTML = handsHtml(L.lit(n));
     again.hidden = n === films.length;
     root.classList.toggle("is-dark", n === 0);
   };

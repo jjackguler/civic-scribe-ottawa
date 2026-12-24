@@ -15,6 +15,7 @@ import { deskLabel, deskOfSummary } from "@/lib/desks";
 import { REALITY_CHECK, STAMP_SHORT } from "@/lib/reality-check";
 import { ledgerDate } from "@/lib/ledger";
 import { Photo, PhotoCredit, photoFor } from "@/components/look/Photo";
+import { Hands } from "./Hands";
 import { DailyThree } from "@/components/look/DailyThree";
 import { OpenQuestionsList } from "@/components/look/OpenQuestions";
 import { figureOf } from "@/components/look/BigNumber";
@@ -47,7 +48,7 @@ export function FrontLead({ lead, text }: { lead: Lead; text: LeadText | null })
           <p className="stand mid">{num.line}</p>
         </>
       ) : <p className="stand mid"><b>{kicker}</b> {c.dek}</p>}
-      <h2 className={`mid h1 ${head.length > 62 ? "is-long" : ""}`}><Link {...to}>{head}</Link></h2>
+      <h2 className={`mid h1 ${head.length > 62 ? "is-long" : ""}`}><Link {...to}><Hands>{head}</Hands></Link></h2>
       {num && <p className="stand mid">{c.dek}</p>}
       <p className="mid"><span className="by">{BYLINE[locale]}</span></p>
       {art ? (

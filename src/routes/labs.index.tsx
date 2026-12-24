@@ -1,3 +1,4 @@
+import { Hands } from "@/components/editions/Hands";
 import { useMemo, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowDown, ArrowUpRight, Award } from "lucide-react";
@@ -63,7 +64,7 @@ function LabsPage() {
         <section className="container-mw lab-hero">
           <div className="lab-lead">
             <p className="font-bold">{fr ? "AI Broadsheet Labs, gratuit et bilingue" : "AI Broadsheet Labs, free and bilingual"}</p>
-            <h1 className="lab-h">{fr ? "Jouez avec l'IA jusqu'à la comprendre" : "Play with AI until you get it"}</h1>
+            <h1 className="lab-h"><Hands>{fr ? "Jouez avec l'IA jusqu'à la comprendre" : "Play with AI until you get it"}</Hands></h1>
             <p className="lab-lead-dek">
               {fr
                 ? `Des labos à manipuler, puis ${LABS_STATS.paths} parcours qui mettent en ordre les cours gratuits d'Anthropic, d'OpenAI, de Google, de Microsoft et d'autres. Pas de compte : votre progression reste sur cet appareil.`

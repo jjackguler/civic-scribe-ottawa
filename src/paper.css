@@ -4,27 +4,22 @@
     1. the headline faces
     2. day: newsprint instead of screen white
     3. night: the same pages with the colour in the letters instead of in the field behind them
-    4. headlines that fill the line (src/editions/type.ts) and the letters each section wears
+    4. headlines in two hands (src/editions/type.ts), the name of the paper, and headings
     5. the switch
   Rule: no page may put pure white behind text. Use --sheet for anything that lies on the paper.
 */
 
-/* 1. Cut from the full families to Latin letters; all are under the Open Font License (src/fonts/OFL-*.txt).
-   The names are ours because the files are ours: they are not the whole families. */
-@font-face { font-family: "AIB Wood"; font-style: normal; font-weight: 400 900; font-stretch: 50% 150%; font-display: swap; src: url("./fonts/wood.woff2") format("woff2"); }
-@font-face { font-family: "AIB Nameplate"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/nameplate.woff2") format("woff2"); }
+/* 1. All from Martian Grotesk (Open Font License, src/fonts/OFL-MartianGrotesk.txt), cut down to Latin letters. The grid is
+   our own drawing of the same letters, 15 cells to the em. The names are ours because the files are ours.
+   AIB Head is the ink file held at one weight and one width, for headings that keep their own size. */
+@font-face { font-family: "AIB Ink"; font-style: normal; font-weight: 600 850; font-stretch: 75% 112%; font-display: swap; src: url("./fonts/ink.woff2") format("woff2"); }
+@font-face { font-family: "AIB Head"; font-style: normal; font-weight: 780; font-stretch: 86%; font-display: swap; src: url("./fonts/ink.woff2") format("woff2"); }
 @font-face { font-family: "AIB Poster"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/poster.woff2") format("woff2"); }
-@font-face { font-family: "AIB Talk"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/talk.woff2") format("woff2"); }
-@font-face { font-family: "AIB Price"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/price.woff2") format("woff2"); }
-@font-face { font-family: "AIB Lock"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/lock.woff2") format("woff2"); }
-@font-face { font-family: "AIB Gothic"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/gothic.woff2") format("woff2"); }
-@font-face { font-family: "AIB Melt"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/melt.woff2") format("woff2"); }
+@font-face { font-family: "AIB Grid"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/grid.woff2") format("woff2"); }
 
 /* 2. Day */
 :root {
-  --font-wood: "AIB Wood", Impact, "Arial Black", sans-serif; --font-talk: "AIB Talk", var(--font-wood); --font-price: "AIB Price", var(--font-wood);
-  --font-lock: "AIB Lock", var(--font-wood); --font-gothic: "AIB Gothic", var(--font-masthead); --font-melt: "AIB Melt", var(--font-wood);
-  --font-plate: "AIB Nameplate", var(--font-masthead); --plate-size: 15.1cqw;
+  --font-ink: "AIB Ink", "Arial Black", Arial, sans-serif; --font-masthead: "AIB Head", "Arial Black", Arial, sans-serif; --font-grid: "AIB Grid", var(--font-ink); --font-brand: var(--font-masthead);
   --font-poster: "AIB Poster", Impact, "Arial Narrow Bold", sans-serif;
   --paper: #eae7de; --surface: #f4f2eb; --sheet: #f6f4ed; --sheet-t: #14171a; --ice: #dedbd0; --line: #cac6b9; --muted-ink: #4b5158; --lake: #0a4f7c;
   --sky: #bcd8ee; --sun-f: #fbcb35; --sun-t: #14171a; --sky-f: #bcd8ee; --sky-t: #14171a; --coral-f: #ff7a5e; --coral-t: #14171a;
@@ -98,30 +93,42 @@
 :root[data-theme="dark"] .lab-odds li { background: var(--sheet); border-color: var(--sky-t); color: var(--sky-t); } :root[data-theme="dark"] .lab-odds span { background: #8a3f2f; }
 :root[data-theme="dark"] :is(.lab-lead, .lab-sun, .lab-sky, .lab-pocket) .lab-pill.is-full { background: var(--ink); border-color: var(--ink); color: #15181a; }
 
-/* 4. Headlines that fill the line */
-.wt { display: block; container-type: inline-size; font-weight: 400; letter-spacing: 0; font-kerning: none; font-synthesis: none; text-indent: 0; text-wrap: nowrap; hyphens: manual; }
+/* 4. Headlines that fill the line: ours in ink, the machine's in cells */
+.wt { display: block; container-type: inline-size; font-family: var(--font-ink); font-weight: 820; letter-spacing: 0; font-kerning: none; font-synthesis: none; text-indent: 0; text-wrap: nowrap; hyphens: manual; }
 .wt-w, .wt-n { display: block; } .wt-n { display: none; }
-.wt :is(.wt-w, .wt-n) > span { display: block; white-space: nowrap; overflow: visible; } .wt [data-t]::before { content: attr(data-t); }
+.wt :is(.wt-w, .wt-n) > span { display: block; white-space: pre; overflow: visible; } .wt [data-t]::before { content: attr(data-t); }
+.mh { font-family: var(--font-grid); font-weight: 400; letter-spacing: 0; font-synthesis: none; }
+.wt b { font-weight: inherit; } .wt i { font-family: var(--font-grid); font-style: normal; font-stretch: 100%; }
 @container (max-width: 640px) { .wt-w { display: none; } .wt-n { display: block; } }
-.wt.is-wood { font-family: var(--font-wood); } .wt.is-price { font-family: var(--font-price); } .wt.is-talk { font-family: var(--font-talk); }
-.wt.is-lock { font-family: var(--font-lock); } .wt.is-gothic { font-family: var(--font-gothic); } .wt.is-melt { font-family: var(--font-melt); }
 .cv-h:has(.wt) { font-size: 16px; letter-spacing: 0; line-height: 1; max-width: none; } .cv-h:has(.wt) a:hover { text-decoration: none; } .cv-h:has(.wt) a { display: block; }
-.cv-h:has(.wt) a:hover .wt { color: color-mix(in srgb, currentColor 78%, var(--coral)); }
+.cv-h:has(.wt) a:hover .wt i { color: color-mix(in srgb, currentColor 40%, #e8452a); }
 .lk-art h1.lk-h:has(.wt) { font-size: 16px; line-height: 1; letter-spacing: 0; max-width: 700px; }
-@media print { .wt-w, .wt-n { display: none; } .wt .sr-only { position: static; width: auto; height: auto; clip: auto; overflow: visible; font: 400 30px/1.1 var(--font-masthead); white-space: normal; } }
-/* The name: Newsreader at its heaviest, cut for text sizes so that no stroke goes thin. The line fills the page. */
-.ed-plate-w { container-type: inline-size; }
-.ed-plate { font: 400 40px/.9 var(--font-plate); font-size: var(--plate-size); letter-spacing: -.02em; font-kerning: normal; padding: .02em 0 .1em; }
-.brand-wordmark { font-family: var(--font-plate); font-weight: 400; letter-spacing: -.015em; }
-/* each section has its own letter */
-.ed .i1 h1, .ed .i3 h2, .ed .i2 h2, .ed .ach, .ed.psg h2, .ed .bxh, .ed .opin h2 { font-family: var(--font-gothic); letter-spacing: 0; }
-.ed .title, .ed .bkh h2, .ed-fun-h, .ed .bkstrip h2 { font-family: var(--font-talk); letter-spacing: -.01em; }
-.ed .step h1, .ed .step h2, .ed .tease h2 { font-family: var(--font-lock); letter-spacing: .005em; }
-.ed .vh, .ed .giant, .lm-h { font-family: var(--font-price); letter-spacing: -.01em; }
-.ed .brief > h2 { font-family: var(--font-wood); font-weight: 400; font-stretch: 78%; letter-spacing: -.01em; }
-.lab-h, .yl-title, .lab-word { font-family: var(--font-talk); font-weight: 400; letter-spacing: 0; line-height: 1.02; }
-.ed-display, .lk-side > .lk-h, .lk-head .lk-h, .lk-two .lk-h { font-family: var(--font-wood); font-weight: 400; font-stretch: 78%; letter-spacing: 0; }
-.ed .stamp { font-family: var(--font-lock); }
+@media print { .wt-w, .wt-n { display: none; } .wt .sr-only { position: static; width: auto; height: auto; clip: auto; overflow: visible; font: 800 28px/1.1 var(--font-ink); white-space: normal; } }
+
+/* The name. Point at it and the cells of "AI" blink like something thinking. */
+.np { display: block; width: 100%; height: auto; overflow: visible; }
+.ed-plate { padding: 10px 0 20px; font-size: 16px; line-height: 0; }
+.brand-wordmark .np { height: .72em; width: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  a:hover > .np-w .np-c rect, a:hover .np .np-c rect { animation: np-think .9s steps(2) infinite; }
+  .np .np-c rect:nth-child(3n) { animation-delay: -.3s !important; } .np .np-c rect:nth-child(5n + 1) { animation-delay: -.62s !important; } .np .np-c rect:nth-child(7n + 4) { animation-delay: -.8s !important; }
+  @keyframes np-think { 0%, 70% { opacity: 1; } 71%, 100% { opacity: .25; } }
+}
+
+/* Headings and small headlines */
+.masthead-serif, .ed-display, .lab-h, .yl-title, .lab-word, .lk-side > .lk-h, .lk-head .lk-h, .lk-two .lk-h { font-family: var(--font-masthead); font-weight: 780; letter-spacing: -.012em; line-height: 1.04; }
+.hl, .hl-sm, .lk-h:not(:has(.wt)), .ed .five h3, .ed .tell h3, .ed .desks .q, .article-body h2, .prose-mw h2, .lab-card h3 { font-family: var(--font-ink); font-weight: 680; font-stretch: 86%; letter-spacing: -.008em; line-height: 1.14; }
+.ed .five h3 { font-size: 18.5px; line-height: 1.2; }
+.ed .title { font-family: var(--font-poster); letter-spacing: -.02em; }
+.ed .dc { font-family: var(--font-grid); font-size: 4.1em; line-height: .86; padding: .02em .1em 0 0; }
+/* Numbers are counted by machines: always in cells. */
+.ed .huge, .lk-huge, .lk-numb .lk-huge, .ed .lead .num1, .ed .nf .n, .cv-hang figcaption b, .cv-led b, .cv-door text, .lab-huge { font-family: var(--font-grid); letter-spacing: -.02em; font-weight: 400; }
+.lk-numb .lk-huge { font-size: clamp(76px, min(21vw, 64vw / var(--n)), 300px); line-height: .9; } .ed .lead .num1 { font-size: clamp(110px, min(20vw, 82vw / var(--n)), 300px); line-height: .9; }
+.ed .nf .n { font-size: min(24vw, 340px); } .ed .nf.sk .n, .ed .nf.is-row .n { font-size: min(9.6vw, 134px); line-height: 1; }
+.cv-hang figcaption b { font-size: clamp(24px, 2.4vw, 36px); line-height: 1.02; } .cv-hang.is-2 figcaption b { font-size: clamp(54px, 7vw, 104px); line-height: .98; }
+.lab-huge { font-size: clamp(6.4rem, 18vw, 15rem); line-height: .86; } .lab-huge small { font-family: var(--font-poster); }
+@media (max-width: 899px) { .lk-numb .lk-huge { font-size: clamp(76px, min(36vw, 122vw / var(--n)), 240px); } }
+@media (max-width: 760px) { .ed .nf .n { font-size: 44vw; } .ed .nf.sk .n, .ed .nf.is-row .n { font-size: 19vw; } .cv-hang figcaption { padding-inline: 5px; } .cv-hang figcaption b { font-size: 18px; } .cv-hang.is-2 figcaption b { font-size: 46px; } .cv-led b { font-size: 26vw; } }
 
 /* 5. The switch: a lamp on a cord. Pull it. */
 .sw { position: relative; display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 2px 0 34px; border: 0; background: none; color: var(--ink); font: 700 14px/1 var(--font-sans); cursor: pointer; }

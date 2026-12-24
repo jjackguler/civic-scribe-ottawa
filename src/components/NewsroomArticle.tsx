@@ -24,7 +24,7 @@ import { Photo, PhotoCredit } from "./look/Photo";
 import { FollowButton } from "./look/OpenQuestions";
 import { usePens } from "./editions/Islands";
 import { StoryPassage } from "./editions/Front";
-import { faceFor, typeHtml } from "@/editions/type";
+import { typeHtml } from "@/editions/type";
 import { COVER_ART } from "@/lib/cover-art";
 import { ThirtySecondsPen } from "./look/ThirtySeconds";
 import { NewsroomGrid } from "./NewsroomLead";
@@ -179,9 +179,9 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
   const { locale } = useLocale();
   const L = COPY[locale];
   const c = a[locale];
-  const headText = keepNames(c.headline), headFace = faceFor(a.en.headline);
+  const headText = keepNames(c.headline);
   // One object per headline: React rewrites the markup of every new one. typeHtml escapes the words.
-  const heading = useMemo(() => ({ __html: typeHtml(headFace, headText, { wide: 40, narrow: 58 }) }), [headFace, headText]);
+  const heading = useMemo(() => ({ __html: typeHtml(headText, { wide: 40, narrow: 56 }) }), [headText]);
   const desk = deskOfSummary(a);
   const photo = topicImageFor(a.en.headline, `${a.en.dek ?? ""} ${a.en.news ?? ""}`, desk);
   const drawn = COVER_ART[a.id];

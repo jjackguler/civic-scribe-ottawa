@@ -8,6 +8,7 @@ import { DESKS } from "@/lib/news";
 import { SITE } from "@/lib/site";
 import { ThemeToggle } from "./Motion";
 import { HEADS } from "@/lib/new-cave";
+import { Nameplate } from "./editions/Nameplate";
 import { ABOUT, SECTIONS, sectionOf, type MenuItem } from "@/lib/sections";
 import { localePath, stripFr } from "@/lib/seo";
 import type { Bi } from "@/lib/i18n";
@@ -122,7 +123,7 @@ export function SiteHeader() {
         {/* The front page wears the name as wide as the paper. */}
         {home && (
           <div className="container-mw">
-            <div className="ed-plate-w"><Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="ed-plate">AI Broadsheet</Link></div>
+            <div><Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="ed-plate"><Nameplate /></Link></div>
           </div>
         )}
       </header>

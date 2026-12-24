@@ -43,9 +43,9 @@ Chosen by the owner after example pages in the spirit of award-winning weekend p
 Principles taken from them, nothing copied: white paper and hairlines, one very large cut-paper picture with
 the text running around it, numbers as pictures, a different layout for each kind of story.
 
-**Voices.** Young Serif (`--font-masthead`) for names and headlines, League Gothic (`--font-poster`) for
-features and numbers, Literata to read, Schibsted Grotesk for the small print. Fonts are self-hosted (OFL).
-No thin strokes anywhere (owner, 24 Dec 2026), so Bodoni and Newsreader are gone.
+**Voices.** Ink (`--font-masthead`, `--font-ink`, `--font-poster`) for names and headlines, cells (`--font-grid`) for
+what machines say and count, Literata to read, Schibsted Grotesk for the small print. See "Two hands" below. Fonts are
+self-hosted (OFL). No thin strokes anywhere (owner, 24 Dec 2026).
 
 **Code.** `src/editions.css` (loaded after `look.css`; short class names only under `.ed`),
 `src/components/editions/` (React), `src/editions/` (framework-free: map, pen, crossword, cartoon; each
@@ -100,7 +100,7 @@ a photo cut into the shape of the day, and the drawn picture with text around it
 ## Two papers and a case of type (24 Dec 2026)
 
 - **Day and night.** The day version is newsprint (`--paper`), never pure white; anything lying on the page uses `--sheet`. At night a colour field goes nearly black and its colour moves into the letters on it. Both are in `src/paper.css`. The switch is the small lamp at the top of every page (`ThemeToggle`); the reader's choice stays in their browser. Day is the default (owner, 23 Dec 2026).
-- **Letters chosen for the news.** The front-page cover and every story's headline fill the whole line and wear one of six faces, picked from the words of the English headline by `faceFor()` in `src/editions/type.ts`: money a painted shop sign, law and government blackletter, security a stencil, voices something round, climate a melting face, everything else wood type whose letters stretch until the line is full.
-- **The name.** Newsreader at its heaviest, cut for text sizes so no stroke goes thin, in one even width. The owner turned down a stretched version on 24 Dec 2026.
-- **Sections keep their own letter.** Ideas blackletter, Labs and the back page round, Places stencil, Watch the shop sign. Running text stays Literata, small headlines Young Serif.
-- The font files are cut down to Latin letters and carry our own names; their licences are in `src/fonts/OFL-*.txt`. `src/editions/type-metrics.ts` holds the letter widths read from those files.
+- **Two hands** (owner, 24 Dec 2026: "fonts for the age of AI, fitting our concept"). What a machine says or counts is set in cells: numbers, prices, model names, AI itself, quoted words. What the paper says is set in ink. The name follows the same idea: AI in cells, Broadsheet in ink. `hands()` in `src/editions/type.ts` picks the words, so nobody has to.
+- Before this the owner turned down a stretched name and old newspaper lettering (shop sign, blackletter, stencil, wood type). Do not bring those back.
+- **One family.** Martian Grotesk for the ink, and our own drawing of the same letters on a grid, 15 cells to the em (`src/fonts/grid.woff2`). Running text stays Literata, small print Schibsted Grotesk. Cells are for large sizes only, 24px and up.
+- The licence is in `src/fonts/OFL-MartianGrotesk.txt`. `type-metrics.ts` and `nameplate.ts` are read from the same files.

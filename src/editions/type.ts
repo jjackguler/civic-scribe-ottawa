@@ -1,126 +1,122 @@
 /**
- * Headlines set the way a poster printer sets them: every line fills the whole measure.
- * The letters are chosen for the news, not for the page (faceFor), so the front page looks
- * different from one day to the next, and a reader can tell a money story from a law story
- * before reading a word:
- *   wood    the everyday face. Its letters stretch or squeeze until the line is full
- *   price   money: a shopkeeper's painted sign
- *   talk    voices, companions, chat: soft and round
- *   lock    safety, security, secrets: stencilled, like a crate
- *   gothic  law, courts and government: the old letter of the newspapers
- *   melt    climate, energy, water: letters that have started to melt
- * Everything is worked out from the widths in type-metrics.ts, on the server, with no measuring in
- * the browser. Two settings of each headline are written, one for a wide column and one for a
- * narrow one (src/paper.css shows the right one). They are drawn from attributes, so the page holds the
- * sentence once: for screen readers, for search engines and for whoever copies it.
+ * Headlines in two hands. What a machine says or counts (numbers, prices, model names, AI itself, words in
+ * quotation marks) is set in cells, the way a machine sees a letter. Everything the paper says is set in ink.
+ * It is the same idea as the name of the paper (nameplate.ts), so a reader sees at once which words are the claim.
+ *
+ * Every line fills the whole measure. Sizes come from the letter widths in type-metrics.ts, on the server, with no
+ * measuring in the browser. Two settings are written, one for a wide column and one for a narrow one (src/paper.css
+ * shows the right one). They are drawn from attributes, so the page holds the sentence once: for screen readers, for
+ * search engines and for whoever copies it.
  */
-import { CHARS, FACES, type Face } from "./type-metrics";
+import { CHARS, GRID, INK, INK_WIDTHS } from "./type-metrics";
 
-export type { Face };
-type Line = { text: string; size: number; wdth: number | null; top: number; bottom: number };
+type Run = { text: string; grid: boolean };
+type Word = Run[];
+export type Line = { runs: Run[]; text: string; size: number; wdth: number; top: number; bottom: number };
 
-const WIDTHS = [50, 75, 100, 125, 150];
-const table = new Map<Face, Record<string, number>[]>();
-function widths(face: Face): Record<string, number>[] {
-  let t = table.get(face);
-  if (!t) {
-    const chars = [...CHARS];
-    t = FACES[face].adv.map(row => Object.fromEntries(row.split(" ").map((n, i) => [chars[i], Number(n) / 1000])));
-    table.set(face, t);
-  }
-  return t;
-}
+const row0 = (s: string) => { const n = s.split(" "); return Object.fromEntries([...CHARS].map((c, i) => [c, Number(n[i]) / 1000])) as Record<string, number>; };
+let tables: { ink: Record<string, number>[]; grid: Record<string, number> } | null = null;
+const widths = () => (tables ??= { ink: INK.map(row0), grid: row0(GRID) });
 const plain = (ch: string) => (/\s/.test(ch) ? " " : ch === "\u2011" ? "-" : ch);
+const of = (t: Record<string, number>, ch: string) => t[ch] ?? t[ch.normalize("NFD")[0]] ?? 0.62;
 /** The width of a text at type size 1. */
-export function advance(face: Face, text: string, wdth = 100): number {
-  const t = widths(face), at = t.length === 1 ? 0 : Math.max(0, Math.min(3.9999, (wdth - 50) / 25)), i = Math.floor(at), k = at - i;
+export function advance(text: string, grid: boolean, wdth = 88): number {
+  const t = widths();
+  let i = 0;
+  while (i < INK_WIDTHS.length - 2 && wdth > INK_WIDTHS[i + 1]) i++;
+  const k = Math.max(0, Math.min(1, (wdth - INK_WIDTHS[i]) / (INK_WIDTHS[i + 1] - INK_WIDTHS[i])));
   let sum = 0;
-  for (const raw of text) {
-    const ch = plain(raw), key = ch in t[0] ? ch : (ch.normalize("NFD")[0] ?? "n"), a = t[i][key] ?? 0.62;
-    sum += t.length === 1 ? a : a + ((t[i + 1][key] ?? a) - a) * k;
-  }
+  for (const raw of text) { const ch = plain(raw); if (grid) sum += of(t.grid, ch); else { const a = of(t.ink[i], ch); sum += a + (of(t.ink[i + 1], ch) - a) * k; } }
   return sum;
 }
 
-/** Words into `n` lines of about the same length. A number keeps its sign and its unit beside it. */
-function breakLines(face: Face, words: string[], n: number): string[] {
-  const w = words.map(x => advance(face, x)), sp = advance(face, " "), total = w.reduce((a, b) => a + b, 0) + sp * (words.length - n), mean = total / n;
-  const best: { cost: number; from: number }[][] = [];
-  for (let k = 0; k <= n; k++) best.push(words.map(() => ({ cost: Infinity, from: -1 })).concat({ cost: Infinity, from: -1 }));
+/** The words of a headline, each cut into what is in cells and what is in ink. Closing marks stay with the paper. */
+export function hands(headline: string): Word[] {
+  let quoted = false;
+  return headline.trim().split(/ +(?![$€%](?:\s|$))/).filter(Boolean).map(w => {
+    const opens = /[“«]/.test(w), inside = quoted || opens;
+    if (opens) quoted = true;
+    if (/[”»]/.test(w)) quoted = false;
+    const m = w.match(/^([(]*(?:[ld]['’](?=IA))?)(.*?)((?:['’]s)?[.,:;!?)]*)$/is), core = m?.[2] ?? w;
+    if (!m || !core || !(inside || /\d/.test(core) || /^(AI|IA)$/.test(core))) return [{ text: w, grid: false }];
+    return [{ text: m[1], grid: false }, { text: core, grid: true }, { text: m[3], grid: false }].filter(r => r.text);
+  });
+}
+const joined = (words: Word[]): Run[] => {
+  const out: Run[] = [];
+  words.forEach((w, i) => {
+    for (const [j, r] of w.entries()) {
+      const text = (i && !j ? " " : "") + r.text, last = out[out.length - 1];
+      // A space between two words in cells is a cell too.
+      if (last && last.grid === r.grid) last.text += text;
+      else if (r.grid && text.startsWith(" ") && last) { last.text += " "; out.push({ text: text.slice(1), grid: true }); }
+      else out.push({ text, grid: r.grid });
+    }
+  });
+  return out;
+};
+const span = (runs: Run[], wdth?: number) => runs.reduce((a, r) => a + advance(r.text, r.grid, wdth), 0);
+
+/** Words into `n` lines of about the same length. */
+function breakLines(words: Word[], n: number): Word[][] {
+  const w = words.map(x => span(x)), sp = advance(" ", false), total = w.reduce((a, b) => a + b, 0) + sp * (words.length - n), mean = total / n;
+  const best = Array.from({ length: n + 1 }, () => Array.from({ length: words.length + 1 }, () => ({ cost: Infinity, from: -1 })));
   best[0][0].cost = 0;
+  const weak = (x: Word) => { const t = x.map(r => r.text).join(""); return t.length < 3 && !x.some(r => r.grid) || /^\d+$/.test(t); };
   for (let k = 1; k <= n; k++) for (let e = k; e <= words.length; e++) {
     let len = -sp;
     for (let s = e - 1; s >= k - 1; s--) {
       len += w[s] + sp;
-      // A short word at the end of a line reads badly: "the", "a", "de".
-      const c = best[k - 1][s].cost + ((len - mean) / mean) ** 2 + (e < words.length && (words[e - 1].length < 3 || /^\d+$/.test(words[e - 1])) ? 0.05 : 0);
+      // A short word or a bare count at the end of a line reads badly: "the", "a", "12".
+      const c = best[k - 1][s].cost + ((len - mean) / mean) ** 2 + (e < words.length && weak(words[e - 1]) ? 0.14 : 0);
       if (c < best[k][e].cost) best[k][e] = { cost: c, from: s };
     }
   }
-  const out: string[] = [];
-  for (let k = n, e = words.length; k > 0; k--) { const s = best[k][e].from; out.unshift(words.slice(s, e).join(" ")); e = s; }
+  const out: Word[][] = [];
+  for (let k = n, e = words.length; k > 0; k--) { const s = best[k][e].from; out.unshift(words.slice(s, e)); e = s; }
   return out;
 }
 
-const r = (n: number) => Math.round(n * 1000) / 1000;
+const r3 = (n: number) => Math.round(n * 1000) / 1000;
+const FULL = 99.2;
 /** Sizes are in hundredths of the column's width. */
-function setLines(face: Face, lines: string[], cap: number): Line[] {
-  const m = FACES[face], natural = lines.map(l => 98.6 / advance(face, l)), mean = Math.exp(natural.reduce((a, b) => a + Math.log(b), 0) / natural.length);
-  return lines.map((text, i) => {
-    let size = natural[i], wdth: number | null = null;
-    if (face === "wood") {
-      // Half of the difference goes into the size of the letters, half into their width.
-      size = Math.min(cap, Math.sqrt(natural[i] * mean));
-      let lo = 50, hi = 150;
-      for (let k = 0; k < 24; k++) { const mid = (lo + hi) / 2; if (advance(face, text, mid) * size < 98.6) lo = mid; else hi = mid; }
-      wdth = Math.round(((lo + hi) / 2) * 10) / 10;
-      size = Math.min(cap, 98.6 / advance(face, text, wdth));
-    } else size = Math.min(cap, size);
-    const tall = /[A-ZÀÂÄÆÇÉÈÊËÎÏÔÖŒÙÛÜbdfhklt0-9%?!“”"'’&]/.test(text) ? m.top : m.x + 0.1;
+function setLines(lines: Word[][], cap: number): Line[] {
+  const runs = lines.map(joined), natural = runs.map(x => FULL / span(x, 88)), mean = Math.exp(natural.reduce((a, b) => a + Math.log(b), 0) / natural.length);
+  return runs.map((x, i) => {
+    // A little of the difference goes into the width of the letters, evenly over the line; the rest into their size.
+    let lo = 78, hi = 106;
+    const aim = natural[i] ** 0.7 * mean ** 0.3;
+    for (let k = 0; k < 20; k++) { const mid = (lo + hi) / 2; if (span(x, mid) * aim < FULL) lo = mid; else hi = mid; }
+    const wdth = Math.round(((lo + hi) / 2) * 10) / 10, size = Math.min(cap, FULL / span(x, wdth)), text = x.map(r => r.text).join("");
     return {
-      text, wdth, size: r(size),
-      top: r(Math.max(tall, /[ÀÂÄÉÈÊËÎÏÔÖÙÛÜàâäéèêëîïôöùûüñ]/.test(text) ? (/[ÀÂÄÉÈÊËÎÏÔÖÙÛÜ]/.test(text) ? m.acc : Math.min(m.acc, m.top + 0.02)) : 0, /[$€£]/.test(text) ? m.money[0] : 0)),
-      bottom: r(Math.max(/[gjpqyçQ]/.test(text) ? m.desc : 0, /[,;“„()«»]/.test(text) ? m.comma : 0, /[$€£]/.test(text) ? m.money[1] : 0)),
+      runs: x, text, wdth, size: r3(size),
+      top: /[ÀÂÄÉÈÊËÎÏÔÖÙÛÜ]/.test(text) ? 1.03 : /\$/.test(text) ? 0.93 : /[bdfhklàâäéèêëîïôöùûü]/.test(text) ? 0.86 : 0.81,
+      bottom: /[gjpqyçQ]/.test(text) ? 0.2 : /[,;$€()]/.test(text) ? 0.13 : 0,
     };
   });
 }
-const GAP = 0.1;
+const GAP = 0.09;
 const height = (ls: Line[]) => ls.reduce((a, l) => a + l.size * (l.top + l.bottom + GAP), 0);
 
 /** The headline in as many lines as bring it closest to the wanted height (also in hundredths of the width). */
-export function setType(face: Face, text: string, want: number, cap: number): Line[] {
-  const words = text.trim().split(/ +/).filter(Boolean);
+export function setType(text: string, want: number, cap: number): Line[] {
+  const words = hands(text);
   let best: Line[] = [], gap = Infinity;
   for (let n = 1; n <= Math.min(9, words.length); n++) {
-    const ls = setLines(face, breakLines(face, words, n), cap), d = Math.abs(height(ls) - want);
+    const ls = setLines(breakLines(words, n), cap), d = Math.abs(height(ls) - want);
     if (d < gap) { gap = d; best = ls; }
   }
   return best;
 }
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const row = (l: Line) => {
-  // The files all sit 0.9 above and 0.3 below the line; this puts the capitals at the top edge of the row.
-  const lh = r(2 * l.top - 0.6);
-  return `<span data-t="${esc(l.text)}" style="font-size:${l.size}cqw;height:${r(l.top + l.bottom + GAP)}em;line-height:${lh}${l.wdth === null ? "" : `;font-stretch:${l.wdth}%`}"></span>`;
-};
+// Both files sit 0.9 above and 0.3 below the line; the line height puts the top of the letters at the top edge of the row.
+const row = (l: Line) => `<span style="font-size:${l.size}cqw;height:${r3(l.top + l.bottom + GAP)}em;line-height:${r3(2 * l.top - 0.6)};font-stretch:${l.wdth}%">${l.runs.map(r => `<${r.grid ? "i" : "b"} data-t="${esc(r.text)}"></${r.grid ? "i" : "b"}>`).join("")}</span>`;
+/** A heading that keeps its own size: the same two hands, inside ordinary text. */
+export const handsHtml = (text: string) => joined(hands(text)).map(r => (r.grid ? `<span class="mh">${esc(r.text)}</span>` : esc(r.text))).join("");
 export type Fit = { wide?: number; narrow?: number };
-/** The inside of a heading: the sentence for screen readers and copies, and its two settings for the eye. */
-export function typeHtml(face: Face, text: string, fit: Fit = {}): string {
-  const wide = setType(face, text, fit.wide ?? 34, 24), narrow = setType(face, text, fit.narrow ?? 78, 34);
-  return `<span class="wt is-${face}"><span class="sr-only">${esc(text)}</span><span class="wt-w" aria-hidden="true">${wide.map(row).join("")}</span><span class="wt-n" aria-hidden="true">${narrow.map(row).join("")}</span></span>`;
-}
-
-/** Read from the story's own words, the headline first. The first match wins, in this order. */
-const TELLS: [Face, RegExp][] = [
-  ["melt", /climate|wildfire|drought|heat wave|glacier|electricity|power grid|energy use|water use|climat|incendie|sécheresse|canicule|électricité|énergie/i],
-  ["gothic", /\b(court|judge|lawsuit|sues?|sued|law|laws|bill|act|minister|ministry|parliament|senate|regulator|government|treaty|copyright)\b|\b(tribunal|juge|poursuit|poursuite|loi|lois|ministre|ministère|parlement|sénat|gouvernement|traité|droit d'auteur)\b/i],
-  ["price", /\$\s?\d|\d\s?\$|\b(price|costs?|billion|million|funding|raises|revenue|fee|cheaper)\b|\b(prix|coûte|coût|milliards?|millions?|financement|revenus?|tarif)\b/i],
-  ["lock", /\b(security|hack\w*|breach|leak\w*|locks?|safety|malicious|attack\w*|privacy|surveillance|weapon\w*|military|secret)\b|\b(sécurité|pirat\w*|fuite|verrous?|malveillant\w*|attaque\w*|vie privée|surveillance|armes?|militaire|secret)\b/i],
-  // "Says" is left out: nearly every headline has it.
-  ["talk", /\b(voice|speak\w*|talk\w*|chat\w*|companion|friend|conversation|assistant)\b|\b(voix|parle\w*|discut\w*|compagnon|ami|conversation|assistant)\b|[“«]/i],
-];
-/** One answer for both languages: the English words decide, so a story wears the same letters on both sides of the site. */
-export function faceFor(headline: string): Face {
-  return TELLS.find(([, re]) => re.test(headline))?.[0] ?? "wood";
+/** The inside of a heading: the sentence itself, and its two settings for the eye. */
+export function typeHtml(text: string, fit: Fit = {}): string {
+  const wide = setType(text, fit.wide ?? 32, 20), narrow = setType(text, fit.narrow ?? 74, 30);
+  return `<span class="wt"><span class="sr-only">${esc(text)}</span><span class="wt-w" aria-hidden="true">${wide.map(row).join("")}</span><span class="wt-n" aria-hidden="true">${narrow.map(row).join("")}</span></span>`;
 }
