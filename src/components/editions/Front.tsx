@@ -1,9 +1,15 @@
 /** The front page of the editions design: the lead with its picture, the book box, the desks and the doors to other pages. */
 import { Link } from "@tanstack/react-router";
-import { useEffect, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import { useLocale } from "@/lib/locale-context";
 import { COVER_ART, type Lead } from "@/lib/cover-art";
-import { CAVE } from "@/lib/new-cave";
+import { autoCover, composes, COVER_ANSWERS, coverOf, cutCover } from "@/lib/cover-specs";
+import { HEADS, passageCredit, passageFor, passageText } from "@/lib/new-cave";
+import { coverHtml } from "@/editions/covers";
+import { lampsHtml, mountLamps } from "@/editions/lamps";
+import { filmsFor } from "@/lib/films";
+import type { Original } from "@/lib/originals-types";
+import { localePath } from "@/lib/seo";
 import { BYLINE, TOPIC_KICKER, type LeadText, type NewsroomSummary, type OpenQuestion } from "@/lib/newsroom";
 import { deskLabel, deskOfSummary } from "@/lib/desks";
 import { REALITY_CHECK, STAMP_SHORT } from "@/lib/reality-check";
@@ -13,6 +19,7 @@ import { DailyThree } from "@/components/look/DailyThree";
 import { OpenQuestionsList } from "@/components/look/OpenQuestions";
 import { figureOf } from "@/components/look/BigNumber";
 import type { DailyQuiz } from "@/lib/youth-core";
+import { topicPhotoUrl } from "@/lib/topic-images";
 import { placesIn } from "@/lib/places";
 
 /** The first letter hangs over three lines. */
@@ -65,18 +72,76 @@ export function FrontLead({ lead, text }: { lead: Lead; text: LeadText | null })
   );
 }
 
-/** One box, once: the editor's own book, and it says so (owner, 24 Dec 2026). */
-export function BookBox() {
+/** The day's own page: composed around its story, in src/editions/covers.ts. */
+export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }) {
   const { locale } = useLocale();
-  const fr = locale === "fr";
+  const fr = locale === "fr", s = lead.story, c = s[locale], ref = useRef<HTMLElement>(null);
+  const words = {
+    paras: (text?.id === s.id && text[locale].length ? text[locale] : [c.news, c.matters].filter(Boolean)).slice(0, 5),
+    by: BYLINE[locale], credit: `${fr ? "D'après" : "Reported by"} ${s.outlets.join(", ")}.`,
+    href: localePath(`/article/${s.slug[locale]}`, locale), more: fr ? "Le résumé complet et ses sources" : "The full summary and its sources",
+  };
+  const image = photoFor(s);
+  const cover = coverOf(s.id, locale, words) ?? (composes(s) ? autoCover(s, locale, words) : null)
+    ?? cutCover(s, locale, { src: topicPhotoUrl(image, 960), alt: image.alt }, `${fr ? "Photo d'illustration :" : "Illustrative photo:"} ${image.author}, ${image.license}`, words);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    let stop = () => {}, gone = false;
+    void Promise.all([import("@/editions/covers"), import("@/editions/sound")]).then(([m, snd]) => { if (!gone) stop = m.wakeCover(el, { play: snd.hit, answers: COVER_ANSWERS(s.id, locale) }); }).catch(() => { /* the page reads the same without it */ });
+    return () => { gone = true; stop(); };
+  }, [s.id, locale]);
+  // coverHtml escapes every word it is given; the drawing around them is ours.
+  return <section ref={ref} className={`ed cv is-${cover.tone} is-${cover.kind}`} dangerouslySetInnerHTML={{ __html: coverHtml(cover) }} />;
+}
+
+/** The films as lamps: lit until you have seen them. src/editions/lamps.ts. */
+export function LampBand({ items }: { items: Original[] }) {
+  const { locale } = useLocale();
+  const ref = useRef<HTMLElement>(null);
+  const films = filmsFor(items, locale);
+  const key = films.map(f => f.id).join();
+  const html = useMemo(() => lampsHtml(films, locale, true), [key, locale]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    const el = ref.current;
+    return el && films.length > 2 ? mountLamps(el, films, { locale }) : undefined;
+  }, [key, locale]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (films.length < 3) return null;
+  return <section ref={ref} key={`${key}${locale}`} className="ed lmb" aria-label={locale === "fr" ? "Films" : "Films"} dangerouslySetInnerHTML={{ __html: html }} />;
+}
+
+const picture = { bar: "barrier", gap: "gap", door: "door", kite: "kite" } as const;
+/** An article from Ideas beside the news. The passage changes with the day. */
+export function IdeaBox({ day }: { day: string }) {
+  const { locale, pick } = useLocale();
+  const fr = locale === "fr", keys = Object.keys(picture) as (keyof typeof picture)[], k = keys[Math.floor(Date.parse(day) / 86_400_000) % keys.length] ?? "bar";
   return (
-    <aside className="box" aria-label={fr ? "Du livre de l'éditeur" : "From the editor's book"}>
-      <header><span>{fr ? "Du livre de l'éditeur" : "From the editor's book"}</span><b>{fr ? "Idées" : "Ideas"}</b></header>
-      <Link to="/ideas"><img src="/img/editions/cave.webp" width={1000} height={1154} loading="lazy" decoding="async" alt={fr ? "Image en papier découpé : une caverne, orange et jaune à l'intérieur, et une personne debout dans la lumière" : "Cut-paper picture of a cave, glowing orange and yellow inside, with one person standing in the light"} /></Link>
+    <aside className="box" aria-label={fr ? "Idées" : "Ideas"}>
+      <header><span>{fr ? "Idées" : "Ideas"}</span><b>Opinion</b></header>
+      <Link to="/ideas" hash={k} aria-hidden="true" tabIndex={-1}><img src={`/img/editions/${picture[k]}.webp`} loading="lazy" decoding="async" alt="" /></Link>
       <div>
-        <blockquote lang="en">“{CAVE.bar.text[1]}”</blockquote>
-        <p className="src">Cem Jack Guler, The New Cave, {fr ? "chapitre 17" : "chapter 17"}</p>
-        <Link className="go" to="/ideas">{fr ? "La suite dans Idées" : "Read on in Ideas"}</Link>
+        <h3 className="bxh"><Link to="/ideas" hash={k}>{pick(HEADS[k])}</Link></h3>
+        <p className="bxp" lang="en">“{passageText(k)}”</p>
+        <p className="src">Cem Jack Guler, <span lang="en">The New Cave</span></p>
+        <Link className="go" to="/ideas" hash={k}>{fr ? "Lire dans Idées" : "Read it in Ideas"}</Link>
+      </div>
+    </aside>
+  );
+}
+
+/** A passage inside a news story, when the story is about its subject. Marked as opinion, never as reporting. */
+export function StoryPassage({ id }: { id: string }) {
+  const { locale, pick } = useLocale();
+  const k = passageFor(id), fr = locale === "fr";
+  if (!k) return null;
+  return (
+    <aside className="ed psg" aria-label={fr ? "Idées" : "Ideas"}>
+      {k !== "acts" && <img src={`/img/editions/${picture[k]}.webp`} loading="lazy" decoding="async" alt="" />}
+      <div>
+        <small>{fr ? "Idées, opinion" : "Ideas, opinion"}</small>
+        <h2><Link to="/ideas" hash={k}>{pick(HEADS[k])}</Link></h2>
+        <p className="ex" lang="en">“{passageText(k)}”</p>
+        <p className="cred">{passageCredit(k, locale)}</p>
       </div>
     </aside>
   );
@@ -169,19 +234,6 @@ export function BackStrip() {
         <div><h2 id="back-h">{fr ? "Dessinez, et ça marche" : "Draw it, and it walks"}</h2><p>{fr ? "La dernière page : un personnage que vous dessinez, et des mots croisés tirés des nouvelles du jour." : "The back page: a cartoon you draw yourself, and a crossword made from the day's headlines."}</p></div>
         <Link className="ed-btn is-full" to="/back-page">{fr ? "Aller à la dernière page" : "Turn to the back page"}</Link>
       </div>
-    </section>
-  );
-}
-
-export function FilmBand() {
-  const { locale } = useLocale();
-  const fr = locale === "fr";
-  return (
-    <section className="film1">
-      <Link className="w" to="/originals">
-        <img src="/img/editions/poster.webp" width={720} height={1280} loading="lazy" decoding="async" alt={fr ? "Première image du film : un volcan en papier découpé au-dessus d'un petit temple blanc" : "First frame of the film: a cut-paper volcano erupts over a small white temple"} />
-        <div><h2>{fr ? "Le Vésuve a brûlé une bibliothèque. L'IA vient d'aider à lire un rouleau." : "Vesuvius burned a library. AI has now helped read a scroll."}</h2><p className="stand">{fr ? "À voir en 32 secondes, en anglais." : "Watch it in 32 seconds."}</p></div>
-      </Link>
     </section>
   );
 }

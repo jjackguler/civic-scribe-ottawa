@@ -43,8 +43,9 @@ Chosen by the owner after example pages in the spirit of award-winning weekend p
 Principles taken from them, nothing copied: white paper and hairlines, one very large cut-paper picture with
 the text running around it, numbers as pictures, a different layout for each kind of story.
 
-**Voices.** Bodoni Moda (`--font-masthead`) for names and culture, League Gothic (`--font-poster`) for
-features and numbers, Newsreader to read, Schibsted Grotesk for the small print. Fonts are self-hosted (OFL).
+**Voices.** Young Serif (`--font-masthead`) for names and headlines, League Gothic (`--font-poster`) for
+features and numbers, Literata to read, Schibsted Grotesk for the small print. Fonts are self-hosted (OFL).
+No thin strokes anywhere (owner, 24 Dec 2026), so Bodoni and Newsreader are gone.
 
 **Code.** `src/editions.css` (loaded after `look.css`; short class names only under `.ed`),
 `src/components/editions/` (React), `src/editions/` (framework-free: map, pen, crossword, cartoon; each
@@ -77,3 +78,21 @@ A new drawn cover is a picture in `public/img/editions` (under 110 KB) plus one 
 ## Films
 `public/films/vesuvius-scroll.mp4` opens Watch (32 s, drawn in code). Sources: Vesuvius Challenge, arXiv 2606.29085,
 Smithsonian Magazine; facts checked 22 Dec 2026. `PANELS` in `FilmLead.tsx` gives a film on the shelves a cut-paper panel.
+
+## The day's own front page (24 Dec 2026)
+
+The story decides how the page looks. `src/editions/covers.ts` draws six kinds of page: things that hang to
+scale (a price), speech that interrupts the text (a voice), doors to knock on (a count), a ledger (promises),
+a photo cut into the shape of the day, and the drawn picture with text around it (`cover-art.ts`).
+
+- **By hand:** read the story, find its shape, add its id to `COVERS` in `src/lib/cover-specs.ts` in both
+  languages. Only the headline, one line and labels are written there; the text comes from the summary, and
+  every figure must be in it. It leads for a day and a half.
+- **On its own:** "from $X to $Y" hangs, a quote in the headline interrupts, a number stands giant, and any
+  other day gets its photo cut to one of six shapes on one of four papers.
+- **Lamps:** `src/editions/lamps.ts`. Newest films as lit lamps; watched ones go out. The reader picks lamp,
+  drawn circle or cut square. Posters load only when the band is near. Clock: Ottawa time.
+- **Sound:** `src/editions/sound.ts`, made in the browser, only after the reader does something, one switch
+  in the pen tray.
+- **The New Cave** has no section. Passages are articles in Ideas (`HEADS`, `CAVE`) and stand in a news story
+  only when picked by hand (`BESIDE` in `src/lib/new-cave.ts`).

@@ -15,8 +15,8 @@ import { StoryStack } from "@/components/look/StoryStack";
 import { YourPage } from "@/components/look/YourPage";
 import { BigNumber } from "@/components/look/BigNumber";
 import { CanadaToday, LabAndLetter } from "@/components/look/Bands";
-import { BackStrip, BookBox, Desks, FilmBand, FrontLead, MapTease, TheBrief } from "@/components/editions/Front";
-import { pickLead, readsRight } from "@/lib/cover-art";
+import { BackStrip, CoverFront, Desks, FrontLead, IdeaBox, LampBand, MapTease, TheBrief } from "@/components/editions/Front";
+import { pickLeads, readsRight } from "@/lib/cover-art";
 import { usePulse, getPulseFast, trendMatch } from "@/lib/pulse";
 import { useOriginals, getOriginalsFast } from "@/lib/originals";
 import { getDispatchesFast } from "@/lib/dispatch";
@@ -84,8 +84,10 @@ function Home() {
   const topClusters = ranked.slice(0, 5);
 
   // Our summaries: one leads, eight in the stack, one on Canada further down, five in The Brief.
-  const lead = pickLead(articles);
-  const rest = articles.filter(a => a.id !== lead?.story.id);
+  const { lead: top1, second } = pickLeads(articles);
+  const cover = top1?.dress === "cover" ? top1 : null, lead = cover ? second : top1;
+  const rest = articles.filter(a => a.id !== lead?.story.id && a.id !== cover?.story.id);
+  const textOf = (id: string) => leadText?.find(x => x.id === id) ?? null;
   const deck = rest.slice(0, 8);
   const later = rest.slice(8);
   const canadaLead = later.find(a => deskOfSummary(a) === "canada") ?? deck.find(a => deskOfSummary(a) === "canada");
@@ -116,13 +118,16 @@ function Home() {
       )}
 
       {/* The editions design (owner, 24 Dec 2026: "Taslağı kur"). docs/look.md. */}
+      {cover && <CoverFront lead={cover} text={textOf(cover.story.id)} />}
+      {cover && <LampBand items={ownAll} />}
       {lead && (
         <div className="ed"><div className="w"><div className="front">
-          <FrontLead lead={lead} text={leadText} />
-          <BookBox />
+          <FrontLead lead={lead} text={textOf(lead.story.id)} />
+          <IdeaBox day={lead.story.createdAt} />
         </div></div></div>
       )}
-      <div className="mt-10"><BigNumber items={articles.filter(a => a.id !== lead?.story.id)} /></div>
+      <div className="mt-10"><BigNumber items={rest} /></div>
+      {!cover && <LampBand items={ownAll} />}
       {deck.length > 0 ? (
         <StoryStack items={deck} />
       ) : (
@@ -138,7 +143,6 @@ function Home() {
         <BackStrip />
       </div>
       <CanadaToday lead={canadaLead} elsewhere={topClusters.map(c => ({ story: c.lead, outlets: c.sources }))} />
-      <div className="ed"><FilmBand /></div>
 
       {/* 88 seconds (owner request, 10 Nov 2026): the AI day in 88 s, our newsroom first. */}
       <div className="lk-reel"><EightyEight initialNews={initial} initialNewsroom={newsroom} originals={ownAll} className="container-mw" /></div>

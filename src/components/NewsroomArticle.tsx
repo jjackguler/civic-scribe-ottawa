@@ -23,6 +23,7 @@ import { topicImageFor } from "@/lib/topic-images";
 import { Photo, PhotoCredit } from "./look/Photo";
 import { FollowButton } from "./look/OpenQuestions";
 import { usePens } from "./editions/Islands";
+import { StoryPassage } from "./editions/Front";
 import { COVER_ART } from "@/lib/cover-art";
 import { ThirtySecondsPen } from "./look/ThirtySeconds";
 import { NewsroomGrid } from "./NewsroomLead";
@@ -327,6 +328,8 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
           )}
         </aside>
       </div>
+
+      <div className="container-mw"><StoryPassage id={a.id} /></div>
 
       <div className="container-mw pt-12 sm:pt-14">
         <div className="relative pt-3 border-t-[3px] border-night">

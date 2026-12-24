@@ -68,7 +68,7 @@ const L = {
 
 // ── type ────────────────────────────────────────────────────────────────────
 const GROT = "'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif";
-const SERIF = "Newsreader, Georgia, 'Times New Roman', serif";
+const SERIF = "Literata, Georgia, 'Times New Roman', serif";
 const f = (w: number, size: number, fam: string, italic = false) => `${italic ? "italic " : ""}${w} ${Math.round(size)}px ${fam}`;
 
 /** Waits (briefly) for the house fonts, including the subsets this card's letters need. */

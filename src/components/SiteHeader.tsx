@@ -7,6 +7,7 @@ import { t } from "@/lib/i18n";
 import { DESKS } from "@/lib/news";
 import { SITE } from "@/lib/site";
 import { ThemeToggle } from "./Motion";
+import { HEADS } from "@/lib/new-cave";
 import { ABOUT, SECTIONS, sectionOf, type MenuItem } from "@/lib/sections";
 import { localePath, stripFr } from "@/lib/seo";
 import type { Bi } from "@/lib/i18n";
@@ -15,7 +16,7 @@ type Item = MenuItem;
 
 /** Ears beside the name on the front page: three doors that are not the news. */
 const EARS: { to: string; img: string; name: Bi; line: Bi }[] = [
-  { to: "/ideas", img: "cave", name: { en: "Ideas", fr: "Idées" }, line: { en: "The first cave with no solitude in it", fr: "La première caverne sans solitude" } },
+  { to: "/ideas", img: "kite", name: { en: "Ideas", fr: "Idées" }, line: HEADS.kite },
   { to: "/back-page", img: "cat", name: { en: "The back page", fr: "La dernière page" }, line: { en: "Draw it, and it walks across the headline", fr: "Dessinez, et ça marche sur le titre" } },
   { to: "/immersive", img: "pad-crawlerway-south", name: { en: "Places", fr: "Lieux" }, line: { en: "Fly from the whole world to one launch pad", fr: "Du monde entier jusqu'à un pas de tir" } },
 ];

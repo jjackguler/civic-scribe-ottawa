@@ -139,7 +139,7 @@ const wrap = (g: Any, t: string, w: number, max: number) => {
 
 export type Words = { headline: string; says: string; by: string; date: string };
 /** One frame of the seven-second film. The headline is the ground it walks on. */
-export function scene(g: Any, c: Character, t: number, text: Words, fonts = { serif: "'Bodoni Moda', Didot, serif", got: "'League Gothic', Impact, sans-serif", ui: "'Schibsted Grotesk', Arial, sans-serif" }) {
+export function scene(g: Any, c: Character, t: number, text: Words, fonts = { serif: "'Young Serif', Georgia, serif", got: "'League Gothic', Impact, sans-serif", ui: "'Schibsted Grotesk', Arial, sans-serif" }) {
   const { w: W, h: H, sec } = FILM, tt = Math.floor(t * 12) / 12; // moved twelve times a second, like paper by hand
   g.save();
   g.fillStyle = "#fff"; g.fillRect(0, 0, W, H);

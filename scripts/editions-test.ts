@@ -8,9 +8,13 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { COVER_ART, pickLead, readsRight } from "../src/lib/cover-art";
+import { COVER_ART, pickLead, pickLeads, readsRight } from "../src/lib/cover-art";
+import { autoCover, COVERS, coverOf, cutCover } from "../src/lib/cover-specs";
+import { filmsFor } from "../src/lib/films";
+import { coverHtml, CUTS } from "../src/editions/covers";
+import { clockSvg, handRing, lampsHtml } from "../src/editions/lamps";
 import { placesIn } from "../src/lib/places";
-import { CAVE } from "../src/lib/new-cave";
+import { CAVE, HEADS, passageText } from "../src/lib/new-cave";
 import { makeCrossword } from "../src/editions/crossword";
 import { inkPath, markPath, words } from "../src/editions/pen";
 import { LAND } from "../src/editions/land";
@@ -31,20 +35,50 @@ const story = (i: number, hoursAgo: number, big = "Robot"): NewsroomSummary => {
   return { id: `s${i}`, slug: { en: `s-${i}`, fr: `f-${i}` }, createdAt: at, updatedAt: at, topic: "research", format: "standard", outlets: ["A"], times: [at], storyIds: [], cover: { color: "night", motif: "dots", en: { kicker: "k", big, small: "a line" }, fr: { kicker: "k", big, small: "une ligne" } }, words: 200, en: c, fr: c };
 };
 
-// The lead: a drawn cover while it is fresh, then a number, then a photo. Never nothing.
+// The lead: a page composed for the story, a drawn cover while it is fresh, a number, else the photo cut to shape. Never nothing.
 assert.equal(pickLead([]), null);
+function counted0() { return [...plain.slice(0, 2), story(2, 6, "72%"), ...plain.slice(3)]; }
 const plain = HEADLINES.map((_, i) => story(i, i * 3));
-assert.deepEqual([pickLead(plain)!.story.id, pickLead(plain)!.dress], ["s0", "photo"]);
+assert.deepEqual([pickLead(plain)!.story.id, pickLead(plain)!.dress], ["s0", "cover"]);
+assert.deepEqual([pickLeads(plain).second!.story.id, pickLeads(plain).second!.dress], ["s1", "photo"], "the second story never repeats the first");
+assert.equal(pickLeads(counted0()).second, null, "a number stands alone");
 const counted = [...plain.slice(0, 2), story(2, 6, "72%"), ...plain.slice(3)];
 assert.deepEqual([pickLead(counted)!.story.id, pickLead(counted)!.dress], ["s2", "number"]);
-assert.equal(pickLead([...plain.slice(0, 2), story(2, 6, "GPT-6.3"), ...plain.slice(3)])!.dress, "photo", "a version is not a number");
+assert.equal(pickLead([...plain.slice(0, 2), story(2, 6, "GPT-6.3"), ...plain.slice(3)])!.dress, "cover", "a version is not a number");
 const artId = Object.keys(COVER_ART)[0];
 assert.equal(pickLead([...plain, { ...story(9, 90), id: artId }])!.dress, "art");
-assert.equal(pickLead([...plain, { ...story(9, 200), id: artId }])!.dress, "photo", "a drawn cover retires after five days");
+assert.equal(pickLead([...plain, { ...story(9, 200), id: artId }])!.dress, "cover", "a drawn cover retires after five days");
+const handId = Object.keys(COVERS)[0];
+assert.deepEqual([pickLead([...plain.slice(0, 3), { ...story(9, 9), id: handId }, { ...story(9, 10), id: artId }])!.story.id], [handId], "a page made by hand leads its day");
+assert.equal(pickLead([...plain, { ...story(9, 60), id: handId }])!.story.id, "s0", "and leaves after a day and a half");
 for (const a of Object.values(COVER_ART)) {
   assert(existsSync(join(ROOT, "public", a.src)), a.src);
   for (const side of [a.left, a.right]) assert(/^polygon\((?:[\d.]+%? [\d.]+%?,?)+\)$/.test(side), side);
 }
+
+// Composed pages: complete in both languages, safe with any text, and the picture is to scale.
+const words5 = { paras: ["One <b>paragraph</b>."], by: "By", credit: "Reported by A & B.", href: "/article/x", more: "More" };
+for (const [id, spec] of Object.entries(COVERS)) for (const l of ["en", "fr"] as const) {
+  const html = coverHtml(coverOf(id, l, words5)!);
+  assert(html.includes("One &lt;b&gt;paragraph&lt;/b&gt;.") && !/undefined|NaN/.test(html), `${id} ${l}`);
+  assert(spec.headline[l].length <= 64 && spec.dek[l].length > 20, `${id} ${l}: headline fits a poster`);
+}
+const doors = coverHtml(coverOf("1qsgg1r", "en", words5)!);
+assert.equal((doors.match(/class="cv-door"/g) ?? []).length, 12, "twelve services, twelve doors");
+const hung = coverHtml(coverOf("e0lppk", "en", words5)!), scale = [...hung.matchAll(/--d:([\d.]+)/g)].map(m => Number(m[1]));
+assert(Math.abs(scale[0] ** 2 - 129 / 999) < 0.002 && scale[2] === 1, "area follows the price");
+const jump = { ...story(0, 0), en: { ...story(0, 0).en, news: "The fee rose from $249 to $999 a month." }, fr: { ...story(0, 0).fr, news: "Le tarif passe de 249 $ à 999 $ par mois." } };
+for (const l of ["en", "fr"] as const) { const c = autoCover(jump, l, words5); assert(c?.kind === "hang" && c.items[0].value === 249 && c.items[1].value === 999, l); }
+assert.equal(autoCover(plain[0], "en", words5), null, "no shape, no invented one");
+for (let d = 0; d < 6; d++) { const c = cutCover({ ...plain[0], createdAt: new Date(Date.UTC(2026, 11, 24 + d)).toISOString() }, "en", { src: "/x.webp", alt: "a \"photo\"" }, "Photo: A, CC BY 4.0", words5); assert(coverHtml(c).includes(`polygon(${CUTS[c.kind === "cut" ? c.shape : 0]})`) && coverHtml(c).includes("CC BY 4.0")); }
+
+// Lamps: every film is a link without code, pictures wait, the archive series stays in the archive.
+const film = (id: string, title: string) => ({ id, title, publishedAt: `2026-12-${id}T00:00:00Z`, summary: "", durationSec: 61, fileUrl: "https://x/v.mp4", posterUrl: "https://x/p.jpg", sources: [], transcript: "", voice: "", aiImages: false });
+const films = filmsFor([film("20", "Who checked the Mars rover route?"), film("21", "The Sir Jack Files #17: The Case"), film("22", "Ottawa donne aux artistes une place à la table"), film("23", "What is new in the lab")], "en");
+assert.deepEqual(films.map(f => f.id), ["23", "20"]);
+const band = lampsHtml(films, "en", true);
+assert(band.includes('href="/video/who-checked-the-mars-rover-route"') && !/<image href/.test(band) && band.includes("2 lights are on"));
+assert(!/NaN|undefined/.test(clockSvg() + handRing(3)));
 
 // A summary in the wrong language waits off the front page.
 const mixed = { ...story(0, 0), en: { headline: "Ottawa funds quantum", dek: "Le gouvernement met en place un programme pour les entreprises.", news: "Le ministre annonce des contributions pour garder au pays des entreprises qui font des ordinateurs.", matters: "" } };
@@ -94,4 +128,10 @@ for (const p of ["src/components/editions/Front.tsx", "src/components/editions/F
 }
 // The book is quoted, never rewritten: the longest passage as printed.
 assert(CAVE.gap.text[0].startsWith("If a definition of the human being has to be revised every time"));
+assert(Object.keys(CAVE).every(k => HEADS[k as keyof typeof HEADS].en && HEADS[k as keyof typeof HEADS].fr && !/undefined/.test(passageText(k as keyof typeof CAVE))));
+// No section is named after the book or the column (owner, 24 Dec 2026).
+assert(!/New Cave|Neoteric/.test([...sections.matchAll(/label: \{[^}]*\}/g)].join(" ")));
+// Every font a style sheet asks for is here, with its licence.
+for (const f of ["src/styles.css", "src/editions.css"]) for (const m of read(f).matchAll(/fonts\/([\w-]+\.woff2)/g)) assert(existsSync(join(ROOT, "src/fonts", m[1])), m[1]);
+for (const f of ["YoungSerif", "Literata", "LeagueGothic", "SchibstedGrotesk"]) assert(existsSync(join(ROOT, `src/fonts/OFL-${f}.txt`)), f);
 console.log("Editions checks passed.");

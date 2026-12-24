@@ -105,19 +105,19 @@ export function leadTextOf(a: Pick<NewsroomArticle, "id" | "en" | "fr">): LeadTe
   return { id: a.id, en: take(a.en), fr: take(a.fr) };
 }
 
-export const getLeadText = createServerFn({ method: "GET" }).handler(async (): Promise<LeadText | null> => {
+export const getLeadText = createServerFn({ method: "GET" }).handler(async (): Promise<LeadText[] | null> => {
   try {
     const { articleById, newsroomState } = await import("./newsroom.server");
-    const { pickLead } = await import("./cover-art");
-    const lead = pickLead((await newsroomState()).items.slice(0, 30));
-    const a = lead && (await articleById(lead.story.id));
-    return a ? leadTextOf(a) : null;
+    const { pickLeads } = await import("./cover-art");
+    const { lead, second } = pickLeads((await newsroomState()).items.slice(0, 30));
+    const found = await Promise.all([lead, second].map(x => (x ? articleById(x.story.id) : null)));
+    return found.flatMap(a => (a ? [leadTextOf(a)] : []));
   } catch {
     return null;
   }
 });
 
-export async function getLeadTextFast(ms = 500): Promise<LeadText | null> {
+export async function getLeadTextFast(ms = 500): Promise<LeadText[] | null> {
   return Promise.race([getLeadText().catch(() => null), new Promise<null>(r => setTimeout(() => r(null), ms))]);
 }
 

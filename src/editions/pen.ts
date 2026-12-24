@@ -3,10 +3,15 @@
  * highlighter, a fountain pen and a pencil with sticky notes. Pick one up and it follows your
  * hand: the highlighter marks whole words, the pen writes anywhere, a note takes typing.
  *
+ * While it writes, the body of the pen goes glassy and only the tip stays solid, so the reader sees
+ * the exact spot the ink comes from. Each tool has its own sound (sound.ts), with one switch.
+ *
  * Marks are kept per story in this browser only (localStorage), tied to the paragraph's own
  * words, so they stay in place when the page gets narrower or a paragraph moves.
  * The article's own HTML is never changed: marks are drawn on a sheet laid over it.
  */
+import { hit, rub as rubbing, setSound, soundOn, type Rub } from "./sound";
+
 type Locale = "en" | "fr";
 type Tool = "mark" | "pen" | "note" | "rub";
 type Mark = { k: string; s: number; e: number; t: string };
@@ -15,8 +20,8 @@ type Note = { k: string; x: number; y: number; t: string };
 type Page = { m: Mark[]; i: Ink[]; n: Note[] };
 
 const COPY = {
-  en: { pick: "Pick up a pen", mark: "Highlighter", pen: "Pen", note: "Note", rub: "Eraser", down: "Put it down", undo: "Undo", save: "Save my marks as a picture", hint: { mark: "Drag over the words you want to keep.", pen: "Write or draw anywhere on the story.", note: "Tap where the note goes, then type.", rub: "Tap a mark to rub it out." }, write: "Write here", bin: "Throw away", tray: "Pens", made: "Marked in AI Broadsheet", none: "Mark a line first." },
-  fr: { pick: "Prenez un stylo", mark: "Surligneur", pen: "Stylo", note: "Note", rub: "Gomme", down: "Reposer", undo: "Annuler", save: "Enregistrer mes passages en image", hint: { mark: "Glissez sur les mots à garder.", pen: "Écrivez ou dessinez où vous voulez.", note: "Touchez l'endroit, puis écrivez.", rub: "Touchez une marque pour l'effacer." }, write: "Écrivez ici", bin: "Jeter", tray: "Stylos", made: "Surligné dans AI Broadsheet", none: "Surlignez d'abord une ligne." },
+  en: { pick: "Pick up a pen", mark: "Highlighter", pen: "Pen", note: "Note", rub: "Eraser", down: "Put it down", undo: "Undo", save: "Save my marks as a picture", hint: { mark: "Drag over the words you want to keep.", pen: "Write or draw anywhere on the story.", note: "Tap where the note goes, then type.", rub: "Tap a mark to rub it out." }, write: "Write here", bin: "Throw away", tray: "Pens", made: "Marked in AI Broadsheet", none: "Mark a line first.", loud: "Sound: on", mute: "Sound: off" },
+  fr: { pick: "Prenez un stylo", mark: "Surligneur", pen: "Stylo", note: "Note", rub: "Gomme", down: "Reposer", undo: "Annuler", save: "Enregistrer mes passages en image", hint: { mark: "Glissez sur les mots à garder.", pen: "Écrivez ou dessinez où vous voulez.", note: "Touchez l'endroit, puis écrivez.", rub: "Touchez une marque pour l'effacer." }, write: "Écrivez ici", bin: "Jeter", tray: "Stylos", made: "Surligné dans AI Broadsheet", none: "Surlignez d'abord une ligne.", loud: "Son : oui", mute: "Son : non" },
 } as const;
 
 const NS = "http://www.w3.org/2000/svg";
@@ -27,13 +32,13 @@ function object(tool: Tool): string {
   const round = (id: string, a: string, b: string, c: string, d = a) => `<linearGradient id="${u}${id}"><stop offset="0" stop-color="${a}"/><stop offset=".28" stop-color="${b}"/><stop offset=".62" stop-color="${c}"/><stop offset="1" stop-color="${d}"/></linearGradient>`;
   const body: Record<Tool, string> = {
     mark: `<defs>${round("a", "#d9a400", "#fff0a0", "#ffd23e", "#b88700")}${round("b", "#0b0d0f", "#5a626b", "#23282d", "#050607")}${round("c", "#c79a00", "#ffef9c", "#f5c21c", "#a87c00")}</defs>
-      <path d="M15 26 27 8q2-2 3 1l1 17z" fill="url(#${u}c)"/><path d="M12 46 14 26h18l1 20z" fill="url(#${u}b)"/><path d="M8 62q0-10 5-16h20q4 6 4 16v148H8z" fill="url(#${u}a)"/><path d="M8 78h29v6H8z" fill="url(#${u}b)"/><path d="M13 96h19v74H13z" fill="#14171a" opacity=".9"/><text x="0" y="0" transform="translate(27 163) rotate(-90)" font-family="Schibsted Grotesk,Arial" font-weight="800" font-size="9.4" textLength="64" fill="#ffd23e">BROADSHEET</text>`,
+      <g class="tp"><path d="M12 28 13 15 28 4q3-1 3 2l1 22z" fill="#f0a800" stroke="#14171a" stroke-width="2" stroke-linejoin="round"/><path d="M17 24 18 16l9-7" fill="none" stroke="#fff3b0" stroke-width="2.4" stroke-linecap="round"/><path d="M11 46 13 27h20l1 19z" fill="url(#${u}b)"/></g><g class="bd"><path d="M8 62q0-10 5-16h20q4 6 4 16v148H8z" fill="url(#${u}a)"/><path d="M8 78h29v6H8z" fill="url(#${u}b)"/><path d="M13 96h19v74H13z" fill="#14171a" opacity=".9"/><text x="0" y="0" transform="translate(27 163) rotate(-90)" font-family="Schibsted Grotesk,Arial" font-weight="800" font-size="9.4" textLength="64" fill="#ffd23e">BROADSHEET</text></g>`,
     pen: `<defs>${round("a", "#05263b", "#4a93c4", "#0b5c8f", "#031a2a")}${round("b", "#8a6a1c", "#fff3c4", "#e2b94a", "#6b4f10")}${round("c", "#0b0d0f", "#6a737c", "#23282d", "#050607")}</defs>
-      <path d="M22 4q9 20 9 34l-3 12H16l-3-12Q13 24 22 4z" fill="url(#${u}b)"/><path d="M22 6v28" stroke="#5a430c" stroke-width="1.3"/><circle cx="22" cy="35" r="2.4" fill="#5a430c"/><path d="M14 50h16l3 30H11z" fill="url(#${u}c)"/><path d="M10 80h24v7H10z" fill="url(#${u}b)"/><path d="M9 87h26l1 123H8z" fill="url(#${u}a)"/><path d="M15 92v116" stroke="#fff" stroke-width="2.4" opacity=".45"/>`,
+      <g class="tp"><path d="M22 4q9 20 9 34l-3 12H16l-3-12Q13 24 22 4z" fill="url(#${u}b)" stroke="#14171a" stroke-width="1.2"/><path d="M22 6v28" stroke="#5a430c" stroke-width="1.3"/><circle cx="22" cy="35" r="2.4" fill="#5a430c"/></g><g class="bd"><path d="M14 50h16l3 30H11z" fill="url(#${u}c)"/><path d="M10 80h24v7H10z" fill="url(#${u}b)"/><path d="M9 87h26l1 123H8z" fill="url(#${u}a)"/><path d="M15 92v116" stroke="#fff" stroke-width="2.4" opacity=".45"/></g>`,
     note: `<defs>${round("a", "#c4452c", "#ff9c86", "#ff6f52", "#a5331c")}${round("b", "#d9b98a", "#fff2dd", "#efd3a6", "#b99562")}</defs>
-      <path d="M22 6 9 48h26z" fill="url(#${u}b)"/><path d="M22 6l-4.3 14h8.6z" fill="#14171a"/><path d="M8 50l5-4 5 4 4-4 5 4 4-4 5 4v160H8z" fill="url(#${u}a)"/><path d="M17 52v158M27 52v158" stroke="#8d2a17" stroke-width="1.4" opacity=".55"/>`,
+      <g class="tp"><path d="M22 6 9 48h26z" fill="url(#${u}b)"/><path d="M22 6l-4.3 14h8.6z" fill="#14171a"/></g><g class="bd"><path d="M8 50l5-4 5 4 4-4 5 4 4-4 5 4v160H8z" fill="url(#${u}a)"/><path d="M17 52v158M27 52v158" stroke="#8d2a17" stroke-width="1.4" opacity=".55"/></g>`,
     rub: `<defs>${round("a", "#d77f8c", "#ffe1e6", "#f7a8b4", "#c06876")}${round("b", "#0b5c8f", "#a9d3f0", "#3f8dc0", "#07405f")}</defs>
-      <path d="M8 40q0-14 14-14t14 14v44H8z" fill="url(#${u}a)"/><path d="M6 78h32v132H6z" fill="url(#${u}b)"/><path d="M6 92h32v5H6zM6 104h32v5H6z" fill="#fff"/>`,
+      <g class="tp"><path d="M8 40q0-14 14-14t14 14v44H8z" fill="url(#${u}a)"/></g><g class="bd"><path d="M6 78h32v132H6z" fill="url(#${u}b)"/><path d="M6 92h32v5H6zM6 104h32v5H6z" fill="#fff"/></g>`,
   };
   return `<svg xmlns="${NS}" viewBox="0 0 44 210" width="44" height="210" aria-hidden="true">${body[tool]}</svg>`;
 }
@@ -186,6 +191,7 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
   const buttons = new Map<Tool, HTMLButtonElement>();
   let tool: Tool | null = null;
   const choose = (t: Tool | null) => {
+    if (t !== tool) hit(t ? "pick" : "drop");
     tool = t;
     buttons.forEach((b, k) => b.setAttribute("aria-pressed", String(k === t)));
     root.dataset.pen = t ?? "";
@@ -210,6 +216,9 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
   const undo = small(L.undo, () => { const s = history.pop(); if (!s) return; const q = JSON.parse(s) as Page; page.m = q.m; page.i = q.i; page.n = q.n; keep(); draw(); });
   const shot = small(L.save, () => picture());
   const count = () => { undo.hidden = !history.length; shot.hidden = !page.m.length; };
+  const loud = small("", () => { setSound(!soundOn()); sayLoud(); if (soundOn()) hit("pick"); });
+  const sayLoud = () => { loud.textContent = soundOn() ? L.loud : L.mute; loud.setAttribute("aria-pressed", String(soundOn())); };
+  sayLoud();
   tray.append(label, pots, more);
   document.body.append(tray, held);
 
@@ -237,16 +246,16 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
     const f = frame();
     for (let i = page.i.length - 1; i >= 0; i--) {
       const q = place(page.i[i]);
-      if (q && q.some((_, n) => n % 2 === 0 && Math.hypot(q[n] + f.left - x, q[n + 1] + f.top - y) < 16)) { before(); page.i.splice(i, 1); keep(); draw(); return; }
+      if (q && q.some((_, n) => n % 2 === 0 && Math.hypot(q[n] + f.left - x, q[n + 1] + f.top - y) < 16)) { before(); hit("note"); page.i.splice(i, 1); keep(); draw(); return; }
     }
     for (const m of page.m) {
       const p = find(m.k), r = p && rangeIn(p, m.s, m.e);
-      if (r && [...r.getClientRects()].some(c => x >= c.left - 6 && x <= c.right + 6 && y >= c.top - 3 && y <= c.bottom + 3)) { before(); page.m.splice(page.m.indexOf(m), 1); keep(); draw(); return; }
+      if (r && [...r.getClientRects()].some(c => x >= c.left - 6 && x <= c.right + 6 && y >= c.top - 3 && y <= c.bottom + 3)) { before(); hit("note"); page.m.splice(page.m.indexOf(m), 1); keep(); draw(); return; }
     }
   };
 
   /* the hand */
-  type Go = { id: number; p: HTMLElement; from: number; to: number; pts: number[]; live: Element };
+  type Go = { sound: Rub; at: number; x: number; y: number; id: number; p: HTMLElement; from: number; to: number; pts: number[]; live: Element };
   let hand: Go | null = null;
   const fingers = new Map<number, number>();
   const nearest = (x: number, y: number) => {
@@ -262,7 +271,7 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
   const start = (e: PointerEvent) => {
     if (!tool || e.button || own(e)) return;
     fingers.set(e.pointerId, e.clientY);
-    if (fingers.size > 1) { if (hand) { hand.live.remove(); hand = null; } return; }
+    if (fingers.size > 1) { if (hand) { hand.sound.stop(); hand.live.remove(); hand = null; } return; }
     const p = nearest(e.clientX, e.clientY);
     if (!p) return;
     if (e.pointerType !== "touch" || tool !== "mark") e.preventDefault();
@@ -272,12 +281,13 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
       const b = p.getBoundingClientRect();
       before();
       page.n.push({ k: keyOf(p), x: (e.clientX - b.left) / b.width, y: (e.clientY - b.top) / line(p), t: "" });
+      hit("note");
       keep(); draw(); choose(null);
       notes.lastElementChild?.querySelector("textarea")?.focus({ preventScroll: true });
       return;
     }
     const c = caret(e.clientX, e.clientY), from = c ? offsetIn(p, c.node, c.offset) : -1;
-    hand = { id: e.pointerId, p, from, to: from, pts: [e.clientX, e.clientY], live: document.createElementNS(NS, "g") };
+    hand = { sound: rubbing(tool === "mark" ? "mark" : "pen"), at: e.timeStamp, x: e.clientX, y: e.clientY, id: e.pointerId, p, from, to: from, pts: [e.clientX, e.clientY], live: document.createElementNS(NS, "g") };
     (tool === "mark" ? marks : inks).append(hand.live);
     try { root.setPointerCapture(e.pointerId); } catch { /* the pointer is already gone */ }
   };
@@ -287,13 +297,16 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
     if (e.pointerType !== "touch" || hand) carry(e.clientX, e.clientY, !!hand);
     if (tool === "rub" && e.buttons && !own(e)) { rub(e.clientX, e.clientY); return; }
     if (!hand || hand.id !== e.pointerId) return;
-    const f = frame();
+    const f = frame(), gone = Math.max(1, e.timeStamp - hand.at);
+    hand.sound.move(Math.hypot(e.clientX - hand.x, e.clientY - hand.y) / gone);
+    hand.at = e.timeStamp; hand.x = e.clientX; hand.y = e.clientY;
     if (tool === "mark") {
       const c = caret(e.clientX, e.clientY), at = c ? offsetIn(hand.p, c.node, c.offset) : -1;
       if (at < 0) return;
       if (hand.from < 0) hand.from = at;
       hand.to = at;
-      const [s, t] = words(hand.p.textContent ?? "", hand.from, hand.to);
+      // The ink ends at the tip while the hand moves; on lifting, the mark closes on whole words.
+      const s = Math.min(words(hand.p.textContent ?? "", hand.from, hand.from)[0], hand.to), t = Math.max(hand.from, hand.to);
       hand.live.replaceChildren();
       drawMark({ k: keyOf(hand.p), s, e: t, t: "" }, hand.live);
     } else {
@@ -311,6 +324,7 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
     if (!hand || hand.id !== e.pointerId) return;
     const h = hand;
     hand = null;
+    h.sound.stop();
     h.live.remove();
     if (e.type === "pointercancel") return;
     if (tool === "mark") { if (h.from >= 0) addMark(h.p, h.from, h.to); return; }
@@ -329,16 +343,16 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
     if (!page.m.length) { label.textContent = L.none; return; }
     const W = 1080, pad = 84, c = document.createElement("canvas"), g = c.getContext("2d");
     if (!g) return;
-    const quote = "600 44px Newsreader, Georgia, serif", wrap = (t: string, w: number) => { const out: string[] = []; let l = ""; for (const x of t.split(/\s+/)) { const n = l ? `${l} ${x}` : x; if (g.measureText(n).width > w && l) { out.push(l); l = x; } else l = n; } return [...out, l]; };
+    const quote = "600 44px Literata, Georgia, serif", wrap = (t: string, w: number) => { const out: string[] = []; let l = ""; for (const x of t.split(/\s+/)) { const n = l ? `${l} ${x}` : x; if (g.measureText(n).width > w && l) { out.push(l); l = x; } else l = n; } return [...out, l]; };
     g.font = quote;
     const blocks = page.m.slice(0, 6).map(m => wrap(m.t, W - 2 * pad));
-    g.font = "500 54px 'Bodoni Moda', Didot, serif";
+    g.font = "500 54px 'Young Serif', Georgia, serif";
     const head = wrap(o.title ?? "", W - 2 * pad);
     const H = pad + head.length * 60 + 60 + blocks.reduce((n, b) => n + b.length * 66 + 40, 0) + 120;
     c.width = W; c.height = H;
     g.fillStyle = "#fff"; g.fillRect(0, 0, W, H);
     g.fillStyle = "#14171a"; g.fillRect(pad, pad - 34, 90, 10);
-    g.font = "500 54px 'Bodoni Moda', Didot, serif"; g.textBaseline = "alphabetic";
+    g.font = "500 54px 'Young Serif', Georgia, serif"; g.textBaseline = "alphabetic";
     let y = pad + 44;
     head.forEach(l => { g.fillText(l, pad, y); y += 60; });
     y += 50;
