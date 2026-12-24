@@ -1,5 +1,25 @@
 [
   {
+    "id": "1ni0lym",
+    "at": "2026-12-24T06:01:04.756Z",
+    "stage": "reporter",
+    "headline": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+    "reasons": [
+      "skip: The two sources cover unrelated events (ECB bank cyber incidents and a robotics year-in-review). The ECB item rests on one short excerpt, which is too thin for a 120-word article."
+    ]
+  },
+  {
+    "id": "ts3i3l",
+    "at": "2026-12-24T06:01:02.835Z",
+    "stage": "translator",
+    "headline": "Mathematicians challenge OpenAI to show its receipts",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Pour les personnes qui utilisent des outils IA, épisode rappelle que les affirma\".",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"On ne sait pas si les entreprises publieront des explications plus complètes.\".",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"Pour les gens qui utilisent des outils IA, épisode rappelle que les affirmations\"."
+    ]
+  },
+  {
     "id": "irakoi",
     "at": "2026-12-24T05:31:39.685Z",
     "stage": "standards",
