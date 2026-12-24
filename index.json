@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-24T04:02:46.462Z",
+  "updatedAt": "2026-12-24T05:30:59.984Z",
   "items": [
+    {
+      "id": "1x6io3b",
+      "slug": {
+        "en": "immortal-protocols-violet-phone",
+        "fr": "immortal-protocols-violet-phone-violetos"
+      },
+      "createdAt": "2026-12-24T05:30:59.982Z",
+      "updatedAt": "2026-12-24T05:30:59.982Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-23T10:39:56.000Z"
+      ],
+      "storyIds": [
+        "1x6io3b"
+      ],
+      "official": false,
+      "cover": {
+        "color": "brass",
+        "motif": "orbit",
+        "en": {
+          "kicker": "New phone launch",
+          "big": "$99",
+          "small": "buys a Violet Phone running open-source VioletOS"
+        },
+        "fr": {
+          "kicker": "Nouveau téléphone",
+          "big": "99 $",
+          "small": "pour le Violet Phone, sous VioletOS libre"
+        }
+      },
+      "words": 214,
+      "en": {
+        "headline": "Immortal Protocols introduces $99 Violet Phone running open-source VioletOS",
+        "dek": "According to The Verge, the phone runs VioletOS, an open-source system built on the seL4 microkernel, and invites owners to build their own apps with AI-assisted coding.",
+        "news": "The Verge reports that Immortal Protocols has released the $99 Violet Phone, which runs open-source VioletOS and invites owners to build their own apps with AI.",
+        "matters": "The sources describe a low-priced phone whose software owners can change and extend themselves. They do not say how it performs or who can buy it."
+      },
+      "fr": {
+        "headline": "Immortal Protocols présente le Violet Phone à 99 $, avec le système libre VioletOS",
+        "dek": "Selon The Verge, le téléphone fonctionne avec VioletOS, un système libre reposant sur le micronoyau seL4, et invite ses propriétaires à créer leurs applications avec l'IA.",
+        "news": "Selon The Verge, Immortal Protocols a lancé le Violet Phone à 99 $, qui fonctionne avec VioletOS, un système libre, et invite ses propriétaires à créer leurs propres applications avec l'IA.",
+        "matters": "Les sources décrivent un téléphone à bas prix dont les propriétaires peuvent modifier et enrichir eux-mêmes les logiciels. Elles ne disent rien de ses performances ni de qui peut l'acheter."
+      }
+    },
     {
       "id": "11u83qg",
       "slug": {

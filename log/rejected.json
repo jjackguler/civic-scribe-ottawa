@@ -1,5 +1,14 @@
 [
   {
+    "id": "irakoi",
+    "at": "2026-12-24T05:31:39.685Z",
+    "stage": "standards",
+    "headline": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+    "reasons": [
+      "The matters section says the outlet's point is that a hypothesis 'worded so loosely that it cannot fail... says little', and cites [s1]. The excerpt does not say this; the 'loose wording' explanation is the article's own inference presented as The Decoder's framing."
+    ]
+  },
+  {
     "id": "18ajwij",
     "at": "2026-12-24T05:00:16.077Z",
     "stage": "copy",

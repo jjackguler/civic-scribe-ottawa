@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "id": "1x6io3b",
+  "slug": {
+    "en": "immortal-protocols-violet-phone",
+    "fr": "immortal-protocols-violet-phone-violetos"
+  },
+  "createdAt": "2026-12-24T05:30:59.982Z",
+  "updatedAt": "2026-12-24T05:30:59.982Z",
+  "topic": "agents",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Verge",
+      "title": "This $99 phone has a vibe-codable OS",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "publishedAt": "2026-12-23T10:39:56.000Z",
+      "storyId": "1x6io3b",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/labs/agents",
+      "title": {
+        "en": "Agents",
+        "fr": "Les agents"
+      }
+    }
+  ],
+  "cover": {
+    "color": "brass",
+    "motif": "orbit",
+    "en": {
+      "kicker": "New phone launch",
+      "big": "$99",
+      "small": "buys a Violet Phone running open-source VioletOS"
+    },
+    "fr": {
+      "kicker": "Nouveau téléphone",
+      "big": "99 $",
+      "small": "pour le Violet Phone, sous VioletOS libre"
+    }
+  },
+  "en": {
+    "headline": "Immortal Protocols introduces $99 Violet Phone running open-source VioletOS",
+    "news": "The Verge reports that Immortal Protocols has released the $99 Violet Phone, which runs open-source VioletOS and invites owners to build their own apps with AI.",
+    "thirty": [
+      "Immortal Protocols makes a $99 phone called the Violet Phone.",
+      "It runs VioletOS, an open-source system built on the seL4 microkernel.",
+      "Only six apps come installed, so owners are expected to build their own."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Verge says the Violet Phone from Immortal Protocols costs $99 and is designed as an alternative to iOS, Android and Linux.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Verge says the phone comes with six preinstalled apps, starting with Home and Ladybird Browser and ending with Settings. The full list is in the report.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Where the phone is on sale, and at what final price.",
+      "How well the vibe-coding tools work for people with no programming experience.",
+      "When the phone ships to buyers."
+    ],
+    "matters": "The sources describe a low-priced phone whose software owners can change and extend themselves. They do not say how it performs or who can buy it.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A company called Immortal Protocols has made a $99 phone. It has very few apps built in, so owners are expected to make their own. [s1]",
+        "\"Vibe-coding\" means telling an AI what you want and letting it write the program. The phone's system, VioletOS, is open source, which means its code is open for anyone to read and change. [s1]"
+      ],
+      "standard": [
+        "The Verge reports that Immortal Protocols has introduced the Violet Phone, priced at $99. The outlet describes it as a phone that lets users \"vibe-code\" almost all of its software, meaning they use AI to write their own apps. [s1]",
+        "According to The Verge, the phone is meant as an alternative to established operating systems such as iOS, Android and Linux. It ships with an open-source system called VioletOS, which runs on the seL4 microkernel. [s1]",
+        "Only The Verge is cited here, so none of these details is confirmed by a second outlet. The Verge says owners can tinker with the operating system and build apps from scratch. [s1]",
+        "It says owners will therefore want to add their own software. [s1]",
+        "The excerpt does not say where the phone is sold, when it ships, or how reliable the AI coding tools are. [s1]",
+        "For readers curious about AI tools, the report points to a cheap device built around making your own apps rather than downloading them. The Verge says AI coding of custom apps is slowly taking off. [s1]",
+        "The sources give no information on privacy, security or where the phone is sold, so buyers would need to check those points before deciding. [s1]",
+        "Agents are described on our pages as software that plans, uses tools and acts on its own. [b1]"
+      ],
+      "expert": [
+        "The Verge reports that VioletOS runs on the seL4 microkernel and is positioned against iOS, Android and Linux. [s1]",
+        "The excerpt gives no hardware specifications or detail on how Violet Agent works. [s1]"
+      ]
+    },
+    "seoTitle": "Immortal Protocols Violet Phone: $99 open-source phone",
+    "dek": "According to The Verge, the phone runs VioletOS, an open-source system built on the seL4 microkernel, and invites owners to build their own apps with AI-assisted coding.",
+    "metaDescription": "The Verge reports Immortal Protocols' $99 Violet Phone runs open-source VioletOS and lets owners build apps with AI. Details not confirmed by a second…",
+    "keywords": [
+      "violet phone",
+      "violetos",
+      "immortal protocols",
+      "open-source phone",
+      "vibe coding"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Verge reports that Immortal Protocols has introduced the Violet Phone, priced at $99. The outlet describes it as a phone that lets users \"vibe-code\" almost all of its software, meaning they use AI to write their own apps. [s1]",
+          "According to The Verge, the phone is meant as an alternative to established operating systems such as iOS, Android and Linux. It ships with an open-source system called VioletOS, which runs on the seL4 microkernel. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only The Verge is cited here, so none of these details is confirmed by a second outlet. The Verge says owners can tinker with the operating system and build apps from scratch. [s1]",
+          "It says owners will therefore want to add their own software. [s1]",
+          "The excerpt does not say where the phone is sold, when it ships, or how reliable the AI coding tools are. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For readers curious about AI tools, the report points to a cheap device built around making your own apps rather than downloading them. The Verge says AI coding of custom apps is slowly taking off. [s1]",
+          "The sources give no information on privacy, security or where the phone is sold, so buyers would need to check those points before deciding. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Agents are described on our pages as software that plans, uses tools and acts on its own. [b1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does the Violet Phone cost?",
+        "a": "The Verge reports that the Violet Phone is priced at $99."
+      },
+      {
+        "q": "What operating system does the Violet Phone run?",
+        "a": "According to The Verge, it ships with VioletOS, an open-source system that runs on the seL4 microkernel."
+      },
+      {
+        "q": "Where and when is the Violet Phone sold?",
+        "a": "The source material does not say where the phone is sold or when it ships."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Immortal Protocols présente le Violet Phone à 99 $, avec le système libre VioletOS",
+    "news": "Selon The Verge, Immortal Protocols a lancé le Violet Phone à 99 $, qui fonctionne avec VioletOS, un système libre, et invite ses propriétaires à créer leurs propres applications avec l'IA.",
+    "thirty": [
+      "Immortal Protocols fabrique un téléphone de 99 $, le Violet Phone.",
+      "Il fonctionne avec VioletOS, un système libre bâti sur le micronoyau seL4.",
+      "Seulement six applications sont préinstallées; les propriétaires doivent donc créer les leurs."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Selon The Verge, le Violet Phone d'Immortal Protocols coûte 99 $ et se veut une solution de rechange à iOS, à Android et à Linux.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Selon The Verge, le téléphone est livré avec six applications préinstallées, de Home et Ladybird Browser jusqu'à Settings. La liste complète figure dans l'article.",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Où le téléphone est en vente, et à quel prix final.",
+      "Dans quelle mesure les outils de «vibe coding» sont efficaces pour les personnes sans expérience en programmation.",
+      "Quand le téléphone sera livré aux acheteurs."
+    ],
+    "matters": "Les sources décrivent un téléphone à bas prix dont les propriétaires peuvent modifier et enrichir eux-mêmes les logiciels. Elles ne disent rien de ses performances ni de qui peut l'acheter.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Une entreprise appelée Immortal Protocols a conçu un téléphone à 99 $. Il contient très peu d'applications, car les propriétaires sont censés créer les leurs. [s1]",
+        "Le «vibe coding» consiste à dire à une IA ce qu'on veut et à la laisser écrire le programme. Le système du téléphone, VioletOS, est libre: son code est ouvert à quiconque veut le lire et le modifier. [s1]"
+      ],
+      "standard": [
+        "Selon The Verge, Immortal Protocols a présenté le Violet Phone, au prix de 99 $. Le média le décrit comme un téléphone dont presque tous les logiciels peuvent être créés par «vibe coding», c'est-à-dire en demandant à l'IA d'écrire ses propres applications. [s1]",
+        "Toujours selon The Verge, l'appareil se veut une solution de rechange aux systèmes établis comme iOS, Android et Linux. Il est livré avec VioletOS, un système libre qui repose sur le micronoyau seL4. [s1]",
+        "Seul The Verge est cité ici; aucun de ces détails n'est donc confirmé par un deuxième média. The Verge indique que les propriétaires peuvent bricoler le système d'exploitation et créer des applications de toutes pièces. [s1]",
+        "Le média ajoute que les propriétaires voudront donc y ajouter leurs propres logiciels. [s1]",
+        "L'extrait ne précise ni où le téléphone est vendu, ni quand il sera livré, ni la fiabilité des outils de programmation par IA. [s1]",
+        "Pour les lecteurs curieux des outils d'IA, l'article présente un appareil bon marché conçu pour qu'on fabrique ses applications plutôt que de les télécharger. The Verge affirme que la création d'applications sur mesure avec l'IA prend lentement son essor. [s1]",
+        "Les sources ne donnent aucune information sur la vie privée, la sécurité ou les lieux de vente. Les acheteurs devraient donc vérifier ces points avant de décider. [s1]",
+        "Nos pages décrivent les agents comme des logiciels qui planifient, utilisent des outils et agissent seuls. [b1]"
+      ],
+      "expert": [
+        "Selon The Verge, VioletOS repose sur le micronoyau seL4 et se positionne face à iOS, Android et Linux. [s1]",
+        "L'extrait ne donne aucune spécification matérielle ni de détails sur le fonctionnement de Violet Agent. [s1]"
+      ]
+    },
+    "seoTitle": "Violet Phone d'Immortal Protocols : téléphone libre à 99 $",
+    "dek": "Selon The Verge, le téléphone fonctionne avec VioletOS, un système libre reposant sur le micronoyau seL4, et invite ses propriétaires à créer leurs applications avec l'IA.",
+    "metaDescription": "Selon The Verge, le Violet Phone à 99 $ d'Immortal Protocols fonctionne avec VioletOS, libre, et permet de créer des applications avec l'IA. Source unique.",
+    "keywords": [
+      "violet phone",
+      "violetos",
+      "immortal protocols",
+      "téléphone libre",
+      "vibe coding"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Selon The Verge, Immortal Protocols a présenté le Violet Phone, au prix de 99 $. Le média le décrit comme un téléphone dont presque tous les logiciels peuvent être créés par «vibe coding», c'est-à-dire en demandant à l'IA d'écrire ses propres applications. [s1]",
+          "Toujours selon The Verge, l'appareil se veut une solution de rechange aux systèmes établis comme iOS, Android et Linux. Il est livré avec VioletOS, un système libre qui repose sur le micronoyau seL4. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Seul The Verge est cité ici; aucun de ces détails n'est donc confirmé par un deuxième média. The Verge indique que les propriétaires peuvent bricoler le système d'exploitation et créer des applications de toutes pièces. [s1]",
+          "Le média ajoute que les propriétaires voudront donc y ajouter leurs propres logiciels. [s1]",
+          "L'extrait ne précise ni où le téléphone est vendu, ni quand il sera livré, ni la fiabilité des outils de programmation par IA. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les lecteurs curieux des outils d'IA, l'article présente un appareil bon marché conçu pour qu'on fabrique ses applications plutôt que de les télécharger. The Verge affirme que la création d'applications sur mesure avec l'IA prend lentement son essor. [s1]",
+          "Les sources ne donnent aucune information sur la vie privée, la sécurité ou les lieux de vente. Les acheteurs devraient donc vérifier ces points avant de décider. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Nos pages décrivent les agents comme des logiciels qui planifient, utilisent des outils et agissent seuls. [b1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien coûte le Violet Phone?",
+        "a": "Selon The Verge, le Violet Phone est vendu 99 $."
+      },
+      {
+        "q": "Quel système d'exploitation fait tourner le Violet Phone?",
+        "a": "Selon The Verge, il est livré avec VioletOS, un système libre qui fonctionne sur le micronoyau seL4."
+      },
+      {
+        "q": "Où et quand le Violet Phone est-il vendu?",
+        "a": "Les sources ne précisent ni où le téléphone est vendu ni quand il sera livré."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 214,
+    "fr": 227
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T05:30:04.057Z",
+      "verdict": "done",
+      "notes": [
+        "231 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T05:30:21.945Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canada.",
+        "Too close to The Verge's wording (\"home ladybird browser bitchat violet agent locomo music and…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Verge's wording (\"home ladybird browser bitchat violet agent locomo music and…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 2 sentence(s) that still failed:",
+        "cut: \"The preinstalled set is Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music and Settings.\"",
+        "cut: \"The outlet names six preinstalled apps: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music and Settings.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T05:30:26.692Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline says the phone \"launches\" and the news field says \"released\", but the excerpt only says the phone is designed and ships with VioletOS. Use \"introduces\" or \"unveils\" to match the source.",
+        "The dek says owners must build \"the rest\" of their software. The excerpt is truncated and says only that owners will want to build apps. Soften to match.",
+        "\"Rather than downloading them\" in the matters section is an inference the excerpt does not state. Remove it or attribute it clearly.",
+        "The definition of open source is general explanation, not from the source. It is acceptable as plain-language context but could be marked as such."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-24T05:30:49.357Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: no reply",
+        "227 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T05:30:56.744Z",
+      "verdict": "done",
+      "notes": [
+        "en: Immortal Protocols Violet Phone: $99 open-source phone (54)",
+        "fr: Violet Phone d'Immortal Protocols : téléphone libre à 99 $ (58)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-24T05:30:59.982Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/orbit \"$99\""
+      ]
+    }
+  ]
+}
