@@ -41,6 +41,7 @@ jobs:
           npx tsx ../forms-test.ts
           npx tsx ../labels-test.ts
           npx tsx ../young-lab-test.ts
+          npx tsx ../editions-test.ts
           npx tsx run.ts --dry-run --store out/ci-fixture
       - name: Build the existing site
         run: npm run build

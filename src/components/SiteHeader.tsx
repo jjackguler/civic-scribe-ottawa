@@ -4,90 +4,20 @@ import { ChevronDown, Menu, Search, X } from "lucide-react";
 import { Logo } from "./Logo";
 import { useLocale } from "@/lib/locale-context";
 import { t } from "@/lib/i18n";
-import { DESKS, type SectionId } from "@/lib/news";
+import { DESKS } from "@/lib/news";
 import { SITE } from "@/lib/site";
 import { ThemeToggle } from "./Motion";
-import { STUDIO } from "@/lib/studio";
-import { LEDGER } from "@/lib/ledger";
-import { REALITY_CHECK } from "@/lib/reality-check";
-import { localePath } from "@/lib/seo";
+import { ABOUT, SECTIONS, sectionOf, type MenuItem } from "@/lib/sections";
+import { localePath, stripFr } from "@/lib/seo";
 import type { Bi } from "@/lib/i18n";
 
-type Item = { label: Bi; to: string; section?: SectionId; hash?: string };
+type Item = MenuItem;
 
-/**
- * The section bar (CNA-style: one row, every desk a tap away, swipeable on phones).
- * News desks first, then our own journalism, then learning.
- */
-// The Ledger joins the bar once it holds a record: an empty list as the first tab reads as an empty site.
-const BAR: Item[] = [
-  ...(LEDGER.length ? [{ label: { en: "The Ledger", fr: "Le registre" }, to: "/ledger" }] : []),
-  { label: { en: "Open Desk", fr: "Open Desk" }, to: "/open-desk" },
-  { label: { en: "Latest", fr: "En continu" }, to: "/news" },
-  { label: { en: "The week", fr: "La semaine" }, to: "/week" },
-  { label: { en: "Canada", fr: "Canada" }, to: "/canada" },
-  ...DESKS.filter(d => d.id !== "canada").map(d => ({ label: d.label, to: "/news" as const, section: d.id })),
-  ...(STUDIO.length ? [{ label: { en: "From our desk", fr: "Notre pupitre" }, to: "/desk" }] : []),
-  { label: { en: "Explained", fr: "Expliqué" }, to: "/dispatch" },
-  { label: { en: "Video", fr: "Vidéo" }, to: "/originals" },
-  { label: { en: "Learn AI", fr: "Apprendre l'IA" }, to: "/labs" },
-];
-
-/** The full menu, grouped the way readers look for things. */
-const GROUPS: { title: Bi; items: Item[] }[] = [
-  {
-    title: { en: "News", fr: "Actualités" },
-    items: [
-      ...(LEDGER.length ? [{ label: SITE.openDesk.ledger, to: "/ledger" }] : []),
-      ...(REALITY_CHECK.length ? [{ label: { en: "Viral Check: what's true", fr: "Vérif virale : le vrai du faux" }, to: "/reality-check" }] : []),
-      { label: { en: "What is Open Desk?", fr: "Qu'est-ce qu'Open Desk?" }, to: "/open-desk" },
-      { label: { en: "The Open Desk manifesto", fr: "Le manifeste Open Desk" }, to: "/manifesto" },
-      { label: { en: "Latest AI news", fr: "Dernières nouvelles" }, to: "/news" },
-      { label: { en: "The week in AI, robotics and tech", fr: "La semaine en IA, robotique et techno" }, to: "/week" },
-      { label: { en: "AI in Canada", fr: "L'IA au Canada" }, to: "/canada" },
-      { label: { en: "AI Ministry tracker", fr: "Suivi du ministère de l'IA" }, to: "/ministry" },
-      { label: { en: "Government", fr: "Gouvernement" }, to: "/government" },
-      ...DESKS.filter(d => d.id !== "canada").map(d => ({ label: d.label, to: "/news" as const, section: d.id })),
-    ],
-  },
-  {
-    title: { en: "Our journalism", fr: "Notre journalisme" },
-    items: [
-      ...(STUDIO.length ? [{ label: { en: "From our desk", fr: "De notre pupitre" }, to: "/desk" }] : []),
-      { label: { en: "Newsroom summaries", fr: "Résumés de la rédaction" }, to: "/dispatch" },
-      { label: { en: "Explainer videos", fr: "Vidéos explicatives" }, to: "/originals" },
-      { label: { en: "The Sir Jack Files", fr: "The Sir Jack Files" }, to: "/sir-jack" },
-      { label: { en: "Immersive journalism", fr: "Journalisme immersif" }, to: "/immersive" },
-      { label: { en: "Interviews", fr: "Entrevues" }, to: "/interviews" },
-      { label: { en: "Podcasts", fr: "Balados" }, to: "/listen" },
-      { label: { en: "Editor's desk", fr: "Mot de la rédaction" }, to: "/editor" },
-    ],
-  },
-  {
-    title: { en: "Learn and use", fr: "Apprendre et utiliser" },
-    items: [
-      { label: { en: "Learn AI (Labs)", fr: "Apprendre l'IA (Labs)" }, to: "/labs" },
-      { label: { en: "Beginner guides", fr: "Guides pour débuter" }, to: "/learn" },
-      { label: { en: "Glossary", fr: "Glossaire" }, to: "/glossary" },
-      { label: { en: "AI funding in Canada", fr: "Financement de l'IA au Canada" }, to: "/funding" },
-      { label: { en: "Tools worth trying", fr: "Outils à essayer" }, to: "/tools" },
-      { label: { en: "Made with AI", fr: "Fait avec l'IA" }, to: "/showcase" },
-      { label: { en: "The Brief app", fr: "L'application Le Brief" }, to: "/app" },
-      { label: { en: "Ask the Keeper", fr: "Demandez au Gardien" }, to: "/ask" },
-    ],
-  },
-  {
-    title: { en: "About us", fr: "À propos" },
-    items: [
-      { label: { en: "How we use AI", fr: "Comment nous utilisons l'IA" }, to: "/how-we-use-ai" },
-      { label: { en: "Standards (Open Desk protocol)", fr: "Normes (protocole Open Desk)" }, to: "/standards" },
-      { label: { en: "Corrections", fr: "Corrections" }, to: "/corrections" },
-      { label: { en: "About and ownership", fr: "À propos et propriété" }, to: "/about" },
-      { label: { en: "Newsletter", fr: "Infolettre" }, to: "/newsletter" },
-      { label: { en: "Send a tip", fr: "Envoyer un tuyau" }, to: "/tips" },
-      { label: { en: "Founding sponsors", fr: "Commanditaires fondateurs" }, to: "/advertise" },
-    ],
-  },
+/** Ears beside the name on the front page: three doors that are not the news. */
+const EARS: { to: string; img: string; name: Bi; line: Bi }[] = [
+  { to: "/ideas", img: "cave", name: { en: "Ideas", fr: "Idées" }, line: { en: "The first cave with no solitude in it", fr: "La première caverne sans solitude" } },
+  { to: "/back-page", img: "cat", name: { en: "The back page", fr: "La dernière page" }, line: { en: "Draw it, and it walks across the headline", fr: "Dessinez, et ça marche sur le titre" } },
+  { to: "/immersive", img: "pad-crawlerway-south", name: { en: "Places", fr: "Lieux" }, line: { en: "Fly from the whole world to one launch pad", fr: "Du monde entier jusqu'à un pas de tir" } },
 ];
 
 export function SiteHeader() {
@@ -117,17 +47,20 @@ export function SiteHeader() {
   }, [open, desks]);
   useEffect(() => { if (open) menuRef.current?.querySelector<HTMLElement>("a,button")?.focus(); }, [open]);
 
+  const path = stripFr(loc.pathname);
+  const home = path === "/";
+  const here = sectionOf(path);
   const isActive = (n: Item) =>
-    n.section ? loc.pathname === "/news" && currentSection === n.section
-      : n.to === "/news" ? loc.pathname === "/news" && !currentSection
-      : loc.pathname === n.to || loc.pathname.startsWith(n.to + "/");
+    n.section ? path === "/news" && currentSection === n.section
+      : n.to === "/news" ? path === "/news" && !currentSection
+      : path === n.to || path.startsWith(n.to + "/");
 
   const dateLine = new Date().toLocaleDateString(fr ? "fr-CA" : "en-CA", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "America/Toronto" });
 
   const L = ({ n, className, children }: { n: Item; className: string; children: ReactNode }) => (
     <Link to={n.to as never} search={(n.section ? { section: n.section } : undefined) as never} hash={n.hash} className={className} aria-current={isActive(n) ? "page" : undefined}>{children}</Link>
   );
-  const groups = young ? GROUPS.map(g => ({ ...g, items: g.items.filter(i => i.to !== "/ask") })) : GROUPS;
+  const groups = [...SECTIONS, ABOUT].map(g => (young ? { ...g, items: g.items.filter(i => i.to !== "/ask") } : g));
   const otherLang = localePath(loc.href, fr ? "en" : "fr");
 
   return (
@@ -150,6 +83,15 @@ export function SiteHeader() {
 
       {/* Masthead */}
       <header className="bg-paper">
+        {home && (
+          <nav aria-label={fr ? "À découvrir" : "Also inside"} className="container-mw">
+            <div className="ed-ears">
+              {EARS.map(e => (
+                <Link key={e.to} to={e.to as never}><img src={`/img/editions/${e.img}.webp`} alt="" width={62} height={62} /><span><b>{pick(e.name)}</b><span>{pick(e.line)}</span></span></Link>
+              ))}
+            </div>
+          </nav>
+        )}
         <div className="container-mw grid grid-cols-[auto_1fr_auto] items-center gap-3 py-3 sm:py-5">
           <div className="flex items-center gap-1">
             <button ref={menuBtn} onClick={() => setOpen(o => !o)} aria-expanded={open} aria-controls="site-menu" className="inline-flex items-center gap-2 h-11 px-2 -ml-2 rounded-[4px] font-semibold text-[0.9rem] hover:bg-ice">
@@ -162,10 +104,12 @@ export function SiteHeader() {
             </Link>
           </div>
           <div className="text-center min-w-0">
-            <Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="inline-block align-middle">
-              <span className="sm:hidden"><Logo compact /></span>
-              <span className="hidden sm:inline"><Logo masthead /></span>
-            </Link>
+            {!home && (
+              <Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="inline-block align-middle">
+                <span className="sm:hidden"><Logo compact /></span>
+                <span className="hidden sm:inline"><Logo masthead /></span>
+              </Link>
+            )}
             <p className="hidden md:block mt-1.5 font-serif italic text-[0.95rem] text-muted-ink">{SITE.openDesk.subtitle[locale].replace(/^./, c => c.toUpperCase())} · {fr ? "les promesses de l'IA, consignées et vérifiées" : "AI claims, recorded and tested"}</p>
           </div>
           <div className="flex justify-end">
@@ -174,17 +118,21 @@ export function SiteHeader() {
             </Link>
           </div>
         </div>
+        {/* The front page wears the name as wide as the paper. */}
+        {home && (
+          <div className="container-mw">
+            <Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="ed-plate">AI Broadsheet</Link>
+          </div>
+        )}
       </header>
 
       {/* Section bar: sticky, one row; scrolls sideways on phones. */}
       <nav aria-label={fr ? "Sections" : "Sections"} className="section-bar sticky top-0 z-40">
         <div className="container-mw relative">
           <ul className="flex items-stretch h-11 overflow-x-auto no-scrollbar -mx-2 sm:mx-0">
-            {BAR.map(n => (
-              <li key={pick(n.label)} className="shrink-0">
-                <L n={n} className="navlink relative h-full inline-flex items-center px-2.5 sm:px-3 text-[0.9rem] font-semibold whitespace-nowrap">
-                  {pick(n.label)}
-                </L>
+            {SECTIONS.map(s => (
+              <li key={s.id} className="shrink-0">
+                <Link to={s.to as never} aria-current={here === s.id ? "page" : undefined} className="navlink relative h-full inline-flex items-center px-3 sm:px-4 font-semibold whitespace-nowrap">{pick(s.label)}</Link>
               </li>
             ))}
             <li ref={desksRef} className="shrink-0 ml-auto hidden lg:block">
@@ -220,8 +168,8 @@ export function SiteHeader() {
             </div>
             <div className="grid gap-x-10 gap-y-8 py-8 sm:grid-cols-2 lg:grid-cols-4">
               {groups.map(g => (
-                <div key={g.title.en}>
-                  <p className="kicker border-b-2 border-ink pb-2 text-ink">{pick(g.title)}</p>
+                <div key={g.id}>
+                  <p className="ed-display border-b-2 border-ink pb-1 text-[2rem] leading-none text-ink">{pick(g.label)}</p>
                   <ul>
                     {g.items.map(n => (
                       <li key={pick(n.label)}><L n={n} className="block py-2.5 border-b border-line font-serif text-[1.1rem] hover:text-lake">{pick(n.label)}</L></li>

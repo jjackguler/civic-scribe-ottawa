@@ -1,5 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
+import { useRef } from "react";
+import { usePens } from "@/components/editions/Islands";
 import { PageShell } from "@/components/PageShell";
 import { EDITORIALS, formatDate } from "@/lib/editorials";
 import { useLocale } from "@/lib/locale-context";
@@ -43,6 +45,8 @@ function EditorialPage() {
   const slug = Route.useLoaderData();
   const e = EDITORIALS.find(x => x.slug === slug)!;
   const { locale, pick } = useLocale();
+  const paper = useRef<HTMLDivElement>(null);
+  usePens(paper, { id: `editor:${e.slug}:${locale}`, title: pick(e.title), select: "p" });
   return (
     <PageShell>
       <article className="container-mw pt-10">
@@ -54,7 +58,7 @@ function EditorialPage() {
           <h1 className="hl text-[2.4rem] sm:text-[3.2rem] leading-[1.02] mt-3">{pick(e.title)}</h1>
           <p className="dek text-[1.3rem] mt-4">{pick(e.dek)}</p>
           <p className="meta mt-5">{locale === "fr" ? "La rédaction" : "The editor"} · {formatDate(e.date, locale)}</p>
-          <div className="prose-mw mt-8">
+          <div className="prose-mw mt-8" ref={paper}>
             {e.body.map((p, i) => <p key={i}>{pick(p)}</p>)}
           </div>
         </div>

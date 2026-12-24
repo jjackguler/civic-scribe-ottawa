@@ -1,4 +1,4 @@
-import { DESKS } from "@/lib/news";
+import { SECTIONS } from "@/lib/sections";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
@@ -6,7 +6,6 @@ import { Logo } from "./Logo";
 import { useLocale } from "@/lib/locale-context";
 import { t } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
-import { STUDIO } from "@/lib/studio";
 import { editorMailto } from "@/lib/contact";
 
 export function SiteFooter() {
@@ -18,7 +17,7 @@ export function SiteFooter() {
   const link = "hover:underline underline-offset-4";
   const Col = ({ title, children }: { title: string; children: ReactNode }) => (
     <nav aria-label={title}>
-      <p className="text-[0.72rem] font-bold uppercase tracking-[0.08em] mb-3">{title}</p>
+      <p className="ed-display text-[1.5rem] leading-none mb-3">{title}</p>
       <ul className="grid gap-2 text-[0.92rem]">{children}</ul>
     </nav>
   );
@@ -41,36 +40,11 @@ export function SiteFooter() {
         </div>
 
         <div className="grid gap-10 py-10 grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
-          <Col title={fr ? "Actualités" : "News"}>
-            <li><Link to="/ledger" className={link}>{SITE.openDesk.ledger[locale]}</Link></li>
-            <li><Link to="/open-desk" className={link}>{fr ? "Qu'est-ce qu'Open Desk?" : "What is Open Desk?"}</Link></li>
-            <li><Link to="/manifesto" className={link}>{fr ? "Le manifeste Open Desk" : "The Open Desk manifesto"}</Link></li>
-            <li><Link to="/news" className={link}>{fr ? "En continu" : "Latest"}</Link></li>
-            <li><Link to="/canada" className={link}>{fr ? "L'IA au Canada" : "AI in Canada"}</Link></li>
-            {DESKS.filter(d => d.id !== "canada").map(d => (
-              <li key={d.id}><Link to="/news" search={{ section: d.id }} className={link}>{d.label[locale]}</Link></li>
-            ))}
-            <li><Link to="/ministry" className={link}>{t("trackerTitle", locale)}</Link></li>
-            <li><Link to="/government" className={link}>{t("government", locale)}</Link></li>
-          </Col>
-          <Col title={fr ? "Notre journalisme" : "Our journalism"}>
-            {STUDIO.length > 0 && <li><Link to="/desk" className={link}>{fr ? "De notre pupitre" : "From our desk"}</Link></li>}
-            <li><Link to="/dispatch" className={link}>{fr ? "Résumés de la rédaction" : "Newsroom summaries"}</Link></li>
-            <li><Link to="/originals" className={link}>{fr ? "Vidéos explicatives" : "Explainer videos"}</Link></li>
-            <li><Link to="/sir-jack" className={link}>The Sir Jack Files</Link></li>
-            <li><Link to="/immersive" className={link}>{fr ? "Journalisme immersif" : "Immersive journalism"}</Link></li>
-            <li><Link to="/interviews" className={link}>{fr ? "Entrevues" : "Interviews"}</Link></li>
-            <li><Link to="/listen" className={link}>{fr ? "Balados" : "Podcasts"}</Link></li>
-            <li><Link to="/editor" className={link}>{t("editorsDesk", locale)}</Link></li>
-          </Col>
-          <Col title={fr ? "Apprendre" : "Learn"}>
-            <li><Link to="/labs" className={link}>{fr ? "Apprendre l'IA" : "Learn AI"}</Link></li>
-            <li><Link to="/learn" className={link}>{fr ? "Guides" : "Guides"}</Link></li>
-            <li><Link to="/glossary" className={link}>{fr ? "Glossaire" : "Glossary"}</Link></li>
-            <li><Link to="/funding" className={link}>{fr ? "Financement de l'IA au Canada" : "AI funding in Canada"}</Link></li>
-            <li><Link to="/tools" className={link}>{t("tools", locale)}</Link></li>
-            <li><Link to="/app" search={{ story: undefined }} className={link}>{fr ? "L'application Le Brief" : "The Brief app"}</Link></li>
-          </Col>
+          {SECTIONS.map(g => (
+            <Col key={g.id} title={g.label[locale]}>
+              {g.items.map(i => <li key={`${i.to}${i.section ?? ""}`}><Link to={i.to as never} search={(i.section ? { section: i.section } : undefined) as never} className={link}>{i.label[locale]}</Link></li>)}
+            </Col>
+          ))}
           <Col title={fr ? "Confiance" : "Trust"}>
             <li><Link to="/how-we-use-ai" className={link}>{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link></li>
             <li><Link to="/standards" className={link}>{fr ? "Normes (protocole Open Desk)" : "Standards (Open Desk protocol)"}</Link></li>

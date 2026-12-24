@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { PageShell, PageIntro } from "@/components/PageShell";
+import { PageShell } from "@/components/PageShell";
+import { FilmLead, FilmPanels } from "@/components/editions/FilmLead";
 import { OriginalCard } from "@/components/Originals";
 import { getOriginalsFast, useOriginals } from "@/lib/originals";
 import { useLocale } from "@/lib/locale-context";
@@ -12,7 +13,7 @@ export const Route = createFileRoute("/originals")({
   head: ({ match, loaderData }) =>
     seoHead(match, {
       jsonLd: (_l, url) => [{ "@context": "https://schema.org", "@type": "ItemList", name: "AI Broadsheet Originals", itemListElement: (loaderData?.items ?? []).slice(0, 30).map((o, i) => ({ "@type": "ListItem", position: i + 1, item: videoLd(o, url, publisherRef) })) }],
-      title: { en: `Explainers: AI news in a minute — ${SITE.name}`, fr: `Explicatifs : l'actualité IA en une minute — ${SITE.name}` },
+      title: { en: `Watch: AI news films and explainers — ${SITE.name}`, fr: `À voir : films et explicatifs sur l'IA — ${SITE.name}` },
       description: {
         en: "Short video explainers of the day's biggest AI stories, written from the publishers' reporting and checked against it, with an AI voice or on-screen captions.",
         fr: "De courtes vidéos qui expliquent les grandes nouvelles en IA du jour, écrites à partir des reportages des éditeurs et vérifiées, avec une voix d'IA ou des sous-titres à l'écran.",
@@ -20,6 +21,9 @@ export const Route = createFileRoute("/originals")({
     }),
   component: OriginalsPage,
 });
+
+/** News first; The Sir Jack Files close the page as an archive (owner, 24 Dec 2026). */
+const SHELVES = [...ORIGINAL_SECTIONS.filter(s => s.id === "news"), ...ORIGINAL_SECTIONS.filter(s => s.id !== "news" && s.id !== "noir"), ...ORIGINAL_SECTIONS.filter(s => s.id === "noir")];
 
 function OriginalsPage() {
   const initial = Route.useLoaderData();
@@ -29,22 +33,18 @@ function OriginalsPage() {
   const items = data?.items ?? [];
   return (
     <PageShell>
-      <PageIntro
-        title={fr ? "Explicatifs" : "Explainers"}
-        dek={fr
-          ? "Les nouvelles en IA choisies par notre rédaction, expliquées en environ une minute, avec leurs sources."
-          : "AI stories selected by our newsroom, explained in about a minute, with their sources."}
-      />
+      <FilmLead />
+      <FilmPanels items={items} />
       <section className="container-mw mt-10">
         {items.length === 0 ? (
           <p className="font-serif text-[1.15rem] max-w-xl">{fr ? "Les premiers explicatifs arrivent bientôt." : "The first explainers are on their way."}</p>
         ) : (
-          ORIGINAL_SECTIONS.map(s => {
+          SHELVES.map(s => {
             const shelf = items.filter(o => originalSection(o) === s.id);
             if (!shelf.length) return null;
             return (
               <div key={s.id} id={s.id} className="mb-14 scroll-mt-24">
-                <h2 className="masthead-serif text-[1.8rem]">{fr ? s.fr : s.en}</h2>
+                <h2 className="masthead-serif text-[2.2rem] sm:text-[3rem] leading-none pt-3 border-t-[7px] border-ink">{s.id === "noir" && <span className="font-sans text-[0.9rem] font-bold tracking-normal align-middle mr-3">{fr ? "Archives" : "Archive"}</span>}{fr ? s.fr : s.en}</h2>
                 <p className="font-serif text-[1.05rem] text-muted-foreground mb-5">{fr ? s.dekFr : s.dekEn}
                   {s.id === "noir" && <> <Link to="/sir-jack" className="text-lake font-semibold hover:underline whitespace-nowrap">{fr ? "Ouvrir les dossiers →" : "Open the case files →"}</Link></>}
                 </p>

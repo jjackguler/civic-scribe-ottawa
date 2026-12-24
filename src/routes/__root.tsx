@@ -12,6 +12,8 @@ import { LocaleProvider } from "@/lib/locale-context";
 import { MobileRuntime } from "@/components/MobileApp";
 import mobileCss from "../mobile.css?url";
 import lookCss from "../look.css?url";
+import editionsCss from "../editions.css?url";
+import bodoni from "../fonts/bodoni-moda-latin-opsz-normal.woff2?url";
 import { SITE } from "@/lib/site";
 import { ADSENSE_CLIENT } from "@/lib/ads";
 import { isFrPath } from "@/lib/seo";
@@ -31,7 +33,7 @@ function NotFoundComponent() {
     ["/news", "Latest AI news", "Dernières nouvelles en IA"],
     ["/glossary", "AI glossary", "Glossaire de l'IA"],
     ["/guides", "Guides", "Guides"],
-    ["/labs", "Learn AI (Labs)", "Apprendre l'IA (Labs)"],
+    ["/labs", "Try it: AI Labs", "À essayer : les labos d'IA"],
     ["/search", "Search", "Rechercher"],
   ];
   return (
@@ -90,9 +92,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     links: [
       { rel: "preload", href: grotesk, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
       { rel: "preload", href: newsreader, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
+      { rel: "preload", href: bodoni, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: mobileCss },
       { rel: "stylesheet", href: lookCss },
+      { rel: "stylesheet", href: editionsCss },
       { rel: "manifest", href: "/manifest.webmanifest" },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png?v=ink-gold", sizes: "180x180" },

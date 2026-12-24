@@ -12,7 +12,7 @@
 import { AiBadge } from "./Trust";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, BookOpen, ExternalLink } from "lucide-react";
-import { useMemo, type ReactNode } from "react";
+import { useMemo, useRef, type ReactNode } from "react";
 import { useLocale } from "@/lib/locale-context";
 import { localePath } from "@/lib/seo";
 import { splitMarkers, stripMarkers, type DispatchSource } from "@/lib/dispatch";
@@ -22,6 +22,8 @@ import type { Locale } from "@/lib/i18n";
 import { topicImageFor } from "@/lib/topic-images";
 import { Photo, PhotoCredit } from "./look/Photo";
 import { FollowButton } from "./look/OpenQuestions";
+import { usePens } from "./editions/Islands";
+import { COVER_ART } from "@/lib/cover-art";
 import { ThirtySecondsPen } from "./look/ThirtySeconds";
 import { NewsroomGrid } from "./NewsroomLead";
 import { keepNames, listOutlets } from "./Dispatch";
@@ -177,8 +179,12 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
   const c = a[locale];
   const desk = deskOfSummary(a);
   const photo = topicImageFor(a.en.headline, `${a.en.dek ?? ""} ${a.en.news ?? ""}`, desk);
+  const drawn = COVER_ART[a.id];
   const open = openQuestionOf(a);
   const [depth, setDepth] = useDepth();
+  // Pens at the bottom of the screen: the story is paper (owner, 24 Dec 2026).
+  const paper = useRef<HTMLDivElement>(null);
+  usePens(paper, { id: `${a.id}:${locale}`, title: c.headline, select: ".nr-prose p", again: depth });
   const bySrc = useMemo(() => new Map(a.sources.map(s => [s.key, s])), [a]);
   const bg = useMemo(() => new Map(a.background.map(b => [b.key, { path: b.path, title: b.title[locale] }])), [a, locale]);
   const sources = [...a.sources].sort((x, y) => x.publishedAt.localeCompare(y.publishedAt));
@@ -229,9 +235,9 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
               {L.reportedBy} <a href="#sources">{listOutlets(outlets, locale)}</a>
             </p>
           </div>
-          <div className="lk-ph"><Photo image={photo} eager sizes="(max-width: 900px) 100vw, 50vw" /></div>
+          <div className={`lk-ph ${drawn ? "is-drawn" : ""}`}>{drawn ? <img src={drawn.src} width={drawn.width} height={drawn.height} alt={drawn.alt[locale]} fetchPriority="high" /> : <Photo image={photo} eager sizes="(max-width: 900px) 100vw, 50vw" />}</div>
         </div>
-        <div className="container-mw"><PhotoCredit image={photo} /></div>
+        <div className="container-mw">{drawn ? <p className="lk-cred">{drawn.label[locale]}.</p> : <PhotoCredit image={photo} />}</div>
       </header>
 
       <div className="container-mw pt-6 sm:pt-8">
@@ -253,7 +259,7 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
       </div>
 
       <div className="container-mw pt-12 sm:pt-14 grid gap-x-12 gap-y-12 lg:grid-cols-[minmax(0,1fr)_340px]">
-        <div className="min-w-0 max-w-[760px]">
+        <div ref={paper} className="min-w-0 max-w-[760px]">
           {a.format === "timeline" && <Timeline a={a} locale={locale} />}
           <section aria-labelledby="nr-story-h" className={a.format === "timeline" ? "mt-12" : ""}>
             <div className="flex flex-wrap items-end justify-between gap-4">

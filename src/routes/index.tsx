@@ -9,20 +9,18 @@ import { TrustBar } from "@/components/Trust";
 import { LedgerFront } from "@/components/Ledger";
 import { LEDGER } from "@/lib/ledger";
 import { GuidesBand } from "@/components/GuidesBand";
-import { ViralCheckBand } from "@/components/ViralCheckBand";
 import { WeekSheetBand } from "@/components/WeekSheet";
 import { EightyEight } from "@/components/EightyEight";
-import { SirJackBand } from "@/components/SirJackBand";
 import { StoryStack } from "@/components/look/StoryStack";
 import { YourPage } from "@/components/look/YourPage";
-import { DailyThree } from "@/components/look/DailyThree";
-import { OpenQuestionsBand } from "@/components/look/OpenQuestions";
 import { BigNumber } from "@/components/look/BigNumber";
-import { CanadaToday, LabAndLetter, MoreSummaries } from "@/components/look/Bands";
+import { CanadaToday, LabAndLetter } from "@/components/look/Bands";
+import { BackStrip, BookBox, Desks, FilmBand, FrontLead, MapTease, TheBrief } from "@/components/editions/Front";
+import { pickLead, readsRight } from "@/lib/cover-art";
 import { usePulse, getPulseFast, trendMatch } from "@/lib/pulse";
 import { useOriginals, getOriginalsFast } from "@/lib/originals";
 import { getDispatchesFast } from "@/lib/dispatch";
-import { getNewsroomFast, getOpenQuestionsFast, useNewsroom } from "@/lib/newsroom";
+import { getLeadTextFast, getNewsroomFast, getOpenQuestionsFast, useNewsroom } from "@/lib/newsroom";
 import { getDailyQuizFast } from "@/lib/youth";
 import {
   getFrontPageNews, useAiNews, byLocale, clusterStories, useRefinedClusters, isDeveloping, isBreaking, display,
@@ -37,12 +35,12 @@ export const Route = createFileRoute("/")({
   loader: async () => {
     // Secondary desks hydrate through their own hooks; none can delay first paint.
     // The newsroom gets longer than the rest: its stack is the first thing on the page.
-    const [news, pulse, originals, dispatches, newsroom, quiz, questions] = await Promise.all([
+    const [news, pulse, originals, dispatches, newsroom, quiz, questions, leadText] = await Promise.all([
       getFrontPageNews().catch(() => null), getPulseFast(150), getOriginalsFast(150),
-      getDispatchesFast(150), getNewsroomFast(500), getDailyQuizFast(150), getOpenQuestionsFast(400),
+      getDispatchesFast(150), getNewsroomFast(500), getDailyQuizFast(150), getOpenQuestionsFast(400), getLeadTextFast(500),
     ]);
     // Cards only: transcripts and full source lists stay out of the HTML (about 100 KB on 24 Nov 2026).
-    return { news, pulse, originals: slimOriginals(originals), dispatches, newsroom, quiz, questions };
+    return { news, pulse, originals: slimOriginals(originals), dispatches, newsroom, quiz, questions, leadText };
   },
   head: ({ match }) =>
     seoHead(match, {
@@ -58,7 +56,7 @@ export const Route = createFileRoute("/")({
 });
 
 function Home() {
-  const { news: initial, pulse: initialPulse, originals: initialOriginals, dispatches, newsroom, quiz, questions } = Route.useLoaderData();
+  const { news: initial, pulse: initialPulse, originals: initialOriginals, dispatches, newsroom, quiz, questions, leadText } = Route.useLoaderData();
   const { data: originals } = useOriginals(initialOriginals);
   const { data, isError } = useAiNews(initial);
   const { data: pulse } = usePulse(initialPulse);
@@ -81,15 +79,17 @@ function Home() {
     .sort((x, y) => y.score - x.score)
     .map(x => x.c);
 
-  const articles = nrData?.items ?? [];
+  const articles = (nrData?.items ?? []).filter(a => readsRight(a, locale));
   // Other outlets' events get one compact block lower on the page (owner, 10 Nov 2026: the front was drowning in them).
   const topClusters = ranked.slice(0, 5);
 
-  // Our summaries: eight in the stack, one on Canada further down, six more with photos.
-  const deck = articles.slice(0, 8);
-  const later = articles.slice(8);
+  // Our summaries: one leads, eight in the stack, one on Canada further down, five in The Brief.
+  const lead = pickLead(articles);
+  const rest = articles.filter(a => a.id !== lead?.story.id);
+  const deck = rest.slice(0, 8);
+  const later = rest.slice(8);
   const canadaLead = later.find(a => deskOfSummary(a) === "canada") ?? deck.find(a => deskOfSummary(a) === "canada");
-  const more = later.filter(a => a.id !== canadaLead?.id);
+  const brief = later.filter(a => a.id !== canadaLead?.id).slice(0, 5);
   const ownAll = [...(originals?.items ?? [])].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
   const loading = !data && !isError;
@@ -115,7 +115,14 @@ function Home() {
         </div>
       )}
 
-      {/* The front page is a stack of our newest summaries (owner, 23 Dec 2026: "Stack"). docs/look.md. */}
+      {/* The editions design (owner, 24 Dec 2026: "Taslağı kur"). docs/look.md. */}
+      {lead && (
+        <div className="ed"><div className="w"><div className="front">
+          <FrontLead lead={lead} text={leadText} />
+          <BookBox />
+        </div></div></div>
+      )}
+      <div className="mt-10"><BigNumber items={articles.filter(a => a.id !== lead?.story.id)} /></div>
       {deck.length > 0 ? (
         <StoryStack items={deck} />
       ) : (
@@ -124,13 +131,14 @@ function Home() {
         </section>
       )}
       <YourPage />
-      <div className="lk-wrap lk-band"><DailyThree initial={quiz} /></div>
-      <OpenQuestionsBand initial={questions} />
-      <BigNumber items={articles} />
-      <SirJackBand originals={ownAll} />
+      <div className="ed">
+        <TheBrief items={brief} />
+        <Desks quiz={quiz} questions={questions} />
+        <MapTease items={articles} />
+        <BackStrip />
+      </div>
       <CanadaToday lead={canadaLead} elsewhere={topClusters.map(c => ({ story: c.lead, outlets: c.sources }))} />
-      <ViralCheckBand />
-      <MoreSummaries items={more} />
+      <div className="ed"><FilmBand /></div>
 
       {/* 88 seconds (owner request, 10 Nov 2026): the AI day in 88 s, our newsroom first. */}
       <div className="lk-reel"><EightyEight initialNews={initial} initialNewsroom={newsroom} originals={ownAll} className="container-mw" /></div>

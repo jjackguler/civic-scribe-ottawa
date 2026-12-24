@@ -1,4 +1,8 @@
-# The bright look (23 Dec 2026)
+# The look of the site
+
+Two layers: the bright look (23 Dec 2026) and, on top of it, the editions design (24 Dec 2026, at the end of this file).
+
+## The bright look
 
 Chosen by the owner after four rounds of clickable previews: white page, orange, yellow and sky blue in
 big flat fields, black in between, and the **Stack** as the front page.
@@ -9,7 +13,7 @@ big flat fields, black in between, and the **Stack** as the front page.
 - Text on sun, sky and coral is ink. Orange with dots belongs to Sir Jack only.
 
 ## Black, each time in another shape
-A slanted field behind the stack, a tab on the Daily Three and "In 30 seconds", bars over what we don't
+A tab on the Daily Three and "In 30 seconds", bars over what we don't
 know yet, one number as big as the page, a heavy double rule over a section, the 88 seconds band, one
 black-and-white photo. Never two black fields touching.
 
@@ -32,3 +36,44 @@ Every topic photo needs two WebP copies beside the JPEG: `<id>-960.webp` and `<i
 ## Off the front page
 The video stage (videos are at /originals), the story bubbles (/today), the newsletter form (/newsletter)
 and the long Canada and "Elsewhere" lists (/canada, /news). Their components are still in the code.
+
+# The editions design (24 Dec 2026)
+
+Chosen by the owner after example pages in the spirit of award-winning weekend papers ("Taslağı kur").
+Principles taken from them, nothing copied: white paper and hairlines, one very large cut-paper picture with
+the text running around it, numbers as pictures, a different layout for each kind of story.
+
+**Voices.** Bodoni Moda (`--font-masthead`) for names and culture, League Gothic (`--font-poster`) for
+features and numbers, Newsreader to read, Schibsted Grotesk for the small print. Fonts are self-hosted (OFL).
+
+**Code.** `src/editions.css` (loaded after `look.css`; short class names only under `.ed`),
+`src/components/editions/` (React), `src/editions/` (framework-free: map, pen, crossword, cartoon; each
+loads only in the browser, only on its page). `scripts/editions-test.ts` runs in the production checks.
+
+**Seven sections** (`src/lib/sections.ts`): News, Canada, Checked, Ideas, Places, Watch, Try it. Every page
+of the site stays in the full menu and the footer under one of them. The Sir Jack Files are an archive at the
+end of Watch, not on the front page.
+
+## The front page dresses itself
+| Part | Where it comes from |
+|---|---|
+| Lead | `pickLead` (`src/lib/cover-art.ts`): a drawn cover up to five days old, else a story whose cover word is a number, else the newest story with its photo |
+| Box | one passage from the editor's book, labelled as his |
+| Number, Stack, desks | as in the table above; a percentage also shows as 100 small figures |
+| The Brief | five summaries after the stack |
+| Map | the first city each summary names (`src/lib/places.ts`) |
+| Skipped | a summary whose text is in the wrong language (`readsRight`) |
+
+A new drawn cover is a picture in `public/img/editions` (under 110 KB) plus one entry in `COVER_ART`.
+
+## New for readers
+- **Pens** at the bottom of story and opinion pages: highlight, write by hand, leave a note, erase, save the
+  marked lines as a picture. Two fingers scroll while writing. Marks stay in the browser (`aib-pen-v1:`).
+- **The back page** (`/back-page`): a crossword cut from the newest headlines (one grid a day, no hand edits) and
+  a drawing that gets eyes, legs and a line to say, walks across the headline and saves as a 7-second film.
+  Drawn and filmed in the browser: nothing is uploaded, no service is called, no credits.
+- **Places**: scroll and the camera flies from the world map to Pad 39B.
+
+## Films
+`public/films/vesuvius-scroll.mp4` opens Watch (32 s, drawn in code). Sources: Vesuvius Challenge, arXiv 2606.29085,
+Smithsonian Magazine; facts checked 22 Dec 2026. `PANELS` in `FilmLead.tsx` gives a film on the shelves a cut-paper panel.

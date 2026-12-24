@@ -41,32 +41,25 @@ function Bar({ width }: { width: number }) {
 
 const WIDTHS = [62, 84, 54, 73];
 
-export function OpenQuestionsBand({ initial }: { initial?: OpenQuestion[] | null }) {
+/** The list alone, for a narrow column (front page). */
+export function OpenQuestionsList({ initial, max = 4 }: { initial?: OpenQuestion[] | null; max?: number }) {
   const { locale } = useLocale();
   const fr = locale === "fr";
   const { data } = useOpenQuestions(initial);
-  const list = data ?? [];
-  if (list.length < 2) return null;
+  const list = (data ?? []).slice(0, max);
+  if (!list.length) return <p>{fr ? "Rien d'ouvert pour l'instant." : "Nothing is open right now."}</p>;
   return (
-    <section className="lk-open lk-band" aria-labelledby="lk-open-h">
-      <div className="lk-wrap">
-        <div className="lk-head">
-          <h2 id="lk-open-h" className="lk-h">{fr ? "On ne le sait pas encore" : "We don't know yet"}</h2>
-          <p>{fr ? "Ce que les sources ne disent pas. Suivez une question et elle reste en haut de votre une." : "What the sources don't say. Follow a question and it stays at the top of your front page."}</p>
-        </div>
-        <ul className="lk-qs">
-          {list.map((q, i) => (
-            <li key={q.id}>
-              <div>
-                <h3 className="lk-h">{q.text[locale]}</h3>
-                <Bar width={WIDTHS[i % WIDTHS.length]} />
-                <Link to="/article/$slug" params={{ slug: q.slug[locale] }}>{fr ? "Ce qu'on sait jusqu'ici" : "What we know so far"}</Link>
-              </div>
-              <FollowButton q={q} />
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
+    <ul className="lk-qs">
+      {list.map((q, i) => (
+        <li key={q.id}>
+          <div>
+            <h3 className="lk-h">{q.text[locale]}</h3>
+            <Bar width={WIDTHS[i % WIDTHS.length]} />
+            <Link to="/article/$slug" params={{ slug: q.slug[locale] }}>{fr ? "Ce qu'on sait jusqu'ici" : "What we know so far"}</Link>
+          </div>
+          <FollowButton q={q} />
+        </li>
+      ))}
+    </ul>
   );
 }

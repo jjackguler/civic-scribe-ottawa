@@ -11,7 +11,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { useQuery } from "@tanstack/react-query";
 import { z } from "zod";
-import { NEWSROOM_RAW, type NewsroomArticle, type NewsroomSummary } from "./newsroom-types";
+import { NEWSROOM_RAW, stripAllMarkers, type NewsroomArticle, type NewsroomSummary } from "./newsroom-types";
 
 import { ogImageFor } from "./og/url";
 import type { Locale } from "./i18n";
@@ -84,6 +84,41 @@ export function useOpenQuestions(initial?: OpenQuestion[] | null) {
     initialData: initial?.length ? initial : undefined,
     staleTime: 15 * 60_000,
   });
+}
+
+/** The front page's lead: its opening paragraphs, without the source markers (the story page has them). */
+export type LeadText = { id: string; en: string[]; fr: string[] };
+
+export function leadTextOf(a: Pick<NewsroomArticle, "id" | "en" | "fr">): LeadText {
+  const take = (c: NewsroomArticle["en"]) => {
+    const out: string[] = [];
+    let words = 0;
+    for (const p of c.sections.flatMap(s => (s.kind === "background" ? [] : s.paras))) {
+      const text = stripAllMarkers(p).trim();
+      if (!text) continue;
+      if (out.length >= 7 || words > 210) break;
+      out.push(text);
+      words += text.split(/\s+/).length;
+    }
+    return out;
+  };
+  return { id: a.id, en: take(a.en), fr: take(a.fr) };
+}
+
+export const getLeadText = createServerFn({ method: "GET" }).handler(async (): Promise<LeadText | null> => {
+  try {
+    const { articleById, newsroomState } = await import("./newsroom.server");
+    const { pickLead } = await import("./cover-art");
+    const lead = pickLead((await newsroomState()).items.slice(0, 30));
+    const a = lead && (await articleById(lead.story.id));
+    return a ? leadTextOf(a) : null;
+  } catch {
+    return null;
+  }
+});
+
+export async function getLeadTextFast(ms = 500): Promise<LeadText | null> {
+  return Promise.race([getLeadText().catch(() => null), new Promise<null>(r => setTimeout(() => r(null), ms))]);
 }
 
 /** For route loaders: never hold the page for long. */
