@@ -124,36 +124,3 @@ const TELLS: [Face, RegExp][] = [
 export function faceFor(headline: string): Face {
   return TELLS.find(([, re]) => re.test(headline))?.[0] ?? "wood";
 }
-
-/** The name of the paper across the page. Its letters give way to the pointer and close up behind it; the line stays full. */
-export function plateHtml(name: string): string {
-  const size = r(setLines("wood", [name], 40)[0].size), w = plateWidths(name, null, size);
-  return `<span class="pl" style="font-size:${size}cqw" aria-hidden="true">${[...name].map((ch, i) => (ch === " " ? `<i class="is-sp"> </i>` : `<i style="font-stretch:${w[i].toFixed(1)}%">${esc(ch)}</i>`)).join("")}</span>`;
-}
-/** The widths of the letters with the pointer at `at` (0 to 1 along the line), or at rest with null. They always add up to the same line. */
-export function plateWidths(name: string, at: number | null, size: number): number[] {
-  const chars = [...name], n = chars.length;
-  const want = chars.map((_, i) => (at === null ? 1 + 0.42 * Math.cos((i / (n - 1)) * Math.PI * 4) : 0.55 + 1.6 * Math.exp(-(((i + 0.5) / n - at) ** 2) / 0.012)));
-  let lo = 20, hi = 260;
-  const set = (base: number) => want.map(w => Math.max(50, Math.min(150, base * w)));
-  for (let k = 0; k < 22; k++) { const mid = (lo + hi) / 2, w = set(mid); if (chars.reduce((a, ch, i) => a + advance("wood", ch, w[i]), 0) * size < 98.6) lo = mid; else hi = mid; }
-  return set((lo + hi) / 2);
-}
-/** `el` holds plateHtml. Moves nothing when the reader asked for less motion. */
-export function wakePlate(el: HTMLElement, name: string): () => void {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return () => {};
-  const line = el.querySelector<HTMLElement>(".pl"), letters = [...el.querySelectorAll<HTMLElement>(".pl i")], size = parseFloat(line?.style.fontSize ?? "");
-  if (!line || !letters.length || !size) return () => {};
-  const rest = plateWidths(name, null, size), now = [...rest];
-  let goal = rest, raf = 0;
-  const step = () => {
-    let far = 0;
-    now.forEach((w, i) => { const d = goal[i] - w; far = Math.max(far, Math.abs(d)); now[i] = w + d * 0.2; letters[i].style.fontStretch = `${now[i].toFixed(1)}%`; });
-    raf = far > 0.4 ? requestAnimationFrame(step) : 0;
-  };
-  const go = (g: number[]) => { goal = g; if (!raf) raf = requestAnimationFrame(step); };
-  const move = (e: PointerEvent) => { const b = line.getBoundingClientRect(); go(plateWidths(name, (e.clientX - b.left) / b.width, size)); };
-  const leave = () => go(rest);
-  el.addEventListener("pointermove", move); el.addEventListener("pointerleave", leave);
-  return () => { cancelAnimationFrame(raf); el.removeEventListener("pointermove", move); el.removeEventListener("pointerleave", leave); };
-}

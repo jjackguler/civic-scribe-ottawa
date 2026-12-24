@@ -8,20 +8,11 @@ import { DESKS } from "@/lib/news";
 import { SITE } from "@/lib/site";
 import { ThemeToggle } from "./Motion";
 import { HEADS } from "@/lib/new-cave";
-import { plateHtml, wakePlate } from "@/editions/type";
 import { ABOUT, SECTIONS, sectionOf, type MenuItem } from "@/lib/sections";
 import { localePath, stripFr } from "@/lib/seo";
 import type { Bi } from "@/lib/i18n";
 
 type Item = MenuItem;
-
-const NAME = "AI Broadsheet", PLATE = { __html: plateHtml(NAME) };
-/** The name across the front page. The letters widen under the pointer (src/editions/type.ts). */
-function Plate() {
-  const ref = useRef<HTMLSpanElement>(null);
-  useEffect(() => (ref.current ? wakePlate(ref.current, NAME) : undefined), []);
-  return <span ref={ref} className="block" dangerouslySetInnerHTML={PLATE} />;
-}
 
 /** Ears beside the name on the front page: three doors that are not the news. */
 const EARS: { to: string; img: string; name: Bi; line: Bi }[] = [
@@ -131,7 +122,7 @@ export function SiteHeader() {
         {/* The front page wears the name as wide as the paper. */}
         {home && (
           <div className="container-mw">
-            <Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="ed-plate"><Plate /></Link>
+            <div className="ed-plate-w"><Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="ed-plate">AI Broadsheet</Link></div>
           </div>
         )}
       </header>

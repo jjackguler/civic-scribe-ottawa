@@ -12,6 +12,7 @@
 /* 1. Cut from the full families to Latin letters; all are under the Open Font License (src/fonts/OFL-*.txt).
    The names are ours because the files are ours: they are not the whole families. */
 @font-face { font-family: "AIB Wood"; font-style: normal; font-weight: 400 900; font-stretch: 50% 150%; font-display: swap; src: url("./fonts/wood.woff2") format("woff2"); }
+@font-face { font-family: "AIB Nameplate"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/nameplate.woff2") format("woff2"); }
 @font-face { font-family: "AIB Poster"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/poster.woff2") format("woff2"); }
 @font-face { font-family: "AIB Talk"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/talk.woff2") format("woff2"); }
 @font-face { font-family: "AIB Price"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/price.woff2") format("woff2"); }
@@ -23,6 +24,7 @@
 :root {
   --font-wood: "AIB Wood", Impact, "Arial Black", sans-serif; --font-talk: "AIB Talk", var(--font-wood); --font-price: "AIB Price", var(--font-wood);
   --font-lock: "AIB Lock", var(--font-wood); --font-gothic: "AIB Gothic", var(--font-masthead); --font-melt: "AIB Melt", var(--font-wood);
+  --font-plate: "AIB Nameplate", var(--font-masthead); --plate-size: 15.1cqw;
   --font-poster: "AIB Poster", Impact, "Arial Narrow Bold", sans-serif;
   --paper: #eae7de; --surface: #f4f2eb; --sheet: #f6f4ed; --sheet-t: #14171a; --ice: #dedbd0; --line: #cac6b9; --muted-ink: #4b5158; --lake: #0a4f7c;
   --sky: #bcd8ee; --sun-f: #fbcb35; --sun-t: #14171a; --sky-f: #bcd8ee; --sky-t: #14171a; --coral-f: #ff7a5e; --coral-t: #14171a;
@@ -107,11 +109,10 @@
 .cv-h:has(.wt) a:hover .wt { color: color-mix(in srgb, currentColor 78%, var(--coral)); }
 .lk-art h1.lk-h:has(.wt) { font-size: 16px; line-height: 1; letter-spacing: 0; max-width: 700px; }
 @media print { .wt-w, .wt-n { display: none; } .wt .sr-only { position: static; width: auto; height: auto; clip: auto; overflow: visible; font: 400 30px/1.1 var(--font-masthead); white-space: normal; } }
-/* the name across the front page, one letter at a time */
-.ed-plate:has(.pl) { container-type: inline-size; padding: .2em 0 .24em; font-size: 40px; cursor: default; }
-.pl { display: flex; justify-content: space-between; font-family: var(--font-wood); font-weight: 400; line-height: .74; letter-spacing: 0; font-kerning: none; }
-.pl i { font-style: normal; } .pl .is-sp { width: .16em; }
-.brand-wordmark { font-family: var(--font-wood); font-weight: 400; font-stretch: 92%; letter-spacing: -.005em; font-size: .86em; }
+/* The name: Newsreader at its heaviest, cut for text sizes so that no stroke goes thin. The line fills the page. */
+.ed-plate-w { container-type: inline-size; }
+.ed-plate { font: 400 40px/.9 var(--font-plate); font-size: var(--plate-size); letter-spacing: -.02em; font-kerning: normal; padding: .02em 0 .1em; }
+.brand-wordmark { font-family: var(--font-plate); font-weight: 400; letter-spacing: -.015em; }
 /* each section has its own letter */
 .ed .i1 h1, .ed .i3 h2, .ed .i2 h2, .ed .ach, .ed.psg h2, .ed .bxh, .ed .opin h2 { font-family: var(--font-gothic); letter-spacing: 0; }
 .ed .title, .ed .bkh h2, .ed-fun-h, .ed .bkstrip h2 { font-family: var(--font-talk); letter-spacing: -.01em; }
