@@ -60,7 +60,7 @@ export function ClaimCheck() {
         <RoundDots total={CLAIM_CASES.length} at={i} results={results} />
         <article key={c.id} className="yl-card yl-deal yl-tone-sky p-5 sm:p-7 mt-4">
           <div className="flex items-start gap-4">
-            <span className="grid place-items-center h-16 w-16 shrink-0 rounded-[18px] bg-white border-[3px] border-ink"><Icon className="h-8 w-8" aria-hidden="true" /></span>
+            <span className="grid place-items-center h-16 w-16 shrink-0 rounded-[18px] bg-white border-2 border-ink"><Icon className="h-8 w-8" aria-hidden="true" /></span>
             <div className="min-w-0">
               <p className="font-extrabold text-[0.95rem]">{pick(c.who)}</p>
               <p ref={claimRef} tabIndex={-1} className="mt-1 text-[1.2rem] sm:text-[1.35rem] leading-snug font-bold outline-none">{pick(c.claim)}</p>
@@ -84,7 +84,7 @@ export function ClaimCheck() {
           </div>
         ) : (
           <div className="yl-card yl-deal bg-white p-5 sm:p-6 mt-6" aria-live="polite">
-            <p className={`inline-flex items-center gap-2 rounded-full border-[3px] border-ink px-3 py-1 font-extrabold ${right ? "yl-tone-mint" : "yl-tone-sun"}`}>
+            <p className={`inline-flex items-center gap-2 rounded-full border-2 border-ink px-3 py-1 font-extrabold ${right ? "yl-tone-mint" : "yl-tone-sun"}`}>
               {right ? <Check className="h-5 w-5" aria-hidden="true" /> : <HelpCircle className="h-5 w-5" aria-hidden="true" />}
               {right ? t("Good call!", "Bien vu!") : t(`We'd say: ${CLAIM_LABEL[c.verdict].en}`, `On dirait : ${CLAIM_LABEL[c.verdict].fr}`)}
             </p>

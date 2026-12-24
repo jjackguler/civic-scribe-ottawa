@@ -4,7 +4,9 @@
  * An editor's page, not advertising: the page says plainly that the editor wrote the book,
  * shows only facts from the book's own listing (no ratings, no reviews, no superlatives), and
  * is linked from the footer, /about and /editor, and from Labs (owner decision, 23 Nov 2026:
- * "From the editor's shelf" on /labs and /labs/canada-field-guide). Never from the news pages.
+ * "From the editor's shelf" on /labs and /labs/canada-field-guide). Since 24 Dec 2026 the owner also
+ * wants it on the front page, in one box that says whose book it is, and as the opening of /ideas.
+ * News stories themselves still never link to it.
  */
 import type { Bi } from "./i18n";
 

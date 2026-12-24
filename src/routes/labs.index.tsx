@@ -1,19 +1,16 @@
 import { useMemo, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, ArrowUpRight, Award } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Award } from "lucide-react";
 import { PageShell } from "@/components/PageShell";
 import { ContinueCard, FrenchTag, LengthLabel, LessonOne, PathPicker, PriceTag, ProviderTag, RouteMap, ofText } from "@/components/Labs";
-import { YoungLabCard } from "@/components/YoungLab";
-import { EPISODES, SERIES } from "@/lib/history-series";
-import { FIELD_GUIDE } from "@/lib/canada-field-guide";
-import { FIELD_TRIPS } from "@/lib/field-trips";
-import { BODY_LAB, ORGANS } from "@/lib/body-lab";
+import { LabBubbles, Playground } from "@/components/labs/Playground";
+import { PocketGuesser } from "@/components/labs/PocketGuesser";
 import { BookShelf } from "@/components/BookShelf";
 import { useLocale } from "@/lib/locale-context";
 import { SITE } from "@/lib/site";
 import { seoHead, absUrl, publisherRef } from "@/lib/seo";
 import {
-  COURSES, FORMAT_LABEL, LABS_CHECKED, LABS_STATS, LEVEL_LABEL, PATHS, PROVIDERS,
+  COURSES, FORMAT_LABEL, LABS_CHECKED, LABS_STATS, LEVEL_LABEL, PATHS,
   fmtMinutes, pathMinutes, pathProviders, providerName, requiredSteps, stepView,
   type Level, type ProviderId,
 } from "@/lib/labs";
@@ -56,164 +53,74 @@ export const Route = createFileRoute("/labs/")({
 });
 
 function LabsPage() {
-  const { locale, pick } = useLocale();
+  const { locale } = useLocale();
   const fr = locale === "fr";
   const [picked, setPicked] = useState<string | undefined>();
 
   return (
     <PageShell>
-      {/* Hero: the route from beginner to builder */}
-      <section className="bg-night text-white">
-        <div className="container-mw pt-10 pb-12 sm:pt-14 sm:pb-16">
-          <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-8">
-              <p className="text-[0.9rem] font-semibold text-brass">
-                AI Broadsheet Labs <span className="text-white/50">·</span> <span className="text-white/70">{fr ? "gratuit, bilingue, vérifié le 9 octobre 2026" : "free, bilingual, checked 9 October 2026"}</span>
-              </p>
-              <h1 className="masthead-serif text-[2.6rem] sm:text-[3.6rem] lg:text-[4.2rem] leading-[0.98] mt-3 max-w-[16ch]">
-                {fr ? <>De « Qu'est-ce que l'IA? » à <span className="text-signal">créer avec elle</span>.</> : <>From “What is AI?” to <span className="text-signal">building with it</span>.</>}
-              </h1>
-              <p className="font-serif text-[1.15rem] sm:text-[1.3rem] leading-relaxed text-white/75 mt-5 max-w-[42rem]">
-                {fr
-                  ? "Les entreprises qui construisent l'IA offrent leurs propres cours gratuits. Nous les avons suivis, triés et mis en ordre, avec nos vidéos et guides entre les deux. Pas besoin de compte ici : votre progression reste sur cet appareil."
-                  : "The companies building AI publish their own free courses. We went through them, sorted them and put them in order, with our own videos and guides in between. No account needed here: your progress stays on this device."}
-              </p>
+      <div className="lab">
+        <section className="container-mw lab-hero">
+          <div className="lab-lead">
+            <p className="font-bold">{fr ? "AI Broadsheet Labs, gratuit et bilingue" : "AI Broadsheet Labs, free and bilingual"}</p>
+            <h1 className="lab-h">{fr ? "Jouez avec l'IA jusqu'à la comprendre" : "Play with AI until you get it"}</h1>
+            <p className="lab-lead-dek">
+              {fr
+                ? `Des labos à manipuler, puis ${LABS_STATS.paths} parcours qui mettent en ordre les cours gratuits d'Anthropic, d'OpenAI, de Google, de Microsoft et d'autres. Pas de compte : votre progression reste sur cet appareil.`
+                : `Labs you can get your hands on, then ${LABS_STATS.paths} paths that put the free courses from Anthropic, OpenAI, Google, Microsoft and others in order. No account: your progress stays on this device.`}
+            </p>
+            <div className="flex flex-wrap gap-3 mt-6">
+              <a href="#play" className="lab-pill is-full">{fr ? "Trouver un labo" : "Find a lab"} <ArrowDown className="h-5 w-5" aria-hidden="true" /></a>
+              <a href="#start" className="lab-pill">{fr ? "Par où commencer?" : "Where should I start?"}</a>
             </div>
-            <div className="lg:col-span-4">
-              <ContinueCard fallback={<LessonOne />} />
+            <div className="mt-auto pt-8"><ContinueCard tone="paper" fallback={<LessonOne tone="paper" />} /></div>
+          </div>
+          <PocketGuesser />
+        </section>
+
+        <LabBubbles />
+        <Playground />
+
+        <section id="start" className="lab-band lab-sky scroll-mt-20">
+          <div className="container-mw"><PathPicker onPick={setPicked} /></div>
+        </section>
+
+        <section className="lab-band !pb-0" aria-labelledby="route-title">
+          <div className="container-mw">
+            <div className="lab-head">
+              <h2 id="route-title" className="lab-h">{fr ? "De débutant à créateur" : "From beginner to builder"}</h2>
+              <p>{fr ? `${LABS_STATS.courses} cours et guides de ${LABS_STATS.providers} fournisseurs, dont ${LABS_STATS.french} offerts en français. Vérifiés le 9 octobre 2026.` : `${LABS_STATS.courses} courses and guides from ${LABS_STATS.providers} providers, ${LABS_STATS.french} of them available in French. Checked 9 October 2026.`}</p>
             </div>
+            <RouteMap tone="paper" highlight={picked} />
           </div>
-
-          <dl className="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-px bg-white/15 border-y border-white/15">
-            {[
-              [LABS_STATS.paths, fr ? "parcours" : "paths"],
-              [LABS_STATS.courses, fr ? "cours et guides externes" : "outside courses and guides"],
-              [LABS_STATS.providers, fr ? "fournisseurs, plus nous" : "providers, plus us"],
-              [LABS_STATS.french, fr ? "offerts en français" : "available in French"],
-            ].map(([n, label]) => (
-              <div key={String(label)} className="bg-night py-4 px-3 sm:px-4 flex flex-col-reverse">
-                <dt className="text-[0.85rem] text-white/70 mt-1">{label}</dt>
-                <dd className="masthead-serif text-signal text-[2.2rem] leading-none tabular-nums">{n}</dd>
-              </div>
-            ))}
-          </dl>
-
-          <div className="mt-10">
-            <RouteMap highlight={picked} />
-          </div>
-        </div>
-      </section>
-
-      {/* Path picker */}
-      <section id="start" className="container-mw scroll-mt-20">
-        <div className="py-12 sm:py-16">
-          <PathPicker onPick={setPicked} />
-        </div>
-      </section>
-
-      {/* Young Lab: the youth wing */}
-      <section className="container-mw" aria-label={fr ? "Jeune Labo, pour les 8 à 17 ans" : "Young Lab, for ages 8 to 17"}>
-        <YoungLabCard />
-      </section>
-
-      {/* Series: History, rebuilt by AI */}
-      <section className="container-mw mt-6" aria-label={pick(SERIES.title)}>
-        <Link to="/labs/history" className="group grid gap-5 rounded-[10px] bg-night text-white p-5 sm:p-7 sm:grid-cols-[220px_1fr_auto] sm:items-center">
-          <img src={EPISODES[0].poster} alt="" width="640" height="360" loading="lazy" decoding="async" className="w-full sm:w-[220px] aspect-video object-cover rounded-[6px]" />
-          <span className="min-w-0">
-            <span className="block text-[0.9rem] font-semibold text-brass">{fr ? "Nouvelle série · générée par IA, vérifiée par la rédaction" : "New series · made with AI, checked by the newsroom"}</span>
-            <span className="block masthead-serif text-[1.8rem] sm:text-[2.1rem] leading-[1.05] mt-1">{pick(SERIES.title)}</span>
-            <span className="block mt-2 text-[1.02rem] leading-relaxed text-white/80">{fr ? `Épisode 1 : ${EPISODES[0].title.fr}.` : `Episode 1: ${EPISODES[0].title.en}.`}</span>
-          </span>
-          <span className="justify-self-start inline-flex items-center gap-2 rounded-[5px] bg-signal text-signal-ink font-bold px-4 py-2.5">{fr ? "Voir la série" : "See the series"} <ArrowRight className="h-5 w-5" aria-hidden="true" /></span>
-        </Link>
-      </section>
-
-      {/* Series: Body Lab */}
-      <section className="container-mw mt-6" aria-label={pick(BODY_LAB.title)}>
-        <Link to="/labs/body" className="group grid gap-5 rounded-[10px] bg-night text-white p-5 sm:p-7 sm:grid-cols-[220px_1fr_auto] sm:items-center">
-          <img src={ORGANS[2].thumb} alt="" width="640" height="360" loading="lazy" decoding="async" className="w-full sm:w-[220px] aspect-video object-cover rounded-[6px]" />
-          <span className="min-w-0">
-            <span className="block text-[0.9rem] font-semibold text-brass">{fr ? "Nouveau · six labos interactifs" : "New · six interactive labs"}</span>
-            <span className="block masthead-serif text-[1.8rem] sm:text-[2.1rem] leading-[1.05] mt-1">{pick(BODY_LAB.title)}</span>
-            <span className="block mt-2 text-[1.02rem] leading-relaxed text-white/80">{fr ? "Le bout du doigt, l'œil, le cœur en 3D, l'oreille, la langue et le genou : ouvrez-les, faites bouger les curseurs." : "The fingertip, the eye, a 3D heart, the ear, the tongue and the knee: open them up and move the sliders."}</span>
-          </span>
-          <span className="justify-self-start inline-flex items-center gap-2 rounded-[5px] bg-signal text-signal-ink font-bold px-4 py-2.5">{fr ? "Ouvrir" : "Open"} <ArrowRight className="h-5 w-5" aria-hidden="true" /></span>
-        </Link>
-      </section>
-
-      {/* Playable lesson: Canada Field Guide */}
-      <section className="container-mw mt-6" aria-label={pick(FIELD_GUIDE.title)}>
-        <Link to="/labs/canada-field-guide" className="group grid gap-5 rounded-[10px] border-2 border-night p-5 sm:p-7 sm:grid-cols-[220px_1fr_auto] sm:items-center hover:bg-ice transition-colors">
-          <img src="/labs/canada-field-guide/snowshoes.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" className="w-full sm:w-[220px] aspect-video object-cover rounded-[6px]" />
-          <span className="min-w-0">
-            <span className="block text-[0.9rem] font-semibold text-brass-ink">{fr ? "Nouveau · leçon jouable créée avec l'IA" : "New · a playable lesson made with AI"}</span>
-            <span className="block masthead-serif text-[1.8rem] sm:text-[2.1rem] leading-[1.05] mt-1">{pick(FIELD_GUIDE.title)}</span>
-            <span className="block mt-2 text-[1.02rem] leading-relaxed text-muted-ink">{fr ? "Neuf cartes, trois ailes, un quiz et un passeport à tampons. Innovations autochtones, inventions canadiennes et dinosaures de l'Alberta." : "Nine cards, three wings, a quiz and a stamp passport. Indigenous innovations, Canadian inventions and Alberta's dinosaurs."}</span>
-          </span>
-          <span className="justify-self-start inline-flex items-center gap-2 rounded-[5px] bg-signal text-signal-ink font-bold px-4 py-2.5">{fr ? "Jouer" : "Play"} <ArrowRight className="h-5 w-5" aria-hidden="true" /></span>
-        </Link>
-      </section>
-
-      {/* Playable lessons made with a world model */}
-      <section className="container-mw mt-6" aria-label={fr ? "Sorties scientifiques IA et jeux de classe" : "AI Field Trips and classroom games"}>
-        <div className="grid gap-5 md:grid-cols-3">
-          {[
-            {
-              to: "/labs/field-trips" as const,
-              kicker: fr ? "Nouveau · 3 leçons jouables" : "New · 3 playable lessons",
-              title: pick(FIELD_TRIPS.title),
-              body: fr ? "Mars, le monde des fourmis et des abeilles, le port d'Archimède. Bâties dans Genie 4, vérifiées par la rédaction, avec les erreurs de la machine à repérer." : "Mars, the world of ants and bees, Archimedes' harbour. Built in Genie 4, checked by the newsroom, with the machine's mistakes to spot.",
-            },
-            {
-              to: "/labs/world-model" as const,
-              kicker: fr ? "Nouveau · explication interactive" : "New · interactive explainer",
-              title: fr ? "Dans un modèle de monde" : "Inside a world model",
-              body: fr ? "Tournez-vous dans un petit monde généré et voyez pourquoi une IA oublie ce qui est derrière vous." : "Turn around in a tiny generated world and see why an AI forgets what is behind you.",
-            },
-            {
-              to: "/labs/teach-the-machine" as const,
-              kicker: fr ? "Nouveau · jeu de classe, 30 min" : "New · classroom game, 30 min",
-              title: fr ? "Apprenez à la machine" : "Teach the machine",
-              body: fr ? "Flotte ou coule? Donnez des exemples à une petite IA, regardez-la se tromper, puis trouvez la règle." : "Float or sink? Give a tiny AI examples, watch it get things wrong, then find the rule.",
-            },
-          ].map(c => (
-            <Link key={c.to} to={c.to} className="group flex flex-col rounded-[10px] border-2 border-night p-5 sm:p-6 hover:bg-ice transition-colors">
-              <span className="block text-[0.9rem] font-semibold text-brass-ink">{c.kicker}</span>
-              <span className="block masthead-serif text-[1.6rem] leading-[1.08] mt-1">{c.title}</span>
-              <span className="block mt-2 text-[1rem] leading-relaxed text-muted-ink flex-1">{c.body}</span>
-              <span className="mt-4 inline-flex items-center gap-2 font-bold text-lake">{fr ? "Ouvrir" : "Open"} <ArrowRight className="h-5 w-5" aria-hidden="true" /></span>
-            </Link>
-          ))}
-        </div>
-      </section>
+        </section>
 
       <PathsIndex />
       <Catalogue />
 
       {/* How we chose */}
-      <section className="container-mw mt-16">
-        <div className="relative pt-3 border-t-[3px] border-night">
-          <span className="absolute left-0 -top-[3px] h-[3px] w-14 bg-signal" aria-hidden="true" />
-          <h2 className="masthead-serif text-[1.75rem] sm:text-[2.05rem]">{fr ? "Comment nous avons choisi" : "How we chose"}</h2>
+      <section className="lab-band lab-sun mt-16"><div className="container-mw">
+        <div className="relative">
+          <h2 className="lab-h">{fr ? "Comment nous avons choisi" : "How we chose"}</h2>
           <div className="mt-5 grid gap-8 md:grid-cols-3 font-serif text-[1.05rem] leading-relaxed">
             <p><strong className="font-sans">{fr ? "Les sources officielles d'abord. " : "Official sources first. "}</strong>{fr ? "Chaque cours vient de l'entreprise ou de l'organisme qui le publie : Anthropic, OpenAI, Google, Microsoft, des universités et des organismes canadiens. Les résumés sont les nôtres." : "Every course comes from the company or organization that publishes it: Anthropic, OpenAI, Google, Microsoft, universities and Canadian non-profits. The summaries are ours."}</p>
             <p><strong className="font-sans">{fr ? "Gratuit, sauf mention. " : "Free unless marked. "}</strong>{fr ? "Les étapes obligatoires sont gratuites. Quelques cours payants figurent en option, toujours identifiés. Nous ne touchons aucune commission." : "Required steps are free. A few paid courses appear as optional extras, always labelled. We earn nothing from any of them."}</p>
             <p><strong className="font-sans">{fr ? "Vérifié à la main. " : "Checked by hand. "}</strong>{fr ? `Chaque lien a été ouvert le ${LABS_CHECKED.slice(8)} octobre 2026. Quand un fournisseur n'indique pas de durée, la nôtre est une estimation, notée « env. ». Signalez une erreur à la rédaction.` : `Every link was opened on 9 October 2026. Where a provider gives no length, ours is an estimate, marked "about". Spot a problem? Tell the newsroom.`}</p>
           </div>
-          <p className="mt-6"><Link to="/corrections" className="text-lake font-semibold hover:underline">{fr ? "Signaler une erreur" : "Report a problem"}</Link></p>
+          <p className="mt-6"><Link to="/corrections" className="font-bold underline underline-offset-4">{fr ? "Signaler une erreur" : "Report a problem"}</Link></p>
         </div>
-      </section>
+      </div></section>
 
       {/* From the editor's shelf */}
       <section className="container-mw mt-16" aria-labelledby="shelf-title">
-        <div className="relative pt-3 border-t-[3px] border-night">
-          <span className="absolute left-0 -top-[3px] h-[3px] w-14 bg-signal" aria-hidden="true" />
+        <div className="relative">
           <p className="kicker mt-1">{fr ? "À lire avec les labos" : "Read alongside Labs"}</p>
-          <h2 id="shelf-title" className="masthead-serif text-[1.75rem] sm:text-[2.05rem] mt-1">{fr ? "De l'étagère de l'éditeur" : "From the editor's shelf"}</h2>
+          <h2 id="shelf-title" className="lab-h">{fr ? "De l'étagère de l'éditeur" : "From the editor's shelf"}</h2>
         </div>
-        <BookShelf />
+        <BookShelf light />
       </section>
+      <div className="h-16" />
+      </div>
     </PageShell>
   );
 }
@@ -229,10 +136,9 @@ function PathsIndex() {
   const { state } = useLabsProgress();
   return (
     <section id="paths" className="container-mw mt-12 sm:mt-16 scroll-mt-20" aria-labelledby="paths-title">
-      <div className="relative pt-3 border-t-[3px] border-night">
-        <span className="absolute left-0 -top-[3px] h-[3px] w-14 bg-signal" aria-hidden="true" />
+      <div className="lab-rule">
         <div className="flex flex-wrap items-end justify-between gap-3">
-          <h2 id="paths-title" className="masthead-serif text-[1.75rem] sm:text-[2.05rem]">{fr ? "Les parcours" : "The paths"}</h2>
+          <h2 id="paths-title" className="lab-h">{fr ? "Les parcours" : "The paths"}</h2>
           <p className="meta">{fr ? "Dans l'ordre, du débutant au créateur" : "In order, beginner to builder"}</p>
         </div>
       </div>
@@ -243,7 +149,7 @@ function PathsIndex() {
           const done = hydrated && isComplete(p, state);
           const frCount = p.steps.filter(s => stepView(s).french !== "none").length;
           return (
-            <li key={p.id} className="group relative grid gap-4 md:grid-cols-12 py-7 border-b border-line">
+            <li key={p.id} className="lab-row group relative grid gap-4 md:grid-cols-12 py-7 border-b border-line">
               <div className="md:col-span-1 flex md:block items-center gap-3">
                 <span aria-hidden="true" className={`masthead-serif text-[2.6rem] md:text-[3.2rem] leading-[0.85] tabular-nums ${p.line === "side" ? "text-brass-ink" : "text-ink"}`}>{String(p.n).padStart(2, "0")}</span>
                 {p.line === "side" && <span className="md:mt-2 inline-block text-[0.72rem] font-bold text-brass-ink border border-brass px-1.5 py-0.5 rounded-[3px]">{fr ? "Parallèle" : "Side route"}</span>}
@@ -315,10 +221,9 @@ function Catalogue() {
 
   return (
     <section id="catalogue" className="container-mw mt-16 scroll-mt-20" aria-labelledby="catalogue-title">
-      <div className="relative pt-3 border-t-[3px] border-night">
-        <span className="absolute left-0 -top-[3px] h-[3px] w-14 bg-signal" aria-hidden="true" />
+      <div className="relative">
         <div className="flex flex-wrap items-end justify-between gap-3">
-          <h2 id="catalogue-title" className="masthead-serif text-[1.75rem] sm:text-[2.05rem]">{fr ? "Le catalogue" : "The catalogue"}</h2>
+          <h2 id="catalogue-title" className="lab-h">{fr ? "Le catalogue" : "The catalogue"}</h2>
           <p className="meta">{fr ? `Liens vérifiés le 9 octobre 2026` : `Links checked 9 October 2026`}</p>
         </div>
         <p className="dek mt-1 max-w-3xl">{fr ? "Tous les cours des parcours, au même endroit. Filtrez par fournisseur, prix, langue ou niveau." : "Every course on every path, in one place. Filter by provider, price, language or level."}</p>
@@ -351,7 +256,7 @@ function Catalogue() {
         </div>
         <ul>
           {(all ? rows : rows.slice(0, 12)).map(c => (
-            <li key={c.id} className="grid gap-x-4 gap-y-1 py-4 border-b border-line md:grid-cols-[150px_1fr_110px_120px_110px_90px] md:items-baseline">
+            <li key={c.id} className="labs-in grid gap-x-4 gap-y-1 py-4 border-b border-line md:grid-cols-[150px_1fr_110px_120px_110px_90px] md:items-baseline">
               <ProviderTag id={c.provider} className="text-[0.85rem] font-semibold" />
               <div className="min-w-0">
                 <a href={c.url} target="_blank" rel="noopener noreferrer" className="group inline font-bold text-[1.02rem] leading-snug hover:text-lake">

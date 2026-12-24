@@ -38,6 +38,12 @@ try {
   assert.equal((await loadFrontPageNews()).stories.length, full.stories.length);
   assert.equal(calls, before, "warm reads never refetch feeds");
   await Promise.allSettled(held);
+  // The bright front page (docs/look.md): photos, open questions and big numbers.
+  const { existsSync } = await import("node:fs");
+  const { fileURLToPath } = await import("node:url");
+  const { TOPIC_IMAGES, topicPhotoUrl } = await import("../../src/lib/topic-images");
+  for (const im of TOPIC_IMAGES) for (const w of [960, 480] as const)
+    assert.ok(existsSync(fileURLToPath(new URL(`../../public${topicPhotoUrl(im, w)}`, import.meta.url))), `missing ${topicPhotoUrl(im, w)}`);
   console.log("Front-page checks passed: runtime context, early headlines, background completion, warm cache.");
 } finally {
   release();

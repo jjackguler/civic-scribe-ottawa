@@ -3,6 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Clock, Copy, FileText, MessageCircle, MonitorPlay, Pencil, Share2, Sparkles } from "lucide-react";
 import { ACTIVITY_ICON, SafetyPromise, YoungCrumbs, YoungShell, toneClass, useT } from "@/components/YoungLab";
 import { LabGuide } from "@/components/young/LabGuide";
+import { ClassChallenge } from "@/components/young/ClassChallenge";
 import { SITE } from "@/lib/site";
 import { absUrl, publisherRef, seoHead } from "@/lib/seo";
 import { GROUP, byGroup, type Activity } from "@/lib/young-lab";
@@ -59,7 +60,7 @@ function LessonRow({ a, step }: { a: Activity; step: number }) {
     <li className="yl-card bg-white p-5 sm:p-6 grid gap-4 md:grid-cols-[auto_1fr] md:items-start">
       <div className="flex md:flex-col items-center gap-3">
         <span className="yl-step-num">{step}</span>
-        <span className={`grid place-items-center h-14 w-14 rounded-[16px] border-[3px] border-ink ${toneClass(a.tone)}`}><Icon className="h-7 w-7" aria-hidden="true" /></span>
+        <span className={`grid place-items-center h-14 w-14 rounded-[16px] border-2 border-ink ${toneClass(a.tone)}`}><Icon className="h-7 w-7" aria-hidden="true" /></span>
       </div>
       <div className="min-w-0">
         <p className="font-bold text-[0.95rem] inline-flex items-center gap-1.5"><Clock className="h-4 w-4" aria-hidden="true" />{t(`${a.minutes} min of play`, `${a.minutes} min de jeu`)}</p>
@@ -90,10 +91,10 @@ function Classroom() {
   const makers = byGroup("makers");
   return (
     <YoungShell>
-      <header className="yl-tone-mint border-b-[3px] border-ink">
+      <header className="yl-tone-sky">
         <div className="container-mw pt-6 pb-10 sm:pt-8 sm:pb-12">
           <YoungCrumbs />
-          <p className="mt-6 inline-flex rounded-full bg-white border-[3px] border-ink px-3 py-1 font-extrabold">{t("For teachers", "Pour le personnel enseignant")}</p>
+          <p className="mt-6 inline-flex rounded-full bg-white border-2 border-ink px-3 py-1 font-extrabold">{t("For teachers", "Pour le personnel enseignant")}</p>
           <h1 className="yl-title yl-in text-[2.6rem] sm:text-[3.8rem] leading-[0.98] mt-3 max-w-[16ch]">{t("Teach AI in one class period.", "Enseignez l'IA en une période.")}</h1>
           <p className="mt-3 text-[1.15rem] sm:text-[1.3rem] leading-relaxed max-w-[42rem]">{t("Free, bilingual games. No accounts, no sign-ups, no setup. Share one link and press play.", "Des jeux gratuits et bilingues. Pas de compte, pas d'inscription, rien à installer. Partagez un lien et lancez le jeu.")}</p>
           <div className="mt-6 max-w-[44rem]">
@@ -111,7 +112,7 @@ function Classroom() {
           <ol className="mt-5 grid gap-4 md:grid-cols-3">
             {[
               { n: 1, icon: MonitorPlay, en: "Pick a game", fr: "Choisissez un jeu", den: "Start with lesson 1 below. Each game is 5 to 12 minutes of play.", dfr: "Commencez par la leçon 1 ci-dessous. Chaque jeu dure de 5 à 12 minutes." },
-              { n: 2, icon: Share2, en: "Share one link", fr: "Partagez un lien", den: "Put it on the board, or copy the student link into Nearpod, Google Classroom or Teams.", dfr: "Affichez-le au tableau, ou collez le lien élève dans Nearpod, Google Classroom ou Teams." },
+              { n: 2, icon: Share2, en: "Share one link", fr: "Partagez un lien", den: "Put it on the board (the newest games have a Big screen button), or copy the student link into Nearpod, Google Classroom or Teams.", dfr: "Affichez-le au tableau (les nouveaux jeux ont un bouton Grand écran), ou collez le lien élève dans Nearpod, Google Classroom ou Teams." },
               { n: 3, icon: MessageCircle, en: "Talk about it", fr: "Discutez-en", den: "The lesson sheet has questions and a paper version. No screens needed.", dfr: "La fiche de leçon contient des questions et une version papier. Sans écran." },
             ].map(s => (
               <li key={s.n} className="yl-card bg-white p-5 flex gap-4 items-start">
@@ -125,9 +126,11 @@ function Classroom() {
           </ol>
         </section>
 
+        <ClassChallenge />
+
         <section aria-labelledby="unit">
-          <h2 id="unit" className="yl-title text-[1.9rem] sm:text-[2.3rem] leading-tight">{t("A five-lesson unit for ages 8 to 12", "Une unité de cinq leçons pour les 8 à 12 ans")}</h2>
-          <p className="mt-1 text-[1.05rem] max-w-[46rem]">{t("Play them in this order: what AI is, how it learns, how to spot fakes, how to ask it well, and whether it's fair.", "Jouez-les dans cet ordre : ce qu'est l'IA, comment elle apprend, repérer les faux, bien lui demander, et est-ce juste.")}</p>
+          <h2 id="unit" className="yl-title text-[1.9rem] sm:text-[2.3rem] leading-tight">{t("A seven-lesson unit for ages 8 to 12", "Une unité de sept leçons pour les 8 à 12 ans")}</h2>
+          <p className="mt-1 text-[1.05rem] max-w-[46rem]">{t("Play them in this order: what AI is, how it learns, how to spot fakes, how to ask it well, whether it's fair, what it sees, and what happens when we reward the wrong thing.", "Jouez-les dans cet ordre : ce qu'est l'IA, comment elle apprend, repérer les faux, bien lui demander, est-ce juste, ce qu'elle voit, et ce qui arrive quand on récompense la mauvaise chose.")}</p>
           <ol className="mt-6 grid gap-5">
             {explorers.map((a, n) => <LessonRow key={a.id} a={a} step={n + 1} />)}
           </ol>
@@ -137,7 +140,7 @@ function Classroom() {
           <h2 id="flow" className="yl-title text-[1.7rem] sm:text-[2rem] leading-tight">{t("A 45-minute lesson", "Une leçon de 45 minutes")}</h2>
           <ol className="mt-5 grid gap-3 sm:grid-cols-5">
             {FLOW.map(f => (
-              <li key={f.en} className="bg-white border-[3px] border-ink rounded-[16px] p-4">
+              <li key={f.en} className="bg-white border-2 border-ink rounded-[16px] p-4">
                 <p className="font-extrabold inline-flex items-center gap-2"><f.icon className="h-5 w-5" aria-hidden="true" />{fr ? f.fr : f.en}</p>
                 <p className="yl-title text-[1.6rem] leading-none mt-2">{f.min} min</p>
                 <p className="mt-2 text-[0.98rem] leading-relaxed">{fr ? f.dfr : f.den}</p>

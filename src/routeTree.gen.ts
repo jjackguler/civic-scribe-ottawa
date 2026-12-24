@@ -21,6 +21,8 @@ import { Route as DeskHealthDotjsonRouteImport } from './routes/desk-health[.]js
 import { Route as FundingRouteImport } from './routes/funding'
 import { Route as GovernmentRouteImport } from './routes/government'
 import { Route as HowWeUseAiRouteImport } from './routes/how-we-use-ai'
+import { Route as BackPageRouteImport } from './routes/back-page'
+import { Route as IdeasRouteImport } from './routes/ideas'
 import { Route as InterviewsRouteImport } from './routes/interviews'
 import { Route as ListenRouteImport } from './routes/listen'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
@@ -162,6 +164,16 @@ const GovernmentRoute = GovernmentRouteImport.update({
 const HowWeUseAiRoute = HowWeUseAiRouteImport.update({
   id: '/how-we-use-ai',
   path: '/how-we-use-ai',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BackPageRoute = BackPageRouteImport.update({
+  id: '/back-page',
+  path: '/back-page',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IdeasRoute = IdeasRouteImport.update({
+  id: '/ideas',
+  path: '/ideas',
   getParentRoute: () => rootRouteImport,
 } as any)
 const InterviewsRoute = InterviewsRouteImport.update({
@@ -588,6 +600,8 @@ export interface FileRoutesByFullPath {
   '/funding': typeof FundingRoute
   '/government': typeof GovernmentRoute
   '/how-we-use-ai': typeof HowWeUseAiRoute
+  '/back-page': typeof BackPageRoute
+  '/ideas': typeof IdeasRoute
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -684,6 +698,8 @@ export interface FileRoutesByTo {
   '/funding': typeof FundingRoute
   '/government': typeof GovernmentRoute
   '/how-we-use-ai': typeof HowWeUseAiRoute
+  '/back-page': typeof BackPageRoute
+  '/ideas': typeof IdeasRoute
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -781,6 +797,8 @@ export interface FileRoutesById {
   '/funding': typeof FundingRoute
   '/government': typeof GovernmentRoute
   '/how-we-use-ai': typeof HowWeUseAiRoute
+  '/back-page': typeof BackPageRoute
+  '/ideas': typeof IdeasRoute
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -879,6 +897,8 @@ export interface FileRouteTypes {
     | '/funding'
     | '/government'
     | '/how-we-use-ai'
+    | '/back-page'
+    | '/ideas'
     | '/interviews'
     | '/listen'
     | '/llms.txt'
@@ -975,6 +995,8 @@ export interface FileRouteTypes {
     | '/funding'
     | '/government'
     | '/how-we-use-ai'
+    | '/back-page'
+    | '/ideas'
     | '/interviews'
     | '/listen'
     | '/llms.txt'
@@ -1071,6 +1093,8 @@ export interface FileRouteTypes {
     | '/funding'
     | '/government'
     | '/how-we-use-ai'
+    | '/back-page'
+    | '/ideas'
     | '/interviews'
     | '/listen'
     | '/llms.txt'
@@ -1168,6 +1192,8 @@ export interface RootRouteChildren {
   FundingRoute: typeof FundingRoute
   GovernmentRoute: typeof GovernmentRoute
   HowWeUseAiRoute: typeof HowWeUseAiRoute
+  BackPageRoute: typeof BackPageRoute
+  IdeasRoute: typeof IdeasRoute
   InterviewsRoute: typeof InterviewsRoute
   ListenRoute: typeof ListenRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
@@ -1336,6 +1362,20 @@ declare module '@tanstack/react-router' {
       path: '/how-we-use-ai'
       fullPath: '/how-we-use-ai'
       preLoaderRoute: typeof HowWeUseAiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/back-page': {
+      id: '/back-page'
+      path: '/back-page'
+      fullPath: '/back-page'
+      preLoaderRoute: typeof BackPageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ideas': {
+      id: '/ideas'
+      path: '/ideas'
+      fullPath: '/ideas'
+      preLoaderRoute: typeof IdeasRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/interviews': {
@@ -1928,6 +1968,8 @@ const rootRouteChildren: RootRouteChildren = {
   FundingRoute: FundingRoute,
   GovernmentRoute: GovernmentRoute,
   HowWeUseAiRoute: HowWeUseAiRoute,
+  BackPageRoute: BackPageRoute,
+  IdeasRoute: IdeasRoute,
   InterviewsRoute: InterviewsRoute,
   ListenRoute: ListenRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,

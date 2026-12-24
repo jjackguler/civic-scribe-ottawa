@@ -6,7 +6,7 @@ import { FinishPanel, usePlaying, useT } from "@/components/YoungLab";
 
 const A = activityById("prompt-kitchen")!;
 const SHELVES: Shelf[] = ["role", "task", "detail", "tone"];
-const SHELF_TONE: Record<Shelf, string> = { role: "yl-tone-sky", task: "yl-tone-sun", detail: "yl-tone-mint", tone: "yl-tone-grape" };
+const SHELF_TONE: Record<Shelf, string> = { role: "yl-tone-sky", task: "yl-tone-sun", detail: "bg-white", tone: "yl-tone-coral" };
 
 export function PromptKitchen() {
   const { pick, t } = useT();
@@ -73,7 +73,7 @@ export function PromptKitchen() {
           {SHELVES.map(s => (
             <fieldset key={s} className="min-w-0">
               <legend className="flex flex-wrap items-baseline gap-x-3">
-                <span className={`inline-block rounded-full border-[3px] border-ink px-3 py-0.5 font-extrabold ${SHELF_TONE[s]}`}>{pick(SHELF_LABEL[s])}</span>
+                <span className={`inline-block rounded-full border-2 border-ink px-3 py-0.5 font-extrabold ${SHELF_TONE[s]}`}>{pick(SHELF_LABEL[s])}</span>
                 <span className="text-[0.95rem] font-semibold text-muted-ink">{pick(SHELF_HINT[s])}</span>
               </legend>
               <div className="mt-3 flex flex-wrap gap-2.5">

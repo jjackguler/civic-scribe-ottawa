@@ -6,11 +6,15 @@ import { Outlet, createRootRouteWithContext, useRouter, useRouterState, HeadCont
 import appCss from "../styles.css?url";
 // Self-hosted variable fonts (SIL OFL): the two Latin files every page needs are preloaded.
 import grotesk from "../fonts/schibsted-grotesk-latin-wght-normal.woff2?url";
-import newsreader from "../fonts/newsreader-latin-opsz-normal.woff2?url";
+import literata from "../fonts/literata-latin-wght-normal.woff2?url";
 import brandFont from "@/assets/bodoni-moda-brand.woff.asset.json";
 import { LocaleProvider } from "@/lib/locale-context";
 import { MobileRuntime } from "@/components/MobileApp";
 import mobileCss from "../mobile.css?url";
+import lookCss from "../look.css?url";
+import editionsCss from "../editions.css?url";
+import dayCss from "../day.css?url";
+import youngSerif from "../fonts/young-serif-latin-400-normal.woff2?url";
 import { SITE } from "@/lib/site";
 import { ADSENSE_CLIENT } from "@/lib/ads";
 import { isFrPath } from "@/lib/seo";
@@ -30,7 +34,7 @@ function NotFoundComponent() {
     ["/news", "Latest AI news", "Dernières nouvelles en IA"],
     ["/glossary", "AI glossary", "Glossaire de l'IA"],
     ["/guides", "Guides", "Guides"],
-    ["/labs", "Learn AI (Labs)", "Apprendre l'IA (Labs)"],
+    ["/labs", "Try it: AI Labs", "À essayer : les labos d'IA"],
     ["/search", "Search", "Rechercher"],
   ];
   return (
@@ -80,7 +84,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       // Fallbacks; every page sets its own through seoHead().
       { title: `${SITE.name} — ${SITE.tagline.en}` },
       { name: "description", content: SITE.tagline.en },
-      { name: "theme-color", content: "#0B2A2F" },
+      { name: "theme-color", content: "#FFFFFF" },
       { property: "og:site_name", content: SITE.name },
       ...(SITE.social.x ? [{ name: "twitter:site", content: `@${String(SITE.social.x).replace(/\/+$/, "").split("/").pop()}` }] : []),
       // AdSense site verification without loading any ad code in <head>.
@@ -88,9 +92,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     links: [
       { rel: "preload", href: grotesk, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
-      { rel: "preload", href: newsreader, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
+      { rel: "preload", href: literata, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
+      { rel: "preload", href: youngSerif, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: mobileCss },
+      { rel: "stylesheet", href: lookCss },
+      { rel: "stylesheet", href: editionsCss },
+      { rel: "stylesheet", href: dayCss },
       { rel: "manifest", href: "/manifest.webmanifest" },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png?v=ink-gold", sizes: "180x180" },

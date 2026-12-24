@@ -6,7 +6,7 @@ import { FinishPanel, ICONS, usePlaying, useT } from "@/components/YoungLab";
 
 const A = activityById("career-paths")!;
 const GOAL = 5;
-const TONES = ["yl-tone-sun", "yl-tone-sky", "yl-tone-coral", "yl-tone-mint", "yl-tone-grape"];
+const TONES = ["yl-tone-sun", "yl-tone-sky", "yl-tone-coral", "bg-white", "yl-tone-ink"];
 
 export function Careers() {
   const { pick, t } = useT();
@@ -52,7 +52,7 @@ export function Careers() {
             <li key={c.id} className={`yl-flip ${isOpen ? "is-flipped" : ""}`}>
               <button type="button" onClick={() => flip(c.id)} aria-expanded={isOpen} className="yl-flip-inner w-full text-left rounded-[20px]" style={{ animationDelay: `${n * 40}ms` }}>
                 <span className={`yl-face yl-card yl-lift p-5 flex flex-col min-h-[230px] ${tone}`} aria-hidden={isOpen}>
-                  <span className="grid place-items-center h-14 w-14 rounded-[16px] bg-white border-[3px] border-ink"><Icon className="h-7 w-7" aria-hidden="true" /></span>
+                  <span className="grid place-items-center h-14 w-14 rounded-[16px] bg-white border-2 border-ink"><Icon className="h-7 w-7" aria-hidden="true" /></span>
                   <span className="yl-title text-[1.4rem] leading-tight mt-4 block">{pick(c.title)}</span>
                   <span className="mt-auto pt-3 font-bold inline-flex items-center gap-1.5"><RotateCcw className="h-4 w-4" aria-hidden="true" />{t("Flip to see", "Retourne pour voir")}</span>
                 </span>

@@ -35,7 +35,7 @@ import {
 import type { Locale } from "@/lib/i18n";
 import { deskOf, deskOfSummary, deskLabel, type DeskId } from "@/lib/desks";
 import { NewsroomCover } from "./NewsroomCover";
-import { topicImageFor, topicImageUrl, type TopicImage } from "@/lib/topic-images";
+import { topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
 import type { Cover, CoverColor, CoverMotif } from "@/lib/newsroom-types";
 import {
   originalPublishable,
@@ -851,10 +851,10 @@ function SlideVisual({
     return (
       <figure className={box}>
         <img
-          src={topicImageUrl(im)}
+          src={topicPhotoUrl(im, compact ? 480 : 960)}
           alt={compact ? "" : im.alt}
-          width={1280}
-          height={720}
+          width={960}
+          height={540}
           loading="lazy"
           decoding="async"
           className={`h-full w-full object-cover ${active ? "eighty-drift" : ""}`}
