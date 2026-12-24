@@ -13,12 +13,12 @@ export function LogoMark({ size = 32, className = "" }: { size?: number; classNa
   );
 }
 
-export function Logo({ compact = false, inverse = false, masthead = false }: { compact?: boolean; inverse?: boolean; masthead?: boolean }) {
+export function Logo({ compact = false, inverse = false, masthead = false, led = false }: { led?: boolean; compact?: boolean; inverse?: boolean; masthead?: boolean }) {
   return (
     <span className={`inline-flex items-center ${masthead ? "gap-3" : "gap-2.5"}`}>
       <LogoMark size={masthead ? 46 : compact ? 30 : 38} inverse={inverse} />
       <span className={`brand-wordmark leading-none whitespace-nowrap ${inverse ? "text-brand-paper" : "text-brand-ink"} ${masthead ? "text-[2.1rem] lg:text-[2.7rem]" : compact ? "text-[1.5rem]" : "text-[1.9rem]"}`}>
-        <Nameplate />
+        <Nameplate led={led} />
       </span>
     </span>
   );

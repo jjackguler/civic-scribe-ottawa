@@ -105,15 +105,13 @@
 .lk-art h1.lk-h:has(.wt) { font-size: 16px; line-height: 1; letter-spacing: 0; max-width: 700px; }
 @media print { .wt-w, .wt-n { display: none; } .wt .sr-only { position: static; width: auto; height: auto; clip: auto; overflow: visible; font: 800 28px/1.1 var(--font-ink); white-space: normal; } }
 
-/* The name. Point at it and the cells of "AI" blink like something thinking. */
+/* The name. Now and then its AI is a small LED board (src/editions/led.ts); by night the letters stay lit. */
 .np { display: block; width: 100%; height: auto; overflow: visible; }
-.ed-plate { padding: 10px 0 20px; font-size: 16px; line-height: 0; }
+.ed-plate { padding: 12px 0 20px; font-size: 16px; line-height: 0; }
 .brand-wordmark .np { height: .72em; width: auto; }
-@media (prefers-reduced-motion: no-preference) {
-  a:hover > .np-w .np-c rect, a:hover .np .np-c rect { animation: np-think .9s steps(2) infinite; }
-  .np .np-c rect:nth-child(3n) { animation-delay: -.3s !important; } .np .np-c rect:nth-child(5n + 1) { animation-delay: -.62s !important; } .np .np-c rect:nth-child(7n + 4) { animation-delay: -.8s !important; }
-  @keyframes np-think { 0%, 70% { opacity: 1; } 71%, 100% { opacity: .25; } }
-}
+.np-b { opacity: 0; transition: opacity .3s; pointer-events: none; } .np.is-lit .np-b { opacity: 1; transition-duration: .12s; }
+:root[data-theme="dark"] .np.is-led .np-c { fill: var(--lit); }
+@media print { .np-b { display: none; } }
 
 /* Headings and small headlines */
 .masthead-serif, .ed-display, .lab-h, .yl-title, .lab-word, .lk-side > .lk-h, .lk-head .lk-h, .lk-two .lk-h { font-family: var(--font-masthead); font-weight: 780; letter-spacing: -.012em; line-height: 1.04; }

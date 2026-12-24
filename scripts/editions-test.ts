@@ -22,6 +22,7 @@ import { LAND } from "../src/editions/land";
 import { camera, dots, spot } from "../src/editions/world";
 import { advance, hands, setType, typeHtml } from "../src/editions/type";
 import { PLATE } from "../src/editions/nameplate";
+import { board, cellOf, COLS, isLetter, LIGHTS, ROWS, SECONDS, SHOWS } from "../src/editions/led";
 import type { NewsroomSummary } from "../src/lib/newsroom-types";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
@@ -164,7 +165,14 @@ assert.deepEqual(cells("Un Friend coûte 999 $ par mois"), ["999 $"], "a price k
 assert.deepEqual(cells("AI’s 5 rules, d’IA."), ["AI", "5", "IA"]);
 assert.deepEqual(cells("Jouez avec l'IA"), ["IA"]);
 assert.deepEqual(cells("Robots fold shirts"), [], "no machine word, no cells");
-assert(/className="ed-plate"><Nameplate \/><\/Link>/.test(read("src/components/SiteHeader.tsx")) && PLATE.cells.length > 80 && PLATE.ink.startsWith("M"), "the name: AI in cells, Broadsheet in ink");
+assert(/className="ed-plate"><Nameplate led \/><\/Link>/.test(read("src/components/SiteHeader.tsx")) && PLATE.cells.length > 80 && PLATE.ink.startsWith("M"), "the name: AI in cells, Broadsheet in ink");
+// The lights in the name: every cell sits on the board, each show lights the letters and ends dark.
+assert(PLATE.cells.map(cellOf).every(([c, r]) => c > 0 && c < COLS - 1 && r > 0 && r < ROWS - 1) && new Set(PLATE.cells.map(p => cellOf(p).join())).size === PLATE.cells.length);
+for (const s of Object.keys(SHOWS)) {
+  const lit = (t: number) => [...board(s, t)].filter(x => x > 0).length;
+  assert(lit(0) === 0 && lit(SECONDS - 0.001) < 25 && lit(4) > 60, `${s}: ${lit(4)}`);
+  assert([0.7, 2, 3.8].every(t => board(s, t).every((x, i) => x < LIGHTS.length && (x === 0 || s === "hello" || isLetter(i)))), s);
+}
 // Two papers: no pure white behind text by day, and every colour field has a night of its own.
 { const css = read("src/paper.css"), night = css.slice(css.indexOf("/* 3. Night")); assert(!/--(paper|surface|sheet): #fff/i.test(css)); for (const t of ["--paper", "--sheet", "--sun-f", "--sky-f", "--coral-f"]) assert(new RegExp(`${t}: #`).test(night), t); }
 

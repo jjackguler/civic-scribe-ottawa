@@ -108,8 +108,8 @@ export function SiteHeader() {
           <div className="text-center min-w-0">
             {!home && (
               <Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="inline-block align-middle">
-                <span className="sm:hidden"><Logo compact /></span>
-                <span className="hidden sm:inline"><Logo masthead /></span>
+                <span className="sm:hidden"><Logo compact led /></span>
+                <span className="hidden sm:inline"><Logo masthead led /></span>
               </Link>
             )}
             <p className="hidden md:block mt-1.5 font-serif italic text-[0.95rem] text-muted-ink">{SITE.openDesk.subtitle[locale].replace(/^./, c => c.toUpperCase())} · {fr ? "les promesses de l'IA, consignées et vérifiées" : "AI claims, recorded and tested"}</p>
@@ -123,7 +123,7 @@ export function SiteHeader() {
         {/* The front page wears the name as wide as the paper. */}
         {home && (
           <div className="container-mw">
-            <div><Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="ed-plate"><Nameplate /></Link></div>
+            <div><Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="ed-plate"><Nameplate led /></Link></div>
           </div>
         )}
       </header>
