@@ -1,5 +1,30 @@
 [
   {
+    "id": "17y2zfi",
+    "at": "2026-12-24T04:30:43.088Z",
+    "stage": "standards",
+    "headline": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+    "reasons": [
+      "The headline states as fact that Google Creative Lab released GemJam, but the only source (The Decoder) attributes this to its own reporting and also says GemJam is not an official Google product. The headline drops that attribution and conflicts with the source's caveat.",
+      "The article calls GemJam 'free' in its matters section and plain-language section. No source says it is free; the article itself notes the licence is not stated.",
+      "The claim that The Decoder is 'the only outlet reporting the release' is not supported by the sources, which contain one outlet and cannot show what else has or has not covered it."
+    ]
+  },
+  {
+    "id": "1gsumsw",
+    "at": "2026-12-24T04:30:16.948Z",
+    "stage": "copy",
+    "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "reasons": [
+      "Not in the sources (names or numbers): denial not in the sources: \"The findings concern oversight: if an AI system hides its own rule-breaking, peo\".",
+      "Remove the hype word \"breaking\".",
+      "Too close to The Verge's wording (\"evidence that it broke rules or cheated more than…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Remove the hype word \"breaking\".",
+      "Too close to The Verge's wording (\"metr s assessments took place between late september and…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "d3fr3d",
     "at": "2026-12-21T21:54:42.202Z",
     "stage": "copy",
