@@ -1,0 +1,132 @@
+/*
+  Two papers and a case of type (asked for by the owner, 24 Dec 2026: "a dark and a light version,
+  this white is too white, and the lettering should be very creative"). Loaded last.
+    1. the headline faces
+    2. day: newsprint instead of screen white
+    3. night: the same pages with the colour in the letters instead of in the field behind them
+    4. headlines that fill the line (src/editions/type.ts) and the letters each section wears
+    5. the switch
+  Rule: no page may put pure white behind text. Use --sheet for anything that lies on the paper.
+*/
+
+/* 1. Cut from the full families to Latin letters; all are under the Open Font License (src/fonts/OFL-*.txt).
+   The names are ours because the files are ours: they are not the whole families. */
+@font-face { font-family: "AIB Wood"; font-style: normal; font-weight: 400 900; font-stretch: 50% 150%; font-display: swap; src: url("./fonts/wood.woff2") format("woff2"); }
+@font-face { font-family: "AIB Poster"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/poster.woff2") format("woff2"); }
+@font-face { font-family: "AIB Talk"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/talk.woff2") format("woff2"); }
+@font-face { font-family: "AIB Price"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/price.woff2") format("woff2"); }
+@font-face { font-family: "AIB Lock"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/lock.woff2") format("woff2"); }
+@font-face { font-family: "AIB Gothic"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/gothic.woff2") format("woff2"); }
+@font-face { font-family: "AIB Melt"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/melt.woff2") format("woff2"); }
+
+/* 2. Day */
+:root {
+  --font-wood: "AIB Wood", Impact, "Arial Black", sans-serif; --font-talk: "AIB Talk", var(--font-wood); --font-price: "AIB Price", var(--font-wood);
+  --font-lock: "AIB Lock", var(--font-wood); --font-gothic: "AIB Gothic", var(--font-masthead); --font-melt: "AIB Melt", var(--font-wood);
+  --font-poster: "AIB Poster", Impact, "Arial Narrow Bold", sans-serif;
+  --paper: #eae7de; --surface: #f4f2eb; --sheet: #f6f4ed; --sheet-t: #14171a; --ice: #dedbd0; --line: #cac6b9; --muted-ink: #4b5158; --lake: #0a4f7c;
+  --sky: #bcd8ee; --sun-f: #fbcb35; --sun-t: #14171a; --sky-f: #bcd8ee; --sky-t: #14171a; --coral-f: #ff7a5e; --coral-t: #14171a;
+}
+:root .lab { --paper: #eae7de; --lab-bg: #eae7de; --lab-sky: #bcd8ee; --surface: #f4f2eb; --line: #cac6b9; --ice: #dedbd0; --muted-ink: #4b5158; --lake: #0a4f7c; }
+.lk-foot, .lk-stk, .lk-open, .lk-nl, .lk-box, .lk-art:not(.is-sky) { --paper: #f6f4ed; }
+.lk-sc, .lk-clips li, .lk-case, .lk-art .lk-ph.is-drawn, .ed .pt span, .ed .step, .ed .tell, .ed .cine video, .cv-say:not(.is-1, .is-2, .is-3), .cv-say:not(.is-1, .is-2, .is-3)::after, .ed-cw-g span { background: var(--sheet); }
+.ed-cw-clue.is-on span { background: var(--sheet); box-shadow: 0 0 0 4px var(--sheet); }
+.ed-tray { background: linear-gradient(var(--sheet), var(--ice)); }
+.tone-1 .lk-tx, .cv-say.is-3, .cv-say.is-3::after, .ed-cw-g input.is-word, .ed .bk2, .ed .i3 { background: var(--sky-f); }
+.lk-stk, .lk-open, .lk-art, .lk-box, .lk-foot, .ed .how, .ed .nf, .ed .bk1, .cv.is-sun { background: var(--sun-f); }
+.lk-art.is-sky, .cv.is-sky { background: var(--sky-f); }
+.lk-nl, .lk-art.is-coral, .ed .i1, .cv.is-coral, .cv-hang figcaption { background: var(--coral-f); }
+.cv.is-white { background: var(--sheet); }
+.ed .nf.sk, .ed .nf.sk .art, .ed .nf.sk .tx { background: var(--sky-f); }
+.mobile-nav, .ed .black, .lmb, .lk-numb { --paper: #14171a; }
+.settings-panel { background: var(--surface); }
+
+/* 3. Night. A field of colour goes nearly black and hands its colour to the words on it. */
+:root[data-theme="dark"] {
+  --ink: #e7e3d8; --rule: #e7e3d8; --paper: #15181a; --surface: #1f2427; --sheet: #22282b; --sheet-t: #e7e3d8; --ice: #2a3034; --line: #3a4145; --muted-ink: #a8adab; --lake: #93c9ee;
+  --sky: #122c40; --sky-ink: #c9e3f8; --sun-f: #2a2210; --sun-t: #ffd966; --sky-f: #122c40; --sky-t: #c9e3f8; --coral-f: #3b1a12; --coral-t: #ffab95; --black: #0b0d0e;
+}
+:root[data-theme="dark"] .lab { --paper: #15181a; --lab-bg: #15181a; --lab-sky: #122c40; --lab-on-sky: #c9e3f8; --surface: #1f2427; --ink: #e7e3d8; --line: #3a4145; --ice: #2a3034; --muted-ink: #a8adab; --lake: #93c9ee; }
+:root[data-theme="dark"] :is(.lk-stk, .lk-open, .lk-art:not(.is-sky, .is-coral), .lk-box, .lk-foot, .ed .how, .ed .bk1, .cv.is-sun) { --ink: var(--sun-t); --on: var(--sun-t); --muted-ink: #cdb878; --lake: var(--sun-t); --line: #574823; --paper: #15181a; --surface: #362c16; color: var(--sun-t); }
+:root[data-theme="dark"] :is(.lk-art.is-sky, .cv.is-sky, .ed .bk2, .ed .i3, .lk-daily, .lk-vir) { --ink: var(--sky-t); --on: var(--sky-t); --muted-ink: #9dbdd6; --line: #2c4e68; --paper: #15181a; color: var(--sky-t); }
+:root[data-theme="dark"] :is(.lk-nl, .lk-art.is-coral, .ed .i1, .cv.is-coral) { --ink: var(--coral-t); --on: var(--coral-t); --muted-ink: #d99a89; --lake: var(--coral-t); --line: #6b3527; --paper: #15181a; color: var(--coral-t); }
+:root[data-theme="dark"] :is(.cv.is-white, .cv.is-black) { color: var(--ink); }
+:root[data-theme="dark"] :is(.lk-sc, .lk-clips li, .lk-case, .lk-say, .ed .step, .ed .tell, .ed .film1, .ed .pt span) { --ink: var(--sheet-t); --muted-ink: #a8adab; --line: #3a4145; --lake: #93c9ee; background: var(--sheet); color: var(--sheet-t); }
+:root[data-theme="dark"] .lk-sc { border-color: #0b0d0e; }
+:root[data-theme="dark"] .tone-1 .lk-tx { background: var(--sky-f); color: var(--sky-t); }
+:root[data-theme="dark"] .tone-2 .lk-tx { background: var(--coral-f); color: var(--coral-t); }
+:root[data-theme="dark"] .lk-sc .lk-cred { color: inherit; opacity: .8; }
+:root[data-theme="dark"] .lk-tag { background: #15181a; } :root[data-theme="dark"] .lk-tag.is-yes { color: #5fd6a1; } :root[data-theme="dark"] .lk-tag.is-no { color: #ff9a82; }
+:root[data-theme="dark"] :is(.lk-stk, .lk-nl, .lk-box, .lk-open) .lk-btn.is-full { color: #15181a; }
+:root[data-theme="dark"] :is(.lk-fol, .lk-btn)[aria-pressed="true"] { color: #15181a; }
+:root[data-theme="dark"] .lk-foot { border-top-color: var(--sun-t); } :root[data-theme="dark"] .lk-foot .text-brand-ink { color: var(--sun-t) !important; }
+:root[data-theme="dark"] .lk-pen[aria-pressed="true"] span { color: #14171a; }
+:root[data-theme="dark"] .lk-bar::after { background: var(--sun-t); }
+:root[data-theme="dark"] .ed .desks .lk-bar::after { background: var(--ink); }
+:root[data-theme="dark"] .ed .unk li b, :root[data-theme="dark"] .ed .bar:not(.c)::before { background: var(--ink); }
+:root[data-theme="dark"] .lk-art .lk-ph.is-drawn { background: var(--sky-f); }
+:root[data-theme="dark"] .lk-top { background: #0b0d0e; }
+:root[data-theme="dark"] .ed .nf { --ink: #e7e3d8; } :root[data-theme="dark"] .ed .nf .art { background: var(--sun-f); }
+:root[data-theme="dark"] .ed .nf .n { color: var(--sun-t); } :root[data-theme="dark"] .ed .nf.sk .n { color: var(--sky-t); } :root[data-theme="dark"] .ed .nf.sk .art { background: var(--sky-f); }
+:root[data-theme="dark"] .ed .tag { color: var(--sky-t); } :root[data-theme="dark"] .ed .tag.c { background: var(--coral-f); color: var(--coral-t); }
+:root[data-theme="dark"] .ed .stage.pad .pt span { background: var(--black); }
+/* Pictures cut from paper have black parts. At night they are stickers: a pale edge all round, and no multiplying. */
+:root[data-theme="dark"] :is(.ed .i1 > img, .ed .i3 img, .ed .ia img, .ed .ib img, .ed.psg img, .ed .round > img, .ed .cave > img, .ed .box img, .ed .bkstrip img, .ed .bkl img, .ed-ears img[src*="kite"], .ed-ears img[src*="cat"], .lk-ph.is-drawn img) { mix-blend-mode: normal; filter: drop-shadow(1.5px 0 0 #d8d3c6) drop-shadow(-1.5px 0 0 #d8d3c6) drop-shadow(0 1.5px 0 #d8d3c6) drop-shadow(0 -1.5px 0 #d8d3c6) brightness(.94); }
+/* the composed covers */
+:root[data-theme="dark"] .cv-hang > i { background: var(--ink); } :root[data-theme="dark"] .cv-hang svg > circle:first-of-type { stroke: var(--ink); }
+:root[data-theme="dark"] .cv-hang svg { filter: brightness(.86) drop-shadow(0 22px 20px rgb(0 0 0 / .5)); }
+:root[data-theme="dark"] .cv-hang figcaption { background: #ff7a5e; color: #14171a; }
+:root[data-theme="dark"] :is(.cv-say:not(.is-1, .is-2, .is-3), .cv-say:not(.is-1, .is-2, .is-3)::after) { background: var(--coral-t); } :root[data-theme="dark"] :is(.cv-say.is-3, .cv-say.is-3::after) { background: #9ccaf0; } :root[data-theme="dark"] .cv-say:not(.is-1) { color: #14171a; }
+:root[data-theme="dark"] :is(.cv-say.is-1, .cv-say.is-1::after) { background: #0b0d0e; }
+:root[data-theme="dark"] .cv-row { border-bottom-color: var(--ink); }
+:root[data-theme="dark"] .cv-led, :root[data-theme="dark"] .cv-led li, :root[data-theme="dark"] .cv-led li + li { border-color: currentColor; } :root[data-theme="dark"] .cv-led .is-done b { color: var(--ink); }
+:root[data-theme="dark"] .cv-led :is(.is-none, .is-changed) b { -webkit-text-stroke-color: var(--ink); }
+/* the back page */
+:root[data-theme="dark"] .ed-cw-g span { box-shadow: 0 0 0 2px #5c7f99; } :root[data-theme="dark"] .ed-cw-g :is(input, small) { color: var(--sheet-t); }
+:root[data-theme="dark"] .ed-cw-g input.is-word { background: #1c4766; color: #e6f3ff; } :root[data-theme="dark"] .ed-cw-g input.is-at { background: #ffd23e; color: #14171a; } :root[data-theme="dark"] .ed-cw-g span:has(.is-at) small { color: #14171a; }
+:root[data-theme="dark"] .ed-cw-g input.is-off { background: #ff7a5e; color: #14171a; } :root[data-theme="dark"] .ed-cw.is-done .ed-cw-g input { background: #0b0d0e; color: #ffd23e; }
+:root[data-theme="dark"] .ed-cw-clue.is-on span { color: var(--sheet-t); }
+:root[data-theme="dark"] .ed-fun canvas { filter: brightness(.88); } :root[data-theme="dark"] .ed-hue { border-color: var(--ink); } :root[data-theme="dark"] .ed-hue[aria-pressed="true"] { box-shadow: 0 0 0 4px #15181a, 0 0 0 7px var(--ink); }
+:root[data-theme="dark"] .ed-btn.is-full, :root[data-theme="dark"] .ed-btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #15181a; }
+:root[data-theme="dark"] .ed-tray { color: var(--sheet-t); border-color: #5b646a; } :root[data-theme="dark"] .ed-note { background: #e9d078; } :root[data-theme="dark"] .ed-note:nth-child(even) { background: #a9cbe6; }
+/* labs */
+:root[data-theme="dark"] :is(.lab-lead, .lab-sun) { --ink: var(--sun-t); --lab-on: var(--sun-t); --surface: #362c16; --line: #574823; --muted-ink: #cdb878; --ice: #362c16; --lake: var(--sun-t); --brass-ink: #cdb878; background: var(--sun-f); color: var(--sun-t); }
+:root[data-theme="dark"] :is(.lab-pad, .lab-tile) { filter: brightness(.88); }
+.lab-tile, .lab-odds li { background: var(--sheet); } :root[data-theme="dark"] .lab-tile { background: #f6f4ed; }
+:root[data-theme="dark"] .lab-odds li { background: var(--sheet); border-color: var(--sky-t); color: var(--sky-t); } :root[data-theme="dark"] .lab-odds span { background: #8a3f2f; }
+:root[data-theme="dark"] :is(.lab-lead, .lab-sun, .lab-sky, .lab-pocket) .lab-pill.is-full { background: var(--ink); border-color: var(--ink); color: #15181a; }
+
+/* 4. Headlines that fill the line */
+.wt { display: block; container-type: inline-size; font-weight: 400; letter-spacing: 0; font-kerning: none; font-synthesis: none; text-indent: 0; text-wrap: nowrap; hyphens: manual; }
+.wt-w, .wt-n { display: block; } .wt-n { display: none; }
+.wt :is(.wt-w, .wt-n) > span { display: block; white-space: nowrap; overflow: visible; } .wt [data-t]::before { content: attr(data-t); }
+@container (max-width: 640px) { .wt-w { display: none; } .wt-n { display: block; } }
+.wt.is-wood { font-family: var(--font-wood); } .wt.is-price { font-family: var(--font-price); } .wt.is-talk { font-family: var(--font-talk); }
+.wt.is-lock { font-family: var(--font-lock); } .wt.is-gothic { font-family: var(--font-gothic); } .wt.is-melt { font-family: var(--font-melt); }
+.cv-h:has(.wt) { font-size: 16px; letter-spacing: 0; line-height: 1; max-width: none; } .cv-h:has(.wt) a:hover { text-decoration: none; } .cv-h:has(.wt) a { display: block; }
+.cv-h:has(.wt) a:hover .wt { color: color-mix(in srgb, currentColor 78%, var(--coral)); }
+.lk-art h1.lk-h:has(.wt) { font-size: 16px; line-height: 1; letter-spacing: 0; max-width: 700px; }
+@media print { .wt-w, .wt-n { display: none; } .wt .sr-only { position: static; width: auto; height: auto; clip: auto; overflow: visible; font: 400 30px/1.1 var(--font-masthead); white-space: normal; } }
+/* the name across the front page, one letter at a time */
+.ed-plate:has(.pl) { container-type: inline-size; padding: .2em 0 .24em; font-size: 40px; cursor: default; }
+.pl { display: flex; justify-content: space-between; font-family: var(--font-wood); font-weight: 400; line-height: .74; letter-spacing: 0; font-kerning: none; }
+.pl i { font-style: normal; } .pl .is-sp { width: .16em; }
+.brand-wordmark { font-family: var(--font-wood); font-weight: 400; font-stretch: 92%; letter-spacing: -.005em; font-size: .86em; }
+/* each section has its own letter */
+.ed .i1 h1, .ed .i3 h2, .ed .i2 h2, .ed .ach, .ed.psg h2, .ed .bxh, .ed .opin h2 { font-family: var(--font-gothic); letter-spacing: 0; }
+.ed .title, .ed .bkh h2, .ed-fun-h, .ed .bkstrip h2 { font-family: var(--font-talk); letter-spacing: -.01em; }
+.ed .step h1, .ed .step h2, .ed .tease h2 { font-family: var(--font-lock); letter-spacing: .005em; }
+.ed .vh, .ed .giant, .lm-h { font-family: var(--font-price); letter-spacing: -.01em; }
+.ed .brief > h2 { font-family: var(--font-wood); font-weight: 400; font-stretch: 78%; letter-spacing: -.01em; }
+.lab-h, .yl-title, .lab-word { font-family: var(--font-talk); font-weight: 400; letter-spacing: 0; line-height: 1.02; }
+.ed-display, .lk-side > .lk-h, .lk-head .lk-h, .lk-two .lk-h { font-family: var(--font-wood); font-weight: 400; font-stretch: 78%; letter-spacing: 0; }
+.ed .stamp { font-family: var(--font-lock); }
+
+/* 5. The switch: a lamp on a cord. Pull it. */
+.sw { position: relative; display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 2px 0 34px; border: 0; background: none; color: var(--ink); font: 700 14px/1 var(--font-sans); cursor: pointer; }
+.sw svg { position: absolute; left: 0; top: 0; width: 28px; height: 50px; overflow: visible; transform-origin: 50% 0; z-index: 2; }
+.sw .sw-c { stroke: var(--ink); stroke-width: 2; fill: none; } .sw .sw-g { stroke: #14171a; stroke-width: 1.6; }
+.sw .sw-g { fill: #ffd23e; } .sw .sw-h { fill: #ffd23e; opacity: .34; } .sw .sw-s { fill: #59616a; }
+:root[data-theme="dark"] .sw .sw-g { fill: #3a4145; stroke: #a8adab; } :root[data-theme="dark"] .sw .sw-h { opacity: 0; }
+.sw:hover span { text-decoration: underline; text-underline-offset: 4px; }
+@media (prefers-reduced-motion: no-preference) { .sw.is-pull svg { animation: sw-pull .5s cubic-bezier(.3, 1.4, .5, 1); } @keyframes sw-pull { 30% { transform: translateY(9px); } 60% { transform: translateY(-2px) rotate(5deg); } 80% { transform: rotate(-3deg); } } }

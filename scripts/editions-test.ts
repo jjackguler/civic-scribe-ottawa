@@ -20,6 +20,8 @@ import { inkPath, markPath, words } from "../src/editions/pen";
 import { framed } from "../src/editions/funnies";
 import { LAND } from "../src/editions/land";
 import { camera, dots, spot } from "../src/editions/world";
+import { advance, faceFor, plateHtml, plateWidths, setType, typeHtml } from "../src/editions/type";
+import { FACES, type Face } from "../src/editions/type-metrics";
 import type { NewsroomSummary } from "../src/lib/newsroom-types";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
@@ -133,8 +135,8 @@ assert(Object.keys(CAVE).every(k => HEADS[k as keyof typeof HEADS].en && HEADS[k
 // No section is named after the book or the column (owner, 24 Dec 2026).
 assert(!/New Cave|Neoteric/.test([...sections.matchAll(/label: \{[^}]*\}/g)].join(" ")));
 // Every font a style sheet asks for is here, with its licence.
-for (const f of ["src/styles.css", "src/editions.css"]) for (const m of read(f).matchAll(/fonts\/([\w-]+\.woff2)/g)) assert(existsSync(join(ROOT, "src/fonts", m[1])), m[1]);
-for (const f of ["YoungSerif", "Literata", "LeagueGothic", "SchibstedGrotesk"]) assert(existsSync(join(ROOT, `src/fonts/OFL-${f}.txt`)), f);
+for (const f of ["src/styles.css", "src/editions.css", "src/paper.css"]) for (const m of read(f).matchAll(/fonts\/([\w-]+\.woff2)/g)) assert(existsSync(join(ROOT, "src/fonts", m[1])), m[1]);
+for (const f of ["YoungSerif", "Literata", "LeagueGothic", "SchibstedGrotesk", "Anybody", "BagelFatOne", "Shrikhand", "BigShoulders", "GrenzeGotisch", "ClimateCrisis"]) assert(existsSync(join(ROOT, `src/fonts/OFL-${f}.txt`)), f);
 // The text runs down both sides of the picture, also when there are only two paragraphs of unequal length.
 assert.equal(halfOf(["a".repeat(165), "b".repeat(210)]), 1);
 assert.equal(halfOf(["a".repeat(100), "b".repeat(100), "c".repeat(100), "d".repeat(100)]), 2);
@@ -147,4 +149,16 @@ assert(!/\.lm \{[^}]*max-content/.test(read("src/day.css")), "lamps would grow w
 for (const d of [[{ x: [0, 255], y: [0, 120] }], [{ x: [10, 30], y: [0, 255] }]]) for (const l of framed(d)) assert([...l.x, ...l.y].every(v => v > 25 && v < 231));
 // An upright film is shown whole on a wide screen: its row may not grow with the film.
 assert(/\.rl section \{[^}]*grid-template: minmax\(0, 1fr\)/.test(read("src/day.css")), "the player would crop upright films");
+// Headlines that fill the line: every line is full, none runs over, and the page holds the sentence once.
+for (const face of Object.keys(FACES) as Face[]) for (const h of [...HEADLINES, "Un Friend coûte maintenant 999\u00a0$ par mois", "GPT", "Ş"]) for (const [want, cap] of [[34, 24], [78, 34]]) {
+  const ls = setType(face, h, want, cap);
+  assert.equal(ls.map(l => l.text).join(" "), h, `${face}: no word lost`);
+  for (const l of ls) { const w = advance(face, l.text, l.wdth ?? 100) * l.size; assert(w <= 98.8 && (w > 96 || l.size >= cap - 0.01 || l.wdth === 150), `${face} "${l.text}" is ${w}`); }
+}
+{ const h = typeHtml("wood", `<b>"Tests" & co</b>`); assert(!h.includes("<b>") && h.replace(/<[^>]*>/g, "") === "&lt;b&gt;&quot;Tests&quot; &amp; co&lt;/b&gt;", h); }
+assert.deepEqual(["A Friend now costs $999 a month", "Court orders OpenAI to keep chats", "Hackers leak a model", "Say “mm-hmm” to an AI", "Wildfire maps from AI", "Robots fold shirts"].map(faceFor), ["price", "gothic", "lock", "talk", "melt", "wood"]);
+{ const size = Number(plateHtml("AI Broadsheet").match(/font-size:([\d.]+)cqw/)![1]); for (const at of [null, 0, 0.5, 1]) { const w = plateWidths("AI Broadsheet", at, size), sum = [..."AI Broadsheet"].reduce((a, c, i) => a + advance("wood", c, w[i]), 0) * size; assert(Math.abs(sum - 98.6) < 0.4, `the name stays as wide as the page: ${sum}`); } }
+// Two papers: no pure white behind text by day, and every colour field has a night of its own.
+{ const css = read("src/paper.css"), night = css.slice(css.indexOf("/* 3. Night")); assert(!/--(paper|surface|sheet): #fff/i.test(css)); for (const t of ["--paper", "--sheet", "--sun-f", "--sky-f", "--coral-f"]) assert(new RegExp(`${t}: #`).test(night), t); }
+
 console.log("Editions checks passed.");

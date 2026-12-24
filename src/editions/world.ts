@@ -40,7 +40,8 @@ const mix = (a: number[], b: number[], t: number) => `rgb(${a.map((v, i) => Math
 
 export function drawMap(q: G, land: Dots, W: number, H: number, t: number, relief?: HTMLImageElement | null): Cam {
   const c = camera(t, W, H), night = ease((t - 2.35) / 0.35);
-  q.fillStyle = mix([207, 231, 255], [20, 23, 26], night);
+  const dark = typeof document !== "undefined" && document.documentElement.dataset.theme === "dark";
+  q.fillStyle = mix(dark ? [18, 44, 64] : [188, 216, 238], [20, 23, 26], night);
   q.fillRect(0, 0, W, H);
   const cx = middle(c), cy = H / 2;
   land.forEach((D, n) => {
@@ -50,7 +51,7 @@ export function drawMap(q: G, land: Dots, W: number, H: number, t: number, relie
     if (n === 2) al *= 1 - ease((g - 26) / 40);
     if (al <= 0.01) return;
     q.globalAlpha = al;
-    q.fillStyle = mix([20, 23, 26], [120, 128, 136], night);
+    q.fillStyle = mix(dark ? [156, 202, 240] : [20, 23, 26], [120, 128, 136], night);
     const r = Math.max(0.42, Math.min(g * 0.34, 9)), o = D.o;
     q.beginPath();
     for (let i = 0; i < o.length; i += 2) {
@@ -99,7 +100,9 @@ export function mountTease(cv: HTMLCanvasElement, land: Dots, spots: [number, nu
   };
   const ro = new ResizeObserver(draw);
   ro.observe(cv);
-  return () => ro.disconnect();
+  const lamp = new MutationObserver(draw);
+  lamp.observe(document.documentElement, { attributeFilter: ["data-theme"] });
+  return () => { ro.disconnect(); lamp.disconnect(); };
 }
 
 export type Point = {

@@ -96,3 +96,10 @@ a photo cut into the shape of the day, and the drawn picture with text around it
   in the pen tray.
 - **The New Cave** has no section. Passages are articles in Ideas (`HEADS`, `CAVE`) and stand in a news story
   only when picked by hand (`BESIDE` in `src/lib/new-cave.ts`).
+
+## Two papers and a case of type (24 Dec 2026)
+
+- **Day and night.** The day version is newsprint (`--paper`), never pure white; anything lying on the page uses `--sheet`. At night a colour field goes nearly black and its colour moves into the letters on it. Both are in `src/paper.css`. The switch is the small lamp at the top of every page (`ThemeToggle`); the reader's choice stays in their browser. Day is the default (owner, 23 Dec 2026).
+- **Letters chosen for the news.** The front-page cover and every story's headline fill the whole line and wear one of six faces, picked from the words of the English headline by `faceFor()` in `src/editions/type.ts`: money a painted shop sign, law and government blackletter, security a stencil, voices something round, climate a melting face, everything else wood type whose letters stretch until the line is full.
+- **Sections keep their own letter.** Ideas blackletter, Labs and the back page round, Places stencil, Watch the shop sign. Running text stays Literata, small headlines Young Serif.
+- The font files are cut down to Latin letters and carry our own names; their licences are in `src/fonts/OFL-*.txt`. `src/editions/type-metrics.ts` holds the letter widths read from those files.

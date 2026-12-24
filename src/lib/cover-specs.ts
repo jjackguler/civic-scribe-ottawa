@@ -7,6 +7,7 @@
  */
 import type { Bi } from "./i18n";
 import type { Cover, Tone } from "@/editions/covers";
+import { faceFor } from "@/editions/type";
 import type { NewsroomSummary } from "./newsroom-types";
 
 type Spec = { tone: Tone; headline: Bi; dek: Bi } & (
@@ -66,7 +67,7 @@ const SAID = { en: /“([^“”]{2,24})”/, fr: /«[\s\u00a0\u202f]*([^«»]{2
  * in this language only. Without either shape the answer is null, and cutCover() below dresses the day.
  */
 export function autoCover(s: NewsroomSummary, l: "en" | "fr", x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover | null {
-  const c = s[l], tone = TONES[Math.floor(Date.parse(s.createdAt) / 86_400_000) % TONES.length], base = { tone, headline: c.headline, dek: c.dek, ...x };
+  const c = s[l], tone = TONES[Math.floor(Date.parse(s.createdAt) / 86_400_000) % TONES.length], base = { tone, face: faceFor(s.en.headline), headline: c.headline, dek: c.dek, ...x };
   const m = `${c.headline} ${c.dek} ${c.news}`.match(JUMP[l]);
   if (m) {
     const [, , a, ua = "", b, ub = ""] = m, was = amount(a, ua || ub), now = amount(b, ub);
@@ -80,7 +81,7 @@ export function autoCover(s: NewsroomSummary, l: "en" | "fr", x: { paras: string
 /** Any other day: the story's photo, cut into the shape of the day. Six shapes and four papers, so a pairing comes back after twelve days. */
 export function cutCover(s: NewsroomSummary, l: "en" | "fr", image: { src: string; alt: string }, photo: string, x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover {
   const day = Math.floor(Date.parse(s.createdAt) / 86_400_000);
-  return { ...x, kind: "cut", tone: TONES[day % TONES.length], shape: day % 6, headline: s[l].headline, dek: s[l].dek, image, photo };
+  return { ...x, face: faceFor(s.en.headline), kind: "cut", tone: TONES[day % TONES.length], shape: day % 6, headline: s[l].headline, dek: s[l].dek, image, photo };
 }
 /** True when both languages can carry a composed page. */
 export const composes = (s: NewsroomSummary): boolean => { const x = { paras: [], by: "", credit: "", href: "", more: "" }; return !!COVERS[s.id] || (!!autoCover(s, "en", x) && !!autoCover(s, "fr", x)); };
@@ -89,7 +90,7 @@ export const composes = (s: NewsroomSummary): boolean => { const x = { paras: []
 export function coverOf(id: string, l: "en" | "fr", x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover | null {
   const s = COVERS[id];
   if (!s) return null;
-  const base = { tone: s.tone, headline: s.headline[l], dek: s.dek[l], ...x };
+  const base = { tone: s.tone, face: faceFor(s.headline.en), headline: s.headline[l], dek: s.dek[l], ...x };
   if (s.kind === "hang") return { ...base, kind: "hang", moods: s.moods, items: s.items.map(i => ({ value: i.value, label: i.label[l], note: i.note[l] })) };
   if (s.kind === "interrupt") return { ...base, kind: "interrupt", says: s.says[l], sayLabel: s.sayLabel[l] };
   return { ...base, kind: "doors", count: s.count, knock: s.knock[l], each: s.each[l] };
