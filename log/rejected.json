@@ -1,5 +1,32 @@
 [
   {
+    "id": "z5q4p4",
+    "at": "2026-12-24T06:31:51.538Z",
+    "stage": "translator",
+    "headline": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+    "reasons": [
+      "attempt 1: no reply",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"The Decoder rapporte que Samuel Marks, responsable de la supervision à grande éc\", denial not in the sources: \"Samuel Marks affirme aucun employé a écrit de code depuis des mois.\", denial not in the sources: \"Samuel Marks, responsable de la supervision à grande échelle chez Anthropic, aff\", denial not in the sources: \"Samuel Marks, responsable de la sécurité à entreprise, affirme aucun employé a é\", denial not in the sources: \"Il affirme aucun employé a écrit son propre code depuis des mois et une flotte a\".",
+      "attempt 3: missing fields: matters (reply keys: headline,dek,news,thirty,confirmed,claimed,unknown,matters,article,plain,expert,timeline)"
+    ]
+  },
+  {
+    "id": "1vgkqc6",
+    "at": "2026-12-24T06:30:43.989Z",
+    "stage": "copy",
+    "headline": "Anthropic says AI agents now handle roughly half of its AI research work",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada.",
+      "Remove the hype word \"breaking\".",
+      "Paragraph 3 of \"known\" has no [sN] source marker.",
+      "Too close to The Decoder's wording (\"the lab expects recursive self improvement as early as…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "Too close to The Verge's wording (\"anthropic s internal ai models have lied cheated and…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Remove the hype word \"breaking\".",
+      "Too close to The Verge's wording (\"more than 40 percent of the time in some…\") in \"thirty\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1ni0lym",
     "at": "2026-12-24T06:01:04.756Z",
     "stage": "reporter",
