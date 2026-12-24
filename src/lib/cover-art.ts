@@ -58,3 +58,11 @@ export function readsRight(s: NewsroomSummary, locale: "en" | "fr"): boolean {
   const c = s[locale], text = `${c.headline} ${c.dek} ${c.news}`, hits = (text.match(FRENCH) ?? []).length, words = text.split(/\s+/).length;
   return locale === "en" ? hits / words < 0.06 : words < 12 || hits / words > 0.03;
 }
+
+/** Where to break the text so that each side of the picture gets about half the words, and never an empty side. */
+export function halfOf(paras: string[]): number {
+  const total = paras.join("").length;
+  let run = 0, best = 1, gap = Infinity;
+  paras.slice(0, -1).forEach((p, i) => { run += p.length; const d = Math.abs(run - total / 2); if (d < gap) { gap = d; best = i + 1; } });
+  return best;
+}
