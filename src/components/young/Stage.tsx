@@ -75,6 +75,15 @@ export function BoardButton({ target }: { target: RefObject<HTMLElement | null> 
   );
 }
 
+/** On a phone the buttons and the picture don't fit on one screen: scroll the picture in when a press starts it. */
+export function bringIntoView(el: HTMLElement | null, calm: boolean) {
+  if (!el) return;
+  const r = el.getBoundingClientRect(), top = 60, bottom = window.innerHeight - 76; // site bar above, app bar below
+  const seen = Math.min(bottom, r.bottom) - Math.max(top, r.top);
+  if (seen >= Math.min(r.height, bottom - top) * 0.8) return;
+  el.scrollIntoView({ block: r.height < bottom - top ? "center" : "start", behavior: calm ? "auto" : "smooth" });
+}
+
 /** The frame around an animated game. In big-screen mode it fills the board and can scroll. */
 export function Stage({ children, label, className = "" }: { children: ReactNode; label: string; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);

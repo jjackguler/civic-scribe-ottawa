@@ -561,3 +561,9 @@ Spotify or Apple Podcasts yet; the owner does that.
 - A standards failure (not the mechanical gate) gets one rewrite on its reasons (`standardsRewrite` in roles.ts:
   attribute one party's figures, say when sources disagree, cut unsupported consequences, never add facts),
   which must pass the copy desk's checks, then a second standards reading. Fail again and the event is turned down.
+
+## Young Lab: first fixes after going live (24 Dec 2026, branch `claude/labs-live-fixes`)
+- Checked on the live site in a real browser (1280 and 500 px wide, English and French). In the dark theme the
+  "14 games" band on `/labs` had dark text on black; `.lab .lab-young` now sets white.
+- On a phone the picture could be off screen when a press started it (Paper fleet, Picture from static): games call
+  `bringIntoView` from `Stage.tsx`, and the result card now comes straight after the picture.

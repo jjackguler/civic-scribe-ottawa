@@ -3,7 +3,7 @@ import { ArrowRight, FastForward, Flag, Gauge, Mountain, Pause, Play, RotateCcw,
 import { activityById } from "@/lib/young-lab";
 import { useYoungProgress } from "@/lib/young-progress";
 import { FinishPanel, useReducedMotion, usePlaying, useT } from "@/components/YoungLab";
-import { INKS, SaveCard, Stage, Steps, useCanvas, FACE } from "@/components/young/Stage";
+import { INKS, SaveCard, Stage, Steps, bringIntoView, useCanvas, FACE } from "@/components/young/Stage";
 import { BUOYS, FLEET, H, LIGHT, Pond, REEF, START, TRIP, W, habit, type Boat, type Circle, type Reward } from "@/lib/young/fleet";
 
 const A = activityById("paper-fleet")!;
@@ -164,7 +164,7 @@ export function PaperFleet() {
     pond.current = new Pond(r, seed.current, []);
     setReward(r); setVerdict(null); setPlacing(false); setQuick(false); rest.current = 0; acc.current = 0;
     if (reduce) { pond.current.finishTrip(); setRunning(false); } else setRunning(true);
-    tick(n => n + 1); redraw();
+    tick(n => n + 1); redraw(); bringIntoView(cvRef.current, reduce);
   };
   /** Several trips at once, without watching them. */
   const jump = (trips: number) => {
@@ -263,6 +263,16 @@ export function PaperFleet() {
         </div>
 
         <div className="grid gap-4">
+          {verdict && (
+            <div className={`yl-card yl-deal p-5 ${verdict === "arrive" ? "yl-tone-mint" : "yl-tone-coral"}`} aria-live="polite">
+              <h3 ref={verdictRef} tabIndex={-1} className="yl-title text-[1.5rem] leading-tight outline-none">{story[verdict].head}</h3>
+              <p className="mt-2 leading-relaxed">{story[verdict].body}</p>
+              {worked && backfired
+                ? <button type="button" className="yl-btn yl-btn--ink mt-4" onClick={finish}>{t("Get my stamp", "Obtenir mon tampon")} <ArrowRight className="h-5 w-5" aria-hidden="true" /></button>
+                : <p className="mt-3 font-extrabold">{worked ? t("Now try a reward that sounds fine but goes wrong.", "Essaie maintenant une récompense qui semble bonne mais tourne mal.") : t("Change the points and try again.", "Change les points et réessaie.")}</p>}
+            </div>
+          )}
+
           <Steps items={[
             { done: Object.keys(tried).length > 0, text: t("Choose what earns points and watch eight trips.", "Choisis ce qui rapporte des points et regarde huit voyages.") },
             { done: backfired, text: t("Find a reward that goes wrong.", "Trouve une récompense qui tourne mal.") },
@@ -281,16 +291,6 @@ export function PaperFleet() {
             </div>
             <p className="mt-3 text-[0.95rem] leading-relaxed">{t("After each trip, the boats with the most points are copied with small changes. The yellow boat is winning.", "Après chaque voyage, les bateaux avec le plus de points sont copiés avec de petits changements. Le bateau jaune mène.")}</p>
           </div>
-
-          {verdict && (
-            <div className={`yl-card yl-deal p-5 ${verdict === "arrive" ? "yl-tone-mint" : "yl-tone-coral"}`} aria-live="polite">
-              <h3 ref={verdictRef} tabIndex={-1} className="yl-title text-[1.5rem] leading-tight outline-none">{story[verdict].head}</h3>
-              <p className="mt-2 leading-relaxed">{story[verdict].body}</p>
-              {worked && backfired
-                ? <button type="button" className="yl-btn yl-btn--ink mt-4" onClick={finish}>{t("Get my stamp", "Obtenir mon tampon")} <ArrowRight className="h-5 w-5" aria-hidden="true" /></button>
-                : <p className="mt-3 font-extrabold">{worked ? t("Now try a reward that sounds fine but goes wrong.", "Essaie maintenant une récompense qui semble bonne mais tourne mal.") : t("Change the points and try again.", "Change les points et réessaie.")}</p>}
-            </div>
-          )}
 
           <details className="yl-card bg-white p-4">
             <summary className="font-extrabold cursor-pointer min-h-[44px] flex items-center">{t("What is inside a boat?", "Qu'y a-t-il dans un bateau?")}</summary>

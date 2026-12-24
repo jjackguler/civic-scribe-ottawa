@@ -16,7 +16,7 @@
 :root { --font-masthead: "Young Serif", Georgia, "Times New Roman", serif; --font-poster: "League Gothic", Impact, "Arial Narrow Bold", sans-serif; --ed-tray: 0px; }
 
 /* Headline voices on pages that keep their own layout. */
-.masthead-serif, .lab-h, .lk-side > .lk-h, .lk-head .lk-h, .lk-art h1.lk-h, .lk-two .lk-h, .ed-display { font-family: var(--font-masthead); font-weight: 560; letter-spacing: -.018em; }
+.masthead-serif, .lab-h, .yl-title, .lk-side > .lk-h, .lk-head .lk-h, .lk-art h1.lk-h, .lk-two .lk-h, .ed-display { font-family: var(--font-masthead); font-weight: 560; letter-spacing: -.018em; }
 .lk-side > .lk-h, .lk-head .lk-h { font-weight: 500; }
 .lk-huge, .lk-numb .lk-huge { font-family: var(--font-poster); font-weight: 400; color: var(--coral); letter-spacing: -.02em; line-height: .78; }
 .lk-huge small { color: #fff; }
