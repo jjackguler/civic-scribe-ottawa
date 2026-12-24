@@ -91,7 +91,7 @@ function BodyCard() {
 const WORLD_FRONT = "M0 92 L34 58 L58 78 L98 38 L140 84 L176 62 L220 92 Z";
 /** Look around a small world: what leaves the window is not there when you come back. */
 const WorldArt = () => (
-  <svg viewBox="0 0 220 138" className="lab-world" aria-hidden="true">
+  <svg viewBox="0 0 220 138" preserveAspectRatio="xMidYMid slice" className="lab-world" aria-hidden="true">
     <rect width="220" height="138" fill="#ffe9a8" />
     <g className="lab-world-pan">
       {[0, 220].map(dx => (
@@ -108,7 +108,7 @@ const WorldArt = () => (
 
 /** Three things dropped in a tank: two of them float. */
 const TankArt = () => (
-  <svg viewBox="0 0 220 138" className="lab-tank" aria-hidden="true">
+  <svg viewBox="0 0 220 138" preserveAspectRatio="xMidYMid slice" className="lab-tank" aria-hidden="true">
     <rect width="220" height="138" fill="#fff" />
     <path d="M0 62 q14 -6 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 V138 H0 Z" fill="#9fd0f5" stroke="#14171a" strokeWidth="2.6" />
     <g stroke="#14171a" strokeWidth="2.6">
@@ -195,7 +195,7 @@ export function Playground() {
 
 /** A red planet, a green world and a harbour, turning. */
 const TripArt = () => (
-  <svg viewBox="0 0 220 138" className="lab-trips" aria-hidden="true">
+  <svg viewBox="0 0 220 138" preserveAspectRatio="xMidYMid slice" className="lab-trips" aria-hidden="true">
     <rect width="220" height="138" fill="#ffd8c7" />
     <g stroke="#14171a" strokeWidth="2.6" strokeLinejoin="round" strokeLinecap="round">
       <circle cx="70" cy="78" r="44" fill="#e2643f" /><path d="M30 64 q40 -16 80 0 M28 88 q42 18 84 0" fill="none" opacity=".45" /><circle cx="56" cy="70" r="7" fill="#c44e2c" /><circle cx="86" cy="92" r="5" fill="#c44e2c" />

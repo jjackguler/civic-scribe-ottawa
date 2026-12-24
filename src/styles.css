@@ -1051,6 +1051,7 @@ a:active > .yl-stamp svg { transform: rotate(-6deg) scale(0.9); }
   .lab-four { grid-auto-flow: row; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; }
 }
 :root[data-theme="dark"] .lab { --paper: #12161a; --lab-bg: #12161a; --lab-sky: #17344c; --lab-on-sky: #f3f1ea; --ink: #f3f1ea; --muted-ink: #a9b1ba; --line: #333b44; --ice: #1c2329; --surface: #1c2329; --lake: #8fcaf5; --brass-ink: #a9b1ba; --brass: #f3f1ea; }
+:root[data-theme="dark"] .lab .lab-young { color: #fff; } /* .yl sets ink text in the dark theme; this band is black */
 :root[data-theme="dark"] .lab-lead, :root[data-theme="dark"] .lab-sun { --ink: #14171a; --surface: #fff; --line: #dcd7cc; --muted-ink: #4a5053; --ice: #ece8df; --brass-ink: #565d66; }
 
 @keyframes lab-pop { from { opacity: 0; transform: rotate(-8deg) scale(1.5); } to { opacity: 1; transform: none; } }

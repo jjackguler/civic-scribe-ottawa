@@ -3,7 +3,7 @@ import { ArrowRight, Dices, Search } from "lucide-react";
 import { activityById } from "@/lib/young-lab";
 import { useYoungProgress } from "@/lib/young-progress";
 import { FinishPanel, usePlaying, useReducedMotion, useT } from "@/components/YoungLab";
-import { INKS, SaveCard, Stage, Steps, useCanvas } from "@/components/young/Stage";
+import { INKS, SaveCard, Stage, Steps, bringIntoView, useCanvas } from "@/components/young/Stage";
 import { PIECES, PX, STEPS, THINGS, THING_NAME, album, closest, develop, type Thing } from "@/lib/young/static";
 
 const A = activityById("from-static")!;
@@ -79,9 +79,10 @@ export function FromStatic() {
     setFrames(f); setOdd(null);
     if (play && !reduce) { pos.current = 0; shownStep.current = 0; setStep(0); run.current = true; setBusy(true); }
     else { pos.current = STEPS; run.current = false; setBusy(false); setStep(STEPS); }
-    const c = closest(f[STEPS], th);
-    setDid(d => ({ ...d, copy: d.copy || (pc === 0 && c.gap < 0.03), fresh: d.fresh || (pc > 0 && c.gap >= 0.03) }));
+    if (play) bringIntoView(cvRef.current, reduce);
   }, [reduce]);
+  // A step is ticked when the picture is there to see, not when the button is pressed.
+  useEffect(() => { if (ready && match) setDid(d => ({ ...d, copy: d.copy || (piece === 0 && isCopy), fresh: d.fresh || (piece > 0 && !isCopy) })); }, [ready, match, isCopy, piece]);
   // Show pure static as soon as the page is ready, so there is something to look at before the first press.
   useEffect(() => { setFrames(develop("fish", 2, 0)); pos.current = 0; setStep(0); }, []);
 
@@ -143,25 +144,6 @@ export function FromStatic() {
         </div>
 
         <div className="grid gap-5 min-w-0">
-          <Steps items={[
-            { done: did.copy, text: t("Clear the static looking at the whole picture.", "Efface le bruit en regardant toute l'image.") },
-            { done: did.fresh, text: t("Switch to pieces and make one that isn't in the album.", "Passe aux morceaux et crée une image absente de l'album.") },
-            { done: did.odd, text: t("Look closely. What went wrong in it?", "Regarde de près. Qu'est-ce qui cloche?") },
-          ]} />
-
-          <fieldset className="yl-card bg-white p-5">
-            <legend className="sr-only">{t("How much does it look at?", "Que regarde-t-elle?")}</legend>
-            <p className="font-extrabold">{t("How much does it look at in one go?", "Que regarde-t-elle d'un seul coup?")}</p>
-            <div className="mt-3 grid gap-2 sm:grid-cols-3">
-              {pieceName.map((n, i) => (
-                <button key={n} type="button" className="yl-tile bg-white !flex flex-col items-center gap-2 text-center" aria-pressed={piece === i} disabled={busy} onClick={() => pickPiece(i)}>
-                  <svg viewBox="0 0 48 48" className="h-12 w-12" aria-hidden="true"><rect x="2" y="2" width="44" height="44" fill="none" stroke="var(--ink)" strokeWidth="3" />{i === 0 ? <rect x="5" y="5" width="38" height="38" fill="var(--yl-coral)" /> : i === 1 ? <rect x="12" y="10" width="23" height="23" fill="var(--yl-coral)" stroke="var(--ink)" strokeWidth="2" /> : <rect x="18" y="16" width="11" height="11" fill="var(--yl-coral)" stroke="var(--ink)" strokeWidth="2" />}</svg>
-                  <span className="font-bold leading-tight">{n}</span>
-                </button>
-              ))}
-            </div>
-          </fieldset>
-
           {ready && match && (
             <div className={`yl-card yl-deal p-5 ${isCopy ? "yl-tone-sun" : "yl-tone-mint"}`} aria-live="polite">
               <p className="yl-title text-[1.35rem] leading-tight">{isCopy ? t(`That's a copy of drawing ${match.index + 1}.`, `C'est une copie du dessin ${match.index + 1}.`) : t("That one is new.", "Celle-là est nouvelle.")}</p>
@@ -180,6 +162,25 @@ export function FromStatic() {
               {all && <button type="button" className="yl-btn yl-btn--ink mt-4" onClick={() => setFirst(award("from-static", 3))}>{t("Get my stamp", "Obtenir mon tampon")} <ArrowRight className="h-5 w-5" aria-hidden="true" /></button>}
             </div>
           )}
+
+          <Steps items={[
+            { done: did.copy, text: t("Clear the static looking at the whole picture.", "Efface le bruit en regardant toute l'image.") },
+            { done: did.fresh, text: t("Switch to pieces and make one that isn't in the album.", "Passe aux morceaux et crée une image absente de l'album.") },
+            { done: did.odd, text: t("Look closely. What went wrong in it?", "Regarde de près. Qu'est-ce qui cloche?") },
+          ]} />
+
+          <fieldset className="yl-card bg-white p-5">
+            <legend className="sr-only">{t("How much does it look at?", "Que regarde-t-elle?")}</legend>
+            <p className="font-extrabold">{t("How much does it look at in one go?", "Que regarde-t-elle d'un seul coup?")}</p>
+            <div className="mt-3 grid gap-2 sm:grid-cols-3">
+              {pieceName.map((n, i) => (
+                <button key={n} type="button" className="yl-tile bg-white !flex flex-col items-center gap-2 text-center" aria-pressed={piece === i} disabled={busy} onClick={() => pickPiece(i)}>
+                  <svg viewBox="0 0 48 48" className="h-12 w-12" aria-hidden="true"><rect x="2" y="2" width="44" height="44" fill="none" stroke="var(--ink)" strokeWidth="3" />{i === 0 ? <rect x="5" y="5" width="38" height="38" fill="var(--yl-coral)" /> : i === 1 ? <rect x="12" y="10" width="23" height="23" fill="var(--yl-coral)" stroke="var(--ink)" strokeWidth="2" /> : <rect x="18" y="16" width="11" height="11" fill="var(--yl-coral)" stroke="var(--ink)" strokeWidth="2" />}</svg>
+                  <span className="font-bold leading-tight">{n}</span>
+                </button>
+              ))}
+            </div>
+          </fieldset>
 
           <div className="yl-card bg-white p-5">
             <p className="font-extrabold">{t(`Its whole album: 24 drawings (${THING_NAME[thing].en})`, `Tout son album : 24 dessins (${THING_NAME[thing].fr})`)}</p>
