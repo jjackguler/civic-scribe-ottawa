@@ -145,4 +145,6 @@ assert(!/dangerouslySetInnerHTML=\{\{/.test(read("src/components/editions/Front.
 assert(!/\.lm \{[^}]*max-content/.test(read("src/day.css")), "lamps would grow with their titles");
 // A lent drawing sits inside the paper, whatever its shape.
 for (const d of [[{ x: [0, 255], y: [0, 120] }], [{ x: [10, 30], y: [0, 255] }]]) for (const l of framed(d)) assert([...l.x, ...l.y].every(v => v > 25 && v < 231));
+// An upright film is shown whole on a wide screen: its row may not grow with the film.
+assert(/\.rl section \{[^}]*grid-template: minmax\(0, 1fr\)/.test(read("src/day.css")), "the player would crop upright films");
 console.log("Editions checks passed.");
