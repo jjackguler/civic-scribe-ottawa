@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { COVER_ART, pickLead, pickLeads, readsRight } from "../src/lib/cover-art";
+import { COVER_ART, halfOf, pickLead, pickLeads, readsRight } from "../src/lib/cover-art";
 import { autoCover, COVERS, coverOf, cutCover } from "../src/lib/cover-specs";
 import { filmsFor } from "../src/lib/films";
 import { coverHtml, CUTS } from "../src/editions/covers";
@@ -17,6 +17,7 @@ import { placesIn } from "../src/lib/places";
 import { CAVE, HEADS, passageText } from "../src/lib/new-cave";
 import { makeCrossword } from "../src/editions/crossword";
 import { inkPath, markPath, words } from "../src/editions/pen";
+import { framed } from "../src/editions/funnies";
 import { LAND } from "../src/editions/land";
 import { camera, dots, spot } from "../src/editions/world";
 import type { NewsroomSummary } from "../src/lib/newsroom-types";
@@ -134,4 +135,14 @@ assert(!/New Cave|Neoteric/.test([...sections.matchAll(/label: \{[^}]*\}/g)].joi
 // Every font a style sheet asks for is here, with its licence.
 for (const f of ["src/styles.css", "src/editions.css"]) for (const m of read(f).matchAll(/fonts\/([\w-]+\.woff2)/g)) assert(existsSync(join(ROOT, "src/fonts", m[1])), m[1]);
 for (const f of ["YoungSerif", "Literata", "LeagueGothic", "SchibstedGrotesk"]) assert(existsSync(join(ROOT, `src/fonts/OFL-${f}.txt`)), f);
+// The text runs down both sides of the picture, also when there are only two paragraphs of unequal length.
+assert.equal(halfOf(["a".repeat(165), "b".repeat(210)]), 1);
+assert.equal(halfOf(["a".repeat(100), "b".repeat(100), "c".repeat(100), "d".repeat(100)]), 2);
+assert.equal(halfOf(["only one"]), 1);
+// A new markup object on every render makes React write the page again, and the lamps stop answering.
+assert(!/dangerouslySetInnerHTML=\{\{/.test(read("src/components/editions/Front.tsx")), "keep one markup object per text");
+// The row is as wide as its lamps, not as wide as its longest title.
+assert(!/\.lm \{[^}]*max-content/.test(read("src/day.css")), "lamps would grow with their titles");
+// A lent drawing sits inside the paper, whatever its shape.
+for (const d of [[{ x: [0, 255], y: [0, 120] }], [{ x: [10, 30], y: [0, 255] }]]) for (const l of framed(d)) assert([...l.x, ...l.y].every(v => v > 25 && v < 231));
 console.log("Editions checks passed.");

@@ -79,7 +79,7 @@
 .lm-pick { display: flex; gap: 6px; } .lm-pick button { width: 54px; height: 54px; border: 2px solid #59616a; background: none; color: #fff; padding: 6px; cursor: pointer; } .lm-pick svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linejoin: round; }
 .lm-pick button[aria-pressed="true"] { border-color: #ffd23e; color: #14171a; background: #ffd23e; }
 .lm-wire { overflow-x: auto; scrollbar-width: none; margin-top: 26px; margin-inline: calc(var(--pad, 24px) * -1); padding-inline: var(--pad, 24px); }
-.lm { list-style: none; margin: 0; padding: 0 0 14px; display: grid; grid-template-columns: repeat(var(--n), minmax(128px, 1fr)); gap: 8px 14px; border-top: 4px solid #59616a; min-width: max-content; }
+.lm { list-style: none; margin: 0; padding: 0 0 14px; display: grid; grid-template-columns: repeat(var(--n), minmax(128px, 1fr)); gap: 8px 14px; border-top: 4px solid #59616a; box-sizing: border-box; width: max(100%, calc(var(--n) * 142px - 14px)); }
 .lm li { position: relative; padding-top: var(--y); width: 100%; min-width: 128px; } .lm li::before { content: ""; position: absolute; left: 50%; top: 0; width: 3px; margin-left: -1.5px; height: calc(var(--y) + 8px); background: #59616a; }
 .lm a { position: relative; display: block; color: inherit; text-decoration: none; text-align: center; } .lm a > svg { display: none; width: 100%; height: auto; overflow: visible; margin: 0 auto; }
 .lm[data-shape="lamp"] .lm-lamp, .lm[data-shape="ring"] .lm-ring, .lm[data-shape="cut"] .lm-cut { display: block; }
@@ -113,7 +113,7 @@
   .cv-cut { width: calc(100% + 20px); float: none; margin: 0 -10px 18px; }
   .cv-row { grid-template-columns: repeat(6, minmax(0, 1fr)); row-gap: 14px; } .cv-dg { grid-template-columns: minmax(0, 1fr); }
   .cv-led { grid-template-columns: minmax(0, 1fr); } .cv-led li, .cv-led li:nth-child(4n + 1) { display: grid; grid-template-columns: 27vw minmax(0, 1fr); gap: 14px; border-left: 0; padding: 14px 0 18px; } .cv-led b { font-size: 40vw; }
-  .lm-top { grid-template-columns: auto minmax(0, 1fr); } .lm-pick { grid-column: 1 / 3; } .lm li { width: 38vw; } .lm { grid-template-columns: repeat(var(--n), 38vw); }
+  .lm-top { grid-template-columns: auto minmax(0, 1fr); } .lm-pick { grid-column: 1 / 3; } .lm { grid-template-columns: repeat(var(--n), 38vw); width: calc(var(--n) * (38vw + 14px) - 14px); }
   .rl-dots { left: 10px; }
 }
 @media print { .lmb, .rl { display: none; } }

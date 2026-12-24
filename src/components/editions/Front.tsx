@@ -2,7 +2,7 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef } from "react";
 import { useLocale } from "@/lib/locale-context";
-import { COVER_ART, type Lead } from "@/lib/cover-art";
+import { COVER_ART, type Lead, halfOf } from "@/lib/cover-art";
 import { autoCover, composes, COVER_ANSWERS, coverOf, cutCover } from "@/lib/cover-specs";
 import { HEADS, passageCredit, passageFor, passageText } from "@/lib/new-cave";
 import { coverHtml } from "@/editions/covers";
@@ -34,10 +34,7 @@ export function FrontLead({ lead, text }: { lead: Lead; text: LeadText | null })
   const { story: s, dress } = lead;
   const c = s[locale], art = dress === "art" ? COVER_ART[s.id] : undefined, num = dress === "number" ? figureOf(s, locale) : null;
   const paras = text?.id === s.id && text[locale].length ? text[locale] : [c.news, c.matters].filter(Boolean);
-  // Half the words on each side of the picture.
-  const total = paras.join(" ").length;
-  let run = 0;
-  const half = Math.max(1, paras.findIndex(p => (run += p.length) >= total / 2) + 1);
+  const half = halfOf(paras);
   const image = !art && !num ? photoFor(s) : null;
   const head = art?.headline?.[locale] ?? c.headline;
   const to = { to: "/article/$slug", params: { slug: s.slug[locale] } } as const;
@@ -72,6 +69,9 @@ export function FrontLead({ lead, text }: { lead: Lead; text: LeadText | null })
   );
 }
 
+/** React writes innerHTML again for every new object, even with the same words in it, and that wipes the listeners. One object per text. */
+const useMarkup = (html: string) => useMemo(() => ({ __html: html }), [html]);
+
 /** The day's own page: composed around its story, in src/editions/covers.ts. */
 export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }) {
   const { locale } = useLocale();
@@ -84,15 +84,16 @@ export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }
   const image = photoFor(s);
   const cover = coverOf(s.id, locale, words) ?? (composes(s) ? autoCover(s, locale, words) : null)
     ?? cutCover(s, locale, { src: topicPhotoUrl(image, 960), alt: image.alt }, `${fr ? "Photo d'illustration :" : "Illustrative photo:"} ${image.author}, ${image.license}`, words);
+  const html = coverHtml(cover), markup = useMarkup(html);
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
     let stop = () => {}, gone = false;
     void Promise.all([import("@/editions/covers"), import("@/editions/sound")]).then(([m, snd]) => { if (!gone) stop = m.wakeCover(el, { play: snd.hit, answers: COVER_ANSWERS(s.id, locale) }); }).catch(() => { /* the page reads the same without it */ });
     return () => { gone = true; stop(); };
-  }, [s.id, locale]);
+  }, [s.id, locale, html]);
   // coverHtml escapes every word it is given; the drawing around them is ours.
-  return <section ref={ref} className={`ed cv is-${cover.tone} is-${cover.kind}`} dangerouslySetInnerHTML={{ __html: coverHtml(cover) }} />;
+  return <section ref={ref} className={`ed cv is-${cover.tone} is-${cover.kind}`} dangerouslySetInnerHTML={markup} />;
 }
 
 /** The films as lamps: lit until you have seen them. src/editions/lamps.ts. */
@@ -101,13 +102,13 @@ export function LampBand({ items }: { items: Original[] }) {
   const ref = useRef<HTMLElement>(null);
   const films = filmsFor(items, locale);
   const key = films.map(f => f.id).join();
-  const html = useMemo(() => lampsHtml(films, locale, true), [key, locale]); // eslint-disable-line react-hooks/exhaustive-deps
+  const markup = useMemo(() => ({ __html: lampsHtml(films, locale, true) }), [key, locale]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     const el = ref.current;
     return el && films.length > 2 ? mountLamps(el, films, { locale }) : undefined;
   }, [key, locale]); // eslint-disable-line react-hooks/exhaustive-deps
   if (films.length < 3) return null;
-  return <section ref={ref} key={`${key}${locale}`} className="ed lmb" aria-label={locale === "fr" ? "Films" : "Films"} dangerouslySetInnerHTML={{ __html: html }} />;
+  return <section ref={ref} key={`${key}${locale}`} className="ed lmb" aria-label={locale === "fr" ? "Films" : "Films"} dangerouslySetInnerHTML={markup} />;
 }
 
 const picture = { bar: "barrier", gap: "gap", door: "door", kite: "kite" } as const;

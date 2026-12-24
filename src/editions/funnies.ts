@@ -5,6 +5,13 @@
 import { FILM, HUES, cutOut, scene, type Character, type Hue, type Line } from "./alive";
 
 type Locale = "en" | "fr";
+/** A lent drawing touches the edges of its square. Give it a margin, in the middle of the paper. */
+export function framed(d: Line[], side = 256, fill = 0.74): Line[] {
+  const xs = d.flatMap(l => l.x), ys = d.flatMap(l => l.y), x0 = Math.min(...xs), y0 = Math.min(...ys), w = Math.max(...xs) - x0, h = Math.max(...ys) - y0;
+  const k = (side * fill) / Math.max(w, h, 1), ox = (side - w * k) / 2, oy = (side - h * k) / 2;
+  return d.map(l => ({ x: l.x.map(v => (v - x0) * k + ox), y: l.y.map(v => (v - y0) * k + oy) }));
+}
+
 export type Guess = { guess: (img: Float32Array) => number[]; raster: (s: Line[]) => Float32Array; words: readonly string[]; samples: (word: string) => Line[][] };
 
 /** What each of the twenty things the guesser knows says once it reaches the middle of the page. */
@@ -95,7 +102,7 @@ export function mountFunnies(root: HTMLElement, o: { locale?: Locale; headline: 
     } catch { /* it walks without a job title */ }
   };
   const lend = async (quiet = false) => {
-    try { const m = await o.brain(), w = m.words[Math.floor(Math.random() * m.words.length)], d = m.samples(w); lines = d[Math.floor(Math.random() * d.length)]; live = null; paint(); await birth(quiet); } catch { /* offline: draw your own */ }
+    try { const m = await o.brain(), w = m.words[Math.floor(Math.random() * m.words.length)], d = m.samples(w); lines = framed(d[Math.floor(Math.random() * d.length)]); live = null; paint(); await birth(quiet); } catch { /* offline: draw your own */ }
   };
   const give = (b: Blob | null, name: string) => { if (!b) return; const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 10_000); };
   const film = () => {
