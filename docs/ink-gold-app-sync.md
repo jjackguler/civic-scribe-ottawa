@@ -8,7 +8,7 @@ The approved artwork is the live newspaper's uploaded gold lowercase b with a re
 node scripts/render-brand.mjs /absolute/path/to/ai-broadsheet-avatar.png
 ```
 
-The public brand font mirrors the exact uploaded WOFF so the separately hosted app does not depend on a Lovable-only asset route. The original font pointer is retained as a fallback. Shared logos resolve the newspaper's CDN origin explicitly so they also load on the app hostname.
+The public brand font mirrors the exact uploaded WOFF so the separately hosted app does not depend on a Lovable-only asset route. Pages load only the committed copies (`/brand/bodoni-moda-brand.woff` and `/logo-192.png`), so they work on any host. The CDN pointers in `src/assets` still record the original uploads.
 
 Brand changes in `brief.css` are scoped to the app identity and navigation. Article type, story layouts, reporting and player controls are preserved. The app uses the site's current tagline; the offline asset cache version advances so existing readers can receive the new icons after accepting an update. Manifest identity/start URL and established public asset URLs remain stable.
 

@@ -7,7 +7,6 @@ import appCss from "../styles.css?url";
 // Self-hosted variable fonts (SIL OFL): the two Latin files every page needs are preloaded.
 import grotesk from "../fonts/schibsted-grotesk-latin-wght-normal.woff2?url";
 import literata from "../fonts/literata-latin-wght-normal.woff2?url";
-import brandFont from "@/assets/bodoni-moda-brand.woff.asset.json";
 import { LocaleProvider } from "@/lib/locale-context";
 import { MobileRuntime } from "@/components/MobileApp";
 import mobileCss from "../mobile.css?url";
@@ -110,7 +109,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     scripts: [
       // Light/dark theme before first paint (the reader's choice is kept in this browser only).
       { children: THEME_BOOT },
-      { children: `document.fonts.add(new FontFace("Bodoni Moda", "url(/brand/bodoni-moda-brand.woff), url(${new URL(brandFont.url, `https://${SITE.domain}`).href})", { weight: "700", style: "normal" }));` },
+      { children: `document.fonts.add(new FontFace("Bodoni Moda", "url(/brand/bodoni-moda-brand.woff)", { weight: "700", style: "normal" }));` },
       // Cloudflare Web Analytics: cookieless, no personal data. Off until a token is set.
       ...(SITE.cloudflareAnalyticsToken
         ? [{ src: "https://static.cloudflareinsights.com/beacon.min.js", defer: true, "data-cf-beacon": JSON.stringify({ token: SITE.cloudflareAnalyticsToken }) }]
