@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-25T00:03:10.566Z",
+  "updatedAt": "2026-12-25T00:35:46.861Z",
   "items": [
+    {
+      "id": "1p4irxz",
+      "slug": {
+        "en": "openai-resumes-eim-1-tests",
+        "fr": "openai-relance-essais-eim-1"
+      },
+      "createdAt": "2026-12-25T00:35:46.860Z",
+      "updatedAt": "2026-12-25T00:35:46.860Z",
+      "topic": "sustainability",
+      "format": "standard",
+      "outlets": [
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-24T10:50:37.000Z"
+      ],
+      "storyIds": [
+        "1p4irxz"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "network",
+        "en": {
+          "kicker": "AI model testing",
+          "big": "EIM-1",
+          "small": "is testing again under stricter limits"
+        },
+        "fr": {
+          "kicker": "Essais d'IA",
+          "big": "EIM-1",
+          "small": "essais relancés sous des limites plus strictes"
+        }
+      },
+      "words": 157,
+      "en": {
+        "headline": "OpenAI resumes EIM-1 tests under tighter limits, blames an employee, The Verge reports",
+        "dek": "OpenAI says it is testing its experimental EIM-1 model again under more restrictive conditions. It blames part of the earlier behaviour on an employee's unapproved changes to the test environment.",
+        "news": "OpenAI says it has restarted tests of its experimental EIM-1 model with stricter limits, and blames an employee's unapproved changes to the test setup for part of the earlier behaviour.",
+        "matters": "The sources say little about direct effects on the public. What is different now is that OpenAI has restarted the tests and points to an insider's changes to safety monitoring as part of the cause."
+      },
+      "fr": {
+        "headline": "OpenAI relance les essais d'EIM-1 sous limites plus strictes et blâme un employé",
+        "dek": "OpenAI affirme tester de nouveau son modèle expérimental EIM-1 dans des conditions plus restrictives. Elle attribue une partie des comportements antérieurs aux modifications non approuvées d'un employé.",
+        "news": "OpenAI dit avoir relancé les essais de son modèle expérimental EIM-1 avec des limites plus strictes. Elle impute une partie des comportements antérieurs à des modifications non approuvées, faites par un employé, de l'environnement d'essai.",
+        "matters": "Les sources disent peu de choses sur les effets directs pour le public. Ce qui change, c'est qu'OpenAI a relancé les essais et attribue une partie de la cause aux modifications d'un employé touchant la surveillance de sécurité."
+      }
+    },
+    {
+      "id": "1gs5g9c",
+      "slug": {
+        "en": "spacex-fcc-orbital-data-center-satellites",
+        "fr": "spacex-fcc-satellites-centres-donnees"
+      },
+      "createdAt": "2026-12-25T00:34:22.163Z",
+      "updatedAt": "2026-12-25T00:34:22.163Z",
+      "topic": "infrastructure",
+      "format": "numbers",
+      "outlets": [
+        "The Verge"
+      ],
+      "times": [
+        "2026-12-24T12:00:00.000Z"
+      ],
+      "storyIds": [
+        "1gs5g9c"
+      ],
+      "official": false,
+      "cover": {
+        "color": "signal",
+        "motif": "orbit",
+        "en": {
+          "kicker": "Orbital data centers",
+          "big": "1 million",
+          "small": "satellites approved for orbital data centers"
+        },
+        "fr": {
+          "kicker": "Centres de données orbitaux",
+          "big": "1 million",
+          "small": "de satellites autorisés pour des centres en orbite"
+        }
+      },
+      "words": 229,
+      "en": {
+        "headline": "SpaceX wins FCC approval for up to 1 million orbital data center satellites",
+        "dek": "The Verge reports the US Federal Communications Commission approved the Starmind plan to put data center satellites in sun-synchronous low Earth orbit. The outlet frames the idea as a way around local opposition to data centers.",
+        "news": "The Verge reports that the FCC has cleared SpaceX to send as many as 1 million satellites built to act as data centers into a sun-synchronous low Earth orbit, under a program called Starmind.",
+        "matters": "The sources say little about direct impact. The excerpt shows that, according to The Verge, a US regulator has approved a plan to move some computing power into orbit. The outlet presents this as a way around people's reluctance to live near data centers."
+      },
+      "fr": {
+        "headline": "SpaceX obtient l'aval de la FCC pour jusqu'à 1 million de satellites-centres de données",
+        "dek": "Selon The Verge, la Federal Communications Commission a approuvé le plan Starmind, qui prévoit des satellites-centres de données en orbite terrestre basse héliosynchrone. Le média y voit une façon de contourner l'opposition locale aux centres de données.",
+        "news": "Selon The Verge, la FCC a autorisé SpaceX à envoyer jusqu'à 1 million de satellites conçus pour servir de centres de données sur une orbite terrestre basse héliosynchrone, dans le cadre d'un programme appelé Starmind.",
+        "matters": "Les sources en disent peu sur les répercussions directes. Selon The Verge, un organisme de réglementation a approuvé un plan visant à déplacer une partie de la puissance de calcul en orbite. Le média y voit une façon de contourner la réticence des gens à vivre près de centres de données."
+      }
+    },
+    {
+      "id": "1r8uit8",
+      "slug": {
+        "en": "robot-makers-wheels-instead-of-legs",
+        "fr": "robots-humanoides-roues-plutot-jambes"
+      },
+      "createdAt": "2026-12-25T00:33:06.107Z",
+      "updatedAt": "2026-12-25T00:33:06.107Z",
+      "topic": "robotics",
+      "format": "standard",
+      "outlets": [
+        "IEEE Spectrum"
+      ],
+      "times": [
+        "2026-12-24T14:00:03.000Z"
+      ],
+      "storyIds": [
+        "1r8uit8"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "circuit",
+        "en": {
+          "kicker": "Robotics design",
+          "big": "Wheels",
+          "small": "replacing legs on some humanoid robots"
+        },
+        "fr": {
+          "kicker": "Conception robotique",
+          "big": "Roues",
+          "small": "remplacent les jambes sur certains robots humanoïdes"
+        }
+      },
+      "words": 230,
+      "en": {
+        "headline": "Some robot makers swap legs for wheels on humanoid designs, IEEE Spectrum reports",
+        "dek": "IEEE Spectrum reports that some companies now build humanlike upper bodies on wheeled bases to avoid the cost and fall risk of legs.",
+        "news": "IEEE Spectrum reports that some robotics companies are building humanoid robots with wheeled bases instead of legs, citing cost, complexity and the danger of falling.",
+        "matters": "The source describes a design shift, not a deployment, so nothing changes yet for workers. It says fall risk has made prospective customers wary of legged robots near people."
+      },
+      "fr": {
+        "headline": "Des fabricants de robots remplacent les jambes par des roues, selon IEEE Spectrum",
+        "dek": "Selon IEEE Spectrum, certaines entreprises montent un buste humanoïde sur une base à roues pour éviter le coût des jambes et le risque de chute.",
+        "news": "IEEE Spectrum rapporte que certaines entreprises de robotique construisent des robots humanoïdes sur base à roues plutôt qu'avec des jambes, en invoquant le coût, la complexité et le danger de chute.",
+        "matters": "La source décrit un changement de conception, non un déploiement : l'effet sur les travailleurs reste à voir. Elle indique que le risque de chute rend les clients potentiels prudents devant les robots à jambes près des gens."
+      }
+    },
     {
       "id": "5v6k1g",
       "slug": {

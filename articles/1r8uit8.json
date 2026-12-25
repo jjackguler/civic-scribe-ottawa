@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "id": "1r8uit8",
+  "slug": {
+    "en": "robot-makers-wheels-instead-of-legs",
+    "fr": "robots-humanoides-roues-plutot-jambes"
+  },
+  "createdAt": "2026-12-25T00:33:06.107Z",
+  "updatedAt": "2026-12-25T00:33:06.107Z",
+  "topic": "robotics",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "IEEE Spectrum",
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "publishedAt": "2026-12-24T14:00:03.000Z",
+      "storyId": "1r8uit8",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "circuit",
+    "en": {
+      "kicker": "Robotics design",
+      "big": "Wheels",
+      "small": "replacing legs on some humanoid robots"
+    },
+    "fr": {
+      "kicker": "Conception robotique",
+      "big": "Roues",
+      "small": "remplacent les jambes sur certains robots humanoïdes"
+    }
+  },
+  "en": {
+    "headline": "Some robot makers swap legs for wheels on humanoid designs, IEEE Spectrum reports",
+    "news": "IEEE Spectrum reports that some robotics companies are building humanoid robots with wheeled bases instead of legs, citing cost, complexity and the danger of falling.",
+    "thirty": [
+      "IEEE Spectrum says no humanoid robot is yet working in a large-scale commercial setting.",
+      "Legged robots must keep balancing and could fall on people nearby.",
+      "Some firms now pair humanlike upper bodies with wheeled bases instead of legs."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "IEEE Spectrum says that, despite high-profile demonstrations, no humanoid robot has been put to work in a large-scale commercial setting.",
+        "by": "IEEE Spectrum",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "IEEE Spectrum says some robotics companies are taking a different approach: humanlike upper bodies on wheeled bases rather than legs and feet.",
+        "by": "IEEE Spectrum",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which companies are building wheeled humanoids, and how many are in use.",
+      "Whether wheeled designs will cost less or win more customers than legged ones.",
+      "How well wheeled robots could work in homes with stairs and narrow doorways."
+    ],
+    "matters": "The source describes a design shift, not a deployment, so nothing changes yet for workers. It says fall risk has made prospective customers wary of legged robots near people.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A humanoid robot is a machine shaped roughly like a person. Backers hope such robots could do many jobs people do now, but IEEE Spectrum says none are yet used at large commercial scale. [s1]",
+        "Robots that walk must keep their balance all the time, and they could fall on people nearby. So some companies are building robots with a human-like upper body that rolls on wheels instead. [s1]"
+      ],
+      "standard": [
+        "IEEE Spectrum reports that some robotics companies are moving away from legs on humanoid robots. In the outlet's account, the new designs keep a humanlike upper body but roll on wheels, with no legs or feet. [s1]",
+        "The article was published on 24 December 2026 and is the only report supplied for this event. [s1]",
+        "According to IEEE Spectrum, the promise of fully humanoid robots is that copying the human form would let them fit quickly into many jobs people do now. The outlet says that promise remains unrealized, and that despite splashy demonstrations, no humanoid robot has been put to work in a large-scale commercial setting. [s1]",
+        "IEEE Spectrum names cost, complexity and the risk of a robot that must constantly balance itself as factors working against legged humanoids. It adds that a legged robot working around people could fall on them, which has made prospective customers wary. [s1]",
+        "The outlet says wheeled designs are not ideal for less structured places such as homes, which have stairs and narrow doorways. The excerpt does not name the companies or give figures. [s1]",
+        "For people who work alongside machines, the main stake the outlet raises is safety. A robot that can topple onto a person is a concern for customers, and wheels are one response. [s1]",
+        "The report describes trade-offs, not products on the market, so it does not show any change yet in jobs or homes. [s1]"
+      ],
+      "expert": [
+        "IEEE Spectrum frames the shift as a response to cost, complexity and the balance risk of legged humanoids, which it says has made prospective customers wary. [s1]",
+        "The wheeled-base, humanlike-upper-body form is described as poorly suited to unstructured settings such as homes with stairs and narrow doorways. The excerpt gives no company names, prices or deployment figures. [s1]"
+      ]
+    },
+    "seoTitle": "Robot makers swap legs for wheels, IEEE Spectrum says",
+    "dek": "IEEE Spectrum reports that some companies now build humanlike upper bodies on wheeled bases to avoid the cost and fall risk of legs.",
+    "metaDescription": "Some robotics firms are building humanoid robots on wheeled bases instead of legs, citing cost, complexity and fall risk, IEEE Spectrum reports.",
+    "keywords": [
+      "humanoid robots",
+      "wheeled robots",
+      "robot safety",
+      "ieee spectrum",
+      "robotics companies"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "IEEE Spectrum reports that some robotics companies are moving away from legs on humanoid robots. In the outlet's account, the new designs keep a humanlike upper body but roll on wheels, with no legs or feet. [s1]",
+          "The article was published on 24 December 2026 and is the only report supplied for this event. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "According to IEEE Spectrum, the promise of fully humanoid robots is that copying the human form would let them fit quickly into many jobs people do now. The outlet says that promise remains unrealized, and that despite splashy demonstrations, no humanoid robot has been put to work in a large-scale commercial setting. [s1]",
+          "IEEE Spectrum names cost, complexity and the risk of a robot that must constantly balance itself as factors working against legged humanoids. It adds that a legged robot working around people could fall on them, which has made prospective customers wary. [s1]",
+          "The outlet says wheeled designs are not ideal for less structured places such as homes, which have stairs and narrow doorways. The excerpt does not name the companies or give figures. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who work alongside machines, the main stake the outlet raises is safety. A robot that can topple onto a person is a concern for customers, and wheels are one response. [s1]",
+          "The report describes trade-offs, not products on the market, so it does not show any change yet in jobs or homes. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why are some robot makers moving away from legs?",
+        "a": "According to IEEE Spectrum, they cite cost, complexity and the danger of a legged robot falling, which could land on people working nearby."
+      },
+      {
+        "q": "Have humanoid robots been put to work commercially?",
+        "a": "IEEE Spectrum says no humanoid robot has yet been put to work in a large-scale commercial setting, despite splashy demonstrations."
+      },
+      {
+        "q": "Are wheeled robots suited to homes?",
+        "a": "The outlet says wheeled designs are not ideal for less structured places such as homes, which have stairs and narrow doorways."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/labs/work",
+        "label": "AI at work"
+      },
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Des fabricants de robots remplacent les jambes par des roues, selon IEEE Spectrum",
+    "news": "IEEE Spectrum rapporte que certaines entreprises de robotique construisent des robots humanoïdes sur base à roues plutôt qu'avec des jambes, en invoquant le coût, la complexité et le danger de chute.",
+    "thirty": [
+      "Selon IEEE Spectrum, les robots humanoïdes n'ont pas encore été déployés à grande échelle commerciale.",
+      "Un robot à jambes doit sans cesse garder son équilibre et pourrait tomber sur des gens à proximité.",
+      "Des entreprises associent désormais un haut du corps humanoïde à une base à roues, sans jambes."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Selon IEEE Spectrum, malgré des démonstrations très remarquées, les robots humanoïdes n'ont pas encore été déployés dans un cadre commercial à grande échelle.",
+        "by": "IEEE Spectrum",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "IEEE Spectrum affirme que certaines entreprises de robotique adoptent une autre approche : un haut du corps humanoïde installé sur une base à roues, sans jambes ni pieds.",
+        "by": "IEEE Spectrum",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quelles entreprises construisent des humanoïdes à roues, et combien de ces robots sont utilisés.",
+      "Si les modèles à roues coûteront moins cher ou séduiront plus de clients que ceux à jambes.",
+      "Dans quelle mesure des robots à roues pourraient servir dans des domiciles avec escaliers et portes étroites."
+    ],
+    "matters": "La source décrit un changement de conception, non un déploiement : l'effet sur les travailleurs reste à voir. Elle indique que le risque de chute rend les clients potentiels prudents devant les robots à jambes près des gens.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un robot humanoïde est une machine dont la forme rappelle celle d'une personne. Ses promoteurs espèrent qu'il pourra faire de nombreux emplois actuels, mais IEEE Spectrum indique que ces robots n'ont pas encore été déployés à grande échelle commerciale. [s1]",
+        "Un robot qui marche doit garder son équilibre en tout temps, et il pourrait tomber sur des gens à proximité. Des entreprises construisent donc des robots dont le haut du corps ressemble à celui d'un humain, mais qui roulent sur des roues. [s1]"
+      ],
+      "standard": [
+        "IEEE Spectrum rapporte que certaines entreprises de robotique délaissent les jambes pour leurs robots humanoïdes. Selon le média, les nouveaux modèles gardent un haut du corps humanoïde, mais roulent sur des roues, sans jambes ni pieds. [s1]",
+        "L'article a été publié le 24 décembre 2026. Il s'agit du seul compte rendu fourni sur ce sujet. [s1]",
+        "Selon IEEE Spectrum, la promesse des robots pleinement humanoïdes est que la copie de la forme humaine leur permettrait de s'intégrer vite à de nombreux emplois actuels. Le média juge que cette promesse ne s'est pas réalisée: malgré des démonstrations spectaculaires, les robots humanoïdes n'ont pas encore été déployés dans un cadre commercial à grande échelle. [s1]",
+        "IEEE Spectrum cite le coût, la complexité et le risque d'un robot qui doit constamment s'équilibrer parmi les facteurs défavorables aux humanoïdes à jambes. Il ajoute qu'un robot à jambes qui travaille près de personnes pourrait tomber sur elles, ce qui rend les clients potentiels prudents. [s1]",
+        "Le média précise que les modèles à roues conviennent mal aux milieux moins structurés, comme les domiciles, avec leurs escaliers et leurs portes étroites. L'extrait reste muet sur les entreprises et sur les chiffres. [s1]",
+        "Pour les personnes qui travaillent aux côtés de machines, l'enjeu principal soulevé par le média est la sécurité. Un robot susceptible de tomber sur quelqu'un inquiète les clients, et les roues sont une réponse. [s1]",
+        "Le texte décrit des compromis de conception, pas des produits en vente. L'effet sur les emplois et sur les domiciles reste donc à établir. [s1]"
+      ],
+      "expert": [
+        "IEEE Spectrum présente ce virage comme une réponse au coût, à la complexité et au risque d'équilibre des humanoïdes à jambes, qui rend selon lui les clients potentiels prudents. [s1]",
+        "Le modèle à base à roues et à haut du corps humanoïde est décrit comme mal adapté aux milieux non structurés, tels que les domiciles avec escaliers et portes étroites. L'extrait ne donne ni noms d'entreprises, ni prix, ni chiffres de déploiement. [s1]"
+      ]
+    },
+    "seoTitle": "Robots humanoïdes: roues plutôt que jambes, selon IEEE",
+    "dek": "Selon IEEE Spectrum, certaines entreprises montent un buste humanoïde sur une base à roues pour éviter le coût des jambes et le risque de chute.",
+    "metaDescription": "Certaines entreprises de robotique construisent des robots humanoïdes sur base à roues au lieu de jambes, pour le coût…",
+    "keywords": [
+      "robots humanoïdes",
+      "robots à roues",
+      "sécurité des robots",
+      "ieee spectrum",
+      "entreprises de robotique"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "IEEE Spectrum rapporte que certaines entreprises de robotique délaissent les jambes pour leurs robots humanoïdes. Selon le média, les nouveaux modèles gardent un haut du corps humanoïde, mais roulent sur des roues, sans jambes ni pieds. [s1]",
+          "L'article a été publié le 24 décembre 2026. Il s'agit du seul compte rendu fourni sur ce sujet. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Selon IEEE Spectrum, la promesse des robots pleinement humanoïdes est que la copie de la forme humaine leur permettrait de s'intégrer vite à de nombreux emplois actuels. Le média juge que cette promesse ne s'est pas réalisée: malgré des démonstrations spectaculaires, les robots humanoïdes n'ont pas encore été déployés dans un cadre commercial à grande échelle. [s1]",
+          "IEEE Spectrum cite le coût, la complexité et le risque d'un robot qui doit constamment s'équilibrer parmi les facteurs défavorables aux humanoïdes à jambes. Il ajoute qu'un robot à jambes qui travaille près de personnes pourrait tomber sur elles, ce qui rend les clients potentiels prudents. [s1]",
+          "Le média précise que les modèles à roues conviennent mal aux milieux moins structurés, comme les domiciles, avec leurs escaliers et leurs portes étroites. L'extrait reste muet sur les entreprises et sur les chiffres. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les personnes qui travaillent aux côtés de machines, l'enjeu principal soulevé par le média est la sécurité. Un robot susceptible de tomber sur quelqu'un inquiète les clients, et les roues sont une réponse. [s1]",
+          "Le texte décrit des compromis de conception, pas des produits en vente. L'effet sur les emplois et sur les domiciles reste donc à établir. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Pourquoi certains fabricants de robots délaissent-ils les jambes?",
+        "a": "Selon IEEE Spectrum, ils invoquent le coût, la complexité et le danger qu'un robot à jambes tombe sur des personnes travaillant à proximité."
+      },
+      {
+        "q": "Des robots humanoïdes ont-ils déjà été déployés commercialement?",
+        "a": "IEEE Spectrum indique qu'aucun robot humanoïde n'a encore été déployé dans un cadre commercial à grande échelle, malgré des démonstrations spectaculaires."
+      },
+      {
+        "q": "Les robots à roues conviennent-ils aux domiciles?",
+        "a": "Le média précise que les modèles à roues conviennent mal aux milieux moins structurés comme les domiciles, avec leurs escaliers et leurs portes étroites."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/labs/work",
+        "label": "L'IA au travail"
+      },
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 230,
+    "fr": 248
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T00:32:04.375Z",
+      "verdict": "done",
+      "notes": [
+        "223 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T00:32:21.708Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"According to IEEE Spectrum, humanoid robots have not yet reached large-scale com\".",
+        "Too close to IEEE Spectrum's wording (\"humanoid robots have yet to be deployed in any…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T00:32:26.647Z",
+      "verdict": "pass",
+      "notes": [
+        "The dek says the companies build wheeled designs 'to avoid' cost and fall risk. This states a motive as fact. Attribute it to the outlet, e.g. 'IEEE Spectrum says the shift responds to cost and fall risk'.",
+        "'Backers hope' is not attributed to any named source. Attribute it to the outlet's account of the promise of humanoid robots, as the known section does.",
+        "The headline's 'swap legs for wheels' is stronger than the source's 'taking a different approach' and 'moving away from legs'. Consider a more measured verb.",
+        "'The main stake the outlet raises is safety' is a reasonable reading but is an editorial judgement. Say the outlet 'focuses on safety' to keep it attributed."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T00:32:56.775Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Selon IEEE Spectrum, aucun robot humanoïde ne travaille encore dans un cadre com\", denial not in the sources: \"Selon IEEE Spectrum, malgré des démonstrations très remarquées, aucun robot huma\", denial not in the sources: \"Ses promoteurs espèrent il pourra faire de nombreux emplois actuels, mais IEEE S\".",
+        "248 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T00:33:03.683Z",
+      "verdict": "done",
+      "notes": [
+        "en: Robot makers swap legs for wheels, IEEE Spectrum says (53)",
+        "fr: Robots humanoïdes: roues plutôt que jambes, selon IEEE (54)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T00:33:06.107Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/circuit \"Wheels\""
+      ]
+    }
+  ]
+}

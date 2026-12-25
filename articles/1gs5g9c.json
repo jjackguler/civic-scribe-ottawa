@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "id": "1gs5g9c",
+  "slug": {
+    "en": "spacex-fcc-orbital-data-center-satellites",
+    "fr": "spacex-fcc-satellites-centres-donnees"
+  },
+  "createdAt": "2026-12-25T00:34:22.163Z",
+  "updatedAt": "2026-12-25T00:34:22.163Z",
+  "topic": "infrastructure",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Verge",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "storyId": "1gs5g9c",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "signal",
+    "motif": "orbit",
+    "en": {
+      "kicker": "Orbital data centers",
+      "big": "1 million",
+      "small": "satellites approved for orbital data centers"
+    },
+    "fr": {
+      "kicker": "Centres de données orbitaux",
+      "big": "1 million",
+      "small": "de satellites autorisés pour des centres en orbite"
+    }
+  },
+  "en": {
+    "headline": "SpaceX wins FCC approval for up to 1 million orbital data center satellites",
+    "news": "The Verge reports that the FCC has cleared SpaceX to send as many as 1 million satellites built to act as data centers into a sun-synchronous low Earth orbit, under a program called Starmind.",
+    "thirty": [
+      "SpaceX plans data centers in orbit, says The Verge.",
+      "The FCC approved up to 1 million satellites for the Starmind program.",
+      "The Verge argues the night sky should not serve as a server farm."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The FCC says, as quoted by The Verge, that the plan will \"bring the human race closer to a Kardashev II civilizati…\" (the excerpt cuts off).",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether and when any of the satellites will launch.",
+      "How the data centers would work in orbit, and at what cost.",
+      "What the effects on the night sky would be."
+    ],
+    "matters": "The sources say little about direct impact. The excerpt shows that, according to The Verge, a US regulator has approved a plan to move some computing power into orbit. The outlet presents this as a way around people's reluctance to live near data centers.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "SpaceX, the rocket and satellite company, wants to put data center satellites into space. [s1] The Verge says a US regulator, the FCC, has approved up to 1 million satellites for this plan, called Starmind. [s1]",
+        "Data centers are large buildings full of computers. The Verge says many people do not want them nearby, so the idea is to place them in orbit instead. [s1] The Verge is skeptical and says the night sky is not a server farm. [s1]"
+      ],
+      "standard": [
+        "The report comes from a single outlet, and only a short excerpt was available. The Verge presents it as an opinion-style piece titled \"The night sky is not your server farm.\" [s1]",
+        "According to The Verge, SpaceX is the company behind the plan and the FCC gave the approval. [s1] The outlet says the FCC seems to have fully accepted the idea of orbital data centers. [s1] It quotes the agency as promising the plan will \"bring the human race closer to a Kardashev II civilizati…\", where the excerpt ends. [s1]",
+        "The Verge describes the logic behind the plan this way: people dislike having data centers near them, yet demand for computing power keeps growing, so the proposal is to put the data centers where no one is living. [s1] These are the outlet's characterizations, not statements from SpaceX.",
+        "The excerpt does not say when launches would begin, what the system would cost, or how the satellites would operate. No other outlet's account was available to confirm the details. [s1]",
+        "The Verge's headline signals a worry about using the night sky as infrastructure. [s1] The excerpt does not spell out the specific concerns, so they cannot be detailed here.",
+        "What is different now is that a regulator has approved the scale of the plan, up to 1 million satellites, according to The Verge. [s1] Readers in Canada should note that the excerpt says nothing about Canadian effects."
+      ],
+      "expert": [
+        "The Verge reports FCC approval for up to 1 million data center satellites in sun-synchronous low Earth orbit under SpaceX's Starmind program. [s1]",
+        "The FCC is quoted as saying the plan will help \"bring the human race closer to a Kardashev II civilizati…\"; the excerpt is truncated. [s1] No technical specifications, power figures or launch schedule appear in the excerpt."
+      ]
+    },
+    "seoTitle": "FCC approves SpaceX plan for up to 1 million satellites",
+    "dek": "The Verge reports the US Federal Communications Commission approved the Starmind plan to put data center satellites in sun-synchronous low Earth orbit. The outlet frames the idea as a way around local opposition to data centers.",
+    "metaDescription": "The Verge reports the FCC cleared SpaceX's Starmind plan for up to 1 million orbital data center satellites. Here is what the single source says and what…",
+    "keywords": [
+      "spacex starmind",
+      "fcc spacex approval",
+      "orbital data centers",
+      "sun-synchronous orbit satellites",
+      "space data centers"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The report comes from a single outlet, and only a short excerpt was available. The Verge presents it as an opinion-style piece titled \"The night sky is not your server farm.\" [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "According to The Verge, SpaceX is the company behind the plan and the FCC gave the approval. [s1] The outlet says the FCC seems to have fully accepted the idea of orbital data centers. [s1] It quotes the agency as promising the plan will \"bring the human race closer to a Kardashev II civilizati…\", where the excerpt ends. [s1]",
+          "The Verge describes the logic behind the plan this way: people dislike having data centers near them, yet demand for computing power keeps growing, so the proposal is to put the data centers where no one is living. [s1] These are the outlet's characterizations, not statements from SpaceX.",
+          "The excerpt does not say when launches would begin, what the system would cost, or how the satellites would operate. No other outlet's account was available to confirm the details. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The Verge's headline signals a worry about using the night sky as infrastructure. [s1] The excerpt does not spell out the specific concerns, so they cannot be detailed here.",
+          "What is different now is that a regulator has approved the scale of the plan, up to 1 million satellites, according to The Verge. [s1] Readers in Canada should note that the excerpt says nothing about Canadian effects."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What did the FCC approve?",
+        "a": "According to The Verge, the FCC cleared SpaceX to send as many as 1 million satellites built to act as data centers into a sun-synchronous low Earth orbit, under a program called Starmind."
+      },
+      {
+        "q": "Does the report say when launches would begin?",
+        "a": "No. The excerpt does not say when launches would begin, what the system would cost, or how the satellites would operate."
+      },
+      {
+        "q": "Have other outlets confirmed the details?",
+        "a": "No other outlet's account was available to confirm the details, so this report rests on a single outlet and a short excerpt."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      },
+      {
+        "path": "/values",
+        "label": "Our values"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "SpaceX obtient l'aval de la FCC pour jusqu'à 1 million de satellites-centres de données",
+    "news": "Selon The Verge, la FCC a autorisé SpaceX à envoyer jusqu'à 1 million de satellites conçus pour servir de centres de données sur une orbite terrestre basse héliosynchrone, dans le cadre d'un programme appelé Starmind.",
+    "thirty": [
+      "SpaceX prévoit des centres de données en orbite, selon The Verge.",
+      "La FCC a approuvé jusqu'à 1 million de satellites pour le programme Starmind.",
+      "The Verge soutient que le ciel nocturne ne devrait pas servir de parc de serveurs."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Selon The Verge, la FCC affirme que le plan va « bring the human race closer to a Kardashev II civilizati… » (l'extrait s'interrompt ici).",
+        "by": "The Verge",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si les satellites seront lancés et à quel moment.",
+      "Comment les centres de données fonctionneraient en orbite, et à quel coût.",
+      "Quels seraient les effets sur le ciel nocturne."
+    ],
+    "matters": "Les sources en disent peu sur les répercussions directes. Selon The Verge, un organisme de réglementation a approuvé un plan visant à déplacer une partie de la puissance de calcul en orbite. Le média y voit une façon de contourner la réticence des gens à vivre près de centres de données.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "SpaceX, l'entreprise de fusées et de satellites, veut placer des satellites-centres de données dans l'espace. [s1] Selon The Verge, l'organisme de réglementation FCC a approuvé jusqu'à 1 million de satellites pour ce plan, appelé Starmind. [s1]",
+        "Un centre de données est un grand bâtiment rempli d'ordinateurs. The Verge affirme que bien des gens n'en veulent pas près de chez eux; l'idée est donc de les placer en orbite. [s1] The Verge se montre sceptique et écrit que le ciel nocturne n'est pas un parc de serveurs. [s1]"
+      ],
+      "standard": [
+        "Cette information provient d'un seul média, et seul un court extrait était accessible. The Verge la présente sous forme d'un texte d'opinion intitulé « The night sky is not your server farm ». [s1]",
+        "Selon The Verge, SpaceX est l'entreprise à l'origine du plan et la FCC a donné son approbation. [s1] Le média écrit que la FCC semble avoir pleinement adhéré à l'idée des centres de données orbitaux. [s1] Il cite l'organisme, qui promet que le plan va « bring the human race closer to a Kardashev II civilizati… », là où l'extrait s'arrête. [s1]",
+        "The Verge décrit ainsi la logique du plan: les gens n'aiment pas avoir des centres de données près de chez eux, mais la demande de puissance de calcul continue de croître; on propose donc de les installer là où personne ne vit. [s1] Il s'agit de la lecture du média, non de déclarations de SpaceX.",
+        "L'extrait ne précise ni la date des lancements, ni le coût du système, ni le fonctionnement des satellites. Aucun autre média n'était disponible pour confirmer les détails. [s1]",
+        "Le titre de The Verge laisse voir une inquiétude à l'idée d'utiliser le ciel nocturne comme infrastructure. [s1] L'extrait ne détaille pas ces préoccupations; elles ne peuvent donc pas être précisées ici.",
+        "Ce qui change, c'est qu'un organisme de réglementation a approuvé l'ampleur du plan, soit jusqu'à 1 million de satellites, selon The Verge. [s1] Pour les lecteurs au Canada, l'extrait ne dit rien des effets possibles au pays."
+      ],
+      "expert": [
+        "The Verge rapporte l'approbation par la FCC de jusqu'à 1 million de satellites-centres de données sur orbite terrestre basse héliosynchrone, dans le programme Starmind de SpaceX. [s1]",
+        "La FCC est citée comme disant que le plan aidera à « bring the human race closer to a Kardashev II civilizati… »; l'extrait est tronqué. [s1] Aucune spécification technique, aucun chiffre de puissance ni calendrier de lancement n'apparaît dans l'extrait."
+      ]
+    },
+    "seoTitle": "FCC autorise SpaceX pour jusqu'à 1 million de satellites",
+    "dek": "Selon The Verge, la Federal Communications Commission a approuvé le plan Starmind, qui prévoit des satellites-centres de données en orbite terrestre basse héliosynchrone. Le média y voit une façon de contourner l'opposition locale aux centres de données.",
+    "metaDescription": "Selon The Verge, la FCC a approuvé le plan Starmind de SpaceX pour jusqu'à 1 million de satellites-centres de données. Ce que dit la source unique…",
+    "keywords": [
+      "spacex starmind",
+      "approbation fcc spacex",
+      "centres de données orbitaux",
+      "satellites orbite héliosynchrone",
+      "centres de données spatiaux"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Cette information provient d'un seul média, et seul un court extrait était accessible. The Verge la présente sous forme d'un texte d'opinion intitulé « The night sky is not your server farm ». [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Selon The Verge, SpaceX est l'entreprise à l'origine du plan et la FCC a donné son approbation. [s1] Le média écrit que la FCC semble avoir pleinement adhéré à l'idée des centres de données orbitaux. [s1] Il cite l'organisme, qui promet que le plan va « bring the human race closer to a Kardashev II civilizati… », là où l'extrait s'arrête. [s1]",
+          "The Verge décrit ainsi la logique du plan: les gens n'aiment pas avoir des centres de données près de chez eux, mais la demande de puissance de calcul continue de croître; on propose donc de les installer là où personne ne vit. [s1] Il s'agit de la lecture du média, non de déclarations de SpaceX.",
+          "L'extrait ne précise ni la date des lancements, ni le coût du système, ni le fonctionnement des satellites. Aucun autre média n'était disponible pour confirmer les détails. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Le titre de The Verge laisse voir une inquiétude à l'idée d'utiliser le ciel nocturne comme infrastructure. [s1] L'extrait ne détaille pas ces préoccupations; elles ne peuvent donc pas être précisées ici.",
+          "Ce qui change, c'est qu'un organisme de réglementation a approuvé l'ampleur du plan, soit jusqu'à 1 million de satellites, selon The Verge. [s1] Pour les lecteurs au Canada, l'extrait ne dit rien des effets possibles au pays."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'a approuvé la FCC?",
+        "a": "Selon The Verge, la FCC a autorisé SpaceX à envoyer jusqu'à 1 million de satellites conçus pour servir de centres de données sur une orbite terrestre basse héliosynchrone, dans le cadre d'un programme appelé Starmind."
+      },
+      {
+        "q": "Le texte indique-t-il quand les lancements commenceraient?",
+        "a": "Non. L'extrait ne précise ni la date des lancements, ni le coût du système, ni le fonctionnement des satellites."
+      },
+      {
+        "q": "D'autres médias ont-ils confirmé les détails?",
+        "a": "Aucun autre média n'était disponible pour confirmer les détails; l'information repose donc sur un seul média et un court extrait."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      },
+      {
+        "path": "/values",
+        "label": "Nos valeurs"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 229,
+    "fr": 236
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T00:33:16.397Z",
+      "verdict": "done",
+      "notes": [
+        "270 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T00:33:25.858Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to The Verge's wording (\"to launch up to 1 million data center satellites…\") in \"news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Verge's wording (\"to launch up to 1 million data center satellites…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 2 sentence(s) that still failed:",
+        "cut: \"SpaceX plans to launch up to 1 million data center satellites into sun-synchronous low Earth orbit as part of its Starmi\"",
+        "cut: \"The Verge reports that SpaceX has recently received approval from the US Federal Communications Commission (FCC) to laun\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T00:33:40.294Z",
+      "verdict": "fixed",
+      "notes": [
+        "The 'matters' section states as fact that the plan is 'a response to people's reluctance to live near data centers'. That is The Verge's framing of motive, not a verified fact, and the sources do not support stating it as certain.",
+        "The 'plain' section says SpaceX wants to put 'computers that run AI and online services' into space. The source says only 'data center satellites'; the AI claim is not supported."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T00:33:46.624Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states the FCC approval as fact without naming The Verge. Attribute it, for example \"According to The Verge, SpaceX wins FCC approval...\", since the approval rests on one outlet and a truncated excerpt.",
+        "The word \"wins\" leans toward promotional framing. \"Gets\" or \"receives\" would be more neutral.",
+        "The \"thirty\" and \"plain\" bullets state the approval and the 1 million satellite figure without attribution. Add \"according to The Verge\" where the claim appears.",
+        "The sentence on Canadian readers is not supported by the sources and is not needed. Remove it or tie it to a source that addresses Canada.",
+        "The description of SpaceX as \"the rocket and satellite company\" is not in the sources. Either cite it or keep the description to what The Verge says.",
+        "The article is written as an opinion-style piece without saying so in the body. Note that the outlet's piece is opinion, so readers can weigh its framing.",
+        "The excerpt is truncated at the FCC quote. Say clearly that the full quote could not be checked."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T00:34:09.183Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): États-Unis.",
+        "236 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T00:34:19.842Z",
+      "verdict": "done",
+      "notes": [
+        "en: FCC approves SpaceX plan for up to 1 million satellites (55)",
+        "fr: FCC autorise SpaceX pour jusqu'à 1 million de satellites (56)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T00:34:22.163Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/orbit \"1 million\""
+      ]
+    }
+  ]
+}
