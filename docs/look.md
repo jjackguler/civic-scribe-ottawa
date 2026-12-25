@@ -105,3 +105,21 @@ a photo cut into the shape of the day, and the drawn picture with text around it
 - **The lights in the name** (owner, 24 Dec 2026: "now and then the AI should be LED, colourful"). In the header, "AI" becomes a small LED board for about five seconds, then waits in ink. Six shows in `src/editions/led.ts`, one of them a face that winks. By night the letters stay lit. Off for readers who ask for less motion, off screen and in a hidden tab.
 - **One family.** Martian Grotesk for the ink, and our own drawing of the same letters on a grid, 15 cells to the em (`src/fonts/grid.woff2`). Running text stays Literata, small print Schibsted Grotesk. Cells are for large sizes only, 24px and up.
 - The licence is in `src/fonts/OFL-MartianGrotesk.txt`. `type-metrics.ts` and `nameplate.ts` are read from the same files.
+
+# The author's page (25 Dec 2026)
+
+Asked for by the owner: a page like the ones that win newspaper design awards, one writer and one picture at a time,
+opening with a passage from his book, open to academics under their own names. `/authors` shows the newest page,
+`/authors/<slug>` keeps each one. It is a menu line under Ideas, not an eighth section.
+
+- **Content:** `PAGES` in `src/lib/authors.ts`. A page has a day and a signature: it appears by itself on its day (Ottawa
+  time) once `approvedBy` names an editor. `null` is a draft, seen in development only (or with `VITE_AUTHOR_DRAFTS=1`
+  in a preview build). When no new page is due, the last one stays.
+- **Unsigned text still travels in the site's code.** Before merging to main, take out pages nobody has signed.
+- **Pictures:** four files per page in `public/img/authors`: `<slug>.webp` (1920 x 1080), `-tall` (1050 x 1400, phones),
+  `-s` (720 x 405) and `<slug>.jpg` (1200 x 675, share card). The first ones are 3D scenes written in code
+  (`scripts/authors/`), lit like a cave. The page says so: how we use AI rules out pictures that pass for news photos.
+- **Book text** is exact. `scripts/authors-test.ts` keeps a fingerprint of every passage and counts the words taken.
+- **The invitation** has no form of its own: it opens the reader's email to the editor or goes to `/tips`. The sheet
+  that prints the visitor's name works in the browser only.
+- Style sheet: `src/authors.css`, loaded only by these two routes.

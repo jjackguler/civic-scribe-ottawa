@@ -6,6 +6,12 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## The author's page (25 Dec 2026, branch `claude/authors-page`)
+- `/authors`, described at the end of `docs/look.md`. Every page waits for the owner's signature in `approvedBy`
+  (`src/lib/authors.ts`); set its `day` to the day it should appear.
+- Open before a daily series from The New Cave: the Kindle edition may be in KDP Select, which forbids publishing the
+  book's text digitally elsewhere. The owner checks this in KDP.
+
 ## Family-safe rule and takedowns (24 Dec 2026)
 - Editor: "we do not carry obscene stories", after a TechCrunch piece with a kissing picture led Human stakes.
 - To take down another outlet's story: add its id and headline to `src/lib/withdrawn.ts`, then publish. It leaves every
