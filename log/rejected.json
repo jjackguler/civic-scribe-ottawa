@@ -1,5 +1,23 @@
 [
   {
+    "id": "rw1esw",
+    "at": "2026-12-25T01:32:54.199Z",
+    "stage": "copy",
+    "headline": "Cohere completes merger with Germany’s Aleph Alpha, establishing foothold in Europe",
+    "reasons": [
+      "Not in the sources (names or numbers): VPC.",
+      "Too close to The Globe and Mail's wording (\"combined company will have more than 1 000 employees…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to insight.tmcnet.com's wording (\"ilhan scheer formerly ceo of aleph alpha becomes cohere…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to madrobot.blog's wording (\"what happens to aleph alpha s own ai such…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to testingcatalog.com's wording (\"deepen its work with schwarz digits and stackit on…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to The Globe and Mail's wording (\"to sell sovereign ai tools to businesses and governments…\") in \"news\": say it in our own words, or quote and attribute it.",
+      "Too close to insight.tmcnet.com's wording (\"ilhan scheer formerly ceo of aleph alpha becomes cohere…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to madrobot.blog's wording (\"aleph alpha s own ai such as kolibri a…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to testingcatalog.com's wording (\"deepen its work with schwarz digits and stackit on…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "btedqm",
     "at": "2026-12-25T01:02:52.452Z",
     "stage": "reporter",
