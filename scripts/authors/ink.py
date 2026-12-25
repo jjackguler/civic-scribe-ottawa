@@ -54,36 +54,6 @@ def d(g,s=1,ox=0,oy=0,flip=False,p=1,tol=.15):
             c=np.array(r.coords)[:-1];c=np.c_[ox+(-1 if flip else 1)*c[:,0]*s,oy-c[:,1]*s]
             out.append('M'+'L'.join(f'{a:.{p}f} {b:.{p}f}' for a,b in c)+'Z')
     return ''.join(out)
-def reader(pose=0,gap=.012):
-    """a person on the floor bent over a phone; faces left. Returns (body, phone)"""
-    g=np.random.default_rng(pose);j=lambda s:float(g.normal(0,s)) if pose else 0.
-    x,y,X,Y=grid(-.75,.75,-.1,1.25,700)
-    lx,ly=j(.03),j(.02);k=j(.035);hd=j(.10)
-    sh=(.15+lx,.665+ly);nk=(.045+lx,.775+ly);hc=(-.045+lx,.835+ly)
-    torso=chain(X,Y,[(.27,.14,.14),(.35,.36,.125),(.28+lx*.6,.55,.12),(*sh,.10)],.08)
-    torso=smin(torso,chain(X,Y,[(*sh,.066),(*nk,.056)]),.05)
-    a=.62+hd;head=ell(X,Y,*hc,.098,.128,a)
-    c,s=np.cos(a),np.sin(a);at=lambda u,v:(hc[0]+u*c-v*s,hc[1]+u*s+v*c)
-    head=smin(head,chain(X,Y,[(*at(-.02,-.085),.055),(*at(-.045,-.075),.05)]),.04);head=smin(head,chain(X,Y,[(*at(-.092,-.012),.018),(*at(-.112,-.03),.012)]),.02)
-    kind=pose%4
-    if kind==1:hair=smin(ell(X,Y,*at(.03,.04),.108,.118,a),chain(X,Y,[(*at(.09,-.02),.055),(*at(.10,-.12),.045),(*at(.12,-.20),.025)],.03),.04)      # long hair
-    elif kind==2:hair=smin(ell(X,Y,*at(.02,.035),.108,.112,a),ell(X,Y,*at(.09,.15),.05,.05,0),.02)      # bun
-    elif kind==3:hair=ell(X,Y,*at(.02,.045),.128,.122,a)
-    else:hair=ell(X,Y,*at(.025,.03),.106,.115,a)
-    head=smin(head,hair,.012);body=smin(torso,head,.02)
-    kx,ky=-.19+k,.50+k*.6
-    leg=chain(X,Y,[(.24,.13,.13),(kx,ky,.085),(kx-.075+k*.5,.28,.072),(kx-.10+k,.08,.05)],.04)
-    fx=kx-.09+k;leg=smin(leg,chain(X,Y,[(fx,.045,.045),(fx-.17,.030,.030)]),.035)
-    ph=(-.265+lx*.7,.64+ly);el=(.0+lx*.5,.44)
-    arm=chain(X,Y,[(sh[0]+.03,sh[1]-.05,.072),(*el,.055),(ph[0]+.05,ph[1]-.035,.036),(ph[0]+.012,ph[1]-.012,.034)],.04)
-    from scipy.ndimage import gaussian_filter as gf
-    P=lambda q:poly(np.maximum(gf(q,7),-Y),x,y)
-    B,L,A=P(body),P(leg),P(arm)
-    B=B.difference(L.buffer(gap)).difference(A.buffer(gap));L=L.difference(A.buffer(gap))
-    r=np.radians(62);u=np.array([np.cos(r),np.sin(r)]);v=np.array([-u[1],u[0]]);o=np.array(ph)+[-.012,.03]
-    phone=Polygon([o+u*q*.085+v*w*.014 for q,w in((-1,-1),(1,-1),(1,1),(-1,1))]).buffer(.006)
-    return unary_union([B,L,A]).difference(phone.buffer(gap*.8)),phone
-
 def hand(n=512,seed=0,arm=True):
     """signed distance, units of palm width ~1; y up"""
     g=np.random.default_rng(seed);y,x=np.mgrid[0:n,0:n];X=(x/n-.5)*5.2;Y=(.54-y/n)*5.2

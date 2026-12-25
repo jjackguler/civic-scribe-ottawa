@@ -4,7 +4,7 @@ Flat ink on newsprint and one colour, one idea per page. All of it is code; no p
 
 - `cave.py`: a cave made of speech bubbles. Every tail points at the one person inside. The headline is set in the empty middle.
 - `hand.py`: the paper's own headline letters, blown around a hand that nobody drew.
-- `door.py`: an open door and a row of people with their backs to it. The headline is the floor they sit on.
+- `door.py`: an open door with a cobweb in the doorway, because nobody goes out. The headline stands in the light.
 - `ink.py`: the people, the hand and the path tools. `build.py`: sizes and file names; run it to redraw.
 
 ```
@@ -14,3 +14,5 @@ CHROMIUM=/path/to/chromium PLAYWRIGHT_FROM=/folder/with/node_modules/ python3 <r
 ```
 
 No robots, no mascots, no faces of real people, nothing that could pass for a news photograph.
+
+One figure, once: the person belongs to the cave page. Do not repeat them in other panels or on other pages.

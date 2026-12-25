@@ -22,8 +22,8 @@ export type AuthorPage = {
   /** Our headline, not the author's words, unless `headIsTheirs`. */
   head: Bi;
   headIsTheirs?: boolean;
-  /** Where the headline stands: inside the drawing, beside it, or under it as the floor its people sit on. */
-  stage: "inside" | "beside" | "floor";
+  /** Where the headline stands: inside the cave, beside the hand, or in the light from the door. */
+  stage: "inside" | "beside" | "light";
   /** The passage is part of the drawing (<slug>-woven.webp, <slug>-woven-tall.webp): this many paragraphs stand left of the person, the rest right. */
   woven?: number;
   /** Height of the drawing for a width of 1440 (wide) and of 390 (phones). */
@@ -90,7 +90,7 @@ export const PAGES: AuthorPage[] = [
     approvedBy: null,
     author: "Cem Jack Guler",
     head: { en: "Nobody locks that door", fr: "Personne ne verrouille cette porte" },
-    stage: "floor", wide: 470, tall: 400,
+    stage: "light", wide: 560, tall: 640,
     lang: "en",
     text: [
       "A shelter does not become a prison when the walls change, because the walls do not change; it becomes a prison when the outside is forgotten — when the entrance stops being a place anyone thinks about going, not because it has been sealed but because there has stopped being any reason to walk toward it.",
@@ -98,8 +98,8 @@ export const PAGES: AuthorPage[] = [
     ],
     from: { book: "the-new-cave", at: { en: "chapter 1, The Cave", fr: "chapitre 1, The Cave" } },
     alt: {
-      en: "A door stands wide open and yellow light pours in. A row of people sit on the floor with their backs to it, each bent over a phone.",
-      fr: "Une porte grande ouverte laisse entrer une lumière jaune. Des personnes assises par terre lui tournent le dos, chacune penchée sur un téléphone.",
+      en: "A door stands wide open and yellow light pours in from outside. A cobweb hangs across the top of the doorway: nobody has gone through it for a long time.",
+      fr: "Une porte grande ouverte laisse entrer une lumière jaune. Une toile d'araignée pend en haut de l'ouverture : personne n'est sorti depuis longtemps.",
     },
   },
 ];

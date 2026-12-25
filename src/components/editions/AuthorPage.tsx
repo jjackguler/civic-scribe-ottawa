@@ -28,7 +28,7 @@ function Opened({ page, h: H }: { page: Page; h: "h1" | "h2" }) {
   const folio = <p className="au-folio"><b>{fr ? "La page de l'auteur" : "The author's page"}</b><span>{longDay(page.day, locale)}</span></p>;
   const name = (
     <div className="au-name">
-      {page.stage === "inside" && <img className="au-sit" src="/img/authors/sitter.svg" width={560} height={580} alt="" />}
+      {page.stage === "inside" && <img className="au-sit" src="/img/authors/sitter.svg" width={560} height={576} alt="" />}
       <H>{pick(page.head)}</H>
       <p className="au-by">{fr ? "Par" : "By"} <b>{page.author}</b></p>
     </div>

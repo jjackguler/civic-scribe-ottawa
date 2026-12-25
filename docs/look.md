@@ -118,9 +118,12 @@ opening with a passage from his book, open to academics under their own names. `
 - **Unsigned text still travels in the site's code.** Before merging to main, take out pages nobody has signed.
 - **Drawings** (owner, 25 Dec 2026: the first 3D cave was "not very good", make them like award-winning graphics):
   flat ink on newsprint, one colour, one idea that is understood in a second. The headline is part of the drawing
-  (`stage`): inside the cave, beside the hand, or as the floor the people sit on. No 3D, no gradients, no faces.
+  (`stage`): inside the cave, beside the hand, or in the light from the door. No 3D, no gradients, no faces.
   Four files per page in `public/img/authors`: `<slug>.webp` (2880 wide), `-tall` (1170 wide, phones), `-s` (720 x 405)
   and `<slug>.jpg` (1200 x 675, share card). They are drawn in code: `scripts/authors/README.md`.
+- **One figure, once** (owner, 25 Dec 2026): the seated person belongs to the cave drawing only. No repeats in panels or
+  on other pages; where a panel needs weight, use type. The person sits on a line of their own with clear paper under
+  it: no letter may touch the figure. Look at an enlarged crop before showing it.
 - **The woven cave** (owner, 25 Dec 2026: "part of it made with the writing, and the person in the middle, the same"):
   with `woven`, the passage itself is part of the wall. From 1200px the text stands left and right of the person, cut to
   the cave's outline; up to 600px the opening hangs over the person and narrows towards them; in between, two plain
