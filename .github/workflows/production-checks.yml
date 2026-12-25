@@ -45,6 +45,12 @@ jobs:
           npx tsx run.ts --dry-run --store out/ci-fixture
       - name: Build the existing site
         run: npm run build
+      - name: Validate the newspaper's own Cloudflare host (no credentials, no domain)
+        run: |
+          node scripts/site-host-test.mjs
+          cp -r .output .output-site
+          node scripts/prepare-site-host.mjs .output-site
+          npx wrangler deploy --dry-run --config .output-site/server/wrangler.json
       - name: Validate standalone Cloudflare preview (no credentials)
         run: |
           node scripts/prepare-brief-preview.mjs

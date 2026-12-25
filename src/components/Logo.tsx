@@ -1,7 +1,7 @@
-import { SITE } from "@/lib/site";
 import { Nameplate } from "./editions/Nameplate";
-import avatarAsset from "@/assets/ai-broadsheet-avatar.png.asset.json";
-const avatarUrl = new URL(avatarAsset.url, `https://${SITE.domain}`).href;
+
+/** Rendered from the uploaded avatar by scripts/render-brand.mjs, so the mark loads on any host. */
+const avatarUrl = "/logo-192.png";
 
 /**
  * Broadsheet's gold lowercase b and red news dot. Use this mark on

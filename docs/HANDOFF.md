@@ -6,6 +6,13 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+
+## Moving the newspaper to Cloudflare (25 Dec 2026, branch `claude/cloudflare-move`)
+- The site is still hosted by Lovable. A trial copy runs on the owner's Cloudflare account as the Worker
+  `aibroadsheet-trial` (workers.dev, kept out of search). It is built from a copy of `main`, so it does not
+  follow GitHub by itself.
+- Steps, what is still missing and the way back: `docs/cloudflare-move.md`. Switching the domain needs the
+  owner's explicit yes.
 ## Family-safe rule and takedowns (24 Dec 2026)
 - Editor: "we do not carry obscene stories", after a TechCrunch piece with a kissing picture led Human stakes.
 - To take down another outlet's story: add its id and headline to `src/lib/withdrawn.ts`, then publish. It leaves every
