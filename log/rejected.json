@@ -1,5 +1,16 @@
 [
   {
+    "id": "q8hbhp",
+    "at": "2026-12-25T03:04:51.314Z",
+    "stage": "translator",
+    "headline": "Cohere completes merger with Germany’s Aleph Alpha, establishing foothold in Europe",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): 16, denial not in the sources: \"Aidan Gomez affirme aucun gouvernement ni aucune entreprise ne devrait avoir à c\".",
+      "attempt 2: Not in the sources (names or numbers): 16, denial not in the sources: \"« Aucun gouvernement ni aucune entreprise ne devrait avoir à choisir entre une I\".",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"Aidan Gomez affirme aucun gouvernement ni aucune entreprise ne devrait avoir à c\". Too close to La Presse's wording (\"finalise sa fusion avec l entreprise allemande aleph alpha…\") in \"news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "ghfol0",
     "at": "2026-12-25T01:50:36.815Z",
     "stage": "reporter",
