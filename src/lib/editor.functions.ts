@@ -4,7 +4,8 @@ import { z } from "zod";
 
 /**
  * Editor's desk tools. Every call re-checks EDITOR_PASSCODE; failed attempts
- * are rate-limited per client. Nothing here writes files or sends anything.
+ * are rate-limited per client, across server instances (shared cache). Nothing
+ * here writes files or sends anything.
  */
 
 const g = globalThis as unknown as { __editorFails?: Map<string, { n: number; ts: number }> };
@@ -14,23 +15,41 @@ const MAX_FAILS = 5;
 
 type Gate = { ok: true } | { ok: false; reason: "locked" | "wrong" | "unset" };
 
-function gate(passcode: string): Gate {
+type Fails = { n: number; ts: number };
+
+/** Our own count or another instance's, whichever is higher; null once the window has passed. */
+function worst(...counts: (Fails | null | undefined)[]): Fails | null {
+  const live = counts.filter((f): f is Fails => !!f && Date.now() - f.ts < WINDOW_MS);
+  return live.sort((a, b) => b.n - a.n)[0] ?? null;
+}
+
+async function gate(passcode: string): Promise<Gate> {
   const expected = process.env["EDITOR_PASSCODE"];
   if (!expected) return { ok: false, reason: "unset" };
   const ip = getRequestHeader("cf-connecting-ip") ?? getRequestHeader("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
-  const f = fails.get(ip);
-  if (f && Date.now() - f.ts < WINDOW_MS && f.n >= MAX_FAILS) return { ok: false, reason: "locked" };
+  // The shared copy is stored under a hash, never under the address itself.
+  const { hashKey } = await import("./claude.server");
+  const key = hashKey(`editor:${ip}`);
+  const { sharedRead, sharedWrite } = await import("./shared-cache");
+  const shared = await sharedRead<Fails>(`editor-fails:${key}`, 500);
+  // From here to the end nothing waits, so tries sent at the same moment are judged one after the other.
+  const remember = (f: Fails) => {
+    if (fails.size > 2000) for (const [k, v] of fails) if (Date.now() - v.ts >= WINDOW_MS) fails.delete(k);
+    fails.set(key, f);
+    sharedWrite(`editor-fails:${key}`, f, WINDOW_MS / 1000);
+  };
+  const f = worst(fails.get(key), shared);
+  if (f && f.n >= MAX_FAILS) return { ok: false, reason: "locked" };
   // Constant-time compare.
   let diff = passcode.length ^ expected.length;
   for (let i = 0; i < Math.max(passcode.length, expected.length); i++) {
     diff |= (passcode.charCodeAt(i) || 0) ^ (expected.charCodeAt(i) || 0);
   }
   if (diff !== 0) {
-    const cur = f && Date.now() - f.ts < WINDOW_MS ? f : { n: 0, ts: Date.now() };
-    fails.set(ip, { n: cur.n + 1, ts: cur.ts });
+    remember({ n: (f?.n ?? 0) + 1, ts: f?.ts ?? Date.now() });
     return { ok: false, reason: "wrong" };
   }
-  fails.delete(ip);
+  if (f) remember({ n: 0, ts: Date.now() });
   return { ok: true };
 }
 
@@ -39,7 +58,7 @@ const pass = z.string().min(1).max(200);
 export const editorUnlock = createServerFn({ method: "POST" })
   .inputValidator((d) => z.object({ passcode: pass }).parse(d))
   .handler(async ({ data }) => {
-    const r = gate(data.passcode);
+    const r = await gate(data.passcode);
     if (!r.ok) return { ok: false as const, reason: r.reason };
     const { claudeAvailable } = await import("./claude.server");
     const { PROGRAMS } = await import("./funding");
@@ -83,7 +102,7 @@ async function fetchPage(url: string): Promise<string | null> {
 export const fundingCheck = createServerFn({ method: "POST" })
   .inputValidator((d) => z.object({ passcode: pass, ids: z.array(z.string().max(100)).min(1).max(3) }).parse(d))
   .handler(async ({ data }): Promise<{ ok: boolean; reports: FundingReport[] }> => {
-    if (!gate(data.passcode).ok) return { ok: false, reports: [] };
+    if (!(await gate(data.passcode)).ok) return { ok: false, reports: [] };
     const c = await import("./claude.server");
     const { PROGRAMS, STATUS_LABEL } = await import("./funding");
     const now = new Date().toISOString();
@@ -127,7 +146,7 @@ export const fundingCheck = createServerFn({ method: "POST" })
 export const newsletterDraft = createServerFn({ method: "POST" })
   .inputValidator((d) => z.object({ passcode: pass }).parse(d))
   .handler(async ({ data }): Promise<{ ok: boolean; en: string; fr: string; error?: string }> => {
-    if (!gate(data.passcode).ok) return { ok: false, en: "", fr: "" };
+    if (!(await gate(data.passcode)).ok) return { ok: false, en: "", fr: "" };
     const c = await import("./claude.server");
     const { loadNews } = await import("./news-engine");
     const { clusterStories } = await import("./news");

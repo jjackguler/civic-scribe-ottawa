@@ -7,7 +7,9 @@
  * claude.functions.ts.
  */
 
+import { takeDaily } from "./daily-budget";
 import { HOUSE_VOICE } from "./editorial";
+import { allowVisitor } from "./visitor-limit";
 
 export const HAIKU = "claude-haiku-4-5-20251001";
 export const SONNET = "claude-sonnet-5-5";
@@ -18,7 +20,6 @@ const CACHE_MAX = 3000;
 type Entry = { ts: number; ttl: number; value: unknown };
 const g = globalThis as unknown as {
   __claudeCache?: Map<string, Entry>;
-  __claudeDay?: { day: string; count: number };
 };
 const cache = (g.__claudeCache ??= new Map());
 
@@ -89,14 +90,17 @@ export async function geminiText(opts: { system: string; user: string; maxTokens
   return null;
 }
 
-function takeBudget(): boolean {
+/**
+ * One paid call from today's budget. Calls a reader's browser asks for (translation, grouping) may use
+ * at most half of it, and only so many per visitor, so nobody can use up what the news desk needs.
+ */
+export async function takeBudget(visitor?: string): Promise<boolean> {
   const cap = Number(process.env["MAX_DAILY_CLAUDE_CALLS"]) || 300;
-  const day = new Date().toISOString().slice(0, 10);
-  const d = (g.__claudeDay ??= { day, count: 0 });
-  if (d.day !== day) { d.day = day; d.count = 0; }
-  if (d.count >= cap) return false;
-  d.count++;
-  return true;
+  if (visitor !== undefined) {
+    if (!allowVisitor(`model:${visitor}`, 30, 10 * 60_000)) return false;
+    if (!(await takeDaily("model-readers", Math.floor(cap / 2)))) return false;
+  }
+  return takeDaily("model", cap);
 }
 
 /** Pull the first JSON object/array out of a model reply. */
@@ -125,6 +129,8 @@ export async function claudeJson<T>(opts: {
   ttlMs: number;
   /** Longer replies (the Dispatch desk) may need more than the default 20 s. */
   timeoutMs?: number;
+  /** Set when a reader's browser asked for this call: who, for the per-visitor limit. */
+  visitor?: string;
 }): Promise<T | null> {
   const key = process.env["ANTHROPIC_API_KEY"];
   if (!key && !process.env["GEMINI_API_KEY"]) return null;
@@ -132,7 +138,7 @@ export async function claudeJson<T>(opts: {
   const ck = `${opts.task}:${hashKey(opts.model + opts.system + opts.user)}`;
   const hit = cacheGet<T>(ck);
   if (hit !== undefined) return hit;
-  if (!takeBudget()) return null;
+  if (!(await takeBudget(opts.visitor))) return null;
 
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), opts.timeoutMs ?? TIMEOUT_MS);

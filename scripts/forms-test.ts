@@ -90,3 +90,7 @@ assert.equal(
 delete process.env.SUBSCRIBE_WEBHOOK_URL;
 
 console.log("forms-test: ok");
+
+// The outer guard and the spending limits (kept in their own file).
+import { securityTest } from "./security-test";
+await securityTest();

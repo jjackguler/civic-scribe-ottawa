@@ -4,6 +4,7 @@ import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
 import { bindRequest } from "./lib/shared-cache";
 import { GONE, goneResponse, isGone } from "./lib/gone";
+import { limitBody, withSecurityHeaders } from "./lib/request-guard";
 
 // Kept in sync with PAGE_STATUS_HEADER in src/lib/http-status.ts (not imported: that module pulls in the Start runtime).
 const PAGE_STATUS_HEADER = "x-aib-page-status";
@@ -82,19 +83,25 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
   return brandedErrorResponse();
 }
 
+async function serve(request: Request, env: unknown, ctx: unknown): Promise<Response> {
+  // Pages retired on purpose answer 410 (see src/lib/gone.ts).
+  const { pathname } = new URL(request.url);
+  if (GONE.length && isGone(pathname)) return goneResponse(pathname);
+  try {
+    const handler = await getServerEntry();
+    const response = await handler.fetch(request, env, ctx);
+    return applyPageStatus(await normalizeCatastrophicSsrResponse(response));
+  } catch (error) {
+    console.error(error);
+    return brandedErrorResponse();
+  }
+}
+
 export default {
-  async fetch(request: Request, env: unknown, ctx: unknown) {
-    bindRequest(request, ctx);
-    // Pages retired on purpose answer 410 (see src/lib/gone.ts).
-    const { pathname } = new URL(request.url);
-    if (GONE.length && isGone(pathname)) return goneResponse(pathname);
-    try {
-      const handler = await getServerEntry();
-      const response = await handler.fetch(request, env, ctx);
-      return applyPageStatus(await normalizeCatastrophicSsrResponse(response));
-    } catch (error) {
-      console.error(error);
-      return brandedErrorResponse();
-    }
+  async fetch(incoming: Request, env: unknown, ctx: unknown) {
+    bindRequest(incoming, ctx);
+    const request = await limitBody(incoming);
+    if (request instanceof Response) return request;
+    return withSecurityHeaders(request, await serve(request, env, ctx));
   },
 };

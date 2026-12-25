@@ -29,7 +29,7 @@ export const Route = createFileRoute("/api/keeper-tts")({
         if (!(await k.lineAllowed(text, sig))) return no(403);
         const ip = k.clientIp();
         if (!k.allow(`tts:${ip}`, 20, 10 * 60_000)) return no(429);
-        if (!k.takeTtsBudget(text.length)) return no(429);
+        if (!(await k.takeTtsBudget(text.length))) return no(429);
 
         const voice = process.env["ELEVENLABS_VOICE_ID"] || DEFAULT_VOICE;
         const model = process.env["ELEVENLABS_MODEL_ID"] || "eleven_flash_v2_5";

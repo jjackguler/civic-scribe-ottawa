@@ -1,4 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
+import { getRequestHeader } from "@tanstack/react-start/server";
 import { z } from "zod";
 
 /**
@@ -6,6 +7,9 @@ import { z } from "zod";
  * text is looked up server-side from the cached feed, so these endpoints can't
  * be used to run arbitrary prompts. Any failure returns an empty result.
  */
+
+/** Who is asking, for the per-visitor limit. Kept in memory only, for the length of the window. */
+const visitor = () => getRequestHeader("cf-connecting-ip") ?? getRequestHeader("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
 
 export type Translation = { title: string; summary: string };
 
@@ -35,6 +39,7 @@ export const translateStories = createServerFn({ method: "POST" })
       const lang = data.target === "fr" ? "Canadian French" : "English";
       const res = await c.claudeJson<{ items?: { id: string; title: string; summary: string }[] }>({
         task: "translate",
+        visitor: visitor(),
         model: c.HAIKU,
         system: `You translate news headlines and summaries into ${lang} for a newspaper. Translate faithfully: do not add, remove, soften or sensationalise anything; keep names, products, numbers and quotes exact. Return {"items":[{"id","title","summary"}]} with one item per input, same ids. If summary is empty, return an empty summary.`,
         user: JSON.stringify({ items: todo }),
@@ -85,6 +90,7 @@ export const refineClusters = createServerFn({ method: "POST" })
       if (payload.length === 0) return {};
       const res = await c.claudeJson<{ clusters?: { cluster: number; groups: string[][] }[] }>({
         task: "group",
+        visitor: visitor(),
         model: c.HAIKU,
         system: `You check whether news headlines report the same specific event (same announcement, release, deal, ruling or incident). Headlines on the same broad topic but about different events are NOT the same event. For each cluster, partition its headline handles into groups, one group per distinct event. Every handle must appear exactly once. Return {"clusters":[{"cluster":number,"groups":[["0.0","0.1"],["0.2"]]}]}. Only group; never write or change text.`,
         user: JSON.stringify(payload),
