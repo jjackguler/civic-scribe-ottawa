@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-23T12:03:00.000Z",
+ "updatedAt": "2026-12-25T02:34:00.000Z",
  "items": [
+  {
+   "id": "202612250234-open-seconds-03-wildfire-map",
+   "kind": "explainer",
+   "section": "news",
+   "publishedAt": "2026-12-25T02:34:00.000Z",
+   "title": "Can AI map wildfire danger in 41 seconds?",
+   "summary": "A new AI maps wildfire danger for a whole region of Canada in 41 seconds, its team says. This Open Seconds film shows what we know, what only the team says, and what nobody has answered yet, starting with whether it matches real fires. It is not a fire alert.",
+   "durationSec": 81,
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@ef639a1feacd4da975e9860c49450a2a25893ec7/originals/files/202612250234-open-seconds-03-wildfire-map.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@ef639a1feacd4da975e9860c49450a2a25893ec7/originals/files/202612250234-open-seconds-03-wildfire-map.jpg",
+   "sources": [
+    {
+     "name": "arXiv 2610.30170, preprint (October 2026)",
+     "url": "https://arxiv.org/abs/2610.30170"
+    },
+    {
+     "name": "Mila (October 22, 2026)",
+     "url": "https://mila.quebec/en/news/ai-in-the-service-of-wildfire-management-in-canada"
+    },
+    {
+     "name": "BetaKit (October 23, updated October 26, 2026)",
+     "url": "https://betakit.com/mila-federal-researchers-develop-ai-tool-to-better-predict-wildfire-behaviour/"
+    },
+    {
+     "name": "Government of Canada, via Cantech Letter (October 15, 2026)",
+     "url": "https://www.cantechletter.com/newswires/government-of-canada-provides-an-update-the-2026-wildfire-season-october-update/"
+    },
+    {
+     "name": "Project code on GitHub",
+     "url": "https://github.com/milatechtransfer/AISurrogate_wildfireriskmapping"
+    }
+   ],
+   "transcript": "Canada's wildfires burned 4.5 million hectares in 2026. A new AI can map fire danger in under a minute. We know: a map of where fire is likely to burn, and how fiercely. We know: Canada's 2026 map took more than a year to make. The team says: one region took 38.9 hours. The AI took 41 seconds. We know: a region is 130,000 square km. Canada has 54 of them. We know: it came out in October 2026. Anyone can download it. We don't know yet: when will provinces start using it? We know: a simulator lit 22 million pretend fires. We know: the AI learned from them. It does not replace the simulator. The team says: it can underrate the most extreme danger. We don't know yet: does it match real fires? The team says: it could help towns plan where to thin the forest. We know: it is not a fire alert. Follow your local warnings. “We don't know” doesn't mean hidden: it means we found no public answer.",
+   "voice": "No narration: captions on screen, with an original instrumental score.",
+   "aiImages": false,
+   "credits": "3D scenes built in code by AI Broadsheet (Blender). They are illustrations, not photos, and the maps show no real place. No AI image or video models. Music and sounds synthesized in code. Written with AI help.",
+   "aspect": "9:16",
+   "readMore": {
+    "url": "https://aibroadsheet.com/tips",
+    "urlFr": "https://aibroadsheet.com/fr/tips",
+    "en": "Do you know what we don't? Send us the answer",
+    "fr": "Vous savez ce que nous ignorons ? Écrivez-nous"
+   }
+  },
   {
    "id": "202612231203-open-seconds-02-burnt-scroll",
    "kind": "explainer",
