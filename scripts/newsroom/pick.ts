@@ -14,7 +14,7 @@
 import { upsettingReasons } from "./upsetting";
 import type { Story } from "../../src/lib/news-engine";
 import { clusterStories, type Cluster } from "../../src/lib/cluster";
-import { editorialGate, humanLens } from "../../src/lib/editorial";
+import { editorialGate, humanLens, notFamilySafe } from "../../src/lib/editorial";
 import type { DispatchSource } from "../../src/lib/dispatch-types";
 import { pickBackground } from "./library";
 import type { Event } from "./roles";
@@ -160,6 +160,7 @@ export function pickEvents(stories: Story[], seen: Seen, now = Date.now(), d: Di
     if (!aboutAi(group)) return skipped.push({ id, title: lead.title, why: "not about AI: only general feeds, no AI in a headline, fewer than three mentions in the reporting" });
     const upset = upsettingReasons(textOf(group));
     if (upset.length) return skipped.push({ id, title: lead.title, why: `house rule, could upset or harm people (${upset.join(", ")})` });
+    if (notFamilySafe(textOf(group))) return skipped.push({ id, title: lead.title, why: "charter gate (explicit)" });
     const banned = bannedBy(textOf(group), d);
     if (banned) return skipped.push({ id, title: lead.title, why: `owner's directives, banned topic (${banned})` });
     const why = covered(id, group);
@@ -180,6 +181,7 @@ export function pickEvents(stories: Story[], seen: Seen, now = Date.now(), d: Di
     if (found.length) {
       const upsetting = upsettingReasons(textOf(found));
       if (upsetting.length) return skipped.push({ id, title: lead.title, why: `house rule, the web research could upset or harm people (${upsetting.join(", ")})` });
+      if (notFamilySafe(textOf(found))) return skipped.push({ id, title: lead.title, why: "charter gate (explicit), in the web research" });
       const bannedFound = bannedBy(textOf(found), d);
       if (bannedFound) return skipped.push({ id, title: lead.title, why: `owner's directives, banned topic in the web research (${bannedFound})` });
       all = [...all, ...found];

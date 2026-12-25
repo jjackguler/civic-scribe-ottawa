@@ -6,6 +6,14 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Family-safe rule and takedowns (24 Dec 2026)
+- Editor: "we do not carry obscene stories", after a TechCrunch piece with a kissing picture led Human stakes.
+- To take down another outlet's story: add its id and headline to `src/lib/withdrawn.ts`, then publish. It leaves every
+  list and feed in both languages, and its page answers 410.
+- `notFamilySafe` in `src/lib/editorial.ts` keeps sexual matter off the news desk, the video desk and out of the newsroom.
+  It reads the feed's whole excerpt and labels, also for outlets we show as a headline only. Reporting on harm (laws,
+  victims of nude deepfakes) stays, always without the publisher's picture. It reads words, it cannot see a picture.
+
 ## Young Lab: four animated games (23 Dec 2026, branch `claude/young-lab-new-games`)
 - Owner: "make Young Lab more animated and creative, extend it, adapt what is trending or make our own; schools
   use it". 14 games now. Each new one runs a real, small AI in the page (no server, no accounts, nothing typed or
