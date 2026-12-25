@@ -12,6 +12,8 @@ import { originalSection } from "../../src/lib/originals-types";
 import { mergeRewrite, shapeDraft, unwrapDraft, type Draft } from "./shape";
 import { editorialGate } from "../../src/lib/editorial";
 import { upsettingReasons } from "./upsetting";
+import { isWithdrawn } from "../../src/lib/withdrawn";
+import { isGone } from "../../src/lib/gone";
 import { clip, publishedWords, sourceText, briefPrompt, trimDraft, copyProblems, fitDraft, fallbackCover, standardsEditor, standardsRewrite, type Event } from "./roles";
 import { cannedModels } from "./models";
 import { toRaw } from "./shape";
@@ -337,6 +339,15 @@ test("party politics and brand promotions fail the gate; AI policy passes", () =
   assert.equal(editorialGate({ title: "Burger King launches Hello Kitty meal" }).ok, false);
   assert.equal(editorialGate({ title: "Germany and Nvidia sign an industrial AI declaration" }).ok, true);
   assert.equal(editorialGate({ title: "Democratic governance of frontier AI, part II" }).ok, true);
+});
+test("a story the editor took down stays down, whatever its address, in both languages", () => {
+  const title = "In defense of OpenAI\u2019s anti-capitalist poet AI agents";
+  assert.equal(isWithdrawn({ id: "o2mycs", title: "x" }), true);
+  assert.equal(isWithdrawn({ id: "other", title }), true);
+  assert.equal(isWithdrawn({ id: "14srt60", title: "Humanoid Robots Take a Step Back From Legs" }), false);
+  assert.equal(isGone("/story/o2mycs"), true);
+  assert.equal(isGone("/fr/story/o2mycs"), true);
+  assert.equal(isGone("/story/14srt60"), false);
 });
 await test("house rule: stories that could upset people are turned down, useful sensitive ones are not", () => {
   assert.deepEqual(upsettingReasons("OpenAI engineer faces foreign spy charges over hidden device"), ["accusations, crime or courts"]);

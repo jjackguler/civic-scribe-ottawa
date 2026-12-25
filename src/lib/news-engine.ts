@@ -5,6 +5,7 @@
 import { editorialGate } from "./editorial";
 import { NEWS_SOURCES, type NewsSource, type Region, type Topic, type Kind, type Level } from "./news-sources";
 import { AI_RE, tagsOf } from "./classify";
+import { isWithdrawn } from "./withdrawn";
 import { applyDisplay, displayFor } from "./rights";
 import { canKeepAlive, keepAlive, sharedCacheAvailable, sharedRead, sharedWrite } from "./shared-cache";
 import type { AiDeskEntry } from "./ai-desk.server";
@@ -63,6 +64,9 @@ const SUBREQUEST_BUDGET = 42; // leaves room for the shared-cache read/write and
 const MAX_FEEDS_PER_RUN = 30;
 const MAX_OG_LOOKUPS = 14;
 
+/** The editorial gate, and stories the editor has taken down (withdrawn.ts). */
+const mayShow = (s: Story) => !isWithdrawn(s) && editorialGate(s).ok;
+
 type SourceCache = { ts: number; ok: boolean; stories: Story[]; error?: string };
 
 const g = globalThis as unknown as {
@@ -104,7 +108,10 @@ async function hydrate(): Promise<void> {
   for (const [id, c] of snap.sources ?? []) if (!cache.has(id)) cache.set(id, c);
   const og = (g.__ogCache ??= new Map());
   for (const [k, v] of snap.og ?? []) if (!og.has(k)) og.set(k, v);
-  if (!g.__mwNews) g.__mwNews = { ts: snap.ts, payload: { ...snap.payload, origin: "shared" } };
+  if (!g.__mwNews) {
+    // The stored desk may be older than the latest takedown or gate rule: check it again before showing it.
+    g.__mwNews = { ts: snap.ts, payload: { ...snap.payload, stories: snap.payload.stories.filter(mayShow), origin: "shared" } };
+  }
 }
 
 function saveSnapshot(payload: NewsPayload) {
@@ -464,7 +471,7 @@ async function buildPayload(fetchFeeds = true): Promise<NewsPayload> {
     }
   }
   // The editorial gate (see /values): sexually explicit stories never reach the site.
-  const all = [...byKey.values()].filter(s => editorialGate(s).ok).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  const all = [...byKey.values()].filter(mayShow).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
   // Government releases and the ministry record are kept in full; the rest is capped.
   const keep = new Set<Story>();
