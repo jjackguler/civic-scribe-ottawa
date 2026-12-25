@@ -1,5 +1,24 @@
 [
   {
+    "id": "btedqm",
+    "at": "2026-12-25T01:02:52.452Z",
+    "stage": "reporter",
+    "headline": "Coding agents can pause their own work to rewrite the software that runs them",
+    "reasons": [
+      "skip: The two sources cover unrelated events (Microsoft's Boxbox coding agent and the Rabbit R1 OS3 update), so they cannot support one summary of one event."
+    ]
+  },
+  {
+    "id": "1s0syjg",
+    "at": "2026-12-25T01:02:50.370Z",
+    "stage": "standards",
+    "headline": "AI is giving people an extreme case of future shock",
+    "reasons": [
+      "The 'plain' section says the headline 'hints at a darker example'. The excerpt only calls the counterpoint 'perhaps the most extreme counterpoint possible' and never says it is dark, so this is alarm the source does not support.",
+      "The 'dek' and 'thirty' call the counterpoint 'sharp' and 'stark'. The source does not characterise its tone, so this framing goes beyond the evidence."
+    ]
+  },
+  {
     "id": "1ccqs2q",
     "at": "2026-12-25T00:34:47.153Z",
     "stage": "reporter",
