@@ -22,13 +22,14 @@ function Opened({ page, h: H }: { page: Page; h: "h1" | "h2" }) {
   const [first, ...rest] = page.text;
   return (
     <article>
-      <header className={`au-top ${page.side === "right" ? "is-right" : ""}`}>
+      <header className={`au-top is-${page.stage}`}>
+        <p className="au-folio"><b>{fr ? "La page de l'auteur" : "The author's page"}</b><span>{longDay(page.day, locale)}</span></p>
         <picture>
-          <source media="(max-width: 760px)" srcSet={pic(page.slug, "-tall")} width={1050} height={1400} />
-          <img src={pic(page.slug)} width={1920} height={1080} alt={pick(page.alt)} fetchPriority="high" decoding="async" />
+          <source media="(max-width: 760px)" srcSet={pic(page.slug, "-tall")} width={390} height={page.tall} />
+          <img src={pic(page.slug)} width={1440} height={page.wide} alt={pick(page.alt)} fetchPriority="high" decoding="async" />
         </picture>
         <div className="au-name">
-          <p>{fr ? "La page de l'auteur" : "The author's page"}<span><i className="not-italic"> · </i>{longDay(page.day, locale)}</span></p>
+          {page.stage === "inside" && <img className="au-sit" src="/img/authors/sitter.svg" width={560} height={580} alt="" />}
           <H>{pick(page.head)}</H>
           <p className="au-by">{fr ? "Par" : "By"} <b>{page.author}</b></p>
         </div>
@@ -43,7 +44,7 @@ function Opened({ page, h: H }: { page: Page; h: "h1" | "h2" }) {
             {book && "book" in page.from && <p>{fr ? "Tiré de" : "From"} <Link to="/books/$slug" params={{ slug: book.slug }}><i>{book.title}</i></Link>{fr ? " de " : " by "}{book.author}, {pick(page.from.at)}. {!page.headIsTheirs && (fr ? "Le titre est de nous." : "The headline is ours.")}{page.lang !== locale && (fr ? " Le texte est en anglais, comme dans le livre." : " The text is in French, as written.")}</p>}
             {"article" in page.from && <p>{pick(page.from.article)}</p>}
             {book && <p>{fr ? `L'auteur dirige ${SITE.name}. Son livre ouvre cette page parce qu'il est de lui, pas comme une publicité.` : `The author edits ${SITE.name}. His book opens this page because it is his, not as advertising.`} {pick(book.aiNote)}</p>}
-            <p>{fr ? "Image : scène 3D d'AI Broadsheet, écrite en code avec l'aide de l'IA. Ce n'est pas une photo." : "Picture: a 3D scene by AI Broadsheet, written in code with the help of AI. It is not a photograph."}</p>
+            <p>{fr ? "Dessin : AI Broadsheet, tracé en code avec l'aide de l'IA." : "Drawing: AI Broadsheet, made in code with the help of AI."}</p>
           </div>
         </aside>
       </div>

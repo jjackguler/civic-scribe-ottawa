@@ -3,8 +3,8 @@
  * in the spirit of award-winning newspaper pages. It opens with the editor's own book and is open to academics,
  * who are published under their own names.
  *
- * To add a page: put the text and its day here and three pictures in public/img/authors (<slug>.webp wide,
- * <slug>-tall.webp for phones, <slug>-s.webp small). It goes live by itself on its day, Ottawa time, once a named
+ * To add a page: put the text and its day here and its drawings in public/img/authors (<slug>.webp wide,
+ * <slug>-tall.webp for phones, <slug>-s.webp small, <slug>.jpg to share). It goes live by itself on its day, Ottawa time, once a named
  * editor signs `approvedBy`. `null` is a draft: seen in development, never on the site.
  *
  * Book text is exactly as printed. Never edit, shorten, join or translate it. scripts/authors-test.ts holds a
@@ -22,8 +22,11 @@ export type AuthorPage = {
   /** Our headline, not the author's words, unless `headIsTheirs`. */
   head: Bi;
   headIsTheirs?: boolean;
-  /** Where the headline stands on a wide screen, when the left of the picture has to stay clear. */
-  side?: "right";
+  /** Where the headline stands: inside the drawing, beside it, or under it as the floor its people sit on. */
+  stage: "inside" | "beside" | "floor";
+  /** Height of the drawing for a width of 1440 (wide) and of 390 (phones). */
+  wide: number;
+  tall: number;
   /** The language the text is written in. The other language shows the same text and says so. */
   lang: Locale;
   text: string[];
@@ -40,6 +43,7 @@ export const PAGES: AuthorPage[] = [
     approvedBy: null,
     author: "Cem Jack Guler",
     head: { en: "The first cave with no solitude in it", fr: "La première caverne sans solitude" },
+    stage: "inside", wide: 700, tall: 680,
     lang: "en",
     text: [
       "The new cave is the first cave with no solitude in it.",
@@ -56,8 +60,8 @@ export const PAGES: AuthorPage[] = [
     ],
     from: { book: "the-new-cave", at: { en: "chapter 1, The Cave, pages 12 and 13", fr: "chapitre 1, The Cave, pages 12 et 13" } },
     alt: {
-      en: "A cave. Red and black prints of hands cover the old rock walls. A person stands at the far end, in front of a way out shaped like a phone, bright blue, with a crowd of hands pressed against the other side of the glass.",
-      fr: "Une caverne. Des mains rouges et noires couvrent les vieilles parois. Au fond, une personne se tient devant une sortie en forme de téléphone, d'un bleu vif, où une foule de mains se presse de l'autre côté de la vitre.",
+      en: "A cave whose rock is made of speech bubbles, black and coral. The tail of every bubble points at one person, who sits alone in the middle with their arms around their knees.",
+      fr: "Une caverne dont la roche est faite de bulles de dialogue, noires et corail. La pointe de chaque bulle vise une seule personne, assise au milieu, les bras autour des genoux.",
     },
   },
   {
@@ -66,13 +70,17 @@ export const PAGES: AuthorPage[] = [
     approvedBy: null,
     author: "Cem Jack Guler",
     head: { en: "What survives is the absence of a hand", fr: "Ce qui reste, c'est l'absence d'une main" },
+    stage: "beside", wide: 760, tall: 470,
     lang: "en",
     text: [
       "On cave walls in Spain, in France, in Indonesia, in Argentina, there are hands.",
       "They were made the same way. A person placed a palm flat against the rock, took pigment into the mouth, and blew — leaving the stone stained everywhere except where the hand had been. What survives is not a drawing of a hand, but the absence of one, outlined by everything around it.",
     ],
     from: { book: "the-new-cave", at: { en: "chapter 1, The Cave, page 7", fr: "chapitre 1, The Cave, page 7" } },
-    alt: { en: "A rock wall by firelight, covered with the outlines of hands in red and black pigment.", fr: "Une paroi rocheuse à la lueur du feu, couverte de contours de mains en pigment rouge et noir." },
+    alt: {
+      en: "Hundreds of red and black letters blown across the page. Where they stop, they leave the shape of an open hand.",
+      fr: "Des centaines de lettres rouges et noires soufflées sur la page. Là où elles s'arrêtent, elles laissent la forme d'une main ouverte.",
+    },
   },
   {
     slug: "nobody-locks-that-door",
@@ -80,14 +88,17 @@ export const PAGES: AuthorPage[] = [
     approvedBy: null,
     author: "Cem Jack Guler",
     head: { en: "Nobody locks that door", fr: "Personne ne verrouille cette porte" },
-    side: "right",
+    stage: "floor", wide: 470, tall: 400,
     lang: "en",
     text: [
       "A shelter does not become a prison when the walls change, because the walls do not change; it becomes a prison when the outside is forgotten — when the entrance stops being a place anyone thinks about going, not because it has been sealed but because there has stopped being any reason to walk toward it.",
       "Nobody locks that door — the door simply stops being interesting.",
     ],
     from: { book: "the-new-cave", at: { en: "chapter 1, The Cave", fr: "chapitre 1, The Cave" } },
-    alt: { en: "A cave with a wide open mouth and morning light outside. An armchair and a lit screen stand inside with their backs to it.", fr: "Une caverne grande ouverte sur la lumière du matin. À l'intérieur, un fauteuil et un écran allumé lui tournent le dos." },
+    alt: {
+      en: "A door stands wide open and yellow light pours in. A row of people sit on the floor with their backs to it, each bent over a phone.",
+      fr: "Une porte grande ouverte laisse entrer une lumière jaune. Des personnes assises par terre lui tournent le dos, chacune penchée sur un téléphone.",
+    },
   },
 ];
 

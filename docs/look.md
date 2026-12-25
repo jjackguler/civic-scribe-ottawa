@@ -116,9 +116,11 @@ opening with a passage from his book, open to academics under their own names. `
   time) once `approvedBy` names an editor. `null` is a draft, seen in development only (or with `VITE_AUTHOR_DRAFTS=1`
   in a preview build). When no new page is due, the last one stays.
 - **Unsigned text still travels in the site's code.** Before merging to main, take out pages nobody has signed.
-- **Pictures:** four files per page in `public/img/authors`: `<slug>.webp` (1920 x 1080), `-tall` (1050 x 1400, phones),
-  `-s` (720 x 405) and `<slug>.jpg` (1200 x 675, share card). The first ones are 3D scenes written in code
-  (`scripts/authors/`), lit like a cave. The page says so: how we use AI rules out pictures that pass for news photos.
+- **Drawings** (owner, 25 Dec 2026: the first 3D cave was "not very good", make them like award-winning graphics):
+  flat ink on newsprint, one colour, one idea that is understood in a second. The headline is part of the drawing
+  (`stage`): inside the cave, beside the hand, or as the floor the people sit on. No 3D, no gradients, no faces.
+  Four files per page in `public/img/authors`: `<slug>.webp` (2880 wide), `-tall` (1170 wide, phones), `-s` (720 x 405)
+  and `<slug>.jpg` (1200 x 675, share card). They are drawn in code: `scripts/authors/README.md`.
 - **Book text** is exact. `scripts/authors-test.ts` keeps a fingerprint of every passage and counts the words taken.
 - **The invitation** has no form of its own: it opens the reader's email to the editor or goes to `/tips`. The sheet
   that prints the visitor's name works in the browser only.

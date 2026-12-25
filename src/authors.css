@@ -1,19 +1,18 @@
 /*
-  The author's page (/authors). One picture as wide as the paper, one headline on its floor, then the text.
-  Loaded only by its own routes, after the site's other sheets. The dark parts are part of the picture, so they
-  stay dark in both themes.
+  The author's page (/authors). One drawing, one headline, one text, set like a newspaper poster page: flat ink on
+  newsprint and one colour. The headline is part of the drawing: it stands inside the cave, beside the hand, or is
+  the floor people sit on. Loaded only by its own routes. The poster is printed matter: it stays the same at night.
 */
-.au { --rock: #0f0a07; --chalk: #f5ecdc; --ochre: #8f2e16; --glass: #bfe0f7; }
-.au-top { position: relative; background: var(--rock); color: var(--chalk); overflow: hidden; }
-.au-top picture, .au-top img { display: block; width: 100%; }
-.au-top img { height: clamp(560px, min(62vw, 100svh - 204px), 1180px); object-fit: cover; object-position: 50% 0; }
-.au-top picture { position: relative; }
-.au-top picture::after { content: ""; position: absolute; inset: 34% 0 -1px; background: linear-gradient(transparent, rgb(15 10 7 / .62) 45%, var(--rock) 96%); pointer-events: none; }
-.au-name { position: absolute; z-index: 1; inset: auto 0 0; max-width: 1280px; margin-inline: auto; padding: 0 var(--pad) clamp(20px, 2.6vw, 40px); }
-.au-name > p:first-child { font: 750 clamp(16px, 1.25vw, 19px)/1.3 var(--font-sans); }
-.au-name > p span { font-weight: 500; }
-.au-name :is(h1, h2) { font: 780 clamp(44px, 7.6vw, 128px)/.92 var(--font-masthead); font-stretch: 86%; letter-spacing: -.03em; text-wrap: balance; margin: .16em 0 .2em -.03em; }
-.au-by { font: 400 clamp(20px, 1.9vw, 28px)/1.2 var(--font-serif); } .au-by b { font-weight: 640; }
+.au { --print: #eae7de; --black: #14171a; --hot: #ff7a5e; }
+.au-top { position: relative; container-type: inline-size; background: var(--print); color: var(--black); overflow: hidden; }
+.au-top picture, .au-top picture img { display: block; width: 100%; height: auto; }
+.au-folio { display: flex; justify-content: space-between; gap: 20px; padding: 11px var(--pad) 10px; font: 500 clamp(15px, 1.2cqw, 18px)/1.3 var(--font-sans); background: var(--print); color: var(--black); border-bottom: 3px solid var(--black); } .au-folio b { font-weight: 750; }
+.au-name :is(h1, h2) { font: 780 6.4cqw/.92 var(--font-masthead); font-stretch: 86%; letter-spacing: -.032em; text-wrap: balance; }
+.au-by { font: 400 clamp(19px, 1.9cqw, 34px)/1.2 var(--font-serif); margin-top: .7em; } .au-by b { font-weight: 640; }
+.is-inside .au-name { position: absolute; inset: auto 14cqw 3.6cqw; text-align: center; }
+.au-sit { display: block; width: 11.6cqw; height: auto; margin: 0 auto -.62cqw; }
+.is-beside .au-name { position: absolute; left: var(--pad); bottom: 4.4cqw; width: 44cqw; } .is-beside .au-name :is(h1, h2) { font-size: 7.6cqw; }
+.is-floor { background: var(--black); color: var(--print); } .is-floor .au-name { padding: .8cqw var(--pad) 3.4cqw; } .is-floor .au-name :is(h1, h2) { font-size: 7.6cqw; }
 
 .au-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 34px clamp(26px, 3.4vw, 52px); padding-block: clamp(34px, 4.6vw, 70px) clamp(44px, 5.4vw, 84px); }
 .au-first { grid-column: 1 / -1; font: 400 clamp(30px, 4.5vw, 66px)/1.1 var(--font-serif); letter-spacing: -.015em; text-wrap: balance; }
@@ -29,13 +28,13 @@
 .au-body.is-long .au-text { grid-row: 2; border: 0; padding: 0; font: 780 clamp(38px, 5.2vw, 80px)/1 var(--font-masthead); font-stretch: 86%; letter-spacing: -.026em; text-wrap: balance; grid-column: 1 / -1; }
 .au-body.is-long aside { grid-column: 3; grid-row: 1; }
 
-/* Two things set against each other: rock on one side, glass on the other. */
-.au-pair { background: var(--rock); color: var(--chalk); }
+/* Two things set against each other: the same person alone, and with everyone in the room. */
+.au-pair > div { background: var(--print); color: var(--black); }
 .au-lead { font: 400 clamp(24px, 2.7vw, 38px)/1.25 var(--font-serif); padding-block: clamp(34px, 4vw, 58px) clamp(26px, 3vw, 44px); text-wrap: balance; }
-.au-pair > div { display: grid; grid-template-columns: 1fr 1fr; }
-.au-pair > div p { font: 780 clamp(32px, 4vw, 62px)/1.04 var(--font-masthead); font-stretch: 86%; letter-spacing: -.024em; padding: clamp(28px, 4vw, 62px) max(var(--pad), calc((100vw - 1280px) / 2 + var(--pad))) clamp(48px, 7vw, 110px) var(--pad); text-wrap: balance; }
-.au-pair > div p:first-child { background: var(--ochre) url("/img/authors/hand.webp") right -4vw bottom -7vw / min(25vw, 390px) no-repeat; padding-inline: max(var(--pad), calc((100vw - 1280px) / 2 + var(--pad))) min(8vw, 120px); min-height: min(35vw, 540px); }
-.au-pair > div p:last-child { background: var(--glass); color: #0d2233; padding-left: clamp(24px, 3.4vw, 54px); }
+.au-pair > div { display: grid; grid-template-columns: 1fr 1fr; border-top: 3px solid var(--black); }
+.au-pair > div p { font: 780 clamp(32px, 4vw, 66px)/1.02 var(--font-masthead); font-stretch: 86%; letter-spacing: -.026em; padding: clamp(24px, 2.6vw, 44px) var(--pad) calc(50vw * .611 + 20px); text-wrap: balance; }
+.au-pair > div p:first-child { background: url("/img/authors/sitter.svg") 50% 100% / 10.4vw no-repeat; }
+.au-pair > div p:last-child { background: var(--hot) url("/img/authors/crowd.webp") 50% 100% / 100% auto no-repeat; }
 
 .au-shelf { padding-block: clamp(40px, 5vw, 70px); }
 .au-shelf h2 { font: 780 clamp(30px, 3.2vw, 46px)/1 var(--font-masthead); letter-spacing: -.015em; margin-bottom: 20px; }
@@ -61,25 +60,22 @@
 .au-ask ol { counter-reset: n; margin-bottom: 18px; } .au-ask li { counter-increment: n; display: grid; grid-template-columns: 1.6em minmax(0, 1fr); border-top: 1px solid var(--line); padding: 11px 0; } .au-ask li::before { content: counter(n); font: 780 1.1em/1.36 var(--font-masthead); }
 .au-ask p:not(.ed-row) a, .au-body aside p a { text-decoration: underline; }
 .au .au-ask .ed-row { margin-top: 24px; } .au-mail { font: 500 16px/1.4 var(--font-sans); }
+:root[data-theme="dark"] .au .au-top img { filter: none; } :root[data-theme="dark"] :is(.au-top, .au-pair > div, .au-shelf img) { filter: brightness(.92); }
 :root[data-theme="dark"] .au-sheet, :root[data-theme="dark"] .au-try input { background: #f1ecdd; }
-:root[data-theme="dark"] .au-call { --line: #574823; } :root[data-theme="dark"] .au-pair > div p:last-child { background: #9fcbea; }
+:root[data-theme="dark"] .au-call { --line: #574823; } 
 
-@media (min-width: 761px) {
-  .au-top.is-right .au-name { padding-left: 63vw; max-width: none; } .au-top.is-right :is(h1, h2) { font-size: clamp(38px, 5.4vw, 96px); }
-  .au-top.is-right picture::after { background: linear-gradient(105deg, transparent 50%, rgb(15 10 7 / .72) 78%), linear-gradient(transparent 60%, var(--rock)); inset: 0 0 -1px; }
-}
 @media (max-width: 1000px) {
   .au-body.is-long :is(.au-first, .au-text, aside) { grid-column: 1; grid-row: auto; }
   .au-body { grid-template-columns: minmax(0, 1fr); } .au-text, .au-body aside { grid-column: 1; } .au-body aside { grid-template-columns: 120px minmax(0, 1fr); }
   .au-call .w { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; } .au-ask { grid-column: 1; grid-row: auto; margin-top: 34px; } .au-ask { order: 1; } .au-sheet { order: 2; margin-top: 40px; } .au-try { order: 3; }
 }
 @media (max-width: 760px) {
-  .au-top img { height: auto; aspect-ratio: 3 / 4; }
-  .au-top picture::after { inset: 50% 0 -1px; }
-  .au-name { position: relative; margin-top: -42vw; } .au-name > p span { display: block; font-size: 15px; } .au-name > p i { display: none; }
-  .au-name :is(h1, h2) { font-size: 14.2vw; margin-top: .26em; }
+  .au-folio { font-size: 14px; gap: 8px; white-space: nowrap; }
+  .au-name :is(h1, h2), .is-beside .au-name :is(h1, h2) { font-size: 13.1cqw; } .au-by { font-size: 5.4cqw; }
+  .is-inside .au-name { inset: auto 11cqw 7cqw; } .is-inside .au-name:lang(fr) :is(h1, h2) { font-size: 12.6cqw; } .au-sit { width: 29cqw; margin-bottom: -1.1cqw; }
+  .is-beside .au-name { position: static; width: auto; padding: 5cqw var(--pad) 9cqw; } .is-beside .au-name :is(h1, h2) { font-size: 16.4cqw; }
+  .is-floor .au-name { padding: 2cqw var(--pad) 9cqw; } .is-floor .au-name :is(h1, h2) { font-size: 18.4cqw; } .is-floor .au-name:lang(fr) :is(h1, h2) { font-size: 15cqw; }
   .au-text { columns: 1; }
   .au-pair > div { grid-template-columns: minmax(0, 1fr); }
-  .au-pair > div p, .au-pair > div p:first-child, .au-pair > div p:last-child { font-size: 11vw; padding: 34px var(--pad) 46px; }
-  .au-pair > div p:first-child { background: var(--ochre) url("/img/authors/hand.webp") right -12vw bottom -17vw / 60vw no-repeat; padding-bottom: 36vw; }
+  .au-pair > div p { font-size: 11vw; padding-bottom: calc(100vw * .611 + 24px); } .au-pair > div p:first-child { background-size: 34vw; padding-bottom: 50vw; }
 }
