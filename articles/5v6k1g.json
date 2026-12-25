@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "id": "5v6k1g",
+  "slug": {
+    "en": "altman-federal-agency-powerful-ai",
+    "fr": "altman-agence-federale-ia-puissante"
+  },
+  "createdAt": "2026-12-25T00:03:10.564Z",
+  "updatedAt": "2026-12-25T00:03:10.564Z",
+  "topic": "policy",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "publishedAt": "2026-12-24T09:55:58.000Z",
+      "storyId": "5v6k1g",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "contours",
+    "en": {
+      "kicker": "Federal oversight",
+      "big": "agency",
+      "small": "to supervise powerful AI systems"
+    },
+    "fr": {
+      "kicker": "Encadrement fédéral",
+      "big": "agence",
+      "small": "pour superviser les IA puissantes"
+    }
+  },
+  "en": {
+    "headline": "OpenAI's Sam Altman calls for a federal agency to oversee the most powerful AI",
+    "news": "Sam Altman, chief executive of OpenAI, wants a federal agency to supervise powerful AI systems, The Decoder reports. Companies would have to prove their models are safe.",
+    "thirty": [
+      "OpenAI CEO Sam Altman wants a federal agency to oversee powerful AI.",
+      "Companies would have to show their models are safe, The Decoder reports.",
+      "Only firms whose models could cause catastrophic harm would be covered."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "OpenAI CEO Sam Altman says a federal agency should supervise powerful AI systems and make companies show their models are safe.",
+        "by": "The Decoder, reporting on Sam Altman",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether any government has agreed to create such an agency.",
+      "How the agency would test or judge that a model is safe.",
+      "Which companies would fall under its oversight."
+    ],
+    "matters": "The sources describe a proposal, not a rule: nothing has changed in law yet. If adopted, it would put safety checks on the most powerful AI systems, though the sources give no detail on effects for people.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI's boss, Sam Altman, wants the US government to set up an agency to watch over the most powerful AI. [s1]",
+        "Companies would have to prove their AI is safe. The agency would only cover a few firms whose AI could cause very serious harm. [s1]"
+      ],
+      "standard": [
+        "Sam Altman, chief executive of OpenAI, wants a federal agency to supervise powerful AI systems, according to The Decoder. [s1]",
+        "Under the idea, companies would have to demonstrate that their models are safe. [s1]",
+        "Only one outlet, The Decoder, is the source here, so the account rests on its reporting and has not been confirmed by others. [s1]",
+        "The excerpt does not say how safety would be measured, who would run the agency, or whether any lawmaker has taken up the idea. [s1]",
+        "The proposal is about safety at the top end of AI. It would put the burden on the makers of the most powerful systems to show their models are safe, in the account given by The Decoder. [s1]",
+        "It is a proposal only. The source does not say what it would change for people, and no rule is in place. [s1]"
+      ],
+      "expert": [
+        "The Decoder reports Altman's call for a federal agency to oversee powerful systems and to require developers to demonstrate model safety, limited to the handful of firms whose models could cause catastrophic harm. [s1]",
+        "It adds that Altman wants long-run limits on AI capability relative to humans. The excerpt gives no mechanism, thresholds or legislative status. [s1]"
+      ]
+    },
+    "seoTitle": "Altman calls for federal agency to oversee powerful AI",
+    "dek": "According to The Decoder, Altman wants companies to show their models are safe under a federal agency. It is a proposal only, and no rule is in place.",
+    "metaDescription": "OpenAI's Sam Altman wants a federal agency to supervise powerful AI, with companies showing their models are safe. A proposal only, per The Decoder.",
+    "keywords": [
+      "sam altman",
+      "openai federal agency",
+      "ai safety regulation",
+      "powerful ai oversight"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Sam Altman, chief executive of OpenAI, wants a federal agency to supervise powerful AI systems, according to The Decoder. [s1]",
+          "Under the idea, companies would have to demonstrate that their models are safe. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Only one outlet, The Decoder, is the source here, so the account rests on its reporting and has not been confirmed by others. [s1]",
+          "The excerpt does not say how safety would be measured, who would run the agency, or whether any lawmaker has taken up the idea. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The proposal is about safety at the top end of AI. It would put the burden on the makers of the most powerful systems to show their models are safe, in the account given by The Decoder. [s1]",
+          "It is a proposal only. The source does not say what it would change for people, and no rule is in place. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does Altman propose?",
+        "a": "He wants a federal agency to supervise powerful AI systems, and companies would have to demonstrate their models are safe, according to The Decoder."
+      },
+      {
+        "q": "Is the proposal in effect?",
+        "a": "No. The source describes it as a proposal only, and no rule is in place."
+      },
+      {
+        "q": "How many outlets report this?",
+        "a": "Only The Decoder is the source here, and the account has not been confirmed by other outlets."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Sam Altman, d'OpenAI, réclame une agence fédérale pour encadrer les IA les plus puissantes",
+    "news": "Sam Altman, chef de la direction d'OpenAI, souhaite qu'une agence fédérale supervise les systèmes d'IA puissants, rapporte The Decoder. Les entreprises devraient prouver que leurs modèles sont sûrs.",
+    "thirty": [
+      "Sam Altman, chef de la direction d'OpenAI, veut une agence fédérale pour superviser les IA puissantes.",
+      "Les entreprises devraient démontrer la sûreté de leurs modèles, rapporte The Decoder.",
+      "Seules les firmes dont les modèles pourraient causer des dommages catastrophiques seraient visées."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Sam Altman, chef de la direction d'OpenAI, affirme qu'une agence fédérale devrait superviser les systèmes d'IA puissants et obliger les entreprises à démontrer que leurs modèles sont sûrs.",
+        "by": "The Decoder, rapportant les propos de Sam Altman",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si un gouvernement a accepté de créer une telle agence.",
+      "Comment l'agence testerait ou jugerait la sûreté d'un modèle.",
+      "Quelles entreprises relèveraient de sa surveillance."
+    ],
+    "matters": "Les sources décrivent une proposition, non une règle : rien n'a changé dans la loi. Si elle était adoptée, elle imposerait des contrôles de sûreté aux systèmes d'IA les plus puissants, mais les sources ne donnent aucun détail sur les effets pour la population.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Le patron d'OpenAI, Sam Altman, veut qu'une agence fédérale surveille les IA les plus puissantes. [s1]",
+        "Les entreprises devraient prouver que leur IA est sûre. L'agence ne viserait que quelques firmes dont l'IA pourrait causer des dommages très graves. [s1]"
+      ],
+      "standard": [
+        "Sam Altman, chef de la direction d'OpenAI, souhaite qu'une agence fédérale supervise les systèmes d'IA puissants, selon The Decoder. [s1]",
+        "Dans cette idée, les entreprises devraient démontrer que leurs modèles sont sûrs. [s1]",
+        "Un seul média, The Decoder, sert de source ici. Le récit repose donc sur son reportage et n'a pas été confirmé par d'autres. [s1]",
+        "L'extrait ne dit pas comment la sûreté serait mesurée, qui dirigerait l'agence, ni si un élu a repris l'idée. [s1]",
+        "La proposition porte sur la sûreté au sommet de l'IA. Selon The Decoder, elle ferait peser sur les concepteurs des systèmes les plus puissants le fardeau de prouver que leurs modèles sont sûrs. [s1]",
+        "Il s'agit seulement d'une proposition. La source n'indique pas ce qu'elle changerait pour la population, et aucune règle n'est en vigueur. [s1]"
+      ],
+      "expert": [
+        "The Decoder rapporte que M. Altman réclame une agence fédérale chargée de superviser les systèmes puissants et d'exiger des concepteurs qu'ils démontrent la sûreté de leurs modèles, en se limitant aux quelques firmes dont les modèles pourraient causer des dommages catastrophiques. [s1]",
+        "Le média ajoute que M. Altman souhaite aussi, à long terme, des limites à l'intelligence de l'IA par rapport aux humains. L'extrait ne donne ni mécanisme, ni seuils, ni état d'avancement législatif. [s1]"
+      ]
+    },
+    "seoTitle": "Altman réclame une agence fédérale pour l'IA puissante",
+    "dek": "Selon The Decoder, M. Altman veut qu'une agence fédérale oblige les entreprises à démontrer que leurs modèles sont sûrs. Il ne s'agit que d'une proposition, sans règle en vigueur.",
+    "metaDescription": "Sam Altman, d'OpenAI, souhaite une agence fédérale pour superviser l'IA puissante…",
+    "keywords": [
+      "sam altman",
+      "openai agence fédérale",
+      "sûreté de l'ia",
+      "régulation de l'ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Sam Altman, chef de la direction d'OpenAI, souhaite qu'une agence fédérale supervise les systèmes d'IA puissants, selon The Decoder. [s1]",
+          "Dans cette idée, les entreprises devraient démontrer que leurs modèles sont sûrs. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Un seul média, The Decoder, sert de source ici. Le récit repose donc sur son reportage et n'a pas été confirmé par d'autres. [s1]",
+          "L'extrait ne dit pas comment la sûreté serait mesurée, qui dirigerait l'agence, ni si un élu a repris l'idée. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "La proposition porte sur la sûreté au sommet de l'IA. Selon The Decoder, elle ferait peser sur les concepteurs des systèmes les plus puissants le fardeau de prouver que leurs modèles sont sûrs. [s1]",
+          "Il s'agit seulement d'une proposition. La source n'indique pas ce qu'elle changerait pour la population, et aucune règle n'est en vigueur. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que propose Sam Altman ?",
+        "a": "Il souhaite qu'une agence fédérale supervise les systèmes d'IA puissants, et les entreprises devraient démontrer que leurs modèles sont sûrs, selon The Decoder."
+      },
+      {
+        "q": "La proposition est-elle en vigueur ?",
+        "a": "Non. La source la décrit comme une simple proposition, et aucune règle n'est en vigueur."
+      },
+      {
+        "q": "Combien de médias rapportent cette information ?",
+        "a": "Seul The Decoder sert de source, et le récit n'a pas été confirmé par d'autres médias."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 138,
+    "fr": 127
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T00:02:24.153Z",
+      "verdict": "done",
+      "notes": [
+        "180 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T00:02:38.382Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canada.",
+        "Too close to The Decoder's wording (\"openai ceo sam altman is calling for a federal…\") in \"news\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"the agency would regulate only the handful of companies…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 4 sentence(s) that still failed:",
+        "cut: \"Altman says the agency should regulate only the handful of companies whose models could cause catastrophic harm.\"",
+        "cut: \"Altman says that in the long run there should be limits on how smart AI can get relative to humans.\"",
+        "cut: \"The Decoder reports that the agency would regulate only the handful of companies whose models could cause catastrophic h\"",
+        "cut: \"It also reports that, in the long run, Altman wants limits on how smart AI can get relative to humans. [s1]\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T00:02:42.581Z",
+      "verdict": "pass",
+      "notes": [
+        "The article says 'the US government' in the plain-language section, but the source only says 'federal agency'. Keep to 'federal' unless a source names the United States.",
+        "The 'long-run limits on AI capability relative to humans' detail appears only in the expert section. Consider adding it to the main news paragraph with the 'in the long run' qualifier, so readers do not miss that it is a longer-term aim.",
+        "The headline and news lead should state clearly that this is a proposal, not a rule. The body does this, but the lead could say so too.",
+        "The article rests on a single excerpt from one outlet. It already says so; consider checking the original interview or statement before publication, or label the piece as based on secondary reporting."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T00:03:01.137Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): États-Unis.",
+        "127 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T00:03:08.414Z",
+      "verdict": "done",
+      "notes": [
+        "en: Altman calls for federal agency to oversee powerful AI (54)",
+        "fr: Altman réclame une agence fédérale pour l'IA puissante (54)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T00:03:10.563Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: lake/contours \"agency\""
+      ]
+    }
+  ]
+}

@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-24T07:31:03.082Z",
+  "updatedAt": "2026-12-25T00:03:10.566Z",
   "items": [
+    {
+      "id": "5v6k1g",
+      "slug": {
+        "en": "altman-federal-agency-powerful-ai",
+        "fr": "altman-agence-federale-ia-puissante"
+      },
+      "createdAt": "2026-12-25T00:03:10.564Z",
+      "updatedAt": "2026-12-25T00:03:10.564Z",
+      "topic": "policy",
+      "format": "standard",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-24T09:55:58.000Z"
+      ],
+      "storyIds": [
+        "5v6k1g"
+      ],
+      "official": false,
+      "cover": {
+        "color": "lake",
+        "motif": "contours",
+        "en": {
+          "kicker": "Federal oversight",
+          "big": "agency",
+          "small": "to supervise powerful AI systems"
+        },
+        "fr": {
+          "kicker": "Encadrement fédéral",
+          "big": "agence",
+          "small": "pour superviser les IA puissantes"
+        }
+      },
+      "words": 138,
+      "en": {
+        "headline": "OpenAI's Sam Altman calls for a federal agency to oversee the most powerful AI",
+        "dek": "According to The Decoder, Altman wants companies to show their models are safe under a federal agency. It is a proposal only, and no rule is in place.",
+        "news": "Sam Altman, chief executive of OpenAI, wants a federal agency to supervise powerful AI systems, The Decoder reports. Companies would have to prove their models are safe.",
+        "matters": "The sources describe a proposal, not a rule: nothing has changed in law yet. If adopted, it would put safety checks on the most powerful AI systems, though the sources give no detail on effects for people."
+      },
+      "fr": {
+        "headline": "Sam Altman, d'OpenAI, réclame une agence fédérale pour encadrer les IA les plus puissantes",
+        "dek": "Selon The Decoder, M. Altman veut qu'une agence fédérale oblige les entreprises à démontrer que leurs modèles sont sûrs. Il ne s'agit que d'une proposition, sans règle en vigueur.",
+        "news": "Sam Altman, chef de la direction d'OpenAI, souhaite qu'une agence fédérale supervise les systèmes d'IA puissants, rapporte The Decoder. Les entreprises devraient prouver que leurs modèles sont sûrs.",
+        "matters": "Les sources décrivent une proposition, non une règle : rien n'a changé dans la loi. Si elle était adoptée, elle imposerait des contrôles de sûreté aux systèmes d'IA les plus puissants, mais les sources ne donnent aucun détail sur les effets pour la population."
+      }
+    },
     {
       "id": "bqd307",
       "slug": {

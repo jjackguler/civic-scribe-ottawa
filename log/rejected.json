@@ -1,5 +1,40 @@
 [
   {
+    "id": "gkinvi",
+    "at": "2026-12-25T00:03:29.139Z",
+    "stage": "copy",
+    "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada, Canadian, 1 3, denial not in the sources: \"They do not describe costs or effects for buyers.\".",
+      "Too close to The Verge's wording (\"rabbit has updated the r1 one of the first…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 1 3.",
+      "Too close to The Verge's wording (\"ai agents have now caught up to some of…\") in \"article.known\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
+    "id": "pzoulb",
+    "at": "2026-12-25T00:02:16.181Z",
+    "stage": "reporter",
+    "headline": "BetaKit’s best stories of 2026",
+    "reasons": [
+      "skip: Single year-in-review roundup from one outlet; the excerpt gives only brief mentions, not enough real information on one event to support a 120-word summary."
+    ]
+  },
+  {
+    "id": "djqfws",
+    "at": "2026-12-25T00:02:15.234Z",
+    "stage": "copy",
+    "headline": "Meta smart AI glasses could face Dutch ban over privacy concerns",
+    "reasons": [
+      "Not in the sources (names or numbers): Canada, denial not in the sources: \"The ruling centres on the privacy of people who are filmed by someone else's gla\", denial not in the sources: \"The case turns on people who never chose to be recorded.\", denial not in the sources: \"The order also touches AI training: recordings of Dutch residents may not be use\".",
+      "Too close to The Verge's wording (\"ordered meta to halt sales of its smart glasses…\") in \"news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): denial not in the sources: \"The case concerns the privacy of people who are filmed by someone else's glasses\".",
+      "Too close to The Verge's wording (\"ordered meta to halt sales of its smart glasses…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "qk771m",
     "at": "2026-12-24T07:01:18.039Z",
     "stage": "translator",
