@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "id": "tzdk19",
+  "slug": {
+    "en": "alibaba-ai-agents-meeting-file-edits",
+    "fr": "alibaba-agents-ia-modifications-fichiers-reunion"
+  },
+  "createdAt": "2026-12-25T10:34:07.466Z",
+  "updatedAt": "2026-12-25T10:34:07.466Z",
+  "topic": "agents",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "publishedAt": "2026-12-25T10:15:53.000Z",
+      "storyId": "tzdk19",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b2",
+      "path": "/labs/agents",
+      "title": {
+        "en": "Agents",
+        "fr": "Les agents"
+      }
+    }
+  ],
+  "cover": {
+    "color": "night",
+    "motif": "network",
+    "en": {
+      "kicker": "AI agents",
+      "big": "Omni-CoWork",
+      "small": "where top models almost always failed"
+    },
+    "fr": {
+      "kicker": "Agents d'IA",
+      "big": "Omni-CoWork",
+      "small": "où les meilleurs modèles échouent presque toujours"
+    }
+  },
+  "en": {
+    "headline": "Alibaba study finds top AI agents almost always fail meeting-to-file edits",
+    "news": "According to The Decoder, Alibaba researchers tested AI agents on turning meeting videos into file edits with Omni-CoWork; the best models almost always failed, and humans mostly succeeded.",
+    "thirty": [
+      "Alibaba researchers built a test called omni-CoWork for AI agents.",
+      "Agents had to watch a meeting and edit files as discussed.",
+      "Even the best models almost always failed; humans did most tasks."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder says Alibaba researchers built Omni-CoWork to check whether AI agents can watch a meeting and then change files as the participants discussed, with no human help.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Which models were tested and how each one scored.",
+      "How many tasks the benchmark contains and how humans were measured.",
+      "Whether the study has been peer reviewed."
+    ],
+    "matters": "The reporting suggests office workers should not yet expect agents to turn a recorded meeting into finished edits without help. The sources give no further detail on impact.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "An AI agent is software that can plan and act on its own. Alibaba researchers tested whether such agents could watch a recorded meeting and then edit files as the people had agreed. [s1]",
+        "The best AI models almost always failed this test, while people finished most of the tasks. The researchers say agents are not yet reliable enough for everyday office work. [s1]"
+      ],
+      "standard": [
+        "The Decoder reports on a study by Alibaba researchers who used a test called Omni-CoWork. The test checks whether AI agents can watch a meeting and then make the changes the participants discussed to files, working on their own. [s1]",
+        "According to the outlet, even the best models failed almost every time. Humans, by contrast, completed most of the tasks. [s1]",
+        "The excerpt does not name the models tested, give scores or task counts, or describe how the study was run. It also does not say where the research was published. [s1]",
+        "For people who hope agents will take over routine follow-up work after meetings, the study points to a gap. The Decoder says the researchers consider agents still a long way from reliable everyday office use. [s1]",
+        "The report does not say what this means for jobs or for any particular tool, so those questions remain open. [s1]",
+        "Agents are described on our Agents page as software that plans, uses tools and acts on its own. [b2]"
+      ],
+      "expert": [
+        "The Decoder describes Omni-CoWork as a benchmark, meaning a standard test. Agents must work out file edits from a meeting video and carry them out without help. [s1]",
+        "The reported results are qualitative. The top models nearly always failed the tasks, and people finished most of them. The excerpt gives no scores, model names or task counts. [s1]"
+      ]
+    },
+    "seoTitle": "Alibaba study: AI agents struggle with meeting file edits",
+    "dek": "The Decoder reports that Alibaba researchers built Omni-CoWork to test whether agents can watch a meeting and make the discussed file changes. Even the best models almost always failed, while humans finished most tasks.",
+    "metaDescription": "Alibaba's Omni-CoWork test found the best AI agents almost always failed to turn meeting videos into file edits, while humans mostly succeeded.",
+    "keywords": [
+      "ai agents",
+      "alibaba research",
+      "omni-cowork",
+      "ai meeting videos",
+      "ai agent benchmark"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Decoder reports on a study by Alibaba researchers who used a test called Omni-CoWork. The test checks whether AI agents can watch a meeting and then make the changes the participants discussed to files, working on their own. [s1]",
+          "According to the outlet, even the best models failed almost every time. Humans, by contrast, completed most of the tasks. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "The excerpt does not name the models tested, give scores or task counts, or describe how the study was run. It also does not say where the research was published. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who hope agents will take over routine follow-up work after meetings, the study points to a gap. The Decoder says the researchers consider agents still a long way from reliable everyday office use. [s1]",
+          "The report does not say what this means for jobs or for any particular tool, so those questions remain open. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Agents are described on our Agents page as software that plans, uses tools and acts on its own. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What did the Alibaba study test?",
+        "a": "It tested whether AI agents can watch a meeting and then make the file changes participants discussed, working on their own, using a test called Omni-CoWork."
+      },
+      {
+        "q": "How did humans compare with the AI models?",
+        "a": "According to The Decoder, even the best models almost always failed, while humans completed most of the tasks."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs/work",
+        "label": "AI at work"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Étude d'Alibaba : les meilleurs agents d'IA échouent presque toujours à modifier des fichiers",
+    "news": "Selon The Decoder, des chercheurs d'Alibaba ont mis des agents d'IA à l'épreuve avec Omni-CoWork, un test où il faut transformer une vidéo de réunion en modifications de fichiers; les meilleurs modèles ont presque toujours échoué, et les humains ont surtout réussi.",
+    "thirty": [
+      "Des chercheurs d'Alibaba ont créé un test, omni-CoWork, pour les agents d'IA.",
+      "Les agents devaient regarder une réunion et modifier des fichiers selon ce qui s'y disait.",
+      "Même les meilleurs modèles ont presque toujours échoué; les humains ont accompli la plupart des tâches."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder affirme que des chercheurs d'Alibaba ont conçu Omni-CoWork pour vérifier si des agents d'IA peuvent regarder une réunion, puis modifier des fichiers comme les participants en ont discuté, sans aide humaine.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quels modèles ont été testés et quel score chacun a obtenu.",
+      "Combien de tâches compte le test et comment les humains ont été évalués.",
+      "Si l'étude a été révisée par des pairs."
+    ],
+    "matters": "Selon The Decoder, les chercheurs jugent les agents encore loin d'être assez fiables pour le travail de bureau de tous les jours. Les sources ne donnent pas d'autres précisions sur les répercussions.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un agent d'IA est un logiciel capable de planifier et d'agir seul. Des chercheurs d'Alibaba ont vérifié si de tels agents pouvaient regarder une réunion enregistrée, puis modifier des fichiers comme les participants en avaient convenu. [s1]",
+        "Les meilleurs modèles d'IA ont presque toujours échoué à ce test, tandis que les humains ont accompli la plupart des tâches. Les chercheurs disent que les agents sont encore loin d'être assez fiables pour le travail de bureau de tous les jours. [s1]"
+      ],
+      "standard": [
+        "The Decoder rend compte d'une étude de chercheurs d'Alibaba fondée sur un test appelé Omni-CoWork. Il vérifie si des agents d'IA peuvent regarder une réunion, puis apporter seuls aux fichiers les changements dont les participants ont discuté. [s1]",
+        "Selon le média, même les meilleurs modèles ont échoué presque chaque fois. Les humains, eux, ont mené à bien la plupart des tâches. [s1]",
+        "L'extrait ne nomme pas les modèles testés, ne donne ni scores ni nombre de tâches, et ne décrit pas le déroulement de l'étude. Il n'indique pas non plus où la recherche a été publiée. [s1]",
+        "Pour les personnes qui espèrent que les agents prendront en charge le suivi courant après les réunions, l'étude montre un écart. The Decoder rapporte que les chercheurs estiment les agents encore loin d'être assez fiables pour un usage quotidien au bureau. [s1]",
+        "Le compte rendu ne dit rien des conséquences pour l'emploi ni pour un outil en particulier; ces questions restent ouvertes. [s1]",
+        "Notre page Agents décrit ces derniers comme des logiciels qui planifient, utilisent des outils et agissent seuls. [b2]"
+      ],
+      "expert": [
+        "The Decoder décrit Omni-CoWork comme un banc d'essai, c'est-à-dire un test standardisé. Les agents doivent déduire les modifications de fichiers à partir d'une vidéo de réunion, puis les exécuter sans aide. [s1]",
+        "Les résultats rapportés sont qualitatifs. Les meilleurs modèles ont presque toujours échoué aux tâches, et les humains en ont réussi la plupart. L'extrait ne donne ni scores, ni noms de modèles, ni nombre de tâches. [s1]"
+      ]
+    },
+    "seoTitle": "Étude d'Alibaba : les agents d'IA peinent sur les réunions",
+    "dek": "Selon The Decoder, des chercheurs d'Alibaba ont conçu Omni-CoWork pour vérifier si des agents peuvent regarder une réunion et apporter les modifications discutées. Même les meilleurs modèles ont presque toujours échoué, alors que les humains ont réussi la plupart des tâches.",
+    "metaDescription": "Le test Omni-CoWork d'Alibaba montre que les meilleurs agents d'IA échouent presque toujours sur des modifications de fichiers issues de réunions.",
+    "keywords": [
+      "agents d'ia",
+      "recherche alibaba",
+      "omni-cowork",
+      "ia vidéos de réunion",
+      "évaluation agents ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The Decoder rend compte d'une étude de chercheurs d'Alibaba fondée sur un test appelé Omni-CoWork. Il vérifie si des agents d'IA peuvent regarder une réunion, puis apporter seuls aux fichiers les changements dont les participants ont discuté. [s1]",
+          "Selon le média, même les meilleurs modèles ont échoué presque chaque fois. Les humains, eux, ont mené à bien la plupart des tâches. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "L'extrait ne nomme pas les modèles testés, ne donne ni scores ni nombre de tâches, et ne décrit pas le déroulement de l'étude. Il n'indique pas non plus où la recherche a été publiée. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les personnes qui espèrent que les agents prendront en charge le suivi courant après les réunions, l'étude montre un écart. The Decoder rapporte que les chercheurs estiment les agents encore loin d'être assez fiables pour un usage quotidien au bureau. [s1]",
+          "Le compte rendu ne dit rien des conséquences pour l'emploi ni pour un outil en particulier; ces questions restent ouvertes. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Notre page Agents décrit ces derniers comme des logiciels qui planifient, utilisent des outils et agissent seuls. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que testait l'étude d'Alibaba ?",
+        "a": "Elle vérifiait si des agents d'IA peuvent regarder une réunion, puis apporter seuls aux fichiers les changements discutés, à l'aide d'un test appelé Omni-CoWork."
+      },
+      {
+        "q": "Comment les humains se sont-ils comparés aux modèles d'IA ?",
+        "a": "Selon The Decoder, même les meilleurs modèles ont presque toujours échoué, tandis que les humains ont mené à bien la plupart des tâches."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs/work",
+        "label": "L'IA au travail"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 162,
+    "fr": 172
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T10:33:10.017Z",
+      "verdict": "done",
+      "notes": [
+        "202 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T10:33:25.878Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"According to The Decoder, the researchers see agents as not yet dependable enoug\".",
+        "Too close to The Decoder's wording (\"alibaba researchers used omni cowork to test whether ai…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to The Decoder's wording (\"ai agents are still a long way from being…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"The Decoder says the researchers conclude AI agents are still a long way from being reliable enough for everyday office \"",
+        "cut: \"Its account says the researchers believe AI agents remain a long way from being reliable enough for everyday office work\"",
+        "cut: \"Only one outlet, The Decoder, is the source here, so none of the details are confirmed by other reporting.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T10:33:30.217Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline says AI agents \"fail most tasks,\" but the source says the best models almost always failed and humans completed most tasks. Consider \"Best AI agents almost always fail to turn meeting videos into file edits, study finds\" to match the evidence.",
+        "The \"matters\" line that office workers should not yet expect agents to finish edits without help is an inference from the source's reliability comment. Attribute it to the researchers' view, as the sources do, rather than stating it as the reporting's own conclusion.",
+        "Use one spelling of the benchmark name throughout (\"Omni-CoWork\" in the source; the \"thirty\" line uses \"omni-CoWork\")."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-25T10:33:56.499Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Selon ce compte rendu, les travailleurs de bureau ne devraient pas encore attend\", denial not in the sources: \"Les chercheurs estiment que les agents ne sont pas encore assez fiables pour le \".",
+        "172 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T10:34:04.479Z",
+      "verdict": "done",
+      "notes": [
+        "en: Alibaba study: AI agents struggle with meeting file edits (57)",
+        "fr: Étude d'Alibaba : les agents d'IA peinent sur les réunions (58)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-25T10:34:07.466Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/network \"Omni-CoWork\""
+      ]
+    }
+  ]
+}

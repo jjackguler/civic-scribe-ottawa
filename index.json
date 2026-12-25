@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-25T00:35:46.861Z",
+  "updatedAt": "2026-12-25T10:34:07.470Z",
   "items": [
+    {
+      "id": "tzdk19",
+      "slug": {
+        "en": "alibaba-ai-agents-meeting-file-edits",
+        "fr": "alibaba-agents-ia-modifications-fichiers-reunion"
+      },
+      "createdAt": "2026-12-25T10:34:07.466Z",
+      "updatedAt": "2026-12-25T10:34:07.466Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-25T10:15:53.000Z"
+      ],
+      "storyIds": [
+        "tzdk19"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "network",
+        "en": {
+          "kicker": "AI agents",
+          "big": "Omni-CoWork",
+          "small": "where top models almost always failed"
+        },
+        "fr": {
+          "kicker": "Agents d'IA",
+          "big": "Omni-CoWork",
+          "small": "où les meilleurs modèles échouent presque toujours"
+        }
+      },
+      "words": 162,
+      "en": {
+        "headline": "Alibaba study finds top AI agents almost always fail meeting-to-file edits",
+        "dek": "The Decoder reports that Alibaba researchers built Omni-CoWork to test whether agents can watch a meeting and make the discussed file changes. Even the best models almost always failed, while humans finished most tasks.",
+        "news": "According to The Decoder, Alibaba researchers tested AI agents on turning meeting videos into file edits with Omni-CoWork; the best models almost always failed, and humans mostly succeeded.",
+        "matters": "The reporting suggests office workers should not yet expect agents to turn a recorded meeting into finished edits without help. The sources give no further detail on impact."
+      },
+      "fr": {
+        "headline": "Étude d'Alibaba : les meilleurs agents d'IA échouent presque toujours à modifier des fichiers",
+        "dek": "Selon The Decoder, des chercheurs d'Alibaba ont conçu Omni-CoWork pour vérifier si des agents peuvent regarder une réunion et apporter les modifications discutées. Même les meilleurs modèles ont presque toujours échoué, alors que les humains ont réussi la plupart des tâches.",
+        "news": "Selon The Decoder, des chercheurs d'Alibaba ont mis des agents d'IA à l'épreuve avec Omni-CoWork, un test où il faut transformer une vidéo de réunion en modifications de fichiers; les meilleurs modèles ont presque toujours échoué, et les humains ont surtout réussi.",
+        "matters": "Selon The Decoder, les chercheurs jugent les agents encore loin d'être assez fiables pour le travail de bureau de tous les jours. Les sources ne donnent pas d'autres précisions sur les répercussions."
+      }
+    },
     {
       "id": "1p4irxz",
       "slug": {
