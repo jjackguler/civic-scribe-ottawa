@@ -24,12 +24,16 @@ for (const p of PAGES) {
   }
   assert(/^[a-z0-9-]+$/.test(p.slug) && /^\d{4}-\d\d-\d\d$/.test(p.day));
   assert(p.head.en && p.head.fr && p.alt.en.length > 40 && p.alt.fr.length > 40, `${p.slug}: headline and picture text in both languages`);
-  for (const [f, max] of [[`${p.slug}.webp`, 420_000], [`${p.slug}-tall.webp`, 330_000], [`${p.slug}-s.webp`, 70_000], [`${p.slug}.jpg`, 260_000]] as const) {
+  for (const [f, max] of [[`${p.slug}.webp`, 420_000], [`${p.slug}-tall.webp`, 330_000], [`${p.slug}-s.webp`, 70_000], [`${p.slug}.jpg`, 260_000], ...(p.woven ? [[`${p.slug}-woven.webp`, 420_000], [`${p.slug}-woven-tall.webp`, 330_000]] as const : [])] as const) {
     const at = join(ROOT, "public/img/authors", f);
     assert(existsSync(at), `missing picture ${f}`);
     assert(statSync(at).size < max, `${f} is over ${max / 1000} KB`);
   }
 }
+// Soft hyphens on the woven page break lines only: without them the word is the printed one.
+const breaks = readFileSync(join(ROOT, "src/components/editions/AuthorPage.tsx"), "utf8").match(/const BREAKS = "([^"]+)"/)![1].split(" ");
+const inBook = new Set(PAGES.flatMap(p => p.text.concat(p.pair ?? [])).join(" ").toLowerCase().match(/\p{L}+/gu));
+for (const w of breaks) assert(inBook.has(w.replaceAll("-", "")), `${w}: not a word of the text`);
 assert.equal(new Set(PAGES.map(p => p.slug)).size, PAGES.length);
 assert.equal(new Set(PAGES.map(p => p.day)).size, PAGES.length, "one page a day");
 assert(fromBook < 5_600, `${fromBook} words from the book: a tenth of it is the most this page may carry`);

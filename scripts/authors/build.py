@@ -14,6 +14,8 @@ JOBS={
  # name: (width, height, pixels per unit, draw)
  A:(1440,700,2,lambda f:C.cave(1440,700,(720,300),C.arch(720,700,1150,560,1440),74,7,bg=1,out=f)),
  A+'-tall':(390,680,3,lambda f:C.cave(390,680,(195,255),C.arch(195,680,366,500,390),40,5,bg=1,out=f,gap=3)),
+ A+'-woven':(1440,900,2,lambda f:C.cave(1440,900,(720,255),C.woven_void(),70,9,bg=1,out=f,keep=C.woven_words())),
+ A+'-woven-tall':(390,800,3,lambda f:C.cave(390,800,(195,466),C.phone_void(),38,4,bg=1,out=f,gap=3,keep=C.phone_words())),
  A+'-s':(720,405,1.67,lambda f:C.cave(720,405,(350,260),C.arch(360,405,330,262,720),52,8,bg=1,out=f,gap=3.6,figure=(352,372,170))),
  'crowd':(720,440,2,lambda f:C.cave(720,440,(400,330),C.arch(400,440,330,250,720),54,11,bg=1,out=f,gap=4,figure=(400,440,150),paper=CORAL,coral=0,dots=.5)),
  B:(1440,760,2,lambda f:H.page(1440,760,1010,372,170,5,4,f,void=left(600,940),arm=(-10,700),far=1.6)),

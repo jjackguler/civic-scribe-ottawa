@@ -11,6 +11,11 @@ const pic = (slug: string, size: "" | "-tall" | "-s" = "") => `/img/authors/${sl
 /** The file keeps the author's letters; the page sets a proper apostrophe, as print does. */
 const set = (t: string) => t.replace(/(\p{L})'(\p{L})/gu, "$1’$2");
 
+/** Where the words of the woven page may break. Only the line breaks change, never a letter. */
+const BREAKS = "para-dox his-to-ry pre-vi-ous prox-im-i-ty abol-ished lone-li-ness con-tin-u-ous con-nec-tion some-thing dif-fer-ent sol-i-tude con-fuse ab-sence re-la-tion tem-po-rary in-ter-val in-ter-vals an-swered out-side what-ev-er re-quires re-quire iso-la-tion in-te-ri-or con-science sup-plied ear-li-er keep-ing peo-ple fram-ings con-stant sup-ply an-swers or-di-nary pro-vides tech-nol-o-gy un-sup-plied op-po-site con-nect-ed ev-ery-thing in-stant-ly quan-ti-ties un-lim-it-ed mar-gin-al van-ish ex-pe-ri-ence dec-ade ques-tion any-thing ar-range-ments";
+const SOFT = new Map(BREAKS.split(" ").map(w => [w.replaceAll("-", ""), w.replaceAll("-", "\u00ad")]));
+const soft = (t: string) => set(t).replace(/\p{L}+/gu, w => SOFT.get(w) ?? w);
+
 /** One writer, one picture, one text. */
 function Opened({ page, h: H }: { page: Page; h: "h1" | "h2" }) {
   const { locale, pick } = useLocale();
@@ -20,40 +25,76 @@ function Opened({ page, h: H }: { page: Page; h: "h1" | "h2" }) {
   usePens(ref, { id: `author-${page.slug}`, title: pick(page.head), select: ".au-text p, .au-pair p" });
   const book = "book" in page.from ? bookBySlug(page.from.book) : undefined;
   const [first, ...rest] = page.text;
+  const folio = <p className="au-folio"><b>{fr ? "La page de l'auteur" : "The author's page"}</b><span>{longDay(page.day, locale)}</span></p>;
+  const name = (
+    <div className="au-name">
+      {page.stage === "inside" && <img className="au-sit" src="/img/authors/sitter.svg" width={560} height={580} alt="" />}
+      <H>{pick(page.head)}</H>
+      <p className="au-by">{fr ? "Par" : "By"} <b>{page.author}</b></p>
+    </div>
+  );
+  const plain = <img src={pic(page.slug)} width={1440} height={page.wide} alt={pick(page.alt)} fetchPriority="high" decoding="async" />;
+  const credits = (
+    <aside>
+      {book && <Link to="/books/$slug" params={{ slug: book.slug }}><img src={book.cover.src} width={book.cover.width} height={book.cover.height} loading="lazy" decoding="async" alt={fr ? `Couverture de ${book.title}` : `Cover of ${book.title}`} /></Link>}
+      <div>
+        {book && "book" in page.from && <p>{fr ? "Tiré de" : "From"} <Link to="/books/$slug" params={{ slug: book.slug }}><i>{book.title}</i></Link>{fr ? " de " : " by "}{book.author}, {pick(page.from.at)}. {!page.headIsTheirs && (fr ? "Le titre est de nous." : "The headline is ours.")}{page.lang !== locale && (fr ? " Le texte est en anglais, comme dans le livre." : " The text is in French, as written.")}</p>}
+        {"article" in page.from && <p>{pick(page.from.article)}</p>}
+        {book && <p>{fr ? `L'auteur dirige ${SITE.name}. Son livre ouvre cette page parce qu'il est de lui, pas comme une publicité.` : `The author edits ${SITE.name}. His book opens this page because it is his, not as advertising.`} {pick(book.aiNote)}</p>}
+        <p>{fr ? "Dessin : AI Broadsheet, tracé en code avec l'aide de l'IA." : "Drawing: AI Broadsheet, made in code with the help of AI."}</p>
+      </div>
+    </aside>
+  );
   return (
     <article>
-      <header className={`au-top is-${page.stage}`}>
-        <p className="au-folio"><b>{fr ? "La page de l'auteur" : "The author's page"}</b><span>{longDay(page.day, locale)}</span></p>
-        <picture>
-          <source media="(max-width: 760px)" srcSet={pic(page.slug, "-tall")} width={390} height={page.tall} />
-          <img src={pic(page.slug)} width={1440} height={page.wide} alt={pick(page.alt)} fetchPriority="high" decoding="async" />
-        </picture>
-        <div className="au-name">
-          {page.stage === "inside" && <img className="au-sit" src="/img/authors/sitter.svg" width={560} height={580} alt="" />}
-          <H>{pick(page.head)}</H>
-          <p className="au-by">{fr ? "Par" : "By"} <b>{page.author}</b></p>
-        </div>
-      </header>
-      <div ref={ref}>
-      <div className={`w au-body ${rest.length < 3 ? "is-short" : ""} ${first.length > 200 ? "is-long" : ""}`}>
-        <p className="au-first" lang={page.lang}>{set(first)}</p>
-        <div className="au-text" lang={page.lang}>{rest.map(t => <p key={t}>{set(t)}</p>)}</div>
-        <aside>
-          {book && <Link to="/books/$slug" params={{ slug: book.slug }}><img src={book.cover.src} width={book.cover.width} height={book.cover.height} loading="lazy" decoding="async" alt={fr ? `Couverture de ${book.title}` : `Cover of ${book.title}`} /></Link>}
-          <div>
-            {book && "book" in page.from && <p>{fr ? "Tiré de" : "From"} <Link to="/books/$slug" params={{ slug: book.slug }}><i>{book.title}</i></Link>{fr ? " de " : " by "}{book.author}, {pick(page.from.at)}. {!page.headIsTheirs && (fr ? "Le titre est de nous." : "The headline is ours.")}{page.lang !== locale && (fr ? " Le texte est en anglais, comme dans le livre." : " The text is in French, as written.")}</p>}
-            {"article" in page.from && <p>{pick(page.from.article)}</p>}
-            {book && <p>{fr ? `L'auteur dirige ${SITE.name}. Son livre ouvre cette page parce qu'il est de lui, pas comme une publicité.` : `The author edits ${SITE.name}. His book opens this page because it is his, not as advertising.`} {pick(book.aiNote)}</p>}
-            <p>{fr ? "Dessin : AI Broadsheet, tracé en code avec l'aide de l'IA." : "Drawing: AI Broadsheet, made in code with the help of AI."}</p>
+      {page.woven ? (
+        // The words are part of the wall. Two spacers cut them to the cave's outline; the order in the file is the book's.
+        <header className="au-top is-inside is-woven">
+          {folio}
+          <div className="wv">
+            <picture>
+              <source media="(max-width: 600px)" srcSet={`/img/authors/${page.slug}-woven-tall.webp`} width={390} height={800} />
+              <source media="(min-width: 1200px)" srcSet={`/img/authors/${page.slug}-woven.webp`} width={1440} height={900} />
+              {plain}
+            </picture>
+            {name}
+            <div className="wv-l" lang={page.lang}>
+              <i /><i />
+              <div><i /><i />{page.text.slice(0, 2).map(t => <p key={t}>{soft(t)}</p>)}</div>
+              {page.text.slice(2, page.woven).map(t => <p key={t}>{soft(t)}</p>)}
+            </div>
+            <div className="wv-r" lang={page.lang}>
+              <i /><i />
+              {page.text.slice(page.woven).map(t => <p key={t}>{soft(t)}</p>)}
+              {page.pair && <p>{soft(page.pair[0])}</p>}
+            </div>
           </div>
-        </aside>
-      </div>
+        </header>
+      ) : (
+        <header className={`au-top is-${page.stage}`}>
+          {folio}
+          <picture>
+            <source media="(max-width: 760px)" srcSet={pic(page.slug, "-tall")} width={390} height={page.tall} />
+            {plain}
+          </picture>
+          {name}
+        </header>
+      )}
+      <div ref={ref}>
+      {!page.woven && (
+        <div className={`w au-body ${rest.length < 3 ? "is-short" : ""} ${first.length > 200 ? "is-long" : ""}`}>
+          <p className="au-first" lang={page.lang}>{set(first)}</p>
+          <div className="au-text" lang={page.lang}>{rest.map(t => <p key={t}>{set(t)}</p>)}</div>
+          {credits}
+        </div>
+      )}
       {page.pair && (
         <div className="au-pair" lang={page.lang}>
-          <p className="w au-lead">{set(page.pair[0])}</p>
+          {!page.woven && <p className="w au-lead">{set(page.pair[0])}</p>}
           <div><p>{set(page.pair[1])}</p><p>{set(page.pair[2])}</p></div>
         </div>
       )}
+      {page.woven && <div className="w au-body is-after">{credits}</div>}
       </div>
     </article>
   );

@@ -14,6 +14,36 @@
 .is-beside .au-name { position: absolute; left: var(--pad); bottom: 4.4cqw; width: 44cqw; } .is-beside .au-name :is(h1, h2) { font-size: 7.6cqw; }
 .is-floor { background: var(--black); color: var(--print); } .is-floor .au-name { padding: .8cqw var(--pad) 3.4cqw; } .is-floor .au-name :is(h1, h2) { font-size: 7.6cqw; }
 
+/* The woven cave: the passage is part of the wall. Between 601 and 1199px there is no room for that, so the words
+   follow the drawing in two columns. The outlines come from scripts/authors/cave.py, css(). */
+.wv { position: relative; } .wv i { display: none; }
+.is-woven .wv > :is(.wv-l, .wv-r) p { font: 480 17px/1.5 var(--font-serif); hyphens: manual; } .is-woven .wv :is(p, div) + p { text-indent: 1.3em; }
+.is-woven .wv .wv-l > div p:first-of-type { font-weight: 760; }
+@media (min-width: 601px) and (max-width: 1199px) {
+  .is-woven .wv { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; padding-bottom: 36px; } .is-woven picture { grid-column: 1 / -1; }
+  .is-woven .wv .au-name { inset: 0 14cqw auto; height: 48.6cqw; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 3.6cqw; }
+  .wv-l { padding: 30px 0 0 var(--pad); } .wv-r { padding: 30px var(--pad) 0 0; }
+}
+@media (min-width: 1200px) {
+  .is-woven .wv > :is(.wv-l, .wv-r) { position: absolute; left: 2.25cqw; width: 31.48cqw; top: 16.67cqw; height: 45.83cqw; }
+  .is-woven .wv > :is(.wv-l, .wv-r) p { font-size: 1.27cqw; line-height: 1.42; text-align: justify; }
+  :is(.wv-l, .wv-r) > i { display: block; width: 50%; height: 100%; }
+  .is-woven .wv > .wv-r { left: auto; right: 2.25cqw; }
+  .wv-l > i:first-child { float: left; shape-outside: polygon(0% 0%,65.7% 0.0%,51.7% 4.8%,41.4% 9.5%,32.9% 14.3%,26.1% 19.0%,21.1% 23.8%,17.2% 28.6%,14.0% 33.3%,11.3% 38.1%,9.1% 42.9%,7.2% 47.6%,5.6% 52.4%,4.2% 57.1%,3.2% 61.9%,2.6% 66.7%,2.1% 71.4%,1.6% 76.2%,1.1% 81.0%,0.8% 85.7%,0.4% 90.5%,0.2% 95.2%,0.0% 100.0%,0% 100%); }
+  .wv-l > i + i { float: right; shape-outside: polygon(100% 0%,100.0% 0.0%,91.5% 4.8%,84.5% 9.5%,78.5% 14.3%,73.4% 19.0%,68.9% 23.8%,65.1% 28.6%,61.8% 33.3%,58.9% 38.1%,56.3% 42.9%,54.2% 47.6%,52.3% 52.4%,50.7% 57.1%,49.4% 61.9%,48.3% 66.7%,47.4% 71.4%,46.7% 76.2%,46.2% 81.0%,45.9% 85.7%,45.6% 90.5%,45.5% 95.2%,45.5% 100.0%,100% 100%); }
+  .wv-r > i:first-child { float: left; shape-outside: polygon(0% 0%,0.0% 0.0%,8.5% 4.8%,15.5% 9.5%,21.5% 14.3%,26.6% 19.0%,31.1% 23.8%,34.9% 28.6%,38.2% 33.3%,41.1% 38.1%,43.7% 42.9%,45.8% 47.6%,47.7% 52.4%,49.3% 57.1%,50.6% 61.9%,51.7% 66.7%,52.6% 71.4%,53.3% 76.2%,53.8% 81.0%,54.1% 85.7%,54.4% 90.5%,54.5% 95.2%,54.5% 100.0%,0% 100%); }
+  .wv-r > i + i { float: right; shape-outside: polygon(100% 0%,34.3% 0.0%,48.3% 4.8%,58.6% 9.5%,67.1% 14.3%,73.9% 19.0%,78.9% 23.8%,82.8% 28.6%,86.0% 33.3%,88.7% 38.1%,90.9% 42.9%,92.8% 47.6%,94.4% 52.4%,95.8% 57.1%,96.8% 61.9%,97.4% 66.7%,97.9% 71.4%,98.4% 76.2%,98.9% 81.0%,99.2% 85.7%,99.6% 90.5%,99.8% 95.2%,100.0% 100.0%,100% 100%); }
+  .is-woven .wv .au-name { inset: 13cqw 30.4cqw auto; } .is-woven .wv .au-name :is(h1, h2) { font-size: 6.7cqw; } .is-woven .wv .au-name:lang(fr) :is(h1, h2) { font-size: 6cqw; } .is-woven .au-sit { width: 11cqw; margin-bottom: -.7cqw; }
+}
+@media (max-width: 600px) {
+  .wv-l > div { position: absolute; left: 6.92cqw; width: 86.15cqw; top: 14.87cqw; height: 87.18cqw; }
+  .is-woven .wv .wv-l > div p { font: 500 4.72cqw/1.275 var(--font-serif); text-align: center; hyphens: none; } .is-woven .wv .wv-l > div p + p { text-indent: 0; margin: 0; } .is-woven .wv .wv-l > div p:first-of-type { font-weight: 760; }
+  .wv-l > div > i { display: block; width: 50%; height: 100%; }
+  .wv-l > div > i:first-child { float: left; shape-outside: polygon(0% 0%,0.0% 0.0%,0.0% 5.9%,0.0% 11.8%,0.0% 17.6%,0.0% 23.5%,0.3% 29.4%,2.8% 35.3%,6.1% 41.2%,10.1% 47.1%,15.0% 52.9%,20.6% 58.8%,27.3% 64.7%,34.6% 70.6%,43.0% 76.5%,51.2% 82.4%,59.5% 88.2%,63.8% 94.1%,64.8% 100.0%,0% 100%); } .wv-l > div > i + i { float: right; shape-outside: polygon(100% 0%,100.0% 0.0%,100.0% 5.9%,100.0% 11.8%,100.0% 17.6%,100.0% 23.5%,99.7% 29.4%,97.2% 35.3%,93.9% 41.2%,89.9% 47.1%,85.0% 52.9%,79.4% 58.8%,72.7% 64.7%,65.4% 70.6%,57.0% 76.5%,48.8% 82.4%,40.5% 88.2%,36.2% 94.1%,35.2% 100.0%,100% 100%); }
+  .is-woven .wv .au-name { inset: 104.6cqw 11cqw auto; } .is-woven .wv .au-name:lang(fr) :is(h1, h2) { font-size: 12cqw; }
+  .wv-l { padding: 6px var(--pad) 0; } .wv-r { padding: 0 var(--pad) 34px; } .is-woven .wv > :is(.wv-l, .wv-r) p { font-size: 19px; hyphens: none; } .is-woven .wv-r p:first-of-type { text-indent: 1.3em; }
+}
+
 .au-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 34px clamp(26px, 3.4vw, 52px); padding-block: clamp(34px, 4.6vw, 70px) clamp(44px, 5.4vw, 84px); }
 .au-first { grid-column: 1 / -1; font: 400 clamp(30px, 4.5vw, 66px)/1.1 var(--font-serif); letter-spacing: -.015em; text-wrap: balance; }
 .au-text { grid-column: 1 / 3; columns: 2; column-gap: clamp(26px, 3.4vw, 52px); font: 400 clamp(19px, 1.5vw, 22px)/1.5 var(--font-serif); border-top: 1px solid var(--ink); padding-top: 18px; }
@@ -21,6 +51,7 @@
 .au-body aside { border-top: 1px solid var(--ink); padding-top: 22px; display: grid; grid-template-columns: minmax(96px, 42%) minmax(0, 1fr); gap: 20px; align-content: start; font: 500 15px/1.45 var(--font-sans); }
 .au-body aside p + p { margin-top: 10px; }
 .au-body aside img { width: 100%; box-shadow: 0 16px 26px -14px rgb(0 0 0 / .6); }
+.au-body.is-after { grid-template-columns: minmax(0, 1fr); padding-block: clamp(30px, 3vw, 48px); } .au-body.is-after aside { border: 0; padding: 0; grid-template-columns: 120px minmax(0, 62ch); }
 .au-body.is-short .au-text { columns: 1; font-size: clamp(23px, 2.2vw, 32px); line-height: 1.4; }
 
 /* A long opening sentence reads as text; the short one that answers it is the large one. */

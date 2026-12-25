@@ -121,6 +121,10 @@ opening with a passage from his book, open to academics under their own names. `
   (`stage`): inside the cave, beside the hand, or as the floor the people sit on. No 3D, no gradients, no faces.
   Four files per page in `public/img/authors`: `<slug>.webp` (2880 wide), `-tall` (1170 wide, phones), `-s` (720 x 405)
   and `<slug>.jpg` (1200 x 675, share card). They are drawn in code: `scripts/authors/README.md`.
+- **The woven cave** (owner, 25 Dec 2026: "part of it made with the writing, and the person in the middle, the same"):
+  with `woven`, the passage itself is part of the wall. From 1200px the text stands left and right of the person, cut to
+  the cave's outline; up to 600px the opening hangs over the person and narrows towards them; in between, two plain
+  columns. It is live text in the book's order, cut with `shape-outside`. The outlines come from `cave.py`, `css()`.
 - **Book text** is exact. `scripts/authors-test.ts` keeps a fingerprint of every passage and counts the words taken.
 - **The invitation** has no form of its own: it opens the reader's email to the editor or goes to `/tips`. The sheet
   that prints the visitor's name works in the browser only.

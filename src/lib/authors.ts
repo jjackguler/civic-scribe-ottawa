@@ -24,6 +24,8 @@ export type AuthorPage = {
   headIsTheirs?: boolean;
   /** Where the headline stands: inside the drawing, beside it, or under it as the floor its people sit on. */
   stage: "inside" | "beside" | "floor";
+  /** The passage is part of the drawing (<slug>-woven.webp, <slug>-woven-tall.webp): this many paragraphs stand left of the person, the rest right. */
+  woven?: number;
   /** Height of the drawing for a width of 1440 (wide) and of 390 (phones). */
   wide: number;
   tall: number;
@@ -43,7 +45,7 @@ export const PAGES: AuthorPage[] = [
     approvedBy: null,
     author: "Cem Jack Guler",
     head: { en: "The first cave with no solitude in it", fr: "La première caverne sans solitude" },
-    stage: "inside", wide: 700, tall: 680,
+    stage: "inside", wide: 700, tall: 680, woven: 4,
     lang: "en",
     text: [
       "The new cave is the first cave with no solitude in it.",
