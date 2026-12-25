@@ -2,7 +2,7 @@
  * Server-side AI news aggregator. Imported only from the server function in
  * news.ts, so none of this ships to the browser.
  */
-import { editorialGate } from "./editorial";
+import { editorialGate, newsPictureOk, notFamilySafe } from "./editorial";
 import { NEWS_SOURCES, type NewsSource, type Region, type Topic, type Kind, type Level } from "./news-sources";
 import { AI_RE, tagsOf } from "./classify";
 import { isWithdrawn } from "./withdrawn";
@@ -201,6 +201,13 @@ export function parseFeed(xml: string, src: NewsSource): Story[] {
       ? truncate(["content:encoded", "content", "description", "summary"].map(n => stripTags(raw(b, n))).reduce((a, x) => x.length > a.length ? x : a, ""), excerptMax)
       : truncate(stripTags(raw(b, "description") || raw(b, "summary") || raw(b, "content")));
     const text = `${title} ${summary}`;
+    // Most outlets are shown as a headline only, so the gate below never sees the rest. Read the feed's
+    // whole excerpt and its section labels here, while we still have them.
+    const labels = [...b.matchAll(/<category\b[^>]*?(?:term=["']([^"']*)["'][^>]*)?>(?:([\s\S]*?)<\/category>)?/gi)].map(m => stripTags(m[2] || m[1] || "")).join(", ");
+    const unseen = `${title}. ${stripTags(raw(b, "description") || raw(b, "summary")).slice(0, 1500)} ${labels}`;
+    if (notFamilySafe(unseen)) continue;
+    const pictureOk = newsPictureOk(unseen);
+    if (!pictureOk) (g.__ogCache ??= new Map()).set(link, null); // and never look one up on the publisher's page
     const aboutAi = src.aiOnly || AI_RE.test(text);
     if (!aboutAi && !src.beat) continue;
 
@@ -224,7 +231,7 @@ export function parseFeed(xml: string, src: NewsSource): Story[] {
       tags,
       lang: src.lang,
       publishedAt: d.toISOString(),
-      image: src.kind === "gov" || !full ? null : firstImage(b),
+      image: src.kind === "gov" || !full || !pictureOk ? null : firstImage(b),
       // A specialist newsroom's AI stories join the main news file.
       kind: src.kind === "beat" && aboutAi ? "news" : src.kind,
       gov: src.kind === "gov",
@@ -488,7 +495,7 @@ async function buildPayload(fetchFeeds = true): Promise<NewsPayload> {
 
   // Fill missing photos from the publisher's own og:image, newest first.
   const og = (g.__ogCache ??= new Map());
-  const photoOk = (s: Story) => displayFor(s.sourceId) === "full";
+  const photoOk = (s: Story) => displayFor(s.sourceId) === "full" && newsPictureOk(`${s.title} ${s.summary}`);
   for (const s of stories) if (!s.image && photoOk(s) && og.get(s.link)) s.image = og.get(s.link)!;
   const ogBudget = Math.max(0, Math.min(MAX_OG_LOOKUPS, SUBREQUEST_BUDGET - due.length));
   const needImage = stories.filter(s => !s.image && photoOk(s) && !s.gov && s.kind !== "trending" && !og.has(s.link)).slice(0, ogBudget);

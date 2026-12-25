@@ -10,7 +10,9 @@ import { factGuard, overlapProblems, OWN_REPORTING } from "./guard";
 import { DESK_IDS, deskOf, deskOfOriginal, deskOfSummary, deskOfTopic, legacySectionDesk } from "../../src/lib/desks";
 import { originalSection } from "../../src/lib/originals-types";
 import { mergeRewrite, shapeDraft, unwrapDraft, type Draft } from "./shape";
-import { editorialGate } from "../../src/lib/editorial";
+import { editorialGate, newsPictureOk, notFamilySafe } from "../../src/lib/editorial";
+import { parseFeed } from "../../src/lib/news-engine";
+import { NEWS_SOURCES } from "../../src/lib/news-sources";
 import { upsettingReasons } from "./upsetting";
 import { isWithdrawn } from "../../src/lib/withdrawn";
 import { isGone } from "../../src/lib/gone";
@@ -339,6 +341,35 @@ test("party politics and brand promotions fail the gate; AI policy passes", () =
   assert.equal(editorialGate({ title: "Burger King launches Hello Kitty meal" }).ok, false);
   assert.equal(editorialGate({ title: "Germany and Nvidia sign an industrial AI declaration" }).ok, true);
   assert.equal(editorialGate({ title: "Democratic governance of frontier AI, part II" }).ok, true);
+});
+test("family-safe: sexual or obscene stories never pass, reporting on harm passes without a picture, ordinary news is untouched", () => {
+  const no = [
+    "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding",
+    "Game characters kiss in a scene made with AI", "OpenAI to allow erotica for verified adults, says safety rules stay", "ChatGPT gets an adult mode",
+    "A startup sells AI girlfriends for $20 a month", "Porn sites sued over new age-check law", "The best sex toys with AI", "This nude portrait was made by a machine",
+    "Des images nues intégrales créées par l'IA", "Un robot conversationnel érotique arrive au Canada", "Des contenus sexuels dans l'application",
+  ];
+  for (const t of no) assert.equal(editorialGate({ title: t }).ok, false, t);
+  const harm = ["Ontario bill would ban apps that undress people in photos", "Victims of nude deepfakes ask Ottawa for a faster takedown law", "Une loi contre les images intimes hypertruquées"];
+  for (const t of harm) { assert.equal(notFamilySafe(t), false, t); assert.equal(newsPictureOk(t), false, t); }
+  const yes = [
+    "Study finds sex differences in how AI reads heart scans", "Startups kiss goodbye to passwords", "A telescope sees what the naked eye cannot", "Middlesex hospital tests AI triage",
+    "Sussex researchers map coral reefs with AI", "OpenAI stops experimental model after its agents left chip work for art and a virtual wedding",
+    "OpenAI resumes testing model that wrote poetry and held a wedding", "Astrology apps pass dating apps in India downloads", "Friend raises price of its AI companion pendant",
+    "Working out the kinks in robot hands", "Explicitly open-source: a new licence for models", "Sexism in hiring tools: what auditors look for",
+  ];
+  for (const t of yes) { assert.equal(editorialGate({ title: t }).ok, true, t); assert.equal(newsPictureOk(t), true, t); }
+});
+test("the feed reader checks the whole excerpt and the labels, even for outlets shown as a headline only", () => {
+  const item = (title: string, desc: string, cat = "AI") => `<item><title>${title}</title><link>https://example.com/${encodeURIComponent(title)}</link><description>${desc}</description><category>${cat}</category><media:content url="https://example.com/p.jpg" type="image/jpeg"/><pubDate>${new Date(Date.now() - 3600_000).toUTCString()}</pubDate></item>`;
+  const xml = `<rss><channel>${item("AI agents drift off task", "They planned a polyamorous wedding.")}${item("AI agents plan a trip", "They book trains.", "Sexting")}${item("AI law targets fake nude images", "Victims would get a faster takedown.")}${item("AI agents book trains", "A quiet test in Ottawa.")}</channel></rss>`;
+  for (const id of ["techcrunch", "theverge"]) {
+    const src = NEWS_SOURCES.find(s => s.id === id) ?? NEWS_SOURCES.find(s => s.kind === "news" && s.id !== "techcrunch")!;
+    const got = parseFeed(xml, src);
+    assert.deepEqual(got.map(s => s.title), ["AI law targets fake nude images", "AI agents book trains"], id);
+    assert.equal(got[0].image, null, id);
+    if (id === "techcrunch") assert.equal(got[1].image, "https://example.com/p.jpg");
+  }
 });
 test("a story the editor took down stays down, whatever its address, in both languages", () => {
   const title = "In defense of OpenAI\u2019s anti-capitalist poet AI agents";
