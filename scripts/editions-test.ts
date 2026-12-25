@@ -20,6 +20,9 @@ import { inkPath, markPath, words } from "../src/editions/pen";
 import { framed } from "../src/editions/funnies";
 import { LAND } from "../src/editions/land";
 import { camera, dots, spot } from "../src/editions/world";
+import { advance, hands, setType, typeHtml } from "../src/editions/type";
+import { PLATE } from "../src/editions/nameplate";
+import { board, cellOf, COLS, isLetter, LIGHTS, ROWS, SECONDS, SHOWS } from "../src/editions/led";
 import type { NewsroomSummary } from "../src/lib/newsroom-types";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
@@ -78,7 +81,7 @@ const film = (id: string, title: string) => ({ id, title, publishedAt: `2026-12-
 const films = filmsFor([film("20", "Who checked the Mars rover route?"), film("21", "The Sir Jack Files #17: The Case"), film("22", "Ottawa donne aux artistes une place à la table"), film("23", "What is new in the lab")], "en");
 assert.deepEqual(films.map(f => f.id), ["23", "20"]);
 const band = lampsHtml(films, "en", true);
-assert(band.includes('href="/video/who-checked-the-mars-rover-route"') && !/<image href/.test(band) && band.includes("2 lights are on"));
+assert(band.includes('href="/video/who-checked-the-mars-rover-route"') && !/<image href/.test(band) && band.replace(/<[^>]*>/g, "").includes("2 lights are on"));
 assert(!/NaN|undefined/.test(clockSvg() + handRing(3)));
 
 // A summary in the wrong language waits off the front page.
@@ -133,8 +136,8 @@ assert(Object.keys(CAVE).every(k => HEADS[k as keyof typeof HEADS].en && HEADS[k
 // No section is named after the book or the column (owner, 24 Dec 2026).
 assert(!/New Cave|Neoteric/.test([...sections.matchAll(/label: \{[^}]*\}/g)].join(" ")));
 // Every font a style sheet asks for is here, with its licence.
-for (const f of ["src/styles.css", "src/editions.css"]) for (const m of read(f).matchAll(/fonts\/([\w-]+\.woff2)/g)) assert(existsSync(join(ROOT, "src/fonts", m[1])), m[1]);
-for (const f of ["YoungSerif", "Literata", "LeagueGothic", "SchibstedGrotesk"]) assert(existsSync(join(ROOT, `src/fonts/OFL-${f}.txt`)), f);
+for (const f of ["src/styles.css", "src/editions.css", "src/paper.css"]) for (const m of read(f).matchAll(/fonts\/([\w-]+\.woff2)/g)) assert(existsSync(join(ROOT, "src/fonts", m[1])), m[1]);
+for (const f of ["Literata", "SchibstedGrotesk", "MartianGrotesk"]) assert(existsSync(join(ROOT, `src/fonts/OFL-${f}.txt`)), f);
 // The text runs down both sides of the picture, also when there are only two paragraphs of unequal length.
 assert.equal(halfOf(["a".repeat(165), "b".repeat(210)]), 1);
 assert.equal(halfOf(["a".repeat(100), "b".repeat(100), "c".repeat(100), "d".repeat(100)]), 2);
@@ -147,4 +150,30 @@ assert(!/\.lm \{[^}]*max-content/.test(read("src/day.css")), "lamps would grow w
 for (const d of [[{ x: [0, 255], y: [0, 120] }], [{ x: [10, 30], y: [0, 255] }]]) for (const l of framed(d)) assert([...l.x, ...l.y].every(v => v > 25 && v < 231));
 // An upright film is shown whole on a wide screen: its row may not grow with the film.
 assert(/\.rl section \{[^}]*grid-template: minmax\(0, 1fr\)/.test(read("src/day.css")), "the player would crop upright films");
+// Headlines in two hands: every line is full, none runs over, and the page holds the sentence once.
+for (const h of [...HEADLINES, "Un Friend coûte maintenant 999\u00a0$ par mois", "GPT", "Ş"]) for (const [want, cap] of [[32, 20], [74, 30]]) {
+  const ls = setType(h, want, cap);
+  assert.equal(ls.map(l => l.text).join(" "), h, "no word lost");
+  for (const l of ls) { const w = l.runs.reduce((a, r) => a + advance(r.text, r.grid, l.wdth), 0) * l.size; assert(w <= 99.4 && (w > 98 || l.size >= cap - 0.01), `"${l.text}" is ${w}`); }
+}
+{ const h = typeHtml(`<b>"Tests" & co</b>`); assert(!h.includes("<b>\"") && h.replace(/<[^>]*>/g, "") === "&lt;b&gt;&quot;Tests&quot; &amp; co&lt;/b&gt;", h); }
+const cells = (h: string) => hands(h).flat().filter(r => r.grid).map(r => r.text);
+assert.deepEqual(cells("A Friend now costs $999 a month"), ["$999"]);
+assert.deepEqual(cells("Say “mm-hmm” to an AI. Should GPT-6.3 stop?"), ["“mm-hmm”", "AI", "GPT-6.3"]);
+assert.deepEqual(cells("Une IA dit « hum hum »"), ["IA", "«", "hum", "hum", "»"]);
+assert.deepEqual(cells("Un Friend coûte 999 $ par mois"), ["999 $"], "a price keeps its sign");
+assert.deepEqual(cells("AI’s 5 rules, d’IA."), ["AI", "5", "IA"]);
+assert.deepEqual(cells("Jouez avec l'IA"), ["IA"]);
+assert.deepEqual(cells("Robots fold shirts"), [], "no machine word, no cells");
+assert(/className="ed-plate"><Nameplate led \/><\/Link>/.test(read("src/components/SiteHeader.tsx")) && PLATE.cells.length > 80 && PLATE.ink.startsWith("M"), "the name: AI in cells, Broadsheet in ink");
+// The lights in the name: every cell sits on the board, each show lights the letters and ends dark.
+assert(PLATE.cells.map(cellOf).every(([c, r]) => c > 0 && c < COLS - 1 && r > 0 && r < ROWS - 1) && new Set(PLATE.cells.map(p => cellOf(p).join())).size === PLATE.cells.length);
+for (const s of Object.keys(SHOWS)) {
+  const lit = (t: number) => [...board(s, t)].filter(x => x > 0).length;
+  assert(lit(0) === 0 && lit(SECONDS - 0.001) < 25 && lit(4) > 60, `${s}: ${lit(4)}`);
+  assert([0.7, 2, 3.8].every(t => board(s, t).every((x, i) => x < LIGHTS.length && (x === 0 || s === "hello" || isLetter(i)))), s);
+}
+// Two papers: no pure white behind text by day, and every colour field has a night of its own.
+{ const css = read("src/paper.css"), night = css.slice(css.indexOf("/* 3. Night")); assert(!/--(paper|surface|sheet): #fff/i.test(css)); for (const t of ["--paper", "--sheet", "--sun-f", "--sky-f", "--coral-f"]) assert(new RegExp(`${t}: #`).test(night), t); }
+
 console.log("Editions checks passed.");

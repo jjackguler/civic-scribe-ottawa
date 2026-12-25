@@ -8,6 +8,7 @@ import { DESKS } from "@/lib/news";
 import { SITE } from "@/lib/site";
 import { ThemeToggle } from "./Motion";
 import { HEADS } from "@/lib/new-cave";
+import { Nameplate } from "./editions/Nameplate";
 import { ABOUT, SECTIONS, sectionOf, type MenuItem } from "@/lib/sections";
 import { localePath, stripFr } from "@/lib/seo";
 import type { Bi } from "@/lib/i18n";
@@ -107,8 +108,8 @@ export function SiteHeader() {
           <div className="text-center min-w-0">
             {!home && (
               <Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="inline-block align-middle">
-                <span className="sm:hidden"><Logo compact /></span>
-                <span className="hidden sm:inline"><Logo masthead /></span>
+                <span className="sm:hidden"><Logo compact led /></span>
+                <span className="hidden sm:inline"><Logo masthead led /></span>
               </Link>
             )}
             <p className="hidden md:block mt-1.5 font-serif italic text-[0.95rem] text-muted-ink">{SITE.openDesk.subtitle[locale].replace(/^./, c => c.toUpperCase())} · {fr ? "les promesses de l'IA, consignées et vérifiées" : "AI claims, recorded and tested"}</p>
@@ -122,7 +123,7 @@ export function SiteHeader() {
         {/* The front page wears the name as wide as the paper. */}
         {home && (
           <div className="container-mw">
-            <Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="ed-plate">AI Broadsheet</Link>
+            <div><Link to="/" aria-label={`${SITE.name} — ${fr ? "à la une" : "front page"}`} className="ed-plate"><Nameplate led /></Link></div>
           </div>
         )}
       </header>

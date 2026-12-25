@@ -9,6 +9,8 @@
  * Plain HTML strings: the same code draws them on the server, in React and in the example pages.
  * Every word comes from the summary or from the cover's own entry in cover-specs.ts.
  */
+import { typeHtml } from "./type";
+
 export type Tone = "sky" | "sun" | "coral" | "black" | "white";
 type Base = { tone: Tone; headline: string; dek: string; paras: string[]; by: string; credit: string; href: string; more: string };
 export type HangCover = Base & { kind: "hang"; moods?: boolean; items: { value: number; label: string; note: string }[] };
@@ -21,7 +23,7 @@ export type Cover = CutCover | HangCover | InterruptCover | DoorsCover | LedgerC
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const paras = (p: string[]) => p.map(x => `<p>${esc(x)}</p>`).join("");
 const foot = (c: Base) => `<p class="cv-by"><b>${esc(c.by)}</b> ${esc(c.credit)} <a href="${esc(c.href)}">${esc(c.more)}</a></p>`;
-const title = (c: Base) => `<h2 class="cv-h"><a href="${esc(c.href)}">${esc(c.headline)}</a></h2>`;
+const title = (c: Base) => `<h2 class="cv-h"><a href="${esc(c.href)}">${typeHtml(c.headline)}</a></h2>`;
 
 /** A round pendant with a face, `d` pixels wide in a 100-unit drawing. The mood goes with the price. */
 function pendant(i: number, n: number, moods: boolean): string {

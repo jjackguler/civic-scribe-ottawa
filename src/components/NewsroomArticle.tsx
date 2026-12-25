@@ -24,6 +24,7 @@ import { Photo, PhotoCredit } from "./look/Photo";
 import { FollowButton } from "./look/OpenQuestions";
 import { usePens } from "./editions/Islands";
 import { StoryPassage } from "./editions/Front";
+import { typeHtml } from "@/editions/type";
 import { COVER_ART } from "@/lib/cover-art";
 import { ThirtySecondsPen } from "./look/ThirtySeconds";
 import { NewsroomGrid } from "./NewsroomLead";
@@ -178,6 +179,9 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
   const { locale } = useLocale();
   const L = COPY[locale];
   const c = a[locale];
+  const headText = keepNames(c.headline);
+  // One object per headline: React rewrites the markup of every new one. typeHtml escapes the words.
+  const heading = useMemo(() => ({ __html: typeHtml(headText, { wide: 40, narrow: 56 }) }), [headText]);
   const desk = deskOfSummary(a);
   const photo = topicImageFor(a.en.headline, `${a.en.dek ?? ""} ${a.en.news ?? ""}`, desk);
   const drawn = COVER_ART[a.id];
@@ -226,7 +230,7 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
               <Link to="/news" search={{ section: desk }}>{deskLabel(desk, locale)}</Link>
               <span>{FORMAT_LABEL[a.format][locale]}</span>
             </p>
-            <h1 className="lk-h">{keepNames(c.headline)}</h1>
+            <h1 className="lk-h" dangerouslySetInnerHTML={heading} />
             {c.dek && <p className="lk-intro">{c.dek}</p>}
             <p className="lk-meta">
               <Link to="/how-we-use-ai"><AiBadge kind="summary" /></Link>{" "}

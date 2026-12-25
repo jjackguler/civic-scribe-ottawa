@@ -6,9 +6,9 @@
  * html.reveal-ready, which is what hides not-yet-revealed elements).
  */
 import { useEffect, useRef, useState } from "react";
-import { Check, Copy, Monitor, Moon, Sun } from "lucide-react";
+import { Check, Copy } from "lucide-react";
 import { useRouterState } from "@tanstack/react-router";
-import { readTheme, setTheme, type ThemeChoice } from "@/lib/theme";
+import { readTheme, resolvedDark, setTheme } from "@/lib/theme";
 import { useLocale } from "@/lib/locale-context";
 
 export function RevealObserver() {
@@ -41,35 +41,33 @@ export function RevealObserver() {
   return null;
 }
 
-const ORDER: ThemeChoice[] = ["light", "dark", "system"];
-const LABEL: Record<ThemeChoice, { en: string; fr: string }> = {
-  system: { en: "System", fr: "Système" },
-  light: { en: "Light", fr: "Clair" },
-  dark: { en: "Dark", fr: "Sombre" },
-};
-
-/** Cycles Light → Dark → System. The icon turns as it changes. */
+/** Day or night: a small lamp on a cord at the top of every page. One pull, one click, the other version of the paper. */
 export function ThemeToggle({ className = "" }: { className?: string }) {
-  const { locale, pick } = useLocale();
-  const [choice, setChoice] = useState<ThemeChoice>("light");
-  const [spin, setSpin] = useState(0);
-  useEffect(() => setChoice(readTheme()), []);
-  const next = ORDER[(ORDER.indexOf(choice) + 1) % ORDER.length];
-  const Icon = choice === "dark" ? Moon : choice === "light" ? Sun : Monitor;
+  const { locale } = useLocale();
+  const fr = locale === "fr";
+  const [dark, setDark] = useState(false);
+  const [pulls, setPulls] = useState(0);
+  // A reader who chose "System" before keeps it until the first pull.
+  useEffect(() => setDark(resolvedDark(readTheme())), []);
   return (
     <button
       type="button"
       onClick={() => {
-        setTheme(next);
-        setChoice(next);
-        setSpin((n) => n + 1);
+        setTheme(dark ? "light" : "dark");
+        setDark(!dark);
+        setPulls(n => n + 1);
+        void import("@/editions/sound").then(m => m.hit(dark ? "on" : "off")).catch(() => { /* a silent lamp works too */ });
       }}
-      className={`inline-flex items-center gap-1.5 hover:text-ink ${className}`}
-      aria-label={`${locale === "fr" ? "Thème" : "Theme"}: ${pick(LABEL[choice])}. ${locale === "fr" ? "Passer à" : "Switch to"} ${pick(LABEL[next])}`}
-      title={`${locale === "fr" ? "Thème" : "Theme"}: ${pick(LABEL[choice])}`}
+      className={`sw ${pulls ? "is-pull" : ""} ${className}`}
+      aria-label={dark ? (fr ? "Version nuit. Passer à la version jour" : "Night version. Switch to the day version") : (fr ? "Version jour. Passer à la version nuit" : "Day version. Switch to the night version")}
     >
-      <Icon key={spin} className={`h-4 w-4 ${spin ? "spin-in" : ""}`} aria-hidden="true" />
-      <span className="hidden sm:inline" suppressHydrationWarning>{pick(LABEL[choice])}</span>
+      <svg key={pulls} viewBox="0 0 28 50" aria-hidden="true">
+        <path className="sw-c" d="M14-14V15" />
+        <circle className="sw-h" cx="14" cy="33" r="17" />
+        <path className="sw-s" d="M10 14h8v8h-8z" />
+        <path className="sw-g" d="M10 22h8c0 4 6 6 6 13a10 10 0 0 1-20 0c0-7 6-9 6-13z" />
+      </svg>
+      <span suppressHydrationWarning>{dark ? (fr ? "Nuit" : "Night") : (fr ? "Jour" : "Day")}</span>
     </button>
   );
 }

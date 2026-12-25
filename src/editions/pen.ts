@@ -346,13 +346,13 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
     const quote = "600 44px Literata, Georgia, serif", wrap = (t: string, w: number) => { const out: string[] = []; let l = ""; for (const x of t.split(/\s+/)) { const n = l ? `${l} ${x}` : x; if (g.measureText(n).width > w && l) { out.push(l); l = x; } else l = n; } return [...out, l]; };
     g.font = quote;
     const blocks = page.m.slice(0, 6).map(m => wrap(m.t, W - 2 * pad));
-    g.font = "500 54px 'Young Serif', Georgia, serif";
+    g.font = "500 54px 'AIB Poster', 'Arial Black', sans-serif";
     const head = wrap(o.title ?? "", W - 2 * pad);
     const H = pad + head.length * 60 + 60 + blocks.reduce((n, b) => n + b.length * 66 + 40, 0) + 120;
     c.width = W; c.height = H;
     g.fillStyle = "#fff"; g.fillRect(0, 0, W, H);
     g.fillStyle = "#14171a"; g.fillRect(pad, pad - 34, 90, 10);
-    g.font = "500 54px 'Young Serif', Georgia, serif"; g.textBaseline = "alphabetic";
+    g.font = "500 54px 'AIB Poster', 'Arial Black', sans-serif"; g.textBaseline = "alphabetic";
     let y = pad + 44;
     head.forEach(l => { g.fillText(l, pad, y); y += 60; });
     y += 50;
