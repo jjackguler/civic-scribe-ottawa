@@ -33,6 +33,13 @@ directives file, morning Canadian AI Brief, Output watch issue).
 - This repository is public: never push book text here, not on a branch either. The finished book pages are kept in the
   project's shared folder.
 
+## Moving the newspaper to Cloudflare (25 Dec 2026)
+- The site is still hosted by Lovable. A trial copy runs on the owner's Cloudflare account as the Worker
+  `aibroadsheet-trial` (workers.dev, kept out of search). It is built from a copy of `main`, so it does not
+  follow GitHub by itself.
+- Steps, what is still missing and the way back: `docs/cloudflare-move.md`. Switching the domain needs the
+  owner's explicit yes.
+
 ## Family-safe rule and takedowns (24 Dec 2026)
 - Editor: "we do not carry obscene stories", after a TechCrunch piece with a kissing picture led Human stakes.
 - To take down another outlet's story: add its id and headline to `src/lib/withdrawn.ts`, then publish. It leaves every
@@ -67,6 +74,16 @@ directives file, morning Canadian AI Brief, Output watch issue).
   paths, one photo without its colour. Young Lab tones are sun, sky, coral and ink (black, at most one or two a
   page); the pale green is only for "that is right". Same palette as the new front page (Stack).
 - Drawings: Quick, Draw! dataset (Google, CC BY 4.0). Word map: GloVe (Stanford, public domain licence). Credits are on the pages.
+
+## Original content (23 Dec 2026, branch `claude/original-content`)
+- Working idea, owner asked for more original content: "They said it. Did it happen?" Record the promise, read the
+  document itself, say who it touches in Canada, give a date to check again.
+- New guides `what-is-an-algorithm` and `ai-activities-for-the-classroom`; 2026 figures in `ai-and-jobs-in-canada`;
+  `/week` catch-up edition (30 Nov to 20 Dec).
+- `newsroom/DIRECTIVES.md`: max 3 a day, no "the excerpt" or "the sources" in reader text, no awards or opinion
+  essays, no events older than 30 days. The 19 Dec temporary target is removed (it ended 21 Dec).
+- Ledger drafts OD-0001, OD-0003 and OD-0006 carry evidence read on 23 Dec. They stay drafts until the owner sends
+  the reply requests and signs.
 
 ## Catch-up target (19 Dec 2026)
 - Owner's yes: `newsroom/DIRECTIVES.md` Daily target has `temporary max: 15` `until: 2026-12-22T00:00Z`
