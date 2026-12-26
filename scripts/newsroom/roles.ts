@@ -9,6 +9,7 @@
  *   seo        → titles, dek, meta description, slugs, keywords, FAQ, internal links
  *   designer   → article format and the typographic house cover
  */
+import { linesFrom, MARK_MAX, quoteFrom } from "./quote";
 import { VALUES, editorialGate } from "../../src/lib/editorial";
 import type { DispatchSource } from "../../src/lib/dispatch-types";
 import {
@@ -475,7 +476,9 @@ Choose:
 A good cover makes a reader understand the story in two seconds: the big word is the subject or the number, the small line says what happened to it.
 - "photo": null for most stories. A real photo may only show the story's own subject, never something like it and never the town it happens in. Order one only when the story is about ONE thing a camera can see and that has very likely been photographed before today: a named product already on sale, a machine, a spacecraft, a public building that is itself the subject. A new office, a new model, a study, a deal, a law or a person: null. Then {"subject": its name exactly as the article gives it, "search": 1 to 3 searches of 1 to 4 plain words with that name in them}.
 - "illustration": null, or {"prompt": an abstract idea (shapes, flows, structures; never people, faces, hands, real products, logos or text), "alt_en", "alt_fr"} only for "explainer" or "standard" when an abstract picture would truly help.
-Return {"format", "color", "motif", "en": {...}, "fr": {...}, "photo", "illustration"}.
+- "line": "announcement" holds numbered sentences copied from the official text, when it has any. We can print ONE of them in large type, as the announcer's own words. Give the number of the sentence that states the story's central fact, plainly, and makes sense to somebody who has read nothing else. null when none does, when the best one reads like an advertisement, or when a reader could take it for our own judgement. null is a good answer.
+- "mark": 1 to 4 words copied exactly from that sentence, at most ${MARK_MAX} characters: the figure, limit or condition a reader should weigh. We draw a pencil line under them. Never a person's name. null when nothing stands out.
+Return {"format", "color", "motif", "en": {...}, "fr": {...}, "photo", "illustration", "line", "mark"}.
 
 ${HOUSE_VOICE}`;
 
@@ -494,9 +497,10 @@ export function fallbackCover(e: Event, en: Draft, fr: Draft): Cover {
 const topicKicker = (t: string, lang: "en" | "fr") => TOPIC_KICKER[t]?.[lang] ?? (lang === "fr" ? "Nouvelle" : "News");
 
 export async function pageDesigner(m: Models, e: Event, en: Draft, fr: Draft): Promise<Outcome<Design>> {
-  const r = await m.json<{ format?: unknown; color?: unknown; motif?: unknown; en?: Partial<CoverText>; fr?: Partial<CoverText>; photo?: unknown; illustration?: { prompt?: unknown; alt_en?: unknown; alt_fr?: unknown } | null }>(
+  const lines = linesFrom(e.sources, e.excerpts, `${en.headline} ${en.news}`);
+  const r = await m.json<{ format?: unknown; color?: unknown; motif?: unknown; en?: Partial<CoverText>; fr?: Partial<CoverText>; photo?: unknown; line?: unknown; mark?: unknown; illustration?: { prompt?: unknown; alt_en?: unknown; alt_fr?: unknown } | null }>(
     "designer", "checker", DESIGNER,
-    JSON.stringify({ topic: e.topic, peopleSide: e.lens, en: { headline: en.headline, news: en.news, thirty: en.thirty, timeline: en.timeline.length }, fr: { headline: fr.headline, news: fr.news } }),
+    JSON.stringify({ topic: e.topic, peopleSide: e.lens, en: { headline: en.headline, news: en.news, thirty: en.thirty, timeline: en.timeline.length }, fr: { headline: fr.headline, news: fr.news }, ...(lines.length ? { announcement: lines.map((l, i) => `${i + 1}. ${l.text}`) } : {}) }),
     { id: e.id, attempt: 0 }, 1000,
   );
   const fb = fallbackCover(e, en, fr);
@@ -520,6 +524,8 @@ export async function pageDesigner(m: Models, e: Event, en: Draft, fr: Draft): P
     en: coverText(r?.en, "en"),
     fr: coverText(r?.fr, "fr"),
   };
+  const quote = quoteFrom(lines, r?.line, r?.mark);
+  if (quote) { cover.quote = quote; const q = (quote.en ?? quote.fr)!; notes.push(`announcement's own words: "${q.text}"${q.mark ? `, marked "${q.mark}"` : ""}`); }
   const photo = readOrder(r?.photo, `${en.headline} ${en.news}`);
   if (r?.photo && !photo) notes.push("photo order refused: it does not name the story's own subject");
   let illustration: Design["illustration"] = null;

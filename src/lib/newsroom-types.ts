@@ -78,6 +78,19 @@ export type Cover = {
   illustration?: { path: string; alt: Bi; model: string };
   /** A photo of the story's own subject (scripts/newsroom/photo.ts) or a picture made for it. */
   art?: StoryArt;
+  /** The announcement's own words, set large when the story has no picture. Only in the language they were written in. */
+  quote?: { en?: CoverQuote; fr?: CoverQuote };
+};
+
+/** One sentence of the announcement, letter for letter (scripts/newsroom/quote.ts), with the phrase the pencil marks. */
+export type CoverQuote = {
+  text: string;
+  /** Is in `text` exactly once. A phrase with a number gets a ring, any other a line under it. */
+  mark?: string;
+  outlet: string;
+  url: string;
+  /** When the announcement came out. */
+  at: string;
 };
 
 /** A picture kept in the store with its credit. `license` is empty when we made it ourselves. */

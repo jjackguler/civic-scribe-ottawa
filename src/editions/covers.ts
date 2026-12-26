@@ -9,6 +9,7 @@
  * Plain HTML strings: the same code draws them on the server, in React and in the example pages.
  * Every word comes from the summary or from the cover's own entry in cover-specs.ts.
  */
+import { pencilHtml, type Pencil } from "./pencil";
 import { typeHtml } from "./type";
 
 export type Tone = "sky" | "sun" | "coral" | "black" | "white";
@@ -18,7 +19,11 @@ export type InterruptCover = Base & { kind: "interrupt"; says: string[]; sayLabe
 export type DoorsCover = Base & { kind: "doors"; count: number; knock: string; each: string };
 export type LedgerCover = Base & { kind: "ledger"; rows: { state: "done" | "moving" | "changed" | "none"; tag: string; what: string; note: string }[] };
 export type CutCover = Base & { kind: "cut"; shape: number; image: { src: string; alt: string } | null; photo: string };
-export type Cover = CutCover | HangCover | InterruptCover | DoorsCover | LedgerCover;
+/** The announcement's own words, set large under the pencil. */
+export type QuoteCover = Base & { kind: "quote"; quote: Pencil };
+/** One black-and-white object that carries the point, `tall` beside the words or `wide` above them. Made by hand for one story. */
+export type ObjectCover = Base & { kind: "object"; shape: "tall" | "wide"; image: { src: string; alt: string; width: number; height: number }; shadow?: string; note?: { lead: string; text: string } };
+export type Cover = QuoteCover | ObjectCover | CutCover | HangCover | InterruptCover | DoorsCover | LedgerCover;
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const paras = (p: string[]) => p.map(x => `<p>${esc(x)}</p>`).join("");
@@ -70,8 +75,18 @@ function cut(c: CutCover): string {
   return `<div class="w">${title(c)}<p class="cv-dek">${esc(c.dek)}</p><div class="cv-t${c.image ? "" : " is-bare"}">${c.image ? `<div class="cv-cut" style="--cut:polygon(${CUTS[c.shape % CUTS.length]})"><img src="${esc(c.image.src)}" alt="${esc(c.image.alt)}" width="960" height="540" fetchpriority="high"></div>` : ""}${paras(c.paras)}</div>${c.photo ? `<p class="cv-ph">${esc(c.photo)}</p>` : ""}${foot(c)}</div>`;
 }
 
+function quote(c: QuoteCover): string {
+  return `<div class="w">${pencilHtml(c.quote)}<div class="cv-qh">${title(c)}<p class="cv-dek">${esc(c.dek)}</p></div><div class="cv-t">${paras(c.paras)}</div>${foot(c)}</div>`;
+}
+
+function object(c: ObjectCover): string {
+  const pic = `<div class="cv-oi"><img src="${esc(c.image.src)}" alt="${esc(c.image.alt)}" width="${c.image.width}" height="${c.image.height}" fetchpriority="high">${c.shadow ? `<img class="cv-os" src="${esc(c.shadow)}" alt="">` : ""}</div>`;
+  const note = c.note ? `<p class="cv-note"><b>${esc(c.note.lead)}</b> ${esc(c.note.text)}</p>` : "";
+  return `<div class="w cv-ob">${pic}<div>${title(c)}<p class="cv-dek">${esc(c.dek)}</p>${note}</div><div class="cv-t">${paras(c.paras)}</div>${foot(c)}</div>`;
+}
+
 export function coverHtml(c: Cover): string {
-  return c.kind === "cut" ? cut(c) : c.kind === "hang" ? hang(c) : c.kind === "interrupt" ? interrupt(c) : c.kind === "doors" ? doors(c) : ledger(c);
+  return c.kind === "quote" ? quote(c) : c.kind === "object" ? object(c) : c.kind === "cut" ? cut(c) : c.kind === "hang" ? hang(c) : c.kind === "interrupt" ? interrupt(c) : c.kind === "doors" ? doors(c) : ledger(c);
 }
 
 /** The small life of a cover: eyes that follow the pointer, words that hum, doors that rattle. All of it optional. */

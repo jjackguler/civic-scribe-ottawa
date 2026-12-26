@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef } from "react";
 import { useLocale } from "@/lib/locale-context";
 import { COVER_ART, type Lead, halfOf } from "@/lib/cover-art";
-import { autoCover, composes, COVER_ANSWERS, coverOf, cutCover } from "@/lib/cover-specs";
+import { autoCover, composes, COVER_ANSWERS, coverOf, cutCover, quoteCover } from "@/lib/cover-specs";
 import { HEADS, passageCredit, passageFor, passageText } from "@/lib/new-cave";
 import { coverHtml } from "@/editions/covers";
 import { lampsHtml, mountLamps } from "@/editions/lamps";
@@ -84,6 +84,7 @@ export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }
   };
   const image = photoFor(s);
   const cover = coverOf(s.id, locale, words) ?? (composes(s) ? autoCover(s, locale, words) : null)
+    ?? (image ? null : quoteCover(s, locale, words))
     ?? cutCover(s, locale, image && { src: topicPhotoUrl(image, 960), alt: imageAlt(image, locale), whole: !photoOf(image) }, image ? creditLine(image, locale) : "", words);
   const html = coverHtml(cover), markup = useMarkup(html);
   useEffect(() => {
@@ -94,7 +95,7 @@ export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }
     return () => { gone = true; stop(); };
   }, [s.id, locale, html]);
   // coverHtml escapes every word it is given; the drawing around them is ours.
-  return <section ref={ref} className={`ed cv is-${cover.tone} is-${cover.kind}`} dangerouslySetInnerHTML={markup} />;
+  return <section ref={ref} className={`ed cv is-${cover.tone} is-${cover.kind}${cover.kind === "object" ? ` is-${cover.shape}` : ""}`} dangerouslySetInnerHTML={markup} />;
 }
 
 /** The films as lamps: lit until you have seen them. src/editions/lamps.ts. */

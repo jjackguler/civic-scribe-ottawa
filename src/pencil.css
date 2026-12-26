@@ -1,0 +1,46 @@
+/*
+  The two ways to show a story (owner, 26 Dec 2026): the announcement's own words under the editor's pencil, and one
+  black-and-white object. Code: src/editions/pencil.ts and covers.ts. Rules: docs/look.md.
+*/
+:root { --pencil: #e8452a; }
+.cv.is-black, :root[data-theme="dark"] { --pencil: #ff7a5e; }
+.pq { container-type: inline-size; margin: 0; }
+.pq figcaption { font: 600 15px/1.35 var(--font-sans); } .pq figcaption a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.pq blockquote { margin: 0; padding: 0; border: 0; }
+.pq p { font: 560 calc(var(--qw) * 1cqi)/1.2 var(--font-serif); letter-spacing: -.022em; margin: .42em 0 .62em; text-wrap: balance; hyphens: none; }
+@container (max-width: 700px) { .pq p { font-size: calc(var(--qn) * 1cqi); } }
+.pq p:has(.is-ring) { line-height: 1.32; }
+.pk { position: relative; display: inline-block; white-space: nowrap; text-decoration: none; }
+.pk::after { content: ""; position: absolute; background: var(--pencil); -webkit-mask: var(--m) center / 100% 100% no-repeat; mask: var(--m) center / 100% 100% no-repeat; pointer-events: none; }
+.pk.is-line::after { --m: url("/img/pencil/line.webp"); left: -2%; right: -3%; bottom: -.15em; height: .2em; }
+.pk.is-ring::after { --m: url("/img/pencil/ring.webp"); inset: -.13em -.34em -.16em -.3em; }
+.pk.is-out::after { --m: url("/img/pencil/strike.webp"); left: -4%; right: -4%; top: .42em; height: .6em; }
+.pq-fix { display: block; text-decoration: none; position: relative; width: 1.7em; margin: -.16em 0 0 auto; }
+.pq-fix img { display: block; width: 100%; height: auto; opacity: 0; } .pq-fix i { position: absolute; inset: 0; background: var(--pencil); -webkit-mask: var(--src) center / 100% 100% no-repeat; mask: var(--src) center / 100% 100% no-repeat; }
+@media (prefers-reduced-motion: no-preference) {
+  .pk::after, .pq-fix i { animation: pk .55s .25s both cubic-bezier(.3, .7, .3, 1); } .pq-fix i { animation-delay: .75s; }
+  @keyframes pk { from { clip-path: inset(-20% 100% -20% 0); } to { clip-path: inset(-20% -5% -20% 0); } }
+}
+
+/* The front page: the words first, our headline under them. */
+.cv.is-quote { padding-top: 26px; }
+.is-quote .cv-qh { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px 54px; align-items: end; border-top: 3px solid; padding-top: 20px; }
+.is-quote .cv-h { font-size: clamp(34px, 4.4vw, 62px); line-height: 1.02; } .is-quote .cv-dek { margin-top: 0 !important; }
+.is-quote .cv-t, .is-object .cv-t { columns: 3; column-gap: clamp(26px, 3vw, 44px); margin-top: 30px; }
+
+/* One object, as big as the page lets it be. It keeps its paper at night: black on black says nothing. */
+.cv.is-object { padding-top: 34px; } :root[data-theme="dark"] .cv.is-object { background: #cfcabc; color: #14171a; --pencil: #c9321a; }
+.cv-note { font: 500 16.5px/1.45 var(--font-sans); border-top: 1.5px solid; padding-top: 12px !important; margin-top: 24px !important; max-width: 40em; } .cv-note b { font-weight: 800; }
+.is-tall .cv-ob { display: grid; grid-template-columns: 236px minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 0 64px; }
+.is-tall .cv-oi { position: relative; grid-row: 1 / 4; } .is-tall .cv-oi img { display: block; width: 100%; height: auto; } .is-tall .cv-oi .cv-os { position: absolute; left: 100%; bottom: 0; width: 472.87%; max-width: none; z-index: 0; }
+.is-tall .cv-t { columns: 2; position: relative; } .is-tall .cv-by { position: relative; margin-top: 60px !important; }
+.is-wide .cv-oi img { display: block; width: 100%; height: auto; margin: 0 0 10px; }
+@media (max-width: 760px) {
+  .is-quote .cv-qh { grid-template-columns: minmax(0, 1fr); } .is-quote .cv-t, .is-object .cv-t { columns: 1; }
+  .is-tall .cv-ob { grid-template-columns: 104px minmax(0, 1fr); grid-template-rows: auto; gap: 0 16px; } .is-tall .cv-oi { grid-row: 1; } .is-tall :is(.cv-t, .cv-by) { grid-column: 1 / 3; } .is-tall .cv-h { font-size: 36px; }
+}
+
+/* The article page: in the place of a picture. */
+.lk-art .lk-ph.is-quote { background: var(--sheet); color: var(--sheet-t); display: grid; align-items: center; padding: clamp(24px, 3vw, 52px); overflow: visible; }
+@media (max-width: 900px) { .lk-art .lk-ph.is-quote { aspect-ratio: auto; order: 0; padding: 24px 18px; } }
+@media print { .pk::after, .pq-fix i { animation: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; } }

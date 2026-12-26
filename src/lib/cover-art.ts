@@ -1,6 +1,7 @@
 /**
  * Which story leads the front page, and how it is dressed. No hand is needed on an ordinary day:
  *   1. a page composed around the newest story whose shape allows it (cover-specs.ts), for a day and a half
+ *   1b. a story with its own picture or its announcement's own words in large type, for a day and a half
  *   2. a cut-paper cover drawn for one of the newest stories (listed below, shown for five days)
  *   3. else a story whose cover word is a number: the number is the picture
  *   4. else the newest story, its photo cut into the shape of the day (cutCover)
@@ -44,6 +45,8 @@ export function pickLead(items: NewsroomSummary[], plain = false): Lead | null {
     // A page made by hand beats one the paper composed by itself.
     const fresh = items.slice(0, 20).filter(s => age(s) <= 1.5 * DAY), cover = fresh.find(s => COVERS[s.id]) ?? fresh.slice(0, 8).find(composes);
     if (cover) return { story: cover, dress: "cover" };
+    const own = fresh.slice(0, 5).find(s => s.cover?.art || s.cover?.quote);
+    if (own) return { story: own, dress: "cover" };
   }
   const drawn = items.slice(0, 20).find(s => COVER_ART[s.id] && age(s) <= 5 * DAY);
   if (drawn) return { story: drawn, dress: "art" };

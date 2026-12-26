@@ -36,13 +36,29 @@ office; a reader takes it for the office. "Illustrative photo" in small print do
   something like it, never the town. `scripts/newsroom/photo.ts` holds the line: the article must name the subject, the
   Commons file must name it too, a model must confirm it is the very thing, and the caption says what it shows. Licences:
   CC0, public domain, CC BY, CC BY-SA. No recognisable people. `NEWSROOM_PHOTOS=off` turns the search off.
-- **Everything else** runs without a picture for now. The 17 still lifes made in 3D on 26 Dec were turned down the same day
-  ("are we making a newspaper with children's toys?"), and nothing stands in for a photo. The page closes up around the words.
+- **Everything else** runs in one of the two ways below, or on its headline alone. The 17 still lifes made in 3D on 26 Dec
+  were turned down the same day ("are we making a newspaper with children's toys?"), and nothing stands in for a photo.
 - **A big story** can get an illustration made for it by hand, kept with the story (`cover.art`, empty licence).
 - Never a picture put together from a kit of flat icons: the owner turned that down on 26 Dec too.
 - The 37 stock photos used until 26 Dec 2026 are gone. Beside live stories they showed, among others, a co-working space in
   Hull for OpenAI's staff, a data centre in India for one in Canada and somebody else's phone for a new phone.
 - Our own film or a hand-made cover still goes first.
+
+## Two ways to show a story (owner, 26 Dec 2026: "2 ve 3 güzel")
+One treatment per story, whichever carries its point.
+1. **The editor's pencil** (`src/editions/pencil.ts`, `src/pencil.css`): the announcement's own words, large, in the body
+   face, named and linked above. A pencil line under one phrase, or a ring round one with a number.
+   - Automatic (`scripts/newsroom/quote.ts`): the words are cut from the official text by code, a model only picks one by
+     number, so they are letter for letter or absent. No line from a wire, a customer story, a named person, an advert, or
+     a story about harm or a dispute; no "we", no "you". Only in the language it was written in.
+   - The pencil never asks, corrects or strikes out by itself. That says somebody is wrong, so a person reads both sources
+     and writes the page by hand (`cover-specs.ts`, kind `pencil`). A test holds the count.
+   - Field by day: paper, sun, black, sky (`QUOTE_TONES`). The pencil is `--pencil`.
+2. **One object, black and white** (`cover-specs.ts`, kind `object`, files in `public/img/objects`): a plain real thing
+   that carries the fact, as big as the page allows, to scale when it stands for a number (100 chairs for about 100
+   people). By hand, for the few stories that have one. Fine detail stays continuous; one large thing gets a halftone.
+   No faces, logos, toys, robots or stock metaphors. If it needs explaining, use the pencil. Keeps its paper at night.
+- No line at all: the headline fills the page (`cutCover` with no image). That is a page, not a gap.
 
 ## Off the front page
 The video stage (videos are at /originals), the story bubbles (/today), the newsletter form (/newsletter)

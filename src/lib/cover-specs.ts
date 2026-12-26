@@ -7,15 +7,44 @@
  */
 import type { Bi } from "./i18n";
 import type { Cover, Tone } from "@/editions/covers";
+import { announced, type Pencil } from "@/editions/pencil";
 import type { NewsroomSummary } from "./newsroom-types";
 
 type Spec = { tone: Tone; headline: Bi; dek: Bi } & (
   | { kind: "hang"; moods?: boolean; items: { value: number; label: Bi; note: Bi }[] }
   | { kind: "interrupt"; says: { en: string[]; fr: string[] }; sayLabel: Bi }
+  | { kind: "object"; shape: "tall" | "wide"; image: { src: string; alt: Bi; width: number; height: number }; shadow?: string; note?: { lead: Bi; text: Bi } }
+  /** The only place where the pencil may strike words out: a person has read both sources and approved it. */
+  | { kind: "pencil"; words: string; lang: "en" | "fr"; fix: { src: Bi; text: Bi }; label: Bi; url: string }
   | { kind: "doors"; count: number; knock: Bi; each: Bi; answers: { en: string[]; fr: string[] } }
 );
 
 export const COVERS: Record<string, Spec> = {
+  // OpenAI in Toronto, 22 Dec 2026: an office with no date. Global News: "expected to support a staff of about 100".
+  aboffice26: {
+    kind: "object", shape: "tall", tone: "white",
+    headline: { en: "OpenAI will open a Toronto office, but gives no opening date", fr: "OpenAI ouvrira un bureau à Toronto, mais ne dit pas quand" },
+    dek: { en: "The company says it will grow its team in the city “substantially”. How many jobs that means comes from news reports, not from the announcement.", fr: "L'entreprise dit vouloir agrandir « considérablement » son équipe dans la ville. Le nombre d'emplois vient des médias, pas de l'annonce." },
+    image: { src: "/img/objects/chairs-100.webp", width: 560, height: 3600, alt: { en: "One hundred black office chairs in a single stack, taller than the page", fr: "Cent chaises de bureau noires en une seule pile, plus haute que la page" } },
+    shadow: "/img/objects/chairs-100-shadow.webp",
+    note: { lead: { en: "100 chairs, drawn to scale.", fr: "100 chaises, dessinées à l'échelle." }, text: { en: "An OpenAI official told Global News to expect about 100 people. OpenAI has not said when the office opens.", fr: "Un responsable d'OpenAI a parlé à Global News d'une centaine de personnes. OpenAI n'a pas dit quand le bureau ouvrira." } },
+  },
+  // Muse Network, 21 Dec 2026: two agents settle a plan while their people do something else.
+  abmuse26: {
+    kind: "object", shape: "wide", tone: "white",
+    headline: { en: "Meta's AI agents can now make plans with your friends' agents", fr: "Les agents IA de Meta s'organisent maintenant entre amis" },
+    dek: { en: "Your Muse can ask a friend's Muse which evening is free, without either of you typing. You set what it may share, but it also uses its own judgment.", fr: "Votre Muse peut demander à celle d'un ami quel soir est libre, sans que personne n'écrive. Vous fixez ce qu'elle partage, mais elle se sert aussi de son jugement." },
+    image: { src: "/img/objects/chairs-two.webp", width: 2000, height: 955, alt: { en: "Two empty chairs face each other. Their shadows meet on the floor between them.", fr: "Deux chaises vides se font face. Leurs ombres se touchent sur le sol." } },
+  },
+  // Google DeepMind's monitor, Dec 2026. Its post says "nearly 3x", its paper gives 2.2x for the same comparison.
+  abguard26: {
+    kind: "pencil", tone: "sun", words: "“nearly 3x”", lang: "en",
+    fix: { src: { en: "/img/pencil/two-en.webp", fr: "/img/pencil/two-fr.webp" }, text: { en: "2.2x", fr: "2,2x" } },
+    label: { en: "What Google DeepMind's post says, and what its paper says", fr: "Ce que dit le billet de Google DeepMind, et ce que dit son étude" },
+    url: "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    headline: { en: "Google's guard for AI agents helps less than its post says", fr: "Le gardien des agents IA de Google aide moins qu'annoncé" },
+    dek: { en: "The announcement says attacks fell “nearly 3x” against existing safeguards. The company's own paper gives 2.2 times for that comparison.", fr: "L'annonce parle d'attaques réduites de « près de 3 fois » par rapport aux protections existantes. L'étude de l'entreprise donne 2,2 fois pour cette comparaison." },
+  },
   // Friend's pendant, 24 Dec 2026. The Verge: first $129, then $249, now $999 a month.
   e0lppk: {
     kind: "hang", moods: true, tone: "sky",
@@ -77,6 +106,22 @@ export function autoCover(s: NewsroomSummary, l: "en" | "fr", x: { paras: string
   if (q) return { ...base, kind: "interrupt", says: [q[1]], sayLabel: l === "fr" ? "Dites-le" : "Say it" };
   return null;
 }
+/** The pencil for the article page: a page a person made, else the announcement's own words, else nothing. */
+export function pencilFor(s: Pick<NewsroomSummary, "id" | "cover">, l: "en" | "fr"): Pencil | null {
+  const c = COVERS[s.id];
+  if (c?.kind === "pencil") return handPencil(c, l);
+  const q = s.cover?.quote?.[l];
+  return q ? announced(q, l) : null;
+}
+const handPencil = (s: Extract<Spec, { kind: "pencil" }>, l: "en" | "fr"): Pencil => ({ text: s.words, lang: s.lang === l ? undefined : s.lang, fix: { src: s.fix.src[l], text: s.fix.text[l] }, label: s.label[l], href: s.url });
+
+/** The announcement's own words, when the newsroom found a line that can stand alone (scripts/newsroom/quote.ts). */
+export function quoteCover(s: NewsroomSummary, l: "en" | "fr", x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover | null {
+  const q = s.cover?.quote?.[l];
+  // Four fields, black among them, so two days in a row never look the same.
+  return q ? { ...x, kind: "quote", tone: QUOTE_TONES[Math.floor(Date.parse(s.createdAt) / 86_400_000) % QUOTE_TONES.length], headline: s[l].headline, dek: s[l].dek, quote: announced(q, l) } : null;
+}
+const QUOTE_TONES: Tone[] = ["white", "sun", "black", "sky"];
 /** Any other day: the story's photo, cut into the shape of the day. Six shapes and four papers, so a pairing comes back after twelve days.
  * A picture made for the story is a composition of its own: it only gets the torn edge. A story with no picture runs on its headline and words. */
 export function cutCover(s: NewsroomSummary, l: "en" | "fr", image: { src: string; alt: string; whole?: boolean } | null, photo: string, x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover {
@@ -93,5 +138,7 @@ export function coverOf(id: string, l: "en" | "fr", x: { paras: string[]; by: st
   const base = { tone: s.tone, headline: s.headline[l], dek: s.dek[l], ...x };
   if (s.kind === "hang") return { ...base, kind: "hang", moods: s.moods, items: s.items.map(i => ({ value: i.value, label: i.label[l], note: i.note[l] })) };
   if (s.kind === "interrupt") return { ...base, kind: "interrupt", says: s.says[l], sayLabel: s.sayLabel[l] };
+  if (s.kind === "object") return { ...base, kind: "object", shape: s.shape, image: { ...s.image, alt: s.image.alt[l] }, shadow: s.shadow, note: s.note && { lead: s.note.lead[l], text: s.note.text[l] } };
+  if (s.kind === "pencil") return { ...base, kind: "quote", quote: handPencil(s, l) };
   return { ...base, kind: "doors", count: s.count, knock: s.knock[l], each: s.each[l] };
 }

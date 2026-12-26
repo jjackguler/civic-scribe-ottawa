@@ -4,6 +4,7 @@
  *
  *   npx tsx scripts/newsroom/test.ts
  */
+import { linesFrom, markIn, quoteFrom } from "./quote";
 import assert from "node:assert/strict";
 import { killedIds, slugify, uniqueSlug, isKilled } from "../../src/lib/newsroom-types";
 import { factGuard, overlapProblems, OWN_REPORTING } from "./guard";
@@ -206,6 +207,24 @@ test("fitDraft gives a lone outlet's marker back to a paragraph that lost it, ne
   const many = fitDraft(trimBase([P, "No marker here."]), two);
   assert.equal(many.sections[0].paras[1], "No marker here.");
 });
+test("the announcement's own words: whole sentences, letter for letter, never a person's, an advert's or a wire's, never on a sad story", () => {
+  const src = (over = {}) => ({ key: "s1", outlet: "OpenAI", title: "A joint statement", url: "https://openai.com/index/a", publishedAt: "2026-12-05T10:00:00.000Z", storyId: "a", official: true, lang: "en" as const, ...over });
+  const text = "The weaknesses are in the underlying mathematics and have always existed. We reported them to the government on Dec. 2 and waited.\nThese weaknesses are unrelated to earlier papers about lattices.\n“Canada is one of the go-to places today. It has a long history on the global stage. Toronto will get 100 jobs next year.”\nThe most powerful model yet runs 40 percent faster on phones. The matched test used 6,189 clips from Jan. 4 to Mar. 9 in two rounds. The report stops in the middle of a sent";
+  const lines = linesFrom([src()], [text]);
+  assert.deepEqual(lines.map(l => l.text), ["The weaknesses are in the underlying mathematics and have always existed.", "The matched test used 6,189 clips from Jan. 4 to Mar. 9 in two rounds."]);
+  assert.ok(lines.every(l => text.includes(l.text)));
+  assert.equal(linesFrom([src({ outlet: "Newswire.ca", url: "https://www.newswire.ca/a" })], [text]).length, 0, "a wire does not say whose words these are");
+  assert.equal(linesFrom([src({ official: false })], [text]).length, 0);
+  assert.equal(linesFrom([src({ url: "https://openai.com/business/customer-stories/a" })], [text]).length, 0);
+  assert.equal(linesFrom([src()], [text], "OpenAI adds warnings for users fixated on violence").length, 0);
+  assert.deepEqual(quoteFrom(lines, 1, "always existed"), { en: { text: lines[0].text, mark: "always existed", outlet: "OpenAI", url: "https://openai.com/index/a", at: "2026-12-05T10:00:00.000Z" } });
+  for (const bad of [0, 3, "1", null, 1.5]) assert.equal(quoteFrom(lines, bad, "always"), undefined);
+  assert.equal(quoteFrom(lines, 1, "never existed")!.en!.mark, undefined, "a phrase that is not there is not marked");
+  assert.equal(quoteFrom(lines, 2, "189 clips")!.en!.mark, undefined, "never half a number");
+  assert.equal(markIn("The team of Ada Lovelace built 3 engines.", "Ada Lovelace"), undefined, "never a person's name");
+  assert.ok(quoteFrom(linesFrom([src({ lang: "fr" })], ["Le programme prévoit des contributions pouvant aller jusqu’à 200 millions de dollars."]), 1, "200 millions")!.fr);
+});
+
 test("the fallback cover has a topic motif and a short line under the big word", () => {
   const d = trimBase([P, P, P, P, P, P]);
   const c = fallbackCover({ ...TRIM_EVENT, topic: "agents" }, { ...d, thirty: ["Northwind Labs released Aurora-2 for Canadian schools [s1]."] }, d);

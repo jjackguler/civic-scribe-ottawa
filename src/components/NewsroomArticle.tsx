@@ -20,6 +20,8 @@ import { creditWord, FORMAT_LABEL, SECTION_HEADING, openQuestionOf, type Newsroo
 import { deskLabel, deskOfSummary } from "@/lib/desks";
 import type { Locale } from "@/lib/i18n";
 import { Photo, PhotoCredit, photoFor } from "./look/Photo";
+import { pencilFor } from "@/lib/cover-specs";
+import { pencilHtml } from "@/editions/pencil";
 import { FollowButton } from "./look/OpenQuestions";
 import { usePens } from "./editions/Islands";
 import { StoryPassage } from "./editions/Front";
@@ -184,6 +186,8 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
   const heading = useMemo(() => ({ __html: typeHtml(headText, { wide: 40, narrow: 56 }) }), [headText]);
   const desk = deskOfSummary(a);
   const photo = photoFor(a);
+  // No picture: the announcement's own words stand in its place. pencilHtml escapes them.
+  const quoted = useMemo(() => { const p = pencilFor(a, locale); return p && { __html: pencilHtml(p) }; }, [a, locale]);
   const by = creditWord({ official: a.sources.length > 0 && a.sources.every(s => s.official) }, locale);
   const drawn = COVER_ART[a.id];
   const open = openQuestionOf(a);
@@ -243,6 +247,7 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
             </p>
           </div>
           {(drawn || photo) && <div className={`lk-ph ${drawn ? "is-drawn" : ""}`}>{drawn ? <img src={drawn.src} width={drawn.width} height={drawn.height} alt={drawn.alt[locale]} fetchPriority="high" /> : photo && <Photo image={photo} eager sizes="(max-width: 900px) 100vw, 50vw" />}</div>}
+          {!drawn && !photo && quoted && <div className="lk-ph is-quote" dangerouslySetInnerHTML={quoted} />}
         </div>
         <div className="container-mw">{drawn ? <p className="lk-cred">{drawn.label[locale]}.</p> : <PhotoCredit image={photo} />}</div>
       </header>
