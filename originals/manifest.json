@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-25T02:34:00.000Z",
+ "updatedAt": "2026-12-26T01:37:28.443Z",
  "items": [
+  {
+   "id": "202612260137-fcc-approves-spacex-plan-for-orbital-data-center-satellites",
+   "kind": "explainer",
+   "publishedAt": "2026-12-26T01:37:28.443Z",
+   "title": "FCC approves SpaceX plan for orbital data center satellites",
+   "summary": "The Verge reports the FCC approved a SpaceX plan for up to 1 million data center satellites, though key details are still unknown.",
+   "durationSec": 74,
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+    }
+   ],
+   "transcript": "The US Federal Communications Commission has approved a SpaceX plan for data center satellites. The Verge reports it covers up to 1 million satellites. The Verge runs the story under the headline: The night sky is not your server farm. It is an opinion-style piece, and only a short excerpt was available. The satellites would sit in sun-synchronous low Earth orbit. The Verge says the FCC seems to have fully accepted orbital data centers. The Verge describes the logic this way. People dislike data centers nearby, yet demand for computing power keeps growing, so the plan puts them where no one lives. These are the outlet's characterizations, not SpaceX statements. The excerpt does not say when launches would begin, what the system would cost, or how the satellites would operate. No other outlet's account was available to confirm the details. So this is not a settled picture. The effects on the night sky are also unknown. The Verge's headline signals worry, but the excerpt does not spell out the concerns. A regulator approved the plan. Details wait. Sources: The Verge.",
+   "voice": "ElevenLabs (George - Warm, Captivating Storyteller)",
+   "aiImages": false,
+   "credits": "Archive photos (public domain, via Wikimedia Commons): Two women operating ENIAC, 1946 (U.S. Army). Newspaper pages (public domain, via Wikimedia Commons): The Echo, Enniscorthy, 14 August 1920; Record and Chronicle, Denton, Texas, 4 August 1910. Music: “Lofi HipHop Melody Loop 99 BPM” by holizna (CC0, Freesound). Sound effects (CC0, Freesound): megashroom, CVLTIV8R, afleetingspeck, sramse, Veridiansunrise, saturdaysoundguy, eddies2000, buzzatsea, BennettFilmTeacher, keweldog, Squidems, Spaghetto87. Narration: AI voice, ElevenLabs (George - Warm, Captivating Storyteller).",
+   "origin": {
+    "kind": "newsroom",
+    "articleId": "1gs5g9c"
+   },
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@39ffaf4b791293f208396f8664e5d297b6861135/originals/files/202612260137-fcc-approves-spacex-plan-for-orbital-data-center-satellites.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@39ffaf4b791293f208396f8664e5d297b6861135/originals/files/202612260137-fcc-approves-spacex-plan-for-orbital-data-center-satellites.jpg"
+  },
   {
    "id": "202612250234-open-seconds-03-wildfire-map",
    "kind": "explainer",
