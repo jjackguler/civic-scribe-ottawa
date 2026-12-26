@@ -15,6 +15,7 @@ import {
   COVER_COLORS, COVER_MOTIFS, FORMATS, TOPIC_KICKER, TOPIC_MOTIF, countWords, slugify, stripAllMarkers,
   type ArticleFormat, type Cover, type CoverText, type Faq, type RoleName, type RoleNote,
 } from "../../src/lib/newsroom-types";
+import { IDEAS, PICTURE_TONES, pictureFor, readPicture, THINGS } from "../../src/editions/pictures";
 import type { Models } from "./models";
 import { alignFrench, markerKeys, mergeRewrite, shapeDraft, toRaw, type Draft, type RawDraft } from "./shape";
 import { copiedSentences, draftFields, factGuard, overlapProblems, splitSentences, styleProblems } from "./guard";
@@ -144,8 +145,12 @@ Return {"skip": true, "reason": "..."} only if fewer than three items have enoug
 /** Researched events (research.ts): the excerpts are short passages quoted from web pages, so copying is the main risk. */
 export const RESEARCHED_NOTE = "The excerpts are short passages quoted word for word from web pages. Restate every fact in new words and new sentence order: never reuse five or more words in a row from an excerpt unless you put them in quotation marks and name who said them. Every paragraph, including \"matters\", carries source markers; if the sources say nothing about why it matters to people, write one short paragraph that says what is different now, with its markers.";
 
+/** Stories written from the party's own page (official first, 26 Dec 2026): what the reporter does with it. */
+export const OFFICIAL_NOTE = "The sources marked official: true are the announcing party's own words: write the story from them, not about how others covered it. A company praises itself, so leave out its praise and answer what a reader would ask: what it does, for whom, from when, at what price, with which limits and exceptions. Small print (daily limits, regions, beta, test conditions) belongs in the story, not at the end. Sources that are not official are a second check: use them to confirm, to correct or to add what the party left out, and credit them by name. If two sources, or two documents of the same party, give different figures for the same thing, say so high up, with both figures and who gives each.";
+
 export async function reporter(m: Models, e: Event): Promise<Outcome<Draft>> {
-  const input = JSON.stringify({ event: { topic: e.topic, peopleSide: e.lens, ...(e.brief ? { slot: e.brief.title.en } : {}), ...(e.researched ? { note: RESEARCHED_NOTE } : {}) }, sources: sourcesFor(e), background: backgroundFor(e, "en") });
+  const notes = [...(!e.brief && e.sources.some(s => s.official) ? [OFFICIAL_NOTE] : []), ...(e.researched ? [RESEARCHED_NOTE] : [])];
+  const input = JSON.stringify({ event: { topic: e.topic, peopleSide: e.lens, ...(e.brief ? { slot: e.brief.title.en } : {}), ...(notes.length ? { note: notes.join(" ") } : {}) }, sources: sourcesFor(e), background: backgroundFor(e, "en") });
   const shape = (raw: RawDraft | null) => shapeDraft(raw, e.sources, e.background.map(b => b.key), e.sources.map((x, i) => `${x.title}. ${e.excerpts[i] ?? ""}`).join("\n"));
   const system = `${REPORTER}${e.brief ? briefPrompt(e.brief.title) : ""}${directivesPrompt(DIRECTIVES, "reporter")}`;
   let d = shape(await m.json<RawDraft>("reporter", "writer", system, input, { id: e.id, attempt: 0 }, 6000));
@@ -465,8 +470,13 @@ Choose:
 - "motif": one of ${COVER_MOTIFS.join(", ")} (network for agents and connected systems; circuit for chips, power and robots; waves for research, sound and energy; contours for places, Canada and policy; orbit for tools and apps; bars for money and growth; rings for people and health; dots for data; grid for rules and standards; rules for quiet stories).
 - "en" and "fr": {"kicker": 1-3 words, "big": ONE word, name or number copied exactly from the article (at most 14 characters): the strongest one, a figure from the reporting beats a company name, "small": REQUIRED, 4-8 words that finish the thought of the big word, in plain words from the article (e.g. big "40%", small "of Canadian firms now use AI")}.
 A good cover makes a reader understand the story in two seconds: the big word is the subject or the number, the small line says what happened to it.
+- "picture": the story's own picture, cut paper drawn by our code from the words you choose. {"idea", "thing", "other", "tone", "figure"}. It is a sentence: the thing is what the story is about, the idea is what happened to it. A reader who sees only the picture should guess the news.
+  "thing" (and "other", only for weigh and join): one of ${THINGS.join(", ")} (page = document, report or law; voice = speech and sound; pointer = AI agents that click; rack = data centre; arm = robots and factories; cube = models and datasets; town = a city or an office; shield = security; leaf = Canada).
+  "idea": one of ${IDEAS.join(", ")} (open = now available to people; stop = banned, blocked or withdrawn; wait = a waiting time in days; grow = more money, size or use; less = cut, cheaper or smaller; gap = two sources give two figures for the same thing; look = tested, studied or checked; weigh = one thing against another; many = so many out of so many; join = two parties together; send = delivered or moved; plan = proposed, promised or not built yet; show = none of these).
+  "figure": numbers copied from the article, drawn to scale: wait [days], gap [figure announced, figure found], many [part, whole], less [what is left, what it was]. Leave it out for the other ideas. Never estimate.
+  "tone": one of ${PICTURE_TONES.join(", ")}: the background.
 - "illustration": null, or {"prompt": an abstract idea (shapes, flows, structures; never people, faces, hands, real products, logos or text), "alt_en", "alt_fr"} only for "explainer" or "standard" when an abstract picture would truly help.
-Return {"format", "color", "motif", "en": {...}, "fr": {...}, "illustration"}.
+Return {"format", "color", "motif", "en": {...}, "fr": {...}, "picture": {...}, "illustration"}.
 
 ${HOUSE_VOICE}`;
 
@@ -485,10 +495,10 @@ export function fallbackCover(e: Event, en: Draft, fr: Draft): Cover {
 const topicKicker = (t: string, lang: "en" | "fr") => TOPIC_KICKER[t]?.[lang] ?? (lang === "fr" ? "Nouvelle" : "News");
 
 export async function pageDesigner(m: Models, e: Event, en: Draft, fr: Draft): Promise<Outcome<Design>> {
-  const r = await m.json<{ format?: unknown; color?: unknown; motif?: unknown; en?: Partial<CoverText>; fr?: Partial<CoverText>; illustration?: { prompt?: unknown; alt_en?: unknown; alt_fr?: unknown } | null }>(
+  const r = await m.json<{ format?: unknown; color?: unknown; motif?: unknown; en?: Partial<CoverText>; fr?: Partial<CoverText>; picture?: unknown; illustration?: { prompt?: unknown; alt_en?: unknown; alt_fr?: unknown } | null }>(
     "designer", "checker", DESIGNER,
     JSON.stringify({ topic: e.topic, peopleSide: e.lens, en: { headline: en.headline, news: en.news, thirty: en.thirty, timeline: en.timeline.length }, fr: { headline: fr.headline, news: fr.news } }),
-    { id: e.id, attempt: 0 }, 900,
+    { id: e.id, attempt: 0 }, 1000,
   );
   const fb = fallbackCover(e, en, fr);
   const notes: string[] = [];
@@ -511,6 +521,11 @@ export async function pageDesigner(m: Models, e: Event, en: Draft, fr: Draft): P
     en: coverText(r?.en, "en"),
     fr: coverText(r?.fr, "fr"),
   };
+  // Every story gets its own picture. A figure the reporting doesn't have would be drawn as a fact, so it is checked like one.
+  const order = readPicture(r?.picture);
+  const drawn = order && !(order.figure ?? []).some(n => factGuard([String(n)], src).length) ? order : null;
+  cover.picture = drawn ?? pictureFor(en.headline, `${en.dek} ${en.news}`, e.id);
+  if (!drawn) notes.push(r?.picture ? "picture order not usable: drawn from the headline" : "picture drawn from the headline");
   let illustration: Design["illustration"] = null;
   const ip = r?.illustration;
   if (ip && typeof ip.prompt === "string" && (format === "explainer" || format === "standard")) {
@@ -518,5 +533,5 @@ export async function pageDesigner(m: Models, e: Event, en: Draft, fr: Draft): P
     else illustration = { prompt: ip.prompt.slice(0, 400), alt: { en: String(ip.alt_en ?? "Abstract illustration").slice(0, 160), fr: String(ip.alt_fr ?? "Illustration abstraite").slice(0, 160) } };
   }
   if (!r) notes.push("no reply: house cover built mechanically");
-  return { ok: true, value: { format, cover, illustration }, note: note("designer", m.model("checker"), r ? "done" : "fixed", [`format: ${format}`, `cover: ${cover.color}/${cover.motif} "${cover.en.big}"`, ...notes]) };
+  return { ok: true, value: { format, cover, illustration }, note: note("designer", m.model("checker"), r ? "done" : "fixed", [`format: ${format}`, `cover: ${cover.color}/${cover.motif} "${cover.en.big}"`, `picture: ${cover.picture.idea} ${cover.picture.thing}${cover.picture.other ? ` + ${cover.picture.other}` : ""}`, ...notes]) };
 }

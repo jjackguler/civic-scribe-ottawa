@@ -9,6 +9,7 @@
  */
 import type { Bi } from "./i18n";
 import type { DispatchCopy, DispatchSource } from "./dispatch-types";
+import type { StoryPicture } from "../editions/pictures";
 
 export const NEWSROOM_REPO = "jjackguler/civic-scribe-ottawa";
 export const NEWSROOM_BRANCH = "newsroom";
@@ -76,7 +77,12 @@ export type Cover = {
   fr: CoverText;
   /** Optional AI illustration (abstract, never a real person), path inside the store. Always labelled. */
   illustration?: { path: string; alt: Bi; model: string };
+  /** The story's own picture, drawn in code from these few words (src/editions/pictures.ts). Pieces from before 26 Dec 2026 have none and keep a topic photo. */
+  picture?: StoryPicture;
 };
+
+/** Before the names of the sources: an official release was announced, a report was reported. */
+export const creditWord = (s: { official?: boolean }, locale: "en" | "fr") => (s.official ? (locale === "fr" ? "Annoncé par" : "Announced by") : locale === "fr" ? "D'après" : "Reported by");
 
 /** Sections of the article, in reading order. Headings are ours (fixed), not the model's. */
 export type SectionKind = "news" | "known" | "matters" | "background";

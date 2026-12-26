@@ -302,11 +302,14 @@ function baseStory(src: NewsSource, title: string, link: string, date: Date, ext
   };
 }
 
-/** Anthropic has no feed; its newsroom page lists date, category and title for each post. */
+/**
+ * Anthropic has no feed; its newsroom page lists date, category and title for each post. Its biggest
+ * announcements sit outside /news/ ("/claude-opus-…"), so any one-part address counts when the link carries a date.
+ */
 function parseAnthropic(html: string, src: NewsSource): Story[] {
   const out: Story[] = [];
   const seen = new Set<string>();
-  for (const m of html.matchAll(/<a[^>]+href="(\/news\/[a-z0-9-]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
+  for (const m of html.matchAll(/<a[^>]+href="(\/(?:news\/)?[a-z0-9-]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
     if (seen.has(m[1])) continue;
     const parts = m[2].split(/<[^>]+>/).map(x => stripTags(x)).filter(Boolean);
     const dateIdx = parts.findIndex(x => /^[A-Z][a-z]{2} \d{1,2}, \d{4}$/.test(x));

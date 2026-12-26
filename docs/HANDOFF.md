@@ -6,6 +6,19 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Written from the source itself (26 Dec 2026)
+- Owner: "why do we keep taking news from sources like TechCrunch and The Decoder? Let's write our own; if there is no
+  photo or video, make one that fits the subject." So the newsroom starts from what a company or a government published
+  itself, and newsrooms' reports are the second check.
+- `news-sources.ts`: NVIDIA, Apple, Microsoft Source and Meta press rooms added; Microsoft's AI blog feed is dead and
+  VentureBeat's stopped in August. Press-release wires (GlobeNewswire, Newswire.ca) are marked `wire` and come last.
+- `pick.ts`: official releases of the last 72 hours lead, English and French twins are one story, a newsroom's report of
+  the same event joins as a check. A story only newsrooms carry waits until research finds the document behind it.
+- One line turns the old behaviour back on: `newsroom/DIRECTIVES.md`, Sources, `other newsrooms: also write`.
+  Expect fewer stories on quiet days, and none on some holidays.
+- Labels follow: "Announced by" instead of "Reported by" when every source is official, and the note under the story says so.
+- Pictures: see "A picture for every story" in `docs/look.md`. No image model and no credit is used.
+
 ## The author's page (26 Dec 2026)
 - `/authors`: the invitation to academics, published under their own names. It opened without the editor's book, because
   the owner confirmed The New Cave is in KDP Select, which forbids publishing its text digitally elsewhere.

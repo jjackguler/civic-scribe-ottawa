@@ -77,10 +77,11 @@ export function autoCover(s: NewsroomSummary, l: "en" | "fr", x: { paras: string
   if (q) return { ...base, kind: "interrupt", says: [q[1]], sayLabel: l === "fr" ? "Dites-le" : "Say it" };
   return null;
 }
-/** Any other day: the story's photo, cut into the shape of the day. Six shapes and four papers, so a pairing comes back after twelve days. */
-export function cutCover(s: NewsroomSummary, l: "en" | "fr", image: { src: string; alt: string }, photo: string, x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover {
+/** Any other day: the story's photo, cut into the shape of the day. Six shapes and four papers, so a pairing comes back after twelve days.
+ * A drawn picture is a composition of its own: it only gets the torn edge, nothing is cut off it. */
+export function cutCover(s: NewsroomSummary, l: "en" | "fr", image: { src: string; alt: string; drawn?: boolean }, photo: string, x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover {
   const day = Math.floor(Date.parse(s.createdAt) / 86_400_000);
-  return { ...x, kind: "cut", tone: TONES[day % TONES.length], shape: day % 6, headline: s[l].headline, dek: s[l].dek, image, photo };
+  return { ...x, kind: "cut", tone: TONES[day % TONES.length], shape: image.drawn ? 4 : day % 6, headline: s[l].headline, dek: s[l].dek, image: { src: image.src, alt: image.alt }, photo };
 }
 /** True when both languages can carry a composed page. */
 export const composes = (s: NewsroomSummary): boolean => { const x = { paras: [], by: "", credit: "", href: "", more: "" }; return !!COVERS[s.id] || (!!autoCover(s, "en", x) && !!autoCover(s, "fr", x)); };

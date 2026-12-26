@@ -10,7 +10,7 @@ import { lampsHtml, mountLamps } from "@/editions/lamps";
 import { filmsFor } from "@/lib/films";
 import type { Original } from "@/lib/originals-types";
 import { localePath } from "@/lib/seo";
-import { BYLINE, TOPIC_KICKER, type LeadText, type NewsroomSummary, type OpenQuestion } from "@/lib/newsroom";
+import { BYLINE, creditWord, TOPIC_KICKER, type LeadText, type NewsroomSummary, type OpenQuestion } from "@/lib/newsroom";
 import { deskLabel, deskOfSummary } from "@/lib/desks";
 import { REALITY_CHECK, STAMP_SHORT } from "@/lib/reality-check";
 import { ledgerDate } from "@/lib/ledger";
@@ -20,7 +20,7 @@ import { DailyThree } from "@/components/look/DailyThree";
 import { OpenQuestionsList } from "@/components/look/OpenQuestions";
 import { figureOf } from "@/components/look/BigNumber";
 import type { DailyQuiz } from "@/lib/youth-core";
-import { topicPhotoUrl } from "@/lib/topic-images";
+import { DRAWN_CREDIT, imageAlt, topicPhotoUrl } from "@/lib/topic-images";
 import { placesIn } from "@/lib/places";
 
 /** The first letter hangs over three lines. */
@@ -65,7 +65,7 @@ export function FrontLead({ lead, text }: { lead: Lead; text: LeadText | null })
           <div className="cols txt"><First text={paras[0]} />{paras.slice(1).map(p => <p key={p}>{p}</p>)}</div>
         </>
       )}
-      <p className="cred">{fr ? "D'après" : "Reported by"} {s.outlets.join(", ")}.{art && ` ${art.label[locale]}.`} <Link {...to}>{fr ? "Le résumé complet et ses sources" : "The full summary and its sources"}</Link></p>
+      <p className="cred">{creditWord(s, locale)} {s.outlets.join(", ")}.{art && ` ${art.label[locale]}.`} <Link {...to}>{fr ? "Le résumé complet et ses sources" : "The full summary and its sources"}</Link></p>
     </article>
   );
 }
@@ -79,12 +79,12 @@ export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }
   const fr = locale === "fr", s = lead.story, c = s[locale], ref = useRef<HTMLElement>(null);
   const words = {
     paras: (text?.id === s.id && text[locale].length ? text[locale] : [c.news, c.matters].filter(Boolean)).slice(0, 5),
-    by: BYLINE[locale], credit: `${fr ? "D'après" : "Reported by"} ${s.outlets.join(", ")}.`,
+    by: BYLINE[locale], credit: `${creditWord(s, locale)} ${s.outlets.join(", ")}.`,
     href: localePath(`/article/${s.slug[locale]}`, locale), more: fr ? "Le résumé complet et ses sources" : "The full summary and its sources",
   };
   const image = photoFor(s);
   const cover = coverOf(s.id, locale, words) ?? (composes(s) ? autoCover(s, locale, words) : null)
-    ?? cutCover(s, locale, { src: topicPhotoUrl(image, 960), alt: image.alt }, `${fr ? "Photo d'illustration :" : "Illustrative photo:"} ${image.author}, ${image.license}`, words);
+    ?? cutCover(s, locale, { src: topicPhotoUrl(image, 960), alt: imageAlt(image, locale), drawn: !!image.drawn }, image.drawn ? DRAWN_CREDIT[locale] : `${fr ? "Photo d'illustration :" : "Illustrative photo:"} ${image.author}, ${image.license}`, words);
   const html = coverHtml(cover), markup = useMarkup(html);
   useEffect(() => {
     const el = ref.current;

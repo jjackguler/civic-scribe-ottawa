@@ -8,7 +8,7 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocale } from "@/lib/locale-context";
 import { deskLabel, deskOfSummary } from "@/lib/desks";
-import type { NewsroomSummary } from "@/lib/newsroom-types";
+import { creditWord, type NewsroomSummary } from "@/lib/newsroom-types";
 import type { Locale } from "@/lib/i18n";
 import { readSaved, writeSaved } from "@/lib/mobile-store";
 import { buzz, calm, useDealt } from "@/lib/look-store";
@@ -26,7 +26,6 @@ const COPY = {
     how: "Swipe right to keep a story, left to skip it. Or use the buttons.",
     left: (n: number) => (n === 1 ? "story left" : "stories left"),
     skip: "Skip", keep: "Keep", undo: "Go back one", again: "Deal them again",
-    from: "Reported by",
     end: "You're up to date.",
     kept: "You kept these for later:", none: "You kept nothing. A clean desk.",
     saved: "Your saved stories", daily: "Now the Daily Three", all: "All summaries",
@@ -37,7 +36,6 @@ const COPY = {
     how: "Glissez à droite pour garder une nouvelle, à gauche pour la passer. Ou utilisez les boutons.",
     left: (n: number) => (n === 1 ? "nouvelle restante" : "nouvelles restantes"),
     skip: "Passer", keep: "Garder", undo: "Revenir d'une carte", again: "Redistribuer les cartes",
-    from: "D'après",
     end: "Vous êtes à jour.",
     kept: "Vous avez gardé pour plus tard :", none: "Vous n'avez rien gardé. Un bureau bien rangé.",
     saved: "Vos nouvelles enregistrées", daily: "Au tour des trois du jour", all: "Tous les résumés",
@@ -215,7 +213,7 @@ function DeckCard({ card, depth, tone, eager, locale, onLeave, handle }: {
         <p className="lk-k">{deskLabel(deskOfSummary(s), locale)} · <time dateTime={s.createdAt}>{new Date(s.createdAt).toLocaleDateString(locale === "fr" ? "fr-CA" : "en-CA", { month: "long", day: "numeric", timeZone: "America/Toronto" })}</time></p>
         <h3 className="lk-h"><Link to="/article/$slug" params={{ slug: s.slug[locale] }} draggable={false}>{c.headline}</Link></h3>
         <p className="lk-dek">{c.dek}</p>
-        <p className="lk-from">{L.from} {s.outlets.slice(0, 2).join(", ")}{s.outlets.length > 2 ? ` +${s.outlets.length - 2}` : ""}</p>
+        <p className="lk-from">{creditWord(s, locale)} {s.outlets.slice(0, 2).join(", ")}{s.outlets.length > 2 ? ` +${s.outlets.length - 2}` : ""}</p>
         <PhotoCredit image={image} />
       </div>
     </article>

@@ -15,6 +15,7 @@
  * Pure module: safe on the server and in the browser.
  */
 import type { DeskId } from "./desks";
+import { pictureAlt, pictureUrl, type StoryPicture } from "../editions/pictures";
 
 export type TopicImage = {
   id: string;
@@ -28,7 +29,15 @@ export type TopicImage = {
   licenseUrl: string;
   /** The file's page on Wikimedia Commons. */
   page: string;
+  /** Not a photo: the story's own picture, drawn in code (src/editions/pictures.ts). Author, licence and page are empty. */
+  drawn?: StoryPicture;
 };
+
+/** The story's own picture, in the place of a photo. */
+export const drawnImage = (id: string, p: StoryPicture): TopicImage => ({ id: `drawn-${id}`, words: [], alt: pictureAlt(p, "en"), author: "", license: "", licenseUrl: "", page: "", drawn: p });
+export const imageAlt = (t: TopicImage, locale: "en" | "fr") => (t.drawn ? pictureAlt(t.drawn, locale) : t.alt);
+/** The line under it: who took the photo, or that we drew it. */
+export const DRAWN_CREDIT = { en: "Picture drawn in code by AI Broadsheet", fr: "Image dessinée en code par AI Broadsheet" } as const;
 
 const C = (file: string) => `https://commons.wikimedia.org/wiki/File:${file}`;
 const BY2 = ["CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/"] as const;
@@ -360,7 +369,7 @@ const DESK_DEFAULT: Record<DeskId, string> = {
 
 export const topicImageUrl = (t: TopicImage) => `/img/topics/${t.id}.jpg`;
 /** The same photo as WebP, 960 or 480 pixels wide: 5 to 100 KB instead of up to 255 KB. */
-export const topicPhotoUrl = (t: TopicImage, width: 960 | 480) => `/img/topics/${t.id}-${width}.webp`;
+export const topicPhotoUrl = (t: TopicImage, width: 960 | 480) => (t.drawn ? pictureUrl(t.drawn) : `/img/topics/${t.id}-${width}.webp`);
 
 const norm = (s: string) =>
   ` ${s

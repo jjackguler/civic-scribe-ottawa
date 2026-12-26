@@ -15,6 +15,12 @@ How to write it:
   disclosed). This file can add rules, never remove them.
 - If something here can't be read, the desks use safe defaults and say so in the run log.
 
+## Sources
+
+(We write from what governments, labs and companies publish themselves, in our own words. `check only`: reports by other newsrooms are used to check a story, and an event only they report waits until the document behind it is found. `also write`: their reports may be written up too, as before 26 December 2026. That gives more stories, most of them from The Decoder and The Verge.)
+
+- other newsrooms: check only
+
 ## Focus topics
 
 (Stories that match come first. Canadian stories come first of all. Every fact still has to be in the sources: the desks never invent a Canadian angle.)

@@ -33,6 +33,17 @@ Clippings, followed questions, stamps and "learned this week" stay in the reader
 Every topic photo needs two WebP copies beside the JPEG: `<id>-960.webp` and `<id>-480.webp`
 (`scripts/newsroom/frontpage-test.ts` fails without them). Credit and licence are shown under each photo.
 
+## A picture for every story (26 Dec 2026)
+New summaries bring their own picture, drawn by code, so a story never waits for a photo and never borrows a
+publisher's. The page designer picks words from two fixed lists: the thing (what the story is about) and the idea
+(what happened to it), so the picture says something: Toronto behind an opening door, a shield on two bars of
+different height. `src/editions/pictures.ts` draws it as one small SVG with a single entrance; it rests for readers who
+ask for less motion.
+- Bars, days and counts are to scale and need figures from the article (`readPicture` refuses them otherwise, and the
+  designer's figures are checked against the sources).
+- No faces, robots, mascots, logos or lettering. Credit: "Picture drawn in code by AI Broadsheet".
+- Stored as `cover.picture`; stories without it keep their topic photo. Our own film or a hand-made cover still goes first.
+
 ## Off the front page
 The video stage (videos are at /originals), the story bubbles (/today), the newsletter form (/newsletter)
 and the long Canada and "Elsewhere" lists (/canada, /news). Their components are still in the code.
