@@ -80,56 +80,21 @@ export const COVERS: Record<string, Spec> = {
 
 export const COVER_ANSWERS = (id: string, l: "en" | "fr") => { const s = COVERS[id]; return s?.kind === "doors" ? s.answers[l] : undefined; };
 
-const TONES: Tone[] = ["sky", "sun", "coral", "white"];
-const amount = (n: string, unit = "") => parseFloat(n.replace(/[\s\u00a0\u202f]/g, "").replace(/,(?=\d{3})/g, "").replace(",", ".")) * (/^(m|M)/.test(unit) && !/^milliard/i.test(unit) ? 1e6 : /^(b|milliard)/i.test(unit) ? 1e9 : 1);
-const UNIT = "(?:[\\s\\u00a0\\u202f]?(million|billion|millions?|milliards?))?";
-const JUMP = {
-  en: new RegExp(`from (\\$)([\\d.,]+\\d|\\d)${UNIT} to \\$([\\d.,]+\\d|\\d)${UNIT}`, "i"),
-  fr: new RegExp(`de ()([\\d][\\d.,\\u00a0\\u202f ]*)${UNIT}(?:[\\s\\u00a0\\u202f]de)?[\\s\\u00a0\\u202f]?\\$ à ([\\d][\\d.,\\u00a0\\u202f ]*)${UNIT}(?:[\\s\\u00a0\\u202f]de)?[\\s\\u00a0\\u202f]?\\$`, "i"),
-};
-const SAID = { en: /“([^“”]{2,24})”/, fr: /«[\s\u00a0\u202f]*([^«»]{2,24}?)[\s\u00a0\u202f]*»/ };
-
-/**
- * An ordinary day, with no entry above: a price that went "from $X to $Y" hangs from the masthead,
- * and a headline with something said in it is interrupted by it. Read from the summary's own words,
- * in this language only. Without either shape the answer is null, and cutCover() below dresses the day.
- */
-export function autoCover(s: NewsroomSummary, l: "en" | "fr", x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover | null {
-  const c = s[l], tone = TONES[Math.floor(Date.parse(s.createdAt) / 86_400_000) % TONES.length], base = { tone, headline: c.headline, dek: c.dek, ...x };
-  const m = `${c.headline} ${c.dek} ${c.news}`.match(JUMP[l]);
-  if (m) {
-    const [, , a, ua = "", b, ub = ""] = m, was = amount(a, ua || ub), now = amount(b, ub);
-    const label = (n: string, u: string) => (l === "en" ? `$${n}${u ? ` ${u}` : ""}` : `${n.trim()}${u ? ` ${u}` : ""} $`);
-    if (was > 0 && now > 0 && now / was < 60 && was / now < 60) return { ...base, kind: "hang", items: [{ value: was, label: label(a, ua || ub), note: l === "fr" ? "avant" : "before" }, { value: now, label: label(b, ub), note: l === "fr" ? "maintenant" : "now" }] };
-  }
-  const q = c.headline.match(SAID[l]);
-  if (q) return { ...base, kind: "interrupt", says: [q[1]], sayLabel: l === "fr" ? "Dites-le" : "Say it" };
-  return null;
-}
-/** The pencil for the article page: a page a person made, else the announcement's own words, else nothing. */
-export function pencilFor(s: Pick<NewsroomSummary, "id" | "cover">, l: "en" | "fr"): Pencil | null {
+/** The pencil for the article page: only on a page a person made. There the headline is the large thing, so the
+ *  announcement's own words stay on the front page (one large thing per page). */
+export function pencilFor(s: Pick<NewsroomSummary, "id">, l: "en" | "fr"): Pencil | null {
   const c = COVERS[s.id];
-  if (c?.kind === "pencil") return handPencil(c, l);
-  const q = s.cover?.quote?.[l];
-  return q ? announced(q, l) : null;
+  return c?.kind === "pencil" ? handPencil(c, l) : null;
 }
 const handPencil = (s: Extract<Spec, { kind: "pencil" }>, l: "en" | "fr"): Pencil => ({ text: s.words, lang: s.lang === l ? undefined : s.lang, fix: { src: s.fix.src[l], text: s.fix.text[l] }, label: s.label[l], href: s.url });
 
-/** The announcement's own words, when the newsroom found a line that can stand alone (scripts/newsroom/quote.ts). */
-export function quoteCover(s: NewsroomSummary, l: "en" | "fr", x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover | null {
-  const q = s.cover?.quote?.[l];
-  // Four fields, black among them, so two days in a row never look the same.
-  return q ? { ...x, kind: "quote", tone: QUOTE_TONES[Math.floor(Date.parse(s.createdAt) / 86_400_000) % QUOTE_TONES.length], headline: s[l].headline, dek: s[l].dek, quote: announced(q, l) } : null;
+/** The page every other story gets, with no hand on it (owner, 26 Dec 2026: always as calm as the page with the chairs).
+ *  One large thing: a real photo of the subject, else the announcement's words in this language, else the headline.
+ *  Always the plain sheet: colour is for a page a person made. */
+export function calmCover(s: NewsroomSummary, l: "en" | "fr", image: { src: string; alt: string } | null, photo: string, x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover {
+  const q = image ? undefined : s.cover?.quote?.[l];
+  return { ...x, paras: x.paras.slice(0, 3), kind: "calm", tone: "white", headline: s[l].headline, dek: "", quote: q ? announced(q, l) : null, image, photo };
 }
-const QUOTE_TONES: Tone[] = ["white", "sun", "black", "sky"];
-/** Any other day: the story's photo, cut into the shape of the day. Six shapes and four papers, so a pairing comes back after twelve days.
- * A picture made for the story is a composition of its own: it only gets the torn edge. A story with no picture runs on its headline and words. */
-export function cutCover(s: NewsroomSummary, l: "en" | "fr", image: { src: string; alt: string; whole?: boolean } | null, photo: string, x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover {
-  const day = Math.floor(Date.parse(s.createdAt) / 86_400_000);
-  return { ...x, kind: "cut", tone: TONES[day % TONES.length], shape: image?.whole ? 4 : day % 6, headline: s[l].headline, dek: s[l].dek, image: image && { src: image.src, alt: image.alt }, photo };
-}
-/** True when both languages can carry a composed page. */
-export const composes = (s: NewsroomSummary): boolean => { const x = { paras: [], by: "", credit: "", href: "", more: "" }; return !!COVERS[s.id] || (!!autoCover(s, "en", x) && !!autoCover(s, "fr", x)); };
 
 /** The cover in one language, with the summary's own paragraphs, byline, sources and link. */
 export function coverOf(id: string, l: "en" | "fr", x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover | null {

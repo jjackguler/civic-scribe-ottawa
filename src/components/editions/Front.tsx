@@ -3,9 +3,9 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef } from "react";
 import { useLocale } from "@/lib/locale-context";
 import { COVER_ART, type Lead, halfOf } from "@/lib/cover-art";
-import { autoCover, composes, COVER_ANSWERS, coverOf, cutCover, quoteCover } from "@/lib/cover-specs";
+import { calmCover, COVER_ANSWERS, coverOf } from "@/lib/cover-specs";
 import { HEADS, passageCredit, passageFor, passageText } from "@/lib/new-cave";
-import { coverHtml } from "@/editions/covers";
+import { coverHtml, rowsHtml } from "@/editions/covers";
 import { lampsHtml, mountLamps } from "@/editions/lamps";
 import { filmsFor } from "@/lib/films";
 import type { Original } from "@/lib/originals-types";
@@ -15,10 +15,8 @@ import { deskLabel, deskOfSummary } from "@/lib/desks";
 import { REALITY_CHECK, STAMP_SHORT } from "@/lib/reality-check";
 import { ledgerDate } from "@/lib/ledger";
 import { Photo, PhotoCredit, photoFor } from "@/components/look/Photo";
-import { Hands } from "./Hands";
 import { DailyThree } from "@/components/look/DailyThree";
 import { OpenQuestionsList } from "@/components/look/OpenQuestions";
-import { figureOf } from "@/components/look/BigNumber";
 import type { DailyQuiz } from "@/lib/youth-core";
 import { creditLine, imageAlt, photoOf, topicPhotoUrl } from "@/lib/topic-images";
 import { placesIn } from "@/lib/places";
@@ -33,23 +31,17 @@ export function FrontLead({ lead, text }: { lead: Lead; text: LeadText | null })
   const { locale } = useLocale();
   const fr = locale === "fr";
   const { story: s, dress } = lead;
-  const c = s[locale], art = dress === "art" ? COVER_ART[s.id] : undefined, num = dress === "number" ? figureOf(s, locale) : null;
+  const c = s[locale], art = dress === "art" ? COVER_ART[s.id] : undefined;
   const paras = text?.id === s.id && text[locale].length ? text[locale] : [c.news, c.matters].filter(Boolean);
   const half = halfOf(paras);
-  const image = !art && !num ? photoFor(s) : null;
+  const image = !art ? photoFor(s) : null;
   const head = art?.headline?.[locale] ?? c.headline;
   const to = { to: "/article/$slug", params: { slug: s.slug[locale] } } as const;
   const kicker = TOPIC_KICKER[s.topic]?.[locale] ?? deskLabel(deskOfSummary(s), locale);
   return (
     <article className="lead">
-      {num ? (
-        <>
-          <p className="num1" style={{ "--n": num.before.length + num.value.length + num.unit.length * 0.6 } as React.CSSProperties}>{num.before}{num.value}{num.unit}</p>
-          <p className="stand mid">{num.line}</p>
-        </>
-      ) : <p className="stand mid"><b>{kicker}</b> {c.dek}</p>}
-      <h2 className={`mid h1 ${head.length > 62 ? "is-long" : ""}`}><Link {...to}><Hands>{head}</Hands></Link></h2>
-      {num && <p className="stand mid">{c.dek}</p>}
+      <p className="stand mid"><b>{kicker}</b> {c.dek}</p>
+      <h2 className={`mid h1 ${head.length > 62 ? "is-long" : ""}`}><Link {...to}>{head}</Link></h2>
       <p className="mid"><span className="by">{BYLINE[locale]}</span></p>
       {art ? (
         <div className="round" style={{ "--wl": art.left, "--wr": art.right } as React.CSSProperties}>
@@ -83,9 +75,8 @@ export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }
     href: localePath(`/article/${s.slug[locale]}`, locale), more: fr ? "Le résumé complet et ses sources" : "The full summary and its sources",
   };
   const image = photoFor(s);
-  const cover = coverOf(s.id, locale, words) ?? (composes(s) ? autoCover(s, locale, words) : null)
-    ?? (image ? null : quoteCover(s, locale, words))
-    ?? cutCover(s, locale, image && { src: topicPhotoUrl(image, 960), alt: imageAlt(image, locale), whole: !photoOf(image) }, image ? creditLine(image, locale) : "", words);
+  const cover = coverOf(s.id, locale, words)
+    ?? calmCover(s, locale, image && { src: topicPhotoUrl(image, 960), alt: imageAlt(image, locale) }, image ? creditLine(image, locale) : "", words);
   const html = coverHtml(cover), markup = useMarkup(html);
   useEffect(() => {
     const el = ref.current;
@@ -150,26 +141,24 @@ export function StoryPassage({ id }: { id: string }) {
   );
 }
 
+/** The day's other stories in quiet rows (src/editions/covers.ts, rowsHtml). */
 export function TheBrief({ items }: { items: NewsroomSummary[] }) {
   const { locale } = useLocale();
   const fr = locale === "fr";
+  const html = rowsHtml(items.slice(0, 5).map(s => {
+    const image = photoFor(s);
+    return {
+      headline: s[locale].headline, line: s[locale].news || s[locale].dek, credit: `${creditWord(s, locale)} ${s.outlets.slice(0, 2).join(", ")}`, href: localePath(`/article/${s.slug[locale]}`, locale),
+      image: image && { src: topicPhotoUrl(image, 480), alt: imageAlt(image, locale) }, photo: image ? creditLine(image, locale) : "",
+    };
+  }));
+  const markup = useMarkup(html);
   if (items.length < 3) return null;
   return (
-    <section className="brief w" aria-labelledby="brief-h">
+    <section className="qrs w" aria-labelledby="brief-h">
       <h2 id="brief-h">{fr ? "Le Brief" : "The Brief"}</h2>
-      <div className="five" style={items.length < 5 ? { gridTemplateColumns: `repeat(${items.length}, 1fr)` } : undefined}>
-        {items.slice(0, 5).map(s => {
-          const image = photoFor(s);
-          return (
-            <article key={s.id}>
-              <small>{placesIn(s)[0]?.name[locale] ?? TOPIC_KICKER[s.topic]?.[locale] ?? deskLabel(deskOfSummary(s), locale)}</small>
-              <h3><Link to="/article/$slug" params={{ slug: s.slug[locale] }}>{s[locale].headline}</Link></h3>
-              <p>{s[locale].dek}</p>
-              {image && <figure><Photo image={image} sizes="(max-width: 760px) 116px, 240px" /><PhotoCredit image={image} /></figure>}
-            </article>
-          );
-        })}
-      </div>
+      {/* rowsHtml escapes every word it is given. */}
+      <div dangerouslySetInnerHTML={markup} />
     </section>
   );
 }

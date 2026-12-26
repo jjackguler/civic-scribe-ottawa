@@ -44,21 +44,33 @@ office; a reader takes it for the office. "Illustrative photo" in small print do
   Hull for OpenAI's staff, a data centre in India for one in Canada and somebody else's phone for a new phone.
 - Our own film or a hand-made cover still goes first.
 
-## Two ways to show a story (owner, 26 Dec 2026: "2 ve 3 güzel")
-One treatment per story, whichever carries its point.
-1. **The editor's pencil** (`src/editions/pencil.ts`, `src/pencil.css`): the announcement's own words, large, in the body
-   face, named and linked above. A pencil line under one phrase, or a ring round one with a number.
-   - Automatic (`scripts/newsroom/quote.ts`): the words are cut from the official text by code, a model only picks one by
-     number, so they are letter for letter or absent. No line from a wire, a customer story, a named person, an advert, or
-     a story about harm or a dispute; no "we", no "you". Only in the language it was written in.
-   - The pencil never asks, corrects or strikes out by itself. That says somebody is wrong, so a person reads both sources
-     and writes the page by hand (`cover-specs.ts`, kind `pencil`). A test holds the count.
-   - Field by day: paper, sun, black, sky (`QUOTE_TONES`). The pencil is `--pencil`.
-2. **One object, black and white** (`cover-specs.ts`, kind `object`, files in `public/img/objects`): a plain real thing
-   that carries the fact, as big as the page allows, to scale when it stands for a number (100 chairs for about 100
-   people). By hand, for the few stories that have one. Fine detail stays continuous; one large thing gets a halftone.
-   No faces, logos, toys, robots or stock metaphors. If it needs explaining, use the pencil. Keeps its paper at night.
-- No line at all: the headline fills the page (`cutCover` with no image). That is a page, not a gap.
+## How a story looks (owner, 26 Dec 2026: "2 ve 3 güzel", then on the page with the chairs: "always like this")
+**One large thing per page.** The photo, the words, the object or the headline: never two of them. Around it, room.
+
+By hand, for the few stories that earn it (`cover-specs.ts`):
+1. **One object, black and white** (kind `object`, files in `public/img/objects`): a plain real thing that carries the fact,
+   as big as the page allows, to scale when it stands for a number (100 chairs for about 100 people). Fine detail stays
+   continuous; one large thing gets a halftone. No faces, logos, toys, robots or stock metaphors. If it needs explaining,
+   use something else. It keeps its paper at night. An object belongs to its story: don't lend it to another one.
+2. **The editor's pencil** (kind `pencil`): somebody's words, struck out and corrected after a person has read both sources.
+   A test holds the count. Colour fields (`is-sun` and the rest) are for these hand-made pages only.
+
+By itself, for every other story (`calmCover`, kind `calm`; styles in `src/pencil.css`). Always the plain sheet, black ink,
+the same column as the page with the chairs, an empty margin that only holds the small print, text in two columns, no dek,
+no cells in the headline (`plain` in `type.ts`). What is large, in this order:
+1. A real photo of the story's own subject (`photo.ts`), wide and in black and white; the story page shows it as it was taken.
+2. A sentence of the announcement, letter for letter (`scripts/newsroom/quote.ts`), at most 125 characters, with one pencil
+   line under a phrase or a ring round a number. The headline is small below it. The words are cut from the official text by
+   code; a model only picks one by number. No line from a wire, a customer story, a named person, an advert, or a story about
+   harm or a dispute; no "we", no "you". Only in the language it was written in. The pencil never asks, corrects or strikes out.
+3. The headline alone. That is a page, not a gap, and most days it is this one.
+
+**Several stories in a row** (`rowsHtml`, The Brief): only the first gets a page. The rest are quiet rows: source in the margin,
+headline at 30 px, one sentence, a hairline and air. No numbers as pictures, no coloured cards.
+On the story's own page the headline is the large thing, so the quotation stays on the front page.
+
+Tried on 26 Dec and turned down ("too cluttered"): a large quotation over a large headline, a dek and three columns, on a new
+colour every day. The photo cut into kites and stars, prices hanging as pendants and speech bubbles no longer come up by themselves.
 
 ## Off the front page
 The video stage (videos are at /originals), the story bubbles (/today), the newsletter form (/newsletter)
@@ -108,15 +120,14 @@ Smithsonian Magazine; facts checked 22 Dec 2026. `PANELS` in `FilmLead.tsx` give
 
 ## The day's own front page (24 Dec 2026)
 
-The story decides how the page looks. `src/editions/covers.ts` draws six kinds of page: things that hang to
-scale (a price), speech that interrupts the text (a voice), doors to knock on (a count), a ledger (promises),
-a photo cut into the shape of the day, and the drawn picture with text around it (`cover-art.ts`).
+`src/editions/covers.ts` draws the pages. By hand: an object, the pencil, things that hang to scale (a price), speech that
+interrupts the text (a voice), doors to knock on (a count), a ledger (promises), and the drawn picture with text around
+it (`cover-art.ts`). New ones follow "How a story looks" above.
 
 - **By hand:** read the story, find its shape, add its id to `COVERS` in `src/lib/cover-specs.ts` in both
   languages. Only the headline, one line and labels are written there; the text comes from the summary, and
   every figure must be in it. It leads for a day and a half.
-- **On its own:** "from $X to $Y" hangs, a quote in the headline interrupts, a number stands giant, and any
-  other day gets its photo cut to one of six shapes on one of four papers.
+- **On its own:** always the calm page (`calmCover`), nothing else (owner, 26 Dec 2026).
 - **Lamps:** `src/editions/lamps.ts`. Newest films as lit lamps; watched ones go out. The reader picks lamp,
   drawn circle or cut square. Posters load only when the band is near. Clock: Ottawa time.
 - **Sound:** `src/editions/sound.ts`, made in the browser, only after the reader does something, one switch

@@ -20,7 +20,7 @@ import { creditWord, FORMAT_LABEL, SECTION_HEADING, openQuestionOf, type Newsroo
 import { deskLabel, deskOfSummary } from "@/lib/desks";
 import type { Locale } from "@/lib/i18n";
 import { Photo, PhotoCredit, photoFor } from "./look/Photo";
-import { pencilFor } from "@/lib/cover-specs";
+import { COVERS, pencilFor } from "@/lib/cover-specs";
 import { pencilHtml } from "@/editions/pencil";
 import { FollowButton } from "./look/OpenQuestions";
 import { usePens } from "./editions/Islands";
@@ -183,10 +183,10 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
   const c = a[locale];
   const headText = keepNames(c.headline);
   // One object per headline: React rewrites the markup of every new one. typeHtml escapes the words.
-  const heading = useMemo(() => ({ __html: typeHtml(headText, { wide: 40, narrow: 56 }) }), [headText]);
+  const heading = useMemo(() => ({ __html: typeHtml(headText, { wide: 40, narrow: 56, plain: !COVERS[a.id] }) }), [headText, a.id]);
   const desk = deskOfSummary(a);
   const photo = photoFor(a);
-  // No picture: the announcement's own words stand in its place. pencilHtml escapes them.
+  // The pencil, on a page a person made. pencilHtml escapes its words.
   const quoted = useMemo(() => { const p = pencilFor(a, locale); return p && { __html: pencilHtml(p) }; }, [a, locale]);
   const by = creditWord({ official: a.sources.length > 0 && a.sources.every(s => s.official) }, locale);
   const drawn = COVER_ART[a.id];

@@ -9,9 +9,9 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { COVER_ART, halfOf, pickLead, pickLeads, readsRight } from "../src/lib/cover-art";
-import { autoCover, COVERS, coverOf, cutCover, pencilFor, quoteCover } from "../src/lib/cover-specs";
+import { calmCover, COVERS, coverOf, pencilFor } from "../src/lib/cover-specs";
 import { filmsFor } from "../src/lib/films";
-import { coverHtml, CUTS } from "../src/editions/covers";
+import { coverHtml, rowsHtml } from "../src/editions/covers";
 import { sizes } from "../src/editions/pencil";
 import { clockSvg, handRing, lampsHtml } from "../src/editions/lamps";
 import { placesIn } from "../src/lib/places";
@@ -41,16 +41,12 @@ const story = (i: number, hoursAgo: number, big = "Robot"): NewsroomSummary => {
   return { id: `s${i}`, slug: { en: `s-${i}`, fr: `f-${i}` }, createdAt: at, updatedAt: at, topic: "research", format: "standard", outlets: ["A"], times: [at], storyIds: [], cover: { color: "night", motif: "dots", en: { kicker: "k", big, small: "a line" }, fr: { kicker: "k", big, small: "une ligne" } }, words: 200, en: c, fr: c };
 };
 
-// The lead: a page composed for the story, a drawn cover while it is fresh, a number, else the photo cut to shape. Never nothing.
+// The lead: a page composed for the story, a drawn cover while it is fresh, else the newest story on the calm page. Never nothing.
 assert.equal(pickLead([]), null);
-function counted0() { return [...plain.slice(0, 2), story(2, 6, "72%"), ...plain.slice(3)]; }
 const plain = HEADLINES.map((_, i) => story(i, i * 3));
 assert.deepEqual([pickLead(plain)!.story.id, pickLead(plain)!.dress], ["s0", "cover"]);
 assert.deepEqual([pickLeads(plain).second!.story.id, pickLeads(plain).second!.dress], ["s1", "photo"], "the second story never repeats the first");
-assert.equal(pickLeads(counted0()).second, null, "a number stands alone");
-const counted = [...plain.slice(0, 2), story(2, 6, "72%"), ...plain.slice(3)];
-assert.deepEqual([pickLead(counted)!.story.id, pickLead(counted)!.dress], ["s2", "number"]);
-assert.equal(pickLead([...plain.slice(0, 2), story(2, 6, "GPT-6.3"), ...plain.slice(3)])!.dress, "cover", "a version is not a number");
+assert.equal(pickLead([...plain.slice(0, 2), story(2, 6, "72%"), ...plain.slice(3)])!.story.id, "s0", "a number is not a page of its own");
 const artId = Object.keys(COVER_ART)[0];
 assert.equal(pickLead([...plain, { ...story(9, 90), id: artId }])!.dress, "art");
 assert.equal(pickLead([...plain, { ...story(9, 200), id: artId }])!.dress, "cover", "a drawn cover retires after five days");
@@ -73,10 +69,6 @@ const doors = coverHtml(coverOf("1qsgg1r", "en", words5)!);
 assert.equal((doors.match(/class="cv-door"/g) ?? []).length, 12, "twelve services, twelve doors");
 const hung = coverHtml(coverOf("e0lppk", "en", words5)!), scale = [...hung.matchAll(/--d:([\d.]+)/g)].map(m => Number(m[1]));
 assert(Math.abs(scale[0] ** 2 - 129 / 999) < 0.002 && scale[2] === 1, "area follows the price");
-const jump = { ...story(0, 0), en: { ...story(0, 0).en, news: "The fee rose from $249 to $999 a month." }, fr: { ...story(0, 0).fr, news: "Le tarif passe de 249 $ à 999 $ par mois." } };
-for (const l of ["en", "fr"] as const) { const c = autoCover(jump, l, words5); assert(c?.kind === "hang" && c.items[0].value === 249 && c.items[1].value === 999, l); }
-assert.equal(autoCover(plain[0], "en", words5), null, "no shape, no invented one");
-for (let d = 0; d < 6; d++) { const c = cutCover({ ...plain[0], createdAt: new Date(Date.UTC(2026, 11, 24 + d)).toISOString() }, "en", { src: "/x.webp", alt: "a \"photo\"" }, "Photo: A, CC BY 4.0", words5); assert(coverHtml(c).includes(`polygon(${CUTS[c.kind === "cut" ? c.shape : 0]})`) && coverHtml(c).includes("CC BY 4.0")); }
 
 // Lamps: every film is a link without code, pictures wait, the archive series stays in the archive.
 const film = (id: string, title: string) => ({ id, title, publishedAt: `2026-12-${id}T00:00:00Z`, summary: "", durationSec: 61, fileUrl: "https://x/v.mp4", posterUrl: "https://x/p.jpg", sources: [], transcript: "", voice: "", aiImages: false });
@@ -189,23 +181,27 @@ for (const f of ["components/look/Photo.tsx", "components/EightyEight.tsx", "lib
 for (const d of ["topics", "scenes"]) assert(!existsSync(new URL(`../public/img/${d}`, import.meta.url)), d);
 const dressed = (cover: object) => ({ id: "x", cover: { color: "night", motif: "rules", en: { kicker: "", big: "" }, fr: { kicker: "", big: "" }, ...cover } }) as Parameters<typeof photoFor>[0];
 assert(photoFor(dressed({})) === null && photoFor(dressed({ art }))?.art === art);
-const bare = cutCover(plain[0], "en", null, "", words5);
-assert(bare.kind === "cut" && !/<img|cv-cut|cv-ph/.test(coverHtml(bare)) && coverHtml(bare).includes("is-bare"), "a story with no picture runs on its words");
+// The page nobody composed (26 Dec 2026): the plain sheet, one large thing, one hand in the headline.
+const pic = { src: "/x.webp", alt: "a \"photo\"" }, big = (h: string) => [/class="cm-i"/, /class="pq"/, /class="cm"><h2 class="cv-h"|class="w cm"><h2 class="cv-h"/].filter(r => r.test(h)).length;
 // The announcement's own words (26 Dec 2026): letter for letter, only in their own language, escaped, one mark, and no correction without a person.
 const said = { text: "The error rate was 19.9% lower with the <b>Arabic</b> instruction.", mark: "19.9% lower", outlet: "A & B", url: "https://example.org/a", at: "2026-12-18T00:00:00.000Z" };
 const spoke = { ...plain[0], cover: { ...plain[0].cover, quote: { en: said } } };
-const large = coverHtml(quoteCover(spoke, "en", words5)!);
+const large = coverHtml(calmCover(spoke, "en", null, "", words5));
 assert(large.includes(`<span class="pk is-ring">19.9% lower</span> with the &lt;b&gt;Arabic&lt;/b&gt; instruction.`) && large.includes("From the announcement, A &amp; B, December 18") && !/is-out|<del|<ins/.test(large), large);
-assert(coverHtml(quoteCover({ ...spoke, cover: { ...spoke.cover, quote: { en: { ...said, mark: "instruction" } } } }, "en", words5)!).includes('pk is-line'), "no number, no ring");
-assert.equal(quoteCover(spoke, "fr", words5), null, "we never set our own translation as a quotation");
-assert.equal(pencilFor(spoke, "en")!.fix, undefined);
+assert(coverHtml(calmCover({ ...spoke, cover: { ...spoke.cover, quote: { en: { ...said, mark: "instruction" } } } }, "en", null, "", words5)).includes('pk is-line'), "no number, no ring");
+const shown = coverHtml(calmCover(spoke, "en", pic, "Photo: A, CC BY 4.0", words5)), bare = coverHtml(calmCover(plain[0], "en", null, "", words5)), french = coverHtml(calmCover(spoke, "fr", null, "", words5));
+assert(shown.includes("CC BY 4.0") && !shown.includes('class="pq"'), "a photo and a quotation never share the page");
+assert(!/<img|cv-ph/.test(bare) && !french.includes('class="pq"'), "no picture, no gap; and we never set our own translation as a quotation");
+for (const h of [large, shown, bare, french]) assert.equal(big(h), 1, "one large thing");
+for (let d = 0; d < 5; d++) assert.equal(calmCover({ ...spoke, createdAt: new Date(Date.UTC(2026, 11, 24 + d)).toISOString() }, "en", null, "", words5).tone, "white", "no colour without a person");
+assert(!/<i data-t/.test(coverHtml(calmCover({ ...plain[0], en: { ...plain[0].en, headline: "AI wrote 72% of it" } }, "en", null, "", words5))) && /<i data-t/.test(typeHtml("AI wrote 72% of it")), "the calm page speaks in one hand");
+assert(rowsHtml([{ headline: "<b>A</b>", line: "x", credit: "Announced by A & B", href: "/a" }]).includes("&lt;b&gt;A&lt;/b&gt;</a></h3>"));
+assert.equal(pencilFor(spoke, "en"), null, "on the story's own page the headline is the large thing");
 assert(pencilFor({ ...spoke, id: "abguard26" }, "fr")!.fix && Object.entries(COVERS).filter(([, c]) => c.kind === "pencil").length === 1, "words are struck out only on a page made by a person");
 for (const t of ["x".repeat(20), "a ".repeat(80)]) for (const v of Object.values(sizes({ text: t, mark: "m".repeat(24) }))) assert(v > 2 && v * 24 * 0.53 <= 92.01, "the marked phrase fits on one line");
 for (const f of ["ring", "line", "strike", "two-en", "two-fr"]) assert(existsSync(new URL(`../public/img/pencil/${f}.webp`, import.meta.url)), f);
 for (const c of Object.values(COVERS)) if (c.kind === "object") for (const src of [c.image.src, c.shadow].filter(Boolean)) assert(existsSync(new URL(`../public${src}`, import.meta.url)), src);
 assert(pickLead([plain[0], { ...spoke, id: "own" }, ...plain.slice(1)])!.story.id === "own", "a story with its own words goes before a plain one");
-const torn = cutCover(plain[0], "en", { src: "a.jpg", alt: "a", whole: true }, "", words5);
-assert(torn.kind === "cut" && torn.shape === 4 && !coverHtml(torn).includes("cv-ph"));
 assert.deepEqual([creditWord({ official: true }, "en"), creditWord({}, "en"), creditWord({ official: true }, "fr")], ["Announced by", "Reported by", "Annoncé par"]);
 
 console.log("Editions checks passed.");

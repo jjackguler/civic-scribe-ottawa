@@ -222,6 +222,8 @@ test("the announcement's own words: whole sentences, letter for letter, never a 
   assert.equal(quoteFrom(lines, 1, "never existed")!.en!.mark, undefined, "a phrase that is not there is not marked");
   assert.equal(quoteFrom(lines, 2, "189 clips")!.en!.mark, undefined, "never half a number");
   assert.equal(markIn("The team of Ada Lovelace built 3 engines.", "Ada Lovelace"), undefined, "never a person's name");
+  assert.equal(markIn("The English prompt produced text in Tamil script.", "Tamil script"), "Tamil script");
+  assert.equal(linesFrom([src()], [`${"A long line about the plain facts of a test ".repeat(3)}ends here.`]).length, 0, "too long to be large on a calm page");
   assert.ok(quoteFrom(linesFrom([src({ lang: "fr" })], ["Le programme prévoit des contributions pouvant aller jusqu’à 200 millions de dollars."]), 1, "200 millions")!.fr);
 });
 

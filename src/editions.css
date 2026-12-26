@@ -108,18 +108,6 @@
 .ed .num .key { font:500 15px/1.5 var(--font-sans);color:#dfe3e7 }
 .ed .num .key b { color:var(--coral) }
 .ed .num .key i { font-style:normal;font-weight:700;color:var(--sky) }
-.ed .brief { padding-top:58px }
-.ed .brief>h2, .ed .giant { font:500 clamp(74px,15.6vw,226px)/.8 var(--font-masthead);letter-spacing:-.045em }
-.ed .brief>h2 { border-bottom:1px solid var(--ink);padding-bottom:.17em }
-.ed .five { display:grid;grid-template-columns:repeat(5,1fr);margin-top:22px }
-.ed .five article { padding:0 17px;border-left:1px solid var(--line) }
-.ed .five article:first-child { padding-left:0;border:0 }
-.ed .five article:last-child { padding-right:0 }
-.ed .five h3 { font:680 20px/1.15 var(--font-serif);margin:6px 0 7px }
-.ed .five p { font-size:16.5px;line-height:1.42 }
-.ed .five small { font:700 14px var(--font-sans) }
-.ed .five figure { margin-top:14px }
-.ed .five figure img { width:100%;aspect-ratio:16/10;object-fit:cover }
 .ed .stamp { display:inline-block;font:400 76px/.86 var(--font-poster);color:var(--coral);border:6px solid;padding:9px 14px 5px;rotate:-6deg;margin:6px 0 20px 6px }
 .ed .unk li { padding:13px 0;border-top:1px solid var(--line);font-size:19px;line-height:1.32 }
 .ed .unk li b { display:block;height:17px;background:var(--black);margin-top:9px }
@@ -170,8 +158,6 @@
   .ed .round { --cw:min(64vw,560px) }
   .ed .box { display:grid;grid-template-columns:200px 1fr;column-gap:24px }
   .ed .box header { grid-column:1/-1 }
-  .ed .five { grid-template-columns:repeat(3,1fr);row-gap:30px }
-  .ed .five article:nth-child(4) { padding-left:0;border:0 }
 }
 @media (max-width:760px) {
   .ed .two { display:block }
@@ -185,14 +171,6 @@
   .ed .how ul { grid-template-columns:minmax(0,1fr) }
   .ed .crowd { grid-template-columns:repeat(20,1fr);gap:8px 3px }
   .ed .huge { font-size:62vw }
-  .ed .five { grid-template-columns:minmax(0,1fr) }
-  .ed .five article { border-left:0!important;padding:20px 0 24px!important;border-top:1px solid var(--line)!important }
-  .ed .five article:first-child { border-top:0!important }
-  .ed .five article { display:grid;grid-template-columns:minmax(0,1fr) 116px;column-gap:16px }
-  .ed .five article:not(:has(figure)) { display:block }
-  .ed .five article>* { grid-column:1 }
-  .ed .five figure { grid-column:2;grid-row:1/5;margin-top:4px }
-  .ed .five .cred { display:none }
   .ed .step { left:18px;right:18px;width:auto;padding:16px 18px 18px }
   .ed .tell { left:18px;right:18px;width:auto;bottom:18px }
   .ed .tell img { height:150px;width:100%;object-fit:cover }
@@ -251,7 +229,6 @@
   .ed .nf .art { height:122vw }
   .ed .nf .n { font-size:52vw }
   .ed .nf.sk .n { font-size:28vw }
-  .ed .brief .five[style] { grid-template-columns:minmax(0,1fr)!important }
 }
 /* additions to the ported pages */
 .ed .bk1 { background: var(--sun); padding-block: 44px 60px; }
@@ -261,8 +238,6 @@
 .ed .lead .h1 a { text-decoration: none; } .ed .lead .h1 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; }
 .ed .lead .cols { columns: 2; column-gap: 34px; font-size: 20px; line-height: 1.46; margin-top: 24px; }
 .ed .lead figure { margin-top: 26px; } .ed .lead figure img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
-.ed .lead .num1 { font: 400 clamp(150px, min(26vw, 118vw / var(--n)), 380px)/.78 var(--font-poster); letter-spacing: -.02em; color: var(--coral); text-align: center; padding-top: .1em; }
-.ed .lead .num1 + p { text-align: center; }
 .ed .desks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-block: 62px 60px; }
 .ed .desks > section { padding: 0 28px; border-left: 1px solid var(--line); } .ed .desks > section:first-child { padding-left: 0; border: 0; } .ed .desks > section:last-child { padding-right: 0; }
 .ed .desks h2.t { font: 400 46px/.95 var(--font-poster); margin-bottom: 12px; }
@@ -280,7 +255,7 @@
 .ed .ed-btn { text-decoration: none; }
 .ed .lead .h1.is-long { font-size: clamp(36px, 4.5vw, 64px); max-width: 15em; line-height: 1.02; }
 .ed .stamp.is-long { font-size: 44px; border-width: 5px; }
-.ed .lk-cred, .ed .five .lk-cred { font: 12.5px/1.35 var(--font-sans); color: var(--muted-ink); margin-top: 6px; }
+.ed .lk-cred { font: 12.5px/1.35 var(--font-sans); color: var(--muted-ink); margin-top: 6px; }
 /* until the map's code runs, or without it, the steps are plain boxes under each other */
 .ed .fly:not(.is-on) { height: auto; } .ed .fly:not(.is-on) .stage { position: static; height: auto; padding: 24px var(--pad); } .ed .fly:not(.is-on) canvas { display: none; } .ed .fly:not(.is-on) .steps, .ed .fly:not(.is-on) .step { position: static; margin-bottom: 16px; }
 .ed .tell a { font: 700 15px var(--font-sans); display: inline-block; padding: 10px 0 4px; }

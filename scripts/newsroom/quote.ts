@@ -14,7 +14,9 @@ import type { CoverQuote } from "../../src/lib/newsroom-types";
 import { HYPE } from "./guard";
 import { upsettingReasons } from "./upsetting";
 
-const MIN = 40, MAX = 180, MOST = 12;
+/** Longer than this, the line can't be large on the page and still leave it calm. */
+const MAX = 125;
+const MIN = 40, MOST = 12;
 export const MARK_MAX = 24;
 
 /** A full stop after these does not end a sentence. */
@@ -85,7 +87,8 @@ export function markIn(line: string, phrase: unknown): string | undefined {
   if (/[\p{L}\d]/u.test(line[at - 1] ?? "") || /[\p{L}\d]/u.test(line[at + p.length] ?? "")) return undefined;
   // Never half a number: not the "189" of 6,189, not the "19" of 19.9%.
   if (/\d[.,\u00a0\u202f ]$/.test(line.slice(0, at)) && /^\d/.test(p) || /\d$/.test(p) && /^(?:[.,\u00a0\u202f ]?\d|\s?%)/.test(line.slice(at + p.length))) return undefined;
-  if (!/\d/.test(p) && (p.match(/(?:^| )\p{Lu}/gu) ?? []).length > 0 && at > 0) return undefined;
+  // A name alone is not a phrase; "Tamil script" is one.
+  if (!/\d/.test(p) && at > 0 && p.split(" ").every(w => /^\p{Lu}/u.test(w))) return undefined;
   return p;
 }
 

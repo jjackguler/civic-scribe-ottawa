@@ -99,8 +99,8 @@ const GAP = 0.09;
 const height = (ls: Line[]) => ls.reduce((a, l) => a + l.size * (l.top + l.bottom + GAP), 0);
 
 /** The headline in as many lines as bring it closest to the wanted height (also in hundredths of the width). */
-export function setType(text: string, want: number, cap: number): Line[] {
-  const words = hands(text);
+export function setType(text: string, want: number, cap: number, plain = false): Line[] {
+  const words = plain ? hands(text).map(w => [{ text: w.map(r => r.text).join(""), grid: false }]) : hands(text);
   let best: Line[] = [], gap = Infinity;
   for (let n = 1; n <= Math.min(9, words.length); n++) {
     const ls = setLines(breakLines(words, n), cap), d = Math.abs(height(ls) - want);
@@ -114,9 +114,10 @@ const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 const row = (l: Line) => `<span style="font-size:${l.size}cqw;height:${r3(l.top + l.bottom + GAP)}em;line-height:${r3(2 * l.top - 0.6)};font-stretch:${l.wdth}%">${l.runs.map(r => `<${r.grid ? "i" : "b"} data-t="${esc(r.text)}"></${r.grid ? "i" : "b"}>`).join("")}</span>`;
 /** A heading that keeps its own size: the same two hands, inside ordinary text. */
 export const handsHtml = (text: string) => joined(hands(text)).map(r => (r.grid ? `<span class="mh">${esc(r.text)}</span>` : esc(r.text))).join("");
-export type Fit = { wide?: number; narrow?: number };
+/** `plain`: all in ink. For the calm page (covers.ts), where a second hand in the headline is one voice too many. */
+export type Fit = { wide?: number; narrow?: number; plain?: boolean };
 /** The inside of a heading: the sentence itself, and its two settings for the eye. */
 export function typeHtml(text: string, fit: Fit = {}): string {
-  const wide = setType(text, fit.wide ?? 32, 20), narrow = setType(text, fit.narrow ?? 74, 30);
+  const wide = setType(text, fit.wide ?? 32, 20, fit.plain), narrow = setType(text, fit.narrow ?? 74, 30, fit.plain);
   return `<span class="wt"><span class="sr-only">${esc(text)}</span><span class="wt-w" aria-hidden="true">${wide.map(row).join("")}</span><span class="wt-n" aria-hidden="true">${narrow.map(row).join("")}</span></span>`;
 }
