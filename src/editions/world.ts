@@ -134,7 +134,7 @@ export function mountFly(fly: HTMLElement, land: Dots, points: Point[], o: { clo
       x.type = "button"; x.setAttribute("aria-label", o.close); x.addEventListener("click", () => { shut(); b.focus(); });
       body.append(el("h3", "", p.title), el("p", "", p.text));
       if (p.href && p.link) { const a = el("a", "", p.link); a.href = p.href; body.append(a, el("br")); }
-      body.append(el("small", "", p.credit));
+      if (p.credit) body.append(el("small", "", p.credit));
       tell.replaceChildren(x);
       if (p.image) { const im = el("img"); im.src = p.image; im.alt = ""; im.style.cssText = "width:100%;aspect-ratio:16/9;object-fit:cover"; tell.append(im); }
       tell.append(body);

@@ -16,11 +16,12 @@ import { useMemo, useRef, type ReactNode } from "react";
 import { useLocale } from "@/lib/locale-context";
 import { localePath } from "@/lib/seo";
 import { splitMarkers, stripMarkers, type DispatchSource } from "@/lib/dispatch";
-import { FORMAT_LABEL, SECTION_HEADING, openQuestionOf, type NewsroomArticle, type NewsroomSummary } from "@/lib/newsroom";
+import { creditWord, FORMAT_LABEL, SECTION_HEADING, openQuestionOf, type NewsroomArticle, type NewsroomSummary } from "@/lib/newsroom";
 import { deskLabel, deskOfSummary } from "@/lib/desks";
 import type { Locale } from "@/lib/i18n";
-import { topicImageFor } from "@/lib/topic-images";
-import { Photo, PhotoCredit } from "./look/Photo";
+import { Photo, PhotoCredit, photoFor } from "./look/Photo";
+import { COVERS, pencilFor } from "@/lib/cover-specs";
+import { pencilHtml } from "@/editions/pencil";
 import { FollowButton } from "./look/OpenQuestions";
 import { usePens } from "./editions/Islands";
 import { StoryPassage } from "./editions/Front";
@@ -37,8 +38,8 @@ import { ArticleTools } from "./MobileApp";
 const COPY = {
   en: {
     word: "Newsroom summary",
-    reportedBy: "Reported by",
     label: (o: string, m: string) => `A newsroom summary of reporting by ${o}, written with AI (${m}) and checked automatically against that reporting. The reporting is theirs.`,
+    fromOwn: (o: string, checks: string, m: string) => `Written with AI (${m}) from what ${o} published itself, and checked automatically against it.${checks ? ` Second check: ${checks}.` : ""} What a company says about itself is marked as its claim.`,
     how: "How newsroom summaries are made",
     story: "The story",
     expert: "For specialists",
@@ -61,8 +62,8 @@ const COPY = {
   },
   fr: {
     word: "Résumé de la rédaction",
-    reportedBy: "D'après les reportages de",
     label: (o: string, m: string) => `Résumé de la rédaction des reportages de ${o}, rédigé avec l'IA (${m}) et vérifié automatiquement contre ces reportages. Le reportage est le leur.`,
+    fromOwn: (o: string, checks: string, m: string) => `Texte rédigé avec l'IA (${m}) à partir de ce que ${o} a publié, et vérifié automatiquement contre cette source.${checks ? ` Deuxième vérification : ${checks}.` : ""} Ce qu'une entreprise dit d'elle-même est présenté comme son affirmation.`,
     how: "Comment sont faits les résumés de la rédaction",
     story: "Le résumé",
     expert: "Pour les spécialistes",
@@ -166,10 +167,11 @@ function Block({ id, title, sub, children, className = "" }: { id: string; title
 /** "A newsroom summary of reporting by …, written with AI" — on every summary. */
 export function NewsroomLabel({ a, dark = false, className = "" }: { a: NewsroomArticle; dark?: boolean; className?: string }) {
   const { locale } = useLocale();
-  const outlets = listOutlets([...new Set(a.sources.map(s => s.outlet))], locale);
+  const names = (official: boolean) => { const n = [...new Set(a.sources.filter(s => s.official === official).map(s => s.outlet))]; return n.length ? listOutlets(n, locale) : ""; };
+  const own = names(true), others = names(false), m = MODEL[a.model] ?? "AI";
   return (
     <p className={`text-[0.92rem] leading-snug ${dark ? "text-white/80" : "text-muted-ink"} ${className}`}>
-      {COPY[locale].label(outlets, MODEL[a.model] ?? "AI")}{" "}
+      {own ? COPY[locale].fromOwn(own, others, m) : COPY[locale].label(others, m)}{" "}
       <Link to="/standards" hash="newsroom" className={`font-semibold underline underline-offset-2 ${dark ? "text-signal" : "text-lake"} hover:no-underline`}>{COPY[locale].how}</Link>
     </p>
   );
@@ -181,9 +183,12 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
   const c = a[locale];
   const headText = keepNames(c.headline);
   // One object per headline: React rewrites the markup of every new one. typeHtml escapes the words.
-  const heading = useMemo(() => ({ __html: typeHtml(headText, { wide: 40, narrow: 56 }) }), [headText]);
+  const heading = useMemo(() => ({ __html: typeHtml(headText, { wide: 40, narrow: 56, plain: !COVERS[a.id] }) }), [headText, a.id]);
   const desk = deskOfSummary(a);
-  const photo = topicImageFor(a.en.headline, `${a.en.dek ?? ""} ${a.en.news ?? ""}`, desk);
+  const photo = photoFor(a);
+  // The pencil, on a page a person made. pencilHtml escapes its words.
+  const quoted = useMemo(() => { const p = pencilFor(a, locale); return p && { __html: pencilHtml(p) }; }, [a, locale]);
+  const by = creditWord({ official: a.sources.length > 0 && a.sources.every(s => s.official) }, locale);
   const drawn = COVER_ART[a.id];
   const open = openQuestionOf(a);
   const [depth, setDepth] = useDepth();
@@ -197,11 +202,12 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
   const words = c.sections.flatMap(s => s.paras);
   // The depth switch measures each depth's length; "expert" is the article plus the specialists' notes.
   const depthBody = { plain: c.body.plain, standard: words, expert: [...words, ...c.body.expert] };
+  const own = a.sources.some(s => s.official);
   const spoken = useMemo(() => [
-    locale === "fr" ? "Un résumé de la rédaction d'AI Broadsheet, rédigé avec l'IA, de reportages d'autres médias." : "An AI Broadsheet newsroom summary of other outlets' reporting, written with AI.",
+    own ? (locale === "fr" ? "Un résumé de la rédaction d'AI Broadsheet, rédigé avec l'IA, à partir d'une annonce officielle." : "An AI Broadsheet newsroom summary of an official announcement, written with AI.") : locale === "fr" ? "Un résumé de la rédaction d'AI Broadsheet, rédigé avec l'IA, de reportages d'autres médias." : "An AI Broadsheet newsroom summary of other outlets' reporting, written with AI.",
     `${c.headline}.`, c.dek, ...words.map(stripMarkers),
-    `${L.reportedBy} ${listOutlets(outlets, locale)}.`,
-  ].join("\n\n").slice(0, 4000), [c, words, outlets, locale, L]);
+    `${by} ${listOutlets(outlets, locale)}.`,
+  ].join("\n\n").slice(0, 4000), [c, words, outlets, locale, by, own]);
 
   const further = [
     ...a.background.map(b => ({ path: b.path, label: b.title[locale] })),
@@ -237,10 +243,11 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
               <time dateTime={a.createdAt} suppressHydrationWarning>{longDate(a.createdAt, locale)}</time>
               {a.updatedAt.slice(0, 16) !== a.createdAt.slice(0, 16) && <> · {L.updated} <time dateTime={a.updatedAt} suppressHydrationWarning>{longDate(a.updatedAt, locale)}</time></>}
               {" · "}{L.words(a.words[locale])}<br />
-              {L.reportedBy} <a href="#sources">{listOutlets(outlets, locale)}</a>
+              {by} <a href="#sources">{listOutlets(outlets, locale)}</a>
             </p>
           </div>
-          <div className={`lk-ph ${drawn ? "is-drawn" : ""}`}>{drawn ? <img src={drawn.src} width={drawn.width} height={drawn.height} alt={drawn.alt[locale]} fetchPriority="high" /> : <Photo image={photo} eager sizes="(max-width: 900px) 100vw, 50vw" />}</div>
+          {(drawn || photo) && <div className={`lk-ph ${drawn ? "is-drawn" : ""}`}>{drawn ? <img src={drawn.src} width={drawn.width} height={drawn.height} alt={drawn.alt[locale]} fetchPriority="high" /> : photo && <Photo image={photo} eager sizes="(max-width: 900px) 100vw, 50vw" />}</div>}
+          {!drawn && !photo && quoted && <div className="lk-ph is-quote" dangerouslySetInnerHTML={quoted} />}
         </div>
         <div className="container-mw">{drawn ? <p className="lk-cred">{drawn.label[locale]}.</p> : <PhotoCredit image={photo} />}</div>
       </header>

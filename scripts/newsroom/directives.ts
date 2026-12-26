@@ -18,6 +18,8 @@ export type Directives = {
   banned: DirectiveTopic[];
   tone: string[];
   target: { min: number; max: number };
+  /** Events only other newsrooms report: "check" uses their reports as a second check only, "write" lets them be written up (as before 26 Dec 2026). */
+  newsrooms: "check" | "write";
   brief: { on: boolean; title: { en: string; fr: string }; fromHour: number; toHour: number; minStories: number; maxStories: number };
   /** Where these came from ("newsroom/DIRECTIVES.md" or "defaults"), and what couldn't be read. */
   from: string;
@@ -34,6 +36,7 @@ export const DEFAULT_DIRECTIVES: Directives = {
   banned: [],
   tone: ["Human-centred AI journalism: neither fear nor hype.", "Name people's worries plainly, then end on what the sources show people can do."],
   target: { min: 3, max: 5 },
+  newsrooms: "check",
   brief: { on: true, title: { en: "Canadian AI Brief", fr: "Le point IA canadien" }, fromHour: 6, toHour: 11, minStories: 3, maxStories: 6 },
   from: "defaults",
   warnings: [],
@@ -102,6 +105,13 @@ export function parseDirectives(md: string | null, from = "newsroom/DIRECTIVES.m
       else if (now.getTime() < end) d.target.max = n;
     }
     if (d.target.max < d.target.min) { w.push(`daily target: max ${d.target.max} is below min ${d.target.min}; using max = min`); d.target.max = d.target.min; }
+  }
+
+  const other = settings(s.get("sources") ?? []).get("other newsrooms");
+  if (other !== undefined) {
+    if (/^(check only|check)$/i.test(other)) d.newsrooms = "check";
+    else if (/^(also write|write)$/i.test(other)) d.newsrooms = "write";
+    else w.push(`sources: "other newsrooms: ${other.slice(0, 40)}" should be "check only" or "also write"; using "${d.newsrooms === "check" ? "check only" : "also write"}"`);
   }
 
   const b = settings(s.get("morning brief") ?? []);

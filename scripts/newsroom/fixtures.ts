@@ -313,7 +313,7 @@ const lumenDraft = {
 
 // ── SEO and design desks ───────────────────────────────────────────────────
 export const CANNED: Canned = {
-  "fx-aurora-2": {
+  "fx-aurora-1": {
     reporter: [auroraEn],
     standards: [{ pass: true, reasons: [], notes: ["Licence limits are attributed and explained.", "Performance figures are given in the names of Northwind and Maple Tech Review."] }],
     translator: [auroraFr],

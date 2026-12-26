@@ -2,7 +2,8 @@ import { appendFileSync } from "node:fs";
 import { writeFile } from "node:fs/promises";
 import type { RoleName } from "../../src/lib/newsroom-types";
 export type Tier = "writer" | "checker";
-export type CallCtx = { id: string; attempt: number };
+/** `images` go with the message, in order (only the photo desk sends any). */
+export type CallCtx = { id: string; attempt: number; images?: { type: "image/jpeg"; data: string }[] };
 export interface Models {
   /** An infrastructure failure stops this run; it is not an editorial rejection. */
   readonly failure?: string;
@@ -171,7 +172,7 @@ export function liveModels(e:Record<string,string|undefined>=process.env, transp
   report("[newsroom] provider "+cfg.provider+", profile "+cfg.profile+", writer "+cfg.names.writer+", checker "+cfg.names.checker);
   return {
     provider:cfg.provider,usage:budget,model:t=>used[t]??cfg.names[t],get failure(){return failure;},get busy(){return busy;},
-    async json<T>(role:RoleName,tier:Tier,system:string,user:string,_ctx:CallCtx,maxTokens=8192) {
+    async json<T>(role:RoleName,tier:Tier,system:string,user:string,ctx:CallCtx,maxTokens=8192) {
       if(failure)return null;
       const list=cfg.chain[tier].filter(m=>!down.has(m));
       const fb=fallbackFor(cfg.chain[tier][0]);
@@ -185,13 +186,13 @@ export function liveModels(e:Record<string,string|undefined>=process.env, transp
             const url=isGemini ? "https://generativelanguage.googleapis.com/v1beta/models/"+encodeURIComponent(model)+":generateContent" : "https://api.anthropic.com/v1/messages";
             const headers:Record<string,string>=isGemini ? {"x-goog-api-key":e.GEMINI_API_KEY!.trim(),"content-type":"application/json"} : {"x-api-key":e.ANTHROPIC_API_KEY!.trim(),"anthropic-version":"2023-06-01","content-type":"application/json"};
             const body=isGemini ? {
-              systemInstruction:{parts:[{text:system+"\n\nReply with JSON only."}]},contents:[{role:"user",parts:[{text:user}]}],
+              systemInstruction:{parts:[{text:system+"\n\nReply with JSON only."}]},contents:[{role:"user",parts:[...(ctx.images??[]).map(x=>({inlineData:{mimeType:x.type,data:x.data}})),{text:user}]}],
               generationConfig:{maxOutputTokens:geminiMaxOutput(maxTokens,e),temperature:0.3,responseMimeType:"application/json"}
             } : {
               // Current Claude models reject a non-default temperature and always think, so the answer gets room on top of
               // the thinking, and effort keeps the thinking short: medium for the writer, low for the checker.
               // A whole-article rewrite (copy desk) with thinking ran past +4096 and came back empty; unused room costs nothing.
-              model,max_tokens:maxTokens+12000,system:system+"\n\nReply with JSON only.",messages:[{role:"user",content:user}],
+              model,max_tokens:maxTokens+12000,system:system+"\n\nReply with JSON only.",messages:[{role:"user",content:ctx.images?.length?[...ctx.images.map(x=>({type:"image",source:{type:"base64",media_type:x.type,data:x.data}})),{type:"text",text:user}]:user}],
               output_config:{effort:tier==="writer"?"medium":"low"},
             };
             // Long articles with thinking can take Gemini over 2.5 minutes; NEWSROOM_TIMEOUT_MS overrides.

@@ -27,9 +27,10 @@ import { humanLens } from "../../src/lib/editorial";
 import { countWords, uniqueSlug, type NewsroomArticle, type NewsroomCopy, type RoleNote } from "../../src/lib/newsroom-types";
 import { loadAttempts, recordAttempt, releaseAttempt, triesToday, MAX_TRIES_PER_DAY } from "./attempts";
 import { cannedModels, illustrate, liveModels, type Models } from "./models";
+import { findPhoto } from "./photo";
 import { LINKS, loadGlossary } from "./library";
-import { pickBrief, pickEvents, type Skip } from "./pick";
-import { loadResearchLog, NOT_AN_EVENT, researchEvent, saveResearchLog } from "./research";
+import { pickBrief, pickEvents, researchable, type Skip } from "./pick";
+import { loadResearchLog, NOT_AN_EVENT, primaryPages, researchEvent, saveResearchLog } from "./research";
 import { writeDraftsPreview } from "./preview";
 import type { Story } from "../../src/lib/news-engine";
 import { copyEditor, pageDesigner, reporter, seoEditor, standardsEditor, standardsRewrite, translator, useDirectives, type Event, type Seo, type SeoCopy } from "./roles";
@@ -146,6 +147,13 @@ async function writeOne(m: Models, store: Store, e: Event): Promise<"published" 
   roles.push(design.note);
 
   const cover = design.value.cover;
+  // A photo of the story's own subject, or none: then the story runs on its words. Never holds up a story.
+  if (!DRY && design.value.photo && env("NEWSROOM_PHOTOS") !== "off" && !m.failure) {
+    const { found, note } = await findPhoto(m, { id: e.id, headline: copy.value.headline, news: copy.value.news }, design.value.photo, store.photosUsed());
+    if (found) cover.art = { ...(await store.savePhoto(e.id, found.big, found.small)), ...found.art };
+    design.note.notes.push(note.slice(0, 200));
+    log(`  designer: ${note}`);
+  }
   const imageModel = env("GEMINI_IMAGE_MODEL");
   if (!DRY && design.value.illustration && imageModel && env("GEMINI_API_KEY")) {
     await store.ensureImages();
@@ -231,8 +239,9 @@ async function main() {
   }
   await loadGlossary();
   const directives = await loadDirectives();
+  if (DRY) directives.newsrooms = "write"; // the fixture desk also covers the path for other newsrooms' reports
   useDirectives(directives);
-  log(`Directives (${directives.from}): target ${directives.target.min}-${directives.target.max} a day; focus ${directives.focus.map(t => t.label).join("; ") || "none"}; ${directives.banned.length} banned topic(s) on top of the house rules; morning brief ${directives.brief.on ? `${directives.brief.fromHour}:00-${directives.brief.toHour}:00 Toronto` : "off"}`);
+  log(`Directives (${directives.from}): target ${directives.target.min}-${directives.target.max} a day; other newsrooms: ${directives.newsrooms === "check" ? "check only" : "also write"}; focus ${directives.focus.map(t => t.label).join("; ") || "none"}; ${directives.banned.length} banned topic(s) on top of the house rules; morning brief ${directives.brief.on ? `${directives.brief.fromHour}:00-${directives.brief.toHour}:00 Toronto` : "off"}`);
   for (const w of directives.warnings) log(`::warning title=Newsroom directives::${w}`);
   const store = await openStore(STORE);
 
@@ -262,6 +271,8 @@ async function main() {
     // Newest first wins: the latest lone-source article per outlet (pick.ts caps one per outlet in 72 h).
     loneOutlets: new Map([...store.index.items].filter(i => !i.id.startsWith("brief-") && i.outlets.length === 1)
       .sort((a, b) => a.createdAt.localeCompare(b.createdAt)).map(i => [i.outlets[0], i.createdAt] as const)),
+    recentOfficial: [...store.index.items].filter(i => i.official && !i.id.startsWith("brief-"))
+      .sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 10).map(i => i.outlets),
   };
   let { events, skipped } = pickEvents(stories, seen, Date.now(), directives);
   log(`store: ${STORE} (${store.index.items.length} published, ${store.rejected.length} on record as turned down)`);
@@ -277,8 +288,8 @@ async function main() {
   }
   for (const s of skipped.slice(0, 12)) log(`skip ${s.id}: ${s.why} — ${s.title}`);
   if (events.length === 0) {
-    const thin = skipped.filter(s => s.why.startsWith("too little reporting")).length;
-    log(`No new events to write.${thin ? ` ${thin} event(s) had too little reporting even after gathering other outlets.` : ""}`);
+    const thin = skipped.filter(s => s.why.startsWith("too little reporting")).length, waiting = skipped.filter(s => s.why.startsWith("waiting")).length;
+    log(`No new events to write.${thin ? ` ${thin} event(s) had too little reporting even after gathering other outlets.` : ""}${waiting ? ` ${waiting} reported only by other newsrooms, no official source yet.` : ""}`);
     return finish(models);
   }
 
@@ -309,7 +320,7 @@ async function main() {
 }
 
 /**
- * Research up to `want` thin events (Canadian and focus-topic events first) within the per-run and daily caps.
+ * Research up to `want` events, thin ones and those only other newsrooms report (Canadian and focus-topic events first) within the per-run and daily caps.
  * Returns the cited pages per event id. Spend is added to this run's budget.
  */
 async function researchThin(m: Models, skipped: Skip[], d: Directives, today: string, want: number): Promise<Map<string, Story[]>> {
@@ -327,7 +338,7 @@ async function researchThin(m: Models, skipped: Skip[], d: Directives, today: st
   if (room <= 0) { log(`Web research: paced (${book.count} of ${daily} used; ${paced} allowed by this hour UTC).`); return out; }
   const score = (s: Story) => (s.region === "canada" ? 2 : 0) + (focusHits(`${s.title} ${s.summary ?? ""}`, d).length ? 1 : 0);
   const thin = skipped
-    .filter(s => s.lead && s.why.startsWith("too little reporting") && !book.at[s.id] && !NOT_AN_EVENT.test(s.title))
+    .filter(s => researchable(s) && !book.at[s.id] && !NOT_AN_EVENT.test(s.title))
     .map((s, i) => ({ s, i, score: score(s.lead!) }))
     .sort((a, b) => b.score - a.score || a.i - b.i)
     .slice(0, room)
@@ -342,7 +353,9 @@ async function researchThin(m: Models, skipped: Skip[], d: Directives, today: st
     m.usage.calls++; m.usage.inTokens += r.inTokens; m.usage.outTokens += r.outTokens;
     if (m.usage.usd != null) m.usage.usd += r.usd;
     log(`Web research ▸ ${s.id}: ${s.title} — ${r.note} (≈$${r.usd.toFixed(3)})`);
-    if (r.stories.length) out.set(s.id, r.stories);
+    const pages = d.newsrooms === "check" ? primaryPages(r.stories, s.lead!) : r.stories;
+    if (r.stories.length && !pages.length) log(`  no official page among them: still waiting`);
+    if (pages.length) out.set(s.id, pages);
   }
   return out;
 }

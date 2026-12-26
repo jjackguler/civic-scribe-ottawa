@@ -115,13 +115,12 @@
 
 /* Headings and small headlines */
 .masthead-serif, .ed-display, .lab-h, .yl-title, .lab-word, .lk-side > .lk-h, .lk-head .lk-h, .lk-two .lk-h { font-family: var(--font-masthead); font-weight: 780; letter-spacing: -.012em; line-height: 1.04; }
-.hl, .hl-sm, .lk-h:not(:has(.wt)), .ed .five h3, .ed .tell h3, .ed .desks .q, .article-body h2, .prose-mw h2, .lab-card h3 { font-family: var(--font-ink); font-weight: 680; font-stretch: 86%; letter-spacing: -.008em; line-height: 1.14; }
-.ed .five h3 { font-size: 18.5px; line-height: 1.2; }
+.hl, .hl-sm, .lk-h:not(:has(.wt)), .ed .tell h3, .ed .desks .q, .article-body h2, .prose-mw h2, .lab-card h3 { font-family: var(--font-ink); font-weight: 680; font-stretch: 86%; letter-spacing: -.008em; line-height: 1.14; }
 .ed .title { font-family: var(--font-poster); letter-spacing: -.02em; }
 .ed .dc { font-family: var(--font-grid); font-size: 4.1em; line-height: .86; padding: .02em .1em 0 0; }
 /* Numbers are counted by machines: always in cells. */
-.ed .huge, .lk-huge, .lk-numb .lk-huge, .ed .lead .num1, .ed .nf .n, .cv-hang figcaption b, .cv-led b, .cv-door text, .lab-huge { font-family: var(--font-grid); letter-spacing: -.02em; font-weight: 400; }
-.lk-numb .lk-huge { font-size: clamp(76px, min(21vw, 64vw / var(--n)), 300px); line-height: .9; } .ed .lead .num1 { font-size: clamp(110px, min(20vw, 82vw / var(--n)), 300px); line-height: .9; }
+.ed .huge, .lk-huge, .lk-numb .lk-huge, .ed .nf .n, .cv-hang figcaption b, .cv-led b, .cv-door text, .lab-huge { font-family: var(--font-grid); letter-spacing: -.02em; font-weight: 400; }
+.lk-numb .lk-huge { font-size: clamp(76px, min(21vw, 64vw / var(--n)), 300px); line-height: .9; }
 .ed .nf .n { font-size: min(24vw, 340px); } .ed .nf.sk .n, .ed .nf.is-row .n { font-size: min(9.6vw, 134px); line-height: 1; }
 .cv-hang figcaption b { font-size: clamp(24px, 2.4vw, 36px); line-height: 1.02; } .cv-hang.is-2 figcaption b { font-size: clamp(54px, 7vw, 104px); line-height: .98; }
 .lab-huge { font-size: clamp(6.4rem, 18vw, 15rem); line-height: .86; } .lab-huge small { font-family: var(--font-poster); }

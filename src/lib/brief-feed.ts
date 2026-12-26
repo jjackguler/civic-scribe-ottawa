@@ -133,7 +133,9 @@ export function newsroomBrief(a: NewsroomSummary, locale: Locale): Brief {
     // The summary index contains outlet names, not URLs. Never invent source links.
     sources: [],
     // A summary of other outlets' reporting, not reporting of our own.
-    aiLabel: locale === "fr" ? "Résumé de la rédaction, rédigé avec l'IA, de reportages d'autres médias" : "Newsroom summary of other outlets' reporting, written with AI",
+    aiLabel: a.official
+      ? (locale === "fr" ? "Résumé de la rédaction, rédigé avec l'IA, d'une annonce officielle" : "Newsroom summary of an official announcement, written with AI")
+      : locale === "fr" ? "Résumé de la rédaction, rédigé avec l'IA, de reportages d'autres médias" : "Newsroom summary of other outlets' reporting, written with AI",
   };
 }
 

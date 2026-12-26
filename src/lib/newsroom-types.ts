@@ -76,12 +76,51 @@ export type Cover = {
   fr: CoverText;
   /** Optional AI illustration (abstract, never a real person), path inside the store. Always labelled. */
   illustration?: { path: string; alt: Bi; model: string };
+  /** A photo of the story's own subject (scripts/newsroom/photo.ts) or a picture made for it. */
+  art?: StoryArt;
+  /** The announcement's own words, set large when the story has no picture. Only in the language they were written in. */
+  quote?: { en?: CoverQuote; fr?: CoverQuote };
 };
 
+/** One sentence of the announcement, letter for letter (scripts/newsroom/quote.ts), with the phrase the pencil marks. */
+export type CoverQuote = {
+  text: string;
+  /** Is in `text` exactly once. A phrase with a number gets a ring, any other a line under it. */
+  mark?: string;
+  outlet: string;
+  url: string;
+  /** When the announcement came out. */
+  at: string;
+};
+
+/** A picture kept in the store with its credit. `license` is empty when we made it ourselves. */
+export type StoryArt = {
+  /** Paths inside the store: about 1280 and 500 pixels wide. */
+  file: string;
+  small: string;
+  alt: Bi;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  /** The photo's own page. */
+  page: string;
+};
+
+/** Before the names of the sources: an official release was announced, a report was reported. */
+export const creditWord = (s: { official?: boolean }, locale: "en" | "fr") => (s.official ? (locale === "fr" ? "Annoncé par" : "Announced by") : locale === "fr" ? "D'après" : "Reported by");
+
 /** Sections of the article, in reading order. Headings are ours (fixed), not the model's. */
-export type SectionKind = "news" | "known" | "matters" | "background";
+/**
+ * How a story is built (26 Dec 2026), after reading how news agencies, Axios, BetaKit and The Logic build a short one:
+ * the news, why it matters straight after it, the details, the other side, what happens next. "known" is the older
+ * shape (before that day) and stays for the stories that have it.
+ */
+export type SectionKind = "news" | "matters" | "details" | "known" | "limits" | "background" | "next";
 export const SECTION_HEADING: Record<SectionKind, Bi> = {
   news: { en: "", fr: "" },
+  details: { en: "The details", fr: "En détail" },
+  limits: { en: "The other side", fr: "L'autre côté" },
+  next: { en: "What happens next", fr: "La suite" },
   known: { en: "What we know, and what we don't", fr: "Ce qu'on sait, et ce qu'on ignore" },
   matters: { en: "Why it matters", fr: "Pourquoi c'est important" },
   background: { en: "Background", fr: "Contexte" },

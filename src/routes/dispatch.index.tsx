@@ -19,10 +19,10 @@ export const Route = createFileRoute("/dispatch/")({
   },
   head: ({ match }) =>
     seoHead(match, {
-      title: { en: `Newsroom summaries: what other outlets reported — ${SITE.name}`, fr: `Résumés de la rédaction : ce que d'autres médias ont rapporté — ${SITE.name}` },
+      title: { en: `Newsroom summaries: what was announced and reported — ${SITE.name}`, fr: `Résumés de la rédaction : ce qui a été annoncé et rapporté — ${SITE.name}` },
       description: {
-        en: "AI-assisted summaries of AI stories that other outlets reported first: what's confirmed, what's claimed, what's still unknown, and why it matters to people. The reporting is theirs, and every source is linked.",
-        fr: "Des résumés, rédigés avec l'IA, de nouvelles en IA que d'autres médias ont rapportées en premier : ce qui est confirmé, ce qui est affirmé, ce qu'on ignore encore et pourquoi c'est important. Le reportage est le leur, et chaque source est en lien.",
+        en: "AI-assisted summaries of AI news that companies and governments announced or other outlets reported first: what's confirmed, what's claimed, what's still unknown, and why it matters to people. The news is theirs, and every source is linked.",
+        fr: "Des résumés, rédigés avec l'IA, de nouvelles en IA que des entreprises et des gouvernements ont annoncées ou que d'autres médias ont rapportées en premier : ce qui est confirmé, ce qui est affirmé, ce qu'on ignore encore et pourquoi c'est important. La nouvelle est la leur, et chaque source est en lien.",
       },
     }),
   component: DispatchIndex,

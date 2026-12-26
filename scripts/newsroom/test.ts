@@ -4,6 +4,7 @@
  *
  *   npx tsx scripts/newsroom/test.ts
  */
+import { linesFrom, markIn, quoteFrom } from "./quote";
 import assert from "node:assert/strict";
 import { killedIds, slugify, uniqueSlug, isKilled } from "../../src/lib/newsroom-types";
 import { factGuard, overlapProblems, OWN_REPORTING } from "./guard";
@@ -17,12 +18,13 @@ import { upsettingReasons } from "./upsetting";
 import { isWithdrawn } from "../../src/lib/withdrawn";
 import { isGone } from "../../src/lib/gone";
 import { clip, publishedWords, sourceText, briefPrompt, trimDraft, copyProblems, fitDraft, fallbackCover, standardsEditor, standardsRewrite, type Event } from "./roles";
-import { cannedModels } from "./models";
+import { cannedModels, type CallCtx, type Models } from "./models";
+import { findPhoto, licenseOk, readOrder, usable } from "./photo";
 import { toRaw } from "./shape";
 import { DEFAULT_DIRECTIVES, parseDirectives, directivesPrompt, matchesTopic, bannedBy, targetRoom, torontoClock, loadDirectives } from "./directives";
-import { pickBrief, pickEvents, splitForReporting } from "./pick";
+import { ADVISORY, pickBrief, pickEvents, PROMO, researchable, sameRelease, splitForReporting } from "./pick";
 import { parseJson } from "./models";
-import { citedPassages, NOT_AN_EVENT, passagesToStories, researchEvent, SEARCH_USD } from "./research";
+import { citedPassages, isPrimary, NOT_AN_EVENT, passagesToStories, primaryPages, researchEvent, SEARCH_USD } from "./research";
 import { enrichOfficial, extractText, officialCandidates, onOwnSite, robotsAllows } from "./fulltext";
 import type { DispatchSource } from "../../src/lib/dispatch-types";
 import type { Story } from "../../src/lib/news-engine";
@@ -205,6 +207,26 @@ test("fitDraft gives a lone outlet's marker back to a paragraph that lost it, ne
   const many = fitDraft(trimBase([P, "No marker here."]), two);
   assert.equal(many.sections[0].paras[1], "No marker here.");
 });
+test("the announcement's own words: whole sentences, letter for letter, never a person's, an advert's or a wire's, never on a sad story", () => {
+  const src = (over = {}) => ({ key: "s1", outlet: "OpenAI", title: "A joint statement", url: "https://openai.com/index/a", publishedAt: "2026-12-05T10:00:00.000Z", storyId: "a", official: true, lang: "en" as const, ...over });
+  const text = "The weaknesses are in the underlying mathematics and have always existed. We reported them to the government on Dec. 2 and waited.\nThese weaknesses are unrelated to earlier papers about lattices.\n“Canada is one of the go-to places today. It has a long history on the global stage. Toronto will get 100 jobs next year.”\nThe most powerful model yet runs 40 percent faster on phones. The matched test used 6,189 clips from Jan. 4 to Mar. 9 in two rounds. The report stops in the middle of a sent";
+  const lines = linesFrom([src()], [text]);
+  assert.deepEqual(lines.map(l => l.text), ["The weaknesses are in the underlying mathematics and have always existed.", "The matched test used 6,189 clips from Jan. 4 to Mar. 9 in two rounds."]);
+  assert.ok(lines.every(l => text.includes(l.text)));
+  assert.equal(linesFrom([src({ outlet: "Newswire.ca", url: "https://www.newswire.ca/a" })], [text]).length, 0, "a wire does not say whose words these are");
+  assert.equal(linesFrom([src({ official: false })], [text]).length, 0);
+  assert.equal(linesFrom([src({ url: "https://openai.com/business/customer-stories/a" })], [text]).length, 0);
+  assert.equal(linesFrom([src()], [text], "OpenAI adds warnings for users fixated on violence").length, 0);
+  assert.deepEqual(quoteFrom(lines, 1, "always existed"), { en: { text: lines[0].text, mark: "always existed", outlet: "OpenAI", url: "https://openai.com/index/a", at: "2026-12-05T10:00:00.000Z" } });
+  for (const bad of [0, 3, "1", null, 1.5]) assert.equal(quoteFrom(lines, bad, "always"), undefined);
+  assert.equal(quoteFrom(lines, 1, "never existed")!.en!.mark, undefined, "a phrase that is not there is not marked");
+  assert.equal(quoteFrom(lines, 2, "189 clips")!.en!.mark, undefined, "never half a number");
+  assert.equal(markIn("The team of Ada Lovelace built 3 engines.", "Ada Lovelace"), undefined, "never a person's name");
+  assert.equal(markIn("The English prompt produced text in Tamil script.", "Tamil script"), "Tamil script");
+  assert.equal(linesFrom([src()], [`${"A long line about the plain facts of a test ".repeat(3)}ends here.`]).length, 0, "too long to be large on a calm page");
+  assert.ok(quoteFrom(linesFrom([src({ lang: "fr" })], ["Le programme prévoit des contributions pouvant aller jusqu’à 200 millions de dollars."]), 1, "200 millions")!.fr);
+});
+
 test("the fallback cover has a topic motif and a short line under the big word", () => {
   const d = trimBase([P, P, P, P, P, P]);
   const c = fallbackCover({ ...TRIM_EVENT, topic: "agents" }, { ...d, thirty: ["Northwind Labs released Aurora-2 for Canadian schools [s1]."] }, d);
@@ -315,6 +337,13 @@ test("missing fields are named", () => {
   const r = shapeDraft({ headline: "Northwind releases Aurora-2", news: "Northwind released a model." } as never, [], []);
   assert.ok(typeof r === "string" && r.startsWith("missing fields:") && r.includes("thirty") && r.includes("matters"), String(r));
 });
+test("a story is built news, why it matters, details, other side, what's next, whatever order the model replies in", () => {
+  const src = [{ key: "s1", outlet: "Northwind Labs", title: "Northwind releases Aurora-2", url: "https://example.org", publishedAt: "2026-12-26T12:00:00Z", storyId: "x", official: true, lang: "en" as const }];
+  const d = shapeDraft({ headline: "Northwind releases Aurora-2 for English and French", news: "Northwind released a model.", thirty: ["a", "b", "c"], matters: "It runs on a laptop.", claimed: [{ text: "Northwind says it runs on a laptop.", by: "Northwind Labs", src: ["s1"] }], plain: ["Plain [s1]."],
+    article: { next: ["Next [s1]."], limits: ["Limits [s1]."], details: ["Details [s1]."], news: ["News [s1]."], matters: ["Why [s1]."] } }, src, []);
+  assert.ok(typeof d !== "string", String(d));
+  assert.deepEqual(d.sections.map(s => s.kind), ["news", "matters", "details", "limits", "next"]);
+});
 test("a rewrite with the sections at the top level and no thirty keeps the draft's other fields", () => {
   const before = { headline: "Northwind releases Aurora-2 for English and French", news: "Northwind released a model.", thirty: ["a", "b", "c"], matters: "It runs on a laptop.", article: { news: ["Old paragraph [s1]"] } };
   const m = mergeRewrite({ headline: "Northwind releases Aurora-2", news: ["New paragraph [s1]"], known: ["Known [s2]"], matters: ["Why [s1]"] } as never, before as never) as Record<string, unknown>;
@@ -395,6 +424,8 @@ test("a surname ending in -ly is a name, not an adverb (Connolly, Reilly)", () =
 console.log("owner's directives (newsroom/DIRECTIVES.md)");
 // Read as it will stand once any temporary target has ended, so the checks below stay true during one.
 const DIR = await loadDirectives(undefined, new Date("2100-01-01T00:00Z"));
+/** The same file with other newsrooms' reports allowed as stories ("also write"): the older picking rules. */
+const ALSO = { ...DIR, newsrooms: "write" as const };
 const DIR_NOW = await loadDirectives();
 test("the repository's directives file reads cleanly", () => {
   assert.equal(DIR.from, "newsroom/DIRECTIVES.md");
@@ -460,7 +491,7 @@ const LONG = (s: string) => `${s} `.repeat(Math.ceil(320 / (s.length + 1))).trim
 test("a thin single report gathers another outlet's report of the same event before giving up", () => {
   const a = story({ id: "g1", source: "Maple Tech Review", title: "Ottawa opens a compute fund for startups", summary: LONG("The federal compute fund gives Canadian startups cheaper access to sovereign GPU capacity, the department said on Monday.") });
   const b = story({ id: "g2", source: "Lakeshore Tribune", title: "Federal program offers startups cheaper GPU time", summary: LONG("Canadian startups can apply to the federal compute fund for sovereign GPU capacity at lower prices, the department said.") });
-  const { events, skipped } = pickEvents([a, b], SEEN(), NOW, DIR);
+  const { events, skipped } = pickEvents([a, b], SEEN(), NOW, ALSO);
   assert.equal(events.length, 1, JSON.stringify(skipped));
   assert.deepEqual(events[0].sources.map(s => s.outlet).sort(), ["Lakeshore Tribune", "Maple Tech Review"]);
   assert.equal(events[0].gathered, 1);
@@ -470,7 +501,7 @@ test("a press release that only mentions AI in passing is not written up; one ab
   const body = LONG("Englobe completed its purchase of Obsidian Engineering, adding 400 engineers in Calgary and Edmonton to its geotechnical practice");
   const off = story({ id: "nw1", source: "Newswire.ca", sourceId: "newswire-ca", kind: "lab", lab: true, title: "Englobe completes purchase of Obsidian Engineering", summary: `${body} The firm also uses AI tools.` });
   const on = story({ id: "nw2", source: "Newswire.ca", sourceId: "newswire-ca", kind: "lab", lab: true, title: "Calgary firm opens an AI lab for pipeline inspection", summary: body });
-  const { events, skipped } = pickEvents([off, on], SEEN(), NOW, DIR);
+  const { events, skipped } = pickEvents([off, on], SEEN(), NOW, ALSO);
   assert.equal(events.length, 0);
   assert.match(skipped.find(s => s.id === "nw1")!.why, /not about AI/);
   // The AI story gets past the topic gate (it is held back only because one short release cannot carry an article).
@@ -479,7 +510,7 @@ test("a press release that only mentions AI in passing is not written up; one ab
 test("a thin report with no other outlet on the same event is still skipped, and says so", () => {
   const a = story({ id: "t1", source: "Maple Tech Review", title: "Northwind adds a French voice to its assistant", summary: "Northwind added a French voice to its assistant on Tuesday." });
   const c = story({ id: "t2", source: "Lakeshore Tribune", title: "Port of Halifax tests sorting robots", summary: "The port tests robots." });
-  const { events, skipped } = pickEvents([a, c], SEEN(), NOW, DIR);
+  const { events, skipped } = pickEvents([a, c], SEEN(), NOW, ALSO);
   assert.equal(events.length, 0);
   assert.match(skipped.find(s => s.id === "t1")!.why, /no other outlet found; needs 450/);
 });
@@ -503,17 +534,107 @@ test("an official release's long programme names need 12 shared words, other out
   assert.deepEqual(overlapProblems(d, [{ outlet: "Government of Canada", official: true, text: release }]), []);
   assert.equal(overlapProblems(d, [{ outlet: "Maple Tech Review", text: release }]).length, 1);
 });
-test("one lone announcement per lab in 72 hours, and one per run", () => {
+test("one lone announcement per lab in its rest time (Hugging Face: 72 hours), and one per run", () => {
   const body = `${LONG("Hugging Face released a new open dataset for robot training, with code and a model card, on its blog today.")} ${LONG("The dataset has thousands of short clips, a licence for research and commercial use, and a leaderboard for teams.")}`;
   const a = story({ id: "hf1", source: "Hugging Face", lab: true, title: "Hugging Face releases a robot dataset", summary: body });
   const b = story({ id: "hf2", source: "Hugging Face", lab: true, title: "Hugging Face ships a fine-tuning recipe for parsers", summary: body.replace("robot training", "document parsing") });
-  const fresh = pickEvents([a, b], SEEN(), NOW, DIR);
+  const fresh = pickEvents([a, b], SEEN(), NOW, ALSO);
   assert.equal(fresh.events.length, 1, JSON.stringify(fresh.skipped));
   assert.match(fresh.skipped.find(s => s.id === "hf2")?.why ?? "", /already had its own announcement/);
-  const recent = pickEvents([a], { ...SEEN(), loneOutlets: new Map([["Hugging Face", hAgo(20)]]) }, NOW, DIR);
+  const recent = pickEvents([a], { ...SEEN(), loneOutlets: new Map([["Hugging Face", hAgo(20)]]) }, NOW, ALSO);
   assert.equal(recent.events.length, 0);
-  const old = pickEvents([a], { ...SEEN(), loneOutlets: new Map([["Hugging Face", hAgo(80)]]) }, NOW, DIR);
+  const old = pickEvents([a], { ...SEEN(), loneOutlets: new Map([["Hugging Face", hAgo(80)]]) }, NOW, ALSO);
   assert.equal(old.events.length, 1);
+});
+console.log("official first (26 Dec 2026)");
+const PAGE_TEXT = (s: string) => `${LONG(s)} ${LONG(`${s} The company gives the price, the date and the limits.`)} ${LONG(`It says who can use it and where. ${s}`)}`;
+const lab = (p: Partial<Story> & Pick<Story, "id" | "title" | "summary" | "source">) => story({ kind: "lab", lab: true, ...p });
+test("the owner's file says other newsrooms are a check only, and the setting is read both ways", () => {
+  assert.equal(DIR.newsrooms, "check");
+  assert.equal(parseDirectives("## Sources\n- other newsrooms: also write").newsrooms, "write");
+  const odd = parseDirectives("## Sources\n- other newsrooms: sometimes");
+  assert.equal(odd.newsrooms, "check");
+  assert.ok(odd.warnings.some(w => /other newsrooms/.test(w)));
+});
+test("an event only other newsrooms report is not written up: it waits for its document", () => {
+  const a = story({ id: "k1", source: "The Decoder", sourceId: "decoder", title: "Northwind robots sort parcels in Halifax", summary: PAGE_TEXT("Northwind robots sort parcels in Halifax at night.") });
+  const b = story({ id: "k2", source: "TechCrunch", sourceId: "techcrunch", title: "Northwind robots now sort Halifax parcels", summary: PAGE_TEXT("The Northwind robots sort parcels in a Halifax depot.") });
+  const r = pickEvents([a, b], SEEN(), NOW, DIR);
+  assert.equal(r.events.length, 0);
+  const w = r.skipped.find(s => /waiting for an official source/.test(s.why));
+  assert.ok(w && researchable(w), JSON.stringify(r.skipped));
+  // Research finds the company's own page: now it can be written, from that page.
+  const found = primaryPages([
+    story({ id: "web-1", source: "northwind.com", link: "https://www.northwind.com/news/halifax", title: "Halifax depot", summary: PAGE_TEXT("Northwind opened a parcel depot in Halifax with 12 robots.") }),
+    story({ id: "web-2", source: "somefarm.example", link: "https://somefarm.example/x", title: "Robots!", summary: PAGE_TEXT("Robots take over Halifax.") }),
+  ], w!.lead!);
+  assert.deepEqual(found.map(p => p.id), ["web-1"]);
+  const after = pickEvents([a, b], SEEN(), NOW, DIR, new Map([[w!.id, found]]));
+  assert.equal(after.events.length, 1, JSON.stringify(after.skipped));
+  assert.equal(after.events[0].sources[0].official, true);
+  assert.equal(after.events[0].researched, 1);
+  assert.equal(pickEvents([a, b], SEEN(), NOW, DIR, new Map([[w!.id, found.map(p => ({ ...p, lab: false }))]])).events.length, 0);
+});
+test("the party's own page is the first source, and a newsroom's report of the event joins as the check", () => {
+  const own = lab({ id: "p1", source: "OpenAI", sourceId: "openai", title: "Opening an OpenAI office in Canada", summary: PAGE_TEXT("OpenAI is opening an office in Toronto and hiring there.") });
+  const report = story({ id: "p2", source: "Global News", sourceId: "global-tech", publishedAt: hAgo(5), title: "OpenAI to open Toronto office, hire dozens in Canada", summary: LONG("OpenAI will open an office in Toronto, and expects about 100 staff there, an official said.") });
+  const other = story({ id: "p3", source: "The Verge", sourceId: "verge", title: "OpenAI's video app gets a new editor", summary: LONG("OpenAI gave its video app an editor with layers and captions.") });
+  const { events, skipped } = pickEvents([report, other, own], SEEN(), NOW, DIR);
+  assert.equal(events.length, 1, JSON.stringify(skipped));
+  assert.deepEqual(events[0].sources.map(s => s.outlet), ["OpenAI", "Global News"]);
+  assert.equal(events[0].id, "p1");
+});
+test("a party whose own page could not be read is not written up from the others' reports", () => {
+  const own = lab({ id: "u1", source: "Meta", sourceId: "meta", title: "Introducing Muse Network for shared projects", summary: "Muse Network is here." });
+  const report = story({ id: "u2", source: "TechCrunch", sourceId: "techcrunch", title: "Meta introduces Muse Network for shared projects", summary: PAGE_TEXT("Muse Network links the assistants of several people on shared projects.") });
+  const { events, skipped } = pickEvents([own, report], SEEN(), NOW, DIR);
+  assert.equal(events.length, 0);
+  assert.match(skipped.find(s => s.id === "u1")!.why, /own page gave/);
+});
+test("no party fills the page: a day's rest for a lab, and at most 3 of our last 10 official pieces", () => {
+  const own = lab({ id: "q1", source: "OpenAI", sourceId: "openai", title: "OpenAI adds a Swahili voice to ChatGPT", summary: PAGE_TEXT("ChatGPT gets a Swahili voice that schools can use.") });
+  assert.equal(pickEvents([own], { ...SEEN(), loneOutlets: new Map([["OpenAI", hAgo(10)]]) }, NOW, DIR).events.length, 0);
+  assert.equal(pickEvents([own], { ...SEEN(), loneOutlets: new Map([["OpenAI", hAgo(22)]]) }, NOW, DIR).events.length, 1);
+  const full = pickEvents([own], { ...SEEN(), recentOfficial: [["OpenAI"], ["Apple"], ["OpenAI"], ["Meta"], ["OpenAI"]] }, NOW, DIR);
+  assert.equal(full.events.length, 0);
+  assert.match(full.skipped[0].why, /3 of our last 5/);
+});
+test("paid notices, advisories and customer stories are not news; wires come after the companies", () => {
+  for (const t of ["Global Forex Awards Announces Latin America Winner: Futurionex", "Peterson Technology Partners Named a 2027 Best Workplace", "BGI Scientists Shine Brightly in 2026 Highly Cited Researchers List", "AI in Farming Market to Reach $9 Billion by 2031"]) assert.ok(PROMO.test(t), t);
+  for (const t of ["Calgary firm opens an AI lab for pipeline inspection", "Canadian hospital group releases an open triage model"]) assert.ok(!PROMO.test(t), t);
+  for (const t of ["Government of Canada to make announcement on AI compute", "Minister Solomon to announce support for AI in London", "Le ministre Solomon fera une annonce sur l'IA"]) assert.ok(ADVISORY.test(t), t);
+  assert.ok(!ADVISORY.test("Canada advances to next phase of Quantum Champions Program"));
+  const wire = lab({ id: "x1", region: "canada", source: "GlobeNewswire", sourceId: "globenewswire-ai", title: "Calgary firm opens an AI lab for pipeline inspection", summary: PAGE_TEXT("A Calgary firm opened an AI lab that inspects pipelines.") });
+  const customer = lab({ id: "x2", source: "OpenAI", sourceId: "openai", link: "https://openai.com/business/customer-stories/hebbia", title: "Hebbia gets the right answer in fewer steps", summary: PAGE_TEXT("Hebbia uses GPT-6.3 for deal teams.") });
+  const own = lab({ id: "x3", source: "NVIDIA", sourceId: "nvidia", title: "NVIDIA releases an open robot model", summary: PAGE_TEXT("NVIDIA released an open model for robot arms.") });
+  const { events, skipped } = pickEvents([wire, customer, own], SEEN(), NOW, DIR);
+  assert.deepEqual(events.map(e => e.id), ["x3", "x1"], JSON.stringify(skipped));
+  assert.match(skipped.find(s => s.id === "x2")!.why, /customer story/);
+});
+test("the English and French texts of one government release are one event", () => {
+  const at = hAgo(20);
+  const en = story({ id: "e1", source: "Minister of AI and Digital Innovation", sourceId: "min-en", kind: "gov", gov: true, level: "federal", region: "canada", publishedAt: at, title: "Canada advances to next phase of Quantum Champions Program", summary: PAGE_TEXT("The government proposes 200 million dollars for quantum computing companies in phase 2 of the AI and quantum program.") });
+  const fr = story({ id: "f1", source: "Ministre de l'IA et de l'Innovation numérique", sourceId: "min-fr", lang: "fr", kind: "gov", gov: true, level: "federal", region: "canada", publishedAt: at, title: "Le Canada passe à la prochaine phase du Programme des champions canadiens du quantique", summary: PAGE_TEXT("Le gouvernement propose 200 millions de dollars pour les entreprises de l'informatique quantique, phase 2 du programme.") });
+  assert.ok(sameRelease(en, fr));
+  const { events, skipped } = pickEvents([fr, en], SEEN(), NOW, DIR);
+  assert.equal(events.length, 1, JSON.stringify(skipped));
+  assert.deepEqual(events[0].sources.map(s => s.lang).sort(), ["en", "fr"]);
+  assert.equal(pickEvents([fr, en], { ...SEEN(), storyIds: new Set(["f1"]) }, NOW, DIR).events.length, 0, "written from the French text: not again from the English one");
+});
+test("an official page is recognised by who runs it, never a newsroom or a content farm", () => {
+  const t = { title: "Telus pulls out of two planned Vancouver AI data centres" };
+  for (const u of ["https://www.telus.com/en/about/news/x", "https://www.canada.ca/en/x.html", "https://ised-isde.canada.ca/x", "https://openai.com/index/x", "https://arxiv.org/abs/2611.11861", "https://www.ontario.ca/x"]) assert.ok(isPrimary(u, t), u);
+  for (const u of ["https://www.cbc.ca/news/x", "https://the-decoder.com/x", "https://techcrunch.com/x", "https://factioz.com/x", "https://planned.example.com/x", "not a url"]) assert.ok(!isPrimary(u, t), u);
+});
+test("the new company press rooms are read: Atom dates and links, AI items only", () => {
+  const apple = NEWS_SOURCES.find(s => s.id === "apple-news")!, d = (h: number) => new Date(Date.now() - h * 3600_000).toISOString();
+  const xml = `<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom"><title>Apple Newsroom</title>
+    <entry><id>a</id><title>Apple expands Siri AI with 27.3 software updates</title><updated>${d(5)}</updated><link href="https://www.apple.com/newsroom/2026/12/siri/" rel="alternate"/><content type="html">Siri AI does more.</content></entry>
+    <entry><id>b</id><title>Watch the MLS Cup live on Apple TV</title><updated>${d(6)}</updated><link href="https://www.apple.com/newsroom/2026/12/mls/" rel="alternate"/><content type="html">Football.</content></entry></feed>`;
+  const got = parseFeed(xml, apple);
+  assert.deepEqual(got.map(s => [s.link, s.lab, s.source]), [["https://www.apple.com/newsroom/2026/12/siri/", true, "Apple"]]);
+  for (const id of ["nvidia", "apple-news", "microsoft", "meta"]) assert.equal(NEWS_SOURCES.find(s => s.id === id)?.kind, "lab", id);
+  for (const id of ["microsoft-ai", "venturebeat"]) assert.ok(!NEWS_SOURCES.some(s => s.id === id), `${id} is a dead feed`);
 });
 console.log("web research (research.ts)");
 const RESEARCH_CONTENT = [
@@ -554,14 +675,14 @@ test("aggregators and social media are never named as sources; lists and reviews
 });
 test("a thin event becomes writable with web research, and is marked as researched", () => {
   const lead = story({ id: "r1", region: "canada", source: "Lakeshore Tribune", title: "Northwind opens a Montreal research lab", summary: "Northwind opened a lab." });
-  const before = pickEvents([lead], SEEN(), NOW, DIR);
+  const before = pickEvents([lead], SEEN(), NOW, ALSO);
   assert.equal(before.events.length, 0);
   assert.equal(before.skipped[0].lead?.id, "r1");
   const found = [
     story({ id: "web-a", source: "Maple Tech Review", title: "Northwind lab in Montreal", summary: LONG("Northwind opened a research lab in Montreal with 40 researchers, the company said on Tuesday.") }),
     story({ id: "web-b", source: "northwind.example", title: "Our Montreal lab", summary: LONG("Our new Montreal lab will work on French-language models and hire 40 researchers this year.") }),
   ];
-  const after = pickEvents([lead], SEEN(), NOW, DIR, new Map([["r1", found]]));
+  const after = pickEvents([lead], SEEN(), NOW, ALSO, new Map([["r1", found]]));
   assert.equal(after.events.length, 1, JSON.stringify(after.skipped));
   assert.equal(after.events[0].researched, 2);
   assert.deepEqual(after.events[0].sources.map(s => s.outlet).sort(), ["Lakeshore Tribune", "Maple Tech Review", "northwind.example"]);
@@ -569,7 +690,7 @@ test("a thin event becomes writable with web research, and is marked as research
 test("web research that would break a house rule keeps the event off", () => {
   const lead = story({ id: "r2", source: "Lakeshore Tribune", title: "Northwind opens a Montreal research lab", summary: "Northwind opened a lab." });
   const found = [story({ id: "web-c", source: "Outlet Z", title: "Lab", summary: LONG("A worker was killed in a shooting at the Northwind lab in Montreal on Tuesday.") })];
-  const r = pickEvents([lead], SEEN(), NOW, DIR, new Map([["r2", found]]));
+  const r = pickEvents([lead], SEEN(), NOW, ALSO, new Map([["r2", found]]));
   assert.equal(r.events.length, 0);
   assert.match(r.skipped[0].why, /house rule|too little/);
 });
@@ -580,7 +701,7 @@ test("banned topics are skipped before any paid call; Canadian events come first
   const c2 = story({ id: "c2", region: "canada", source: "Outlet D", title: "Lumen AI tutoring pilot opens in Quebec, Montreal first", summary: LONG("The Lumen AI tutoring pilot opened in Quebec, starting in Montreal.") });
   const x1 = story({ id: "x1", source: "Outlet E", title: "Bitcoin miners pivot to Brightwater AI hosting", summary: LONG("Bitcoin miners are moving their sites to Brightwater AI hosting.") });
   const x2 = story({ id: "x2", source: "Outlet F", title: "Brightwater AI hosting draws bitcoin miners", summary: LONG("Bitcoin miners now rent Brightwater AI hosting space.") });
-  const { events, skipped } = pickEvents([w1, w2, c1, c2, x1, x2], SEEN(), NOW, DIR);
+  const { events, skipped } = pickEvents([w1, w2, c1, c2, x1, x2], SEEN(), NOW, ALSO);
   assert.deepEqual(events.map(e => e.region), ["canada", "world"], JSON.stringify(events.map(e => e.id)));
   assert.ok(skipped.some(s => /banned topic \(Crypto/.test(s.why)), JSON.stringify(skipped));
 });
@@ -673,6 +794,7 @@ test("robots.txt is obeyed: our group, else *, longest rule wins", () => {
   assert.equal(robotsAllows("User-agent: *\nDisallow: /*.pdf$", "/a.pdf"), false);
   assert.equal(robotsAllows("", "/anything"), true);
 });
+const CLOCK = Date.parse("2026-11-16T12:00:00Z");
 const official = (p: Partial<Story>): Story => story({ id: "o1", title: "OpenAI releases Model-9 for schools", summary: "Model-9 is here.", source: "OpenAI", sourceId: "openai", link: "https://openai.com/index/model-9/", kind: "lab", lab: true, ...p });
 test("only first-party pages on the source's own site are candidates; third-party reporting never is", () => {
   assert.deepEqual(officialCandidates([official({})]).map(s => s.id), ["o1"]);
@@ -719,7 +841,7 @@ const asyncTests: [string, () => Promise<void>][] = [
       return new Response(PAGE.replace("</article>", `<p>${"The company says the tool is free for schools. ".repeat(12)}</p></article>`), { status: 200, headers: { "content-type": "text/html" } }); };
     const blocked = [1, 2, 3].map(i => official({ id: `b${i}`, link: `https://openai.com/index/m${i}/`, publishedAt: `2026-11-16T0${i}:00:00Z` }));
     const wire = official({ id: "w1", source: "GlobeNewswire", sourceId: "globenewswire-ai", link: "https://www.globenewswire.com/news-release/2026/11/16/1/0/en/x.html", publishedAt: "2026-11-15T00:00:00Z" });
-    assert.equal(await enrichOfficial([...blocked, wire], { fetch: fake, max: 2 }), 1);
+    assert.equal(await enrichOfficial([...blocked, wire], { fetch: fake, max: 2, now: CLOCK }), 1);
     assert.equal(calls.filter(u => u.includes("openai.com/index")).length, 1);
   }],
   ["robots.txt that disallows, or can't be read, means no fetch", async () => {
@@ -762,6 +884,34 @@ const asyncTests: [string, () => Promise<void>][] = [
     const fake = async (u: string) => { if (u.endsWith("/robots.txt")) return new Response("", { status: 404 }); pages++; throw new Error("ECONNRESET"); };
     assert.equal(await enrichOfficial(many, { fetch: fake, max: 2 }), 0);
     assert.equal(pages, 2);
+  }],
+  ["a story's photo: only of its own subject, only under licences that fit a site with ads, captioned, never used twice", async () => {
+    for (const ok of ["CC0", "Public domain", "CC BY 4.0", "CC BY-SA 3.0", "CC BY 3.0 us"]) assert(licenseOk(ok), ok);
+    for (const no of ["CC BY-NC 4.0", "CC BY-ND 2.0", "CC BY-NC-SA 3.0", "GFDL", "Fair use", "All rights reserved", ""]) assert(!licenseOk(no), no);
+    const news = "OpenAI will open a Toronto office. Friend sells a pendant. The Perseverance rover drove on Mars.";
+    assert.deepEqual(readOrder({ search: ['Perseverance "rover"', 7, "x"], subject: "Perseverance rover" }, news), { search: ["Perseverance rover"], subject: "Perseverance rover" });
+    // The photo the owner turned down: a town, or a building the story never names, is not its subject.
+    for (const subject of ["Toronto", "Toronto office", "downtown Toronto", "Toronto skyline", "Brookfield Place", "data center", "", "Curiosity rover"]) assert.equal(readOrder({ search: ["toronto"], subject }, news), null, subject);
+    assert.equal(readOrder(null, news), null);
+    const file = (n: string, o: { license?: string; width?: number; height?: number; restrictions?: string; about?: string; artist?: string; host?: string } = {}) => ({ title: `File:${n}.jpg`, imageinfo: [{ width: o.width ?? 4000, height: o.height ?? 2500, mime: "image/jpeg", thumburl: `https://${o.host ?? "thumb.wikimedia.org"}/wikipedia/commons/thumb/a/ab/${n}.jpg/1280px-${n}.jpg?utm_source=x`, descriptionurl: `https://commons.wikimedia.org/wiki/File:${n}.jpg`,
+      extmetadata: { LicenseShortName: { value: o.license ?? "CC BY 4.0" }, LicenseUrl: { value: "http://creativecommons.org/licenses/by/4.0" }, Artist: { value: o.artist ?? '<a href="//x">Ana &amp; Co</a>' }, ImageDescription: { value: o.about ?? "NASA's Perseverance rover on Mars, 2021" }, Restrictions: { value: o.restrictions ?? "" } } }] });
+    const bad = [file("Nc", { license: "CC BY-NC 4.0" }), file("Small", { width: 900 }), file("Tall", { width: 2000, height: 3000 }), file("Marked", { restrictions: "trademarked" }), file("Person", { about: "Portrait of a man, Perseverance rover" }), file("Nude", { about: "Nude study, Perseverance rover" }), file("Nobody", { artist: "" }), file("Elsewhere", { host: "example.com" }), file("Other", { about: "Curiosity rover on Mars" }), file("Loose", { about: "A street in Toronto" })];
+    assert.deepEqual(usable([...bad, file("Good"), file("Used")], new Set(["https://commons.wikimedia.org/wiki/File:Used.jpg"]), "Perseverance rover").map(c => [c.title, c.author, c.licenseUrl, c.thumb(500)]),
+      [["Good", "Ana & Co", "https://creativecommons.org/licenses/by/4.0", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Good.jpg/500px-Good.jpg"]]);
+    const jpg = new Uint8Array(6000); jpg[0] = 0xff; jpg[1] = 0xd8;
+    const asked: string[] = [];
+    const web = (async (u: string) => { asked.push(String(u)); return String(u).includes("/w/api.php") ? Response.json({ query: { pages: [...bad, file("One"), file("Two")] } }) : new Response(jpg); }) as typeof fetch;
+    const eye = (answer: unknown) => { const seen: CallCtx[] = []; return { seen, m: { ...cannedModels({}), async json(_r: string, _t: string, _s: string, _u: string, ctx: CallCtx) { seen.push(ctx); return answer; } } as unknown as Models }; };
+    const story = { id: "s", headline: "H", news: "N" }, order = { search: ["perseverance rover"], subject: "Perseverance rover" };
+    const good = { pick: 2, same: true, shows_en: "NASA's Perseverance rover on Mars in 2021", shows_fr: "L'astromobile Perseverance de la NASA sur Mars en 2021" };
+    const yes = eye(good);
+    const got = await findPhoto(yes.m, story, order, new Set(), web);
+    assert.equal(got.found?.art.page, "https://commons.wikimedia.org/wiki/File:Two.jpg");
+    assert.deepEqual([got.found?.art.alt.fr, got.found?.art.license, yes.seen[0].images?.length], [good.shows_fr, "CC BY 4.0", 2]);
+    assert(asked.every(u => /^https:\/\/(commons|thumb)\.wikimedia\.org\//.test(u)));
+    for (const answer of [{ ...good, pick: 0 }, { ...good, pick: 9 }, { ...good, same: false }, { ...good, same: "yes" }, { ...good, shows_fr: "" }, null]) assert.equal((await findPhoto(eye(answer).m, story, order, new Set(), web)).found, null);
+    const down = (async () => { throw new Error("ECONNRESET"); }) as typeof fetch;
+    assert.equal((await findPhoto(yes.m, story, order, new Set(), down)).found, null, "a dead network never stops a story");
   }],
 ];
 for (const [name, fn] of asyncTests) {

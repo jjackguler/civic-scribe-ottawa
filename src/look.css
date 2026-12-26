@@ -79,6 +79,10 @@
 .tone-1 .lk-tx { background: #cfe7ff; }
 .tone-2 .lk-tx { background: var(--coral); }
 .tone-2 .lk-cred { color: #14171a; }
+/* A story with no picture of its own: the words take the room. */
+.lk-sc.is-bare .lk-tx { padding: 76px 26px 22px; }
+.lk-sc.is-bare .lk-h { font-size: clamp(30px, 3.3vw, 42px); line-height: 1.02; margin-top: 12px; }
+.lk-sc.is-bare .lk-dek { font-size: 19px; margin-top: 16px; -webkit-line-clamp: 7; }
 .lk-tag { position: absolute; top: 22px; font-size: 27px; font-weight: 850; padding: 4px 16px; border: 4px solid; border-radius: 5px; background: #fff; }
 .lk-tag.is-yes { left: 20px; color: #0a7a4b; transform: rotate(-9deg); opacity: var(--yes, 0); }
 .lk-tag.is-no { right: 20px; color: #c9321a; transform: rotate(9deg); opacity: var(--no, 0); }
@@ -207,15 +211,15 @@
 .lk-card .lk-h { font-size: 22px; margin-top: 4px; }
 .lk-card.is-wide .lk-h { font-size: clamp(28px, 3.2vw, 40px); }
 .lk-card .lk-h a::after { content: ""; position: absolute; inset: 0; }
+.lk-card.is-bare { border-top: 3px solid var(--ink); padding-top: 12px; }
 .lk-card:hover .lk-h { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
-.lk-card:hover .lk-ph img, .lk-lab a:hover .lk-ph img { transform: scale(1.03); }
+.lk-card:hover .lk-ph img { transform: scale(1.03); }
 .lk-card .lk-h + p { color: var(--muted-ink); margin-top: 8px; }
 .lk-card .lk-cred a { position: relative; z-index: 1; }
 
 /* Young Lab and the weekly letter */
 .lk-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-.lk-lab > a { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border: 1px solid var(--ink); }
-.lk-lab .lk-ph { min-height: 210px; }
+.lk-lab > a { display: grid; border: 1px solid var(--ink); }
 .lk-two .lk-tx { padding: 24px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; height: 100%; }
 .lk-two .lk-h { font-size: 29px; }
 .lk-two .lk-btn { margin-top: auto; }
@@ -231,6 +235,8 @@
 .lk-art .lk-top-line a, .lk-art .lk-meta a { text-decoration: underline; text-underline-offset: 3px; }
 .lk-art .lk-intro { font-size: 20px; line-height: 1.4; margin-top: 16px; }
 .lk-art .lk-meta { margin-top: 18px; font-size: 15px; line-height: 1.5; }
+.lk-art:not(:has(.lk-ph)) { grid-template-columns: minmax(0, 1fr); }
+.lk-art:not(:has(.lk-ph)) :is(h1, .lk-intro, .lk-meta) { max-width: 1000px; }
 .lk-art .lk-ph { min-height: clamp(260px, 42vw, 560px); }
 .lk-listen { background: var(--black); color: #fff; padding: 14px 18px; }
 .lk-thirty { border: 2px solid var(--ink); padding: 0 24px 22px; margin-top: 24px; }
@@ -282,8 +288,8 @@
   .lk-sc .lk-tx { padding: 14px 18px; }
   .lk-qs li { grid-template-columns: minmax(0, 1fr); }
   .lk-fol { justify-self: start; }
-  .lk-lab > a { grid-template-columns: minmax(0, 1fr); }
-  .lk-card:not(.is-wide) { grid-column: span 12; display: grid; grid-template-columns: minmax(0, 1fr) 124px; gap: 14px; border-top: 1px solid var(--line); padding-top: 20px; }
+  .lk-card.is-bare { grid-column: span 12; }
+  .lk-card:not(.is-wide, .is-bare) { grid-column: span 12; display: grid; grid-template-columns: minmax(0, 1fr) 124px; gap: 14px; border-top: 1px solid var(--line); padding-top: 20px; }
   .lk-card:not(.is-wide) .lk-ph { order: 2; aspect-ratio: 1; margin: 0; align-self: start; }
   .lk-grid { gap: 20px 0; }
 }
