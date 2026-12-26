@@ -122,7 +122,7 @@ assert(x > 0 && x < 1200 && y > 0 && y < 800);
 const sections = read("src/lib/sections.ts"), routes = new Set(readdirSync(join(ROOT, "src/routes")).filter(f => f.endsWith(".tsx")).map(f => "/" + f.replace(/\.tsx$/, "").replace(/\.index$/, "").replace(/\./g, "/")));
 const menu = [...sections.matchAll(/to: "(\/[^"]*)"/g)].map(m => m[1]);
 for (const to of menu) assert(routes.has(to) || to === "/immersive/challenger-1986", `menu points to a page that is not there: ${to}`);
-for (const to of ["/news", "/dispatch", "/week", "/canada", "/ministry", "/government", "/funding", "/reality-check", "/ledger", "/open-desk", "/manifesto", "/standards", "/corrections", "/editor", "/desk", "/interviews", "/listen", "/immersive", "/originals", "/sir-jack", "/labs", "/labs/young", "/learn", "/glossary", "/tools", "/showcase", "/app", "/ask", "/how-we-use-ai", "/about", "/newsletter", "/tips", "/advertise", "/ideas", "/back-page"]) assert(menu.includes(to), `missing from the menu: ${to}`);
+for (const to of ["/news", "/dispatch", "/week", "/canada", "/ministry", "/government", "/funding", "/reality-check", "/ledger", "/open-desk", "/manifesto", "/standards", "/corrections", "/editor", "/desk", "/interviews", "/listen", "/immersive", "/originals", "/sir-jack", "/labs", "/labs/young", "/learn", "/glossary", "/tools", "/showcase", "/app", "/ask", "/how-we-use-ai", "/about", "/newsletter", "/tips", "/advertise", "/ideas", "/authors", "/back-page"]) assert(menu.includes(to), `missing from the menu: ${to}`);
 assert.equal((sections.match(/^    id: "/gm) ?? []).length, 7, "seven sections");
 
 // Pictures named in the new pages exist, and none is heavy.
