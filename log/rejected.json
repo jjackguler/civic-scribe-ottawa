@@ -1,5 +1,16 @@
 [
   {
+    "id": "4p5ohw",
+    "at": "2026-12-26T07:07:20.271Z",
+    "stage": "translator",
+    "headline": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): 24.",
+      "attempt 2: Not in the sources (names or numbers): 24.",
+      "attempt 3: Not in the sources (names or numbers): 24."
+    ]
+  },
+  {
     "id": "eptfsk",
     "at": "2026-12-26T05:35:57.500Z",
     "stage": "copy",
