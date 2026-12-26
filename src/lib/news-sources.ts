@@ -4,8 +4,8 @@
  * the publish time, a link back to the original, and the publisher's own
  * photo (with credit). Full articles always stay on the publisher's site.
  *
- * Every feed below was checked on 2026-10-06; the live state of each one is
- * shown on the About page under "Desk status".
+ * Every feed below was checked on 2026-10-06 (company press rooms on 2026-12-26); the live state of
+ * each one is shown on the About page under "Desk status".
  * To add a source: append an entry. A feed that fails never blocks the rest.
  */
 
@@ -44,6 +44,10 @@ export type NewsSource = {
   linkRewrite?: [string, string];
   /** Specialist newsroom: every item is kept and filed under this topic desk. */
   beat?: Topic;
+  /** A press-release wire: anyone can pay to be on it, so the newsroom reads it after the labs, companies and governments. */
+  wire?: boolean;
+  /** For labs and wires: hours between two newsroom pieces built from this source alone (pick.ts, LONE_OUTLET_HOURS when not set). */
+  restHours?: number;
 };
 
 const GC_NEWS = "https://api.io.canada.ca/io-server/gc/news";
@@ -74,7 +78,6 @@ export const NEWS_SOURCES: NewsSource[] = [
   { id: "ars", name: "Ars Technica", url: "https://arstechnica.com/ai/feed/", home: "https://arstechnica.com/ai/", region: "world", lang: "en", kind: "news", aiOnly: true },
   { id: "ieee", name: "IEEE Spectrum", url: "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss", home: "https://spectrum.ieee.org/topic/artificial-intelligence/", region: "world", lang: "en", kind: "news", aiOnly: true },
   { id: "decoder", name: "The Decoder", url: "https://the-decoder.com/feed/", home: "https://the-decoder.com", region: "world", lang: "en", kind: "news", aiOnly: true },
-  { id: "venturebeat", name: "VentureBeat", url: "https://venturebeat.com/category/ai/feed/", home: "https://venturebeat.com/category/ai/", region: "world", lang: "en", kind: "news", aiOnly: true },
 
   // ── What the tech community is reading (popularity signals) ────────────
   { id: "hn", name: "Hacker News", url: "https://hn.algolia.com/api/v1/search_by_date?query=AI&tags=story&hitsPerPage=40", home: "https://news.ycombinator.com", region: "world", lang: "en", kind: "trending", aiOnly: true, format: "hn" },
@@ -89,12 +92,17 @@ export const NEWS_SOURCES: NewsSource[] = [
   // Press-release wires (added 2026-11-16): companies and organizations publish these releases for media
   // to reuse, so the newsroom may read the release page itself (scripts/newsroom/fulltext.ts). The issuing
   // company is the announcing party; every claim is written in its name. The feeds carry teasers only.
-  { id: "globenewswire-ai", name: "GlobeNewswire", url: "https://www.globenewswire.com/RssFeed/subjectcode/88-Artificial%20Intelligence/feedTitle/GlobeNewswire%20-%20Artificial%20Intelligence", home: "https://www.globenewswire.com", region: "world", lang: "en", kind: "lab", aiOnly: true },
-  { id: "newswire-ca", name: "Newswire.ca", url: "https://www.newswire.ca/rss/news-releases-list.rss", home: "https://www.newswire.ca", region: "canada", lang: "en", kind: "lab", aiOnly: false },
-  { id: "microsoft-ai", name: "Microsoft AI", url: "https://blogs.microsoft.com/ai/feed/", home: "https://blogs.microsoft.com/ai/", region: "world", lang: "en", kind: "lab", aiOnly: true, slow: true },
+  { id: "globenewswire-ai", name: "GlobeNewswire", url: "https://www.globenewswire.com/RssFeed/subjectcode/88-Artificial%20Intelligence/feedTitle/GlobeNewswire%20-%20Artificial%20Intelligence", home: "https://www.globenewswire.com", region: "world", lang: "en", kind: "lab", aiOnly: true, wire: true, restHours: 72 },
+  { id: "newswire-ca", name: "Newswire.ca", url: "https://www.newswire.ca/rss/news-releases-list.rss", home: "https://www.newswire.ca", region: "canada", lang: "en", kind: "lab", aiOnly: false, wire: true, restHours: 72 },
+  // Company press rooms (added 26 Dec 2026, owner's request: write from what companies publish themselves, not from
+  // other outlets' reports). General rooms: only their AI items are kept. Terms: docs/feed-terms.md.
+  { id: "nvidia", name: "NVIDIA", url: "https://nvidianews.nvidia.com/releases.xml", home: "https://nvidianews.nvidia.com", region: "world", lang: "en", kind: "lab", aiOnly: false, slow: true },
+  { id: "apple-news", name: "Apple", url: "https://www.apple.com/newsroom/rss-feed.rss", home: "https://www.apple.com/newsroom/", region: "world", lang: "en", kind: "lab", aiOnly: false, slow: true },
+  { id: "microsoft", name: "Microsoft", url: "https://news.microsoft.com/source/feed/", home: "https://news.microsoft.com/source/", region: "world", lang: "en", kind: "lab", aiOnly: false, slow: true },
+  { id: "meta", name: "Meta", url: "https://about.fb.com/news/feed/", home: "https://about.fb.com/news/", region: "world", lang: "en", kind: "lab", aiOnly: false, slow: true },
   { id: "msr", name: "Microsoft Research", url: "https://www.microsoft.com/en-us/research/feed/", home: "https://www.microsoft.com/en-us/research/blog/", region: "world", lang: "en", kind: "lab", aiOnly: false, slow: true },
   { id: "apple-ml", name: "Apple Machine Learning Research", url: "https://machinelearning.apple.com/rss.xml", home: "https://machinelearning.apple.com/", region: "world", lang: "en", kind: "lab", aiOnly: true, slow: true },
-  { id: "huggingface", name: "Hugging Face", url: "https://huggingface.co/blog/feed.xml", home: "https://huggingface.co/blog", region: "world", lang: "en", kind: "lab", aiOnly: true },
+  { id: "huggingface", name: "Hugging Face", url: "https://huggingface.co/blog/feed.xml", home: "https://huggingface.co/blog", region: "world", lang: "en", kind: "lab", aiOnly: true, restHours: 72 },
 
   // ── Specialist beats: immersive tech, robotics, data centres ───────────
   { id: "robotreport", name: "The Robot Report", url: "https://www.therobotreport.com/feed/", home: "https://www.therobotreport.com", region: "world", lang: "en", kind: "beat", aiOnly: false, beat: "robotics", slow: true },
@@ -151,4 +159,6 @@ export const NO_FEED_SOURCES = [
   { name: "Mila", home: "https://mila.quebec/en/news" },
   { name: "Amii", home: "https://www.amii.ca/updates-insights" },
   { name: "Cohere", home: "https://cohere.com/blog" },
+  // Checked 2026-12-26: the AI category feed has had nothing new since 27 August 2026 (its last items were sponsored posts).
+  { name: "VentureBeat", home: "https://venturebeat.com/category/ai/" },
 ];

@@ -24,14 +24,58 @@ black-and-white photo. Never two black fields touching.
 | Daily Three | first three questions of the day's quiz (`quiz.server.ts`); /quiz has the other two |
 | We don't know yet | the `unknown` lines of the newest summaries (`openQuestionOf`) |
 | The number | newest covers whose big word is a number (`figureOf`) |
-| Canada, Worth your coffee | older summaries, with photos from `topic-images.ts` |
+| Canada, Worth your coffee | older summaries, with their own picture if they have one |
 
 Clippings, followed questions, stamps and "learned this week" stay in the reader's browser
 (`src/lib/look-store.ts`, keys start `aib-`). Nothing is sent.
 
-## Photos
-Every topic photo needs two WebP copies beside the JPEG: `<id>-960.webp` and `<id>-480.webp`
-(`scripts/newsroom/frontpage-test.ts` fails without them). Credit and licence are shown under each photo.
+## Its own picture, or none (26 Dec 2026)
+**Never a misleading photo** (owner's rule). A photo of a Toronto building stood beside a story about OpenAI's Toronto
+office; a reader takes it for the office. "Illustrative photo" in small print does not repair that.
+- **A real photo** runs only when it shows the story's own subject: that product, machine, spacecraft or building. Never
+  something like it, never the town. `scripts/newsroom/photo.ts` holds the line: the article must name the subject, the
+  Commons file must name it too, a model must confirm it is the very thing, and the caption says what it shows. Licences:
+  CC0, public domain, CC BY, CC BY-SA. No recognisable people. `NEWSROOM_PHOTOS=off` turns the search off.
+- **Everything else** runs in one of the two ways below, or on its headline alone. The 17 still lifes made in 3D on 26 Dec
+  were turned down the same day ("are we making a newspaper with children's toys?"), and nothing stands in for a photo.
+- **A big story** can get an illustration made for it by hand, kept with the story (`cover.art`, empty licence).
+- Never a picture put together from a kit of flat icons: the owner turned that down on 26 Dec too.
+- The 37 stock photos used until 26 Dec 2026 are gone. Beside live stories they showed, among others, a co-working space in
+  Hull for OpenAI's staff, a data centre in India for one in Canada and somebody else's phone for a new phone.
+- Our own film or a hand-made cover still goes first.
+
+## How a story looks (owner, 26 Dec 2026: "2 ve 3 güzel", then on the page with the chairs: "always like this")
+**One large thing per page.** The photo, the words, the object or the headline: never two of them. Around it, room.
+
+By hand, for the few stories that earn it (`cover-specs.ts`):
+1. **One object, black and white** (kind `object`, files in `public/img/objects`): a plain real thing that carries the fact,
+   as big as the page allows, to scale when it stands for a number (100 chairs for about 100 people). Fine detail stays
+   continuous; one large thing gets a halftone. No faces, logos, toys, robots or stock metaphors. If it needs explaining,
+   use something else. It keeps its paper at night. An object belongs to its story: don't lend it to another one.
+2. **The editor's pencil** (kind `pencil`): somebody's words, struck out and corrected after a person has read both sources.
+   A test holds the count. Other colour fields (sky, coral, black) are for hand-made pages only.
+
+By itself, for every other story (`calmCover`, kind `calm`; styles in `src/pencil.css`). The plain sheet or the yellow one, black ink,
+the same column as the page with the chairs, an empty margin that only holds the small print, text in two columns, no dek,
+no cells in the headline (`plain` in `type.ts`). What is large, in this order:
+1. A real photo of the story's own subject (`photo.ts`), wide and in black and white; the story page shows it as it was taken.
+2. A sentence of the announcement, letter for letter (`scripts/newsroom/quote.ts`), at most 125 characters, with one pencil
+   line under a phrase or a ring round a number. The headline is small below it. The words are cut from the official text by
+   code; a model only picks one by number. No line from a wire, a customer story, a named person, an advert, or a story about
+   harm or a dispute; no "we", no "you". Only in the language it was written in. The pencil never asks, corrects or strikes out.
+3. The headline alone. That is a page, not a gap, and most days it is this one.
+
+**White, then yellow** (`pickLeads` in `cover-art.ts`; owner, same day: "white and that yellow suit the page"). The front page opens
+with a white page and a yellow one under it. Yellow goes on words, a headline or a quotation: a story with a photo has its picture
+already, so it keeps the plain sheet and the next words story takes the second place. If the first page is a hand-made coloured
+one, the second is white. In a longer run of pages every second one may be yellow; two never touch.
+
+**After those two** (`rowsHtml`, The Brief): quiet rows on the paper: source in the margin,
+headline at 30 px, one sentence, a hairline and air. No numbers as pictures, no coloured cards.
+On the story's own page the headline is the large thing, so the quotation stays on the front page.
+
+Tried on 26 Dec and turned down ("too cluttered"): a large quotation over a large headline, a dek and three columns, on a new
+colour every day. The photo cut into kites and stars, prices hanging as pendants and speech bubbles no longer come up by themselves.
 
 ## Off the front page
 The video stage (videos are at /originals), the story bubbles (/today), the newsletter form (/newsletter)
@@ -81,15 +125,14 @@ Smithsonian Magazine; facts checked 22 Dec 2026. `PANELS` in `FilmLead.tsx` give
 
 ## The day's own front page (24 Dec 2026)
 
-The story decides how the page looks. `src/editions/covers.ts` draws six kinds of page: things that hang to
-scale (a price), speech that interrupts the text (a voice), doors to knock on (a count), a ledger (promises),
-a photo cut into the shape of the day, and the drawn picture with text around it (`cover-art.ts`).
+`src/editions/covers.ts` draws the pages. By hand: an object, the pencil, things that hang to scale (a price), speech that
+interrupts the text (a voice), doors to knock on (a count), a ledger (promises), and the drawn picture with text around
+it (`cover-art.ts`). New ones follow "How a story looks" above.
 
 - **By hand:** read the story, find its shape, add its id to `COVERS` in `src/lib/cover-specs.ts` in both
   languages. Only the headline, one line and labels are written there; the text comes from the summary, and
   every figure must be in it. It leads for a day and a half.
-- **On its own:** "from $X to $Y" hangs, a quote in the headline interrupts, a number stands giant, and any
-  other day gets its photo cut to one of six shapes on one of four papers.
+- **On its own:** always the calm page (`calmCover`), nothing else (owner, 26 Dec 2026).
 - **Lamps:** `src/editions/lamps.ts`. Newest films as lit lamps; watched ones go out. The reader picks lamp,
   drawn circle or cut square. Posters load only when the band is near. Clock: Ottawa time.
 - **Sound:** `src/editions/sound.ts`, made in the browser, only after the reader does something, one switch

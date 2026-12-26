@@ -6,6 +6,25 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Written from the source itself (26 Dec 2026)
+- Owner: "why do we keep taking news from sources like TechCrunch and The Decoder? Let's write our own; if there is no
+  photo or video, make one that fits the subject." So the newsroom starts from what a company or a government published
+  itself, and newsrooms' reports are the second check.
+- `news-sources.ts`: NVIDIA, Apple, Microsoft Source and Meta press rooms added; Microsoft's AI blog feed is dead and
+  VentureBeat's stopped in August. Press-release wires (GlobeNewswire, Newswire.ca) are marked `wire` and come last.
+- `pick.ts`: official releases of the last 72 hours lead, English and French twins are one story, a newsroom's report of
+  the same event joins as a check. A story only newsrooms carry waits until research finds the document behind it.
+- One line turns the old behaviour back on: `newsroom/DIRECTIVES.md`, Sources, `other newsrooms: also write`.
+  Expect fewer stories on quiet days, and none on some holidays.
+- Owner, same day: no reprinted articles, "it must be in our own news language; the structure of other publications can be
+  used". The build now follows what agencies, Axios, BetaKit and The Logic share: one-sentence lead, why it matters
+  second, details, the other side, what happens next, 200 to 400 words (`SectionKind` in `newsroom-types.ts`, `SHAPE` in
+  `roles.ts`). Stories from before keep "What we know, and what we don't".
+- Labels follow: "Announced by" instead of "Reported by" when every source is official, and the note under the story says so.
+- Pictures: never a misleading photo (owner's rule). A real photo only of the story's own subject, else one of our own
+  illustrations: "A picture for every story" in `docs/look.md`. The 37 stock photos are gone. No image model. Looking at
+  photos is one extra call, only for the few stories that order one.
+
 ## The author's page (26 Dec 2026)
 - `/authors`: the invitation to academics, published under their own names. It opened without the editor's book, because
   the owner confirmed The New Cave is in KDP Select, which forbids publishing its text digitally elsewhere.
@@ -565,11 +584,8 @@ Spotify or Apple Podcasts yet; the owner does that.
   `media` but not listed: war stories are off the site unless the owner says otherwise.
 - Front page: `SirJackBand` (newest 4 vertical cases) sits under 88 seconds; Sir Jack cases no longer repeat
   in the stage or its side column.
-- 88 seconds: a slide with no video of ours and no rights-cleared publisher photo gets a real topic photo from
-  `src/lib/topic-images.ts` (37 Wikimedia Commons photos, CC0/PD/CC BY/CC BY-SA, no people, 1280x720 in
-  `public/img/topics/`), picked by keywords on the English headline and text, no photo twice in one reel, with an
-  "Illustrative photo: author, licence · Wikimedia Commons" credit. The desk card is only a last fallback now.
-  Wikimedia blocks non-standard thumbnail sizes from bots: download 1280px thumbs, slowly.
+- 88 seconds: a slide with no video of ours got a stock photo from Commons until 26 Dec 2026; now one of our own
+  illustrations (see the 26 Dec section).
 
 ## Standards desk: background passages and one rewrite (28 Nov 2026, merged 19 Dec 2026)
 - The standards desk now gets our background passages (`background`), so a [bN] sentence is no longer failed as

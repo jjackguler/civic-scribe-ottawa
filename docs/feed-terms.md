@@ -20,6 +20,8 @@ Method: each page was read on the publisher's own site (some in a browser becaus
 | IEEE Spectrum | ieee.org site terms (no RSS terms found) — partial | Reproduction needs prior written consent | — | Covered | Reprints & Permissions |
 | The Decoder | legal notice (no RSS terms found) — partial | Reproduction needs express consent | — | Covered | hallo(at)the-decoder.com |
 
+Added 26 Dec 2026, company press rooms (Apple Newsroom, NVIDIA Newsroom, Microsoft Source, Meta Newsroom): published for the press to report from. We use the facts in our own words, link the release, and take no picture or video from it. Their site terms have not been reviewed line by line, so they stay headline-and-link in lists like every other source. VentureBeat was removed the same day (its feed stopped in August 2026).
+
 Not yet checked: government feeds (Government of Canada, provinces, cities, OPC, CanadaBuys), AI labs (OpenAI, Google, DeepMind, Hugging Face, NVIDIA, AWS, Vector), newsletters (The Batch, Import AI, One Useful Thing, Last Week in AI, The Gradient), specialist beats (UploadVR, Road to VR, The Robot Report, DCD), Hacker News, Hugging Face Papers, AllBusiness, YouTube channels and podcasts.
 
 ## What the site does now (changed 31 Oct 2026)

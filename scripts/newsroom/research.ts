@@ -10,8 +10,9 @@
  * source, so the fact guard still checks every name and number against text
  * that a real page published.
  *
- * Researched articles never publish on their own: they wait in drafts/ for the
- * editor (see run.ts), until the owner says otherwise.
+ * Since 26 Dec 2026 the search is for the document behind an event other newsrooms report: the company's
+ * own page, a government release, a regulator, a paper. `primaryPages` marks those as official and drops
+ * every page that is neither official nor from a newsroom we follow, so a content farm is never a source.
  *
  * Spend: one call per event (search results are billed as input tokens) plus
  * $10 per 1,000 searches. Capped per run and per day (NEWSROOM_RESEARCH_PER_RUN,
@@ -21,12 +22,14 @@ import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import type { Story } from "../../src/lib/news-engine";
+import { NEWS_SOURCES } from "../../src/lib/news-sources";
 import { priceOf, withRetry } from "./models";
 
 export const SEARCH_USD = 10 / 1000;
 /** Aggregators, social media and forums: never a source we name. */
 export const BLOCKED = ["news.google.com", "msn.com", "yahoo.com", "flipboard.com", "reddit.com", "x.com", "twitter.com", "facebook.com", "instagram.com", "threads.net", "tiktok.com", "youtube.com", "linkedin.com", "medium.com", "substack.com", "quora.com", "daily.dev", "news.ycombinator.com", "wikipedia.org",
   // Content farms and scrapers that republish other outlets' reporting (seen in research on 16-17 Nov 2026).
+  "factioz.com", "pivotnews.ai", "deniz.in", "whistlebuzz.com", "superpowerdaily.com", "jingletree.com", "opentools.ai", "letsdatascience.com", "cryptobriefing.com", "magica.com", "wisevoter.com",
   "blogspot.com", "headtopics.com", "newsbreak.com", "ground.news", "inkl.com", "biztoc.com"];
 /** Features, lists and reviews are not events: researching them finds nothing to report. */
 export const NOT_AN_EVENT = /\b(running list|list of|how to|hands-on|review|opinion|podcast|newsletter|explained|everything we know|what to know|deep dive|interview|was a|best \w+ of)\b/i;
@@ -97,9 +100,35 @@ export function passagesToStories(cited: Cited[], lead: Story): Story[] {
   });
 }
 
+const hostOf = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, "").toLowerCase(); } catch { return ""; } };
+const under = (host: string, base: string) => host === base || host.endsWith(`.${base}`);
+const OFFICIAL_HOMES = NEWS_SOURCES.filter(s => (s.kind === "lab" || s.kind === "gov") && !s.wire).map(s => hostOf(s.home));
+const WIRE_HOMES = [...NEWS_SOURCES.filter(s => s.wire).map(s => hostOf(s.home)), "prnewswire.com", "businesswire.com"];
+/** Newsrooms whose reports may check a story: the ones we follow, and the agencies. */
+const NEWSROOM_HOMES = [...NEWS_SOURCES.filter(s => s.kind === "news" || s.kind === "beat").map(s => hostOf(s.home)), "reuters.com", "apnews.com", "thecanadianpress.com", "bbc.com", "bbc.co.uk", "ctvnews.ca", "bnnbloomberg.ca", "thelogic.co"];
+/** Governments, regulators, courts, universities and paper archives. */
+const PUBLIC_RECORD = /(^|\.)(gc\.ca|canada\.ca|gov|gov\.[a-z]{2}|gouv\.[a-z.]{2,6}|europa\.eu|edu|ac\.[a-z]{2}|ontario\.ca|quebec\.ca|alberta\.ca|arxiv\.org|doi\.org)$/;
+
+/** Whether a page is the party's own word on the event: a followed lab or government, the public record, or the site of a company the headline names. */
+export function isPrimary(url: string, lead: Pick<Story, "title">): boolean {
+  const host = hostOf(url);
+  if (!host || NEWSROOM_HOMES.some(h => under(host, h))) return false;
+  if (PUBLIC_RECORD.test(host) || OFFICIAL_HOMES.some(h => under(host, h)) || WIRE_HOMES.some(h => under(host, h))) return true;
+  const parts = host.split("."), name = (parts.length > 2 && parts[parts.length - 2].length <= 3 ? parts[parts.length - 3] : parts[parts.length - 2]) ?? "";
+  // "telus.com" for "Telus pulls out of…": the name has to be written as a name in the headline.
+  return name.length >= 4 && [...lead.title.matchAll(/\p{Lu}[\p{L}\p{N}-]+/gu)].some(m => m[0].toLowerCase().replace(/-/g, "") === name.replace(/-/g, ""));
+}
+
+/** The research pages we may write from: official ones (marked as such) and the newsrooms that check them. Nothing without an official page. */
+export function primaryPages(pages: Story[], lead: Story): Story[] {
+  const own = pages.filter(p => isPrimary(p.link, lead)).map(p => ({ ...p, kind: "lab" as const, lab: true }));
+  return own.length ? [...own, ...pages.filter(p => NEWSROOM_HOMES.some(h => under(hostOf(p.link), h)))] : [];
+}
+
 export const RESEARCH_SYSTEM = `You are a research assistant for a news desk. You find out what happened in one news event, using web search.
 Rules:
-- Search for reports of this exact event, published around the given date. Prefer the announcing organisation's own page, government pages and established news outlets. Never rely on social media, forums or aggregators.
+- First find the document behind this exact event, published around the given date: the organisation's own announcement, the government release, the regulator's or court's page, the research paper. Cite it for as many facts as you can. Then one or two established news outlets to check it.
+- When the document and the news reports give different figures, cite both. When a company's announcement links its own paper or terms, look there too. Never rely on social media, forums or aggregators.
 - Then write a short factual brief, 6 to 10 sentences: who, what, when, where, the numbers, what was said and by whom, and what is not yet known.
 - Every sentence must rest on a search result you cite. No opinion, no guesses, nothing from memory.
 - If you cannot find this event, or the reports disagree on the basic facts, reply with only the word NOT_FOUND.`;

@@ -4,11 +4,12 @@
  *   interrupt a story with a voice in it: spoken words push the text out of the way
  *   doors     "N of N" of something shut or missing: N doors, and the reader can knock
  *   ledger    a list with an outcome each (promises, deadlines): the numbers wear the outcome
- *   cut       any other day: the story's photo cut with scissors into the day's shape, text around it
+ *   calm      any other day, with no hand on it: one large thing on the plain sheet, everything else small
  *   round     one drawn picture with the text running around it (cover-art.ts)
  * Plain HTML strings: the same code draws them on the server, in React and in the example pages.
  * Every word comes from the summary or from the cover's own entry in cover-specs.ts.
  */
+import { pencilHtml, type Pencil } from "./pencil";
 import { typeHtml } from "./type";
 
 export type Tone = "sky" | "sun" | "coral" | "black" | "white";
@@ -17,8 +18,13 @@ export type HangCover = Base & { kind: "hang"; moods?: boolean; items: { value: 
 export type InterruptCover = Base & { kind: "interrupt"; says: string[]; sayLabel: string };
 export type DoorsCover = Base & { kind: "doors"; count: number; knock: string; each: string };
 export type LedgerCover = Base & { kind: "ledger"; rows: { state: "done" | "moving" | "changed" | "none"; tag: string; what: string; note: string }[] };
-export type CutCover = Base & { kind: "cut"; shape: number; image: { src: string; alt: string }; photo: string };
-export type Cover = CutCover | HangCover | InterruptCover | DoorsCover | LedgerCover;
+/** A page no person composed: a real photo of the story's subject, else the announcement's own words, else the headline. Never two of them. */
+export type CalmCover = Base & { kind: "calm"; quote: Pencil | null; image: { src: string; alt: string } | null; photo: string };
+/** Words under the pencil and our headline below them. Made by hand for one story. */
+export type QuoteCover = Base & { kind: "quote"; quote: Pencil };
+/** One black-and-white object that carries the point, `tall` beside the words or `wide` above them. Made by hand for one story. */
+export type ObjectCover = Base & { kind: "object"; shape: "tall" | "wide"; image: { src: string; alt: string; width: number; height: number }; shadow?: string; note?: { lead: string; text: string } };
+export type Cover = QuoteCover | ObjectCover | CalmCover | HangCover | InterruptCover | DoorsCover | LedgerCover;
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const paras = (p: string[]) => p.map(x => `<p>${esc(x)}</p>`).join("");
@@ -56,22 +62,31 @@ function ledger(c: LedgerCover): string {
   return `<div class="w">${title(c)}<p class="cv-dek">${esc(c.dek)}</p><ol class="cv-led">${c.rows.map((r, i) => `<li class="is-${r.state}"><b aria-hidden="true">${i + 1}</b><div><small>${esc(r.tag)}</small><h3>${esc(r.what)}</h3><p>${esc(r.note)}</p></div></li>`).join("")}</ol>${foot(c)}</div>`;
 }
 
-/** What the scissors did today: kite, arch, burst, stairs, torn strip, arrow. Each is one outline, for the paper and for the text. */
-export const CUTS = [
-  "62% 0,100% 38%,70% 100%,0 46%",
-  "0 42%,4% 25%,15% 11%,31% 2%,50% 0,69% 2%,85% 11%,96% 25%,100% 42%,100% 100%,0 100%",
-  "50% 0,61% 20%,82% 9%,80% 32%,100% 38%,84% 55%,96% 76%,72% 75%,66% 98%,50% 82%,32% 100%,28% 76%,4% 80%,16% 57%,0 40%,20% 33%,16% 10%,39% 20%",
-  "60% 0,100% 0,100% 100%,0 100%,0 75%,20% 75%,20% 50%,40% 50%,40% 25%,60% 25%",
-  "14% 0,100% 6%,94% 22%,100% 40%,92% 61%,98% 80%,90% 100%,3% 95%,9% 76%,0 58%,8% 37%,2% 18%",
-  "0 50%,48% 0,48% 24%,100% 24%,100% 76%,48% 76%,48% 100%",
-] as const;
+/** The quiet page every story gets by itself. One thing is large: the photo, else the announcement's words, else our headline.
+ *  The rest is small and keeps to one column, with an empty margin beside it that only carries the small print. */
+function calm(c: CalmCover): string {
+  const body = `<div class="cv-t">${paras(c.paras)}</div>`;
+  if (c.quote) return `<div class="w cm">${pencilHtml(c.quote)}<h2 class="cm-h"><a href="${esc(c.href)}">${esc(c.headline)}</a></h2>${foot(c)}${body}</div>`;
+  const pic = c.image ? `<img class="cm-i" src="${esc(c.image.src)}" alt="${esc(c.image.alt)}" fetchpriority="high">` : "";
+  return `<div class="w cm">${pic}${c.photo ? `<p class="cv-ph">${esc(c.photo)}</p>` : ""}<h2 class="cv-h"><a href="${esc(c.href)}">${typeHtml(c.headline, { wide: c.image ? 13 : 38, narrow: c.image ? 54 : 74, plain: true })}</a></h2>${foot(c)}${body}</div>`;
+}
 
-function cut(c: CutCover): string {
-  return `<div class="w">${title(c)}<p class="cv-dek">${esc(c.dek)}</p><div class="cv-t"><div class="cv-cut" style="--cut:polygon(${CUTS[c.shape % CUTS.length]})"><img src="${esc(c.image.src)}" alt="${esc(c.image.alt)}" width="960" height="540" fetchpriority="high"></div>${paras(c.paras)}</div><p class="cv-ph">${esc(c.photo)}</p>${foot(c)}</div>`;
+export type Row = { headline: string; line: string; credit: string; href: string; image?: { src: string; alt: string } | null; photo?: string };
+/** Stories under the day's page, one after another: nothing large, no colour, a hairline and air between them. */
+export const rowsHtml = (rows: Row[]): string => rows.map(r => `<article class="qr"><div class="qr-m">${r.image ? `<img src="${esc(r.image.src)}" alt="${esc(r.image.alt)}" width="480" height="270" loading="lazy" decoding="async">` : ""}<small>${esc(r.credit)}${r.photo ? `<br>${esc(r.photo)}` : ""}</small></div><h3><a href="${esc(r.href)}">${esc(r.headline)}</a></h3><p>${esc(r.line)}</p></article>`).join("");
+
+function quote(c: QuoteCover): string {
+  return `<div class="w">${pencilHtml(c.quote)}<div class="cv-qh">${title(c)}<p class="cv-dek">${esc(c.dek)}</p></div><div class="cv-t">${paras(c.paras)}</div>${foot(c)}</div>`;
+}
+
+function object(c: ObjectCover): string {
+  const pic = `<div class="cv-oi"><img src="${esc(c.image.src)}" alt="${esc(c.image.alt)}" width="${c.image.width}" height="${c.image.height}" fetchpriority="high">${c.shadow ? `<img class="cv-os" src="${esc(c.shadow)}" alt="">` : ""}</div>`;
+  const note = c.note ? `<p class="cv-note"><b>${esc(c.note.lead)}</b> ${esc(c.note.text)}</p>` : "";
+  return `<div class="w cv-ob">${pic}<div>${title(c)}<p class="cv-dek">${esc(c.dek)}</p>${note}</div><div class="cv-t">${paras(c.paras)}</div>${foot(c)}</div>`;
 }
 
 export function coverHtml(c: Cover): string {
-  return c.kind === "cut" ? cut(c) : c.kind === "hang" ? hang(c) : c.kind === "interrupt" ? interrupt(c) : c.kind === "doors" ? doors(c) : ledger(c);
+  return c.kind === "quote" ? quote(c) : c.kind === "object" ? object(c) : c.kind === "calm" ? calm(c) : c.kind === "hang" ? hang(c) : c.kind === "interrupt" ? interrupt(c) : c.kind === "doors" ? doors(c) : ledger(c);
 }
 
 /** The small life of a cover: eyes that follow the pointer, words that hum, doors that rattle. All of it optional. */

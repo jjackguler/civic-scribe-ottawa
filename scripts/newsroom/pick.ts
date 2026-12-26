@@ -1,11 +1,13 @@
 /**
- * Choosing what the newsroom writes about.
+ * Choosing what the newsroom writes about. Official first (owner's decision, 26 Dec 2026: "let's
+ * write our own news", instead of retelling TechCrunch and The Decoder).
  *
- * - An event several outlets report (a cluster from cluster.ts with two or
- *   more outlets), or
- * - one official announcement: the company, lab or government announcing its
- *   own news (a lab or government feed), then one newsroom's own detailed report
- *   (named as the source). Never a trending link, a rumour or a leak.
+ * 1. What a government, a lab or a company publishes itself: its own page is the source we write from.
+ *    Other newsrooms' reports of the same event join as a second check, never as the story.
+ *    Press-release wires come after the labs and governments, and never for awards or trade-show notices.
+ * 2. An event only other newsrooms report waits until its own document is found (research.ts looks for
+ *    it). DIRECTIVES.md, "Sources", can let such reports be written up again ("other newsrooms: also write").
+ *    Never a trending link, a rumour or a leak.
  * - Never an event we already wrote (any of its stories is in the index), one
  *   the owner killed, or one rejected in the last three days.
  * - Never a story the charter's gate keeps off the site.
@@ -43,13 +45,36 @@ export function aboutAi(group: Story[]): boolean {
  * (createdAt). A lab's own blog posts every day; without a cap the front page becomes its
  * press office (Hugging Face was 9 of our 15 latest pieces on 26 Nov 2026).
  */
-export type Seen = { ids: Set<string>; storyIds: Set<string>; killed: Set<string>; rejectedAt: Map<string, string>; loneOutlets?: Map<string, string> };
-/** One lone-source official announcement per outlet in this many hours. */
-export const LONE_OUTLET_HOURS = 72;
+export type Seen = { ids: Set<string>; storyIds: Set<string>; killed: Set<string>; rejectedAt: Map<string, string>; loneOutlets?: Map<string, string>;
+  /** The outlets of our newest pieces built only from official sources, newest first (one entry per piece): no party may fill the page. */
+  recentOfficial?: string[][] };
+/**
+ * One lone-source announcement per outlet in this many hours: at most one a day from the same lab or company.
+ * Hugging Face's blog and the press-release wires rest 72 hours (`restHours` in news-sources.ts).
+ */
+export const LONE_OUTLET_HOURS = 20;
+/** And at most this many of our last ten official pieces from the same party. */
+export const PARTY_SHARE = 3;
+const REST = new Map(NEWS_SOURCES.filter(s => s.restHours).map(s => [s.name, s.restHours!]));
+const WIRES = new Set(NEWS_SOURCES.filter(s => s.wire).map(s => s.id));
+const isOfficial = (s: Story) => s.lab || s.gov;
 /** `lead` is set when the event was skipped for thin reporting, so a run can research it (research.ts). */
+export const WAITING = "waiting for an official source";
+/** Skips a run may research: too thin to write from, or reported by others with no document behind it yet. */
+export const researchable = (s: Skip) => !!s.lead && (s.why.startsWith("too little reporting") || s.why.startsWith(WAITING));
 export type Skip = { id: string; title: string; why: string; lead?: Story };
 
 const HOURS = 36;
+/** A party's own page stays the best source for longer than a report does, and many carry only a date, not an hour. */
+const OFFICIAL_HOURS = 72;
+/** With only this little of the party's own text, we would really be writing from the other outlets. */
+const OFFICIAL_MIN = 450;
+/** Paid-for notices: awards, rankings, market-size reports, trade-show booths, new board members. Wires only. */
+export const PROMO = /\b(awards?|winners?|best (?:work)?places?|best compan\w+|ranked|ranking|highly cited|recogni[sz]ed (?:as|by|for)|named (?:a|an|one of|to|among)|market (?:size|to (?:reach|hit)|report|worth)|to (?:present|exhibit|showcase|speak|participate) (?:at|in)|booths?|webinar|appoints?|joins? .*\bboard|shareholders?|class action|premio|vencedor\w*|prix)\b/i;
+/** "Minister to make an announcement": the news comes later, in the release itself. */
+export const ADVISORY = /\b(media advisory|avis aux médias|to (?:make (?:an? )?.*announcement|announce|highlight|attend|visit|deliver remarks|hold)|(?:fera une annonce|annoncera|assistera|participera|soulignera))\b/i;
+/** A customer's success story is an advertisement, also on the lab's own site. */
+const CUSTOMER_STORY = /\/(customer-stories|customers|case-stud\w+)\//i;
 
 const STOP = new Set("about after against their there these those which while with from into over than that this what when will would could should says said new news ai".split(" "));
 const words = (t: string) => new Set(t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9-]+/).filter(w => w.length >= 4 && !STOP.has(w)));
@@ -58,9 +83,26 @@ const titleWords = (t: string) => new Set([...words(t)].filter(w => !["model", "
 const sharedTitleWords = (a: string, b: string) => { const A = titleWords(a); return [...titleWords(b)].filter(w => A.has(w)).length; };
 const REJECT_COOLDOWN_MS = 72 * 3600_000;
 const RUMOUR = /\b(reportedly|rumou?rs?|leak(ed|s)?|sources say|could be|might be|rumeur|selon des sources)\b/i;
-/** Same event, by the rule splitForReporting uses: three title words, or one title word and five words of headline plus excerpt. */
-const sameEvent = (a: Story, b: Story) => sharedTitleWords(a.title, b.title) >= 3 ||
-  (sharedTitleWords(a.title, b.title) >= 1 && sharedWords(`${a.title} ${a.summary ?? ""}`, `${b.title} ${b.summary ?? ""}`) >= 5);
+/**
+ * Same event: three title words, or one title word and five words of headline plus the first lines. Only the
+ * first lines, because an official page read in full shares five words with almost anything about its company,
+ * and the company's own name is no evidence either.
+ */
+const opening = (s: Story) => `${s.title} ${(s.summary ?? "").slice(0, 400)}`;
+const sameEvent = (a: Story, b: Story) => {
+  if (sharedTitleWords(a.title, b.title) >= 3) return true;
+  const party = titleWords(`${isOfficial(a) ? a.source : ""} ${isOfficial(b) ? b.source : ""}`), A = titleWords(a.title);
+  return [...titleWords(b.title)].some(w => A.has(w) && !party.has(w)) && sharedWords(opening(a), opening(b)) >= 5;
+};
+/** First five letters of the longer words: enough to see that "Quantum Champions" and "champions du quantique" are one programme. */
+const stems = (s: Story) => new Set(`${s.title} ${s.summary ?? ""}`.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z]+/).filter(w => w.length >= 5).map(w => w.slice(0, 5)));
+/** The English and the French text of one government release: published within two minutes of each other, about the same things. */
+export function sameRelease(a: Story, b: Story): boolean {
+  if (!a.gov || !b.gov || a.lang === b.lang || a.level !== b.level) return false;
+  if (Math.abs(Date.parse(a.publishedAt) - Date.parse(b.publishedAt)) > 120_000) return false;
+  const A = stems(a);
+  return [...stems(b)].filter(w => A.has(w)).length >= 3;
+}
 /** Two or more outlets: one sentence each can't carry an article (the reporter skipped those, at a paid call each). */
 const MULTI_MIN = 400;
 
@@ -76,8 +118,7 @@ export function splitForReporting(clusters: Cluster[]): Cluster[] {
     const parts: Cluster[] = [];
     while (remaining.length) {
       const lead = remaining.shift()!;
-      const related = remaining.filter(s => sharedTitleWords(lead.title, s.title) >= 3 ||
-        (sharedTitleWords(lead.title, s.title) >= 1 && sharedWords(`${lead.title} ${lead.summary ?? ""}`, `${s.title} ${s.summary ?? ""}`) >= 5));
+      const related = remaining.filter(s => sameEvent(lead, s));
       for (const s of related) remaining.splice(remaining.indexOf(s), 1);
       const stories = [lead, ...related];
       parts.push({ id: lead.id, lead, stories, sources: new Set(stories.map(s => s.source)).size,
@@ -99,7 +140,8 @@ function toSources(stories: Story[]): { sources: DispatchSource[]; excerpts: str
   const chosen = [...byOutlet.values()]
     .sort((a, b) => (b.summary?.length ?? 0) - (a.summary?.length ?? 0))
     .slice(0, 6)
-    .sort((a, b) => a.publishedAt.localeCompare(b.publishedAt));
+    // The party's own page is [s1]: the story is written from it, the others check it.
+    .sort((a, b) => Number(isOfficial(b)) - Number(isOfficial(a)) || a.publishedAt.localeCompare(b.publishedAt));
   return {
     sources: chosen.map((s, i) => ({ key: `s${i + 1}`, outlet: s.source, title: s.title, url: s.link, publishedAt: s.publishedAt, storyId: s.id, official: s.lab || s.gov, lang: s.lang })),
     excerpts: chosen.map(excerptOf),
@@ -129,10 +171,11 @@ function toEvent(id: string, lead: Story, stories: Story[]): Event {
 export function pickEvents(stories: Story[], seen: Seen, now = Date.now(), d: Directives = DEFAULT_DIRECTIVES, research: Map<string, Story[]> = new Map()): { events: Event[]; skipped: Skip[] } {
   const events: Event[] = [];
   const skipped: Skip[] = [];
-  const fresh = (iso: string) => now - new Date(iso).getTime() < HOURS * 3600_000;
+  const fresh = (iso: string, hours = HOURS) => now - new Date(iso).getTime() < hours * 3600_000;
+  const freshOfficial = (s: Story) => fresh(s.publishedAt, WIRES.has(s.sourceId) ? HOURS : OFFICIAL_HOURS);
   const used = new Set<string>();
   const textOf = (group: Story[]) => group.map(s => `${s.title} ${s.summary ?? ""}`).join(" ");
-  const fitForGroup = (s: Story) => fresh(s.publishedAt) && s.kind !== "trending" && !seen.storyIds.has(s.id) && !used.has(s.id) &&
+  const fitForGroup = (s: Story) => (fresh(s.publishedAt) || (isOfficial(s) && freshOfficial(s))) && s.kind !== "trending" && !seen.storyIds.has(s.id) && !used.has(s.id) &&
     editorialGate({ title: s.title, summary: s.summary }).ok && !upsettingReasons(`${s.title} ${s.summary ?? ""}`).length && !bannedBy(`${s.title} ${s.summary ?? ""}`, d) && !RUMOUR.test(`${s.title} ${s.summary ?? ""}`);
   /** Before giving up on thin reporting: other outlets' reports of the same event, from the whole desk (government releases too). */
   const gather = (lead: Story, group: Story[]) => {
@@ -149,21 +192,25 @@ export function pickEvents(stories: Story[], seen: Seen, now = Date.now(), d: Di
   const covered = (id: string, group: Story[]) => {
     if (seen.ids.has(id) || seen.killed.has(id)) return "already written";
     if (group.some(s => seen.storyIds.has(s.id))) return "already written (shares a story with one of our newsroom summaries)";
-    const r = seen.rejectedAt.get(id);
+    const r = seen.rejectedAt.get(id) ?? group.map(s => seen.rejectedAt.get(s.id)).find(Boolean);
     if (r && now - new Date(r).getTime() < REJECT_COOLDOWN_MS) return "rejected recently";
     return null;
   };
 
-  const consider = (id: string, lead: Story, group: Story[], minChars: number) => {
+  /** Why the charter, the house rules or the owner's directives keep an event off the site, or null. */
+  const houseReason = (lead: Story, group: Story[]): string | null => {
     const gate = editorialGate({ title: lead.title, summary: lead.summary });
-    if (!gate.ok) return skipped.push({ id, title: lead.title, why: `charter gate (${gate.reason})` });
-    if (!aboutAi(group)) return skipped.push({ id, title: lead.title, why: "not about AI: only general feeds, no AI in a headline, fewer than three mentions in the reporting" });
+    if (!gate.ok) return `charter gate (${gate.reason})`;
+    if (!aboutAi(group)) return "not about AI: only general feeds, no AI in a headline, fewer than three mentions in the reporting";
     const upset = upsettingReasons(textOf(group));
-    if (upset.length) return skipped.push({ id, title: lead.title, why: `house rule, could upset or harm people (${upset.join(", ")})` });
-    if (notFamilySafe(textOf(group))) return skipped.push({ id, title: lead.title, why: "charter gate (explicit)" });
+    if (upset.length) return `house rule, could upset or harm people (${upset.join(", ")})`;
+    if (notFamilySafe(textOf(group))) return "charter gate (explicit)";
     const banned = bannedBy(textOf(group), d);
-    if (banned) return skipped.push({ id, title: lead.title, why: `owner's directives, banned topic (${banned})` });
-    const why = covered(id, group);
+    return banned ? `owner's directives, banned topic (${banned})` : null;
+  };
+
+  const consider = (id: string, lead: Story, group: Story[], minChars: number) => {
+    const why = houseReason(lead, group) ?? covered(id, group);
     if (why) return skipped.push({ id, title: lead.title, why });
     if (group.some(s => used.has(s.id))) return skipped.push({ id, title: lead.title, why: "already part of another event in this run" });
     const chars = (g: Story[]) => g.reduce((t, s) => t + (s.summary?.length ?? 0), 0);
@@ -187,6 +234,9 @@ export function pickEvents(stories: Story[], seen: Seen, now = Date.now(), d: Di
       all = [...all, ...found];
     }
     if (chars(all) < need(all)) return skipped.push({ id, title: lead.title, lead, why: `too little reporting to write from (${chars(all)} characters of excerpts from ${new Set(all.map(s => s.source)).size} outlet(s)${gathered ? `, after gathering ${gathered} more` : ", no other outlet found"}${found.length ? `, after web research` : ""}; needs ${need(all)})` });
+    // The party's own page could not be read: never write from the others' reports in its name.
+    if (d.newsrooms === "check" && isOfficial(lead) && chars(all.filter(isOfficial)) < OFFICIAL_MIN)
+      return skipped.push({ id, title: lead.title, lead, why: `too little reporting to write from: ${lead.source}'s own page gave ${chars(all.filter(isOfficial))} characters (needs ${OFFICIAL_MIN})` });
     for (const s of all) used.add(s.id);
     const e = toEvent(id, lead, all);
     if (gathered) e.gathered = gathered;
@@ -195,45 +245,66 @@ export function pickEvents(stories: Story[], seen: Seen, now = Date.now(), d: Di
   };
 
   const clusters: Cluster[] = splitForReporting(clusterStories(stories, HOURS));
-  // Government releases stay out of the front-page clusters; a release about an event outlets are
-  // reporting joins that event as its official source instead of becoming a second article.
-  const govFresh = stories.filter(s => s.gov && s.kind !== "trending" && fresh(s.publishedAt));
-  const joined = new Set<string>();
-  for (const s of govFresh) {
-    const c = clusters.find(c => c.sources >= 2 && c.stories.some(x => sharedWords(x.title, s.title) >= 3));
-    if (c) { c.stories.push(s); joined.add(s.id); }
+
+  // 1. What governments, labs and companies publish themselves, each with the newsrooms' reports of the same event as a check.
+  const own = stories.filter(s => isOfficial(s) && s.kind !== "trending" && freshOfficial(s));
+  const twin = new Map<string, Story>();
+  for (const s of own) if (s.lang === "fr" && !twin.has(s.id)) {
+    const en = own.find(x => x.lang === "en" && !twin.has(x.id) && sameRelease(x, s));
+    if (en) { twin.set(en.id, s); twin.set(s.id, en); }
   }
-  // 1. Events two or more outlets report, most-covered first (cluster order).
-  for (const c of clusters) if (c.sources >= 2) consider(c.id, c.lead, c.stories, MULTI_MIN);
-  // 2. Official announcements: a lab announcing its own news (in the clusters) or a government release. Newest first.
-  const official = [
-    ...clusters.filter(c => c.sources === 1 && c.lead.lab).map(c => ({ id: c.id, lead: c.lead, group: c.stories })),
-    ...govFresh.filter(s => !joined.has(s.id)).map(s => ({ id: s.id, lead: s, group: [s] })),
-  ].sort((a, b) => b.lead.publishedAt.localeCompare(a.lead.publishedAt));
-  // One source has to carry a whole article (120+ words): thin blog excerpts only burn a model call and get turned down.
-  // At most one lone announcement per outlet in LONE_OUTLET_HOURS, and one per run: our own picks, not one lab's press office.
+  const official = own
+    .filter(s => !(s.lang === "fr" && twin.has(s.id))) // the English text leads; the French one gives the translator its names
+    .map(lead => {
+      const other = twin.get(lead.id);
+      const mates = clusters.find(c => c.stories.includes(lead))?.stories ?? [];
+      // A report the house rules keep off the site is left out; one we already used shows the event is already written.
+      const reports = stories.filter(s => s !== lead && s !== other && !isOfficial(s) && (seen.storyIds.has(s.id) || fitForGroup(s)) &&
+        (mates.includes(s) || sameEvent(lead, s) || (lead.gov && sharedWords(lead.title, s.title) >= 3)));
+      return { lead, wire: WIRES.has(lead.sourceId), group: [lead, ...(other ? [other] : []), ...reports] };
+    })
+    .sort((a, b) => Number(a.wire) - Number(b.wire) || Number(b.group.some(s => !isOfficial(s))) - Number(a.group.some(s => !isOfficial(s))) || b.lead.publishedAt.localeCompare(a.lead.publishedAt));
   const loneThisRun = new Set<string>();
-  for (const o of official) {
-    const outlet = o.lead.source;
+  const recent = (seen.recentOfficial ?? []).slice(0, 10);
+  const wires = new Set<string>();
+  for (const { lead, wire, group } of official) {
+    const skip = (why: string) => skipped.push({ id: lead.id, title: lead.title, why });
+    if (wire && PROMO.test(lead.title)) { skip("a paid notice (award, ranking, market report, trade show), not news"); continue; }
+    if (lead.gov && ADVISORY.test(lead.title)) { skip("an advisory: the news comes with the release itself"); continue; }
+    if (CUSTOMER_STORY.test(lead.link)) { skip("a customer story: advertising, not news"); continue; }
+    const outlet = lead.source, checked = group.some(s => !isOfficial(s));
+    const rest = REST.get(outlet) ?? LONE_OUTLET_HOURS;
     const last = seen.loneOutlets?.get(outlet);
-    if (loneThisRun.has(outlet) || (last && now - new Date(last).getTime() < LONE_OUTLET_HOURS * 3600_000)) {
-      skipped.push({ id: o.id, title: o.lead.title, why: `${outlet} already had its own announcement on our front page in the last ${LONE_OUTLET_HOURS} hours` });
+    // Our own picks, not one party's press office. An event other newsrooms report too is news whoever announced it.
+    if (!checked && (loneThisRun.has(outlet) || (last && now - new Date(last).getTime() < rest * 3600_000))) { skip(`${outlet} already had its own announcement on our front page in the last ${rest} hours`); continue; }
+    if (!checked && recent.filter(o => o.includes(outlet)).length >= PARTY_SHARE) { skip(`${outlet} already has ${PARTY_SHARE} of our last ${recent.length} official pieces`); continue; }
+    const before = events.length;
+    // One source has to carry a whole article (120+ words): thin blog excerpts only burn a model call and get turned down.
+    consider(lead.id, lead, group, 600);
+    if (events.length > before) { if (!checked) loneThisRun.add(outlet); if (wire) wires.add(lead.id); }
+  }
+
+  // 2. Events only other newsrooms report. They are not ours to retell: research.ts looks for the document behind them.
+  for (const c of clusters) {
+    if (c.stories.some(isOfficial)) continue;
+    const text = `${c.lead.title} ${c.lead.summary ?? ""}`;
+    if (c.lead.kind === "trending") { skipped.push({ id: c.id, title: c.lead.title, why: "single outlet, a trending link" }); continue; }
+    if (c.sources === 1 && RUMOUR.test(text)) { skipped.push({ id: c.id, title: c.lead.title, why: "single outlet, rumour or leak" }); continue; }
+    if (d.newsrooms === "write") { consider(c.id, c.lead, c.stories, c.sources >= 2 ? MULTI_MIN : 450); continue; }
+    const found = (research.get(c.id) ?? []).filter(isOfficial);
+    if (!found.length) {
+      const reason = houseReason(c.lead, c.stories) ?? covered(c.id, c.stories);
+      skipped.push(reason ? { id: c.id, title: c.lead.title, why: reason }
+        : { id: c.id, title: c.lead.title, lead: c.lead, why: `${WAITING}: only ${[...new Set(c.stories.map(s => s.source))].slice(0, 3).join(", ")} reported it` });
       continue;
     }
-    const before = events.length;
-    consider(o.id, o.lead, o.group, 600);
-    if (events.length > before && new Set(events[events.length - 1].sources.map(x => x.outlet)).size === 1) loneThisRun.add(outlet);
-  }
-  // 3. One newsroom's own detailed report (owner's decision, 2026-10-17): written with that outlet named as the source.
-  //    Never trending links, and never rumours, leaks or "reportedly" stories; thin excerpts can't carry an article.
-  for (const c of clusters) if (c.sources === 1 && !c.lead.lab) {
-    if (c.lead.kind === "trending") skipped.push({ id: c.id, title: c.lead.title, why: "single outlet, a trending link" });
-    else if (RUMOUR.test(`${c.lead.title} ${c.lead.summary ?? ""}`)) skipped.push({ id: c.id, title: c.lead.title, why: "single outlet, rumour or leak" });
-    else consider(c.id, c.lead, c.stories, 450);
+    consider(c.id, c.lead, [...(research.get(c.id) ?? []), ...c.stories], 600);
+    const e = events[events.length - 1];
+    if (e?.id === c.id) e.researched = research.get(c.id)!.length;
   }
   // The owner's focus: Canadian stories first, then a focus topic; ties keep the order above (most-covered first).
   const score = (e: Event) => (e.region === "canada" ? 2 : 0) + (focusHits(e.sources.map((s, i) => `${s.title} ${e.excerpts[i] ?? ""}`).join(" "), d).length ? 1 : 0);
-  const ranked = events.map((e, i) => ({ e, i, s: score(e) })).sort((a, b) => b.s - a.s || a.i - b.i).map(x => x.e);
+  const ranked = events.map((e, i) => ({ e, i, s: score(e) - (wires.has(e.id) ? 3 : 0) })).sort((a, b) => b.s - a.s || a.i - b.i).map(x => x.e);
   return { events: ranked, skipped };
 }
 
@@ -259,8 +330,8 @@ export function pickBrief(stories: Story[], seen: Seen, now = Date.now(), d: Dir
     .filter(s => s.region === "canada" && s.kind !== "trending" && now - new Date(s.publishedAt).getTime() < HOURS * 3600_000)
     .filter(s => !seen.storyIds.has(s.id) && (s.summary?.length ?? 0) >= 120)
     .filter(s => editorialGate({ title: s.title, summary: s.summary }).ok && !upsettingReasons(text(s)).length && !bannedBy(text(s), d) && !RUMOUR.test(text(s)))
-    // Focus topics first, then the richest reporting, then the newest.
-    .sort((a, b) => focusHits(text(b), d).length - focusHits(text(a), d).length || (b.summary?.length ?? 0) - (a.summary?.length ?? 0) || b.publishedAt.localeCompare(a.publishedAt));
+    // Official releases first, then focus topics, then the richest reporting, then the newest.
+    .sort((a, b) => Number(isOfficial(b)) - Number(isOfficial(a)) || focusHits(text(b), d).length - focusHits(text(a), d).length || (b.summary?.length ?? 0) - (a.summary?.length ?? 0) || b.publishedAt.localeCompare(a.publishedAt));
   const chosen: Story[] = [];
   for (const s of pool) {
     if (chosen.length >= d.brief.maxStories) break;

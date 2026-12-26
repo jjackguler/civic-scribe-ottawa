@@ -8,7 +8,7 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocale } from "@/lib/locale-context";
 import { deskLabel, deskOfSummary } from "@/lib/desks";
-import type { NewsroomSummary } from "@/lib/newsroom-types";
+import { creditWord, type NewsroomSummary } from "@/lib/newsroom-types";
 import type { Locale } from "@/lib/i18n";
 import { readSaved, writeSaved } from "@/lib/mobile-store";
 import { buzz, calm, useDealt } from "@/lib/look-store";
@@ -26,7 +26,6 @@ const COPY = {
     how: "Swipe right to keep a story, left to skip it. Or use the buttons.",
     left: (n: number) => (n === 1 ? "story left" : "stories left"),
     skip: "Skip", keep: "Keep", undo: "Go back one", again: "Deal them again",
-    from: "Reported by",
     end: "You're up to date.",
     kept: "You kept these for later:", none: "You kept nothing. A clean desk.",
     saved: "Your saved stories", daily: "Now the Daily Three", all: "All summaries",
@@ -37,7 +36,6 @@ const COPY = {
     how: "Glissez à droite pour garder une nouvelle, à gauche pour la passer. Ou utilisez les boutons.",
     left: (n: number) => (n === 1 ? "nouvelle restante" : "nouvelles restantes"),
     skip: "Passer", keep: "Garder", undo: "Revenir d'une carte", again: "Redistribuer les cartes",
-    from: "D'après",
     end: "Vous êtes à jour.",
     kept: "Vous avez gardé pour plus tard :", none: "Vous n'avez rien gardé. Un bureau bien rangé.",
     saved: "Vos nouvelles enregistrées", daily: "Au tour des trois du jour", all: "Tous les résumés",
@@ -45,7 +43,7 @@ const COPY = {
   },
 } as const;
 
-type Card = { s: NewsroomSummary; image: TopicImage };
+type Card = { s: NewsroomSummary; image: TopicImage | null };
 
 const pathOf = (s: NewsroomSummary, locale: Locale) => `${locale === "fr" ? "/fr" : ""}/article/${s.slug[locale]}`;
 
@@ -59,8 +57,7 @@ export function StoryStack({ items }: { items: NewsroomSummary[] }) {
   const { locale } = useLocale();
   const L = COPY[locale];
   const cards = useMemo<Card[]>(() => {
-    const taken = new Set<string>();
-    return items.slice(0, SIZE).map(s => ({ s, image: photoFor(s, taken) }));
+    return items.slice(0, SIZE).map(s => ({ s, image: photoFor(s) }));
   }, [items]);
   const [dealt, updateDealt, ready] = useDealt();
   // What happened during this visit, oldest first: it drives "Go back one" and the end card.
@@ -118,7 +115,7 @@ export function StoryStack({ items }: { items: NewsroomSummary[] }) {
                 <ul>
                   {kept.map(c => (
                     <li key={c.s.id}>
-                      <Link to="/article/$slug" params={{ slug: c.s.slug[locale] }}><Photo image={c.image} sizes="64px" /><span>{c.s[locale].headline}</span></Link>
+                      <Link to="/article/$slug" params={{ slug: c.s.slug[locale] }}>{c.image && <Photo image={c.image} sizes="64px" />}<span>{c.s[locale].headline}</span></Link>
                     </li>
                   ))}
                 </ul>
@@ -205,17 +202,15 @@ function DeckCard({ card, depth, tone, eager, locale, onLeave, handle }: {
   };
 
   return (
-    <article ref={el} className={`lk-sc is-${depth} tone-${tone}`} aria-hidden={top ? undefined : true} inert={top ? undefined : true} {...on}>
-      <div className="lk-ph">
-        <Photo image={image} eager={eager} sizes="(max-width: 900px) 94vw, 520px" />
-        <b className="lk-tag is-yes" aria-hidden="true">{L.keep}</b>
-        <b className="lk-tag is-no" aria-hidden="true">{L.skip}</b>
-      </div>
+    <article ref={el} className={`lk-sc ${image ? "" : "is-bare"} is-${depth} tone-${tone}`} aria-hidden={top ? undefined : true} inert={top ? undefined : true} {...on}>
+      {image && <div className="lk-ph"><Photo image={image} eager={eager} sizes="(max-width: 900px) 94vw, 520px" /></div>}
+      <b className="lk-tag is-yes" aria-hidden="true">{L.keep}</b>
+      <b className="lk-tag is-no" aria-hidden="true">{L.skip}</b>
       <div className="lk-tx">
         <p className="lk-k">{deskLabel(deskOfSummary(s), locale)} · <time dateTime={s.createdAt}>{new Date(s.createdAt).toLocaleDateString(locale === "fr" ? "fr-CA" : "en-CA", { month: "long", day: "numeric", timeZone: "America/Toronto" })}</time></p>
         <h3 className="lk-h"><Link to="/article/$slug" params={{ slug: s.slug[locale] }} draggable={false}>{c.headline}</Link></h3>
         <p className="lk-dek">{c.dek}</p>
-        <p className="lk-from">{L.from} {s.outlets.slice(0, 2).join(", ")}{s.outlets.length > 2 ? ` +${s.outlets.length - 2}` : ""}</p>
+        <p className="lk-from">{creditWord(s, locale)} {s.outlets.slice(0, 2).join(", ")}{s.outlets.length > 2 ? ` +${s.outlets.length - 2}` : ""}</p>
         <PhotoCredit image={image} />
       </div>
     </article>
