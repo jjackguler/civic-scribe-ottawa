@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "id": "7azczr",
+  "slug": {
+    "en": "ai-models-clone-open-source-apps",
+    "fr": "modeles-ia-clonent-applications-libres"
+  },
+  "createdAt": "2026-12-26T08:35:59.068Z",
+  "updatedAt": "2026-12-26T08:35:59.068Z",
+  "topic": "agents",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "The Decoder",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "publishedAt": "2026-12-26T08:12:33.000Z",
+      "storyId": "7azczr",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/labs/agents",
+      "title": {
+        "en": "Agents",
+        "fr": "Les agents"
+      }
+    }
+  ],
+  "cover": {
+    "color": "signal",
+    "motif": "dots",
+    "en": {
+      "kicker": "Agent benchmark",
+      "big": "69%",
+      "small": "of use cases handled by Claude Sonnet 5.5"
+    },
+    "fr": {
+      "kicker": "Test d'agents",
+      "big": "69 %",
+      "small": "des cas d'usage traités par Claude Sonnet 5.5"
+    }
+  },
+  "en": {
+    "headline": "Researchers give 11 AI models eight hours to clone 37 open-source apps",
+    "news": "The Decoder reports that ProgramBench Pro gave 11 AI models eight hours each to recreate 37 open-source apps without their source code, with uneven results and costs.",
+    "thirty": [
+      "ProgramBench Pro tested 11 AI models on rebuilding 37 open-source apps.",
+      "Each model had eight hours and no access to the source code.",
+      "Claude Sonnet 5.5 handled 69 percent of use cases; GPT-6.1 Sol cost $38."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The Decoder says each of the 11 AI models in ProgramBench Pro had eight hours to rebuild 37 open-source apps, such as Audacity, with no access to the source code.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder says GPT-6.1 Sol came close to that result for just $38.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder says the clones still stumble on details but could soon replace expensive software subscriptions.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether other outlets or the researchers confirm these results.",
+      "Whether the clones could replace paid software in practice."
+    ],
+    "matters": "The source says these AI-built clones may one day replace costly software subscriptions, though they still get details wrong.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "An AI agent is software that can plan and act on its own. Researchers asked 11 AI models to rebuild 37 free, open-source programs, such as the audio editor Audacity, without seeing the original code. Each had eight hours [s1].",
+        "The copies still make mistakes in the details, says The Decoder [s1]."
+      ],
+      "standard": [
+        "According to The Decoder, researchers ran a test called ProgramBench Pro on 11 AI models. Each model had eight hours to recreate 37 open-source apps, including Audacity, without access to the source code [s1].",
+        "Only The Decoder's report is available here, so the figures below are not confirmed by other outlets [s1].",
+        "It says GPT-6.1 Sol came close to that result for just $38 [s1].",
+        "The outlet adds that the clones still stumble on the details [s1]. It also says they could soon replace expensive software subscriptions, which is the outlet's assessment rather than a tested result [s1].",
+        "The excerpt does not say who ran the benchmark, how a use case was scored, or how the other nine models performed. [s1]",
+        "For people who pay for software, the report points to a possible future where AI agents build working copies at low cost. The Decoder says the copies are not yet reliable on details [s1].",
+        "The source says nothing about legal, licensing or job effects. [s1]",
+        "Agents are software that plans, uses tools and acts on its own [b1]."
+      ],
+      "expert": [
+        "ProgramBench Pro tasked 11 models with reimplementing 37 open-source applications within an eight-hour budget, without source access.",
+        "The excerpt gives no scoring method, no results for the other models and no variance. It comes from a single outlet [s1]."
+      ]
+    },
+    "seoTitle": "11 AI models tried to clone 37 open-source apps",
+    "dek": "ProgramBench Pro tested whether AI models could rebuild apps such as Audacity without source code. According to The Decoder, GPT-6.1 Sol reached a comparable result for just $38, and the clones still stumble on details.",
+    "metaDescription": "ProgramBench Pro gave 11 AI models eight hours each to recreate 37 open-source apps without source code. Results and costs were uneven…",
+    "keywords": [
+      "ai agents",
+      "clone open-source apps",
+      "programbench pro",
+      "audacity ai clone",
+      "ai software costs"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "According to The Decoder, researchers ran a test called ProgramBench Pro on 11 AI models. Each model had eight hours to recreate 37 open-source apps, including Audacity, without access to the source code [s1].",
+          "Only The Decoder's report is available here, so the figures below are not confirmed by other outlets [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "It says GPT-6.1 Sol came close to that result for just $38 [s1].",
+          "The outlet adds that the clones still stumble on the details [s1]. It also says they could soon replace expensive software subscriptions, which is the outlet's assessment rather than a tested result [s1].",
+          "The excerpt does not say who ran the benchmark, how a use case was scored, or how the other nine models performed. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who pay for software, the report points to a possible future where AI agents build working copies at low cost. The Decoder says the copies are not yet reliable on details [s1].",
+          "The source says nothing about legal, licensing or job effects. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Agents are software that plans, uses tools and acts on its own [b1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What did ProgramBench Pro test?",
+        "a": "It tested whether 11 AI models could recreate 37 open-source apps, including Audacity, in eight hours each without access to the source code."
+      },
+      {
+        "q": "Are the figures confirmed by other outlets?",
+        "a": "No. Only The Decoder's report is available, so the figures are not confirmed by other outlets."
+      },
+      {
+        "q": "Do the AI-built clones work well?",
+        "a": "According to The Decoder, the clones still stumble on the details."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Onze modèles d'IA ont huit heures pour cloner 37 applications libres sans code source",
+    "news": "Selon The Decoder, ProgramBench Pro a donné huit heures à chacun des 11 modèles d'IA pour recréer 37 applications libres sans code source. Les résultats et les coûts varient beaucoup.",
+    "thirty": [
+      "ProgramBench Pro a mis 11 modèles d'IA à l'épreuve : rebâtir 37 applications libres.",
+      "Chaque modèle disposait de huit heures et n'avait pas accès au code source.",
+      "Claude Sonnet 5.5 a traité 69 % des cas d'usage; GPT-6.1 Sol a coûté 38 $."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Selon The Decoder, chacun des 11 modèles d'IA de ProgramBench Pro avait huit heures pour reconstruire 37 applications libres, dont Audacity, sans accès au code source.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder affirme que GPT-6.1 Sol s'est approché de ce résultat pour seulement 38 $.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The Decoder affirme que les clones butent encore sur des détails, mais qu'ils pourraient bientôt remplacer des abonnements logiciels coûteux.",
+        "by": "The Decoder",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Reste à savoir si d'autres médias ou les chercheurs confirment ces résultats.",
+      "Reste à savoir si les clones pourraient remplacer des logiciels payants en pratique."
+    ],
+    "matters": "Selon la source, ces clones bâtis par l'IA pourraient un jour remplacer des abonnements logiciels coûteux, même s'ils se trompent encore sur des détails.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un agent d'IA est un logiciel capable de planifier et d'agir seul. Des chercheurs ont demandé à 11 modèles d'IA de rebâtir 37 programmes libres et gratuits, comme l'éditeur audio Audacity, sans voir le code d'origine. Chacun avait huit heures [s1].",
+        "Selon The Decoder, les copies comportent encore des erreurs dans les détails [s1]."
+      ],
+      "standard": [
+        "Selon The Decoder, des chercheurs ont fait passer un test appelé ProgramBench Pro à 11 modèles d'IA. Chaque modèle avait huit heures pour recréer 37 applications libres, dont Audacity, sans accès au code source [s1].",
+        "Seul le compte rendu de The Decoder est disponible ici. Les chiffres ci-dessous ne sont donc pas confirmés par d'autres médias [s1].",
+        "Le média indique que Claude Sonnet 5.5 a traité 69 % des cas d'usage, à un coût moyen de 580 $ par application. GPT-6.1 Sol s'en est approché pour seulement 38 $ [s1].",
+        "Le média ajoute que les clones butent encore sur les détails [s1]. Il estime aussi qu'ils pourraient bientôt remplacer des abonnements logiciels coûteux. Il s'agit de son évaluation, non d'un résultat testé [s1].",
+        "L'extrait ne précise ni qui a mené l'évaluation, ni comment un cas d'usage était noté, ni les résultats des neuf autres modèles [s1].",
+        "Pour les personnes qui paient pour des logiciels, ce compte rendu laisse entrevoir un avenir où des agents d'IA fabriquent à faible coût des copies fonctionnelles. The Decoder précise que ces copies ne sont pas encore fiables dans les détails [s1].",
+        "La source ne dit rien des effets juridiques, des licences ou de l'emploi [s1].",
+        "Les agents sont des logiciels qui planifient, utilisent des outils et agissent seuls [b1]."
+      ],
+      "expert": [
+        "ProgramBench Pro a confié à 11 modèles la réimplémentation de 37 applications libres, avec un budget de huit heures et sans accès au code source.",
+        "L'extrait ne donne ni méthode de notation, ni résultats pour les autres modèles, ni mesure de variance. Il provient d'un seul média [s1]."
+      ]
+    },
+    "seoTitle": "11 modèles d'IA tentent de cloner 37 applications libres",
+    "dek": "Selon The Decoder, Claude Sonnet 5.5 a couvert 69 % des cas d'usage, pour un coût moyen de 580 $ par application. GPT-6.1 Sol s'en est approché pour seulement 38 $.",
+    "metaDescription": "ProgramBench Pro a donné huit heures à chaque modèle pour recréer 37 applications libres sans code source. Résultats et coûts varient, selon The Decoder.",
+    "keywords": [
+      "agents d'ia",
+      "cloner applications libres",
+      "programbench pro",
+      "clone audacity ia",
+      "coût logiciels ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Selon The Decoder, des chercheurs ont fait passer un test appelé ProgramBench Pro à 11 modèles d'IA. Chaque modèle avait huit heures pour recréer 37 applications libres, dont Audacity, sans accès au code source [s1].",
+          "Seul le compte rendu de The Decoder est disponible ici. Les chiffres ci-dessous ne sont donc pas confirmés par d'autres médias [s1]."
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Le média indique que Claude Sonnet 5.5 a traité 69 % des cas d'usage, à un coût moyen de 580 $ par application. GPT-6.1 Sol s'en est approché pour seulement 38 $ [s1].",
+          "Le média ajoute que les clones butent encore sur les détails [s1]. Il estime aussi qu'ils pourraient bientôt remplacer des abonnements logiciels coûteux. Il s'agit de son évaluation, non d'un résultat testé [s1].",
+          "L'extrait ne précise ni qui a mené l'évaluation, ni comment un cas d'usage était noté, ni les résultats des neuf autres modèles [s1]."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les personnes qui paient pour des logiciels, ce compte rendu laisse entrevoir un avenir où des agents d'IA fabriquent à faible coût des copies fonctionnelles. The Decoder précise que ces copies ne sont pas encore fiables dans les détails [s1].",
+          "La source ne dit rien des effets juridiques, des licences ou de l'emploi [s1]."
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Les agents sont des logiciels qui planifient, utilisent des outils et agissent seuls [b1]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Que teste ProgramBench Pro ?",
+        "a": "Le test vérifie si 11 modèles d'IA peuvent recréer 37 applications libres, dont Audacity, en huit heures chacun, sans accès au code source."
+      },
+      {
+        "q": "Les chiffres sont-ils confirmés par d'autres médias ?",
+        "a": "Non. Seul le compte rendu de The Decoder est disponible, donc les chiffres ne sont pas confirmés par d'autres médias."
+      },
+      {
+        "q": "Les clones créés par l'IA fonctionnent-ils bien ?",
+        "a": "Selon The Decoder, les clones butent encore sur les détails."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 170,
+    "fr": 203
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-26T08:35:21.510Z",
+      "verdict": "done",
+      "notes": [
+        "197 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-26T08:35:28.995Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canada, 5.5's.",
+        "Too close to The Decoder's wording (\"programbench pro gave 11 ai models eight hours to…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Not in the sources (names or numbers): 5.5's, denial not in the sources: \"It does not describe effects on specific groups of readers.\".",
+        "Too close to The Decoder's wording (\"claude sonnet 5 5 handled 69 percent of the…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 7 sentence(s) that still failed:",
+        "cut: \"It does not describe effects on specific groups of readers.\"",
+        "cut: \"How GPT-6.1 Sol's score compares exactly with Claude Sonnet 5.5's.\"",
+        "cut: \"The Decoder says Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app.\"",
+        "cut: \"The best result, from Claude Sonnet 5.5, covered 69 percent of the things the apps should do, at about $580 per app.\"",
+        "cut: \"GPT-6.1 Sol came close for $38.\"",
+        "cut: \"Claude Sonnet 5.5 handled 69 percent of use cases at an average of $580 per app; GPT-6.1 Sol came close at $38 [s1].\"",
+        "cut: \"The Decoder reports that Claude Sonnet 5.5 handled 69 percent of the use cases, at an average cost of $580 per app [s1].\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-26T08:35:34.114Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states the test as fact without naming The Decoder. Attribute it, for example 'According to The Decoder, researchers gave 11 AI models...', because the only source is one outlet and the results are unconfirmed.",
+        "The 'thirty' bullets state the 69 percent and $38 figures without attribution. Add [s1] or 'according to The Decoder' to each.",
+        "'Working copies at low cost' generalises from one model's $38 figure. Say that the source reports GPT-6.1 Sol came close for $38, and avoid implying that low cost holds across models.",
+        "The 'matters' line about software subscriptions should keep the source's framing: the outlet's assessment that clones 'could soon' replace subscriptions, not a tested result."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-26T08:35:45.514Z",
+      "verdict": "pass",
+      "notes": [
+        "203 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-26T08:35:55.855Z",
+      "verdict": "done",
+      "notes": [
+        "en: 11 AI models tried to clone 37 open-source apps (47)",
+        "fr: 11 modèles d'IA tentent de cloner 37 applications libres (56)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-26T08:35:59.068Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: signal/dots \"69%\""
+      ]
+    }
+  ]
+}

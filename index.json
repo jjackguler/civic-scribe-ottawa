@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-25T10:34:07.470Z",
+  "updatedAt": "2026-12-26T08:35:59.070Z",
   "items": [
+    {
+      "id": "7azczr",
+      "slug": {
+        "en": "ai-models-clone-open-source-apps",
+        "fr": "modeles-ia-clonent-applications-libres"
+      },
+      "createdAt": "2026-12-26T08:35:59.068Z",
+      "updatedAt": "2026-12-26T08:35:59.068Z",
+      "topic": "agents",
+      "format": "numbers",
+      "outlets": [
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-26T08:12:33.000Z"
+      ],
+      "storyIds": [
+        "7azczr"
+      ],
+      "official": false,
+      "cover": {
+        "color": "signal",
+        "motif": "dots",
+        "en": {
+          "kicker": "Agent benchmark",
+          "big": "69%",
+          "small": "of use cases handled by Claude Sonnet 5.5"
+        },
+        "fr": {
+          "kicker": "Test d'agents",
+          "big": "69 %",
+          "small": "des cas d'usage traités par Claude Sonnet 5.5"
+        }
+      },
+      "words": 170,
+      "en": {
+        "headline": "Researchers give 11 AI models eight hours to clone 37 open-source apps",
+        "dek": "ProgramBench Pro tested whether AI models could rebuild apps such as Audacity without source code. According to The Decoder, GPT-6.1 Sol reached a comparable result for just $38, and the clones still stumble on details.",
+        "news": "The Decoder reports that ProgramBench Pro gave 11 AI models eight hours each to recreate 37 open-source apps without their source code, with uneven results and costs.",
+        "matters": "The source says these AI-built clones may one day replace costly software subscriptions, though they still get details wrong."
+      },
+      "fr": {
+        "headline": "Onze modèles d'IA ont huit heures pour cloner 37 applications libres sans code source",
+        "dek": "Selon The Decoder, Claude Sonnet 5.5 a couvert 69 % des cas d'usage, pour un coût moyen de 580 $ par application. GPT-6.1 Sol s'en est approché pour seulement 38 $.",
+        "news": "Selon The Decoder, ProgramBench Pro a donné huit heures à chacun des 11 modèles d'IA pour recréer 37 applications libres sans code source. Les résultats et les coûts varient beaucoup.",
+        "matters": "Selon la source, ces clones bâtis par l'IA pourraient un jour remplacer des abonnements logiciels coûteux, même s'ils se trompent encore sur des détails."
+      }
+    },
     {
       "id": "tzdk19",
       "slug": {
