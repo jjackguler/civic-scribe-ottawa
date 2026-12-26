@@ -21,7 +21,7 @@ export type Candidate = { page: string; title: string; about: string; author: st
 export type Found = { art: Omit<StoryArt, "file" | "small">; big: Uint8Array; small: Uint8Array };
 
 const API = "https://commons.wikimedia.org/w/api.php";
-const AGENT = "AIBroadsheetNewsroom/1.0 (https://aibroadsheet.ca)";
+const AGENT = "AIBroadsheetNewsroom/1.0 (https://aibroadsheet.com)";
 const SECONDS = 20_000;
 /** Commons serves these widths from its cache. */
 const BIG = 1280, SMALL = 500;

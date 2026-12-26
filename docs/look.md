@@ -37,7 +37,7 @@ office; a reader takes it for the office. "Illustrative photo" in small print do
   Commons file must name it too, a model must confirm it is the very thing, and the caption says what it shows. Licences:
   CC0, public domain, CC BY, CC BY-SA. No recognisable people. `NEWSROOM_PHOTOS=off` turns the search off.
 - **Everything else** gets one of our own still lifes (`src/lib/topic-images.ts`, `public/img/scenes`): one plain object on
-  one colour, a 3D scene made in code, credited "Illustration". The page designer picks it (`cover.scene`); older stories
+  one colour, a 3D scene made in code. No line under it (owner, 26 Dec 2026). The page designer picks it (`cover.scene`); older stories
   are matched by keyword. Each needs `<id>-960.webp` and `<id>-480.webp` (`scripts/newsroom/frontpage-test.ts`).
 - **A big story** can get an illustration made for it by hand, kept with the story (`cover.art`, empty licence).
 - Never a picture put together from a kit of flat icons: the owner turned that down on 26 Dec too.

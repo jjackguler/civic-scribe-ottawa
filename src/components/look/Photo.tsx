@@ -7,7 +7,7 @@
 import { useLocale } from "@/lib/locale-context";
 import type { NewsroomSummary } from "@/lib/newsroom-types";
 import { deskOfSummary } from "@/lib/desks";
-import { artImage, imageAlt, OURS_CREDIT, photoCaption, photoOf, topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
+import { artImage, imageAlt, photoCaption, photoOf, topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
 
 export function photoFor(s: Pick<NewsroomSummary, "id" | "topic" | "cover"> & { en: { headline: string; dek?: string; news?: string } }, taken?: Set<string>): TopicImage {
   if (s.cover?.art) return artImage(s.id, s.cover.art);
@@ -35,11 +35,11 @@ export function Photo({ image, sizes = "(max-width: 900px) 100vw, 50vw", eager =
   );
 }
 
-/** What a photo shows, its photographer and licence, linked, as the licences ask; or that we made the picture. */
+/** What a photo shows, its photographer and licence, linked, as the licences ask. Our own illustrations run without a line. */
 export function PhotoCredit({ image, className = "" }: { image: TopicImage; className?: string }) {
   const { locale } = useLocale();
   const a = photoOf(image);
-  if (!a) return <p className={`lk-cred ${className}`}>{OURS_CREDIT[locale]}</p>;
+  if (!a) return null;
   return (
     <p className={`lk-cred ${className}`}>
       {photoCaption(a, locale)}{" "}

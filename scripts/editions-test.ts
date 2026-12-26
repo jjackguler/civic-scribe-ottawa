@@ -23,7 +23,7 @@ import { camera, dots, spot } from "../src/editions/world";
 import { advance, hands, setType, typeHtml } from "../src/editions/type";
 import { PLATE } from "../src/editions/nameplate";
 import { board, cellOf, COLS, isLetter, LIGHTS, ROWS, SECONDS, SHOWS } from "../src/editions/led";
-import { artImage, creditLine, imageAlt, OURS_CREDIT, photoOf, TOPIC_IMAGES, topicImageFor, topicPhotoUrl } from "../src/lib/topic-images";
+import { artImage, creditLine, imageAlt, photoOf, TOPIC_IMAGES, topicImageFor, topicPhotoUrl } from "../src/lib/topic-images";
 import { creditWord, type NewsroomSummary } from "../src/lib/newsroom-types";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
@@ -182,15 +182,16 @@ const art = { file: "images/x.jpg", small: "images/x-500.jpg", alt: { en: "A str
 const shot = artImage("x", art), made = artImage("y", { ...art, author: "", license: "", licenseUrl: "", page: "" });
 assert(topicPhotoUrl(shot, 480).endsWith("/images/x-500.jpg") && topicPhotoUrl(shot, 960).endsWith("/images/x.jpg") && imageAlt(shot, "fr") === "Une rue de Toronto");
 assert(photoOf(shot) && creditLine(shot, "en") === "Photo: A street in Toronto. A. Person, CC BY 4.0", "a photo's caption says what it shows");
-assert(!photoOf(made) && creditLine(made, "fr") === OURS_CREDIT.fr);
-// No stock photo stands beside a story any more: the library is our own illustrations, and says so (owner: "misleading, never").
-assert(TOPIC_IMAGES.every(t => !photoOf(t) && creditLine(t, "en").startsWith("Illustration: ") && t.alt.fr !== t.alt.en) && !existsSync(new URL("../public/img/topics", import.meta.url)));
+assert(!photoOf(made) && creditLine(made, "fr") === "");
+for (const f of ["components/look/Photo.tsx", "components/EightyEight.tsx", "lib/topic-images.ts", "routes/how-we-use-ai.tsx"]) assert(!/made in code with the help|r[ée]alis[ée]e en code avec l.aide de l.IA, et|Illustration ?:/.test(read(`src/${f}`)), f);
+// No stock photo stands beside a story any more: the library is our own illustrations (owner: "misleading, never"), and they run without a line under them.
+assert(TOPIC_IMAGES.every(t => !photoOf(t) && creditLine(t, "en") === "" && creditLine(t, "fr") === "" && t.alt.fr !== t.alt.en) && !existsSync(new URL("../public/img/topics", import.meta.url)));
 assert.equal(topicImageFor("OpenAI will open a Toronto office", "", "ai", new Set(), "work").id, "work");
 assert.equal(topicImageFor("Judge fines a chatbot maker", "", "ai").id, "law");
 assert.equal(topicImageFor("x", "", "canada", new Set(), "no-such").id, "rules");
 assert(read("src/components/look/Photo.tsx").includes("if (s.cover?.art) return artImage("), "the story's own picture goes before the library");
-const torn = cutCover(plain[0], "en", { src: "a.jpg", alt: "a", whole: true }, OURS_CREDIT.en, words5);
-assert(torn.kind === "cut" && torn.shape === 4 && coverHtml(torn).includes("made in code"));
+const torn = cutCover(plain[0], "en", { src: "a.jpg", alt: "a", whole: true }, "", words5);
+assert(torn.kind === "cut" && torn.shape === 4 && !coverHtml(torn).includes("cv-ph"));
 assert.deepEqual([creditWord({ official: true }, "en"), creditWord({}, "en"), creditWord({ official: true }, "fr")], ["Announced by", "Reported by", "Annoncé par"]);
 
 console.log("Editions checks passed.");

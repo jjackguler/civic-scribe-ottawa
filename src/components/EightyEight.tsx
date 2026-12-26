@@ -35,7 +35,7 @@ import {
 import type { Locale } from "@/lib/i18n";
 import { deskOf, deskOfSummary, deskLabel, type DeskId } from "@/lib/desks";
 import { NewsroomCover } from "./NewsroomCover";
-import { artImage, imageAlt, OURS_CREDIT, photoCaption, photoOf, topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
+import { artImage, imageAlt, photoCaption, photoOf, topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
 import type { Cover, CoverColor, CoverMotif } from "@/lib/newsroom-types";
 import {
   originalPublishable,
@@ -55,7 +55,7 @@ type Flag = "breaking" | "developing" | null;
  * Our own explainer video on the same story first; then the newsroom piece's house cover; then a
  * photo only where the publisher's terms allow it (rights.ts keeps `image` for those alone);
  * otherwise one of our own still lifes (topic-images.ts; owner, 19 Dec 2026: "88 seconds looks
- * bland, no images", and 26 Dec 2026: no misleading photos, ever), labelled as an illustration. Never another publisher's photo without leave, never a photo of people.
+ * bland, no images", and 26 Dec 2026: no misleading photos, ever). Never another publisher's photo without leave, never a photo of people.
  */
 export type Visual =
   | { kind: "video"; original: Original }
@@ -859,16 +859,12 @@ function SlideVisual({
           decoding="async"
           className={`h-full w-full object-cover ${active ? "eighty-drift" : ""}`}
         />
-        {!compact && (
+        {!compact && photo && (
           <figcaption className="absolute bottom-0 right-0 max-w-full truncate bg-black/70 px-2 py-1 text-[0.7rem] text-white/80">
-            {!photo ? OURS_CREDIT[locale] : (
-              <>
-                {photoCaption(photo, locale)}{" "}
-                <a href={photo.page} target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:underline">{photo.author}</a>
-                {", "}
-                <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline-offset-2 hover:underline">{photo.license}</a>
-              </>
-            )}
+            {photoCaption(photo, locale)}{" "}
+            <a href={photo.page} target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:underline">{photo.author}</a>
+            {", "}
+            <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline-offset-2 hover:underline">{photo.license}</a>
           </figcaption>
         )}
       </figure>

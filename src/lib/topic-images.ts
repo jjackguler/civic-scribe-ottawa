@@ -30,11 +30,10 @@ export const artImage = (id: string, a: StoryArt): TopicImage => ({ id: `art-${i
 export const imageAlt = (t: TopicImage, locale: "en" | "fr") => t.alt[locale];
 /** A real photo, with its credit. Everything else is an illustration of ours. */
 export const photoOf = (t: TopicImage): StoryArt | null => (t.art?.license ? t.art : null);
-export const OURS_CREDIT = { en: "Illustration: AI Broadsheet, made in code with the help of AI", fr: "Illustration : AI Broadsheet, réalisée en code avec l'aide de l'IA" } as const;
 /** A photo's caption says what it shows, so nobody has to guess. */
 export const photoCaption = (a: StoryArt, locale: "en" | "fr") => `${locale === "fr" ? "Photo :" : "Photo:"} ${a.alt[locale].replace(/\.$/, "")}.`;
-/** Caption and credit as one line of text, where it can't carry links. */
-export const creditLine = (t: TopicImage, locale: "en" | "fr") => { const a = photoOf(t); return a ? `${photoCaption(a, locale)} ${a.author}, ${a.license}` : OURS_CREDIT[locale]; };
+/** Caption and credit as one line of text, where it can't carry links. Empty for our own illustrations: they run without a line (owner, 26 Dec 2026). */
+export const creditLine = (t: TopicImage, locale: "en" | "fr") => { const a = photoOf(t); return a ? `${photoCaption(a, locale)} ${a.author}, ${a.license}` : ""; };
 
 const scene = (id: string, words: string, en: string, fr: string): TopicImage => ({ id, words: words.split(","), alt: { en, fr } });
 

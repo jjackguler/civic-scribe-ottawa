@@ -67,7 +67,7 @@ export const CUTS = [
 ] as const;
 
 function cut(c: CutCover): string {
-  return `<div class="w">${title(c)}<p class="cv-dek">${esc(c.dek)}</p><div class="cv-t"><div class="cv-cut" style="--cut:polygon(${CUTS[c.shape % CUTS.length]})"><img src="${esc(c.image.src)}" alt="${esc(c.image.alt)}" width="960" height="540" fetchpriority="high"></div>${paras(c.paras)}</div><p class="cv-ph">${esc(c.photo)}</p>${foot(c)}</div>`;
+  return `<div class="w">${title(c)}<p class="cv-dek">${esc(c.dek)}</p><div class="cv-t"><div class="cv-cut" style="--cut:polygon(${CUTS[c.shape % CUTS.length]})"><img src="${esc(c.image.src)}" alt="${esc(c.image.alt)}" width="960" height="540" fetchpriority="high"></div>${paras(c.paras)}</div>${c.photo ? `<p class="cv-ph">${esc(c.photo)}</p>` : ""}${foot(c)}</div>`;
 }
 
 export function coverHtml(c: Cover): string {
