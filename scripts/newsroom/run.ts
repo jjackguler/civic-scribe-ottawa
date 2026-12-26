@@ -27,6 +27,7 @@ import { humanLens } from "../../src/lib/editorial";
 import { countWords, uniqueSlug, type NewsroomArticle, type NewsroomCopy, type RoleNote } from "../../src/lib/newsroom-types";
 import { loadAttempts, recordAttempt, releaseAttempt, triesToday, MAX_TRIES_PER_DAY } from "./attempts";
 import { cannedModels, illustrate, liveModels, type Models } from "./models";
+import { findPhoto } from "./photo";
 import { LINKS, loadGlossary } from "./library";
 import { pickBrief, pickEvents, researchable, type Skip } from "./pick";
 import { loadResearchLog, NOT_AN_EVENT, primaryPages, researchEvent, saveResearchLog } from "./research";
@@ -146,6 +147,13 @@ async function writeOne(m: Models, store: Store, e: Event): Promise<"published" 
   roles.push(design.note);
 
   const cover = design.value.cover;
+  // The story's own photo, or none: then the site shows one from our library. Never holds up a story.
+  if (!DRY && design.value.photo && env("NEWSROOM_PHOTOS") !== "off" && !m.failure) {
+    const { found, note } = await findPhoto(m, { id: e.id, headline: copy.value.headline, news: copy.value.news }, design.value.photo, store.photosUsed());
+    if (found) cover.art = { ...(await store.savePhoto(e.id, found.big, found.small)), ...found.art };
+    design.note.notes.push(note.slice(0, 200));
+    log(`  designer: ${note}`);
+  }
   const imageModel = env("GEMINI_IMAGE_MODEL");
   if (!DRY && design.value.illustration && imageModel && env("GEMINI_API_KEY")) {
     await store.ensureImages();

@@ -23,8 +23,7 @@ import { camera, dots, spot } from "../src/editions/world";
 import { advance, hands, setType, typeHtml } from "../src/editions/type";
 import { PLATE } from "../src/editions/nameplate";
 import { board, cellOf, COLS, isLetter, LIGHTS, ROWS, SECONDS, SHOWS } from "../src/editions/led";
-import { IDEAS, pictureAlt, pictureFor, PICTURE_TONES, pictureSvg, pictureUrl, readPicture, THINGS } from "../src/editions/pictures";
-import { DRAWN_CREDIT, drawnImage, imageAlt, topicPhotoUrl } from "../src/lib/topic-images";
+import { artImage, creditLine, imageAlt, isOurs, OURS_CREDIT, topicPhotoUrl } from "../src/lib/topic-images";
 import { creditWord, type NewsroomSummary } from "../src/lib/newsroom-types";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
@@ -178,35 +177,15 @@ for (const s of Object.keys(SHOWS)) {
 // Two papers: no pure white behind text by day, and every colour field has a night of its own.
 { const css = read("src/paper.css"), night = css.slice(css.indexOf("/* 3. Night")); assert(!/--(paper|surface|sheet): #fff/i.test(css)); for (const t of ["--paper", "--sheet", "--sun-f", "--sky-f", "--coral-f"]) assert(new RegExp(`${t}: #`).test(night), t); }
 
-// The story's own picture (26 Dec 2026): every idea with every thing draws, small and whole, in two languages.
-const FIG: Record<string, number[]> = { wait: [14], gap: [3, 2.2], many: [4, 10], less: [1, 5] };
-for (const idea of IDEAS) for (const [i, thing] of THINGS.entries()) {
-  const p = readPicture({ idea, thing, other: thing === "page" ? "chip" : "page", tone: PICTURE_TONES[i % PICTURE_TONES.length], figure: FIG[idea] })!;
-  assert.equal(p.idea, idea, `${idea} ${thing}`);
-  for (const still of [true, false]) {
-    const svg = pictureSvg(p, { still });
-    assert(!/undefined|NaN|Infinity|null/.test(svg), `${idea} ${thing}: a hole in the drawing`);
-    assert(svg.startsWith("<svg") && svg.endsWith("</svg>") && svg.length < 14_000, `${idea} ${thing}: ${svg.length} characters`);
-    assert(!/<(script|foreignObject|text)|<image(?![^>]*="data:image\/png)|https?:\/\/(?!www\.w3\.org)/.test(svg), "nothing is loaded and nothing is written in a picture");
-    assert(still ? !svg.includes("@keyframes") : svg.includes("prefers-reduced-motion"), "motion rests when the reader asks");
-  }
-  assert(pictureAlt(p, "en").length > 15 && pictureAlt(p, "fr").length > 15 && pictureAlt(p, "en") !== pictureAlt(p, "fr"));
-}
-// A figure is drawn to scale or not at all.
-assert.equal(readPicture({ idea: "gap", thing: "shield" })!.idea, "show");
-assert.equal(readPicture({ idea: "many", thing: "globe", figure: [12, 10] })!.idea, "show");
-assert.equal(readPicture({ idea: "wait", thing: "phone", figure: [400] })!.idea, "show");
-assert.equal(readPicture({ idea: "weigh", thing: "phone" })!.idea, "show");
-assert.equal(readPicture({ idea: "open", thing: "robot face" }), null);
-assert.equal(readPicture("a photo of a man"), null);
-assert.deepEqual(pictureFor("Toronto gets a new OpenAI office", "", "x").thing, "town");
-// It takes the place of the photo everywhere, says we drew it, and its edges are only torn, never cut into.
-const mine = { ...plain[0], cover: { ...plain[0].cover, picture: readPicture({ idea: "open", thing: "town", tone: "sky" })! } };
-const ours = drawnImage(mine.id, mine.cover.picture);
-assert(topicPhotoUrl(ours, 480).startsWith("data:image/svg+xml") && imageAlt(ours, "fr") === pictureAlt(mine.cover.picture, "fr"));
-assert(read("src/components/look/Photo.tsx").includes("if (s.cover?.picture) return drawnImage("), "the story's own picture goes before a photo");
-const torn = cutCover(mine, "en", { src: pictureUrl(mine.cover.picture), alt: "a", drawn: true }, DRAWN_CREDIT.en, words5);
-assert(torn.kind === "cut" && torn.shape === 4 && coverHtml(torn).includes("Picture drawn in code by AI Broadsheet"));
+// The story's own photo (26 Dec 2026): it goes before the library, names its photographer, and what we made says so.
+const art = { file: "images/x.jpg", small: "images/x-500.jpg", alt: { en: "A street in Toronto", fr: "Une rue de Toronto" }, author: "A. Person", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0", page: "https://commons.wikimedia.org/wiki/File:X.jpg" };
+const shot = artImage("x", art), made = artImage("y", { ...art, author: "", license: "", licenseUrl: "", page: "" });
+assert(topicPhotoUrl(shot, 480).endsWith("/images/x-500.jpg") && topicPhotoUrl(shot, 960).endsWith("/images/x.jpg") && imageAlt(shot, "fr") === "Une rue de Toronto");
+assert(!isOurs(shot) && creditLine(shot, "en") === "Illustrative photo: A. Person, CC BY 4.0");
+assert(isOurs(made) && creditLine(made, "fr") === OURS_CREDIT.fr);
+assert(read("src/components/look/Photo.tsx").includes("if (s.cover?.art) return artImage("), "the story's own photo goes before the library");
+const torn = cutCover(plain[0], "en", { src: "a.jpg", alt: "a", whole: true }, OURS_CREDIT.en, words5);
+assert(torn.kind === "cut" && torn.shape === 4 && coverHtml(torn).includes("made in code"));
 assert.deepEqual([creditWord({ official: true }, "en"), creditWord({}, "en"), creditWord({ official: true }, "fr")], ["Announced by", "Reported by", "Annoncé par"]);
 
 console.log("Editions checks passed.");

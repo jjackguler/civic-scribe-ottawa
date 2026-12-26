@@ -9,7 +9,6 @@
  */
 import type { Bi } from "./i18n";
 import type { DispatchCopy, DispatchSource } from "./dispatch-types";
-import type { StoryPicture } from "../editions/pictures";
 
 export const NEWSROOM_REPO = "jjackguler/civic-scribe-ottawa";
 export const NEWSROOM_BRANCH = "newsroom";
@@ -77,8 +76,21 @@ export type Cover = {
   fr: CoverText;
   /** Optional AI illustration (abstract, never a real person), path inside the store. Always labelled. */
   illustration?: { path: string; alt: Bi; model: string };
-  /** The story's own picture, drawn in code from these few words (src/editions/pictures.ts). Pieces from before 26 Dec 2026 have none and keep a topic photo. */
-  picture?: StoryPicture;
+  /** The story's own photo (scripts/newsroom/photo.ts) or the picture made for it. Without one, the story shows a photo from our library. */
+  art?: StoryArt;
+};
+
+/** A picture kept in the store with its credit. `license` is empty when we made it ourselves. */
+export type StoryArt = {
+  /** Paths inside the store: about 1280 and 500 pixels wide. */
+  file: string;
+  small: string;
+  alt: Bi;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  /** The photo's own page. */
+  page: string;
 };
 
 /** Before the names of the sources: an official release was announced, a report was reported. */

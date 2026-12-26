@@ -21,7 +21,8 @@ directives file, morning Canadian AI Brief, Output watch issue).
   second, details, the other side, what happens next, 200 to 400 words (`SectionKind` in `newsroom-types.ts`, `SHAPE` in
   `roles.ts`). Stories from before keep "What we know, and what we don't".
 - Labels follow: "Announced by" instead of "Reported by" when every source is official, and the note under the story says so.
-- Pictures: see "A picture for every story" in `docs/look.md`. No image model and no credit is used.
+- Pictures: a licensed real photo found for the story, else one from the library: "A picture for every story" in
+  `docs/look.md`. No image model. Looking at the photos is one extra call per published story, inside the run's own limits.
 
 ## The author's page (26 Dec 2026)
 - `/authors`: the invitation to academics, published under their own names. It opened without the editor's book, because

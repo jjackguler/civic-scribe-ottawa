@@ -35,7 +35,7 @@ import {
 import type { Locale } from "@/lib/i18n";
 import { deskOf, deskOfSummary, deskLabel, type DeskId } from "@/lib/desks";
 import { NewsroomCover } from "./NewsroomCover";
-import { DRAWN_CREDIT, drawnImage, imageAlt, topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
+import { artImage, imageAlt, isOurs, OURS_CREDIT, topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
 import type { Cover, CoverColor, CoverMotif } from "@/lib/newsroom-types";
 import {
   originalPublishable,
@@ -256,7 +256,7 @@ function buildSlides(
       matters: firstSentence(a[locale].matters ?? ""),
       outlets: a.outlets,
       at: a.createdAt,
-      visual: video ? { kind: "video", original: video } : a.cover.picture ? { kind: "topic", image: drawnImage(a.id, a.cover.picture) } : { kind: "cover", cover: a.cover },
+      visual: video ? { kind: "video", original: video } : a.cover.art ? { kind: "topic", image: artImage(a.id, a.cover.art) } : { kind: "cover", cover: a.cover },
       target: { to: "/article/$slug", slug: a.slug[locale] },
       match: { headline: a.en.headline, text: `${a.en.dek ?? ""} ${a.en.news ?? ""}` },
     };
@@ -861,7 +861,7 @@ function SlideVisual({
         />
         {!compact && (
           <figcaption className="absolute bottom-0 right-0 max-w-full truncate bg-black/70 px-2 py-1 text-[0.7rem] text-white/80">
-            {im.drawn ? DRAWN_CREDIT[locale] : (
+            {isOurs(im) ? OURS_CREDIT[locale] : (
               <>
             {fr ? "Photo d'illustration : " : "Illustrative photo: "}
             <a

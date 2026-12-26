@@ -15,7 +15,7 @@
  * Pure module: safe on the server and in the browser.
  */
 import type { DeskId } from "./desks";
-import { pictureAlt, pictureUrl, type StoryPicture } from "../editions/pictures";
+import { NEWSROOM_RAW, type StoryArt } from "./newsroom-types";
 
 export type TopicImage = {
   id: string;
@@ -29,15 +29,18 @@ export type TopicImage = {
   licenseUrl: string;
   /** The file's page on Wikimedia Commons. */
   page: string;
-  /** Not a photo: the story's own picture, drawn in code (src/editions/pictures.ts). Author, licence and page are empty. */
-  drawn?: StoryPicture;
+  /** The story's own photo or picture, kept in the newsroom's store. */
+  art?: StoryArt;
 };
 
-/** The story's own picture, in the place of a photo. */
-export const drawnImage = (id: string, p: StoryPicture): TopicImage => ({ id: `drawn-${id}`, words: [], alt: pictureAlt(p, "en"), author: "", license: "", licenseUrl: "", page: "", drawn: p });
-export const imageAlt = (t: TopicImage, locale: "en" | "fr") => (t.drawn ? pictureAlt(t.drawn, locale) : t.alt);
-/** The line under it: who took the photo, or that we drew it. */
-export const DRAWN_CREDIT = { en: "Picture drawn in code by AI Broadsheet", fr: "Image dessinée en code par AI Broadsheet" } as const;
+/** The story's own photo, in the place of one from the library. */
+export const artImage = (id: string, a: StoryArt): TopicImage => ({ id: `art-${id}`, words: [], alt: a.alt.en, author: a.author, license: a.license, licenseUrl: a.licenseUrl, page: a.page, art: a });
+export const imageAlt = (t: TopicImage, locale: "en" | "fr") => t.art?.alt[locale] ?? t.alt;
+/** A picture we made for the story, not a photo. */
+export const isOurs = (t: TopicImage) => !!t.art && !t.license;
+export const OURS_CREDIT = { en: "Picture: AI Broadsheet, made in code with the help of AI", fr: "Image : AI Broadsheet, réalisée en code avec l'aide de l'IA" } as const;
+/** The credit as one line of text, where it can't carry links. */
+export const creditLine = (t: TopicImage, locale: "en" | "fr") => (isOurs(t) ? OURS_CREDIT[locale] : `${locale === "fr" ? "Photo d'illustration :" : "Illustrative photo:"} ${t.author}, ${t.license}`);
 
 const C = (file: string) => `https://commons.wikimedia.org/wiki/File:${file}`;
 const BY2 = ["CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/"] as const;
@@ -369,7 +372,7 @@ const DESK_DEFAULT: Record<DeskId, string> = {
 
 export const topicImageUrl = (t: TopicImage) => `/img/topics/${t.id}.jpg`;
 /** The same photo as WebP, 960 or 480 pixels wide: 5 to 100 KB instead of up to 255 KB. */
-export const topicPhotoUrl = (t: TopicImage, width: 960 | 480) => (t.drawn ? pictureUrl(t.drawn) : `/img/topics/${t.id}-${width}.webp`);
+export const topicPhotoUrl = (t: TopicImage, width: 960 | 480) => (t.art ? `${NEWSROOM_RAW}/${(width === 960 ? t.art.file : t.art.small).replace(/^\/+/, "")}` : `/img/topics/${t.id}-${width}.webp`);
 
 const norm = (s: string) =>
   ` ${s

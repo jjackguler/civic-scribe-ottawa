@@ -34,15 +34,17 @@ Every topic photo needs two WebP copies beside the JPEG: `<id>-960.webp` and `<i
 (`scripts/newsroom/frontpage-test.ts` fails without them). Credit and licence are shown under each photo.
 
 ## A picture for every story (26 Dec 2026)
-New summaries bring their own picture, drawn by code, so a story never waits for a photo and never borrows a
-publisher's. The page designer picks words from two fixed lists: the thing (what the story is about) and the idea
-(what happened to it), so the picture says something: Toronto behind an opening door, a shield on two bars of
-different height. `src/editions/pictures.ts` draws it as one small SVG with a single entrance; it rests for readers who
-ask for less motion.
-- Bars, days and counts are to scale and need figures from the article (`readPicture` refuses them otherwise, and the
-  designer's figures are checked against the sources).
-- No faces, robots, mascots, logos or lettering. Credit: "Picture drawn in code by AI Broadsheet".
-- Stored as `cover.picture`; stories without it keep their topic photo. Our own film or a hand-made cover still goes first.
+A real photo beside every story, or a picture made for that one story. Never a picture put together from a kit of icons:
+the owner saw three and turned them down the same day.
+- **The newsroom's own runs** look for a real photo (`scripts/newsroom/photo.ts`). The page designer names what a camera
+  could see in the story; we search Wikimedia Commons, assessed quality images first; the code keeps CC0, public domain,
+  CC BY and CC BY-SA files at least 1600 pixels wide, landscape, with no restriction noted and not used before. Then a model
+  looks at up to six of them and picks one or none. No recognisable people, no logo of a company outside the story, nothing
+  a reader would take for a place or product it is not. The file and its credit are kept with the story (`cover.art`).
+- **None fits**: the story shows a photo from our library, as before. `NEWSROOM_PHOTOS=off` turns the search off.
+- **A big story** can get an illustration made for it by hand (a 3D scene built in code, one idea, no faces, no logos). The
+  newsroom cannot make these itself. Same field, with an empty licence; the credit then says we made it.
+- Our own film or a hand-made cover still goes first.
 
 ## Off the front page
 The video stage (videos are at /originals), the story bubbles (/today), the newsletter form (/newsletter)
