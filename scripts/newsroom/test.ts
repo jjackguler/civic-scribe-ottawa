@@ -315,6 +315,13 @@ test("missing fields are named", () => {
   const r = shapeDraft({ headline: "Northwind releases Aurora-2", news: "Northwind released a model." } as never, [], []);
   assert.ok(typeof r === "string" && r.startsWith("missing fields:") && r.includes("thirty") && r.includes("matters"), String(r));
 });
+test("a story is built news, why it matters, details, other side, what's next, whatever order the model replies in", () => {
+  const src = [{ key: "s1", outlet: "Northwind Labs", title: "Northwind releases Aurora-2", url: "https://example.org", publishedAt: "2026-12-26T12:00:00Z", storyId: "x", official: true, lang: "en" as const }];
+  const d = shapeDraft({ headline: "Northwind releases Aurora-2 for English and French", news: "Northwind released a model.", thirty: ["a", "b", "c"], matters: "It runs on a laptop.", claimed: [{ text: "Northwind says it runs on a laptop.", by: "Northwind Labs", src: ["s1"] }], plain: ["Plain [s1]."],
+    article: { next: ["Next [s1]."], limits: ["Limits [s1]."], details: ["Details [s1]."], news: ["News [s1]."], matters: ["Why [s1]."] } }, src, []);
+  assert.ok(typeof d !== "string", String(d));
+  assert.deepEqual(d.sections.map(s => s.kind), ["news", "matters", "details", "limits", "next"]);
+});
 test("a rewrite with the sections at the top level and no thirty keeps the draft's other fields", () => {
   const before = { headline: "Northwind releases Aurora-2 for English and French", news: "Northwind released a model.", thirty: ["a", "b", "c"], matters: "It runs on a laptop.", article: { news: ["Old paragraph [s1]"] } };
   const m = mergeRewrite({ headline: "Northwind releases Aurora-2", news: ["New paragraph [s1]"], known: ["Known [s2]"], matters: ["Why [s1]"] } as never, before as never) as Record<string, unknown>;

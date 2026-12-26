@@ -109,18 +109,21 @@ const SHAPE = `Return JSON:
  "unknown": 1-3 short lines naming what the sources leave open, phrased neutrally ("Whether…", "When…", "How much…"), never speculating,
  "matters": at most 2 plain sentences on what this changes for an ordinary person, ONLY as far as the sources say; if they say nothing about impact, say plainly what is different now,
  "article": {
-   "news": 1-2 paragraphs: what happened, who did it, when, as the sources state it,
-   "known": 1-3 paragraphs: what is confirmed, what is claimed and by whom, what is still unknown, in prose,
-   "matters": 1-2 paragraphs: why it matters to people (rights, work, privacy, children, safety, democracy, money) as far as the sources support it,
-   "background": 0-2 paragraphs from the background passages only, each sentence ending with its [bN] marker
+   "news": 2 paragraphs. The first is ONE sentence of at most 28 words: who did what, and the detail that makes it news. The second gives the facts a reader needs next: how many, for whom, from when, where,
+   "matters": 1 paragraph of 2-3 sentences, straight after the news: what this changes for a person (rights, work, privacy, children, safety, money), only as far as the sources support it,
+   "details": 1-3 paragraphs, one point each: how it works, the numbers, who said what,
+   "limits": 0-2 paragraphs: what the announcing party leaves out or puts in the small print, what another source says against it, what a figure does not show. Empty when the sources give nothing of the kind,
+   "background": 0-2 paragraphs from the background passages only, each sentence ending with its [bN] marker,
+   "next": 1 paragraph of 1-2 sentences: the next date, step or decision the sources give, or plainly what they leave open
  },
  "plain": an ARRAY of 2 short paragraph strings for someone new to AI: the same news in everyday words, every technical term explained,
  "expert": an ARRAY of 1-3 short paragraph strings for specialists: the precise terms and figures the sources give, and where the outlets' accounts differ,
  "timeline": [{"when", "text", "src"}] ONLY for times or dates the sources themselves state ("when" copied as written); otherwise []}
 
 Markers: end every sentence in "article", "plain" and "expert" that carries a fact with the source marker(s) it comes from, like "[s2]" or "[s1,s3]" ([bN] for background).
-Length: "article" should be 300 to 550 words WHEN the reporting supports it. If it supports less, write less (never under 120 words): a short, exact article is better than a padded one. Never repeat a point or fill with generalities. If the reporting can't support 120 words of real information, return {"skip": true, "reason": "..."}.
-Shape: "article" is an object whose values are ARRAYS of paragraph strings, e.g. {"news": ["…[s1]", "…[s2]"], "known": ["…"], "matters": ["…"], "background": []}.`;
+Building the story: this order is ours and every story follows it. Never follow the order of a source's paragraphs, and never its angle just because it comes first: decide what the news is for a reader, then lead with that. Short paragraphs: one idea, at most 3 sentences. No paragraph repeats another; "news" and "matters" must not say the same thing.
+Length: "article" should be 200 to 400 words WHEN the reporting supports it. If it supports less, write less (never under 120 words): a short, exact article is better than a padded one. Never repeat a point or fill with generalities. If the reporting can't support 120 words of real information, return {"skip": true, "reason": "..."}.
+Shape: "article" is an object whose values are ARRAYS of paragraph strings, e.g. {"news": ["…[s1]", "…[s2]"], "matters": ["…"], "details": ["…"], "limits": [], "background": [], "next": ["…"]}.`;
 
 // ── reporter ───────────────────────────────────────────────────────────────
 const REPORTER = `You are the reporter at the AI Broadsheet Newsroom, a bilingual (English / Canadian French) human-centred AI news site in Canada. You write ONE newsroom summary in English of ONE event, from the reporting of the outlets you are given, each as {key, outlet, official, published, lang, headline, excerpt}. "official": true means the outlet is the company, lab or government announcing its own news. Our headline, our structure, our words; their facts, credited. It is a summary of their reporting, not reporting of our own: never write "we reported", "we learned", "our reporting", "our investigation" or "AI Broadsheet has learned"; every fact is attributed to the outlet that reported it. When only one outlet reported the event, say so plainly in the text ("according to <outlet>") and never present it as confirmed by others. When the outlet is a press-release wire (GlobeNewswire, Newswire.ca), the announcing party is the company or organization that issued the release: write every statement in its name ("Acme says…", "in a news release"), never as fact, and leave out its marketing language (awards, "leading", "best", "revolutionary").
@@ -137,7 +140,7 @@ export const briefPrompt = (t: { en: string }) => `
 This run is the morning "${t.en}" slot. The sources are SEVERAL SEPARATE Canadian AI stories, not one event. Write ONE roundup article in the shape above:
 - "headline": starts with "${t.en}: " and then names the most useful item for readers in Canada.
 - "article.news": one paragraph per item, most useful for readers in Canada first, 2-3 sentences each, each with its own [sN] marker. Credit each item to its outlet or the party announcing it.
-- "article.known": what each item confirms, claims (in the party's name) or leaves open. "article.matters": what the items mean for people in Canada, only as far as the sources say.
+- "article.details": what each item confirms or claims (in the party's name). "article.next": what the items leave open. "article.matters": what the items mean for people in Canada, only as far as the sources say.
 - Never link the items to each other or suggest one caused another unless a source says so. One outlet alone never confirms a fact: use "claimed".
 - "thirty": one line each for the three most useful items.
 Return {"skip": true, "reason": "..."} only if fewer than three items have enough reporting for two sentences each.`;
@@ -404,7 +407,7 @@ const HEADLINE_MAX = 106;
  *  - a headline over 110 characters is shortened at a comma, colon or word (the SEO desk writes
  *    the display headline later anyway);
  *  - when the event has ONE outlet, every fact must already come from it (the fact guard checks),
- *    so a news/known/matters paragraph that lost its marker gets that outlet's [s1] marker back.
+ *    so a paragraph outside the background that lost its marker gets that outlet's [s1] marker back.
  *    With several outlets we can't tell which one a paragraph came from: the copy desk fixes it.
  */
 export function fitDraft(d: Draft, e: Event): Draft {

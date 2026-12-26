@@ -46,7 +46,7 @@ How to write it:
 - Name people's worries plainly, then end on what the sources show people can do.
 - Plain words for readers new to AI; explain every technical term once.
 - When the sources support it, say what the news means for people in Canada.
-- Every piece answers three things in order: what happened, the facts (names and numbers from the sources), and the human stakes (what it changes for people).
+- Every piece is built the same way, in our own words: what happened, why it matters to people, the details (names and numbers from the sources), the other side, what happens next. Good news outlets are a model for the build only, never for wording or order of paragraphs.
 - Company figures, targets and plans are claims: say whose claim they are.
 
 ## Daily target

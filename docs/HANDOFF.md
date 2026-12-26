@@ -16,6 +16,10 @@ directives file, morning Canadian AI Brief, Output watch issue).
   the same event joins as a check. A story only newsrooms carry waits until research finds the document behind it.
 - One line turns the old behaviour back on: `newsroom/DIRECTIVES.md`, Sources, `other newsrooms: also write`.
   Expect fewer stories on quiet days, and none on some holidays.
+- Owner, same day: no reprinted articles, "it must be in our own news language; the structure of other publications can be
+  used". The build now follows what agencies, Axios, BetaKit and The Logic share: one-sentence lead, why it matters
+  second, details, the other side, what happens next, 200 to 400 words (`SectionKind` in `newsroom-types.ts`, `SHAPE` in
+  `roles.ts`). Stories from before keep "What we know, and what we don't".
 - Labels follow: "Announced by" instead of "Reported by" when every source is official, and the note under the story says so.
 - Pictures: see "A picture for every story" in `docs/look.md`. No image model and no credit is used.
 
