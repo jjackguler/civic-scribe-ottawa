@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-26T01:37:28.443Z",
+ "updatedAt": "2026-12-26T17:00:33.567Z",
  "items": [
+  {
+   "id": "202612261700-mythic-ai-plans-vanguard-analog-chip-for-data-centres-in-202",
+   "kind": "explainer",
+   "publishedAt": "2026-12-26T17:00:33.567Z",
+   "title": "Mythic AI plans Vanguard analog chip for data centres in 2027",
+   "summary": "IEEE Spectrum reports Mythic AI will launch Vanguard in 2027, an analog device for large language model workloads, as data centres' power demands grow.",
+   "durationSec": 71,
+   "sources": [
+    {
+     "name": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/analog-ai-chips"
+    }
+   ],
+   "transcript": "A chipmaker plans a different kind of AI hardware. IEEE Spectrum reports Mythic AI will launch a device called Vanguard in 2027. The outlet describes Vanguard as a data-processing device. It is designed for the heavy workloads of large language models. Vanguard differs from most AI accelerators. According to IEEE Spectrum, it does analog computation. Analog AI is not a new idea, the outlet says. It works directly in the computer's memory. That means the system no longer loses time and energy waiting for data. Data would otherwise travel between memory and logic chips. Mythic, EnCharge AI and others are now looking at analog. It is for tasks that once belonged to GPUs. The reason given is data centres' endless hunger for power. That makes low-power analog look attractive. Much is still unknown. The supplied text does not say how much power Vanguard would save, or what it will cost. Follow the story. Check the claims. Sources: IEEE Spectrum.",
+   "voice": "ElevenLabs (George - Warm, Captivating Storyteller)",
+   "aiImages": false,
+   "credits": "Archive photos (public domain, via Wikimedia Commons): Two women operating ENIAC, 1946 (U.S. Army). Newspaper pages (public domain, via Wikimedia Commons): The Echo, Enniscorthy, 14 August 1920; Record and Chronicle, Denton, Texas, 4 August 1910. Music: “Program Music Loop” by gerudobombshell (CC0, Freesound). Sound effects (CC0, Freesound): megashroom, CVLTIV8R, afleetingspeck, sramse, Veridiansunrise, toddcircle, buzzatsea, keweldog, saturdaysoundguy, Squidems, Spaghetto87, PerMagnusLindborg. Narration: AI voice, ElevenLabs (George - Warm, Captivating Storyteller).",
+   "origin": {
+    "kind": "newsroom",
+    "articleId": "1g6cbhs"
+   },
+   "fileUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@28808c6bb10c70e0bdfcf1b6b174b7111e17bd5f/originals/files/202612261700-mythic-ai-plans-vanguard-analog-chip-for-data-centres-in-202.mp4",
+   "posterUrl": "https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@28808c6bb10c70e0bdfcf1b6b174b7111e17bd5f/originals/files/202612261700-mythic-ai-plans-vanguard-analog-chip-for-data-centres-in-202.jpg"
+  },
   {
    "id": "202612260137-fcc-approves-spacex-plan-for-orbital-data-center-satellites",
    "kind": "explainer",
