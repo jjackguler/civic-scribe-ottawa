@@ -8,8 +8,8 @@ export const Route = createFileRoute("/labs/young/explorers")({
     seoHead(match, {
       title: { en: `Explorers (ages 8 to 12): Young Lab — ${SITE.name}`, fr: `Explorateurs (8 à 12 ans) : Jeune Labo — ${SITE.name}` },
       description: {
-        en: "Five in-browser games about AI for ages 8 to 12: AI or not, teach the machine, spot the fake, prompt kitchen and fair or unfair. No account, no data collected.",
-        fr: "Cinq jeux sur l'IA pour les 8 à 12 ans : IA ou pas, entraîne la machine, repère le faux, cuisine des requêtes et juste ou injuste. Sans compte, sans collecte de données.",
+        en: "Seven in-browser games about AI for ages 8 to 12: draw for a neural network, teach a machine, sail a paper fleet, spot fakes and more. No account, no data collected.",
+        fr: "Sept jeux sur l'IA pour les 8 à 12 ans : dessine pour un réseau de neurones, entraîne une machine, dirige une flotte de papier, repère les faux et plus. Sans compte, sans collecte de données.",
       },
     }),
   component: ExplorersPage,

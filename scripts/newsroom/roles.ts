@@ -9,12 +9,14 @@
  *   seo        → titles, dek, meta description, slugs, keywords, FAQ, internal links
  *   designer   → article format and the typographic house cover
  */
+import { linesFrom, MARK_MAX, quoteFrom } from "./quote";
 import { VALUES, editorialGate } from "../../src/lib/editorial";
 import type { DispatchSource } from "../../src/lib/dispatch-types";
 import {
   COVER_COLORS, COVER_MOTIFS, FORMATS, TOPIC_KICKER, TOPIC_MOTIF, countWords, slugify, stripAllMarkers,
   type ArticleFormat, type Cover, type CoverText, type Faq, type RoleName, type RoleNote,
 } from "../../src/lib/newsroom-types";
+import { readOrder, type PhotoOrder } from "./photo";
 import type { Models } from "./models";
 import { alignFrench, markerKeys, mergeRewrite, shapeDraft, toRaw, type Draft, type RawDraft } from "./shape";
 import { copiedSentences, draftFields, factGuard, overlapProblems, splitSentences, styleProblems } from "./guard";
@@ -108,18 +110,21 @@ const SHAPE = `Return JSON:
  "unknown": 1-3 short lines naming what the sources leave open, phrased neutrally ("Whether…", "When…", "How much…"), never speculating,
  "matters": at most 2 plain sentences on what this changes for an ordinary person, ONLY as far as the sources say; if they say nothing about impact, say plainly what is different now,
  "article": {
-   "news": 1-2 paragraphs: what happened, who did it, when, as the sources state it,
-   "known": 1-3 paragraphs: what is confirmed, what is claimed and by whom, what is still unknown, in prose,
-   "matters": 1-2 paragraphs: why it matters to people (rights, work, privacy, children, safety, democracy, money) as far as the sources support it,
-   "background": 0-2 paragraphs from the background passages only, each sentence ending with its [bN] marker
+   "news": 2 paragraphs. The first is ONE sentence of at most 28 words: who did what, and the detail that makes it news. The second gives the facts a reader needs next: how many, for whom, from when, where,
+   "matters": 1 paragraph of 2-3 sentences, straight after the news: what this changes for a person (rights, work, privacy, children, safety, money), only as far as the sources support it,
+   "details": 1-3 paragraphs, one point each: how it works, the numbers, who said what,
+   "limits": 0-2 paragraphs: what the announcing party leaves out or puts in the small print, what another source says against it, what a figure does not show. Empty when the sources give nothing of the kind,
+   "background": 0-2 paragraphs from the background passages only, each sentence ending with its [bN] marker,
+   "next": 1 paragraph of 1-2 sentences: the next date, step or decision the sources give, or plainly what they leave open
  },
  "plain": an ARRAY of 2 short paragraph strings for someone new to AI: the same news in everyday words, every technical term explained,
  "expert": an ARRAY of 1-3 short paragraph strings for specialists: the precise terms and figures the sources give, and where the outlets' accounts differ,
  "timeline": [{"when", "text", "src"}] ONLY for times or dates the sources themselves state ("when" copied as written); otherwise []}
 
 Markers: end every sentence in "article", "plain" and "expert" that carries a fact with the source marker(s) it comes from, like "[s2]" or "[s1,s3]" ([bN] for background).
-Length: "article" should be 300 to 550 words WHEN the reporting supports it. If it supports less, write less (never under 120 words): a short, exact article is better than a padded one. Never repeat a point or fill with generalities. If the reporting can't support 120 words of real information, return {"skip": true, "reason": "..."}.
-Shape: "article" is an object whose values are ARRAYS of paragraph strings, e.g. {"news": ["…[s1]", "…[s2]"], "known": ["…"], "matters": ["…"], "background": []}.`;
+Building the story: this order is ours and every story follows it. Never follow the order of a source's paragraphs, and never its angle just because it comes first: decide what the news is for a reader, then lead with that. Short paragraphs: one idea, at most 3 sentences. No paragraph repeats another; "news" and "matters" must not say the same thing.
+Length: "article" should be 200 to 400 words WHEN the reporting supports it. If it supports less, write less (never under 120 words): a short, exact article is better than a padded one. Never repeat a point or fill with generalities. If the reporting can't support 120 words of real information, return {"skip": true, "reason": "..."}.
+Shape: "article" is an object whose values are ARRAYS of paragraph strings, e.g. {"news": ["…[s1]", "…[s2]"], "matters": ["…"], "details": ["…"], "limits": [], "background": [], "next": ["…"]}.`;
 
 // ── reporter ───────────────────────────────────────────────────────────────
 const REPORTER = `You are the reporter at the AI Broadsheet Newsroom, a bilingual (English / Canadian French) human-centred AI news site in Canada. You write ONE newsroom summary in English of ONE event, from the reporting of the outlets you are given, each as {key, outlet, official, published, lang, headline, excerpt}. "official": true means the outlet is the company, lab or government announcing its own news. Our headline, our structure, our words; their facts, credited. It is a summary of their reporting, not reporting of our own: never write "we reported", "we learned", "our reporting", "our investigation" or "AI Broadsheet has learned"; every fact is attributed to the outlet that reported it. When only one outlet reported the event, say so plainly in the text ("according to <outlet>") and never present it as confirmed by others. When the outlet is a press-release wire (GlobeNewswire, Newswire.ca), the announcing party is the company or organization that issued the release: write every statement in its name ("Acme says…", "in a news release"), never as fact, and leave out its marketing language (awards, "leading", "best", "revolutionary").
@@ -136,7 +141,7 @@ export const briefPrompt = (t: { en: string }) => `
 This run is the morning "${t.en}" slot. The sources are SEVERAL SEPARATE Canadian AI stories, not one event. Write ONE roundup article in the shape above:
 - "headline": starts with "${t.en}: " and then names the most useful item for readers in Canada.
 - "article.news": one paragraph per item, most useful for readers in Canada first, 2-3 sentences each, each with its own [sN] marker. Credit each item to its outlet or the party announcing it.
-- "article.known": what each item confirms, claims (in the party's name) or leaves open. "article.matters": what the items mean for people in Canada, only as far as the sources say.
+- "article.details": what each item confirms or claims (in the party's name). "article.next": what the items leave open. "article.matters": what the items mean for people in Canada, only as far as the sources say.
 - Never link the items to each other or suggest one caused another unless a source says so. One outlet alone never confirms a fact: use "claimed".
 - "thirty": one line each for the three most useful items.
 Return {"skip": true, "reason": "..."} only if fewer than three items have enough reporting for two sentences each.`;
@@ -144,8 +149,12 @@ Return {"skip": true, "reason": "..."} only if fewer than three items have enoug
 /** Researched events (research.ts): the excerpts are short passages quoted from web pages, so copying is the main risk. */
 export const RESEARCHED_NOTE = "The excerpts are short passages quoted word for word from web pages. Restate every fact in new words and new sentence order: never reuse five or more words in a row from an excerpt unless you put them in quotation marks and name who said them. Every paragraph, including \"matters\", carries source markers; if the sources say nothing about why it matters to people, write one short paragraph that says what is different now, with its markers.";
 
+/** Stories written from the party's own page (official first, 26 Dec 2026): what the reporter does with it. */
+export const OFFICIAL_NOTE = "The sources marked official: true are the announcing party's own words: write the story from them, not about how others covered it. A company praises itself, so leave out its praise and answer what a reader would ask: what it does, for whom, from when, at what price, with which limits and exceptions. Small print (daily limits, regions, beta, test conditions) belongs in the story, not at the end. Sources that are not official are a second check: use them to confirm, to correct or to add what the party left out, and credit them by name. If two sources, or two documents of the same party, give different figures for the same thing, say so high up, with both figures and who gives each.";
+
 export async function reporter(m: Models, e: Event): Promise<Outcome<Draft>> {
-  const input = JSON.stringify({ event: { topic: e.topic, peopleSide: e.lens, ...(e.brief ? { slot: e.brief.title.en } : {}), ...(e.researched ? { note: RESEARCHED_NOTE } : {}) }, sources: sourcesFor(e), background: backgroundFor(e, "en") });
+  const notes = [...(!e.brief && e.sources.some(s => s.official) ? [OFFICIAL_NOTE] : []), ...(e.researched ? [RESEARCHED_NOTE] : [])];
+  const input = JSON.stringify({ event: { topic: e.topic, peopleSide: e.lens, ...(e.brief ? { slot: e.brief.title.en } : {}), ...(notes.length ? { note: notes.join(" ") } : {}) }, sources: sourcesFor(e), background: backgroundFor(e, "en") });
   const shape = (raw: RawDraft | null) => shapeDraft(raw, e.sources, e.background.map(b => b.key), e.sources.map((x, i) => `${x.title}. ${e.excerpts[i] ?? ""}`).join("\n"));
   const system = `${REPORTER}${e.brief ? briefPrompt(e.brief.title) : ""}${directivesPrompt(DIRECTIVES, "reporter")}`;
   let d = shape(await m.json<RawDraft>("reporter", "writer", system, input, { id: e.id, attempt: 0 }, 6000));
@@ -399,7 +408,7 @@ const HEADLINE_MAX = 106;
  *  - a headline over 110 characters is shortened at a comma, colon or word (the SEO desk writes
  *    the display headline later anyway);
  *  - when the event has ONE outlet, every fact must already come from it (the fact guard checks),
- *    so a news/known/matters paragraph that lost its marker gets that outlet's [s1] marker back.
+ *    so a paragraph outside the background that lost its marker gets that outlet's [s1] marker back.
  *    With several outlets we can't tell which one a paragraph came from: the copy desk fixes it.
  */
 export function fitDraft(d: Draft, e: Event): Draft {
@@ -455,7 +464,7 @@ export async function seoEditor(m: Models, e: Event, en: Draft, fr: Draft, links
 }
 
 // ── page designer ──────────────────────────────────────────────────────────
-export type Design = { format: ArticleFormat; cover: Cover; illustration: { prompt: string; alt: { en: string; fr: string } } | null };
+export type Design = { format: ArticleFormat; cover: Cover; illustration: { prompt: string; alt: { en: string; fr: string } } | null; photo: PhotoOrder | null };
 
 const DESIGNER = `You are the page designer at the AI Broadsheet Newsroom. Our summary art is typographic: a house cover with a kicker, one big word or number, and a short line, on a colour from our palette. We never use publishers' photos and never picture real people.
 
@@ -465,8 +474,11 @@ Choose:
 - "motif": one of ${COVER_MOTIFS.join(", ")} (network for agents and connected systems; circuit for chips, power and robots; waves for research, sound and energy; contours for places, Canada and policy; orbit for tools and apps; bars for money and growth; rings for people and health; dots for data; grid for rules and standards; rules for quiet stories).
 - "en" and "fr": {"kicker": 1-3 words, "big": ONE word, name or number copied exactly from the article (at most 14 characters): the strongest one, a figure from the reporting beats a company name, "small": REQUIRED, 4-8 words that finish the thought of the big word, in plain words from the article (e.g. big "40%", small "of Canadian firms now use AI")}.
 A good cover makes a reader understand the story in two seconds: the big word is the subject or the number, the small line says what happened to it.
+- "photo": null for most stories. A real photo may only show the story's own subject, never something like it and never the town it happens in. Order one only when the story is about ONE thing a camera can see and that has very likely been photographed before today: a named product already on sale, a machine, a spacecraft, a public building that is itself the subject. A new office, a new model, a study, a deal, a law or a person: null. Then {"subject": its name exactly as the article gives it, "search": 1 to 3 searches of 1 to 4 plain words with that name in them}.
 - "illustration": null, or {"prompt": an abstract idea (shapes, flows, structures; never people, faces, hands, real products, logos or text), "alt_en", "alt_fr"} only for "explainer" or "standard" when an abstract picture would truly help.
-Return {"format", "color", "motif", "en": {...}, "fr": {...}, "illustration"}.
+- "line": "announcement" holds numbered sentences copied from the official text, when it has any. We can print ONE of them in large type, as the announcer's own words. Give the number of the sentence that states the story's central fact, plainly, and makes sense to somebody who has read nothing else. null when none does, when the best one reads like an advertisement, or when a reader could take it for our own judgement. null is a good answer.
+- "mark": 1 to 4 words copied exactly from that sentence, at most ${MARK_MAX} characters: the figure, limit or condition a reader should weigh. We draw a pencil line under them. Never a person's name. null when nothing stands out.
+Return {"format", "color", "motif", "en": {...}, "fr": {...}, "photo", "illustration", "line", "mark"}.
 
 ${HOUSE_VOICE}`;
 
@@ -485,10 +497,11 @@ export function fallbackCover(e: Event, en: Draft, fr: Draft): Cover {
 const topicKicker = (t: string, lang: "en" | "fr") => TOPIC_KICKER[t]?.[lang] ?? (lang === "fr" ? "Nouvelle" : "News");
 
 export async function pageDesigner(m: Models, e: Event, en: Draft, fr: Draft): Promise<Outcome<Design>> {
-  const r = await m.json<{ format?: unknown; color?: unknown; motif?: unknown; en?: Partial<CoverText>; fr?: Partial<CoverText>; illustration?: { prompt?: unknown; alt_en?: unknown; alt_fr?: unknown } | null }>(
+  const lines = linesFrom(e.sources, e.excerpts, `${en.headline} ${en.news}`);
+  const r = await m.json<{ format?: unknown; color?: unknown; motif?: unknown; en?: Partial<CoverText>; fr?: Partial<CoverText>; photo?: unknown; line?: unknown; mark?: unknown; illustration?: { prompt?: unknown; alt_en?: unknown; alt_fr?: unknown } | null }>(
     "designer", "checker", DESIGNER,
-    JSON.stringify({ topic: e.topic, peopleSide: e.lens, en: { headline: en.headline, news: en.news, thirty: en.thirty, timeline: en.timeline.length }, fr: { headline: fr.headline, news: fr.news } }),
-    { id: e.id, attempt: 0 }, 900,
+    JSON.stringify({ topic: e.topic, peopleSide: e.lens, en: { headline: en.headline, news: en.news, thirty: en.thirty, timeline: en.timeline.length }, fr: { headline: fr.headline, news: fr.news }, ...(lines.length ? { announcement: lines.map((l, i) => `${i + 1}. ${l.text}`) } : {}) }),
+    { id: e.id, attempt: 0 }, 1000,
   );
   const fb = fallbackCover(e, en, fr);
   const notes: string[] = [];
@@ -511,6 +524,10 @@ export async function pageDesigner(m: Models, e: Event, en: Draft, fr: Draft): P
     en: coverText(r?.en, "en"),
     fr: coverText(r?.fr, "fr"),
   };
+  const quote = quoteFrom(lines, r?.line, r?.mark);
+  if (quote) { cover.quote = quote; const q = (quote.en ?? quote.fr)!; notes.push(`announcement's own words: "${q.text}"${q.mark ? `, marked "${q.mark}"` : ""}`); }
+  const photo = readOrder(r?.photo, `${en.headline} ${en.news}`);
+  if (r?.photo && !photo) notes.push("photo order refused: it does not name the story's own subject");
   let illustration: Design["illustration"] = null;
   const ip = r?.illustration;
   if (ip && typeof ip.prompt === "string" && (format === "explainer" || format === "standard")) {
@@ -518,5 +535,5 @@ export async function pageDesigner(m: Models, e: Event, en: Draft, fr: Draft): P
     else illustration = { prompt: ip.prompt.slice(0, 400), alt: { en: String(ip.alt_en ?? "Abstract illustration").slice(0, 160), fr: String(ip.alt_fr ?? "Illustration abstraite").slice(0, 160) } };
   }
   if (!r) notes.push("no reply: house cover built mechanically");
-  return { ok: true, value: { format, cover, illustration }, note: note("designer", m.model("checker"), r ? "done" : "fixed", [`format: ${format}`, `cover: ${cover.color}/${cover.motif} "${cover.en.big}"`, ...notes]) };
+  return { ok: true, value: { format, cover, illustration, photo }, note: note("designer", m.model("checker"), r ? "done" : "fixed", [`format: ${format}`, `cover: ${cover.color}/${cover.motif} "${cover.en.big}"`, ...notes]) };
 }

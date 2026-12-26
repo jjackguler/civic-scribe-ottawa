@@ -66,7 +66,7 @@ export function GameEnd({ a }: { a: Activity }) {
                   params={{ activity: x.id }}
                   className={`yl-card yl-lift group flex items-center gap-4 p-4 ${toneClass(x.tone)}`}
                 >
-                  <span className="grid place-items-center h-12 w-12 shrink-0 rounded-[14px] bg-white border-[3px] border-ink">
+                  <span className="grid place-items-center h-12 w-12 shrink-0 rounded-[14px] bg-white border-2 border-ink">
                     <Icon className="h-6 w-6" aria-hidden="true" />
                   </span>
                   <span className="min-w-0 flex-1">
@@ -87,7 +87,7 @@ export function GameEnd({ a }: { a: Activity }) {
         </ul>
       </section>
 
-      <section aria-labelledby={`grownups-${a.id}`} className="yl-card yl-tone-mint p-5 sm:p-6">
+      <section aria-labelledby={`grownups-${a.id}`} className="yl-card yl-tone-sky p-5 sm:p-6">
         <p className="font-extrabold inline-flex items-center gap-2 text-[0.95rem]">
           <GraduationCap className="h-5 w-5" aria-hidden="true" />
           {t("For teachers and parents", "Pour les enseignants et les parents")}

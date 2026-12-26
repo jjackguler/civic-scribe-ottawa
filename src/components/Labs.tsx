@@ -63,6 +63,10 @@ export function RouteMap({ tone = "night", highlight, compact = false }: { tone?
   // The solid part of the line runs to the furthest main-line path the reader has finished.
   const lastDone = MAIN_LINE.reduce((acc, p, i) => (isComplete(p, s) ? i : acc), -1);
   const reach = lastDone < 0 ? 0 : lastDone / (MAIN_LINE.length - 1);
+  // On the bright Labs page a paper boat waits at the next stop and sails to the one you point at.
+  const [port, setPort] = useState<number | null>(null);
+  const picked = MAIN_LINE.findIndex(p => p.id === highlight);
+  const boat = port ?? (picked >= 0 ? picked : Math.min(lastDone + 1, MAIN_LINE.length - 1));
 
   const muted = dark ? "text-white/65" : "text-muted-ink";
   const strong = dark ? "text-white" : "text-ink";
@@ -88,8 +92,13 @@ export function RouteMap({ tone = "night", highlight, compact = false }: { tone?
         <span aria-hidden="true" className="hidden md:block absolute top-[11.5px] h-[5px] rounded-full bg-signal/30" style={{ left: "calc(100% / 12)", right: "calc(100% / 12)" }} />
         <span aria-hidden="true" className="hidden md:block absolute top-[11.5px] h-[5px] rounded-full bg-signal labs-line-fill" style={{ left: "calc(100% / 12)", width: `calc((100% - 100% / 6) * ${reach})` }} />
 
-        <ol className="relative grid gap-0 md:grid-cols-6">
-          {MAIN_LINE.map(p => {
+        {!dark && !compact && (
+          <span aria-hidden="true" className="lab-boat hidden md:block" style={{ left: `calc(100% / 12 + ${boat} * 100% / 6)` }}>
+            <svg viewBox="0 0 48 34" width="48" height="34"><path d="M4 20 h40 l-9 12 h-22 z" fill="#fff" stroke="#14171a" strokeWidth="2.6" strokeLinejoin="round" /><path d="M24 18 V3 L37 18 z" fill="#ff6f52" stroke="#14171a" strokeWidth="2.6" strokeLinejoin="round" /></svg>
+          </span>
+        )}
+        <ol className="relative grid gap-0 md:grid-cols-6" onPointerLeave={() => setPort(null)}>
+          {MAIN_LINE.map((p, i) => {
             const f = pathFraction(p, s);
             const done = isComplete(p, s);
             const hi = highlight === p.id;
@@ -99,6 +108,8 @@ export function RouteMap({ tone = "night", highlight, compact = false }: { tone?
                   to="/labs/$path"
                   params={{ path: p.id }}
                   aria-label={stationLabel(p)}
+                  onPointerEnter={() => setPort(i)}
+                  onFocus={() => setPort(i)}
                   className={`group flex md:flex-col md:items-center gap-4 md:gap-3 md:text-center rounded-[6px] pb-5 md:pb-0 md:px-1 focus-visible:outline-2 ${dark ? "focus-visible:outline-signal" : ""}`}
                 >
                   <Station fraction={f} done={done} tone={tone} ring={hi} />

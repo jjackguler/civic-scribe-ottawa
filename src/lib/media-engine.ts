@@ -5,6 +5,7 @@
 import { MEDIA_SOURCES, type MediaSource } from "./media-sources";
 import { AI_RE, AI_TALK_RE, INTERVIEW_RE, tagsOf } from "./classify";
 import { readCapped, withTimeout } from "./news-engine";
+import { notFamilySafe } from "./editorial";
 import type { Topic } from "./news-sources";
 import { canKeepAlive, keepAlive, sharedRead, sharedWrite } from "./shared-cache";
 
@@ -110,7 +111,7 @@ function parseYouTube(xml: string, src: MediaSource): { items: MediaItem[]; feed
     const description = text(tag(b, "media:description"));
     // Filter on title plus the first lines of the description (where the topic is stated).
     const t = `${title} ${description.slice(0, 280)}`;
-    if (!aboutAi(src, t)) continue;
+    if (!aboutAi(src, t) || notFamilySafe(`${title} ${description.slice(0, 1500)}`)) continue;
     const views = Number(attr(b, "media:statistics", "views"));
     items.push({
       id: `v${hash(videoId)}`,
@@ -147,7 +148,7 @@ function parsePodcast(xml: string, src: MediaSource): { items: MediaItem[]; feed
     if (isNaN(date.getTime()) || date.getTime() < cutoff) continue;
     const description = text(tag(b, "itunes:summary") || tag(b, "description"));
     const t = `${title} ${description.slice(0, 280)}`;
-    if (!aboutAi(src, t)) continue;
+    if (!aboutAi(src, t) || notFamilySafe(`${title} ${description.slice(0, 1500)}`)) continue;
     const link = text(tag(b, "link"));
     items.push({
       id: `a${hash(audioUrl)}`,

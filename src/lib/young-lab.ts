@@ -15,11 +15,13 @@ import type { Bi } from "./i18n";
 export const YOUNG_CHECKED = "2026-10-09";
 
 export type Group = "explorers" | "makers";
-export type Tone = "sun" | "sky" | "coral" | "mint" | "grape";
+/** The house colours (new look, 23 Dec 2026). "ink" is the black one: at most one or two on a page. */
+export type Tone = "sun" | "sky" | "coral" | "ink";
 
 export type ActivityId =
   | "ai-or-not" | "teach-the-machine" | "spot-the-fake" | "prompt-kitchen" | "fair-or-unfair"
-  | "next-word" | "privacy-check" | "chatbot-rules" | "career-paths" | "claim-check";
+  | "next-word" | "privacy-check" | "chatbot-rules" | "career-paths" | "claim-check"
+  | "doodle-guess" | "paper-fleet" | "word-mixer" | "from-static";
 
 export type Activity = {
   id: ActivityId;
@@ -31,6 +33,8 @@ export type Activity = {
   tagline: Bi;
   /** What the stamp says. */
   stamp: Bi;
+  /** Newest games, shown first on the Young Lab home page. Take it off when newer ones arrive. */
+  fresh?: boolean;
   minutes: number;
   /** For grown-ups: the big idea, in one sentence. */
   teaches: Bi;
@@ -67,7 +71,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "teach-the-machine", group: "explorers", n: 2, tone: "mint",
+    id: "teach-the-machine", group: "explorers", n: 2, tone: "sky",
     title: { en: "Teach the machine", fr: "Entraîne la machine" },
     tagline: { en: "Show a tiny robot some fruit and watch it guess. It only knows what you show it.", fr: "Montre des fruits à un petit robot et regarde-le deviner. Il ne connaît que ce que tu lui montres." },
     stamp: { en: "Fair teacher", fr: "Prof équitable" },
@@ -137,7 +141,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "fair-or-unfair", group: "explorers", n: 5, tone: "grape",
+    id: "fair-or-unfair", group: "explorers", n: 5, tone: "ink",
     title: { en: "Fair or unfair?", fr: "Juste ou injuste?" },
     tagline: { en: "Six short stories about machines making choices. You be the judge.", fr: "Six petites histoires de machines qui font des choix. À toi de juger." },
     stamp: { en: "Fairness judge", fr: "Juge de l'équité" },
@@ -160,7 +164,53 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "next-word", group: "makers", n: 6, tone: "sun",
+    id: "doodle-guess", group: "explorers", n: 6, tone: "sky", fresh: true,
+    title: { en: "Doodle guesser", fr: "Devine mon dessin" },
+    tagline: { en: "Draw, and a small neural network guesses as you go. See what it really sees, then fool it.", fr: "Dessine, et un petit réseau de neurones devine en direct. Vois ce qu'il voit vraiment, puis piège-le." },
+    stamp: { en: "Doodle tester", fr: "Testeur de dessins" },
+    minutes: 10,
+    teaches: { en: "An image AI sees small squares, not things, and it always answers with something it knows, even when it should say \"I don't know\".", fr: "Une IA d'images voit de petits carrés, pas des choses, et elle répond toujours avec ce qu'elle connaît, même quand elle devrait dire « je ne sais pas »." },
+    objectives: [
+      { en: "Explain that a picture is turned into numbers before a computer can use it.", fr: "Expliquer qu'une image est changée en nombres avant qu'un ordinateur puisse s'en servir." },
+      { en: "Read a confidence score, and say why \"92% sure\" can still be wrong.", fr: "Lire un degré de certitude et dire pourquoi « sûr à 92 % » peut quand même être faux." },
+      { en: "Test a system with something it was never trained on.", fr: "Tester un système avec une chose qu'il n'a jamais apprise." },
+    ],
+    starters: [
+      { en: "What did the machine say when you drew something it didn't know?", fr: "Qu'a dit la machine quand tu as dessiné une chose qu'elle ne connaissait pas?" },
+      { en: "Did it recognize everyone's drawings equally well? Why might that be?", fr: "A-t-elle reconnu aussi bien les dessins de tout le monde? Pourquoi?" },
+      { en: "When would it be important for a machine to say \"I don't know\"?", fr: "Quand serait-il important qu'une machine dise « je ne sais pas »?" },
+    ],
+    sheet: [
+      { en: "Draw a 10 by 10 grid. Your partner secretly draws a simple shape by colouring whole squares only.", fr: "Dessinez une grille de 10 sur 10. Votre partenaire y dessine en secret une forme simple, en coloriant seulement des carrés entiers." },
+      { en: "Your partner reads the grid aloud, row by row: \"empty, full, full, empty…\". You colour in your own grid.", fr: "Votre partenaire lit la grille à voix haute, rangée par rangée : « vide, plein, plein, vide… ». Vous coloriez votre propre grille." },
+      { en: "At which row could you guess the shape? What if the only answers allowed were cat, house or star?", fr: "À quelle rangée avez-vous deviné? Et si les seules réponses permises étaient chat, maison ou étoile?" },
+    ],
+  },
+  {
+    id: "paper-fleet", group: "explorers", n: 7, tone: "sun", fresh: true,
+    title: { en: "Paper fleet", fr: "La flotte de papier" },
+    tagline: { en: "36 paper boats learn to sail by trying. You decide what earns points. Careful what you ask for!", fr: "36 bateaux de papier apprennent à naviguer en essayant. Tu décides ce qui rapporte des points. Attention à ce que tu demandes!" },
+    stamp: { en: "Harbour master", fr: "Capitaine du port" },
+    minutes: 12,
+    teaches: { en: "Some AI learns by trial and error, and it learns exactly what we reward, which is not always what we meant.", fr: "Certaines IA apprennent par essais et erreurs, et elles apprennent exactement ce qu'on récompense, qui n'est pas toujours ce qu'on voulait dire." },
+    objectives: [
+      { en: "Describe learning by trial, error and small changes.", fr: "Décrire un apprentissage par essais, erreurs et petits changements." },
+      { en: "Predict how a reward can backfire, then test the prediction.", fr: "Prédire comment une récompense peut mal tourner, puis vérifier." },
+      { en: "Rewrite a goal so the points match what people really want.", fr: "Reformuler un but pour que les points correspondent à ce qu'on veut vraiment." },
+    ],
+    starters: [
+      { en: "Did the boats cheat, or did they do what they were told?", fr: "Les bateaux ont-ils triché, ou ont-ils fait ce qu'on leur a dit?" },
+      { en: "A video app earns points when people keep watching. What could go wrong?", fr: "Une appli vidéo gagne des points quand on continue de regarder. Qu'est-ce qui pourrait mal tourner?" },
+      { en: "What would you reward in a good classroom? How could that backfire?", fr: "Que récompenserais-tu dans une bonne classe? Comment cela pourrait-il mal tourner?" },
+    ],
+    sheet: [
+      { en: "One person is the boat, eyes closed. The class picks a secret goal in the room.", fr: "Une personne est le bateau, les yeux fermés. La classe choisit en secret un but dans la salle." },
+      { en: "The boat takes one step at a time. The class only claps when the step matches the reward: first \"clap for every step\", then \"clap for steps closer to the goal\".", fr: "Le bateau fait un pas à la fois. La classe applaudit seulement quand le pas correspond à la récompense : d'abord « applaudir chaque pas », puis « applaudir les pas qui rapprochent du but »." },
+      { en: "Compare. Which clapping got the boat to the goal? Write a reward that would backfire.", fr: "Comparez. Quels applaudissements ont mené le bateau au but? Écrivez une récompense qui tournerait mal." },
+    ],
+  },
+  {
+    id: "next-word", group: "makers", n: 8, tone: "sun",
     title: { en: "Next-word machine", fr: "La machine à mot suivant" },
     tagline: { en: "Build sentences with a tiny language model and see exactly how it chooses each word.", fr: "Construis des phrases avec un minuscule modèle de langage et vois comment il choisit chaque mot." },
     stamp: { en: "Model whisperer", fr: "Dresseur de modèle" },
@@ -183,7 +233,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "privacy-check", group: "makers", n: 7, tone: "mint",
+    id: "privacy-check", group: "makers", n: 9, tone: "sky",
     title: { en: "Privacy check-up", fr: "Bilan de confidentialité" },
     tagline: { en: "Eight quick situations. Pick what you'd do, and build your privacy toolkit.", fr: "Huit situations rapides. Choisis ce que tu ferais et monte ta trousse de confidentialité." },
     stamp: { en: "Privacy pro", fr: "Pro de la vie privée" },
@@ -206,7 +256,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "chatbot-rules", group: "makers", n: 8, tone: "coral",
+    id: "chatbot-rules", group: "makers", n: 10, tone: "coral",
     title: { en: "Build your first chatbot", fr: "Construis ton premier robot" },
     tagline: { en: "Wire up a rule-based help-desk bot as a flow chart, then test it on real messages.", fr: "Branche un robot d'accueil à règles sous forme d'organigramme, puis teste-le sur de vrais messages." },
     stamp: { en: "Bot builder", fr: "Bâtisseur de robot" },
@@ -229,7 +279,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "career-paths", group: "makers", n: 9, tone: "grape",
+    id: "career-paths", group: "makers", n: 11, tone: "sky",
     title: { en: "Career paths", fr: "Parcours de carrière" },
     tagline: { en: "Flip through ten jobs that shape AI, many of them not about coding at all.", fr: "Découvre dix métiers qui façonnent l'IA, dont plusieurs sans programmation." },
     stamp: { en: "Future maker", fr: "Bâtisseur d'avenir" },
@@ -249,7 +299,7 @@ export const ACTIVITIES: Activity[] = [
     ],
   },
   {
-    id: "claim-check", group: "makers", n: 10, tone: "sky",
+    id: "claim-check", group: "makers", n: 12, tone: "ink",
     title: { en: "Claim check", fr: "Vérifie l'affirmation" },
     tagline: { en: "Companies say big things about their AI. Look at the clues and decide: backed, not yet, or mixed?", fr: "Les entreprises disent de grandes choses sur leur IA. Regarde les indices et décide : prouvé, pas encore, ou mitigé?" },
     stamp: { en: "Claim checker", fr: "Vérificateur" },
@@ -271,6 +321,52 @@ export const ACTIVITIES: Activity[] = [
       { en: "Stamp it BACKED, NOT YET or MIXED, and pin it up. Check it again next month.", fr: "Tamponnez-la PROUVÉ, PAS ENCORE ou MITIGÉ, et affichez-la. Revérifiez le mois prochain." },
     ],
   },
+  {
+    id: "word-mixer", group: "makers", n: 13, tone: "sun", fresh: true,
+    title: { en: "Word mixer", fr: "Le mélangeur de mots" },
+    tagline: { en: "Moon + ship = ? Add up words on a real map of meaning, with no recipe book and no chatbot.", fr: "Lune + navire = ? Additionne des mots sur une vraie carte du sens, sans livre de recettes ni robot." },
+    stamp: { en: "Word alchemist", fr: "Alchimiste des mots" },
+    minutes: 12,
+    teaches: { en: "Language AI turns words into places on a map, learned from the company words keep. The map is useful, and it carries our habits and biases.", fr: "L'IA du langage change les mots en points sur une carte, appris de la compagnie qu'ils tiennent. La carte est utile, et elle transporte nos habitudes et nos biais." },
+    objectives: [
+      { en: "Explain how a computer can compare the meaning of words using numbers.", fr: "Expliquer comment un ordinateur peut comparer le sens des mots avec des nombres." },
+      { en: "Predict where a word analogy will land, and spot when the map gets it wrong.", fr: "Prédire où mène une analogie de mots et repérer quand la carte se trompe." },
+      { en: "Find a bias in real data and explain where it came from.", fr: "Trouver un biais dans de vraies données et expliquer d'où il vient." },
+    ],
+    starters: [
+      { en: "Which mix made perfect sense? Which one was nonsense?", fr: "Quel mélange avait du sens? Lequel n'en avait aucun?" },
+      { en: "The map says Canada's capital is Toronto. Why might it think that?", fr: "La carte dit que la capitale du Canada est Toronto. Pourquoi, d'après toi?" },
+      { en: "Is \"used in the same places\" the same as \"means the same thing\"?", fr: "« Utilisé aux mêmes endroits », est-ce pareil que « veut dire la même chose »?" },
+    ],
+    sheet: [
+      { en: "Write 20 words on sticky notes. Place them on a wall so that words used together sit close.", fr: "Écrivez 20 mots sur des papillons adhésifs. Placez-les au mur pour que les mots utilisés ensemble soient proches." },
+      { en: "Pick two notes. Find the note nearest to the middle point between them. Write it as a sum: ___ + ___ = ___.", fr: "Choisissez deux papillons. Trouvez celui qui est le plus près du milieu. Écrivez la somme : ___ + ___ = ___." },
+      { en: "Ask another group to place the same words. Where do your maps disagree, and who is right?", fr: "Demandez à un autre groupe de placer les mêmes mots. Où vos cartes diffèrent-elles, et qui a raison?" },
+    ],
+  },
+  {
+    id: "from-static", group: "makers", n: 14, tone: "sky", fresh: true,
+    title: { en: "Picture from static", fr: "Du bruit à l'image" },
+    tagline: { en: "Watch a picture climb out of TV snow, then find out why AI draws a fish with two tails.", fr: "Regarde une image sortir de la neige télé, puis découvre pourquoi l'IA dessine un poisson à deux queues." },
+    stamp: { en: "Static tamer", fr: "Dompteur de bruit" },
+    minutes: 10,
+    teaches: { en: "Picture-making AI starts from random static and removes a little at a time, guided by pictures it has seen. Copies and odd mistakes both come from how it looks.", fr: "L'IA qui crée des images part de bruit au hasard et en retire un peu à la fois, guidée par des images déjà vues. Les copies et les erreurs étranges viennent toutes deux de sa façon de regarder." },
+    objectives: [
+      { en: "Describe how an image generator turns random static into a picture.", fr: "Décrire comment un générateur change du bruit au hasard en image." },
+      { en: "Explain why a generator with few examples copies them.", fr: "Expliquer pourquoi un générateur qui a peu d'exemples les copie." },
+      { en: "Spot local mistakes in a generated picture and say what causes them.", fr: "Repérer des erreurs locales dans une image générée et dire d'où elles viennent." },
+    ],
+    starters: [
+      { en: "Is a picture that nobody drew still based on somebody's drawings?", fr: "Une image que personne n'a dessinée vient-elle quand même des dessins de quelqu'un?" },
+      { en: "Should the people whose pictures were used be asked first?", fr: "Devrait-on d'abord demander la permission aux personnes dont on utilise les images?" },
+      { en: "Where in a photo would you look first to check if it was generated?", fr: "Où regarderais-tu d'abord sur une photo pour vérifier si elle est générée?" },
+    ],
+    sheet: [
+      { en: "Fold a paper in three. One person draws a head, the next a body, the next legs, without seeing the other parts.", fr: "Pliez une feuille en trois. Une personne dessine une tête, la suivante un corps, la suivante des jambes, sans voir le reste." },
+      { en: "Unfold it. Where do the parts not fit? That is what working in small pieces does.", fr: "Dépliez. Où les parties ne vont-elles pas ensemble? Voilà ce que fait le travail par petits morceaux." },
+      { en: "Now let everyone peek at the whole paper before drawing. What improved? What became less surprising?", fr: "Maintenant, laissez chacun voir toute la feuille avant de dessiner. Qu'est-ce qui s'améliore? Qu'est-ce qui surprend moins?" },
+    ],
+  },
 ];
 
 export const activityById = (id: string) => ACTIVITIES.find(a => a.id === id);
@@ -280,12 +376,12 @@ export const GROUP: Record<Group, { title: Bi; ages: Bi; dek: Bi }> = {
   explorers: {
     title: { en: "Explorers", fr: "Explorateurs" },
     ages: { en: "Ages 8 to 12", fr: "8 à 12 ans" },
-    dek: { en: "Sort, teach, spot, cook and judge. Five games about how AI works and how to use it kindly.", fr: "Trier, entraîner, repérer, cuisiner, juger. Cinq jeux pour comprendre l'IA et s'en servir avec bienveillance." },
+    dek: { en: "Sort, teach, spot, cook, judge, draw and sail. Seven games about how AI works and how to use it kindly.", fr: "Trier, entraîner, repérer, cuisiner, juger, dessiner, naviguer. Sept jeux pour comprendre l'IA et s'en servir avec bienveillance." },
   },
   makers: {
     title: { en: "Makers", fr: "Créateurs" },
     ages: { en: "Ages 13 to 17", fr: "13 à 17 ans" },
-    dek: { en: "Look inside a language model, check your privacy, build a bot, and find where you fit in the future of AI.", fr: "Regarde dans un modèle de langage, fais ton bilan de confidentialité, construis un robot et trouve ta place dans l'avenir de l'IA." },
+    dek: { en: "Look inside a language model, add up words, pull pictures out of static, build a bot, and find where you fit in the future of AI.", fr: "Regarde dans un modèle de langage, additionne des mots, tire des images du bruit, construis un robot et trouve ta place dans l'avenir de l'IA." },
   },
 };
 

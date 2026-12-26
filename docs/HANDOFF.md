@@ -6,6 +6,68 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Written from the source itself (26 Dec 2026)
+- Owner: "why do we keep taking news from sources like TechCrunch and The Decoder? Let's write our own; if there is no
+  photo or video, make one that fits the subject." So the newsroom starts from what a company or a government published
+  itself, and newsrooms' reports are the second check.
+- `news-sources.ts`: NVIDIA, Apple, Microsoft Source and Meta press rooms added; Microsoft's AI blog feed is dead and
+  VentureBeat's stopped in August. Press-release wires (GlobeNewswire, Newswire.ca) are marked `wire` and come last.
+- `pick.ts`: official releases of the last 72 hours lead, English and French twins are one story, a newsroom's report of
+  the same event joins as a check. A story only newsrooms carry waits until research finds the document behind it.
+- One line turns the old behaviour back on: `newsroom/DIRECTIVES.md`, Sources, `other newsrooms: also write`.
+  Expect fewer stories on quiet days, and none on some holidays.
+- Owner, same day: no reprinted articles, "it must be in our own news language; the structure of other publications can be
+  used". The build now follows what agencies, Axios, BetaKit and The Logic share: one-sentence lead, why it matters
+  second, details, the other side, what happens next, 200 to 400 words (`SectionKind` in `newsroom-types.ts`, `SHAPE` in
+  `roles.ts`). Stories from before keep "What we know, and what we don't".
+- Labels follow: "Announced by" instead of "Reported by" when every source is official, and the note under the story says so.
+- Pictures: never a misleading photo (owner's rule). A real photo only of the story's own subject, else one of our own
+  illustrations: "A picture for every story" in `docs/look.md`. The 37 stock photos are gone. No image model. Looking at
+  photos is one extra call, only for the few stories that order one.
+
+## The author's page (26 Dec 2026)
+- `/authors`: the invitation to academics, published under their own names. It opened without the editor's book, because
+  the owner confirmed The New Cave is in KDP Select, which forbids publishing its text digitally elsewhere.
+- The invitation has no form of its own: it opens the reader's email to the editor or goes to `/tips`. The sheet that
+  prints the visitor's name works in the browser only.
+- This repository is public: never push book text here, not on a branch either. The finished book pages are kept in the
+  project's shared folder.
+
+## Family-safe rule and takedowns (24 Dec 2026)
+- Editor: "we do not carry obscene stories", after a TechCrunch piece with a kissing picture led Human stakes.
+- To take down another outlet's story: add its id and headline to `src/lib/withdrawn.ts`, then publish. It leaves every
+  list and feed in both languages, and its page answers 410.
+- `notFamilySafe` in `src/lib/editorial.ts` keeps sexual matter off the news desk, the video desk and out of the newsroom.
+  It reads the feed's whole excerpt and labels, also for outlets we show as a headline only. Reporting on harm (laws,
+  victims of nude deepfakes) stays, always without the publisher's picture. It reads words, it cannot see a picture.
+
+## Young Lab: four animated games (23 Dec 2026, branch `claude/young-lab-new-games`)
+- Owner: "make Young Lab more animated and creative, extend it, adapt what is trending or make our own; schools
+  use it". 14 games now. Each new one runs a real, small AI in the page (no server, no accounts, nothing typed or
+  drawn is sent, no generated images), so what children see is the thing itself and not an acted-out animation.
+  - `doodle-guess` (8 to 12): a network guesses the drawing live and shows the 28 x 28 squares it sees. Classroom
+    trend behind it: Google's Quick, Draw!. Ours adds "which part convinced it?" and "fool it".
+  - `paper-fleet` (8 to 12): 36 boats learn by trial and error; the class picks the reward and sees it backfire
+    (our version of the boat race in OpenAI's "Faulty reward functions", 2016).
+  - `word-mixer` (13 to 17): add two words on a real word map (trend: Infinite Craft), then find the habits in it.
+  - `from-static` (13 to 17): a picture climbs out of static; copies versus two-tailed fish (after Kamb and Ganguli,
+    arXiv 2412.20292).
+- Code: engines in `src/lib/young/*.ts` (pure, no React), games in `src/components/young/`, `Stage.tsx` has the shared
+  canvas, "Big screen for class" and card-saving pieces. Data files are made by `scripts/young-lab/build-data.py`.
+- `scripts/young-lab-test.ts` runs in Production checks: if a change stops a game from doing what its page says, CI fails.
+- "Today's class challenge" (`src/lib/young/challenges.ts`) changes once a day by date; no timer, no streak.
+- AI or not? now shows what happens inside (fixed path versus learned dots); Teach the machine shows the search and
+  the zones changing. Fixed: Chatbot rules crashed when a rule was removed while a test was running.
+- **Look (owner, 23 Dec 2026: "the lab section looks very old", "add small, creative micro-interactions"):** /labs opens
+  with a working toy (`src/components/labs/PocketGuesser.tsx`) and picture cards that each answer the pointer in their
+  own way (`Playground.tsx`): organs swap, photos fan out, a paper boat sails along the path map. White page, flat
+  yellow and sky fields, coral for small things, Newsreader heads, pill buttons, no hard shadows; CSS under "Labs,
+  bright look". Black sits in between, each time in another shape (owner, same day: "keep the orange, use black in
+  between in nice, different ways"): a tab on the drawing pad, one huge "14 games", a heavy double rule over the
+  paths, one photo without its colour. Young Lab tones are sun, sky, coral and ink (black, at most one or two a
+  page); the pale green is only for "that is right". Same palette as the new front page (Stack).
+- Drawings: Quick, Draw! dataset (Google, CC BY 4.0). Word map: GloVe (Stanford, public domain licence). Credits are on the pages.
+
 ## Original content (23 Dec 2026, branch `claude/original-content`)
 - Working idea, owner asked for more original content: "They said it. Did it happen?" Record the promise, read the
   document itself, say who it touches in Canada, give a date to check again.
@@ -532,11 +594,8 @@ Spotify or Apple Podcasts yet; the owner does that.
   `media` but not listed: war stories are off the site unless the owner says otherwise.
 - Front page: `SirJackBand` (newest 4 vertical cases) sits under 88 seconds; Sir Jack cases no longer repeat
   in the stage or its side column.
-- 88 seconds: a slide with no video of ours and no rights-cleared publisher photo gets a real topic photo from
-  `src/lib/topic-images.ts` (37 Wikimedia Commons photos, CC0/PD/CC BY/CC BY-SA, no people, 1280x720 in
-  `public/img/topics/`), picked by keywords on the English headline and text, no photo twice in one reel, with an
-  "Illustrative photo: author, licence · Wikimedia Commons" credit. The desk card is only a last fallback now.
-  Wikimedia blocks non-standard thumbnail sizes from bots: download 1280px thumbs, slowly.
+- 88 seconds: a slide with no video of ours got a stock photo from Commons until 26 Dec 2026; now one of our own
+  illustrations (see the 26 Dec section).
 
 ## Standards desk: background passages and one rewrite (28 Nov 2026, merged 19 Dec 2026)
 - The standards desk now gets our background passages (`background`), so a [bN] sentence is no longer failed as
@@ -544,3 +603,9 @@ Spotify or Apple Podcasts yet; the owner does that.
 - A standards failure (not the mechanical gate) gets one rewrite on its reasons (`standardsRewrite` in roles.ts:
   attribute one party's figures, say when sources disagree, cut unsupported consequences, never add facts),
   which must pass the copy desk's checks, then a second standards reading. Fail again and the event is turned down.
+
+## Young Lab: first fixes after going live (24 Dec 2026, branch `claude/labs-live-fixes`)
+- Checked on the live site in a real browser (1280 and 500 px wide, English and French). In the dark theme the
+  "14 games" band on `/labs` had dark text on black; `.lab .lab-young` now sets white.
+- On a phone the picture could be off screen when a press started it (Paper fleet, Picture from static): games call
+  `bringIntoView` from `Stage.tsx`, and the result card now comes straight after the picture.

@@ -55,7 +55,7 @@ export function PrivacyCheck() {
     <div className="grid gap-6 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-start">
       <div className="min-w-0">
         <RoundDots total={PRIVACY_QS.length} at={i} results={results} />
-        <div key={q.id} className="yl-card yl-deal yl-tone-mint p-5 sm:p-7 mt-4">
+        <div key={q.id} className="yl-card yl-deal bg-white p-5 sm:p-7 mt-4">
           <h2 ref={qRef} tabIndex={-1} className="yl-title text-[1.4rem] sm:text-[1.7rem] leading-snug outline-none">{pick(q.q)}</h2>
         </div>
         <div className="mt-5 grid gap-3" role="group" aria-label={t("Your choice", "Ton choix")}>

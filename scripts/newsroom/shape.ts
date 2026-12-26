@@ -32,7 +32,7 @@ export type RawDraft = Partial<{
   expert: unknown[];
 }>;
 
-const KINDS: SectionKind[] = ["news", "known", "matters", "background"];
+const KINDS: SectionKind[] = ["news", "matters", "details", "known", "limits", "background", "next"];
 
 const str = (v: unknown, max: number) => (typeof v === "string" ? v.replace(/\s+/g, " ").trim().slice(0, max) : "");
 const arr = <T,>(v: unknown): T[] => (Array.isArray(v) ? (v as T[]) : []);
@@ -77,7 +77,7 @@ export function unwrapDraft(r: RawDraft | null | undefined): RawDraft | null | u
 }
 /**
  * The copy editor's rewrite, onto the draft it was given. Small models often return the
- * article's sections at the top level ("news": [paragraphs], "known", "matters", "background")
+ * article's sections at the top level ("news": [paragraphs], "matters", "details", "limits", "background", "next")
  * and leave out fields they didn't touch ("thirty"). Put the sections back under "article" and
  * keep the draft's own value for anything left out. The fact guard and house style run again on
  * the result, so nothing kept from the draft escapes a check.

@@ -13,10 +13,10 @@ export function GroupPage({ group }: { group: Group }) {
   const checked = fr ? "9 octobre 2026" : "9 October 2026";
   return (
     <YoungShell>
-      <header className={`${tone} border-b-[3px] border-ink`}>
+      <header className={`${tone} `}>
         <div className="container-mw pt-6 pb-10 sm:pt-8 sm:pb-12">
           <YoungCrumbs />
-          <p className="mt-6 inline-flex rounded-full bg-white border-[3px] border-ink px-3 py-1 font-extrabold">{pick(g.ages)}</p>
+          <p className="mt-6 inline-flex rounded-full bg-white border-2 border-ink px-3 py-1 font-extrabold">{pick(g.ages)}</p>
           <h1 className="yl-title yl-in text-[2.8rem] sm:text-[4rem] leading-[0.98] mt-3">{pick(g.title)}</h1>
           <p className="mt-3 text-[1.15rem] sm:text-[1.3rem] leading-relaxed max-w-[40rem]">{pick(g.dek)}</p>
         </div>

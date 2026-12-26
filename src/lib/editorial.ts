@@ -93,8 +93,15 @@ export const HOUSE_VOICE = `House voice of AI Broadsheet (applies to everything 
 - Balanced: neither fear nor hype about technology; no sensational words, no exclamation marks.`;
 
 // ── the gate ────────────────────────────────────────────────────────────────
-/** Headlines/excerpts that are sexually explicit or promote adult content. */
-const EXPLICIT = /\b(porn\w*|pornograph\w*|erotic\w*|nsfw|nude\w*|nudity|naked|onlyfans|sexting|hentai|x-rated|adult (content|site|video|film|entertainment|industry)|sex (bot|chatbot|toy|tape|work\w*)|strip ?club|camgirl\w*|fetish\w*|explicit (images?|content|photos?|videos?)|undress\w*|érotique\w*|pornographi\w*|contenu pour adultes|nu(e|es|s)? intégra\w*|sexuellement explicite\w*)\b/i;
+/**
+ * Family-safe rule (editor, 24 Dec 2026: "we do not carry obscene stories"). Two lists:
+ * - ADULT: sexual, erotic or bedroom matter. Never on the site, whatever the angle.
+ * - EXPOSED: words about sexual images or acts that also turn up in reporting on harm (nude
+ *   deepfakes, a law against "undressing" apps). Kept only when HARM_REPORTING matches, and then
+ *   always without the publisher's picture (see newsPictureOk).
+ */
+const ADULT = /(?<![\p{L}\p{N}])(?:porn\p{L}*|erotic\p{L}*|nsfw|onlyfans|sexting|sexts?|hentai|x-rated|lewd|orgasm\p{L}*|orgy|orgies|threesomes?|throuples?|polyamor\p{L}*|masturbat\p{L}*|lingerie|strip ?(?:clubs?|tease\p{L}*)|cam ?girls?|escorts? (?:services?|agency|agencies)|fetish\p{L}*|kinky|bdsm|sexbots?|sexy|sexiest|seductive\p{L}*|horny|make-?out|kiss(?:es|ed|ing)?(?! (?:goodbye|good-bye))|adult (?:content|sites?|videos?|films?|movies?|entertainment|industry|chatbots?|mode|toys?)|sex (?:bots?|chatbots?|robots?|dolls?|toys?|tapes?|work\p{L}*|scenes?|lives|life|partners?|parties|party)|(?:have|has|had|having|virtual|phone|cyber) ?sex(?![- ](?:based|differences?|bias\p{L}*|discrimination|education))|sexual (?:content|fantas\p{L}*|role-?play\p{L}*|chats?|conversations?|encounters?|relationships?|partners?|pleasure|intercourse|desires?|acts?)|(?:ai|virtual|digital) (?:girlfriends?|boyfriends?|lovers?)|romantic (?:role-?play\p{L}*|chatbots?|encounters?)|érotique\p{L}*|érotisme|coquine?s?|libertin\p{L}*|polyamour\p{L}*|orgies?|partouzes?|embrass(?:ent|ant) (?:sur la bouche|langoureusement)|baisers?|contenus? pour adultes|poupées? sexuelles?|jouets? sexuels?|(?:contenus?|relations?|fantasmes?|conversations?) sexuel(?:le)?s?|petites? amies? virtuelles?)(?![\p{L}\p{N}])/iu;
+const EXPOSED = /(?<![\p{L}\p{N}])(?:nudes?|nudity|nudif\p{L}*|naked(?! (?:eye|truth|mole|short|calls?|options?))|topless|undress\p{L}*|deepnudes?|explicit (?:images?|content|photos?|videos?|material|deepfakes?)|sexually explicit|sexuali[sz]\p{L}*|intimate (?:images?|photos?|videos?|deepfakes?)|nudité|dénud\p{L}*|déshabill\p{L}*|nue?s? intégra\p{L}*|sexuellement explicites?|images? intimes?)(?![\p{L}\p{N}])/iu;
 
 export type GateResult = { ok: true } | { ok: false; reason: "explicit" | "sponsored" | "partisan" | "promotion" };
 
@@ -112,15 +119,22 @@ const SPONSORED = /^\s*(?:sponsored|partner content|paid (?:post|content)|advert
 /**
  * Public-interest reporting about sexual abuse made with AI (deepfake victims,
  * "nudify" apps, laws and prosecutions) is harm reporting, not explicit
- * content: it stays in the adult news stream. Young Lab never shows news.
+ * content: it stays in the adult news stream, without a picture. Young Lab never shows news.
  */
 const HARM_REPORTING = /\b(?:deepfakes?|victims?|abuse|exploitation|non-?consensual|without (?:their )?consent|harass\w*|ban(?:s|ned)?|law|bill|lawsuit|sued|charged|arrest\w*|police|prosecut\w*|regulat\w*|protect\w*|safety|hypertrucage\w*|victimes?|abus|exploitation|consentement|loi|interdi\w*|poursuite\w*|accus\w*)\b/i;
+
+/** Sexual or obscene matter, by the two lists above. Also run on text readers never see (a feed's full excerpt). */
+export const notFamilySafe = (text: string): boolean => ADULT.test(text) || (EXPOSED.test(text) && !HARM_REPORTING.test(text));
+
+/** May a publisher's picture stand beside this story? Never next to reporting on sexual images or abuse. */
+export const newsPictureOk = (text: string): boolean => !ADULT.test(text) && !EXPOSED.test(text) && !SEXUAL_HARM.test(text);
+const SEXUAL_HARM = /(?<![\p{L}\p{N}])(?:sexual\p{L}*|sexuel\p{L}*|rap(?:e[ds]?|ist)|viols?|csam|child abuse|grooming|deepfake (?:porn\p{L}*|images?)|hypertrucages? (?:porno\p{L}*|intimes?))(?![\p{L}\p{N}])/iu;
 
 /** Stories that fail never reach the site. Kept mechanical and published on /values. */
 export function editorialGate(s: { title: string; summary?: string }): GateResult {
   const text = `${s.title} ${s.summary ?? ""}`;
   if (SPONSORED.test(s.title) || /\bsponsored\b/i.test(s.title.slice(0, 40))) return { ok: false, reason: "sponsored" };
-  if (EXPLICIT.test(text) && !HARM_REPORTING.test(text)) return { ok: false, reason: "explicit" };
+  if (notFamilySafe(text)) return { ok: false, reason: "explicit" };
   if (PARTISAN.test(text)) return { ok: false, reason: "partisan" };
   if (PROMOTION.test(text)) return { ok: false, reason: "promotion" };
   return { ok: true };

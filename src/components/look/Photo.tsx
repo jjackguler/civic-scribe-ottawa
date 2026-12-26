@@ -1,0 +1,42 @@
+/**
+ * The picture beside a story: its own photo when one shows the story's subject (scripts/newsroom/photo.ts)
+ * or a picture made for it. Any other story has none, and the page closes up around its words
+ * (topic-images.ts says why). Never a stand-in, never a publisher's photo, never a recognisable person.
+ */
+import { useLocale } from "@/lib/locale-context";
+import { imageAlt, photoCaption, photoOf, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
+
+export { photoFor } from "@/lib/topic-images";
+
+export function Photo({ image, sizes = "(max-width: 900px) 100vw, 50vw", eager = false, className = "" }: { image: TopicImage; sizes?: string; eager?: boolean; className?: string }) {
+  const { locale } = useLocale();
+  return (
+    <img
+      src={topicPhotoUrl(image, 960)}
+      srcSet={`${topicPhotoUrl(image, 480)} 500w, ${topicPhotoUrl(image, 960)} 1280w`}
+      sizes={sizes}
+      alt={imageAlt(image, locale)}
+      width={960}
+      height={540}
+      loading={eager ? "eager" : "lazy"}
+      fetchPriority={eager ? "high" : undefined}
+      decoding="async"
+      draggable={false}
+      className={className}
+    />
+  );
+}
+
+/** What a photo shows, its photographer and licence, linked, as the licences ask. Our own illustrations run without a line. */
+export function PhotoCredit({ image, className = "" }: { image: TopicImage | null; className?: string }) {
+  const { locale } = useLocale();
+  const a = image && photoOf(image);
+  if (!a) return null;
+  return (
+    <p className={`lk-cred ${className}`}>
+      {photoCaption(a, locale)}{" "}
+      <a href={a.page} target="_blank" rel="noopener noreferrer">{a.author}</a>,{" "}
+      <a href={a.licenseUrl} target="_blank" rel="noopener noreferrer license">{a.license}</a>
+    </p>
+  );
+}

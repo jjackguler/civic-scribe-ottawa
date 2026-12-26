@@ -15,6 +15,7 @@
  */
 import type { Story } from "../../src/lib/news-engine";
 import { NEWS_SOURCES } from "../../src/lib/news-sources";
+import { PROMO } from "./pick";
 
 export const FULLTEXT_UA = "AIBroadsheetNewsroom/1.0 (+https://aibroadsheet.com/standards)";
 /** Below this many characters of excerpt, an official item gets its page fetched. */
@@ -90,16 +91,22 @@ export function onOwnSite(link: string, home: string): boolean {
   return a === b || a.endsWith(`.${b}`) || b.endsWith(`.${a}`) || root(a) === root(b);
 }
 
-/** First-party items with a short excerpt, newest first. */
+const WIRES = new Set(NEWS_SOURCES.filter(s => s.wire).map(s => s.id));
+/** Older pages can't become a story any more (pick.ts, OFFICIAL_HOURS), so a run doesn't spend a try on them. */
+const STILL_NEWS_MS = 72 * 3600_000;
+/**
+ * First-party items with a short excerpt, newest first; the wires last. (On 26 Dec 2026 seven of a run's
+ * eight tries went to forex awards and the like, and five more to OpenAI posts too old to be written up.)
+ */
 export function officialCandidates(stories: Story[], min = SHORT_EXCERPT): Story[] {
   const home = new Map(NEWS_SOURCES.map(s => [s.id, s.home]));
   return stories
     .filter(s => (s.lab || s.gov) && s.kind !== "trending" && (s.summary?.length ?? 0) < min && onOwnSite(s.link, home.get(s.sourceId) ?? ""))
-    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+    .sort((a, b) => Number(WIRES.has(a.sourceId)) - Number(WIRES.has(b.sourceId)) || b.publishedAt.localeCompare(a.publishedAt));
 }
 
 type Fetch = (url: string, init?: RequestInit) => Promise<Response>;
-export type EnrichOptions = { max?: number; timeoutMs?: number; maxBytes?: number; budgetMs?: number; fetch?: Fetch; log?: (s: string) => void };
+export type EnrichOptions = { max?: number; timeoutMs?: number; maxBytes?: number; budgetMs?: number; fetch?: Fetch; log?: (s: string) => void; now?: number };
 
 async function readCapped(r: Response, maxBytes: number): Promise<string> {
   if (!r.body) return (await r.text()).slice(0, maxBytes);
@@ -120,7 +127,7 @@ async function readCapped(r: Response, maxBytes: number): Promise<string> {
  * page allows it and gives more. Returns how many items were filled. Never throws.
  */
 export async function enrichOfficial(stories: Story[], opts: EnrichOptions = {}): Promise<number> {
-  const { max = 8, timeoutMs = 8000, maxBytes = 1_500_000, budgetMs = 60_000, log = () => {} } = opts;
+  const { max = 12, timeoutMs = 8000, maxBytes = 1_500_000, budgetMs = 60_000, log = () => {} } = opts;
   const doFetch: Fetch = opts.fetch ?? ((u, i) => fetch(u, i));
   const started = Date.now();
   const robots = new Map<string, string | null>();
@@ -134,7 +141,8 @@ export async function enrichOfficial(stories: Story[], opts: EnrichOptions = {})
   let filled = 0, tried = 0;
   // A site that refuses us once (401/403/429) refuses the rest of its items too: don't spend the run's tries on it.
   const refused = new Set<string>();
-  for (const s of officialCandidates(stories)) {
+  const now = opts.now ?? Date.now();
+  for (const s of officialCandidates(stories).filter(s => now - Date.parse(s.publishedAt) < STILL_NEWS_MS && !(WIRES.has(s.sourceId) && PROMO.test(s.title)))) {
     if (tried >= max || Date.now() - started > budgetMs) break;
     let url: URL;
     try { url = new URL(s.link); } catch { continue; }

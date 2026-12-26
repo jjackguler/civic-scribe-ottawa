@@ -55,6 +55,9 @@ type Entry = { path: string; changefreq: "always" | "hourly" | "daily" | "weekly
 const STATIC: Entry[] = [
   { path: "/", changefreq: "always", priority: "1.0" },
   { path: "/news", changefreq: "always", priority: "0.9" },
+  { path: "/ideas", changefreq: "weekly", priority: "0.7" },
+  { path: "/authors", changefreq: "monthly", priority: "0.7" },
+  { path: "/back-page", changefreq: "daily", priority: "0.7" },
   { path: "/week", changefreq: "weekly", priority: "0.8" },
   { path: "/watch", changefreq: "hourly", priority: "0.7" },
   { path: "/showcase", changefreq: "hourly", priority: "0.7" },
@@ -267,7 +270,7 @@ export async function buildLlmsTxt(): Promise<string> {
     "",
     `- ${SITE.name} is an independent, human-centred AI news site: what AI means for people's work, rights, money, learning and daily life, neither fear nor hype.`,
     "- Five desks: Canada, AI, Robotics, Tech, Human stakes. Canadian AI news comes first.",
-    "- Newsroom summaries are written with AI from other outlets' reporting; each one names and links its sources, shows company statements as claims, and is labelled as AI-assisted. See How we use AI.",
+    "- Newsroom summaries are written with AI from official announcements and other outlets' reporting; each one names and links its sources, shows company statements as claims, and is labelled as AI-assisted. See How we use AI.",
     "- Every article opens with an \"In 30 seconds\" summary and ends with its list of sources; most also answer readers' questions.",
     `- Original work: The Sir Jack Files (short investigative videos on real AI cases), plain-language guides, an AI glossary of ${terms.length || "100+"} terms, and interactive Labs (including Young Lab for classrooms).`,
     `- Corrections are logged publicly at ${en("/corrections")}. Contact: ${SITE.email.general}.`,

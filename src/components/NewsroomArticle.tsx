@@ -5,25 +5,32 @@
  *
  * Built from the Dispatch page's parts (DispatchArticle.tsx): "In 30
  * seconds", the reading-depth switch, "Who reported what", Listen, Report an
- * error and Your take. Added here: the byline and AI label, the typographic
- * cover, section headings, our own background pages, FAQ, further reading
+ * error and Your take. Added here: the AI label, a topic photo with its credit,
+ * section headings, our own background pages, FAQ, further reading
  * and related articles.
  */
 import { AiBadge } from "./Trust";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, BookOpen, ExternalLink } from "lucide-react";
-import { useMemo, type ReactNode } from "react";
+import { useMemo, useRef, type ReactNode } from "react";
 import { useLocale } from "@/lib/locale-context";
-import { timeAgo, useNow } from "@/lib/news";
 import { localePath } from "@/lib/seo";
 import { splitMarkers, stripMarkers, type DispatchSource } from "@/lib/dispatch";
-import { BYLINE, FORMAT_LABEL, SECTION_HEADING, type NewsroomArticle, type NewsroomSummary } from "@/lib/newsroom";
+import { creditWord, FORMAT_LABEL, SECTION_HEADING, openQuestionOf, type NewsroomArticle, type NewsroomSummary } from "@/lib/newsroom";
 import { deskLabel, deskOfSummary } from "@/lib/desks";
 import type { Locale } from "@/lib/i18n";
-import { NewsroomCover, coverEvidence } from "./NewsroomCover";
+import { Photo, PhotoCredit, photoFor } from "./look/Photo";
+import { COVERS, pencilFor } from "@/lib/cover-specs";
+import { pencilHtml } from "@/editions/pencil";
+import { FollowButton } from "./look/OpenQuestions";
+import { usePens } from "./editions/Islands";
+import { StoryPassage } from "./editions/Front";
+import { typeHtml } from "@/editions/type";
+import { COVER_ART } from "@/lib/cover-art";
+import { ThirtySecondsPen } from "./look/ThirtySeconds";
 import { NewsroomGrid } from "./NewsroomLead";
 import { keepNames, listOutlets } from "./Dispatch";
-import { Chip, DepthSwitch, EaseHeight, Ledger, Listen, ReportError, ThirtySeconds, clock, useDepth } from "./DispatchArticle";
+import { Chip, DepthSwitch, EaseHeight, Ledger, Listen, ReportError, clock, useDepth } from "./DispatchArticle";
 import { YourTake } from "./YouthKit";
 import { ShareBar } from "./ShareBar";
 import { ArticleTools } from "./MobileApp";
@@ -31,8 +38,8 @@ import { ArticleTools } from "./MobileApp";
 const COPY = {
   en: {
     word: "Newsroom summary",
-    reportedBy: "Reported by",
     label: (o: string, m: string) => `A newsroom summary of reporting by ${o}, written with AI (${m}) and checked automatically against that reporting. The reporting is theirs.`,
+    fromOwn: (o: string, checks: string, m: string) => `Written with AI (${m}) from what ${o} published itself, and checked automatically against it.${checks ? ` Second check: ${checks}.` : ""} What a company says about itself is marked as its claim.`,
     how: "How newsroom summaries are made",
     story: "The story",
     expert: "For specialists",
@@ -55,8 +62,8 @@ const COPY = {
   },
   fr: {
     word: "Résumé de la rédaction",
-    reportedBy: "D'après les reportages de",
     label: (o: string, m: string) => `Résumé de la rédaction des reportages de ${o}, rédigé avec l'IA (${m}) et vérifié automatiquement contre ces reportages. Le reportage est le leur.`,
+    fromOwn: (o: string, checks: string, m: string) => `Texte rédigé avec l'IA (${m}) à partir de ce que ${o} a publié, et vérifié automatiquement contre cette source.${checks ? ` Deuxième vérification : ${checks}.` : ""} Ce qu'une entreprise dit d'elle-même est présenté comme son affirmation.`,
     how: "Comment sont faits les résumés de la rédaction",
     story: "Le résumé",
     expert: "Pour les spécialistes",
@@ -78,6 +85,9 @@ const COPY = {
     updated: "Mis à jour",
   },
 } as const;
+
+/** The colour of the opening field, by desk. */
+const TONE = { canada: "", ai: "is-coral", robotics: "is-sky", tech: "", people: "is-sky" } as const;
 
 const MODEL = { claude: "Claude", gemini: "Gemini", openai: "OpenAI" } as const;
 
@@ -157,10 +167,11 @@ function Block({ id, title, sub, children, className = "" }: { id: string; title
 /** "A newsroom summary of reporting by …, written with AI" — on every summary. */
 export function NewsroomLabel({ a, dark = false, className = "" }: { a: NewsroomArticle; dark?: boolean; className?: string }) {
   const { locale } = useLocale();
-  const outlets = listOutlets([...new Set(a.sources.map(s => s.outlet))], locale);
+  const names = (official: boolean) => { const n = [...new Set(a.sources.filter(s => s.official === official).map(s => s.outlet))]; return n.length ? listOutlets(n, locale) : ""; };
+  const own = names(true), others = names(false), m = MODEL[a.model] ?? "AI";
   return (
     <p className={`text-[0.92rem] leading-snug ${dark ? "text-white/80" : "text-muted-ink"} ${className}`}>
-      {COPY[locale].label(outlets, MODEL[a.model] ?? "AI")}{" "}
+      {own ? COPY[locale].fromOwn(own, others, m) : COPY[locale].label(others, m)}{" "}
       <Link to="/standards" hash="newsroom" className={`font-semibold underline underline-offset-2 ${dark ? "text-signal" : "text-lake"} hover:no-underline`}>{COPY[locale].how}</Link>
     </p>
   );
@@ -170,8 +181,20 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
   const { locale } = useLocale();
   const L = COPY[locale];
   const c = a[locale];
-  const now = useNow();
+  const headText = keepNames(c.headline);
+  // One object per headline: React rewrites the markup of every new one. typeHtml escapes the words.
+  const heading = useMemo(() => ({ __html: typeHtml(headText, { wide: 40, narrow: 56, plain: !COVERS[a.id] }) }), [headText, a.id]);
+  const desk = deskOfSummary(a);
+  const photo = photoFor(a);
+  // The pencil, on a page a person made. pencilHtml escapes its words.
+  const quoted = useMemo(() => { const p = pencilFor(a, locale); return p && { __html: pencilHtml(p) }; }, [a, locale]);
+  const by = creditWord({ official: a.sources.length > 0 && a.sources.every(s => s.official) }, locale);
+  const drawn = COVER_ART[a.id];
+  const open = openQuestionOf(a);
   const [depth, setDepth] = useDepth();
+  // Pens at the bottom of the screen: the story is paper (owner, 24 Dec 2026).
+  const paper = useRef<HTMLDivElement>(null);
+  usePens(paper, { id: `${a.id}:${locale}`, title: c.headline, select: ".nr-prose p", again: depth });
   const bySrc = useMemo(() => new Map(a.sources.map(s => [s.key, s])), [a]);
   const bg = useMemo(() => new Map(a.background.map(b => [b.key, { path: b.path, title: b.title[locale] }])), [a, locale]);
   const sources = [...a.sources].sort((x, y) => x.publishedAt.localeCompare(y.publishedAt));
@@ -179,11 +202,12 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
   const words = c.sections.flatMap(s => s.paras);
   // The depth switch measures each depth's length; "expert" is the article plus the specialists' notes.
   const depthBody = { plain: c.body.plain, standard: words, expert: [...words, ...c.body.expert] };
+  const own = a.sources.some(s => s.official);
   const spoken = useMemo(() => [
-    locale === "fr" ? "Un résumé de la rédaction d'AI Broadsheet, rédigé avec l'IA, de reportages d'autres médias." : "An AI Broadsheet newsroom summary of other outlets' reporting, written with AI.",
+    own ? (locale === "fr" ? "Un résumé de la rédaction d'AI Broadsheet, rédigé avec l'IA, à partir d'une annonce officielle." : "An AI Broadsheet newsroom summary of an official announcement, written with AI.") : locale === "fr" ? "Un résumé de la rédaction d'AI Broadsheet, rédigé avec l'IA, de reportages d'autres médias." : "An AI Broadsheet newsroom summary of other outlets' reporting, written with AI.",
     `${c.headline}.`, c.dek, ...words.map(stripMarkers),
-    `${L.reportedBy} ${listOutlets(outlets, locale)}.`,
-  ].join("\n\n").slice(0, 4000), [c, words, outlets, locale, L]);
+    `${by} ${listOutlets(outlets, locale)}.`,
+  ].join("\n\n").slice(0, 4000), [c, words, outlets, locale, by, own]);
 
   const further = [
     ...a.background.map(b => ({ path: b.path, label: b.title[locale] })),
@@ -204,51 +228,50 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
 
   return (
     <article lang={locale === "fr" ? "fr-CA" : "en-CA"} className="nr-article">
-      <header className="bg-night text-white">
-        <div className="container-mw pt-7 pb-8 sm:pt-10 sm:pb-11">
-          <p className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[0.85rem] font-bold">
-            <Link to="/dispatch" className="bg-signal text-signal-ink px-2 py-0.5 hover:bg-white">{L.word}</Link>
-            <span className="text-brass">{FORMAT_LABEL[a.format][locale]}</span>
-            <Link to="/how-we-use-ai"><AiBadge kind="summary" dark /></Link>
-            <Link to="/news" search={{ section: deskOfSummary(a) }} className="text-white/70 hover:text-white hover:underline">{deskLabel(deskOfSummary(a), locale)}</Link>
-            <time dateTime={a.createdAt} className="font-semibold text-white/70" suppressHydrationWarning>{timeAgo(a.createdAt, now, locale)}</time>
-          </p>
-          <div className="mt-5 grid gap-x-12 gap-y-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,440px)] lg:items-start">
-            <div className="min-w-0">
-              <h1 className="hl text-[2.05rem] sm:text-[2.9rem] lg:text-[3.45rem] leading-[1.02] max-w-[22ch]">{keepNames(c.headline)}</h1>
-              {c.dek && <p className="mt-5 max-w-[60ch] font-serif text-[1.2rem] sm:text-[1.35rem] leading-snug text-white/90">{c.dek}</p>}
-              <div className="mt-6 border-l-[4px] border-signal pl-4 text-[0.92rem] leading-relaxed">
-                <p>
-                  <Link to="/standards" hash="newsroom" className="font-bold text-white hover:underline">{BYLINE[locale]}</Link>
-                  <span className="text-white/50"> · </span>
-                  <span className="text-white/70">{L.words(a.words[locale])}</span>
-                </p>
-                <p className="text-white/70" suppressHydrationWarning>
-                  {L.published} <time dateTime={a.createdAt}>{longDate(a.createdAt, locale)}</time>
-                  {a.updatedAt.slice(0, 16) !== a.createdAt.slice(0, 16) && <> · {L.updated} <time dateTime={a.updatedAt}>{longDate(a.updatedAt, locale)}</time></>}
-                </p>
-                <p className="mt-1">
-                  <span className="text-white/70">{L.reportedBy} </span>
-                  <a href="#sources" className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white">{listOutlets(outlets, locale)}</a>
-                </p>
-              </div>
-            </div>
-            <div className="grid gap-4 min-w-0">
-              <NewsroomCover cover={a.cover} locale={locale} size="hero" animate className="ring-1 ring-white/15" evidence={coverEvidence(a)} />
-              <Listen d={a} audio={false} text={spoken} />
-            </div>
+      <header>
+        <div className={`lk-art ${TONE[desk]}`}>
+          <div className="lk-tx">
+            <p className="lk-top-line">
+              <Link to="/">{locale === "fr" ? "À la une" : "Front page"}</Link>
+              <Link to="/news" search={{ section: desk }}>{deskLabel(desk, locale)}</Link>
+              <span>{FORMAT_LABEL[a.format][locale]}</span>
+            </p>
+            <h1 className="lk-h" dangerouslySetInnerHTML={heading} />
+            {c.dek && <p className="lk-intro">{c.dek}</p>}
+            <p className="lk-meta">
+              <Link to="/how-we-use-ai"><AiBadge kind="summary" /></Link>{" "}
+              <time dateTime={a.createdAt} suppressHydrationWarning>{longDate(a.createdAt, locale)}</time>
+              {a.updatedAt.slice(0, 16) !== a.createdAt.slice(0, 16) && <> · {L.updated} <time dateTime={a.updatedAt} suppressHydrationWarning>{longDate(a.updatedAt, locale)}</time></>}
+              {" · "}{L.words(a.words[locale])}<br />
+              {by} <a href="#sources">{listOutlets(outlets, locale)}</a>
+            </p>
           </div>
-          <NewsroomLabel a={a} dark className="mt-7 max-w-[80ch]" />
+          {(drawn || photo) && <div className={`lk-ph ${drawn ? "is-drawn" : ""}`}>{drawn ? <img src={drawn.src} width={drawn.width} height={drawn.height} alt={drawn.alt[locale]} fetchPriority="high" /> : photo && <Photo image={photo} eager sizes="(max-width: 900px) 100vw, 50vw" />}</div>}
+          {!drawn && !photo && quoted && <div className="lk-ph is-quote" dangerouslySetInnerHTML={quoted} />}
         </div>
+        <div className="container-mw">{drawn ? <p className="lk-cred">{drawn.label[locale]}.</p> : <PhotoCredit image={photo} />}</div>
       </header>
 
-      <div className="container-mw pt-9 sm:pt-12">
+      <div className="container-mw pt-6 sm:pt-8">
+        <NewsroomLabel a={a} className="max-w-[80ch]" />
         <ArticleTools title={c.headline} summary={c.dek} source={locale === "fr" ? "Résumé de la rédaction d'AI Broadsheet" : "AI Broadsheet newsroom summary"} publishedAt={a.createdAt} />
-        <ThirtySeconds lines={c.thirty} />
+        <div className="grid gap-x-12 gap-y-6 lg:grid-cols-[minmax(0,1fr)_340px] items-start">
+          <ThirtySecondsPen id={a.id} slug={a.slug[locale]} title={c.headline} lines={c.thirty} />
+          <div className="grid gap-6 mt-6">
+            <div className="lk-listen"><Listen d={a} audio={false} text={spoken} /></div>
+            {open && (
+              <div className="lk-box">
+                <h2 className="lk-h">{locale === "fr" ? "On ne le sait pas encore" : "We don't know yet"}</h2>
+                <p>{open.text[locale]}</p>
+                <FollowButton q={open} />
+              </div>
+            )}
+          </div>
+        </div>
       </div>
 
       <div className="container-mw pt-12 sm:pt-14 grid gap-x-12 gap-y-12 lg:grid-cols-[minmax(0,1fr)_340px]">
-        <div className="min-w-0 max-w-[760px]">
+        <div ref={paper} className="min-w-0 max-w-[760px]">
           {a.format === "timeline" && <Timeline a={a} locale={locale} />}
           <section aria-labelledby="nr-story-h" className={a.format === "timeline" ? "mt-12" : ""}>
             <div className="flex flex-wrap items-end justify-between gap-4">
@@ -316,6 +339,8 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
           )}
         </aside>
       </div>
+
+      <div className="container-mw"><StoryPassage id={a.id} /></div>
 
       <div className="container-mw pt-12 sm:pt-14">
         <div className="relative pt-3 border-t-[3px] border-night">

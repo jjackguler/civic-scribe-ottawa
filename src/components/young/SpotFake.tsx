@@ -12,7 +12,7 @@ function Scene({ card }: { card: PicCard }) {
   const fake = card.variant === "fake";
   const ink = "#10191b";
   return (
-    <svg viewBox="0 0 200 150" className="w-full h-auto block rounded-[12px] border-[3px] border-ink bg-[#cfeefd]" role="img" aria-label={pick(card.alt)}>
+    <svg viewBox="0 0 200 150" className="w-full h-auto block rounded-[12px] border-2 border-ink bg-[#cfeefd]" role="img" aria-label={pick(card.alt)}>
       {card.scene === "sign" && (
         <g>
           <rect x="0" y="120" width="200" height="30" fill="#c9c2b4" />
@@ -84,7 +84,7 @@ function Post({ card }: { card: TextCard }) {
   return (
     <div className="text-left">
       <div className="flex items-center gap-3">
-        <span aria-hidden="true" className="grid place-items-center h-11 w-11 rounded-full border-[3px] border-ink yl-tone-sky font-extrabold text-[1.1rem]">{who.charAt(0)}</span>
+        <span aria-hidden="true" className="grid place-items-center h-11 w-11 rounded-full border-2 border-ink yl-tone-sky font-extrabold text-[1.1rem]">{who.charAt(0)}</span>
         <span className="min-w-0">
           <span className="block font-extrabold leading-tight">{who}</span>
           <span className="block text-[0.9rem] text-muted-ink">{pick(card.meta)}</span>
@@ -168,7 +168,7 @@ export function SpotFake() {
 
       {answered && (
         <div className="yl-card yl-deal bg-white p-5 sm:p-6 mt-6" aria-live="polite">
-          <p className={`inline-flex items-center gap-2 rounded-full border-[3px] border-ink px-3 py-1 font-extrabold ${right ? "yl-tone-mint" : "yl-tone-sun"}`}>
+          <p className={`inline-flex items-center gap-2 rounded-full border-2 border-ink px-3 py-1 font-extrabold ${right ? "yl-tone-mint" : "yl-tone-sun"}`}>
             {right ? <Check className="h-5 w-5" aria-hidden="true" /> : <Search className="h-5 w-5" aria-hidden="true" />}
             {right ? t("Good eye! The clues:", "Bon œil! Les indices :") : t(`It was option ${pair.fake === 0 ? "A" : "B"}. Here are the clues:`, `C'était le choix ${pair.fake === 0 ? "A" : "B"}. Voici les indices :`)}
           </p>

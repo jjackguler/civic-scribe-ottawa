@@ -18,7 +18,7 @@ import { NewsroomCover, coverEvidence } from "./NewsroomCover";
 import { keepNames, listOutlets } from "./Dispatch";
 import { useLocale } from "@/lib/locale-context";
 import { timeAgo, useNow } from "@/lib/news";
-import { FORMAT_LABEL, useNewsroom, newsroomFixtureRequested, type NewsroomList, type NewsroomSummary } from "@/lib/newsroom";
+import { creditWord, FORMAT_LABEL, useNewsroom, newsroomFixtureRequested, type NewsroomList, type NewsroomSummary } from "@/lib/newsroom";
 import type { Locale } from "@/lib/i18n";
 
 
@@ -30,7 +30,7 @@ function Reported({ s, locale, className = "" }: { s: NewsroomSummary; locale: L
   const fr = locale === "fr";
   return (
     <p className={`meta flex flex-wrap items-center gap-x-2 gap-y-0.5 ${className}`}>
-      <span>{fr ? "D'après" : "Reported by"} <span className="font-semibold text-ink">{listOutlets(s.outlets.slice(0, 3), locale)}</span>{s.outlets.length > 3 ? ` +${s.outlets.length - 3}` : ""}</span>
+      <span>{creditWord(s, locale)} <span className="font-semibold text-ink">{listOutlets(s.outlets.slice(0, 3), locale)}</span>{s.outlets.length > 3 ? ` +${s.outlets.length - 3}` : ""}</span>
       <span aria-hidden="true">·</span>
       <time dateTime={s.createdAt} suppressHydrationWarning>{timeAgo(s.createdAt, now, locale)}</time>
     </p>
@@ -99,7 +99,7 @@ export function NewsroomLead({ initial, className = "", title = true, exclude }:
       {title && (
         <ZoneHead
           title={<span id="nr-lead-h">{fr ? "Résumés de la rédaction" : "Newsroom summaries"}</span>}
-          sub={<>{fr ? "Des résumés, rédigés avec l'IA, de ce que d'autres médias ont rapporté, vérifiés contre chaque reportage cité." : "AI-assisted summaries of what other outlets reported, checked against every report they cite."} <Link to="/standards" hash="newsroom" className="text-lake font-semibold hover:underline">{fr ? "Comment" : "How"}</Link></>}
+          sub={<>{fr ? "Des résumés, rédigés avec l'IA, de ce que des entreprises et des gouvernements ont annoncé et de ce que d'autres médias ont rapporté, vérifiés contre chaque source citée." : "AI-assisted summaries of what companies and governments announced and what other outlets reported, checked against every source they cite."} <Link to="/standards" hash="newsroom" className="text-lake font-semibold hover:underline">{fr ? "Comment" : "How"}</Link></>}
           action={
             <Link to="/dispatch" search={fixtureSearch()} className="shrink-0 inline-flex items-center gap-1 text-[0.92rem] font-semibold text-lake hover:underline">
               {fr ? "Tous les résumés" : "All summaries"} <ArrowRight className="h-4 w-4" aria-hidden="true" />

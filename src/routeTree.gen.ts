@@ -15,12 +15,14 @@ import { Route as AdsDottxtRouteImport } from './routes/ads[.]txt'
 import { Route as AdvertiseRouteImport } from './routes/advertise'
 import { Route as AppRouteImport } from './routes/app'
 import { Route as AskRouteImport } from './routes/ask'
+import { Route as BackPageRouteImport } from './routes/back-page'
 import { Route as CanadaRouteImport } from './routes/canada'
 import { Route as CorrectionsRouteImport } from './routes/corrections'
 import { Route as DeskHealthDotjsonRouteImport } from './routes/desk-health[.]json'
 import { Route as FundingRouteImport } from './routes/funding'
 import { Route as GovernmentRouteImport } from './routes/government'
 import { Route as HowWeUseAiRouteImport } from './routes/how-we-use-ai'
+import { Route as IdeasRouteImport } from './routes/ideas'
 import { Route as InterviewsRouteImport } from './routes/interviews'
 import { Route as ListenRouteImport } from './routes/listen'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
@@ -59,6 +61,7 @@ import { Route as ApiLedgerDotjsonRouteImport } from './routes/api.ledger[.]json
 import { Route as ApiSubscribeRouteImport } from './routes/api.subscribe'
 import { Route as ApiTipRouteImport } from './routes/api.tip'
 import { Route as ArticleSlugRouteImport } from './routes/article.$slug'
+import { Route as AuthorsIndexRouteImport } from './routes/authors.index'
 import { Route as BooksIndexRouteImport } from './routes/books.index'
 import { Route as BooksSlugRouteImport } from './routes/books.$slug'
 import { Route as DeskIndexRouteImport } from './routes/desk.index'
@@ -134,6 +137,11 @@ const AskRoute = AskRouteImport.update({
   path: '/ask',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BackPageRoute = BackPageRouteImport.update({
+  id: '/back-page',
+  path: '/back-page',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CanadaRoute = CanadaRouteImport.update({
   id: '/canada',
   path: '/canada',
@@ -162,6 +170,11 @@ const GovernmentRoute = GovernmentRouteImport.update({
 const HowWeUseAiRoute = HowWeUseAiRouteImport.update({
   id: '/how-we-use-ai',
   path: '/how-we-use-ai',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IdeasRoute = IdeasRouteImport.update({
+  id: '/ideas',
+  path: '/ideas',
   getParentRoute: () => rootRouteImport,
 } as any)
 const InterviewsRoute = InterviewsRouteImport.update({
@@ -352,6 +365,11 @@ const ApiTipRoute = ApiTipRouteImport.update({
 const ArticleSlugRoute = ArticleSlugRouteImport.update({
   id: '/article/$slug',
   path: '/article/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthorsIndexRoute = AuthorsIndexRouteImport.update({
+  id: '/authors/',
+  path: '/authors/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BooksIndexRoute = BooksIndexRouteImport.update({
@@ -582,12 +600,14 @@ export interface FileRoutesByFullPath {
   '/advertise': typeof AdvertiseRoute
   '/app': typeof AppRoute
   '/ask': typeof AskRoute
+  '/back-page': typeof BackPageRoute
   '/canada': typeof CanadaRoute
   '/corrections': typeof CorrectionsRoute
   '/desk-health.json': typeof DeskHealthDotjsonRoute
   '/funding': typeof FundingRoute
   '/government': typeof GovernmentRoute
   '/how-we-use-ai': typeof HowWeUseAiRoute
+  '/ideas': typeof IdeasRoute
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -644,6 +664,7 @@ export interface FileRoutesByFullPath {
   '/og/quiz.png': typeof OgQuizDotpngRoute
   '/story/$id': typeof StoryIdRoute
   '/video/$slug': typeof VideoSlugRoute
+  '/authors/': typeof AuthorsIndexRoute
   '/books/': typeof BooksIndexRoute
   '/desk/': typeof DeskIndexRoute
   '/dispatch/': typeof DispatchIndexRoute
@@ -678,12 +699,14 @@ export interface FileRoutesByTo {
   '/advertise': typeof AdvertiseRoute
   '/app': typeof AppRoute
   '/ask': typeof AskRoute
+  '/back-page': typeof BackPageRoute
   '/canada': typeof CanadaRoute
   '/corrections': typeof CorrectionsRoute
   '/desk-health.json': typeof DeskHealthDotjsonRoute
   '/funding': typeof FundingRoute
   '/government': typeof GovernmentRoute
   '/how-we-use-ai': typeof HowWeUseAiRoute
+  '/ideas': typeof IdeasRoute
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -740,6 +763,7 @@ export interface FileRoutesByTo {
   '/og/quiz.png': typeof OgQuizDotpngRoute
   '/story/$id': typeof StoryIdRoute
   '/video/$slug': typeof VideoSlugRoute
+  '/authors': typeof AuthorsIndexRoute
   '/books': typeof BooksIndexRoute
   '/desk': typeof DeskIndexRoute
   '/dispatch': typeof DispatchIndexRoute
@@ -775,12 +799,14 @@ export interface FileRoutesById {
   '/advertise': typeof AdvertiseRoute
   '/app': typeof AppRoute
   '/ask': typeof AskRoute
+  '/back-page': typeof BackPageRoute
   '/canada': typeof CanadaRoute
   '/corrections': typeof CorrectionsRoute
   '/desk-health.json': typeof DeskHealthDotjsonRoute
   '/funding': typeof FundingRoute
   '/government': typeof GovernmentRoute
   '/how-we-use-ai': typeof HowWeUseAiRoute
+  '/ideas': typeof IdeasRoute
   '/interviews': typeof InterviewsRoute
   '/listen': typeof ListenRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -837,6 +863,7 @@ export interface FileRoutesById {
   '/og/quiz.png': typeof OgQuizDotpngRoute
   '/story/$id': typeof StoryIdRoute
   '/video/$slug': typeof VideoSlugRoute
+  '/authors/': typeof AuthorsIndexRoute
   '/books/': typeof BooksIndexRoute
   '/desk/': typeof DeskIndexRoute
   '/dispatch/': typeof DispatchIndexRoute
@@ -873,12 +900,14 @@ export interface FileRouteTypes {
     | '/advertise'
     | '/app'
     | '/ask'
+    | '/back-page'
     | '/canada'
     | '/corrections'
     | '/desk-health.json'
     | '/funding'
     | '/government'
     | '/how-we-use-ai'
+    | '/ideas'
     | '/interviews'
     | '/listen'
     | '/llms.txt'
@@ -935,6 +964,7 @@ export interface FileRouteTypes {
     | '/og/quiz.png'
     | '/story/$id'
     | '/video/$slug'
+    | '/authors/'
     | '/books/'
     | '/desk/'
     | '/dispatch/'
@@ -969,12 +999,14 @@ export interface FileRouteTypes {
     | '/advertise'
     | '/app'
     | '/ask'
+    | '/back-page'
     | '/canada'
     | '/corrections'
     | '/desk-health.json'
     | '/funding'
     | '/government'
     | '/how-we-use-ai'
+    | '/ideas'
     | '/interviews'
     | '/listen'
     | '/llms.txt'
@@ -1031,6 +1063,7 @@ export interface FileRouteTypes {
     | '/og/quiz.png'
     | '/story/$id'
     | '/video/$slug'
+    | '/authors'
     | '/books'
     | '/desk'
     | '/dispatch'
@@ -1065,12 +1098,14 @@ export interface FileRouteTypes {
     | '/advertise'
     | '/app'
     | '/ask'
+    | '/back-page'
     | '/canada'
     | '/corrections'
     | '/desk-health.json'
     | '/funding'
     | '/government'
     | '/how-we-use-ai'
+    | '/ideas'
     | '/interviews'
     | '/listen'
     | '/llms.txt'
@@ -1127,6 +1162,7 @@ export interface FileRouteTypes {
     | '/og/quiz.png'
     | '/story/$id'
     | '/video/$slug'
+    | '/authors/'
     | '/books/'
     | '/desk/'
     | '/dispatch/'
@@ -1162,12 +1198,14 @@ export interface RootRouteChildren {
   AdvertiseRoute: typeof AdvertiseRoute
   AppRoute: typeof AppRoute
   AskRoute: typeof AskRoute
+  BackPageRoute: typeof BackPageRoute
   CanadaRoute: typeof CanadaRoute
   CorrectionsRoute: typeof CorrectionsRoute
   DeskHealthDotjsonRoute: typeof DeskHealthDotjsonRoute
   FundingRoute: typeof FundingRoute
   GovernmentRoute: typeof GovernmentRoute
   HowWeUseAiRoute: typeof HowWeUseAiRoute
+  IdeasRoute: typeof IdeasRoute
   InterviewsRoute: typeof InterviewsRoute
   ListenRoute: typeof ListenRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
@@ -1224,6 +1262,7 @@ export interface RootRouteChildren {
   OgQuizDotpngRoute: typeof OgQuizDotpngRoute
   StoryIdRoute: typeof StoryIdRoute
   VideoSlugRoute: typeof VideoSlugRoute
+  AuthorsIndexRoute: typeof AuthorsIndexRoute
   BooksIndexRoute: typeof BooksIndexRoute
   DeskIndexRoute: typeof DeskIndexRoute
   DispatchIndexRoute: typeof DispatchIndexRoute
@@ -1296,6 +1335,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AskRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/back-page': {
+      id: '/back-page'
+      path: '/back-page'
+      fullPath: '/back-page'
+      preLoaderRoute: typeof BackPageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/canada': {
       id: '/canada'
       path: '/canada'
@@ -1336,6 +1382,13 @@ declare module '@tanstack/react-router' {
       path: '/how-we-use-ai'
       fullPath: '/how-we-use-ai'
       preLoaderRoute: typeof HowWeUseAiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ideas': {
+      id: '/ideas'
+      path: '/ideas'
+      fullPath: '/ideas'
+      preLoaderRoute: typeof IdeasRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/interviews': {
@@ -1602,6 +1655,13 @@ declare module '@tanstack/react-router' {
       path: '/article/$slug'
       fullPath: '/article/$slug'
       preLoaderRoute: typeof ArticleSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/authors/': {
+      id: '/authors/'
+      path: '/authors'
+      fullPath: '/authors/'
+      preLoaderRoute: typeof AuthorsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/books/': {
@@ -1922,12 +1982,14 @@ const rootRouteChildren: RootRouteChildren = {
   AdvertiseRoute: AdvertiseRoute,
   AppRoute: AppRoute,
   AskRoute: AskRoute,
+  BackPageRoute: BackPageRoute,
   CanadaRoute: CanadaRoute,
   CorrectionsRoute: CorrectionsRoute,
   DeskHealthDotjsonRoute: DeskHealthDotjsonRoute,
   FundingRoute: FundingRoute,
   GovernmentRoute: GovernmentRoute,
   HowWeUseAiRoute: HowWeUseAiRoute,
+  IdeasRoute: IdeasRoute,
   InterviewsRoute: InterviewsRoute,
   ListenRoute: ListenRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
@@ -1984,6 +2046,7 @@ const rootRouteChildren: RootRouteChildren = {
   OgQuizDotpngRoute: OgQuizDotpngRoute,
   StoryIdRoute: StoryIdRoute,
   VideoSlugRoute: VideoSlugRoute,
+  AuthorsIndexRoute: AuthorsIndexRoute,
   BooksIndexRoute: BooksIndexRoute,
   DeskIndexRoute: DeskIndexRoute,
   DispatchIndexRoute: DispatchIndexRoute,

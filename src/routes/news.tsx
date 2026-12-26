@@ -88,7 +88,7 @@ function NewsPage() {
       </div>
       <header className="container-mw pt-3 pb-4 sm:pt-5 sm:pb-6 rule-under">
         <p className="kicker">{section ? (fr ? "Section" : "Desk") : (fr ? "Fil en direct" : "Live desk")}</p>
-        <h1 className="hl text-[2rem] sm:text-[3.2rem] mt-1.5">{current ? pick(current.label) : fr ? "Actualités IA, en direct" : "AI news, live"}</h1>
+        <h1 className="ed-display text-[2.6rem] sm:text-[4.6rem] leading-none mt-2">{current ? pick(current.label) : fr ? "Actualités IA, en direct" : "AI news, live"}</h1>
         <p className="hidden sm:block font-serif text-[1.15rem] leading-relaxed text-ink/80 mt-2 max-w-[66ch]">{pick(current ? SECTION_ABOUT[current.id] : ALL_ABOUT)}</p>
         {data && (
           <p className="meta mt-3" suppressHydrationWarning>

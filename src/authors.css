@@ -1,0 +1,24 @@
+/* The author's page (/authors): the invitation to academics. Loaded only by its own route. */
+.au-call { background: var(--sun-f); --ink: var(--sun-t); --line: rgb(20 23 26 / .3); color: var(--sun-t); padding-block: clamp(40px, 5vw, 78px); scroll-margin-top: 44px; }
+.au-call .w { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(30px, 5vw, 80px); grid-template-rows: auto auto 1fr; }
+.au-call h1 { grid-column: 1 / -1; font: 780 clamp(42px, 7.4vw, 118px)/.94 var(--font-masthead); font-stretch: 86%; letter-spacing: -.028em; word-spacing: .07em; text-wrap: balance; margin-bottom: .42em; }
+.au-sheet { background: #f6f4ed; color: #14171a; padding: 18px 24px 34px; rotate: -1.6deg; box-shadow: 0 26px 40px -24px rgb(0 0 0 / .65), 0 1px 0 rgb(0 0 0 / .15); min-height: 330px; }
+.au-sheet p { display: flex; justify-content: space-between; border-bottom: 1px solid; padding-bottom: 7px; font: 600 14px var(--font-sans); } .au-sheet p b { font: 780 16px var(--font-masthead); }
+.au-sheet strong { display: block; font: 780 clamp(34px, 4.1vw, 62px)/.98 var(--font-masthead); font-stretch: 86%; letter-spacing: -.022em; margin: 20px 0 14px; overflow-wrap: anywhere; }
+.au-sheet em { display: block; font: 400 clamp(21px, 1.9vw, 27px)/1.2 var(--font-serif); margin-bottom: 26px; overflow-wrap: anywhere; }
+.au-sheet i { display: block; height: 72px; background: repeating-linear-gradient(#14171a30 0 2px, transparent 2px 12px); width: 31%; float: left; } .au-sheet i + i { margin-left: 3.5%; }
+.au-try { grid-column: 1; margin-top: 34px; font: 600 16px/1.4 var(--font-sans); display: grid; gap: 6px; align-content: start; }
+.au-try p { margin-bottom: 8px; font-weight: 500; } .au-try label + input { margin-bottom: 10px; }
+.au-try input { height: 48px; padding: 0 14px; border: 2px solid currentColor; border-radius: 0; background: #f6f4ed; color: #14171a; font: 500 17px var(--font-sans); width: 100%; }
+.au-ask { grid-column: 2; grid-row: 2 / 4; font: 400 clamp(19px, 1.5vw, 22px)/1.5 var(--font-serif); }
+.au-ask > p + p { margin-top: 14px; } .au-ask > p:first-child { font-size: 1.22em; line-height: 1.4; }
+.au-ask h2 { font: 780 25px/1.1 var(--font-masthead); margin: 30px 0 10px; }
+.au-ask ol { counter-reset: n; margin-bottom: 18px; } .au-ask li { counter-increment: n; display: grid; grid-template-columns: 1.6em minmax(0, 1fr); border-top: 1px solid var(--line); padding: 11px 0; } .au-ask li::before { content: counter(n); font: 780 1.1em/1.36 var(--font-masthead); }
+.au-ask p:not(.ed-row) a { text-decoration: underline; }
+.au .au-ask .ed-row { margin-top: 24px; } .au-mail { font: 500 16px/1.4 var(--font-sans); }
+:root[data-theme="dark"] .au-sheet, :root[data-theme="dark"] .au-try input { background: #f1ecdd; }
+:root[data-theme="dark"] .au-call { --line: #574823; }
+
+@media (max-width: 1000px) {
+  .au-call .w { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; } .au-ask { grid-column: 1; grid-row: auto; margin-top: 34px; } .au-ask { order: 1; } .au-sheet { order: 2; margin-top: 40px; } .au-try { order: 3; }
+}

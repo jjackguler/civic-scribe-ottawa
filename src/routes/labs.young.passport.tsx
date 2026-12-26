@@ -52,7 +52,7 @@ function PassportPage() {
 
   return (
     <YoungShell>
-      <header className="yl-tone-grape border-b-[3px] border-ink">
+      <header className="yl-tone-sun">
         <div className="container-mw pt-6 pb-10">
           <YoungCrumbs />
           <h1 className="yl-title yl-in text-[2.6rem] sm:text-[3.6rem] leading-[1] mt-5">{t("My lab passport", "Mon passeport du labo")}</h1>
@@ -80,7 +80,7 @@ function PassportPage() {
             {!confirm ? (
               <button type="button" className="yl-btn" disabled={n === 0 && days === 0} onClick={() => setConfirm(true)}><Trash2 className="h-5 w-5" aria-hidden="true" />{t("Clear my passport", "Effacer mon passeport")}</button>
             ) : (
-              <div role="alertdialog" aria-labelledby="clear-q" className="rounded-[14px] border-[3px] border-ink p-4 yl-tone-coral">
+              <div role="alertdialog" aria-labelledby="clear-q" className="rounded-[14px] border-2 border-ink p-4 yl-tone-coral">
                 <p id="clear-q" className="font-extrabold">{t("Remove all stamps from this device?", "Retirer tous les tampons de cet appareil?")}</p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   <button type="button" className="yl-btn yl-btn--ink" onClick={() => { clear(); setConfirm(false); }}>{t("Yes, clear", "Oui, effacer")}</button>

@@ -4,6 +4,7 @@
  *
  *   index.json            summaries, newest first (what lists and the homepage read)
  *   articles/<id>.json    the full article, EN + FR, sources, every desk's notes
+ *   images/<id>.jpg       the story's own photo, with -500.jpg beside it (credit in the article)
  *   images/<id>.png       optional AI illustration (labelled on the page)
  *   killed.json           the owner's kill list: ids (or slugs) the site hides and answers 410 for
  *   log/rejected.json     events the desks turned down, and why (newest first)
@@ -98,6 +99,15 @@ export async function openStore(dir: string) {
       return out;
     },
     imagePath: (id: string) => join(dir, "images", `${id}.png`),
+    /** Photos any story already shows: none is used twice. */
+    photosUsed: () => new Set(index.items.flatMap(i => (i.cover.art?.page ? [i.cover.art.page] : []))),
+    async savePhoto(id: string, big: Uint8Array, small: Uint8Array) {
+      await mkdir(join(dir, "images"), { recursive: true });
+      const file = `images/${id}.jpg`, half = `images/${id}-500.jpg`;
+      await writeFile(join(dir, file), big);
+      await writeFile(join(dir, half), small);
+      return { file, small: half };
+    },
     async ensureImages() { await mkdir(join(dir, "images"), { recursive: true }); },
     async publish(a: NewsroomArticle) {
       await writeFile(join(dir, "articles", `${a.id}.json`), JSON.stringify(a, null, 2) + "\n");
