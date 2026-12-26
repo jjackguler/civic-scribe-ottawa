@@ -165,7 +165,7 @@
     "news": "Google DeepMind a créé une IA qui vérifie ce que d'autres agents IA s'apprêtent à faire et arrête les gestes dangereux.",
     "thirty": [
       "Google DeepMind a un gardien qui vérifie les gestes des agents IA.",
-      "Son annonce parle d'attaques réduites de « près de 3 fois ».",
+      "Son annonce parle d'attaques réduites de « près de 3 fois ».",
       "Son étude dit 2,2 fois, par rapport aux protections existantes."
     ],
     "confirmed": [],
@@ -202,7 +202,7 @@
         "Les agents cliquent, écrivent et exécutent du code pour les gens. [s1] Une page web, un document ou du code peut leur cacher des ordres, et l'agent peut les suivre avec vos permissions. [s1] Pour savoir jusqu'où s'y fier, il faut le bon chiffre. [s1,s2]",
         "Dans l'essai, 1,287 % des attaques ont réussi contre un agent sans protection, 0,999 % avec les anciennes protections et 0,445 % une fois le gardien ajouté. [s2] Le gardien aide donc: il y a plus de deux fois moins d'attaques réussies. [s2]",
         "À l'intérieur de Google, près de 99 % des gestes ont passé sans arrêt, selon l'entreprise. [s1]",
-        "Le chiffre de 2,9 de l'étude compare le gardien à un agent sans aucune protection. [s2] L'annonce, elle, associe « près de 3 fois » aux protections déjà en place. [s1] Tech Times a aussi remarqué l'écart, et souligne que l'étude laisse ces anciennes protections sans description. [s3]",
+        "Le chiffre de 2,9 de l'étude compare le gardien à un agent sans aucune protection. [s2] L'annonce, elle, associe « près de 3 fois » aux protections déjà en place. [s1] Tech Times a aussi remarqué l'écart, et souligne que l'étude laisse ces anciennes protections sans description. [s3]",
         "Google DeepMind active le gardien peu à peu dans Antigravity et dans l'application Gemini. [s1] Elle dit qu'aucune protection n'arrête à elle seule toutes les attaques. [s1]"
       ],
       "expert": [
@@ -210,14 +210,14 @@
       ]
     },
     "seoTitle": "Gardien des agents IA de Google : 2,2 fois, pas 3",
-    "metaDescription": "Google DeepMind dit que son gardien a réduit les attaques de « près de 3 fois ». Son étude donne 2,2 fois pour la même comparaison.",
+    "metaDescription": "Google DeepMind dit que son gardien a réduit les attaques de « près de 3 fois ». Son étude donne 2,2 fois pour la même comparaison.",
     "keywords": [
       "injection de requête",
       "google deepmind",
       "sécurité des agents ia",
       "agents ia"
     ],
-    "dek": "L'annonce parle d'attaques réduites de « près de 3 fois » par rapport aux protections existantes. L'étude de l'entreprise donne 2,2 fois pour cette comparaison.",
+    "dek": "L'annonce parle d'attaques réduites de « près de 3 fois » par rapport aux protections existantes. L'étude de l'entreprise donne 2,2 fois pour cette comparaison.",
     "sections": [
       {
         "kind": "news",
@@ -242,7 +242,7 @@
       {
         "kind": "limits",
         "paras": [
-          "Le chiffre de 2,9 de l'étude compare le gardien à un agent sans aucune protection. [s2] L'annonce, elle, associe « près de 3 fois » aux protections déjà en place. [s1] Tech Times a aussi remarqué l'écart, et souligne que l'étude laisse ces anciennes protections sans description. [s3]"
+          "Le chiffre de 2,9 de l'étude compare le gardien à un agent sans aucune protection. [s2] L'annonce, elle, associe « près de 3 fois » aux protections déjà en place. [s1] Tech Times a aussi remarqué l'écart, et souligne que l'étude laisse ces anciennes protections sans description. [s3]"
         ]
       },
       {
