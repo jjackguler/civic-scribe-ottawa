@@ -1,0 +1,433 @@
+{
+  "version": 1,
+  "id": "8jtj7l",
+  "slug": {
+    "en": "gemini-gems-replaced-by-skills",
+    "fr": "gems-gemini-remplaces-par-skills"
+  },
+  "createdAt": "2026-12-26T11:06:30.174Z",
+  "updatedAt": "2026-12-26T11:06:30.174Z",
+  "topic": "people",
+  "format": "explainer",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "NewsLantern",
+      "title": "Google replaces Gemini 'Gems' with free Skills for all users",
+      "url": "https://newslantern.com/news/30395/2026-12-26/google-replaces-gemini-gems-with-free-skills-for-all-users",
+      "publishedAt": "2026-12-26T10:30:00.000Z",
+      "storyId": "web-10o3ckb",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "madrobot.blog",
+      "title": "Google is getting rid of Gemini Gems, and free users don’t know what happens next",
+      "url": "https://madrobot.blog/2026/09/28/google-gemini-gems-replaced-by-skills-november-17/",
+      "publishedAt": "2026-12-26T10:30:00.000Z",
+      "storyId": "web-mbwnj7",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "khanlist.com",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://khanlist.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-ed5aaa49",
+      "publishedAt": "2026-12-26T10:30:00.000Z",
+      "storyId": "web-64j5hz",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "9to5google.com",
+      "title": "Google details Gems to skills migration, including free access",
+      "url": "https://9to5google.com/2026/09/30/gemini-skills-free/",
+      "publishedAt": "2026-12-26T10:30:00.000Z",
+      "storyId": "web-gsbjai",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "Wired",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "publishedAt": "2026-12-26T10:30:00.000Z",
+      "storyId": "8jtj7l",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b2",
+      "path": "/learn/start-in-30-minutes",
+      "title": {
+        "en": "Start using AI in 30 minutes",
+        "fr": "Commencer avec l'IA en 30 minutes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "brass",
+    "motif": "orbit",
+    "en": {
+      "kicker": "Gemini update",
+      "big": "Skills",
+      "small": "reusable instructions that work in any chat"
+    },
+    "fr": {
+      "kicker": "Mise à jour Gemini",
+      "big": "Skills",
+      "small": "des instructions réutilisables dans toute conversation"
+    }
+  },
+  "en": {
+    "headline": "Google replaces Gemini Gems with Skills and opens them to free users",
+    "news": "Google is moving Gemini users from Gems to Skills, reusable instructions available in any chat and open to free users, according to several reports.",
+    "thirty": [
+      "Google is replacing Gemini Gems with Skills.",
+      "Skills work in any chat and are open to free users.",
+      "Some Gem tools do not work with Skills yet."
+    ],
+    "confirmed": [
+      {
+        "text": "Google is converting Gemini Gems into Skills, reusable instructions that can be called from the main prompt box with a \"/\" command.",
+        "src": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      },
+      {
+        "text": "Skills are available to free users, not only paying subscribers.",
+        "src": [
+          "s2",
+          "s3",
+          "s5"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Google says, on its support page, that skills are open to anyone over 18, and that the \"/\" command may change soon.",
+        "by": "Google (as reported by madrobot.blog)",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "How long the migration of saved Gems will take.",
+      "Whether the Gem features still missing will be added, and when.",
+      "How the change will apply to Canadian accounts specifically."
+    ],
+    "matters": "People who use Gems will see them turn into Skills automatically, and free users can now use the feature. Some tools Gems relied on do not work with Skills yet.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google's Gemini chatbot let people save custom instructions as \"Gems\", a kind of preset helper. Google is now turning these into \"Skills\". [s1,s4]",
+        "Skills can be used in any chat by typing \"/\" and a name, and free users can use them too. Some older Gem tools do not work with Skills yet. [s2,s4]"
+      ],
+      "standard": [
+        "Google is replacing Gemini Gems with Skills, according to reports from NewsLantern, madrobot.blog, khanlist.com, 9to5google.com and Wired. [s1,s2,s3,s4,s5]",
+        "Skills are reusable instructions for common tasks. 9to5google.com says they can be invoked with a \"/\" command in the main prompt box instead of through the Gem manager. [s4]",
+        "It says the change is automatic and saved Gems become Skills unless a user deletes them first. [s1]",
+        "It adds that Skills are live now, though Google is still adding some Gem features. [s1]",
+        "madrobot.blog reports that Google's support page says skills are open to anyone over 18. It says GitHub files are not supported, and tools such as Canvas and Deep Research do not work with skills. It adds that Google has not said how long the migration will take. [s2]",
+        "khanlist.com says Gems were first limited to paying users, and that a name, a description and written instructions carry over to Skills. [s3] Wired's headline says Skills are free for everyone. [s5]",
+        "For people who built Gems, the switch is automatic, so saved work carries over unless they delete it first. [s1]",
+        "For people on free plans, Skills offer a way to reuse instructions that earlier required a paid plan. [s3,s5] Anyone who relied on Gems with Canvas or Deep Research should check that those tools still work. [s2]",
+        "Gemini is among the assistants that offer free plans for everyday tasks. [b2]"
+      ],
+      "expert": [
+        "Conversion is automatic. [s1]",
+        "madrobot.blog reports that GitHub files and default tools such as Canvas and Deep Research are unsupported in skills, and gives no migration length. It also cites a worldwide rollout in main chat from September 30. [s2]"
+      ]
+    },
+    "seoTitle": "Google replaces Gemini Gems with Skills",
+    "dek": "Saved Gems are converting to Skills, which can be called in any Gemini chat with a \"/\" command.",
+    "metaDescription": "Google is moving Gemini users from Gems to Skills, reusable instructions available in any chat and open to free users, according to several reports.",
+    "keywords": [
+      "gemini gems",
+      "gemini skills",
+      "google gemini free plan",
+      "gemini slash command",
+      "google ai update"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google is replacing Gemini Gems with Skills, according to reports from NewsLantern, madrobot.blog, khanlist.com, 9to5google.com and Wired. [s1,s2,s3,s4,s5]",
+          "Skills are reusable instructions for common tasks. 9to5google.com says they can be invoked with a \"/\" command in the main prompt box instead of through the Gem manager. [s4]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "It says the change is automatic and saved Gems become Skills unless a user deletes them first. [s1]",
+          "It adds that Skills are live now, though Google is still adding some Gem features. [s1]",
+          "madrobot.blog reports that Google's support page says skills are open to anyone over 18. It says GitHub files are not supported, and tools such as Canvas and Deep Research do not work with skills. It adds that Google has not said how long the migration will take. [s2]",
+          "khanlist.com says Gems were first limited to paying users, and that a name, a description and written instructions carry over to Skills. [s3] Wired's headline says Skills are free for everyone. [s5]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who built Gems, the switch is automatic, so saved work carries over unless they delete it first. [s1]",
+          "For people on free plans, Skills offer a way to reuse instructions that earlier required a paid plan. [s3,s5] Anyone who relied on Gems with Canvas or Deep Research should check that those tools still work. [s2]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Gemini is among the assistants that offer free plans for everyday tasks. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are Skills available to free users?",
+        "a": "Wired's headline says Skills are free for everyone, and khanlist.com says Gems were first limited to paying users. madrobot.blog reports that Google's support page says skills are open to anyone over 18."
+      },
+      {
+        "q": "What happens to saved Gems?",
+        "a": "According to NewsLantern, the change is automatic and saved Gems become Skills unless a user deletes them first."
+      },
+      {
+        "q": "Do Canvas and Deep Research work with Skills?",
+        "a": "According to madrobot.blog, tools such as Canvas and Deep Research do not work with skills, so users who relied on them with Gems should check that they still work."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      },
+      {
+        "path": "/labs/prompting",
+        "label": "Prompting: ask better, get better"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Google remplace les Gems de Gemini par des Skills, ouverts aussi aux utilisateurs gratuits",
+    "news": "Google fait passer les utilisateurs de Gemini des Gems aux Skills, des instructions réutilisables offertes dans toutes les conversations et accessibles aux utilisateurs gratuits, selon plusieurs reportages.",
+    "thirty": [
+      "Google remplace les Gems de Gemini par des Skills.",
+      "Les Skills fonctionnent dans toutes les conversations et sont offerts aux utilisateurs gratuits.",
+      "Certains outils des Gems ne fonctionnent pas encore avec les Skills."
+    ],
+    "confirmed": [
+      {
+        "text": "Google convertit les Gems de Gemini en Skills, des instructions réutilisables qu'on appelle depuis la zone de saisie principale avec la commande « / ».",
+        "src": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      },
+      {
+        "text": "Les Skills sont offerts aux utilisateurs gratuits, et pas seulement aux abonnés payants.",
+        "src": [
+          "s2",
+          "s3",
+          "s5"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "Google affirme, sur sa page d'assistance, que les skills sont ouverts à toute personne de plus de 18 ans, et que la commande « / » pourrait bientôt changer.",
+        "by": "Google (selon madrobot.blog)",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "La durée de la migration des Gems enregistrés.",
+      "Si les fonctions des Gems encore manquantes seront ajoutées, et quand.",
+      "La façon dont le changement s'appliquera précisément aux comptes canadiens."
+    ],
+    "matters": "Les personnes qui utilisent des Gems verront ceux-ci devenir automatiquement des Skills, et les utilisateurs gratuits peuvent désormais s'en servir. Certains outils sur lesquels reposaient les Gems ne fonctionnent pas encore avec les Skills.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Le robot conversationnel Gemini de Google permettait d'enregistrer des instructions personnalisées sous forme de « Gems », une sorte d'assistant préréglé. Google les transforme maintenant en « Skills ». [s1,s4]",
+        "On peut employer les Skills dans n'importe quelle conversation en tapant « / » suivi d'un nom, et les utilisateurs gratuits y ont accès. Certains anciens outils des Gems ne fonctionnent pas encore avec les Skills. [s2,s4]"
+      ],
+      "standard": [
+        "Google remplace les Gems de Gemini par des Skills, selon NewsLantern, madrobot.blog, khanlist.com, 9to5google.com et Wired. [s1,s2,s3,s4,s5]",
+        "Les Skills sont des instructions réutilisables pour des tâches courantes. Selon 9to5google.com, on peut les appeler avec la commande « / » dans la zone de saisie principale, sans passer par le gestionnaire de Gems. [s4]",
+        "NewsLantern indique que le changement est automatique et que les Gems enregistrés deviennent des Skills, à moins que l'utilisateur ne les supprime d'abord. [s1]",
+        "Le même média précise que les Skills sont déjà disponibles, même si Google ajoute encore certaines fonctions des Gems. [s1]",
+        "madrobot.blog rapporte que la page d'assistance de Google dit les skills ouverts à toute personne de plus de 18 ans. Les fichiers GitHub n'y sont pas pris en charge, et des outils comme Canvas et Deep Research ne fonctionnent pas avec les skills. Google n'a pas précisé la durée de la migration. [s2]",
+        "khanlist.com explique que les Gems étaient d'abord réservés aux utilisateurs payants, et qu'un nom, une description et des instructions écrites passent aux Skills. [s3] Selon le titre de Wired, les Skills sont gratuits pour tout le monde. [s5]",
+        "Pour les personnes qui ont créé des Gems, la transition est automatique: le travail enregistré est conservé, sauf si elles le suppriment d'abord. [s1]",
+        "Pour les personnes qui utilisent un forfait gratuit, les Skills permettent de réutiliser des instructions, ce qui exigeait auparavant un forfait payant. [s3,s5] Celles qui s'appuyaient sur des Gems avec Canvas ou Deep Research devraient vérifier que ces outils fonctionnent encore. [s2]",
+        "Gemini fait partie des assistants qui offrent une version gratuite pour les tâches courantes. [b2]"
+      ],
+      "expert": [
+        "La conversion est automatique. [s1]",
+        "madrobot.blog rapporte que les fichiers GitHub et des outils par défaut comme Canvas et Deep Research ne sont pas pris en charge dans les skills, sans donner de durée pour la migration. Le site mentionne aussi un déploiement mondial dans la conversation principale à partir du 30 septembre. [s2]"
+      ]
+    },
+    "seoTitle": "Google remplace les Gems de Gemini par les Skills",
+    "dek": "Les Gems enregistrés deviennent des Skills, qui s'appellent dans n'importe quelle conversation Gemini avec la commande « / ».",
+    "metaDescription": "Google fait passer les utilisateurs de Gemini des Gems aux Skills, des instructions réutilisables. Selon des reportages…",
+    "keywords": [
+      "gems gemini",
+      "skills gemini",
+      "gemini gratuit",
+      "commande slash gemini",
+      "mise à jour google ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google remplace les Gems de Gemini par des Skills, selon NewsLantern, madrobot.blog, khanlist.com, 9to5google.com et Wired. [s1,s2,s3,s4,s5]",
+          "Les Skills sont des instructions réutilisables pour des tâches courantes. Selon 9to5google.com, on peut les appeler avec la commande « / » dans la zone de saisie principale, sans passer par le gestionnaire de Gems. [s4]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "NewsLantern indique que le changement est automatique et que les Gems enregistrés deviennent des Skills, à moins que l'utilisateur ne les supprime d'abord. [s1]",
+          "Le même média précise que les Skills sont déjà disponibles, même si Google ajoute encore certaines fonctions des Gems. [s1]",
+          "madrobot.blog rapporte que la page d'assistance de Google dit les skills ouverts à toute personne de plus de 18 ans. Les fichiers GitHub n'y sont pas pris en charge, et des outils comme Canvas et Deep Research ne fonctionnent pas avec les skills. Google n'a pas précisé la durée de la migration. [s2]",
+          "khanlist.com explique que les Gems étaient d'abord réservés aux utilisateurs payants, et qu'un nom, une description et des instructions écrites passent aux Skills. [s3] Selon le titre de Wired, les Skills sont gratuits pour tout le monde. [s5]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les personnes qui ont créé des Gems, la transition est automatique: le travail enregistré est conservé, sauf si elles le suppriment d'abord. [s1]",
+          "Pour les personnes qui utilisent un forfait gratuit, les Skills permettent de réutiliser des instructions, ce qui exigeait auparavant un forfait payant. [s3,s5] Celles qui s'appuyaient sur des Gems avec Canvas ou Deep Research devraient vérifier que ces outils fonctionnent encore. [s2]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Gemini fait partie des assistants qui offrent une version gratuite pour les tâches courantes. [b2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Les Skills sont-ils accessibles aux utilisateurs gratuits ?",
+        "a": "Le titre de Wired indique que les Skills sont gratuits pour tout le monde, et khanlist.com précise que les Gems étaient d'abord réservés aux utilisateurs payants. madrobot.blog rapporte que la page d'assistance de Google ouvre les skills à toute personne de plus de 18 ans."
+      },
+      {
+        "q": "Que deviennent les Gems enregistrés ?",
+        "a": "Selon NewsLantern, le changement est automatique et les Gems enregistrés deviennent des Skills, à moins que l'utilisateur ne les supprime d'abord."
+      },
+      {
+        "q": "Canvas et Deep Research fonctionnent-ils avec les Skills ?",
+        "a": "Selon madrobot.blog, des outils comme Canvas et Deep Research ne fonctionnent pas avec les skills ; les utilisateurs qui s'en servaient avec des Gems devraient vérifier qu'ils fonctionnent encore."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      },
+      {
+        "path": "/labs/prompting",
+        "label": "Les requêtes : mieux demander, mieux obtenir"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 219,
+    "fr": 255
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-26T11:05:49.158Z",
+      "verdict": "done",
+      "notes": [
+        "261 words",
+        "news → known → matters → background"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-26T11:06:03.278Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Outlets.",
+        "Too close to NewsLantern's wording (\"personal accounts began moving from gems to skills in…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Not in the sources (names or numbers): Reports.",
+        "Too close to NewsLantern's wording (\"in november 2026 workspace business follows in march 2027…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 5 sentence(s) that still failed:",
+        "cut: \"Reports say free users get access, though some Gem features are not yet supported.\"",
+        "cut: \"Per NewsLantern, personal accounts began migrating in November 2026, Workspace Business follows in March 2027 and Educat\"",
+        "cut: \"NewsLantern reports that the move from Gems to Skills started for personal accounts in November 2026.\"",
+        "cut: \"Workspace Business follows in March 2027 and Education in June.\"",
+        "cut: \"NewsLantern says Skills can be used in any Gemini chat and are not siloed like Gems were.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-26T11:06:08.316Z",
+      "verdict": "pass",
+      "notes": [
+        "The over-18 eligibility condition appears only in the claimed section. Since the headline and dek say free users can use Skills, state the age condition in the body and attribute it to Google's support page, as reported by madrobot.blog.",
+        "The sources give different rollout dates: s1 says personal accounts began moving in November 2026, while s2 cites a worldwide rollout in the main chat from September 30. Either report the conflict or attribute each date to its source.",
+        "The headline states the change as fact, while the body says it comes from several reports. Consider attributing the headline claim or adding 'according to reports' to the dek.",
+        "The 'unknown' list mentions Canadian accounts, but no supplied source covers Canada. Remove it or note that no source addresses it."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-26T11:06:18.313Z",
+      "verdict": "pass",
+      "notes": [
+        "255 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-26T11:06:26.708Z",
+      "verdict": "done",
+      "notes": [
+        "en: Google replaces Gemini Gems with Skills (39)",
+        "fr: Google remplace les Gems de Gemini par les Skills (49)",
+        "en metaDescription dropped (not in the sources: Reports)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-26T11:06:30.174Z",
+      "verdict": "done",
+      "notes": [
+        "format: explainer",
+        "cover: brass/orbit \"Skills\""
+      ]
+    }
+  ]
+}

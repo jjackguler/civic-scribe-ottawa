@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-26T08:35:59.070Z",
+  "updatedAt": "2026-12-26T11:06:30.177Z",
   "items": [
+    {
+      "id": "8jtj7l",
+      "slug": {
+        "en": "gemini-gems-replaced-by-skills",
+        "fr": "gems-gemini-remplaces-par-skills"
+      },
+      "createdAt": "2026-12-26T11:06:30.174Z",
+      "updatedAt": "2026-12-26T11:06:30.174Z",
+      "topic": "people",
+      "format": "explainer",
+      "outlets": [
+        "NewsLantern",
+        "madrobot.blog",
+        "khanlist.com",
+        "9to5google.com",
+        "Wired"
+      ],
+      "times": [
+        "2026-12-26T10:30:00.000Z",
+        "2026-12-26T10:30:00.000Z",
+        "2026-12-26T10:30:00.000Z",
+        "2026-12-26T10:30:00.000Z",
+        "2026-12-26T10:30:00.000Z"
+      ],
+      "storyIds": [
+        "web-10o3ckb",
+        "web-mbwnj7",
+        "web-64j5hz",
+        "web-gsbjai",
+        "8jtj7l"
+      ],
+      "official": false,
+      "cover": {
+        "color": "brass",
+        "motif": "orbit",
+        "en": {
+          "kicker": "Gemini update",
+          "big": "Skills",
+          "small": "reusable instructions that work in any chat"
+        },
+        "fr": {
+          "kicker": "Mise à jour Gemini",
+          "big": "Skills",
+          "small": "des instructions réutilisables dans toute conversation"
+        }
+      },
+      "words": 219,
+      "en": {
+        "headline": "Google replaces Gemini Gems with Skills and opens them to free users",
+        "dek": "Saved Gems are converting to Skills, which can be called in any Gemini chat with a \"/\" command.",
+        "news": "Google is moving Gemini users from Gems to Skills, reusable instructions available in any chat and open to free users, according to several reports.",
+        "matters": "People who use Gems will see them turn into Skills automatically, and free users can now use the feature. Some tools Gems relied on do not work with Skills yet."
+      },
+      "fr": {
+        "headline": "Google remplace les Gems de Gemini par des Skills, ouverts aussi aux utilisateurs gratuits",
+        "dek": "Les Gems enregistrés deviennent des Skills, qui s'appellent dans n'importe quelle conversation Gemini avec la commande « / ».",
+        "news": "Google fait passer les utilisateurs de Gemini des Gems aux Skills, des instructions réutilisables offertes dans toutes les conversations et accessibles aux utilisateurs gratuits, selon plusieurs reportages.",
+        "matters": "Les personnes qui utilisent des Gems verront ceux-ci devenir automatiquement des Skills, et les utilisateurs gratuits peuvent désormais s'en servir. Certains outils sur lesquels reposaient les Gems ne fonctionnent pas encore avec les Skills."
+      }
+    },
     {
       "id": "7azczr",
       "slug": {
