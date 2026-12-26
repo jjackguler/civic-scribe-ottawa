@@ -1,5 +1,16 @@
 [
   {
+    "id": "1v2taoa",
+    "at": "2026-12-26T08:05:46.314Z",
+    "stage": "standards",
+    "headline": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+    "reasons": [
+      "The 'matters' section says the model 'would likely need other sources for facts'. The sources do not state this consequence, so it is speculation presented as an implication.",
+      "The 'known' section says 'Only The Decoder has reported this so far'. The supplied materials show one source, but they cannot establish that no other outlet has reported it, so this is an unsupported claim about coverage.",
+      "The headline states as fact that the model 'keep[s] its reasoning'. The only source is The Decoder's report of the developers' claim, so the headline presents a single-source claim as established."
+    ]
+  },
+  {
     "id": "4p5ohw",
     "at": "2026-12-26T07:07:20.271Z",
     "stage": "translator",
