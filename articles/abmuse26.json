@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "id": "abmuse26",
+  "slug": {
+    "en": "meta-muse-network-agents-plan-together",
+    "fr": "meta-muse-network-agents-planifient-ensemble"
+  },
+  "createdAt": "2026-12-26T17:12:07.471Z",
+  "updatedAt": "2026-12-26T17:12:07.471Z",
+  "topic": "agents",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Meta",
+      "title": "Muse Network: Connect Your Muses and Get More Done Together",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "storyId": "abmuse26-1",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "SiliconANGLE",
+      "title": "Meta's Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+      "url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
+      "publishedAt": "2026-12-22T01:44:00.000Z",
+      "storyId": "abmuse26-2",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "iPhone in Canada",
+      "title": "Meta's Muse AI Agent Is Now Available in Canada",
+      "url": "https://www.iphoneincanada.ca/2026/09/18/metas-muse-ai-agent-is-now-available-in-canada/",
+      "publishedAt": "2026-09-18T22:30:00.000Z",
+      "storyId": "abmuse26-3",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "spruce",
+    "motif": "network",
+    "en": {
+      "kicker": "AI agents",
+      "big": "Muse",
+      "small": "your agent asks theirs"
+    },
+    "fr": {
+      "kicker": "Agents IA",
+      "big": "Muse",
+      "small": "votre agent demande au leur"
+    },
+    "art": {
+      "file": "images/abmuse26.jpg",
+      "small": "images/abmuse26-500.jpg",
+      "alt": {
+        "en": "Two empty chairs face each other. Their shadows meet on the floor between them.",
+        "fr": "Deux chaises vides se font face. Leurs ombres se touchent sur le sol."
+      },
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "page": ""
+    }
+  },
+  "en": {
+    "headline": "Meta's AI agents can now make plans with your friends' agents",
+    "news": "Meta has launched Muse Network, which lets its AI agents arrange plans with the agents of people their owners trust.",
+    "thirty": [
+      "Muse agents can now talk to each other.",
+      "They compare calendars and arrange dinners, trips and school pickups.",
+      "You choose who connects, and can read what the agents say."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Meta says a Muse asks its owner before it shares anything beyond what that owner allowed.",
+        "by": "Meta",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Meta says the agents talk over an encrypted channel and that owners can follow the whole conversation live.",
+        "by": "Meta",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "How old someone has to be to connect their agent.",
+      "When it will work inside WhatsApp."
+    ],
+    "matters": "Finding a time that suits everyone is a chore that a machine can take over. The price is that a program now decides which parts of your week are fit to mention to other people.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Muse is a helper from Meta, the company behind Facebook and Instagram. It can do small jobs for you, like planning. Now your helper can talk to your friend's helper and find a time that suits you both. [s1]",
+        "You decide who it may talk to and what it may tell them. You can also read what the helpers say to each other. [s1]"
+      ],
+      "standard": [
+        "Meta's personal AI agent, Muse, can now contact other people's agents and settle plans with them while their owners do something else. [s1]",
+        "The company launched Muse Network on Monday. [s1] You connect with a partner, a friend or a colleague, and the two agents compare calendars and pass messages along. [s1] Meta's own examples are a school pickup, a delayed flight and a birthday dinner. [s1]",
+        "Finding an evening that suits everyone is a chore, and this hands it over. In return, a program decides which parts of your week to mention to other people. [s1]",
+        "One person sends an invitation and the other has to accept it. [s1] Invitations can go only to Facebook friends, or to people on Instagram who follow each other, SiliconANGLE reports. [s2]",
+        "Each connection gets its own rules, so a spouse can see a full calendar while a colleague sees less. [s2] Owners can read along as the agents talk, and change what each person sees at any time. [s1] By default, Meta says, a Muse asks first before it goes beyond what its owner allowed. [s1]",
+        "Inside those rules, the agent uses its own judgment about which details to pass on. [s1] A second agent checks each reply before it is sent, according to SiliconANGLE. [s2] Meta's post gives no price and no minimum age. [s1]",
+        "SiliconANGLE raises a quieter question: the call to plan a dinner is often where friends catch up. [s2]",
+        "Muse has been available in Canada since September, and Meta says the network works wherever Muse does. [s1,s3] It is also coming to WhatsApp, with no date given. [s1]"
+      ],
+      "expert": [
+        "The agent that reads an incoming message cannot answer it: it drafts a reply, and a separate reviewer agent checks that draft against the sharing rules. [s2]"
+      ]
+    },
+    "seoTitle": "Meta's Muse agents can now plan with friends' agents",
+    "metaDescription": "Muse Network lets Meta's AI agents compare calendars and arrange plans with the agents of people you trust. What they share, and who decides.",
+    "keywords": [
+      "muse network",
+      "meta muse",
+      "ai agents",
+      "ai calendar planning"
+    ],
+    "dek": "Your Muse can ask a friend's Muse which evening is free, without either of you typing. You set what it may share, but it also uses its own judgment.",
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Meta's personal AI agent, Muse, can now contact other people's agents and settle plans with them while their owners do something else. [s1]",
+          "The company launched Muse Network on Monday. [s1] You connect with a partner, a friend or a colleague, and the two agents compare calendars and pass messages along. [s1] Meta's own examples are a school pickup, a delayed flight and a birthday dinner. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Finding an evening that suits everyone is a chore, and this hands it over. In return, a program decides which parts of your week to mention to other people. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "One person sends an invitation and the other has to accept it. [s1] Invitations can go only to Facebook friends, or to people on Instagram who follow each other, SiliconANGLE reports. [s2]",
+          "Each connection gets its own rules, so a spouse can see a full calendar while a colleague sees less. [s2] Owners can read along as the agents talk, and change what each person sees at any time. [s1] By default, Meta says, a Muse asks first before it goes beyond what its owner allowed. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "Inside those rules, the agent uses its own judgment about which details to pass on. [s1] A second agent checks each reply before it is sent, according to SiliconANGLE. [s2] Meta's post gives no price and no minimum age. [s1]",
+          "SiliconANGLE raises a quieter question: the call to plan a dinner is often where friends catch up. [s2]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Muse has been available in Canada since September, and Meta says the network works wherever Muse does. [s1,s3] It is also coming to WhatsApp, with no date given. [s1]"
+        ]
+      }
+    ],
+    "faq": [],
+    "links": [
+      {
+        "path": "/learn",
+        "label": "Guides to using AI"
+      },
+      {
+        "path": "/values",
+        "label": "Our values"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Les agents IA de Meta s'organisent maintenant entre amis",
+    "news": "Meta lance Muse Network, qui permet à ses agents IA de s'organiser avec ceux des gens en qui leur propriétaire a confiance.",
+    "thirty": [
+      "Les agents Muse peuvent maintenant se parler.",
+      "Ils comparent les agendas et organisent soupers, voyages et sorties d'école.",
+      "Vous choisissez les contacts et pouvez lire les échanges."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Meta dit que Muse demande l'accord de son propriétaire avant de partager plus que ce qu'il a permis.",
+        "by": "Meta",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Meta dit que les agents échangent par un canal chiffré et que leurs propriétaires peuvent suivre toute la conversation en direct.",
+        "by": "Meta",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "L'âge requis pour relier son agent.",
+      "Le moment où cela fonctionnera dans WhatsApp."
+    ],
+    "matters": "Trouver un moment qui convient à tous est une corvée qu'une machine peut prendre en charge. En échange, un programme décide maintenant quelles parties de votre semaine il convient de mentionner aux autres.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Muse est une aide de Meta, l'entreprise de Facebook et d'Instagram. Elle peut faire de petites tâches pour vous, comme planifier. Maintenant, votre aide peut parler à celle de votre ami et trouver un moment qui vous convient à tous les deux. [s1]",
+        "Vous décidez à qui elle peut parler et ce qu'elle peut dire. Vous pouvez aussi lire ce que les aides se disent. [s1]"
+      ],
+      "standard": [
+        "Muse, l'agent IA personnel de Meta, peut maintenant joindre celui des autres et s'entendre avec lui sur un plan pendant que leurs propriétaires font autre chose. [s1]",
+        "L'entreprise a lancé Muse Network lundi. [s1] On se relie à son conjoint, à un ami ou à un collègue, et les deux agents comparent les agendas et transmettent les messages. [s1] Meta donne comme exemples une sortie d'école, un vol retardé et un souper d'anniversaire. [s1]",
+        "Trouver un soir qui convient à tous est une corvée, et la voici confiée à une machine. En échange, un programme décide quelles parties de votre semaine mentionner aux autres. [s1]",
+        "Une personne envoie l'invitation, et l'autre doit l'accepter. [s1] Seuls les amis Facebook, ou les gens qui se suivent mutuellement sur Instagram, peuvent être invités, rapporte SiliconANGLE. [s2]",
+        "Chaque lien a ses propres règles: un conjoint peut voir tout l'agenda, et un collègue en voir moins. [s2] Les propriétaires peuvent lire les échanges et changer à tout moment ce que chacun voit. [s1] Par défaut, dit Meta, Muse demande avant de dépasser ce que son propriétaire a permis. [s1]",
+        "À l'intérieur de ces règles, l'agent juge lui-même quels détails transmettre. [s1] Un deuxième agent vérifie chaque réponse avant l'envoi, selon SiliconANGLE. [s2] L'annonce de Meta ne donne ni prix ni âge minimal. [s1]",
+        "SiliconANGLE soulève une question plus discrète: l'appel pour planifier un souper est souvent le moment où des amis prennent des nouvelles. [s2]",
+        "Muse est offerte au Canada depuis septembre, et Meta dit que le réseau fonctionne partout où Muse est offerte. [s1,s3] Il arrivera aussi dans WhatsApp, sans date précisée. [s1]"
+      ],
+      "expert": [
+        "L'agent qui lit un message reçu ne fait que proposer une réponse; un agent réviseur distinct la compare aux règles de partage avant l'envoi. [s2]"
+      ]
+    },
+    "seoTitle": "Les agents Muse de Meta planifient avec ceux des amis",
+    "metaDescription": "Muse Network permet aux agents IA de Meta de comparer les agendas et de s'organiser avec ceux de vos proches. Ce qu'ils partagent, et qui décide.",
+    "keywords": [
+      "muse network",
+      "meta muse",
+      "agents ia",
+      "agenda ia"
+    ],
+    "dek": "Votre Muse peut demander à celle d'un ami quel soir est libre, sans que personne n'écrive. Vous fixez ce qu'elle partage, mais elle se sert aussi de son jugement.",
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Muse, l'agent IA personnel de Meta, peut maintenant joindre celui des autres et s'entendre avec lui sur un plan pendant que leurs propriétaires font autre chose. [s1]",
+          "L'entreprise a lancé Muse Network lundi. [s1] On se relie à son conjoint, à un ami ou à un collègue, et les deux agents comparent les agendas et transmettent les messages. [s1] Meta donne comme exemples une sortie d'école, un vol retardé et un souper d'anniversaire. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Trouver un soir qui convient à tous est une corvée, et la voici confiée à une machine. En échange, un programme décide quelles parties de votre semaine mentionner aux autres. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "Une personne envoie l'invitation, et l'autre doit l'accepter. [s1] Seuls les amis Facebook, ou les gens qui se suivent mutuellement sur Instagram, peuvent être invités, rapporte SiliconANGLE. [s2]",
+          "Chaque lien a ses propres règles: un conjoint peut voir tout l'agenda, et un collègue en voir moins. [s2] Les propriétaires peuvent lire les échanges et changer à tout moment ce que chacun voit. [s1] Par défaut, dit Meta, Muse demande avant de dépasser ce que son propriétaire a permis. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "À l'intérieur de ces règles, l'agent juge lui-même quels détails transmettre. [s1] Un deuxième agent vérifie chaque réponse avant l'envoi, selon SiliconANGLE. [s2] L'annonce de Meta ne donne ni prix ni âge minimal. [s1]",
+          "SiliconANGLE soulève une question plus discrète: l'appel pour planifier un souper est souvent le moment où des amis prennent des nouvelles. [s2]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Muse est offerte au Canada depuis septembre, et Meta dit que le réseau fonctionne partout où Muse est offerte. [s1,s3] Il arrivera aussi dans WhatsApp, sans date précisée. [s1]"
+        ]
+      }
+    ],
+    "faq": [],
+    "links": [
+      {
+        "path": "/learn",
+        "label": "Guides pour utiliser l'IA"
+      },
+      {
+        "path": "/values",
+        "label": "Nos valeurs"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 255,
+    "fr": 253
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude",
+      "at": "2026-12-26T17:12:07.471Z",
+      "verdict": "done",
+      "notes": [
+        "Written outside the scheduled run, from the listed sources, and put through the same copy checks."
+      ]
+    }
+  ]
+}

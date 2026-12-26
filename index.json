@@ -1,6 +1,191 @@
 {
-  "updatedAt": "2026-12-26T15:06:36.380Z",
+  "updatedAt": "2026-12-26T17:14:07.566Z",
   "items": [
+    {
+      "id": "aboffice26",
+      "slug": {
+        "en": "openai-toronto-office-no-opening-date",
+        "fr": "openai-bureau-toronto-sans-date-ouverture"
+      },
+      "createdAt": "2026-12-26T17:14:07.471Z",
+      "updatedAt": "2026-12-26T17:14:07.471Z",
+      "topic": "business",
+      "format": "standard",
+      "outlets": [
+        "OpenAI",
+        "Global News",
+        "BetaKit"
+      ],
+      "times": [
+        "2026-12-22T14:00:00.000Z",
+        "2026-12-22T15:21:00.000Z",
+        "2026-12-22T16:32:52.000Z"
+      ],
+      "storyIds": [
+        "aboffice26-1",
+        "aboffice26-2",
+        "aboffice26-3"
+      ],
+      "official": false,
+      "cover": {
+        "color": "lake",
+        "motif": "bars",
+        "en": {
+          "kicker": "Jobs in Canada",
+          "big": "Toronto",
+          "small": "a new office, no date yet"
+        },
+        "fr": {
+          "kicker": "Emplois au Canada",
+          "big": "Toronto",
+          "small": "un bureau, pas encore de date"
+        },
+        "art": {
+          "file": "images/aboffice26.jpg",
+          "small": "images/aboffice26-500.jpg",
+          "alt": {
+            "en": "One hundred black office chairs in a single stack, taller than the page",
+            "fr": "Cent chaises de bureau noires en une seule pile, plus haute que la page"
+          },
+          "author": "",
+          "license": "",
+          "licenseUrl": "",
+          "page": ""
+        }
+      },
+      "words": 214,
+      "en": {
+        "headline": "OpenAI will open a Toronto office, but gives no opening date",
+        "dek": "The company says it will grow its team in the city “substantially”. How many jobs that means comes from news reports, not from the announcement.",
+        "news": "OpenAI says it is opening an office in Toronto and hiring there.",
+        "matters": "For people who work in tech in Toronto, a large employer is arriving. It arrives months after Canadian privacy commissioners found that it broke the law when it trained its models."
+      },
+      "fr": {
+        "headline": "OpenAI ouvrira un bureau à Toronto, mais ne dit pas quand",
+        "dek": "L'entreprise dit vouloir agrandir « considérablement » son équipe dans la ville. Le nombre d'emplois vient des médias, pas de l'annonce.",
+        "news": "OpenAI dit ouvrir un bureau à Toronto et y embaucher.",
+        "matters": "Pour les gens qui travaillent en techno à Toronto, un grand employeur arrive. Il arrive quelques mois après que des commissaires à la vie privée ont conclu qu'il avait enfreint la loi en entraînant ses modèles."
+      }
+    },
+    {
+      "id": "abguard26",
+      "slug": {
+        "en": "google-ai-agent-guard-paper-smaller-figure",
+        "fr": "google-gardien-agents-ia-etude-chiffre-plus-petit"
+      },
+      "createdAt": "2026-12-26T17:13:07.471Z",
+      "updatedAt": "2026-12-26T17:13:07.471Z",
+      "topic": "agents",
+      "format": "numbers",
+      "outlets": [
+        "Google DeepMind",
+        "Tech Times"
+      ],
+      "times": [
+        "2026-12-21T15:00:00.000Z",
+        "2026-12-21T15:00:00.000Z",
+        "2026-12-23T12:55:00.000Z"
+      ],
+      "storyIds": [
+        "abguard26-1",
+        "abguard26-2",
+        "abguard26-3"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "bars",
+        "en": {
+          "kicker": "AI agents",
+          "big": "2.2×",
+          "small": "not “nearly 3x”, says the paper"
+        },
+        "fr": {
+          "kicker": "Agents IA",
+          "big": "2,2 ×",
+          "small": "et non « près de 3 », selon l'étude"
+        }
+      },
+      "words": 224,
+      "en": {
+        "headline": "Google's guard for AI agents helps less than its post says",
+        "dek": "The announcement says attacks fell “nearly 3x” against existing safeguards. The company's own paper gives 2.2 times for that comparison.",
+        "news": "Google DeepMind has built an AI guard that checks what other AI agents are about to do, and stops dangerous steps.",
+        "matters": "AI agents can read your mail or run code for you, so a hidden instruction on a web page can turn them against you. A guard helps, but people deciding how far to trust an agent need the right number."
+      },
+      "fr": {
+        "headline": "Le gardien des agents IA de Google aide moins qu'annoncé",
+        "dek": "L'annonce parle d'attaques réduites de « près de 3 fois » par rapport aux protections existantes. L'étude de l'entreprise donne 2,2 fois pour cette comparaison.",
+        "news": "Google DeepMind a créé une IA qui vérifie ce que d'autres agents IA s'apprêtent à faire et arrête les gestes dangereux.",
+        "matters": "Un agent IA peut lire vos courriels ou exécuter du code pour vous; une consigne cachée dans une page peut donc le retourner contre vous. Un gardien aide, mais il faut le bon chiffre pour savoir jusqu'où s'y fier."
+      }
+    },
+    {
+      "id": "abmuse26",
+      "slug": {
+        "en": "meta-muse-network-agents-plan-together",
+        "fr": "meta-muse-network-agents-planifient-ensemble"
+      },
+      "createdAt": "2026-12-26T17:12:07.471Z",
+      "updatedAt": "2026-12-26T17:12:07.471Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "Meta",
+        "SiliconANGLE",
+        "iPhone in Canada"
+      ],
+      "times": [
+        "2026-09-18T22:30:00.000Z",
+        "2026-12-21T17:00:00.000Z",
+        "2026-12-22T01:44:00.000Z"
+      ],
+      "storyIds": [
+        "abmuse26-1",
+        "abmuse26-2",
+        "abmuse26-3"
+      ],
+      "official": false,
+      "cover": {
+        "color": "spruce",
+        "motif": "network",
+        "en": {
+          "kicker": "AI agents",
+          "big": "Muse",
+          "small": "your agent asks theirs"
+        },
+        "fr": {
+          "kicker": "Agents IA",
+          "big": "Muse",
+          "small": "votre agent demande au leur"
+        },
+        "art": {
+          "file": "images/abmuse26.jpg",
+          "small": "images/abmuse26-500.jpg",
+          "alt": {
+            "en": "Two empty chairs face each other. Their shadows meet on the floor between them.",
+            "fr": "Deux chaises vides se font face. Leurs ombres se touchent sur le sol."
+          },
+          "author": "",
+          "license": "",
+          "licenseUrl": "",
+          "page": ""
+        }
+      },
+      "words": 255,
+      "en": {
+        "headline": "Meta's AI agents can now make plans with your friends' agents",
+        "dek": "Your Muse can ask a friend's Muse which evening is free, without either of you typing. You set what it may share, but it also uses its own judgment.",
+        "news": "Meta has launched Muse Network, which lets its AI agents arrange plans with the agents of people their owners trust.",
+        "matters": "Finding a time that suits everyone is a chore that a machine can take over. The price is that a program now decides which parts of your week are fit to mention to other people."
+      },
+      "fr": {
+        "headline": "Les agents IA de Meta s'organisent maintenant entre amis",
+        "dek": "Votre Muse peut demander à celle d'un ami quel soir est libre, sans que personne n'écrive. Vous fixez ce qu'elle partage, mais elle se sert aussi de son jugement.",
+        "news": "Meta lance Muse Network, qui permet à ses agents IA de s'organiser avec ceux des gens en qui leur propriétaire a confiance.",
+        "matters": "Trouver un moment qui convient à tous est une corvée qu'une machine peut prendre en charge. En échange, un programme décide maintenant quelles parties de votre semaine il convient de mentionner aux autres."
+      }
+    },
     {
       "id": "1g6cbhs",
       "slug": {

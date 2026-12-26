@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "id": "abguard26",
+  "slug": {
+    "en": "google-ai-agent-guard-paper-smaller-figure",
+    "fr": "google-gardien-agents-ia-etude-chiffre-plus-petit"
+  },
+  "createdAt": "2026-12-26T17:13:07.471Z",
+  "updatedAt": "2026-12-26T17:13:07.471Z",
+  "topic": "agents",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Google DeepMind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "storyId": "abguard26-1",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "Google DeepMind",
+      "title": "A stateful neuro-symbolic security oversight agent for autonomous coding agents",
+      "url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "storyId": "abguard26-2",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "Tech Times",
+      "title": "Google Paper Shows Prompt Injection Defense Gains 2.2x, Short of Announced Nearly 3x",
+      "url": "https://www.techtimes.com/articles/332911/20261223/google-paper-shows-prompt-injection-defense-gains-22x-short-announced-nearly-3x.htm",
+      "publishedAt": "2026-12-23T12:55:00.000Z",
+      "storyId": "abguard26-3",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "bars",
+    "en": {
+      "kicker": "AI agents",
+      "big": "2.2×",
+      "small": "not “nearly 3x”, says the paper"
+    },
+    "fr": {
+      "kicker": "Agents IA",
+      "big": "2,2 ×",
+      "small": "et non « près de 3 », selon l'étude"
+    }
+  },
+  "en": {
+    "headline": "Google's guard for AI agents helps less than its post says",
+    "news": "Google DeepMind has built an AI guard that checks what other AI agents are about to do, and stops dangerous steps.",
+    "thirty": [
+      "Google DeepMind has a guard that checks AI agents' actions.",
+      "Its post says attacks fell “nearly 3x”.",
+      "Its paper says 2.2 times, compared with existing safeguards."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google DeepMind says nearly 99% of actions inside the company went through without a stop.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google DeepMind says no single safeguard stops every attack.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Why the post and the paper describe the same result differently.",
+      "Which existing safeguards the guard was compared with."
+    ],
+    "matters": "AI agents can read your mail or run code for you, so a hidden instruction on a web page can turn them against you. A guard helps, but people deciding how far to trust an agent need the right number.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "An AI agent is a program that does things for you, like opening pages or running code. Bad people can hide secret orders on a page to trick it. Google DeepMind made a second program that checks each step first. [s1]",
+        "The company said it cuts the tricks that work by almost three times. Its own report says a bit more than two times. [s1,s2]"
+      ],
+      "standard": [
+        "Google DeepMind says its new guard for AI agents cut successful attacks by nearly 3 times, but its own paper puts the same comparison at 2.2 times. [s1,s2]",
+        "The guard looks at each step an agent is about to take. [s1] Ordinary steps pass, dangerous ones are stopped, and risky ones, like sending data to an unknown site, wait. [s1]",
+        "Agents click, write and run code for people. [s1] A web page, a document or a piece of code can hide orders for them, and the agent may follow those orders with your permissions. [s1] Anyone deciding how far to trust one needs the right number. [s1,s2]",
+        "In the test, 1.287% of attacks worked on an unprotected agent, 0.999% with the older safeguards and 0.445% once the guard was added. [s2] So the guard does help: fewer than half as many attacks worked. [s2]",
+        "Inside Google, nearly 99% of actions went through without a stop, the company says. [s1]",
+        "The figure of 2.9 in the paper compares the guard with an agent that had no protection at all. [s2] The post attaches “nearly 3x” to the safeguards that were already there. [s1] Tech Times noticed the difference too, and points out that the paper leaves those older safeguards undescribed. [s3]",
+        "Google DeepMind is switching the guard on step by step in Antigravity and in the Gemini app. [s1] It says that no single safeguard stops every attack. [s1]"
+      ],
+      "expert": [
+        "Gray Swan indirect prompt injection test, Gemini 3.8 Flash as the base model: attack success 1.287% with no defense, 0.999% with pre-existing defenses, 0.445% with the oversight agent. [s2]"
+      ]
+    },
+    "seoTitle": "Google's AI agent guard: 2.2 times, not “nearly 3x”",
+    "metaDescription": "Google DeepMind says its guard for AI agents cut attacks “nearly 3x”. Its own paper gives 2.2 times for the same comparison.",
+    "keywords": [
+      "prompt injection",
+      "google deepmind",
+      "ai agent security",
+      "security oversight agent"
+    ],
+    "dek": "The announcement says attacks fell “nearly 3x” against existing safeguards. The company's own paper gives 2.2 times for that comparison.",
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google DeepMind says its new guard for AI agents cut successful attacks by nearly 3 times, but its own paper puts the same comparison at 2.2 times. [s1,s2]",
+          "The guard looks at each step an agent is about to take. [s1] Ordinary steps pass, dangerous ones are stopped, and risky ones, like sending data to an unknown site, wait. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Agents click, write and run code for people. [s1] A web page, a document or a piece of code can hide orders for them, and the agent may follow those orders with your permissions. [s1] Anyone deciding how far to trust one needs the right number. [s1,s2]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "In the test, 1.287% of attacks worked on an unprotected agent, 0.999% with the older safeguards and 0.445% once the guard was added. [s2] So the guard does help: fewer than half as many attacks worked. [s2]",
+          "Inside Google, nearly 99% of actions went through without a stop, the company says. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "The figure of 2.9 in the paper compares the guard with an agent that had no protection at all. [s2] The post attaches “nearly 3x” to the safeguards that were already there. [s1] Tech Times noticed the difference too, and points out that the paper leaves those older safeguards undescribed. [s3]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Google DeepMind is switching the guard on step by step in Antigravity and in the Gemini app. [s1] It says that no single safeguard stops every attack. [s1]"
+        ]
+      }
+    ],
+    "faq": [],
+    "links": [
+      {
+        "path": "/learn",
+        "label": "Guides to using AI"
+      },
+      {
+        "path": "/values",
+        "label": "Our values"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Le gardien des agents IA de Google aide moins qu'annoncé",
+    "news": "Google DeepMind a créé une IA qui vérifie ce que d'autres agents IA s'apprêtent à faire et arrête les gestes dangereux.",
+    "thirty": [
+      "Google DeepMind a un gardien qui vérifie les gestes des agents IA.",
+      "Son annonce parle d'attaques réduites de « près de 3 fois ».",
+      "Son étude dit 2,2 fois, par rapport aux protections existantes."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google DeepMind dit que près de 99 % des gestes ont passé sans arrêt à l'intérieur de l'entreprise.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google DeepMind dit qu'aucune protection n'arrête à elle seule toutes les attaques.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "La raison pour laquelle l'annonce et l'étude décrivent le même résultat autrement.",
+      "Les protections existantes auxquelles le gardien a été comparé."
+    ],
+    "matters": "Un agent IA peut lire vos courriels ou exécuter du code pour vous; une consigne cachée dans une page peut donc le retourner contre vous. Un gardien aide, mais il faut le bon chiffre pour savoir jusqu'où s'y fier.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un agent IA est un programme qui fait des choses pour vous, comme ouvrir des pages ou exécuter du code. Des gens malveillants peuvent cacher des ordres dans une page pour le tromper. Google DeepMind a fait un deuxième programme qui vérifie chaque geste d'abord. [s1]",
+        "L'entreprise a dit que les tromperies réussies baissent de presque trois fois. Son propre rapport dit un peu plus de deux fois. [s1,s2]"
+      ],
+      "standard": [
+        "Google DeepMind dit que son nouveau gardien pour agents IA a réduit les attaques réussies de près de 3 fois, mais sa propre étude donne 2,2 fois pour la même comparaison. [s1,s2]",
+        "Le gardien regarde chaque geste que l'agent s'apprête à poser. [s1] Les gestes ordinaires passent, les dangereux sont arrêtés, et les risqués, comme l'envoi de données à un site inconnu, attendent. [s1]",
+        "Les agents cliquent, écrivent et exécutent du code pour les gens. [s1] Une page web, un document ou du code peut leur cacher des ordres, et l'agent peut les suivre avec vos permissions. [s1] Pour savoir jusqu'où s'y fier, il faut le bon chiffre. [s1,s2]",
+        "Dans l'essai, 1,287 % des attaques ont réussi contre un agent sans protection, 0,999 % avec les anciennes protections et 0,445 % une fois le gardien ajouté. [s2] Le gardien aide donc: il y a plus de deux fois moins d'attaques réussies. [s2]",
+        "À l'intérieur de Google, près de 99 % des gestes ont passé sans arrêt, selon l'entreprise. [s1]",
+        "Le chiffre de 2,9 de l'étude compare le gardien à un agent sans aucune protection. [s2] L'annonce, elle, associe « près de 3 fois » aux protections déjà en place. [s1] Tech Times a aussi remarqué l'écart, et souligne que l'étude laisse ces anciennes protections sans description. [s3]",
+        "Google DeepMind active le gardien peu à peu dans Antigravity et dans l'application Gemini. [s1] Elle dit qu'aucune protection n'arrête à elle seule toutes les attaques. [s1]"
+      ],
+      "expert": [
+        "Essai d'injection indirecte de Gray Swan, Gemini 3.8 Flash comme modèle de base: taux de réussite des attaques de 1,287 % sans protection, 0,999 % avec les protections existantes, 0,445 % avec le gardien. [s2]"
+      ]
+    },
+    "seoTitle": "Gardien des agents IA de Google : 2,2 fois, pas 3",
+    "metaDescription": "Google DeepMind dit que son gardien a réduit les attaques de « près de 3 fois ». Son étude donne 2,2 fois pour la même comparaison.",
+    "keywords": [
+      "injection de requête",
+      "google deepmind",
+      "sécurité des agents ia",
+      "agents ia"
+    ],
+    "dek": "L'annonce parle d'attaques réduites de « près de 3 fois » par rapport aux protections existantes. L'étude de l'entreprise donne 2,2 fois pour cette comparaison.",
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google DeepMind dit que son nouveau gardien pour agents IA a réduit les attaques réussies de près de 3 fois, mais sa propre étude donne 2,2 fois pour la même comparaison. [s1,s2]",
+          "Le gardien regarde chaque geste que l'agent s'apprête à poser. [s1] Les gestes ordinaires passent, les dangereux sont arrêtés, et les risqués, comme l'envoi de données à un site inconnu, attendent. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les agents cliquent, écrivent et exécutent du code pour les gens. [s1] Une page web, un document ou du code peut leur cacher des ordres, et l'agent peut les suivre avec vos permissions. [s1] Pour savoir jusqu'où s'y fier, il faut le bon chiffre. [s1,s2]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "Dans l'essai, 1,287 % des attaques ont réussi contre un agent sans protection, 0,999 % avec les anciennes protections et 0,445 % une fois le gardien ajouté. [s2] Le gardien aide donc: il y a plus de deux fois moins d'attaques réussies. [s2]",
+          "À l'intérieur de Google, près de 99 % des gestes ont passé sans arrêt, selon l'entreprise. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "Le chiffre de 2,9 de l'étude compare le gardien à un agent sans aucune protection. [s2] L'annonce, elle, associe « près de 3 fois » aux protections déjà en place. [s1] Tech Times a aussi remarqué l'écart, et souligne que l'étude laisse ces anciennes protections sans description. [s3]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Google DeepMind active le gardien peu à peu dans Antigravity et dans l'application Gemini. [s1] Elle dit qu'aucune protection n'arrête à elle seule toutes les attaques. [s1]"
+        ]
+      }
+    ],
+    "faq": [],
+    "links": [
+      {
+        "path": "/learn",
+        "label": "Guides pour utiliser l'IA"
+      },
+      {
+        "path": "/values",
+        "label": "Nos valeurs"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 224,
+    "fr": 224
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude",
+      "at": "2026-12-26T17:13:07.471Z",
+      "verdict": "done",
+      "notes": [
+        "Written outside the scheduled run, from the listed sources, and put through the same copy checks."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "id": "aboffice26",
+  "slug": {
+    "en": "openai-toronto-office-no-opening-date",
+    "fr": "openai-bureau-toronto-sans-date-ouverture"
+  },
+  "createdAt": "2026-12-26T17:14:07.471Z",
+  "updatedAt": "2026-12-26T17:14:07.471Z",
+  "topic": "business",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "OpenAI",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "publishedAt": "2026-12-22T14:00:00.000Z",
+      "storyId": "aboffice26-1",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "Global News",
+      "title": "OpenAI plans a hiring push for new office opening in Canada",
+      "url": "https://globalnews.ca/news/12202576/openai-toronto-office-hiring-push/",
+      "publishedAt": "2026-12-22T15:21:00.000Z",
+      "storyId": "aboffice26-2",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "BetaKit",
+      "title": "OpenAI to open office in Toronto",
+      "url": "https://betakit.com/openai-to-open-office-in-toronto/",
+      "publishedAt": "2026-12-22T16:32:52.000Z",
+      "storyId": "aboffice26-3",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "bars",
+    "en": {
+      "kicker": "Jobs in Canada",
+      "big": "Toronto",
+      "small": "a new office, no date yet"
+    },
+    "fr": {
+      "kicker": "Emplois au Canada",
+      "big": "Toronto",
+      "small": "un bureau, pas encore de date"
+    },
+    "art": {
+      "file": "images/aboffice26.jpg",
+      "small": "images/aboffice26-500.jpg",
+      "alt": {
+        "en": "One hundred black office chairs in a single stack, taller than the page",
+        "fr": "Cent chaises de bureau noires en une seule pile, plus haute que la page"
+      },
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "page": ""
+    }
+  },
+  "en": {
+    "headline": "OpenAI will open a Toronto office, but gives no opening date",
+    "news": "OpenAI says it is opening an office in Toronto and hiring there.",
+    "thirty": [
+      "OpenAI is opening an office in Toronto.",
+      "News reports put it at about 100 people.",
+      "The announcement gives no date, number or address."
+    ],
+    "confirmed": [
+      {
+        "text": "News reports put the office at about 100 jobs or more.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "OpenAI says Canada is one of its 10 largest markets for developers who build on its models.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI says it will grow its Toronto team “substantially”.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "When the office opens.",
+      "When the new Toronto jobs will be posted."
+    ],
+    "matters": "For people who work in tech in Toronto, a large employer is arriving. It arrives months after Canadian privacy commissioners found that it broke the law when it trained its models.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI is the company that makes ChatGPT. It is going to open an office in Toronto and hire people there. [s1]",
+        "A person at the company told Global News that about 100 people could work there. The opening date is still to come. [s2]"
+      ],
+      "standard": [
+        "OpenAI is opening an office in Toronto, and says it will hire people there, but not when the doors open or how many jobs it means. [s1]",
+        "The company announced it on Tuesday. [s1] An OpenAI official told Global News to expect a staff of about 100, working downtown. [s2] BetaKit puts it at more than 100 roles, with several dozen new hires. [s3]",
+        "For people who work in tech, it is a large new employer in the city. For everyone else, the company behind ChatGPT will have a door in Canada to knock on. [s1]",
+        "OpenAI says Canada is among its 10 largest markets for developers. [s1] It names two big customers: Loblaw, whose assistant Robin tells store managers when goods are sitting in the back room instead of on the shelf, and KPMG Canada, where more than 3,000 employees have ChatGPT Enterprise. [s1]",
+        "George Osborne, who runs the company's work with countries, says the plan is to “grow our team in Toronto substantially”. [s1]",
+        "In May, four Canadian privacy commissioners found that OpenAI had violated privacy law when it trained its models. [s3] A group of large Canadian news organizations has been suing it over copyright since 2024. [s3] The announcement mentions neither. [s1]",
+        "Toronto openings go on OpenAI's careers page. [s1] The official did not say when the new jobs would be posted. [s2]"
+      ],
+      "expert": [
+        "The top-10 figure counts API developers only: companies and people who build on OpenAI's models. [s1]"
+      ]
+    },
+    "seoTitle": "OpenAI to open a Toronto office, with no opening date",
+    "metaDescription": "OpenAI says it is opening an office in Toronto. News reports expect about 100 people. The announcement gives no opening date.",
+    "keywords": [
+      "openai toronto",
+      "openai canada office",
+      "openai jobs toronto",
+      "ai jobs canada"
+    ],
+    "dek": "The company says it will grow its team in the city “substantially”. How many jobs that means comes from news reports, not from the announcement.",
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI is opening an office in Toronto, and says it will hire people there, but not when the doors open or how many jobs it means. [s1]",
+          "The company announced it on Tuesday. [s1] An OpenAI official told Global News to expect a staff of about 100, working downtown. [s2] BetaKit puts it at more than 100 roles, with several dozen new hires. [s3]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who work in tech, it is a large new employer in the city. For everyone else, the company behind ChatGPT will have a door in Canada to knock on. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "OpenAI says Canada is among its 10 largest markets for developers. [s1] It names two big customers: Loblaw, whose assistant Robin tells store managers when goods are sitting in the back room instead of on the shelf, and KPMG Canada, where more than 3,000 employees have ChatGPT Enterprise. [s1]",
+          "George Osborne, who runs the company's work with countries, says the plan is to “grow our team in Toronto substantially”. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "In May, four Canadian privacy commissioners found that OpenAI had violated privacy law when it trained its models. [s3] A group of large Canadian news organizations has been suing it over copyright since 2024. [s3] The announcement mentions neither. [s1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Toronto openings go on OpenAI's careers page. [s1] The official did not say when the new jobs would be posted. [s2]"
+        ]
+      }
+    ],
+    "faq": [],
+    "links": [
+      {
+        "path": "/labs",
+        "label": "AI Labs: learn AI step by step"
+      },
+      {
+        "path": "/values",
+        "label": "Our values"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "OpenAI ouvrira un bureau à Toronto, mais ne dit pas quand",
+    "news": "OpenAI dit ouvrir un bureau à Toronto et y embaucher.",
+    "thirty": [
+      "OpenAI ouvre un bureau à Toronto.",
+      "Des médias parlent d'une centaine de personnes.",
+      "L'annonce ne donne ni date, ni nombre, ni adresse."
+    ],
+    "confirmed": [
+      {
+        "text": "Le bureau devrait compter une centaine d'emplois ou plus.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "claimed": [
+      {
+        "text": "OpenAI dit que le Canada est l'un de ses 10 plus grands marchés pour les développeurs qui utilisent ses modèles.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "OpenAI dit vouloir agrandir « considérablement » son équipe à Toronto.",
+        "by": "OpenAI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "La date d'ouverture du bureau.",
+      "Le moment où les postes de Toronto seront affichés."
+    ],
+    "matters": "Pour les gens qui travaillent en techno à Toronto, un grand employeur arrive. Il arrive quelques mois après que des commissaires à la vie privée ont conclu qu'il avait enfreint la loi en entraînant ses modèles.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "OpenAI est l'entreprise qui fait ChatGPT. Elle va ouvrir un bureau à Toronto et y embaucher des gens. [s1]",
+        "On a dit à des journalistes qu'une centaine de personnes pourraient y travailler. L'entreprise n'a pas dit quand il ouvrira. [s2]"
+      ],
+      "standard": [
+        "OpenAI ouvre un bureau à Toronto et dit vouloir y embaucher, mais ne précise ni la date d'ouverture ni le nombre d'emplois. [s1]",
+        "L'entreprise l'a annoncé mardi. [s1] Un responsable d'OpenAI a parlé à Global News d'une centaine d'employés, au centre-ville. [s2] BetaKit évoque plus de 100 postes, dont plusieurs dizaines de nouvelles embauches. [s3]",
+        "Pour les gens de la techno, c'est un nouvel employeur important dans la ville. Pour tous les autres, l'entreprise derrière ChatGPT aura désormais une porte au Canada où frapper. [s1]",
+        "OpenAI affirme que le Canada figure parmi ses 10 plus grands marchés pour les développeurs. [s1] Elle nomme deux grands clients: Loblaw, dont l'assistant Robin avertit les gérants quand des produits restent dans l'arrière-boutique, et KPMG Canada, où plus de 3 000 employés ont ChatGPT Enterprise. [s1]",
+        "George Osborne, qui dirige ses relations avec les pays, parle d'agrandir « considérablement » l'équipe de Toronto. [s1]",
+        "En mai, quatre commissaires canadiens à la vie privée ont conclu qu'OpenAI avait enfreint la loi en entraînant ses modèles. [s3] Un groupe de grands médias canadiens la poursuit depuis 2024 pour violation du droit d'auteur. [s3] L'annonce ne mentionne ni l'un ni l'autre. [s1]",
+        "Les postes de Toronto sont affichés sur la page carrières d'OpenAI. [s1] Le responsable n'a pas dit à Global News quand les nouveaux emplois y paraîtraient. [s2]"
+      ],
+      "expert": [
+        "Le rang parmi les 10 premiers vaut pour les développeurs de l'API, pas pour les utilisateurs de ChatGPT ni pour les revenus. [s1]"
+      ]
+    },
+    "seoTitle": "OpenAI ouvrira un bureau à Toronto, sans date d'ouverture",
+    "metaDescription": "OpenAI annonce un bureau à Toronto. Des médias parlent d'une centaine de personnes. L'annonce ne donne pas de date d'ouverture.",
+    "keywords": [
+      "openai toronto",
+      "bureau openai canada",
+      "emplois openai toronto",
+      "emplois ia canada"
+    ],
+    "dek": "L'entreprise dit vouloir agrandir « considérablement » son équipe dans la ville. Le nombre d'emplois vient des médias, pas de l'annonce.",
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "OpenAI ouvre un bureau à Toronto et dit vouloir y embaucher, mais ne précise ni la date d'ouverture ni le nombre d'emplois. [s1]",
+          "L'entreprise l'a annoncé mardi. [s1] Un responsable d'OpenAI a parlé à Global News d'une centaine d'employés, au centre-ville. [s2] BetaKit évoque plus de 100 postes, dont plusieurs dizaines de nouvelles embauches. [s3]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les gens de la techno, c'est un nouvel employeur important dans la ville. Pour tous les autres, l'entreprise derrière ChatGPT aura désormais une porte au Canada où frapper. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "OpenAI affirme que le Canada figure parmi ses 10 plus grands marchés pour les développeurs. [s1] Elle nomme deux grands clients: Loblaw, dont l'assistant Robin avertit les gérants quand des produits restent dans l'arrière-boutique, et KPMG Canada, où plus de 3 000 employés ont ChatGPT Enterprise. [s1]",
+          "George Osborne, qui dirige ses relations avec les pays, parle d'agrandir « considérablement » l'équipe de Toronto. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "En mai, quatre commissaires canadiens à la vie privée ont conclu qu'OpenAI avait enfreint la loi en entraînant ses modèles. [s3] Un groupe de grands médias canadiens la poursuit depuis 2024 pour violation du droit d'auteur. [s3] L'annonce ne mentionne ni l'un ni l'autre. [s1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Les postes de Toronto sont affichés sur la page carrières d'OpenAI. [s1] Le responsable n'a pas dit à Global News quand les nouveaux emplois y paraîtraient. [s2]"
+        ]
+      }
+    ],
+    "faq": [],
+    "links": [
+      {
+        "path": "/labs",
+        "label": "Labos IA : apprendre l'IA pas à pas"
+      },
+      {
+        "path": "/values",
+        "label": "Nos valeurs"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 214,
+    "fr": 207
+  },
+  "lens": [
+    "work"
+  ],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude",
+      "at": "2026-12-26T17:14:07.471Z",
+      "verdict": "done",
+      "notes": [
+        "Written outside the scheduled run, from the listed sources, and put through the same copy checks."
+      ]
+    }
+  ]
+}
