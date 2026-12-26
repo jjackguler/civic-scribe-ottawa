@@ -7,8 +7,7 @@
  * and keep only files whose own title or description names that thing, whose licence lets a site with
  * advertising use them, sharp and wide enough, never one we have used before. Then a model looks at
  * the few that are left and must confirm that the photo shows that very thing. The caption says what
- * it shows. Every other story gets one of our own illustrations (src/lib/topic-images.ts), which
- * nobody can take for a photo of the event.
+ * it shows. Every other story runs without a picture (src/lib/topic-images.ts).
  *
  * Free: the search and the files cost nothing. The look costs about one short model call.
  */

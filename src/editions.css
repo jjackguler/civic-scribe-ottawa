@@ -189,6 +189,7 @@
   .ed .five article { border-left:0!important;padding:20px 0 24px!important;border-top:1px solid var(--line)!important }
   .ed .five article:first-child { border-top:0!important }
   .ed .five article { display:grid;grid-template-columns:minmax(0,1fr) 116px;column-gap:16px }
+  .ed .five article:not(:has(figure)) { display:block }
   .ed .five article>* { grid-column:1 }
   .ed .five figure { grid-column:2;grid-row:1/5;margin-top:4px }
   .ed .five .cred { display:none }

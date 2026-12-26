@@ -242,7 +242,7 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
               {by} <a href="#sources">{listOutlets(outlets, locale)}</a>
             </p>
           </div>
-          <div className={`lk-ph ${drawn ? "is-drawn" : ""}`}>{drawn ? <img src={drawn.src} width={drawn.width} height={drawn.height} alt={drawn.alt[locale]} fetchPriority="high" /> : <Photo image={photo} eager sizes="(max-width: 900px) 100vw, 50vw" />}</div>
+          {(drawn || photo) && <div className={`lk-ph ${drawn ? "is-drawn" : ""}`}>{drawn ? <img src={drawn.src} width={drawn.width} height={drawn.height} alt={drawn.alt[locale]} fetchPriority="high" /> : photo && <Photo image={photo} eager sizes="(max-width: 900px) 100vw, 50vw" />}</div>}
         </div>
         <div className="container-mw">{drawn ? <p className="lk-cred">{drawn.label[locale]}.</p> : <PhotoCredit image={photo} />}</div>
       </header>

@@ -1,27 +1,19 @@
 /**
  * The picture beside a story: its own photo when one shows the story's subject (scripts/newsroom/photo.ts)
- * or a picture made for it, else one of our still lifes (topic-images.ts). Never a stock photo that a
- * reader could take for the event, never a publisher's photo, never a recognisable person.
- * WebP at two sizes, so a phone downloads 5 to 40 KB.
+ * or a picture made for it. Any other story has none, and the page closes up around its words
+ * (topic-images.ts says why). Never a stand-in, never a publisher's photo, never a recognisable person.
  */
 import { useLocale } from "@/lib/locale-context";
-import type { NewsroomSummary } from "@/lib/newsroom-types";
-import { deskOfSummary } from "@/lib/desks";
-import { artImage, imageAlt, photoCaption, photoOf, topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
+import { imageAlt, photoCaption, photoOf, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
 
-export function photoFor(s: Pick<NewsroomSummary, "id" | "topic" | "cover"> & { en: { headline: string; dek?: string; news?: string } }, taken?: Set<string>): TopicImage {
-  if (s.cover?.art) return artImage(s.id, s.cover.art);
-  const image = topicImageFor(s.en.headline, `${s.en.dek ?? ""} ${s.en.news ?? ""}`, deskOfSummary(s), taken, s.cover?.scene);
-  taken?.add(image.id);
-  return image;
-}
+export { photoFor } from "@/lib/topic-images";
 
 export function Photo({ image, sizes = "(max-width: 900px) 100vw, 50vw", eager = false, className = "" }: { image: TopicImage; sizes?: string; eager?: boolean; className?: string }) {
   const { locale } = useLocale();
   return (
     <img
       src={topicPhotoUrl(image, 960)}
-      srcSet={`${topicPhotoUrl(image, 480)} ${image.art ? "500w" : "480w"}, ${topicPhotoUrl(image, 960)} ${image.art ? "1280w" : "960w"}`}
+      srcSet={`${topicPhotoUrl(image, 480)} 500w, ${topicPhotoUrl(image, 960)} 1280w`}
       sizes={sizes}
       alt={imageAlt(image, locale)}
       width={960}
@@ -36,9 +28,9 @@ export function Photo({ image, sizes = "(max-width: 900px) 100vw, 50vw", eager =
 }
 
 /** What a photo shows, its photographer and licence, linked, as the licences ask. Our own illustrations run without a line. */
-export function PhotoCredit({ image, className = "" }: { image: TopicImage; className?: string }) {
+export function PhotoCredit({ image, className = "" }: { image: TopicImage | null; className?: string }) {
   const { locale } = useLocale();
-  const a = photoOf(image);
+  const a = image && photoOf(image);
   if (!a) return null;
   return (
     <p className={`lk-cred ${className}`}>

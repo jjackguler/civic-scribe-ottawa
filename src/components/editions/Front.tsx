@@ -84,7 +84,7 @@ export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }
   };
   const image = photoFor(s);
   const cover = coverOf(s.id, locale, words) ?? (composes(s) ? autoCover(s, locale, words) : null)
-    ?? cutCover(s, locale, { src: topicPhotoUrl(image, 960), alt: imageAlt(image, locale), whole: !photoOf(image) }, creditLine(image, locale), words);
+    ?? cutCover(s, locale, image && { src: topicPhotoUrl(image, 960), alt: imageAlt(image, locale), whole: !photoOf(image) }, image ? creditLine(image, locale) : "", words);
   const html = coverHtml(cover), markup = useMarkup(html);
   useEffect(() => {
     const el = ref.current;
@@ -152,20 +152,19 @@ export function StoryPassage({ id }: { id: string }) {
 export function TheBrief({ items }: { items: NewsroomSummary[] }) {
   const { locale } = useLocale();
   const fr = locale === "fr";
-  const taken = new Set<string>();
   if (items.length < 3) return null;
   return (
     <section className="brief w" aria-labelledby="brief-h">
       <h2 id="brief-h">{fr ? "Le Brief" : "The Brief"}</h2>
       <div className="five" style={items.length < 5 ? { gridTemplateColumns: `repeat(${items.length}, 1fr)` } : undefined}>
         {items.slice(0, 5).map(s => {
-          const image = photoFor(s, taken);
+          const image = photoFor(s);
           return (
             <article key={s.id}>
               <small>{placesIn(s)[0]?.name[locale] ?? TOPIC_KICKER[s.topic]?.[locale] ?? deskLabel(deskOfSummary(s), locale)}</small>
               <h3><Link to="/article/$slug" params={{ slug: s.slug[locale] }}>{s[locale].headline}</Link></h3>
               <p>{s[locale].dek}</p>
-              <figure><Photo image={image} sizes="(max-width: 760px) 116px, 240px" /><PhotoCredit image={image} /></figure>
+              {image && <figure><Photo image={image} sizes="(max-width: 760px) 116px, 240px" /><PhotoCredit image={image} /></figure>}
             </article>
           );
         })}

@@ -24,21 +24,20 @@ black-and-white photo. Never two black fields touching.
 | Daily Three | first three questions of the day's quiz (`quiz.server.ts`); /quiz has the other two |
 | We don't know yet | the `unknown` lines of the newest summaries (`openQuestionOf`) |
 | The number | newest covers whose big word is a number (`figureOf`) |
-| Canada, Worth your coffee | older summaries, with pictures from `topic-images.ts` |
+| Canada, Worth your coffee | older summaries, with their own picture if they have one |
 
 Clippings, followed questions, stamps and "learned this week" stay in the reader's browser
 (`src/lib/look-store.ts`, keys start `aib-`). Nothing is sent.
 
-## A picture for every story (26 Dec 2026)
+## Its own picture, or none (26 Dec 2026)
 **Never a misleading photo** (owner's rule). A photo of a Toronto building stood beside a story about OpenAI's Toronto
 office; a reader takes it for the office. "Illustrative photo" in small print does not repair that.
 - **A real photo** runs only when it shows the story's own subject: that product, machine, spacecraft or building. Never
   something like it, never the town. `scripts/newsroom/photo.ts` holds the line: the article must name the subject, the
   Commons file must name it too, a model must confirm it is the very thing, and the caption says what it shows. Licences:
   CC0, public domain, CC BY, CC BY-SA. No recognisable people. `NEWSROOM_PHOTOS=off` turns the search off.
-- **Everything else** gets one of our own still lifes (`src/lib/topic-images.ts`, `public/img/scenes`): one plain object on
-  one colour, a 3D scene made in code. No line under it (owner, 26 Dec 2026). The page designer picks it (`cover.scene`); older stories
-  are matched by keyword. Each needs `<id>-960.webp` and `<id>-480.webp` (`scripts/newsroom/frontpage-test.ts`).
+- **Everything else** runs without a picture for now. The 17 still lifes made in 3D on 26 Dec were turned down the same day
+  ("are we making a newspaper with children's toys?"), and nothing stands in for a photo. The page closes up around the words.
 - **A big story** can get an illustration made for it by hand, kept with the story (`cover.art`, empty licence).
 - Never a picture put together from a kit of flat icons: the owner turned that down on 26 Dec too.
 - The 37 stock photos used until 26 Dec 2026 are gone. Beside live stories they showed, among others, a co-working space in

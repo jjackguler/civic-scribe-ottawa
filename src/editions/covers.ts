@@ -17,7 +17,7 @@ export type HangCover = Base & { kind: "hang"; moods?: boolean; items: { value: 
 export type InterruptCover = Base & { kind: "interrupt"; says: string[]; sayLabel: string };
 export type DoorsCover = Base & { kind: "doors"; count: number; knock: string; each: string };
 export type LedgerCover = Base & { kind: "ledger"; rows: { state: "done" | "moving" | "changed" | "none"; tag: string; what: string; note: string }[] };
-export type CutCover = Base & { kind: "cut"; shape: number; image: { src: string; alt: string }; photo: string };
+export type CutCover = Base & { kind: "cut"; shape: number; image: { src: string; alt: string } | null; photo: string };
 export type Cover = CutCover | HangCover | InterruptCover | DoorsCover | LedgerCover;
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -67,7 +67,7 @@ export const CUTS = [
 ] as const;
 
 function cut(c: CutCover): string {
-  return `<div class="w">${title(c)}<p class="cv-dek">${esc(c.dek)}</p><div class="cv-t"><div class="cv-cut" style="--cut:polygon(${CUTS[c.shape % CUTS.length]})"><img src="${esc(c.image.src)}" alt="${esc(c.image.alt)}" width="960" height="540" fetchpriority="high"></div>${paras(c.paras)}</div>${c.photo ? `<p class="cv-ph">${esc(c.photo)}</p>` : ""}${foot(c)}</div>`;
+  return `<div class="w">${title(c)}<p class="cv-dek">${esc(c.dek)}</p><div class="cv-t${c.image ? "" : " is-bare"}">${c.image ? `<div class="cv-cut" style="--cut:polygon(${CUTS[c.shape % CUTS.length]})"><img src="${esc(c.image.src)}" alt="${esc(c.image.alt)}" width="960" height="540" fetchpriority="high"></div>` : ""}${paras(c.paras)}</div>${c.photo ? `<p class="cv-ph">${esc(c.photo)}</p>` : ""}${foot(c)}</div>`;
 }
 
 export function coverHtml(c: Cover): string {

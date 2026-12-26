@@ -47,7 +47,7 @@ export function FlyMap({ items }: { items: NewsroomSummary[] }) {
     const points: Point[] = [
       ...stories.map(({ s, p }): Point => {
         const image = photoFor(s);
-        return { name: p.name[locale], title: s[locale].headline, text: s[locale].dek, image: topicPhotoUrl(image, 480), credit: creditLine(image, locale), href: localePath(`/article/${s.slug[locale]}`, locale), link: fr ? "Lire la nouvelle" : "Read the story", at: { lon: p.lon, lat: p.lat } };
+        return { name: p.name[locale], title: s[locale].headline, text: s[locale].dek, image: image ? topicPhotoUrl(image, 480) : undefined, credit: image ? creditLine(image, locale) : "", href: localePath(`/article/${s.slug[locale]}`, locale), link: fr ? "Lire la nouvelle" : "Read the story", at: { lon: p.lon, lat: p.lat } };
       }),
       { name: fr ? "Cap Canaveral" : "Cape Canaveral", title: CHALLENGER.title, text: fr ? "Notre dossier immersif reconstitue le pas de tir 39B tel qu'il était ce matin-là. Continuez à défiler pour y aller." : "Our immersive case rebuilds Pad 39B as it stood that morning. Keep scrolling to go there.", image: "/img/editions/pad-crawlerway-south.webp", credit: fr ? "Reconstitution Unreal Engine" : "Unreal Engine reconstruction", href: localePath(`/immersive/${CHALLENGER.slug}`, locale), link: fr ? "Ouvrir le dossier" : "Open the case file", at: { lon: -80.620833, lat: 28.627222 } },
       ...STOPS.flatMap(([id, east, north, from, img]): Point[] => {

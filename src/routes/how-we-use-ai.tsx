@@ -64,8 +64,8 @@ const LABELS: Label[] = [
       fr: "Résumés de la rédaction (pages /dispatch et /article)",
     },
     means: {
-      en: "Summaries of what companies and governments announced themselves, and of what other outlets reported, written with AI and checked automatically against every source they cite. Each one links to those sources. The picture beside a summary is an illustration we made in code with AI's help. A real photo runs only when it shows the very thing the story is about, and its caption says what that is.",
-      fr: "Résumés de ce que des entreprises et des gouvernements ont annoncé eux-mêmes et de ce que d'autres médias ont rapporté, rédigés avec l'IA et vérifiés automatiquement contre chaque source citée. Chacun renvoie à ces sources. L'image à côté d'un résumé est une illustration que nous avons réalisée en code avec l'aide de l'IA. Une vraie photo ne paraît que si elle montre le sujet même de la nouvelle, et sa légende le dit.",
+      en: "Summaries of what companies and governments announced themselves, and of what other outlets reported, written with AI and checked automatically against every source they cite. Each one links to those sources. Most run without a picture. A photo runs only when it shows the very thing the story is about, and its caption says what that is.",
+      fr: "Résumés de ce que des entreprises et des gouvernements ont annoncé eux-mêmes et de ce que d'autres médias ont rapporté, rédigés avec l'IA et vérifiés automatiquement contre chaque source citée. Chacun renvoie à ces sources. La plupart paraissent sans image. Une photo ne paraît que si elle montre le sujet même de la nouvelle, et sa légende le dit.",
     },
     human: {
       en: "This is routine, automated coverage under editorial rules set by the editor. Not every summary is reviewed by a person before it appears; sensitive topics can be held for review, and the editor answers for corrections.",
