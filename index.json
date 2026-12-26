@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-26T11:06:30.177Z",
+  "updatedAt": "2026-12-26T15:06:36.380Z",
   "items": [
+    {
+      "id": "1g6cbhs",
+      "slug": {
+        "en": "mythic-ai-vanguard-analog-chip",
+        "fr": "mythic-ai-vanguard-puce-analogique"
+      },
+      "createdAt": "2026-12-26T15:06:36.378Z",
+      "updatedAt": "2026-12-26T15:06:36.378Z",
+      "topic": "robotics",
+      "format": "explainer",
+      "outlets": [
+        "IEEE Spectrum"
+      ],
+      "times": [
+        "2026-12-26T15:00:02.000Z"
+      ],
+      "storyIds": [
+        "1g6cbhs"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "circuit",
+        "en": {
+          "kicker": "Chips and power",
+          "big": "Vanguard",
+          "small": "an analog chip for power-hungry data centres"
+        },
+        "fr": {
+          "kicker": "Puces et énergie",
+          "big": "Vanguard",
+          "small": "une puce analogique pour centres de données énergivores"
+        }
+      },
+      "words": 191,
+      "en": {
+        "headline": "Mythic AI plans to launch Vanguard analog chip for data centres in 2027",
+        "dek": "IEEE Spectrum reports Mythic AI will release Vanguard, a device for large language model workloads that computes in analog. Data centres' power demands are drawing designers to the approach.",
+        "news": "According to IEEE Spectrum, chipmaker Mythic AI will launch Vanguard in 2027, an analog computing device for large language model workloads in power-hungry data centres.",
+        "matters": "The sources say data centres' need for power is driving interest in low-power analog chips. They do not say what this means for consumers or for Canada."
+      },
+      "fr": {
+        "headline": "Mythic AI prévoit lancer en 2027 Vanguard, une puce analogique pour centres de données",
+        "dek": "Selon IEEE Spectrum, Mythic AI lancera Vanguard, un appareil pour les grands modèles de langage qui calcule en mode analogique. Les besoins en électricité des centres de données attirent les concepteurs vers cette approche.",
+        "news": "Selon IEEE Spectrum, le fabricant de puces Mythic AI lancera en 2027 Vanguard, un appareil de calcul analogique destiné aux grands modèles de langage dans des centres de données énergivores.",
+        "matters": "Selon les sources, les besoins en électricité des centres de données alimentent l'intérêt pour les puces analogiques à faible consommation. Elles ne disent pas ce que cela signifie pour les consommateurs ou pour le Canada."
+      }
+    },
     {
       "id": "8jtj7l",
       "slug": {

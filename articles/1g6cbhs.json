@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "id": "1g6cbhs",
+  "slug": {
+    "en": "mythic-ai-vanguard-analog-chip",
+    "fr": "mythic-ai-vanguard-puce-analogique"
+  },
+  "createdAt": "2026-12-26T15:06:36.378Z",
+  "updatedAt": "2026-12-26T15:06:36.378Z",
+  "topic": "robotics",
+  "format": "explainer",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "IEEE Spectrum",
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "publishedAt": "2026-12-26T15:00:02.000Z",
+      "storyId": "1g6cbhs",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "circuit",
+    "en": {
+      "kicker": "Chips and power",
+      "big": "Vanguard",
+      "small": "an analog chip for power-hungry data centres"
+    },
+    "fr": {
+      "kicker": "Puces et énergie",
+      "big": "Vanguard",
+      "small": "une puce analogique pour centres de données énergivores"
+    }
+  },
+  "en": {
+    "headline": "Mythic AI plans to launch Vanguard analog chip for data centres in 2027",
+    "news": "According to IEEE Spectrum, chipmaker Mythic AI will launch Vanguard in 2027, an analog computing device for large language model workloads in power-hungry data centres.",
+    "thirty": [
+      "Mythic AI will launch a device called Vanguard in 2027.",
+      "It computes in analog, inside memory, rather than moving data around.",
+      "Data centres' power appetite is pushing designers toward low-power analog chips."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "IEEE Spectrum says Mythic AI will launch Vanguard in 2027, a data-processing device designed for the heavy workloads of large language models.",
+        "by": "IEEE Spectrum",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "IEEE Spectrum says Mythic, EnCharge AI and other chip designers are exploring analog for tasks that once belonged to GPUs.",
+        "by": "IEEE Spectrum",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "How well Vanguard performs on large language models, given analog's past accuracy limits.",
+      "How much power Vanguard would save compared with GPUs.",
+      "What Vanguard will cost and who will buy it."
+    ],
+    "matters": "The sources say data centres' need for power is driving interest in low-power analog chips. They do not say what this means for consumers or for Canada.",
+    "timeline": [
+      {
+        "when": "2027",
+        "text": "Mythic AI will launch Vanguard, according to IEEE Spectrum.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "A company called Mythic AI plans to release a new chip-based device, Vanguard, in 2027. [s1] It is meant for large language models, the kind of AI behind chatbots. [s1]",
+        "Most chips move data back and forth between memory and a processor, which costs time and energy. [s1] Analog chips compute right in the memory, which avoids that wait. [s1] The worry has been accuracy, and the push now comes from data centres' need for power. [s1]"
+      ],
+      "standard": [
+        "IEEE Spectrum reports that chipmaker Mythic AI will launch a device called Vanguard in 2027. [s1] The outlet describes it as a data-processing device designed for the heavy workloads of large language models. [s1]",
+        "This is the only outlet in the supplied reporting, so the account is not confirmed by others here. [s1]",
+        "According to IEEE Spectrum, Vanguard differs from most AI accelerators because it does analog computation. [s1] The outlet says analog AI is not a new idea. [s1] It works directly in the computer's memory, so the system no longer loses time and energy waiting for data to travel between memory and logic chips. [s1]",
+        "The outlet says Mythic, EnCharge AI and others are now looking at analog for tasks that once belonged to GPUs. [s1] It gives the reason as data centres' endless hunger for power, which makes low-power analog look attractive. [s1] The excerpt is cut off, so what happens if the designers succeed is not stated in the supplied text.",
+        "The supplied reporting ties this work to the power demands of data centres. [s1] It does not say how it would affect costs, services or energy use for ordinary people, or anything specific to Canada."
+      ],
+      "expert": [
+        "IEEE Spectrum reports Mythic AI's Vanguard, due in 2027, performs analog computation for LLM workloads. [s1] The approach is compute-in-memory, which removes data movement between memory and logic chips. [s1]",
+        "Low accuracy has so far kept analog from heavy-duty LLMs, per the outlet. [s1] Mythic and EnCharge AI are among designers exploring analog for tasks once handled by GPUs. [s1] The excerpt gives no benchmarks, power figures or specifications."
+      ]
+    },
+    "seoTitle": "Mythic AI Vanguard analog chip for data centres",
+    "dek": "IEEE Spectrum reports Mythic AI will release Vanguard, a device for large language model workloads that computes in analog. Data centres' power demands are drawing designers to the approach.",
+    "metaDescription": "IEEE Spectrum reports Mythic AI will launch Vanguard in 2027, an analog chip for large language model workloads in power-hungry data centres.",
+    "keywords": [
+      "mythic ai",
+      "vanguard analog chip",
+      "analog ai chip",
+      "data centre power",
+      "large language model chips"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "IEEE Spectrum reports that chipmaker Mythic AI will launch a device called Vanguard in 2027. [s1] The outlet describes it as a data-processing device designed for the heavy workloads of large language models. [s1]",
+          "This is the only outlet in the supplied reporting, so the account is not confirmed by others here. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "According to IEEE Spectrum, Vanguard differs from most AI accelerators because it does analog computation. [s1] The outlet says analog AI is not a new idea. [s1] It works directly in the computer's memory, so the system no longer loses time and energy waiting for data to travel between memory and logic chips. [s1]",
+          "The outlet says Mythic, EnCharge AI and others are now looking at analog for tasks that once belonged to GPUs. [s1] It gives the reason as data centres' endless hunger for power, which makes low-power analog look attractive. [s1] The excerpt is cut off, so what happens if the designers succeed is not stated in the supplied text."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The supplied reporting ties this work to the power demands of data centres. [s1] It does not say how it would affect costs, services or energy use for ordinary people, or anything specific to Canada."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When will Mythic AI launch Vanguard?",
+        "a": "IEEE Spectrum reports that Mythic AI will launch Vanguard in 2027. It is the only outlet in the supplied reporting, so the account is not confirmed by others there."
+      },
+      {
+        "q": "What makes Vanguard different from most AI accelerators?",
+        "a": "According to IEEE Spectrum, Vanguard does analog computation and works directly in the computer's memory, so the system does not lose time and energy moving data between memory and logic chips."
+      },
+      {
+        "q": "Why are chip designers looking at analog computing?",
+        "a": "The outlet gives data centres' endless hunger for power as the reason, since low-power analog looks attractive for tasks once handled by GPUs."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Start here: what AI is"
+      },
+      {
+        "path": "/labs",
+        "label": "AI Labs: learn AI step by step"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Mythic AI prévoit lancer en 2027 Vanguard, une puce analogique pour centres de données",
+    "news": "Selon IEEE Spectrum, le fabricant de puces Mythic AI lancera en 2027 Vanguard, un appareil de calcul analogique destiné aux grands modèles de langage dans des centres de données énergivores.",
+    "thirty": [
+      "Mythic AI lancera en 2027 un appareil nommé Vanguard.",
+      "Il calcule en mode analogique, directement dans la mémoire, sans déplacer les données.",
+      "L'appétit des centres de données pour l'électricité pousse les concepteurs vers des puces analogiques à faible consommation."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Selon IEEE Spectrum, Mythic AI lancera Vanguard en 2027, un appareil de traitement de données conçu pour les lourdes charges de travail des grands modèles de langage.",
+        "by": "IEEE Spectrum",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Selon IEEE Spectrum, Mythic, EnCharge AI et d'autres concepteurs de puces explorent l'analogique pour des tâches qui revenaient auparavant aux GPU.",
+        "by": "IEEE Spectrum",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Les performances de Vanguard sur les grands modèles de langage, compte tenu des limites de précision passées de l'analogique.",
+      "L'économie d'énergie que Vanguard permettrait par rapport aux GPU.",
+      "Le prix de Vanguard et l'identité de ses acheteurs."
+    ],
+    "matters": "Selon les sources, les besoins en électricité des centres de données alimentent l'intérêt pour les puces analogiques à faible consommation. Elles ne disent pas ce que cela signifie pour les consommateurs ou pour le Canada.",
+    "timeline": [
+      {
+        "when": "2027",
+        "text": "Mythic AI lancera Vanguard, selon IEEE Spectrum.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Une entreprise appelée Mythic AI prévoit lancer en 2027 un nouvel appareil à puces, Vanguard. [s1] Il est destiné aux grands modèles de langage, le type d'IA derrière les robots conversationnels. [s1]",
+        "La plupart des puces font circuler les données entre la mémoire et un processeur, ce qui coûte du temps et de l'énergie. [s1] Les puces analogiques calculent directement dans la mémoire, ce qui évite cette attente. [s1] Le doute portait sur la précision, et l'élan actuel vient des besoins en électricité des centres de données. [s1]"
+      ],
+      "standard": [
+        "IEEE Spectrum rapporte que le fabricant de puces Mythic AI lancera en 2027 un appareil nommé Vanguard. [s1] Le média le décrit comme un appareil de traitement de données conçu pour les lourdes charges de travail des grands modèles de langage. [s1]",
+        "Il s'agit du seul média dans les reportages fournis; ces informations ne sont donc pas confirmées par d'autres ici. [s1]",
+        "Selon IEEE Spectrum, Vanguard se distingue de la plupart des accélérateurs d'IA parce qu'il effectue des calculs analogiques. [s1] Le média précise que l'IA analogique n'est pas une idée nouvelle. [s1] Elle opère directement dans la mémoire de l'ordinateur, ce qui évite au système de perdre du temps et de l'énergie à attendre que les données circulent entre la mémoire et les puces logiques. [s1]",
+        "Le média indique que Mythic, EnCharge AI et d'autres examinent maintenant l'analogique pour des tâches qui revenaient autrefois aux GPU. [s1] Il en donne la raison: l'appétit sans fin des centres de données pour l'électricité rend l'analogique à faible consommation attrayant. [s1] L'extrait s'interrompt; le texte fourni ne dit donc pas ce qui arrivera si les concepteurs réussissent.",
+        "Les reportages fournis lient ces travaux aux besoins en électricité des centres de données. [s1] Ils ne disent pas quel effet cela aurait sur les coûts, les services ou la consommation d'énergie pour la population, ni rien de précis sur le Canada."
+      ],
+      "expert": [
+        "IEEE Spectrum rapporte que Vanguard, de Mythic AI, attendu en 2027, effectue du calcul analogique pour les charges de travail de LLM. [s1] L'approche est le calcul en mémoire, qui supprime le déplacement des données entre la mémoire et les puces logiques. [s1]",
+        "Selon le média, la faible précision a jusqu'ici empêché l'analogique de traiter les LLM lourds. [s1] Mythic et EnCharge AI font partie des concepteurs qui explorent l'analogique pour des tâches autrefois confiées aux GPU. [s1] L'extrait ne fournit ni essais comparatifs, ni chiffres de consommation, ni spécifications. [s1]"
+      ]
+    },
+    "seoTitle": "Puce analogique Vanguard de Mythic AI",
+    "dek": "Selon IEEE Spectrum, Mythic AI lancera Vanguard, un appareil pour les grands modèles de langage qui calcule en mode analogique. Les besoins en électricité des centres de données attirent les concepteurs vers cette approche.",
+    "metaDescription": "Selon IEEE Spectrum, Mythic AI lancera Vanguard en 2027, une puce analogique pour les grands modèles de langage dans des centres de données énergivores.",
+    "keywords": [
+      "mythic ai",
+      "puce analogique vanguard",
+      "puce ia analogique",
+      "puces grands modèles de langage"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "IEEE Spectrum rapporte que le fabricant de puces Mythic AI lancera en 2027 un appareil nommé Vanguard. [s1] Le média le décrit comme un appareil de traitement de données conçu pour les lourdes charges de travail des grands modèles de langage. [s1]",
+          "Il s'agit du seul média dans les reportages fournis; ces informations ne sont donc pas confirmées par d'autres ici. [s1]"
+        ]
+      },
+      {
+        "kind": "known",
+        "paras": [
+          "Selon IEEE Spectrum, Vanguard se distingue de la plupart des accélérateurs d'IA parce qu'il effectue des calculs analogiques. [s1] Le média précise que l'IA analogique n'est pas une idée nouvelle. [s1] Elle opère directement dans la mémoire de l'ordinateur, ce qui évite au système de perdre du temps et de l'énergie à attendre que les données circulent entre la mémoire et les puces logiques. [s1]",
+          "Le média indique que Mythic, EnCharge AI et d'autres examinent maintenant l'analogique pour des tâches qui revenaient autrefois aux GPU. [s1] Il en donne la raison: l'appétit sans fin des centres de données pour l'électricité rend l'analogique à faible consommation attrayant. [s1] L'extrait s'interrompt; le texte fourni ne dit donc pas ce qui arrivera si les concepteurs réussissent."
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les reportages fournis lient ces travaux aux besoins en électricité des centres de données. [s1] Ils ne disent pas quel effet cela aurait sur les coûts, les services ou la consommation d'énergie pour la population, ni rien de précis sur le Canada."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quand Mythic AI lancera-t-elle Vanguard?",
+        "a": "Selon IEEE Spectrum, Mythic AI lancera Vanguard en 2027. Il s'agit du seul média des reportages fournis, donc ces informations ne sont pas confirmées par d'autres sources ici."
+      },
+      {
+        "q": "En quoi Vanguard se distingue-t-il de la plupart des accélérateurs d'IA?",
+        "a": "Selon IEEE Spectrum, Vanguard effectue des calculs analogiques directement dans la mémoire de l'ordinateur, ce qui évite de perdre du temps et de l'énergie à déplacer les données entre la mémoire et les puces logiques."
+      },
+      {
+        "q": "Pourquoi les concepteurs de puces s'intéressent-ils au calcul analogique?",
+        "a": "Le média invoque l'appétit sans fin des centres de données pour l'électricité, car l'analogique à faible consommation paraît attrayant pour des tâches autrefois confiées aux GPU."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/start-here",
+        "label": "Commencer ici : ce qu'est l'IA"
+      },
+      {
+        "path": "/labs",
+        "label": "Labos IA : apprendre l'IA pas à pas"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 191,
+    "fr": 218
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-26T15:05:57.170Z",
+      "verdict": "done",
+      "notes": [
+        "224 words",
+        "news → known → matters"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-26T15:06:06.920Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to IEEE Spectrum's wording (\"for data to move between memory and logic chips…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to IEEE Spectrum's wording (\"wearables and autonomous vehicles where fast low power inference…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+        "trimmed 1 sentence(s) that still failed:",
+        "cut: \"IEEE Spectrum says researchers have studied analog for edge devices such as wearables and autonomous vehicles, where fas\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-26T15:06:12.178Z",
+      "verdict": "pass",
+      "notes": [
+        "The headline states Mythic AI's 2027 launch plan without attribution. The launch is a forward-looking claim from one outlet, so consider 'Mythic AI plans..., IEEE Spectrum reports' or a similar attribution in the headline.",
+        "The plain-language line 'Most chips move data back and forth between memory and a processor' is a general claim the excerpt does not make. Attribute it to the outlet or cut it.",
+        "The 'news' paragraph notes that IEEE Spectrum is the only outlet in the supplied reporting. Keep that caveat in any shortened version, and note that the excerpt is cut off."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-26T15:06:24.642Z",
+      "verdict": "pass",
+      "notes": [
+        "218 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-26T15:06:32.047Z",
+      "verdict": "done",
+      "notes": [
+        "en: Mythic AI Vanguard analog chip for data centres (47)",
+        "fr: Puce analogique Vanguard de Mythic AI (37)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-26T15:06:36.378Z",
+      "verdict": "done",
+      "notes": [
+        "format: explainer",
+        "cover: night/circuit \"Vanguard\""
+      ]
+    }
+  ]
+}

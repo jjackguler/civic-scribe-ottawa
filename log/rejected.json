@@ -1,5 +1,23 @@
 [
   {
+    "id": "li6awj",
+    "at": "2026-12-26T15:07:15.438Z",
+    "stage": "copy",
+    "headline": "BABA Launches HappyShrimp 2.0 AI Music Generator",
+    "reasons": [
+      "Paragraph 3 of \"known\" has no [sN] source marker.",
+      "Paragraph 2 of \"matters\" has no [sN] source marker.",
+      "Too close to gurufocus.com's wording (\"released version 2 0 of happyshrimp its ai music…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to The Decoder's wording (\"released happyshrimp 2 0 an ai music model that…\") in \"news\": say it in our own words, or quote and attribute it.",
+      "Too close to wpnews's wording (\"assign verses choruses and harmonies through natural language instructions…\") in \"article.known\": say it in our own words, or quote and attribute it.",
+      "Too close to geekiki.com's wording (\"the model launched in china on pc web and…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "Too close to mlq.ai's wording (\"outside china the model can be tried free at…\") in \"matters\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to gurufocus.com's wording (\"released version 2 0 of happyshrimp its ai music…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to The Decoder's wording (\"mimics singing voices from reference recordings and generates songs…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "11idx2w",
     "at": "2026-12-26T14:06:16.078Z",
     "stage": "standards",
