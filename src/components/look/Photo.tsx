@@ -1,17 +1,17 @@
 /**
- * A real photo beside every story. Newer stories bring their own (scripts/newsroom/photo.ts);
- * the others get one from our library, picked from our licensed topic library by the story's
- * own words (topic-images.ts), never a publisher's photo, never a recognisable person.
- * WebP at two sizes, so a phone downloads 5 to 100 KB.
+ * The picture beside a story: its own photo when one shows the story's subject (scripts/newsroom/photo.ts)
+ * or a picture made for it, else one of our still lifes (topic-images.ts). Never a stock photo that a
+ * reader could take for the event, never a publisher's photo, never a recognisable person.
+ * WebP at two sizes, so a phone downloads 5 to 40 KB.
  */
 import { useLocale } from "@/lib/locale-context";
 import type { NewsroomSummary } from "@/lib/newsroom-types";
 import { deskOfSummary } from "@/lib/desks";
-import { artImage, imageAlt, isOurs, OURS_CREDIT, topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
+import { artImage, imageAlt, OURS_CREDIT, photoCaption, photoOf, topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
 
 export function photoFor(s: Pick<NewsroomSummary, "id" | "topic" | "cover"> & { en: { headline: string; dek?: string; news?: string } }, taken?: Set<string>): TopicImage {
   if (s.cover?.art) return artImage(s.id, s.cover.art);
-  const image = topicImageFor(s.en.headline, `${s.en.dek ?? ""} ${s.en.news ?? ""}`, deskOfSummary(s), taken);
+  const image = topicImageFor(s.en.headline, `${s.en.dek ?? ""} ${s.en.news ?? ""}`, deskOfSummary(s), taken, s.cover?.scene);
   taken?.add(image.id);
   return image;
 }
@@ -35,15 +35,16 @@ export function Photo({ image, sizes = "(max-width: 900px) 100vw, 50vw", eager =
   );
 }
 
-/** Photographer and licence, linked, as the licences ask; or that we made it. */
+/** What a photo shows, its photographer and licence, linked, as the licences ask; or that we made the picture. */
 export function PhotoCredit({ image, className = "" }: { image: TopicImage; className?: string }) {
   const { locale } = useLocale();
-  if (isOurs(image)) return <p className={`lk-cred ${className}`}>{OURS_CREDIT[locale]}</p>;
+  const a = photoOf(image);
+  if (!a) return <p className={`lk-cred ${className}`}>{OURS_CREDIT[locale]}</p>;
   return (
     <p className={`lk-cred ${className}`}>
-      {locale === "fr" ? "Photo d'illustration : " : "Illustrative photo: "}
-      <a href={image.page} target="_blank" rel="noopener noreferrer">{image.author}</a>,{" "}
-      <a href={image.licenseUrl} target="_blank" rel="noopener noreferrer license">{image.license}</a>
+      {photoCaption(a, locale)}{" "}
+      <a href={a.page} target="_blank" rel="noopener noreferrer">{a.author}</a>,{" "}
+      <a href={a.licenseUrl} target="_blank" rel="noopener noreferrer license">{a.license}</a>
     </p>
   );
 }

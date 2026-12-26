@@ -1,19 +1,22 @@
 /**
- * A real photo for the story, or none (owner, 26 Dec 2026: the drawn icon pictures "failed").
+ * A real photo of the story's own subject, or none. Owner, 26 Dec 2026, on a photo of a Toronto
+ * building beside a story about OpenAI's Toronto office: "This photo is misleading! Never!"
  *
- * The page designer names what a camera could see in this story (a place, a building, an object).
- * We look for it on Wikimedia Commons, keep only files whose licence lets a site with advertising
- * use them, sharp and wide enough for the page, never one we have used before. Then a model looks
- * at the few that are left and picks the one that fits, or none. A story without a good photo keeps
- * a photo from our own small library (src/lib/topic-images.ts): never a weak one, never a drawing
- * from a kit.
+ * The page designer names the one thing the story is about, when a camera can see it: a product,
+ * a machine, a spacecraft, a building. Most stories have none. We look for it on Wikimedia Commons
+ * and keep only files whose own title or description names that thing, whose licence lets a site with
+ * advertising use them, sharp and wide enough, never one we have used before. Then a model looks at
+ * the few that are left and must confirm that the photo shows that very thing. The caption says what
+ * it shows. Every other story gets one of our own illustrations (src/lib/topic-images.ts), which
+ * nobody can take for a photo of the event.
  *
  * Free: the search and the files cost nothing. The look costs about one short model call.
  */
 import type { StoryArt } from "../../src/lib/newsroom-types";
 import type { Models } from "./models";
 
-export type PhotoOrder = { search: string[]; shows: string };
+/** `subject`: the thing itself, by the name the article gives it. */
+export type PhotoOrder = { search: string[]; subject: string };
 export type Candidate = { page: string; title: string; about: string; author: string; license: string; licenseUrl: string; width: number; height: number; quality: boolean; thumb: (w: number) => string };
 export type Found = { art: Omit<StoryArt, "file" | "small">; big: Uint8Array; small: Uint8Array };
 
@@ -32,15 +35,25 @@ const plain = (html: string) => html.replace(/<[^>]*>/g, " ").replace(/&amp;/g, 
 /** What we never put beside a story, whatever the licence says (family-safe rule; no identifiable people). */
 const NEVER = /\b(nude|nudity|naked|topless|erotic\w*|sex\w*|lingerie|bikini|swimsuit|fetish|corpse|dead|execution|gore|swastika|portrait|headshot|selfie|girl|boy|child|children|baby|model posing)\b/i;
 
-export function readOrder(raw: unknown): PhotoOrder | null {
-  const r = raw as { search?: unknown; shows?: unknown } | null;
+/** The words that name a thing: "Waymo Jaguar I-Pace" gives waymo, jaguar, i-pace. */
+const LOOSE = new Set("the and for with new its our les des une aux office offices building headquarters company data center centre system product model service".split(" "));
+const nameWords = (s: string) => plain(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9-]+/).filter(w => w.length > 1 && !LOOSE.has(w));
+/** Every word of the name stands in the text. */
+export const names = (text: string, subject: string) => { const have = new Set(nameWords(text)), want = nameWords(subject); return want.length > 0 && want.every(w => have.has(w)); };
+/** A city, a province or a country is where a story happens, never what a photo beside it may stand for. */
+const PLACE = /^(toronto|ottawa|montr[eé]al|vancouver|calgary|edmonton|winnipeg|halifax|waterloo|qu[eé]bec|ontario|alberta|british columbia|saskatchewan|manitoba|canada|san francisco|silicon valley|california|new york|washington|london|paris|brussels|berlin|beijing|shanghai|tokyo|seoul|taipei|india|china|europe|the? ?(united states|united kingdom)|u\.?s\.?a?|u\.?k\.?)( (skyline|downtown|city|street|streets|centre|center|financial district|office|offices))*$/i;
+
+/** The designer's order, only when the article itself names the subject and it is a thing, not a town. */
+export function readOrder(raw: unknown, article: string): PhotoOrder | null {
+  const r = raw as { search?: unknown; subject?: unknown } | null;
   if (!r || typeof r !== "object" || !Array.isArray(r.search)) return null;
   const search = r.search.filter((x): x is string => typeof x === "string").map(x => x.replace(/["|:\\]/g, " ").replace(/\s+/g, " ").trim().slice(0, 60)).filter(x => x.length > 2).slice(0, 3);
-  return search.length ? { search, shows: typeof r.shows === "string" ? r.shows.slice(0, 200) : "" } : null;
+  const subject = typeof r.subject === "string" ? r.subject.replace(/\s+/g, " ").trim().slice(0, 80) : "";
+  return search.length && subject && !PLACE.test(subject) && names(article, subject) ? { search, subject } : null;
 }
 
-/** Keep the files we may use and would want to: right licence, landscape, large, no restriction noted. */
-export function usable(pages: unknown[], used: Set<string>): Candidate[] {
+/** Keep the files we may use and that say they show the subject: right licence, landscape, large, no restriction noted. */
+export function usable(pages: unknown[], used: Set<string>, subject: string): Candidate[] {
   const out: Candidate[] = [];
   for (const p of pages as { title?: string; index?: number; imageinfo?: { width?: number; height?: number; mime?: string; thumburl?: string; descriptionurl?: string; extmetadata?: Record<string, { value?: unknown }> }[] }[]) {
     const i = p.imageinfo?.[0], x = i?.extmetadata ?? {}, v = (k: string) => plain(String(x[k]?.value ?? ""));
@@ -53,7 +66,7 @@ export function usable(pages: unknown[], used: Set<string>): Candidate[] {
     const ratio = i.width / i.height;
     if (used.has(page) || !licenseOk(license) || v("Restrictions") || i.width < 1600 || ratio < 1.25 || ratio > 2.4) continue;
     if (!author && !/^(cc0|public domain)/i.test(license)) continue;
-    if (NEVER.test(`${title} ${about}`)) continue;
+    if (NEVER.test(`${title} ${about}`) || !names(`${title} ${about}`, subject)) continue;
     const base = `${url.origin}${url.pathname}`;
     out.push({ page, title, about, author: author || "Wikimedia Commons", license, licenseUrl: safeLicense(v("LicenseUrl")), width: i.width, height: i.height, quality: /quality|featured|valued/.test(v("Assessments")), thumb: w => base.replace(/\/\d+px-/, `/${w}px-`) });
   }
@@ -80,37 +93,36 @@ async function search(words: string, assessed: boolean, transport: typeof fetch)
   return (body?.query?.pages ?? []).sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 }
 
-const LOOK = `You are the photo editor at AI Broadsheet, a news site read by families. You see numbered photos and one story. Pick the ONE photo a good newspaper would print beside this story, or none.
+const LOOK = `You are the photo editor at AI Broadsheet, a news site read by families. One rule comes before all others: a photo beside our story must never mislead. You see numbered photos, one story and its subject. Pick the ONE photo that shows that very subject, or none.
 Pick a photo only if all of this is true:
-- A reader sees at once what it has to do with the story. A loose mood picture is a no.
-- It is sharp, well lit, well composed and looks like today.
-- No person can be recognised in it. No nudity, violence, accident or anything sexual or upsetting.
-- No sign, logo or product of a company that is not in the story.
-- It cannot be mistaken for something it is not: a photo of another office, product or event that a reader would take for the one in the story is a no.
-Be strict: "none" is a good answer and a weak photo is not.
-Return {"pick": the number, or 0 for none, "why": a few words, "alt_en": what the photo shows, at most 15 words, naming the place when the description gives it, "alt_fr": the same in Canadian French}.`;
+- It shows the subject itself: the same product, machine, spacecraft or building, not another one like it, not an older version, not the town or the kind of place. The photo's own title or description says so.
+- A reader who sees only the photo and the headline would believe nothing false: not that this is the new office, the new product or the event when it is not.
+- It is sharp, well lit and well composed. No person can be recognised. Nothing violent, sexual or upsetting.
+"None" is the usual answer. If you hesitate, answer none.
+Return {"pick": the number, or 0 for none, "same": true only if it is the very subject and not something like it, "why": a few words, "shows_en": what the photo shows, at most 18 words, with its name, and the place and year when the description gives them, "shows_fr": the same in Canadian French}.`;
 
 export async function findPhoto(m: Models, story: { id: string; headline: string; news: string }, order: PhotoOrder, used: Set<string>, transport: typeof fetch = fetch): Promise<{ found: Found | null; note: string }> {
   const seen = new Set<string>(), list: Candidate[] = [];
   for (const assessed of [true, false]) {
     for (const words of order.search) {
       if (list.length >= MAX_LOOK) break;
-      for (const c of usable(await search(words, assessed, transport), used)) if (!seen.has(c.page) && list.length < MAX_LOOK * 2) { seen.add(c.page); list.push(c); }
+      for (const c of usable(await search(words, assessed, transport), used, order.subject)) if (!seen.has(c.page) && list.length < MAX_LOOK * 2) { seen.add(c.page); list.push(c); }
     }
   }
-  if (!list.length) return { found: null, note: `photo: nothing usable on Commons for "${order.search.join('", "')}"` };
+  if (!list.length) return { found: null, note: `photo: no usable file on Commons names ${order.subject}` };
   const look = [...list.filter(c => c.quality), ...list.filter(c => !c.quality)].slice(0, MAX_LOOK);
   const thumbs = (await Promise.all(look.map(async c => ({ c, img: await jpeg(c.thumb(SMALL), transport) })))).filter((x): x is { c: Candidate; img: Uint8Array } => !!x.img);
   if (!thumbs.length) return { found: null, note: "photo: the files could not be fetched" };
-  const r = await m.json<{ pick?: unknown; why?: unknown; alt_en?: unknown; alt_fr?: unknown }>("designer", "writer", LOOK,
-    JSON.stringify({ story: { headline: story.headline, news: story.news }, wanted: order.shows, photos: thumbs.map((t, i) => ({ number: i + 1, title: t.c.title, description: t.c.about })) }),
+  const r = await m.json<{ pick?: unknown; same?: unknown; why?: unknown; shows_en?: unknown; shows_fr?: unknown }>("designer", "writer", LOOK,
+    JSON.stringify({ story: { headline: story.headline, news: story.news }, subject: order.subject, photos: thumbs.map((t, i) => ({ number: i + 1, title: t.c.title, description: t.c.about })) }),
     { id: story.id, attempt: 1, images: thumbs.map(t => ({ type: "image/jpeg" as const, data: Buffer.from(t.img).toString("base64") })) }, 500);
-  const n = Number(r?.pick), hit = Number.isInteger(n) ? thumbs[n - 1] : undefined;
-  if (!hit) return { found: null, note: `photo: none of ${thumbs.length} fits${r?.why ? ` (${String(r.why).slice(0, 80)})` : ""}` };
+  const n = Number(r?.pick), s = (v: unknown) => (typeof v === "string" ? v.replace(/\s+/g, " ").trim().slice(0, 180) : ""), en = s(r?.shows_en), fr = s(r?.shows_fr);
+  // No plain yes or no caption, no photo: a reader is always told what a photo shows.
+  const hit = r?.same === true && en && fr && Number.isInteger(n) ? thumbs[n - 1] : undefined;
+  if (!hit) return { found: null, note: `photo: none of ${thumbs.length} shows ${order.subject}${r?.why ? ` (${String(r.why).slice(0, 80)})` : ""}` };
   const big = await jpeg(hit.c.thumb(BIG), transport);
   if (!big) return { found: null, note: "photo: the chosen file could not be fetched" };
-  const s = (v: unknown) => (typeof v === "string" && v.trim() ? v.replace(/\s+/g, " ").trim().slice(0, 160) : hit.c.title);
-  return { found: { big, small: hit.img, art: { alt: { en: s(r?.alt_en), fr: s(r?.alt_fr) }, author: hit.c.author, license: hit.c.license, licenseUrl: hit.c.licenseUrl, page: hit.c.page } }, note: `photo: ${hit.c.title.slice(0, 60)} (${hit.c.author}, ${hit.c.license})` };
+  return { found: { big, small: hit.img, art: { alt: { en, fr }, author: hit.c.author, license: hit.c.license, licenseUrl: hit.c.licenseUrl, page: hit.c.page } }, note: `photo: ${hit.c.title.slice(0, 60)} (${hit.c.author}, ${hit.c.license})` };
 }
 
 /** The file, only if it really is a JPEG of a sane size. */

@@ -24,26 +24,25 @@ black-and-white photo. Never two black fields touching.
 | Daily Three | first three questions of the day's quiz (`quiz.server.ts`); /quiz has the other two |
 | We don't know yet | the `unknown` lines of the newest summaries (`openQuestionOf`) |
 | The number | newest covers whose big word is a number (`figureOf`) |
-| Canada, Worth your coffee | older summaries, with photos from `topic-images.ts` |
+| Canada, Worth your coffee | older summaries, with pictures from `topic-images.ts` |
 
 Clippings, followed questions, stamps and "learned this week" stay in the reader's browser
 (`src/lib/look-store.ts`, keys start `aib-`). Nothing is sent.
 
-## Photos
-Every topic photo needs two WebP copies beside the JPEG: `<id>-960.webp` and `<id>-480.webp`
-(`scripts/newsroom/frontpage-test.ts` fails without them). Credit and licence are shown under each photo.
-
 ## A picture for every story (26 Dec 2026)
-A real photo beside every story, or a picture made for that one story. Never a picture put together from a kit of icons:
-the owner saw three and turned them down the same day.
-- **The newsroom's own runs** look for a real photo (`scripts/newsroom/photo.ts`). The page designer names what a camera
-  could see in the story; we search Wikimedia Commons, assessed quality images first; the code keeps CC0, public domain,
-  CC BY and CC BY-SA files at least 1600 pixels wide, landscape, with no restriction noted and not used before. Then a model
-  looks at up to six of them and picks one or none. No recognisable people, no logo of a company outside the story, nothing
-  a reader would take for a place or product it is not. The file and its credit are kept with the story (`cover.art`).
-- **None fits**: the story shows a photo from our library, as before. `NEWSROOM_PHOTOS=off` turns the search off.
-- **A big story** can get an illustration made for it by hand (a 3D scene built in code, one idea, no faces, no logos). The
-  newsroom cannot make these itself. Same field, with an empty licence; the credit then says we made it.
+**Never a misleading photo** (owner's rule). A photo of a Toronto building stood beside a story about OpenAI's Toronto
+office; a reader takes it for the office. "Illustrative photo" in small print does not repair that.
+- **A real photo** runs only when it shows the story's own subject: that product, machine, spacecraft or building. Never
+  something like it, never the town. `scripts/newsroom/photo.ts` holds the line: the article must name the subject, the
+  Commons file must name it too, a model must confirm it is the very thing, and the caption says what it shows. Licences:
+  CC0, public domain, CC BY, CC BY-SA. No recognisable people. `NEWSROOM_PHOTOS=off` turns the search off.
+- **Everything else** gets one of our own still lifes (`src/lib/topic-images.ts`, `public/img/scenes`): one plain object on
+  one colour, a 3D scene made in code, credited "Illustration". The page designer picks it (`cover.scene`); older stories
+  are matched by keyword. Each needs `<id>-960.webp` and `<id>-480.webp` (`scripts/newsroom/frontpage-test.ts`).
+- **A big story** can get an illustration made for it by hand, kept with the story (`cover.art`, empty licence).
+- Never a picture put together from a kit of flat icons: the owner turned that down on 26 Dec too.
+- The 37 stock photos used until 26 Dec 2026 are gone. Beside live stories they showed, among others, a co-working space in
+  Hull for OpenAI's staff, a data centre in India for one in Canada and somebody else's phone for a new phone.
 - Our own film or a hand-made cover still goes first.
 
 ## Off the front page

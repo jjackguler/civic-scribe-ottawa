@@ -147,7 +147,7 @@ async function writeOne(m: Models, store: Store, e: Event): Promise<"published" 
   roles.push(design.note);
 
   const cover = design.value.cover;
-  // The story's own photo, or none: then the site shows one from our library. Never holds up a story.
+  // A photo of the story's own subject, or none: then the site shows an illustration of ours. Never holds up a story.
   if (!DRY && design.value.photo && env("NEWSROOM_PHOTOS") !== "off" && !m.failure) {
     const { found, note } = await findPhoto(m, { id: e.id, headline: copy.value.headline, news: copy.value.news }, design.value.photo, store.photosUsed());
     if (found) cover.art = { ...(await store.savePhoto(e.id, found.big, found.small)), ...found.art };

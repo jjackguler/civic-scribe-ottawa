@@ -20,7 +20,7 @@ import { DailyThree } from "@/components/look/DailyThree";
 import { OpenQuestionsList } from "@/components/look/OpenQuestions";
 import { figureOf } from "@/components/look/BigNumber";
 import type { DailyQuiz } from "@/lib/youth-core";
-import { creditLine, imageAlt, isOurs, topicPhotoUrl } from "@/lib/topic-images";
+import { creditLine, imageAlt, photoOf, topicPhotoUrl } from "@/lib/topic-images";
 import { placesIn } from "@/lib/places";
 
 /** The first letter hangs over three lines. */
@@ -84,7 +84,7 @@ export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }
   };
   const image = photoFor(s);
   const cover = coverOf(s.id, locale, words) ?? (composes(s) ? autoCover(s, locale, words) : null)
-    ?? cutCover(s, locale, { src: topicPhotoUrl(image, 960), alt: imageAlt(image, locale), whole: isOurs(image) }, creditLine(image, locale), words);
+    ?? cutCover(s, locale, { src: topicPhotoUrl(image, 960), alt: imageAlt(image, locale), whole: !photoOf(image) }, creditLine(image, locale), words);
   const html = coverHtml(cover), markup = useMarkup(html);
   useEffect(() => {
     const el = ref.current;

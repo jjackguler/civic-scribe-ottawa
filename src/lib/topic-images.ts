@@ -1,16 +1,14 @@
 /**
- * Topic photos for the 88 seconds reel (owner, 19 Dec 2026: "88 seconds looks bland, no images;
- * use real images or realistic topic images, never people").
+ * The picture beside a story. Owner, 26 Dec 2026, on a photo of a Toronto building beside a story
+ * about OpenAI's Toronto office: "This photo is misleading! Never!" So a real photo runs only when it
+ * shows the story's own subject (scripts/newsroom/photo.ts checks that) and its caption says what it is.
+ * Every other story gets one of the still lifes below: we made them in code as 3D scenes, each stands
+ * for a subject, and nobody can take one for a photo of the event. The 37 stock photos that were here
+ * until that day are gone: a co-working space in Hull stood beside a story about OpenAI's staff, and a
+ * data centre in India beside one about data centres in Canada.
  *
- * A small library of real photographs from Wikimedia Commons, each free to reuse under the
- * licence named here (CC0, public domain, CC BY or CC BY-SA), cropped to 16:9 and served from
- * /img/topics/<id>.jpg. None shows an identifiable person. A slide with no video of ours and no
- * publisher photo we may use gets the photo whose keywords best match its headline and text,
- * else its desk's default; the credit line under the picture names the photographer and licence.
- *
- * To add a photo: pick one with no people on Commons, save it as 1280x720 JPEG in
- * public/img/topics/, with WebP copies 960 and 480 pixels wide beside it (<id>-960.webp,
- * <id>-480.webp), and add an entry below with its exact credit.
+ * To add one: a 3D scene of one plain object on one colour, no faces, no logos, no lettering, saved as
+ * public/img/scenes/<id>-960.webp and <id>-480.webp, and an entry here.
  *
  * Pure module: safe on the server and in the browser.
  */
@@ -21,358 +19,68 @@ export type TopicImage = {
   id: string;
   /** Matched against the headline and text, case-insensitive, on word starts. */
   words: string[];
-  /** Short description of the picture, for screen readers. */
-  alt: string;
-  /** The photographer or author, as Commons gives it. */
-  author: string;
-  license: string;
-  licenseUrl: string;
-  /** The file's page on Wikimedia Commons. */
-  page: string;
+  /** What the picture shows, for screen readers and photo captions. */
+  alt: { en: string; fr: string };
   /** The story's own photo or picture, kept in the newsroom's store. */
   art?: StoryArt;
 };
 
-/** The story's own photo, in the place of one from the library. */
-export const artImage = (id: string, a: StoryArt): TopicImage => ({ id: `art-${id}`, words: [], alt: a.alt.en, author: a.author, license: a.license, licenseUrl: a.licenseUrl, page: a.page, art: a });
-export const imageAlt = (t: TopicImage, locale: "en" | "fr") => t.art?.alt[locale] ?? t.alt;
-/** A picture we made for the story, not a photo. */
-export const isOurs = (t: TopicImage) => !!t.art && !t.license;
-export const OURS_CREDIT = { en: "Picture: AI Broadsheet, made in code with the help of AI", fr: "Image : AI Broadsheet, réalisée en code avec l'aide de l'IA" } as const;
-/** The credit as one line of text, where it can't carry links. */
-export const creditLine = (t: TopicImage, locale: "en" | "fr") => (isOurs(t) ? OURS_CREDIT[locale] : `${locale === "fr" ? "Photo d'illustration :" : "Illustrative photo:"} ${t.author}, ${t.license}`);
+/** The story's own photo or picture, in the place of one from the library. */
+export const artImage = (id: string, a: StoryArt): TopicImage => ({ id: `art-${id}`, words: [], alt: a.alt, art: a });
+export const imageAlt = (t: TopicImage, locale: "en" | "fr") => t.alt[locale];
+/** A real photo, with its credit. Everything else is an illustration of ours. */
+export const photoOf = (t: TopicImage): StoryArt | null => (t.art?.license ? t.art : null);
+export const OURS_CREDIT = { en: "Illustration: AI Broadsheet, made in code with the help of AI", fr: "Illustration : AI Broadsheet, réalisée en code avec l'aide de l'IA" } as const;
+/** A photo's caption says what it shows, so nobody has to guess. */
+export const photoCaption = (a: StoryArt, locale: "en" | "fr") => `${locale === "fr" ? "Photo :" : "Photo:"} ${a.alt[locale].replace(/\.$/, "")}.`;
+/** Caption and credit as one line of text, where it can't carry links. */
+export const creditLine = (t: TopicImage, locale: "en" | "fr") => { const a = photoOf(t); return a ? `${photoCaption(a, locale)} ${a.author}, ${a.license}` : OURS_CREDIT[locale]; };
 
-const C = (file: string) => `https://commons.wikimedia.org/wiki/File:${file}`;
-const BY2 = ["CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/"] as const;
-const BY3 = ["CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/"] as const;
-const BY4 = ["CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"] as const;
-const SA2 = ["CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/"] as const;
-const SA3 = ["CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/"] as const;
-const SA4 = ["CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"] as const;
-const CC0 = ["CC0", "https://creativecommons.org/publicdomain/zero/1.0/"] as const;
-const PD = ["Public domain", "https://commons.wikimedia.org/wiki/Commons:Licensing"] as const;
-
-const img = (
-  id: string,
-  words: string,
-  alt: string,
-  author: string,
-  [license, licenseUrl]: readonly [string, string],
-  file: string,
-): TopicImage => ({ id, words: words.split(","), alt, author, license, licenseUrl, page: C(file) });
+const scene = (id: string, words: string, en: string, fr: string): TopicImage => ({ id, words: words.split(","), alt: { en, fr } });
 
 /** Order matters on ties: earlier, more specific entries win. */
 export const TOPIC_IMAGES: TopicImage[] = [
-  img(
-    "parliament",
-    "parliament,ottawa,federal,minister,ministry,government of canada,house of commons,senate",
-    "The Centre Block of Parliament Hill in Ottawa",
-    "Wladyslaw",
-    SA3,
-    "Ottawa_-_ON_-_Parlamentsgebäude_(Centre_Block).jpg",
-  ),
-  img(
-    "toronto",
-    "toronto,ontario,waterloo,vector institute",
-    "Toronto skyline at sunset",
-    "Jchmrt",
-    SA4,
-    "Sunset_Toronto_Skyline_Panorama_from_Snake_Island.jpg",
-  ),
-  img(
-    "montreal",
-    "montreal,montréal,quebec,québec,mila",
-    "Montreal at night",
-    "Paolostefano1412",
-    SA3,
-    "Montreal_night_view.jpg",
-  ),
-  img(
-    "eu",
-    "european,europe,eu,brussels,ai act,commission",
-    "The Berlaymont building in Brussels, seat of the European Commission",
-    "EmDee",
-    SA4,
-    "Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
-  ),
-  img(
-    "law",
-    "court,lawsuit,rules,policy,policies,regulation,regulations,guidelines,sue,sued,judge,ruling,settle,settlement,ftc,regulator,fine,fined,law,legal,copyright",
-    "A judge's gavel",
-    "Blogtrepreneur",
-    BY2,
-    "Legal_Gavel_(27571702173).jpg",
-  ),
-  img(
-    "car",
-    "self-driving,driverless,autonomous vehicle,robotaxi,waymo,tesla,zoox,car,cars,vehicle",
-    "A Waymo self-driving car in San Francisco",
-    "Dllu",
-    BY4,
-    "Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg",
-  ),
-  img(
-    "drone",
-    "drone,drones,uav,quadcopter",
-    "A small drone in flight",
-    "Iswoar",
-    SA4,
-    "A_drone_DJI_Mavic_2_Pro_flying.jpg",
-  ),
-  img(
-    "humanoid",
-    "humanoid,humanoids,figure ai,optimus,unitree,1x,household robot,home robot",
-    "A small humanoid robot",
-    "Kartverket",
-    BY2,
-    "UBTECH_Alpha_1PRO_Humanoid_Robot_-_hack4no_2016.jpg",
-  ),
-  img(
-    "factory",
-    "factory,factories,manufactur*,industrial,assembly,warehouse,logistics,robot arm,robotic arm,automation",
-    "Industrial robot arms on an assembly line",
-    "Mixabest",
-    SA3,
-    "KUKA_Industrial_Robots_IR.jpg",
-  ),
-  img(
-    "toyrobot",
-    "toy,toys,kids,children,child,teen,teens,minor,minors,parent,parents",
-    "A hydraulic toy robot arm",
-    "Scoid",
-    SA4,
-    "Side_view_of_a_hydraulic_toy_robot_arm.jpg",
-  ),
-  img(
-    "classroom",
-    "school,schools,student,students,classroom,teacher,teachers,education,university,universities,college,campus",
-    "Rows of empty desks in a lecture hall",
-    "Paul The Writer",
-    CC0,
-    "Rows_of_Desks_in_Lecture_Theatre.jpg",
-  ),
-  img(
-    "mri",
-    "hospital,hospitals,medical,medicine,patient,patients,clinic,radiolog*,scan,cancer,diagnos*",
-    "An MRI scanner in an empty room",
-    "Walter Davies",
-    SA4,
-    "An_MRI_scanner.JPG",
-  ),
-  img(
-    "stethoscope",
-    "health,doctor,doctors,nurse,mental health,therapy,wellbeing",
-    "A stethoscope",
-    "Jacek Halicki",
-    SA4,
-    "2023_Stetoskop.jpg",
-  ),
-  img(
-    "gpu",
-    "nvidia,gpu,gpus,graphics card,amd,cuda,blackwell",
-    "An Nvidia graphics chip on its circuit board",
-    "Diego3336",
-    BY2,
-    "NVidia_G71_GPU.jpg",
-  ),
-  img(
-    "wafer",
-    "chip,chips,semiconductor,semiconductors,tsmc,intel,wafer,foundry,fab",
-    "A silicon wafer catching the light",
-    "Windell Oskay",
-    BY2,
-    "Wafer_-_2.jpg",
-  ),
-  img(
-    "datacentre",
-    "data centre,data center,data centres,data centers,datacenter,compute,computing,server,servers,cloud,supercomputer,stargate",
-    "Rows of server racks in a data centre",
-    "PiDatacenters",
-    SA4,
-    "Racks_Amravati_Data_Center.jpg",
-  ),
-  img(
-    "grid",
-    "energy,power,electricity,grid,utility,utilities,nuclear,gas,megawatt,gigawatt,power bill",
-    "High-voltage power lines at sunset",
-    "Σ64",
-    BY3,
-    "Kashima_Power_Line_05.jpg",
-  ),
-  img(
-    "wind",
-    "climate,emission,emissions,renewable,carbon,green,sustainab*,water",
-    "Wind turbines along a dike",
-    "Denkrahm",
-    BY4,
-    "Afsluitdijk_-_wind_turbines.jpg",
-  ),
-  img(
-    "lock",
-    "security,cyber,cyberattack,hack,hacker,hackers,breach,ransomware,malware,password,scam,scams,fraud,phishing",
-    "A padlock and chain",
-    "Lacz02",
-    SA4,
-    "Padlock_with_chain.jpg",
-  ),
-  img(
-    "cctv",
-    "surveillance,facial recognition,face recognition,biometric,camera,cameras,police,tracking,privacy,spy",
-    "Street surveillance cameras on a pole",
-    "Pseudoautochiria",
-    CC0,
-    "Denny_&_Broad_SPD_Camera.jpg",
-  ),
-  img(
-    "markets",
-    "stock,stocks,shares,market,markets,investor,investors,ipo,valuation,billion,funding,raise,raises,raised,bubble,revenue,earnings",
-    "An electronic stock board",
-    "nappa",
-    BY2,
-    "Electronic_stock_board_in_Yaesu,_Tokyo_2007.jpg",
-  ),
-  img(
-    "library",
-    "book,books,author,authors,publisher,publishers,writer,writers,library,libraries,wikipedia,wikimedia",
-    "Library bookshelves",
-    "Guywelch2000",
-    BY4,
-    "Bookshelves_Suzzallo_Allen_Library_University_of_Washington_Seattle_Washington_2026.jpg",
-  ),
-  img(
-    "newspapers",
-    "news,newspaper,newspapers,journalism,journalist,journalists,media,press,publishing",
-    "A stack of newspapers",
-    "African Studies Centre Leiden",
-    SA4,
-    "ASC_Leiden_-_Library_-_South_African_newspaper_stack_of_Die_Burger_-_2012.jpg",
-  ),
-  img(
-    "studio",
-    "music,musician,musicians,song,songs,singer,suno,udio,spotify,audio,voice,voices,podcast",
-    "A music studio mixing console",
-    "Dayron Villaverde",
-    CC0,
-    "Recording_studio_console_for_DAW_work_(2016-03-23_15.01.29_by_DayronV_@pixabay_1290087).jpg",
-  ),
-  img(
-    "filmcamera",
-    "film,films,movie,movies,hollywood,cinema,video,videos,sora,veo,actor,actors,studio",
-    "A cinema camera on set",
-    "samsebeskazal",
-    SA2,
-    "Filming_The_Knick_130.jpg",
-  ),
-  img(
-    "game",
-    "game,games,gaming,gamer,gamers,xbox,playstation,nintendo,esports",
-    "A video game controller",
-    "Evan-Amos",
-    PD,
-    "Nintendo-Switch-Pro-Controller-FL.jpg",
-  ),
-  img(
-    "earth",
-    "space,satellite,satellites,orbit,nasa,rocket,spacex,weather,earth,forecast",
-    "A satellite orbit around the Earth",
-    "NASA Scientific Visualization Studio",
-    PD,
-    "NISAR_satellite_orbit_(SVS5615_-_2415).jpg",
-  ),
-  img(
-    "math",
-    "math,maths,mathematics,mathematician,proof,proofs,theorem,equation,physics,science,scientist,scientists,research,researchers,study,paper,papers",
-    "Formulas on an old blackboard",
-    "Roman Mager",
-    CC0,
-    "Formulas_on_an_old_blackboard_(Unsplash).jpg",
-  ),
-  img(
-    "phone",
-    "phone,phones,smartphone,iphone,android,app,apps,app store,mobile,siri,alexa",
-    "A hand holding a smartphone",
-    "Elexfedi",
-    SA4,
-    "Fediverse_smartphone_apps_(photo_by_Elena_Rossini).jpg",
-  ),
-  img(
-    "code",
-    "code,coding,coder,developer,developers,programming,programmer,software,open source,open-source,github,codex,claude code,cursor,api",
-    "Code on a screen",
-    "Sai Kiran Anagani",
-    CC0,
-    "CSS_code_on_a_screen_(Unsplash).jpg",
-  ),
-  img(
-    "fiber",
-    "internet,network,networks,broadband,telecom,5g,cable,cables,bandwidth",
-    "Fibre-optic cable bundles",
-    "Syced",
-    CC0,
-    "Fujikura_optic_fiber_at_Science_Museum.jpg",
-  ),
-  img(
-    "office",
-    "job,jobs,work,worker,workers,workplace,employee,employees,employer,hiring,hire,layoff,layoffs,career,careers,office,résumé,resume,recruit",
-    "An empty open-plan office",
-    "Influence Media",
-    BY4,
-    "C4DI_interior_coworking_space_2025.jpg",
-  ),
-  img(
-    "laptop",
-    "laptop,laptops,pc,computer,computers,mac,macbook,windows,copilot,browser,chrome,desktop,agent,agents",
-    "A laptop on a desk",
-    "Jon Konrath",
-    BY2,
-    "Anchorage_laptop_and_cola_on_desk_(41893905942).jpg",
-  ),
-  img(
-    "keyboard",
-    "chatbot,chatbots,chatgpt,gemini,claude,grok,llama,prompt,prompts,search,google",
-    "Close-up of a laptop keyboard",
-    "Bike756",
-    PD,
-    "Close_up_of_IBM_Laptop_Keyboard.JPG",
-  ),
-  img(
-    "circuit",
-    "hardware,device,devices,gadget,gadgets,wearable,glasses,electronics,sensor,sensors",
-    "A green printed circuit board",
-    "Peter Shanks",
-    BY2,
-    "Green_circuit_board_II_(2389301870).jpg",
-  ),
-  img(
-    "city",
-    "city,cities,smart city,urban,municipal,transit",
-    "A city hall lit up at night, seen from the air",
-    "SmartDrones Aarhus",
-    CC0,
-    "Aarhus_City_Hall_illuminated_by_green_lights_in_2021.jpg",
-  ),
-  img(
-    "network",
-    "model,models,neural,openai,anthropic,deepmind,llm,llms,training,benchmark,reasoning,agi,superintelligence",
-    "An illustration of a neural network over a chip",
-    "mikemacmarketing",
-    BY2,
-    "Artificial_Neural_Network_with_Chip.jpg",
-  ),
+  scene("law", "court,courts,lawsuit,lawsuits,sue,sued,sues,judge,judges,ruling,settle,settlement,tribunal,copyright,antitrust,fine,fined,trial,legal",
+    "A yellow balance weighs a white cube against a red ball", "Une balance jaune pèse un cube blanc et une boule rouge"),
+  scene("rules", "parliament,ottawa,federal,minister,ministry,government,government of canada,senate,congress,european,europe,eu,brussels,ai act,commission,rules,policy,policies,regulation,regulations,regulator,guidelines,law,laws,agency,bill",
+    "A rubber stamp above a blank page with one red mark", "Un tampon au-dessus d'une page vide portant une marque rouge"),
+  scene("robot", "robot,robots,robotic,robotics,humanoid,humanoids,self-driving,driverless,robotaxi,waymo,vehicle,vehicles,car,cars,drone,drones,factory,factories,manufactur*,industrial,warehouse,automation",
+    "A yellow mechanical gripper holds an egg", "Une pince mécanique jaune tient un œuf"),
+  scene("health", "health,hospital,hospitals,medical,medicine,patient,patients,clinic,doctor,doctors,nurse,therapy,wellbeing,radiolog*,scan,cancer,diagnos*,gene",
+    "A red stethoscope on a pale table", "Un stéthoscope rouge sur une table claire"),
+  scene("chip", "chip,chips,nvidia,gpu,gpus,amd,cuda,semiconductor,semiconductors,tsmc,intel,wafer,foundry,hardware,device,devices,gadget,gadgets,wearable,electronics,sensor,sensors,quantum,photonics",
+    "A black computer chip stands on brass legs", "Une puce noire debout sur des pattes de laiton"),
+  scene("energy", "data centre,data center,data centres,data centers,energy,power,electricity,grid,utility,utilities,nuclear,megawatt,gigawatt,climate,emission,emissions,carbon,water,cloud,server,servers,supercomputer,compute",
+    "A light bulb glows at the end of a long red cable", "Une ampoule brille au bout d'un long câble rouge"),
+  scene("security", "security,cyber,cyberattack,hack,hacker,hackers,breach,ransomware,malware,password,scam,scams,fraud,phishing,surveillance,facial recognition,biometric,camera,cameras,police,tracking,privacy,spy,safety",
+    "A shut brass padlock with a steel shackle", "Un cadenas de laiton fermé"),
+  scene("money", "stock,stocks,shares,market,markets,investor,investors,ipo,valuation,billion,million,funding,raise,raises,raised,bubble,revenue,earnings,price,prices,buys,acquire,acquires,purchase,deal",
+    "Four stacks of coins, each taller than the last", "Quatre piles de pièces, de plus en plus hautes"),
+  scene("school", "school,schools,student,students,classroom,teacher,teachers,education,university,universities,college,campus,course,kids,children,child,teen,teens,parent,parents,learn,learning",
+    "A giant yellow pencil draws a wavy line", "Un crayon jaune géant trace une ligne ondulée"),
+  scene("culture", "music,musician,musicians,song,songs,singer,suno,udio,spotify,podcast,film,films,movie,movies,hollywood,cinema,video,videos,sora,veo,actor,actors,book,books,author,authors,publisher,publishers,writer,writers,library,news,newspaper,journalism,journalist,journalists,media,game,games,gaming",
+    "A pile of coloured books wears black headphones", "Une pile de livres colorés porte un casque noir"),
+  scene("work", "job,jobs,work,worker,workers,workplace,employee,employees,employer,hiring,hire,layoff,layoffs,career,careers,office,resume,recruit,staff,union,booth,company,companies,business,businesses,firm,firms",
+    "A blue mug beside a blank work badge on a red cord", "Une tasse bleue près d'un badge vierge au bout d'un cordon rouge"),
+  scene("research", "research,researcher,researchers,study,paper,papers,science,scientist,scientists,math,maths,mathematics,proof,theorem,physics,survey,benchmark,experiment,test,tests,finds",
+    "A glass flask of red liquid between two small tubes", "Une fiole de liquide rouge entre deux petites éprouvettes"),
+  scene("code", "code,coding,coder,developer,developers,programming,programmer,software,open source,open-source,github,codex,claude code,cursor,api,language",
+    "One big white keyboard key with a red return arrow", "Une grosse touche blanche avec une flèche de retour rouge"),
+  scene("apps", "phone,phones,smartphone,iphone,android,app,apps,app store,mobile,apple,browser,chrome,windows,laptop,computer,search",
+    "A phone with coloured tiles; one has dropped to the floor", "Un téléphone aux tuiles colorées, dont une est tombée"),
+  scene("agent", "agent,agents,assistant,assistants,copilot,autonomous,automate,automates,task,tasks",
+    "A white computer mouse with a brass wind-up key", "Une souris blanche avec une clé de remontage en laiton"),
+  scene("chat", "chatbot,chatbots,chatgpt,gemini,claude,grok,voice,voices,talk,talking,talks,siri,alexa,conversation,companion,friend,prompt,prompts",
+    "Two tin cans joined by a string, a toy telephone", "Deux boîtes de conserve reliées par une ficelle, un téléphone pour jouer"),
+  scene("model", "model,models,neural,openai,anthropic,deepmind,llm,llms,training,reasoning,agi,superintelligence,llama,qwen",
+    "A tall, slightly crooked tower of coloured blocks", "Une haute tour de cubes colorés, un peu de travers"),
 ];
 
 /** Each desk's picture when nothing in the text matches. */
-const DESK_DEFAULT: Record<DeskId, string> = {
-  canada: "parliament",
-  ai: "network",
-  robotics: "factory",
-  tech: "circuit",
-  people: "office",
-};
+const DESK_DEFAULT: Record<DeskId, string> = { canada: "rules", ai: "model", robotics: "robot", tech: "chip", people: "work" };
 
-export const topicImageUrl = (t: TopicImage) => `/img/topics/${t.id}.jpg`;
-/** The same photo as WebP, 960 or 480 pixels wide: 5 to 100 KB instead of up to 255 KB. */
-export const topicPhotoUrl = (t: TopicImage, width: 960 | 480) => (t.art ? `${NEWSROOM_RAW}/${(width === 960 ? t.art.file : t.art.small).replace(/^\/+/, "")}` : `/img/topics/${t.id}-${width}.webp`);
+/** WebP, 960 or 480 pixels wide. */
+export const topicPhotoUrl = (t: TopicImage, width: 960 | 480) => (t.art ? `${NEWSROOM_RAW}/${(width === 960 ? t.art.file : t.art.small).replace(/^\/+/, "")}` : `/img/scenes/${t.id}-${width}.webp`);
 
 const norm = (s: string) =>
   ` ${s
@@ -382,15 +90,19 @@ const norm = (s: string) =>
     .replace(/[^a-z0-9-]+/g, " ")} `;
 
 /**
- * The best photo for a story: the most keyword hits in the headline (counted double) and text,
- * skipping photos already used in the same reel (`taken`) while another one still fits.
+ * The picture that fits a story best: the most keyword hits in the headline (counted double) and text,
+ * skipping pictures already used in the same reel (`taken`) while another one still fits.
  */
 export function topicImageFor(
   headline: string,
   text: string,
   desk: DeskId,
   taken: Set<string> = new Set(),
+  /** The page designer's own pick for this story. */
+  pick?: string,
 ): TopicImage {
+  const chosen = pick && !taken.has(pick) ? TOPIC_IMAGES.find((x) => x.id === pick) : undefined;
+  if (chosen) return chosen;
   const h = norm(headline);
   const t = norm(text);
   const hits = (hay: string, w: string) => {
@@ -410,8 +122,8 @@ export function topicImageFor(
   }
   if (best) return best;
   const byId = (id: string) => TOPIC_IMAGES.find((x) => x.id === id)!;
-  const fallback = byId(DESK_DEFAULT[desk] ?? "network");
+  const fallback = byId(DESK_DEFAULT[desk] ?? "model");
   if (!taken.has(fallback.id)) return fallback;
-  // Every keyword match and the desk default are used: any photo not yet in the reel.
+  // Every keyword match and the desk default are used: any picture not yet in the reel.
   return TOPIC_IMAGES.find((x) => !taken.has(x.id)) ?? fallback;
 }

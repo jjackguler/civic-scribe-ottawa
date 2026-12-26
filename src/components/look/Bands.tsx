@@ -83,7 +83,7 @@ export function MoreSummaries({ items }: { items: NewsroomSummary[] }) {
   );
 }
 
-const ARM = TOPIC_IMAGES.find(x => x.id === "toyrobot")!;
+const PENCIL = TOPIC_IMAGES.find(x => x.id === "school")!;
 
 export function LabAndLetter() {
   const { locale } = useLocale();
@@ -92,14 +92,14 @@ export function LabAndLetter() {
     <section className="lk-band lk-wrap lk-two">
       <div className="lk-lab">
         <Link to="/labs/young">
-          <div className="lk-ph"><Photo image={ARM} sizes="(max-width: 900px) 100vw, 300px" /></div>
+          <div className="lk-ph"><Photo image={PENCIL} sizes="(max-width: 900px) 100vw, 300px" /></div>
           <div className="lk-tx">
             <h2 className="lk-h">{fr ? "Young Lab : comment marche l'IA? Jouez et voyez" : "Young Lab: how does AI work? Play and find out"}</h2>
             <p>{fr ? "Des jeux gratuits pour les 8 à 17 ans. Sans compte." : "Free games for ages 8 to 17. No account."}</p>
             <span className="lk-btn">{fr ? "Ouvrir le labo" : "Open the lab"}</span>
           </div>
         </Link>
-        <PhotoCredit image={ARM} />
+        <PhotoCredit image={PENCIL} />
       </div>
       <Link className="lk-nl" to="/newsletter">
         <div className="lk-tx">

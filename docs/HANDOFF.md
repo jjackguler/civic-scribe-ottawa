@@ -21,8 +21,9 @@ directives file, morning Canadian AI Brief, Output watch issue).
   second, details, the other side, what happens next, 200 to 400 words (`SectionKind` in `newsroom-types.ts`, `SHAPE` in
   `roles.ts`). Stories from before keep "What we know, and what we don't".
 - Labels follow: "Announced by" instead of "Reported by" when every source is official, and the note under the story says so.
-- Pictures: a licensed real photo found for the story, else one from the library: "A picture for every story" in
-  `docs/look.md`. No image model. Looking at the photos is one extra call per published story, inside the run's own limits.
+- Pictures: never a misleading photo (owner's rule). A real photo only of the story's own subject, else one of our own
+  illustrations: "A picture for every story" in `docs/look.md`. The 37 stock photos are gone. No image model. Looking at
+  photos is one extra call, only for the few stories that order one.
 
 ## The author's page (26 Dec 2026)
 - `/authors`: the invitation to academics, published under their own names. It opened without the editor's book, because
@@ -583,11 +584,8 @@ Spotify or Apple Podcasts yet; the owner does that.
   `media` but not listed: war stories are off the site unless the owner says otherwise.
 - Front page: `SirJackBand` (newest 4 vertical cases) sits under 88 seconds; Sir Jack cases no longer repeat
   in the stage or its side column.
-- 88 seconds: a slide with no video of ours and no rights-cleared publisher photo gets a real topic photo from
-  `src/lib/topic-images.ts` (37 Wikimedia Commons photos, CC0/PD/CC BY/CC BY-SA, no people, 1280x720 in
-  `public/img/topics/`), picked by keywords on the English headline and text, no photo twice in one reel, with an
-  "Illustrative photo: author, licence · Wikimedia Commons" credit. The desk card is only a last fallback now.
-  Wikimedia blocks non-standard thumbnail sizes from bots: download 1280px thumbs, slowly.
+- 88 seconds: a slide with no video of ours got a stock photo from Commons until 26 Dec 2026; now one of our own
+  illustrations (see the 26 Dec section).
 
 ## Standards desk: background passages and one rewrite (28 Nov 2026, merged 19 Dec 2026)
 - The standards desk now gets our background passages (`background`), so a [bN] sentence is no longer failed as

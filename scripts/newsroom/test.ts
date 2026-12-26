@@ -864,27 +864,31 @@ const asyncTests: [string, () => Promise<void>][] = [
     assert.equal(await enrichOfficial(many, { fetch: fake, max: 2 }), 0);
     assert.equal(pages, 2);
   }],
-  ["a story's photo: only licences that fit a site with ads, credited, looked at, never used twice, and none is a fine answer", async () => {
+  ["a story's photo: only of its own subject, only under licences that fit a site with ads, captioned, never used twice", async () => {
     for (const ok of ["CC0", "Public domain", "CC BY 4.0", "CC BY-SA 3.0", "CC BY 3.0 us"]) assert(licenseOk(ok), ok);
     for (const no of ["CC BY-NC 4.0", "CC BY-ND 2.0", "CC BY-NC-SA 3.0", "GFDL", "Fair use", "All rights reserved", ""]) assert(!licenseOk(no), no);
-    assert.equal(readOrder({ search: "toronto" }), null);
-    assert.deepEqual(readOrder({ search: ['Toronto "skyline"', 7, "x"], shows: "the city" }), { search: ["Toronto skyline"], shows: "the city" });
+    const news = "OpenAI will open a Toronto office. Friend sells a pendant. The Perseverance rover drove on Mars.";
+    assert.deepEqual(readOrder({ search: ['Perseverance "rover"', 7, "x"], subject: "Perseverance rover" }, news), { search: ["Perseverance rover"], subject: "Perseverance rover" });
+    // The photo the owner turned down: a town, or a building the story never names, is not its subject.
+    for (const subject of ["Toronto", "Toronto office", "downtown Toronto", "Toronto skyline", "Brookfield Place", "data center", "", "Curiosity rover"]) assert.equal(readOrder({ search: ["toronto"], subject }, news), null, subject);
+    assert.equal(readOrder(null, news), null);
     const file = (n: string, o: { license?: string; width?: number; height?: number; restrictions?: string; about?: string; artist?: string; host?: string } = {}) => ({ title: `File:${n}.jpg`, imageinfo: [{ width: o.width ?? 4000, height: o.height ?? 2500, mime: "image/jpeg", thumburl: `https://${o.host ?? "thumb.wikimedia.org"}/wikipedia/commons/thumb/a/ab/${n}.jpg/1280px-${n}.jpg?utm_source=x`, descriptionurl: `https://commons.wikimedia.org/wiki/File:${n}.jpg`,
-      extmetadata: { LicenseShortName: { value: o.license ?? "CC BY 4.0" }, LicenseUrl: { value: "http://creativecommons.org/licenses/by/4.0" }, Artist: { value: o.artist ?? '<a href="//x">Ana &amp; Co</a>' }, ImageDescription: { value: o.about ?? "A street" }, Restrictions: { value: o.restrictions ?? "" } } }] });
-    const bad = [file("Nc", { license: "CC BY-NC 4.0" }), file("Small", { width: 900 }), file("Tall", { width: 2000, height: 3000 }), file("Marked", { restrictions: "trademarked" }), file("Person", { about: "Portrait of a man" }), file("Nude", { about: "Nude study" }), file("Nobody", { artist: "" }), file("Elsewhere", { host: "example.com" })];
-    assert.deepEqual(usable([...bad, file("Good"), file("Used")], new Set(["https://commons.wikimedia.org/wiki/File:Used.jpg"])).map(c => [c.title, c.author, c.licenseUrl, c.thumb(500)]),
+      extmetadata: { LicenseShortName: { value: o.license ?? "CC BY 4.0" }, LicenseUrl: { value: "http://creativecommons.org/licenses/by/4.0" }, Artist: { value: o.artist ?? '<a href="//x">Ana &amp; Co</a>' }, ImageDescription: { value: o.about ?? "NASA's Perseverance rover on Mars, 2021" }, Restrictions: { value: o.restrictions ?? "" } } }] });
+    const bad = [file("Nc", { license: "CC BY-NC 4.0" }), file("Small", { width: 900 }), file("Tall", { width: 2000, height: 3000 }), file("Marked", { restrictions: "trademarked" }), file("Person", { about: "Portrait of a man, Perseverance rover" }), file("Nude", { about: "Nude study, Perseverance rover" }), file("Nobody", { artist: "" }), file("Elsewhere", { host: "example.com" }), file("Other", { about: "Curiosity rover on Mars" }), file("Loose", { about: "A street in Toronto" })];
+    assert.deepEqual(usable([...bad, file("Good"), file("Used")], new Set(["https://commons.wikimedia.org/wiki/File:Used.jpg"]), "Perseverance rover").map(c => [c.title, c.author, c.licenseUrl, c.thumb(500)]),
       [["Good", "Ana & Co", "https://creativecommons.org/licenses/by/4.0", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Good.jpg/500px-Good.jpg"]]);
     const jpg = new Uint8Array(6000); jpg[0] = 0xff; jpg[1] = 0xd8;
     const asked: string[] = [];
     const web = (async (u: string) => { asked.push(String(u)); return String(u).includes("/w/api.php") ? Response.json({ query: { pages: [...bad, file("One"), file("Two")] } }) : new Response(jpg); }) as typeof fetch;
     const eye = (answer: unknown) => { const seen: CallCtx[] = []; return { seen, m: { ...cannedModels({}), async json(_r: string, _t: string, _s: string, _u: string, ctx: CallCtx) { seen.push(ctx); return answer; } } as unknown as Models }; };
-    const story = { id: "s", headline: "H", news: "N" }, order = { search: ["toronto street"], shows: "" };
-    const yes = eye({ pick: 2, alt_en: "A street in Toronto", alt_fr: "Une rue de Toronto" });
+    const story = { id: "s", headline: "H", news: "N" }, order = { search: ["perseverance rover"], subject: "Perseverance rover" };
+    const good = { pick: 2, same: true, shows_en: "NASA's Perseverance rover on Mars in 2021", shows_fr: "L'astromobile Perseverance de la NASA sur Mars en 2021" };
+    const yes = eye(good);
     const got = await findPhoto(yes.m, story, order, new Set(), web);
     assert.equal(got.found?.art.page, "https://commons.wikimedia.org/wiki/File:Two.jpg");
-    assert.deepEqual([got.found?.art.alt.fr, got.found?.art.license, yes.seen[0].images?.length], ["Une rue de Toronto", "CC BY 4.0", 2]);
+    assert.deepEqual([got.found?.art.alt.fr, got.found?.art.license, yes.seen[0].images?.length], [good.shows_fr, "CC BY 4.0", 2]);
     assert(asked.every(u => /^https:\/\/(commons|thumb)\.wikimedia\.org\//.test(u)));
-    for (const answer of [{ pick: 0, why: "loose" }, { pick: 9 }, null]) assert.equal((await findPhoto(eye(answer).m, story, order, new Set(), web)).found, null);
+    for (const answer of [{ ...good, pick: 0 }, { ...good, pick: 9 }, { ...good, same: false }, { ...good, same: "yes" }, { ...good, shows_fr: "" }, null]) assert.equal((await findPhoto(eye(answer).m, story, order, new Set(), web)).found, null);
     const down = (async () => { throw new Error("ECONNRESET"); }) as typeof fetch;
     assert.equal((await findPhoto(yes.m, story, order, new Set(), down)).found, null, "a dead network never stops a story");
   }],

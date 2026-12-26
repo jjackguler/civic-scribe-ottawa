@@ -16,6 +16,7 @@ import {
   type ArticleFormat, type Cover, type CoverText, type Faq, type RoleName, type RoleNote,
 } from "../../src/lib/newsroom-types";
 import { readOrder, type PhotoOrder } from "./photo";
+import { TOPIC_IMAGES } from "../../src/lib/topic-images";
 import type { Models } from "./models";
 import { alignFrench, markerKeys, mergeRewrite, shapeDraft, toRaw, type Draft, type RawDraft } from "./shape";
 import { copiedSentences, draftFields, factGuard, overlapProblems, splitSentences, styleProblems } from "./guard";
@@ -465,6 +466,7 @@ export async function seoEditor(m: Models, e: Event, en: Draft, fr: Draft, links
 // ── page designer ──────────────────────────────────────────────────────────
 export type Design = { format: ArticleFormat; cover: Cover; illustration: { prompt: string; alt: { en: string; fr: string } } | null; photo: PhotoOrder | null };
 
+const SCENES = TOPIC_IMAGES.map(t => `${t.id} (${t.alt.en.toLowerCase()})`).join("; ");
 const DESIGNER = `You are the page designer at the AI Broadsheet Newsroom. Our summary art is typographic: a house cover with a kicker, one big word or number, and a short line, on a colour from our palette. We never use publishers' photos and never picture real people.
 
 Choose:
@@ -473,9 +475,10 @@ Choose:
 - "motif": one of ${COVER_MOTIFS.join(", ")} (network for agents and connected systems; circuit for chips, power and robots; waves for research, sound and energy; contours for places, Canada and policy; orbit for tools and apps; bars for money and growth; rings for people and health; dots for data; grid for rules and standards; rules for quiet stories).
 - "en" and "fr": {"kicker": 1-3 words, "big": ONE word, name or number copied exactly from the article (at most 14 characters): the strongest one, a figure from the reporting beats a company name, "small": REQUIRED, 4-8 words that finish the thought of the big word, in plain words from the article (e.g. big "40%", small "of Canadian firms now use AI")}.
 A good cover makes a reader understand the story in two seconds: the big word is the subject or the number, the small line says what happened to it.
-- "photo": {"search", "shows"}: a real photo we will look for on Wikimedia Commons. "search": 2 or 3 searches of 1 to 4 plain English words, the most fitting first, each naming something a camera can see that belongs to THIS story: the city or building it happens in, the kind of place it changes, the object it is about (e.g. "Toronto financial district", "data center server racks", "hospital corridor"). Never an idea ("innovation", "artificial intelligence"), never a person, never a company's logo. "shows": one sentence on the photo you hope for.
+- "scene": the illustration that stands beside this story, one of: ${SCENES}. Pick by what the story is about, not by a word in it.
+- "photo": null for most stories. A real photo may only show the story's own subject, never something like it and never the town it happens in. Order one only when the story is about ONE thing a camera can see and that has very likely been photographed before today: a named product already on sale, a machine, a spacecraft, a public building that is itself the subject. A new office, a new model, a study, a deal, a law or a person: null. Then {"subject": its name exactly as the article gives it, "search": 1 to 3 searches of 1 to 4 plain words with that name in them}.
 - "illustration": null, or {"prompt": an abstract idea (shapes, flows, structures; never people, faces, hands, real products, logos or text), "alt_en", "alt_fr"} only for "explainer" or "standard" when an abstract picture would truly help.
-Return {"format", "color", "motif", "en": {...}, "fr": {...}, "photo": {...}, "illustration"}.
+Return {"format", "color", "motif", "en": {...}, "fr": {...}, "scene", "photo", "illustration"}.
 
 ${HOUSE_VOICE}`;
 
@@ -494,7 +497,7 @@ export function fallbackCover(e: Event, en: Draft, fr: Draft): Cover {
 const topicKicker = (t: string, lang: "en" | "fr") => TOPIC_KICKER[t]?.[lang] ?? (lang === "fr" ? "Nouvelle" : "News");
 
 export async function pageDesigner(m: Models, e: Event, en: Draft, fr: Draft): Promise<Outcome<Design>> {
-  const r = await m.json<{ format?: unknown; color?: unknown; motif?: unknown; en?: Partial<CoverText>; fr?: Partial<CoverText>; photo?: unknown; illustration?: { prompt?: unknown; alt_en?: unknown; alt_fr?: unknown } | null }>(
+  const r = await m.json<{ format?: unknown; color?: unknown; motif?: unknown; en?: Partial<CoverText>; fr?: Partial<CoverText>; scene?: unknown; photo?: unknown; illustration?: { prompt?: unknown; alt_en?: unknown; alt_fr?: unknown } | null }>(
     "designer", "checker", DESIGNER,
     JSON.stringify({ topic: e.topic, peopleSide: e.lens, en: { headline: en.headline, news: en.news, thirty: en.thirty, timeline: en.timeline.length }, fr: { headline: fr.headline, news: fr.news } }),
     { id: e.id, attempt: 0 }, 1000,
@@ -520,8 +523,10 @@ export async function pageDesigner(m: Models, e: Event, en: Draft, fr: Draft): P
     en: coverText(r?.en, "en"),
     fr: coverText(r?.fr, "fr"),
   };
-  const photo = readOrder(r?.photo);
-  if (!photo) notes.push("no photo order: library photo");
+  const scene = TOPIC_IMAGES.find(t => t.id === r?.scene)?.id;
+  if (scene) cover.scene = scene;
+  const photo = readOrder(r?.photo, `${en.headline} ${en.news}`);
+  if (r?.photo && !photo) notes.push("photo order refused: it does not name the story's own subject");
   let illustration: Design["illustration"] = null;
   const ip = r?.illustration;
   if (ip && typeof ip.prompt === "string" && (format === "explainer" || format === "standard")) {

@@ -35,7 +35,7 @@ import {
 import type { Locale } from "@/lib/i18n";
 import { deskOf, deskOfSummary, deskLabel, type DeskId } from "@/lib/desks";
 import { NewsroomCover } from "./NewsroomCover";
-import { artImage, imageAlt, isOurs, OURS_CREDIT, topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
+import { artImage, imageAlt, OURS_CREDIT, photoCaption, photoOf, topicImageFor, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
 import type { Cover, CoverColor, CoverMotif } from "@/lib/newsroom-types";
 import {
   originalPublishable,
@@ -54,9 +54,8 @@ type Flag = "breaking" | "developing" | null;
  * What the slide shows beside the words (owner, 27 Nov 2026: "no picture, no video, it looks bad").
  * Our own explainer video on the same story first; then the newsroom piece's house cover; then a
  * photo only where the publisher's terms allow it (rights.ts keeps `image` for those alone);
- * otherwise a real topic photo from our licensed library (owner, 19 Dec 2026: "88 seconds looks
- * bland, no images"; see topic-images.ts), with its credit. The designed desk card stays only as
- * the last fallback. Never another publisher's photo without leave, never a photo of people.
+ * otherwise one of our own still lifes (topic-images.ts; owner, 19 Dec 2026: "88 seconds looks
+ * bland, no images", and 26 Dec 2026: no misleading photos, ever), labelled as an illustration. Never another publisher's photo without leave, never a photo of people.
  */
 export type Visual =
   | { kind: "video"; original: Original }
@@ -338,7 +337,7 @@ function buildSlides(
     const lead = c.stories.find((s) => s.lang === locale) ?? c.lead;
     out.push(fromStory(lead, [...new Set(c.stories.map((s) => s.source))], c.latest, null));
   }
-  // Every slide without our video or a publisher photo gets a topic photo, no photo twice in a reel.
+  // Every slide without our video or a photo of its own gets one of our still lifes, none twice in a reel.
   const taken = new Set<string>();
   for (const s of out) {
     if (s.visual.kind !== "cover") continue;
@@ -347,6 +346,7 @@ function buildSlides(
       s.match?.text ?? s.what,
       s.desk,
       taken,
+      s.visual.cover.scene,
     );
     taken.add(image.id);
     s.visual = { kind: "topic", image };
@@ -847,7 +847,7 @@ function SlideVisual({
   }
 
   if (v.kind === "topic") {
-    const im = v.image;
+    const im = v.image, photo = photoOf(im);
     return (
       <figure className={box}>
         <img
@@ -861,27 +861,12 @@ function SlideVisual({
         />
         {!compact && (
           <figcaption className="absolute bottom-0 right-0 max-w-full truncate bg-black/70 px-2 py-1 text-[0.7rem] text-white/80">
-            {isOurs(im) ? OURS_CREDIT[locale] : (
+            {!photo ? OURS_CREDIT[locale] : (
               <>
-            {fr ? "Photo d'illustration : " : "Illustrative photo: "}
-            <a
-              href={im.page}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline-offset-2 hover:underline"
-            >
-              {im.author}
-            </a>
-            {", "}
-            <a
-              href={im.licenseUrl}
-              target="_blank"
-              rel="noopener noreferrer license"
-              className="underline-offset-2 hover:underline"
-            >
-              {im.license}
-            </a>
-            {" · Wikimedia Commons"}
+                {photoCaption(photo, locale)}{" "}
+                <a href={photo.page} target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:underline">{photo.author}</a>
+                {", "}
+                <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline-offset-2 hover:underline">{photo.license}</a>
               </>
             )}
           </figcaption>

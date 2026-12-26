@@ -76,7 +76,9 @@ export type Cover = {
   fr: CoverText;
   /** Optional AI illustration (abstract, never a real person), path inside the store. Always labelled. */
   illustration?: { path: string; alt: Bi; model: string };
-  /** The story's own photo (scripts/newsroom/photo.ts) or the picture made for it. Without one, the story shows a photo from our library. */
+  /** The still life the page designer picked (topic-images.ts), when the story has no picture of its own. */
+  scene?: string;
+  /** A photo of the story's own subject (scripts/newsroom/photo.ts) or a picture made for it. */
   art?: StoryArt;
 };
 
