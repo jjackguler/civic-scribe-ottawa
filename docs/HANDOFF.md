@@ -6,6 +6,14 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## The author's page (26 Dec 2026)
+- `/authors`: the invitation to academics, published under their own names. It opened without the editor's book, because
+  the owner confirmed The New Cave is in KDP Select, which forbids publishing its text digitally elsewhere.
+- The invitation has no form of its own: it opens the reader's email to the editor or goes to `/tips`. The sheet that
+  prints the visitor's name works in the browser only.
+- This repository is public: never push book text here, not on a branch either. The finished book pages are kept in the
+  project's shared folder.
+
 ## Family-safe rule and takedowns (24 Dec 2026)
 - Editor: "we do not carry obscene stories", after a TechCrunch piece with a kissing picture led Human stakes.
 - To take down another outlet's story: add its id and headline to `src/lib/withdrawn.ts`, then publish. It leaves every

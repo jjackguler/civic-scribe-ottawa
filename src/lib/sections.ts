@@ -47,6 +47,7 @@ export const SECTIONS: Section[] = [
     id: "ideas", to: "/ideas", label: { en: "Ideas", fr: "Idées" },
     items: [
       { label: { en: "Ideas and culture", fr: "Idées et culture" }, to: "/ideas" },
+      { label: { en: "The author's page", fr: "La page de l'auteur" }, to: "/authors" },
       { label: { en: "Editor's desk", fr: "Mot de la rédaction" }, to: "/editor" },
       ...(STUDIO.length ? [{ label: { en: "From our desk", fr: "De notre pupitre" }, to: "/desk" }] : []),
       { label: { en: "Interviews", fr: "Entrevues" }, to: "/interviews" },
