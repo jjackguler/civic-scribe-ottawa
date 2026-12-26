@@ -1,5 +1,37 @@
 [
   {
+    "id": "ur2ufo",
+    "at": "2026-12-26T00:05:37.394Z",
+    "stage": "reporter",
+    "headline": "Jensen Huang and the dark side of the founder myth",
+    "reasons": [
+      "skip: Only one source, an opinion column whose excerpt gives too little verifiable fact (no dates, no testimony details) to support a 120-word summary."
+    ]
+  },
+  {
+    "id": "7t6bxt",
+    "at": "2026-12-26T00:05:34.812Z",
+    "stage": "reporter",
+    "headline": "Global Forex Awards anuncia os vencedores da América Latina: Futurionex é eleita a “Melhor Corretora Fintech da América Latina”",
+    "reasons": [
+      "skip: Press-release award announcement from a CFD trading broker (Futurionex); promotional content with no AI angle or relevance to Canadian readers. Mainly about a trading platform award, which falls outsi"
+    ]
+  },
+  {
+    "id": "14srt60",
+    "at": "2026-12-26T00:05:33.755Z",
+    "stage": "copy",
+    "headline": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+    "reasons": [
+      "Not in the sources (names or numbers): Congress, U.S, Canada, ChatGPT.",
+      "Too close to wlky.com's wording (\"openai s commitment to safety does not depend on…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "House red line (partisan): the charter does not allow it.",
+      "after the rewrite:",
+      "Too close to wlky.com's wording (\"openai s commitment to safety does not depend on…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "House red line (partisan): the charter does not allow it."
+    ]
+  },
+  {
     "id": "1u0cfnq",
     "at": "2026-12-25T09:33:20.906Z",
     "stage": "reporter",
