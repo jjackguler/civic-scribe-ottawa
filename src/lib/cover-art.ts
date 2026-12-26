@@ -10,6 +10,7 @@
  */
 import type { Bi } from "./i18n";
 import { COVERS } from "./cover-specs";
+import type { Tone } from "@/editions/covers";
 import type { NewsroomSummary } from "./newsroom-types";
 
 export type CoverArt = { src: string; width: number; height: number; alt: Bi; left: string; right: string; label: Bi; headline?: Bi };
@@ -25,31 +26,41 @@ export const COVER_ART: Record<string, CoverArt> = {
   },
 };
 
-/** The page's two leads: the day's own page, and the story under it. */
+/**
+ * The page's two leads, a white page and a yellow one under it (owner, 26 Dec 2026: "white and that yellow suit the page").
+ * One yellow page a day, never two together, and always on words: a story with a photo has its picture already.
+ *   - Second is a fresh page made by hand, if there is one, in its own colour; else the newest story without a photo, on yellow.
+ *   - If the first page is a coloured one, the second stays white.
+ */
 export function pickLeads(items: NewsroomSummary[]): { lead: Lead | null; second: Lead | null } {
   const lead = pickLead(items);
-  return { lead, second: lead?.dress === "cover" ? pickLead(items.filter(s => s.id !== lead.story.id), true) : null };
+  if (lead?.dress !== "cover") return { lead, second: null };
+  const others = items.filter(s => s.id !== lead.story.id), calm = lead.tone === "white", now = Date.parse(items[0].createdAt);
+  const hand = others.slice(0, 20).find(s => COVERS[s.id] && now - Date.parse(s.createdAt) <= FRESH && (calm || COVERS[s.id].tone === "white"));
+  const story = hand ?? others.slice(0, 5).find(s => !s.cover?.art) ?? others[0];
+  if (!story) return { lead, second: null };
+  return { lead, second: { story, dress: "cover", tone: COVERS[story.id]?.tone ?? (calm && !story.cover?.art ? "sun" : "white") } };
 }
 
-export type Lead = { story: NewsroomSummary; dress: "cover" | "art" | "photo" };
+/** `tone`: the field the page lies on. */
+export type Lead = { story: NewsroomSummary; dress: "cover" | "art"; tone: Tone };
 
 const DAY = 86_400_000;
+/** A page of its own lasts a day and a half. */
+const FRESH = 1.5 * DAY;
 
 /** `items` newest first. Ages are measured from the newest story, so server and browser always agree. */
-/** `plain`: the second story of the page, under a composed one. */
-export function pickLead(items: NewsroomSummary[], plain = false): Lead | null {
+export function pickLead(items: NewsroomSummary[]): Lead | null {
   if (!items.length) return null;
   const now = Date.parse(items[0].createdAt), age = (s: NewsroomSummary) => now - Date.parse(s.createdAt);
-  if (!plain) {
-    // A page made by hand beats one the paper composed by itself.
-    const fresh = items.slice(0, 20).filter(s => age(s) <= 1.5 * DAY), cover = fresh.find(s => COVERS[s.id]);
-    if (cover) return { story: cover, dress: "cover" };
-    const own = fresh.slice(0, 5).find(s => s.cover?.art || s.cover?.quote);
-    if (own) return { story: own, dress: "cover" };
-  }
+  // A page made by hand beats one the paper composed by itself.
+  const fresh = items.slice(0, 20).filter(s => age(s) <= FRESH), cover = fresh.find(s => COVERS[s.id]);
+  if (cover) return { story: cover, dress: "cover", tone: COVERS[cover.id].tone };
+  const own = fresh.slice(0, 5).find(s => s.cover?.art || s.cover?.quote);
+  if (own) return { story: own, dress: "cover", tone: "white" };
   const drawn = items.slice(0, 20).find(s => COVER_ART[s.id] && age(s) <= 5 * DAY);
-  if (drawn) return { story: drawn, dress: "art" };
-  return { story: items[0], dress: plain ? "photo" : "cover" };
+  if (drawn) return { story: drawn, dress: "art", tone: "white" };
+  return { story: items[0], dress: "cover", tone: "white" };
 }
 
 const FRENCH = /\b(le|les|des|une|qui|est|pour|dans|aux|selon|avec)\b/gi;

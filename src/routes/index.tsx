@@ -83,15 +83,15 @@ function Home() {
   // Other outlets' events get one compact block lower on the page (owner, 10 Nov 2026: the front was drowning in them).
   const topClusters = ranked.slice(0, 5);
 
-  // Our summaries: one leads, eight in the stack, one on Canada further down, five in The Brief.
+  // Our summaries: a white page and a yellow one, five quiet rows under them, eight in the stack, one on Canada further down.
   const { lead: top1, second } = pickLeads(articles);
-  const cover = top1?.dress === "cover" ? top1 : null, lead = cover ? second : top1;
-  const rest = articles.filter(a => a.id !== lead?.story.id && a.id !== cover?.story.id);
+  const cover = top1?.dress === "cover" ? top1 : null, lead = cover ? null : top1;
+  const rest = articles.filter(a => a.id !== top1?.story.id && a.id !== second?.story.id);
   const textOf = (id: string) => leadText?.find(x => x.id === id) ?? null;
-  const deck = rest.slice(0, 8);
-  const later = rest.slice(8);
+  const brief = rest.slice(0, 5);
+  const deck = rest.slice(5, 13);
+  const later = rest.slice(13);
   const canadaLead = later.find(a => deskOfSummary(a) === "canada") ?? deck.find(a => deskOfSummary(a) === "canada");
-  const brief = later.filter(a => a.id !== canadaLead?.id).slice(0, 5);
   const ownAll = [...(originals?.items ?? [])].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
   const loading = !data && !isError;
@@ -119,13 +119,18 @@ function Home() {
 
       {/* The editions design (owner, 24 Dec 2026: "Taslağı kur"). docs/look.md. */}
       {cover && <CoverFront lead={cover} text={textOf(cover.story.id)} />}
-      {cover && <LampBand items={ownAll} />}
+      {second && <CoverFront lead={second} text={textOf(second.story.id)} />}
       {lead && (
         <div className="ed"><div className="w"><div className="front">
           <FrontLead lead={lead} text={textOf(lead.story.id)} />
           <IdeaBox day={lead.story.createdAt} />
         </div></div></div>
       )}
+      <div className="ed">
+        <TheBrief items={brief} />
+        {cover && <div className="w ibx"><IdeaBox day={cover.story.createdAt} /></div>}
+      </div>
+      {cover && <LampBand items={ownAll} />}
       <div className="mt-10"><BigNumber items={rest} /></div>
       {!cover && <LampBand items={ownAll} />}
       {deck.length > 0 ? (
@@ -137,7 +142,6 @@ function Home() {
       )}
       <YourPage />
       <div className="ed">
-        <TheBrief items={brief} />
         <Desks quiz={quiz} questions={questions} />
         <MapTease items={articles} />
         <BackStrip />

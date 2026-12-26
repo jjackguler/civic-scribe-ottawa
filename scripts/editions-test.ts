@@ -45,7 +45,18 @@ const story = (i: number, hoursAgo: number, big = "Robot"): NewsroomSummary => {
 assert.equal(pickLead([]), null);
 const plain = HEADLINES.map((_, i) => story(i, i * 3));
 assert.deepEqual([pickLead(plain)!.story.id, pickLead(plain)!.dress], ["s0", "cover"]);
-assert.deepEqual([pickLeads(plain).second!.story.id, pickLeads(plain).second!.dress], ["s1", "photo"], "the second story never repeats the first");
+assert.deepEqual([pickLeads(plain).second!.story.id, pickLeads(plain).second!.dress], ["s1", "cover"], "the second story never repeats the first");
+// White, then yellow (owner, 26 Dec 2026): one yellow page, on words, never under another coloured one.
+{
+  const withArt = (s: NewsroomSummary) => ({ ...s, cover: { ...s.cover, art: { file: "a", small: "a", alt: { en: "", fr: "" } } } }) as unknown as NewsroomSummary, tones = (xs: NewsroomSummary[]) => { const p = pickLeads(xs); return [p.lead?.story.id, p.lead?.tone, p.second?.story.id, p.second?.tone]; };
+  const [a, b, c, ...more] = plain, sun = Object.keys(COVERS).find(k => COVERS[k].tone === "sun")!, white = Object.keys(COVERS).filter(k => COVERS[k].tone === "white");
+  assert.deepEqual(tones(plain), ["s0", "white", "s1", "sun"]);
+  assert.deepEqual(tones([withArt(a), withArt(b), c, ...more]), ["s0", "white", "s2", "sun"], "a photo keeps the plain sheet, the next words get the yellow");
+  assert.deepEqual(tones([{ ...a, id: sun }, b, c]), [sun, "sun", "s1", "white"], "never two together");
+  assert.deepEqual(tones([{ ...a, id: white[0] }, { ...b, id: sun }, c]), [white[0], "white", sun, "sun"], "a page made by hand goes second in its own colour");
+  assert.deepEqual(tones([{ ...a, id: white[0] }, { ...b, id: white[1] }, c]), [white[0], "white", white[1], "white"]);
+  assert.deepEqual(tones([a]), ["s0", "white", undefined, undefined]);
+}
 assert.equal(pickLead([...plain.slice(0, 2), story(2, 6, "72%"), ...plain.slice(3)])!.story.id, "s0", "a number is not a page of its own");
 const artId = Object.keys(COVER_ART)[0];
 assert.equal(pickLead([...plain, { ...story(9, 90), id: artId }])!.dress, "art");
@@ -193,7 +204,7 @@ const shown = coverHtml(calmCover(spoke, "en", pic, "Photo: A, CC BY 4.0", words
 assert(shown.includes("CC BY 4.0") && !shown.includes('class="pq"'), "a photo and a quotation never share the page");
 assert(!/<img|cv-ph/.test(bare) && !french.includes('class="pq"'), "no picture, no gap; and we never set our own translation as a quotation");
 for (const h of [large, shown, bare, french]) assert.equal(big(h), 1, "one large thing");
-for (let d = 0; d < 5; d++) assert.equal(calmCover({ ...spoke, createdAt: new Date(Date.UTC(2026, 11, 24 + d)).toISOString() }, "en", null, "", words5).tone, "white", "no colour without a person");
+for (let d = 0; d < 5; d++) assert.equal(calmCover({ ...spoke, createdAt: new Date(Date.UTC(2026, 11, 24 + d)).toISOString() }, "en", null, "", words5).tone, "white", "no colour unless the page asks for it");
 assert(!/<i data-t/.test(coverHtml(calmCover({ ...plain[0], en: { ...plain[0].en, headline: "AI wrote 72% of it" } }, "en", null, "", words5))) && /<i data-t/.test(typeHtml("AI wrote 72% of it")), "the calm page speaks in one hand");
 assert(rowsHtml([{ headline: "<b>A</b>", line: "x", credit: "Announced by A & B", href: "/a" }]).includes("&lt;b&gt;A&lt;/b&gt;</a></h3>"));
 assert.equal(pencilFor(spoke, "en"), null, "on the story's own page the headline is the large thing");

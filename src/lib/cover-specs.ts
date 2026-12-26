@@ -90,10 +90,10 @@ const handPencil = (s: Extract<Spec, { kind: "pencil" }>, l: "en" | "fr"): Penci
 
 /** The page every other story gets, with no hand on it (owner, 26 Dec 2026: always as calm as the page with the chairs).
  *  One large thing: a real photo of the subject, else the announcement's words in this language, else the headline.
- *  Always the plain sheet: colour is for a page a person made. */
-export function calmCover(s: NewsroomSummary, l: "en" | "fr", image: { src: string; alt: string } | null, photo: string, x: { paras: string[]; by: string; credit: string; href: string; more: string }): Cover {
+ *  The plain sheet, or the yellow of the second page (cover-art.ts, pickLeads). No other colour without a person. */
+export function calmCover(s: NewsroomSummary, l: "en" | "fr", image: { src: string; alt: string } | null, photo: string, x: { paras: string[]; by: string; credit: string; href: string; more: string }, tone: "white" | "sun" = "white"): Cover {
   const q = image ? undefined : s.cover?.quote?.[l];
-  return { ...x, paras: x.paras.slice(0, 3), kind: "calm", tone: "white", headline: s[l].headline, dek: "", quote: q ? announced(q, l) : null, image, photo };
+  return { ...x, paras: x.paras.slice(0, 3), kind: "calm", tone, headline: s[l].headline, dek: "", quote: q ? announced(q, l) : null, image, photo };
 }
 
 /** The cover in one language, with the summary's own paragraphs, byline, sources and link. */

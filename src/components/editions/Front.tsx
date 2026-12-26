@@ -14,11 +14,11 @@ import { BYLINE, creditWord, TOPIC_KICKER, type LeadText, type NewsroomSummary, 
 import { deskLabel, deskOfSummary } from "@/lib/desks";
 import { REALITY_CHECK, STAMP_SHORT } from "@/lib/reality-check";
 import { ledgerDate } from "@/lib/ledger";
-import { Photo, PhotoCredit, photoFor } from "@/components/look/Photo";
+import { photoFor } from "@/components/look/Photo";
 import { DailyThree } from "@/components/look/DailyThree";
 import { OpenQuestionsList } from "@/components/look/OpenQuestions";
 import type { DailyQuiz } from "@/lib/youth-core";
-import { creditLine, imageAlt, photoOf, topicPhotoUrl } from "@/lib/topic-images";
+import { creditLine, imageAlt, topicPhotoUrl } from "@/lib/topic-images";
 import { placesIn } from "@/lib/places";
 
 /** The first letter hangs over three lines. */
@@ -27,14 +27,13 @@ function First({ text }: { text: string }) {
   return m ? <p><span className="dc" aria-hidden="true">{m[1]}</span><span className="sr-only">{m[1]}</span>{m[2]}</p> : <p>{text}</p>;
 }
 
+/** The day's lead when it has a drawn cover (cover-art.ts). */
 export function FrontLead({ lead, text }: { lead: Lead; text: LeadText | null }) {
   const { locale } = useLocale();
   const fr = locale === "fr";
-  const { story: s, dress } = lead;
-  const c = s[locale], art = dress === "art" ? COVER_ART[s.id] : undefined;
+  const s = lead.story, c = s[locale], art = COVER_ART[s.id];
   const paras = text?.id === s.id && text[locale].length ? text[locale] : [c.news, c.matters].filter(Boolean);
   const half = halfOf(paras);
-  const image = !art ? photoFor(s) : null;
   const head = art?.headline?.[locale] ?? c.headline;
   const to = { to: "/article/$slug", params: { slug: s.slug[locale] } } as const;
   const kicker = TOPIC_KICKER[s.topic]?.[locale] ?? deskLabel(deskOfSummary(s), locale);
@@ -51,12 +50,7 @@ export function FrontLead({ lead, text }: { lead: Lead; text: LeadText | null })
             <div className="txt r"><i aria-hidden="true" />{paras.slice(half).map(p => <p key={p}>{p}</p>)}</div>
           </div>
         </div>
-      ) : (
-        <>
-          {image && <figure><Photo image={image} eager sizes="(max-width: 1080px) 100vw, 900px" /><PhotoCredit image={image} /></figure>}
-          <div className="cols txt"><First text={paras[0]} />{paras.slice(1).map(p => <p key={p}>{p}</p>)}</div>
-        </>
-      )}
+      ) : <div className="cols txt"><First text={paras[0]} />{paras.slice(1).map(p => <p key={p}>{p}</p>)}</div>}
       <p className="cred">{creditWord(s, locale)} {s.outlets.join(", ")}.{art && ` ${art.label[locale]}.`} <Link {...to}>{fr ? "Le résumé complet et ses sources" : "The full summary and its sources"}</Link></p>
     </article>
   );
@@ -76,7 +70,7 @@ export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }
   };
   const image = photoFor(s);
   const cover = coverOf(s.id, locale, words)
-    ?? calmCover(s, locale, image && { src: topicPhotoUrl(image, 960), alt: imageAlt(image, locale) }, image ? creditLine(image, locale) : "", words);
+    ?? calmCover(s, locale, image && { src: topicPhotoUrl(image, 960), alt: imageAlt(image, locale) }, image ? creditLine(image, locale) : "", words, lead.tone === "sun" ? "sun" : "white");
   const html = coverHtml(cover), markup = useMarkup(html);
   useEffect(() => {
     const el = ref.current;
@@ -153,7 +147,7 @@ export function TheBrief({ items }: { items: NewsroomSummary[] }) {
     };
   }));
   const markup = useMarkup(html);
-  if (items.length < 3) return null;
+  if (!items.length) return null;
   return (
     <section className="qrs w" aria-labelledby="brief-h">
       <h2 id="brief-h">{fr ? "Le Brief" : "The Brief"}</h2>

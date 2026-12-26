@@ -53,9 +53,9 @@ By hand, for the few stories that earn it (`cover-specs.ts`):
    continuous; one large thing gets a halftone. No faces, logos, toys, robots or stock metaphors. If it needs explaining,
    use something else. It keeps its paper at night. An object belongs to its story: don't lend it to another one.
 2. **The editor's pencil** (kind `pencil`): somebody's words, struck out and corrected after a person has read both sources.
-   A test holds the count. Colour fields (`is-sun` and the rest) are for these hand-made pages only.
+   A test holds the count. Other colour fields (sky, coral, black) are for hand-made pages only.
 
-By itself, for every other story (`calmCover`, kind `calm`; styles in `src/pencil.css`). Always the plain sheet, black ink,
+By itself, for every other story (`calmCover`, kind `calm`; styles in `src/pencil.css`). The plain sheet or the yellow one, black ink,
 the same column as the page with the chairs, an empty margin that only holds the small print, text in two columns, no dek,
 no cells in the headline (`plain` in `type.ts`). What is large, in this order:
 1. A real photo of the story's own subject (`photo.ts`), wide and in black and white; the story page shows it as it was taken.
@@ -65,7 +65,12 @@ no cells in the headline (`plain` in `type.ts`). What is large, in this order:
    harm or a dispute; no "we", no "you". Only in the language it was written in. The pencil never asks, corrects or strikes out.
 3. The headline alone. That is a page, not a gap, and most days it is this one.
 
-**Several stories in a row** (`rowsHtml`, The Brief): only the first gets a page. The rest are quiet rows: source in the margin,
+**White, then yellow** (`pickLeads` in `cover-art.ts`; owner, same day: "white and that yellow suit the page"). The front page opens
+with a white page and a yellow one under it. Yellow goes on words, a headline or a quotation: a story with a photo has its picture
+already, so it keeps the plain sheet and the next words story takes the second place. If the first page is a hand-made coloured
+one, the second is white. In a longer run of pages every second one may be yellow; two never touch.
+
+**After those two** (`rowsHtml`, The Brief): quiet rows on the paper: source in the margin,
 headline at 30 px, one sentence, a hairline and air. No numbers as pictures, no coloured cards.
 On the story's own page the headline is the large thing, so the quotation stays on the front page.
 
