@@ -48,7 +48,8 @@ jobs:
 
       - name: Install
         working-directory: scripts/newsroom
-        run: npm install --no-audit --no-fund
+        # Exact versions from the lock file and no install scripts: this job holds the AI keys.
+        run: npm ci --ignore-scripts --no-audit --no-fund
 
       - name: Check the mechanical desks (fact guard, slugs)
         working-directory: scripts/newsroom

@@ -4,6 +4,7 @@
  * this from client code; use keeper.functions.ts and the /api/keeper-tts route.
  */
 import { getRequestHeader } from "@tanstack/react-start/server";
+import { takeDaily } from "./daily-budget";
 import type { Locale } from "./i18n";
 import { GUIDES } from "./guides";
 import { fixedLines, MAX_HISTORY, MAX_MESSAGE, type KeeperCitation, type KeeperGuideRef, type KeeperReply } from "./keeper";
@@ -13,7 +14,6 @@ import { fixedLines, MAX_HISTORY, MAX_MESSAGE, type KeeperCitation, type KeeperG
 type Bucket = { hits: number[] };
 const g = globalThis as unknown as {
   __keeperBuckets?: Map<string, Bucket>;
-  __keeperDay?: { day: string; asks: number; ttsChars: number };
 };
 const buckets: Map<string, Bucket> = (g.__keeperBuckets ??= new Map());
 
@@ -39,28 +39,13 @@ export function allow(key: string, max: number, windowMs: number): boolean {
   return true;
 }
 
-function today() {
-  const day = new Date().toISOString().slice(0, 10);
-  const d = (g.__keeperDay ??= { day, asks: 0, ttsChars: 0 });
-  if (d.day !== day) { d.day = day; d.asks = 0; d.ttsChars = 0; }
-  return d;
-}
-
 /** The Keeper's own daily cap, so it can't spend the AI desk's model budget. */
-export function takeAskBudget(): boolean {
-  const cap = Number(process.env["KEEPER_DAILY_CAP"]) || 150;
-  const d = today();
-  if (d.asks >= cap) return false;
-  d.asks++;
-  return true;
+export function takeAskBudget(): Promise<boolean> {
+  return takeDaily("keeper-asks", Number(process.env["KEEPER_DAILY_CAP"]) || 150);
 }
 
-export function takeTtsBudget(chars: number): boolean {
-  const cap = Number(process.env["ELEVENLABS_DAILY_CHAR_CAP"]) || 20000;
-  const d = today();
-  if (d.ttsChars + chars > cap) return false;
-  d.ttsChars += chars;
-  return true;
+export function takeTtsBudget(chars: number): Promise<boolean> {
+  return takeDaily("keeper-voice", Number(process.env["ELEVENLABS_DAILY_CHAR_CAP"]) || 20000, chars);
 }
 
 // ── Voice signatures ────────────────────────────────────────────────────────
@@ -210,7 +195,7 @@ export async function answer(input: {
     return { ok: false, note: "offline", reply, citations: hits.map(h => ({ id: h.id, title: h.title, source: h.source, link: h.link })), guides };
   };
 
-  if (!c.claudeAvailable() || !takeAskBudget()) return offline();
+  if (!c.claudeAvailable() || !(await takeAskBudget())) return offline();
 
   const history = input.history.slice(-MAX_HISTORY).map(h => ({ role: h.role, text: h.text.slice(0, 600) }));
   const user = JSON.stringify({

@@ -6,6 +6,14 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Security basics (26 Dec 2026)
+- `src/lib/request-guard.ts` runs around every server answer: size limit, content, framing and permissions headers. Only the
+  paths in `FRAMEABLE` may be shown inside another site (teachers open them in Nearpod). A new page for class use goes there.
+- Daily AI and voice limits go through `takeDaily` (`src/lib/daily-budget.ts`). A model call that a reader's browser starts
+  passes `visitor` to `claudeJson`, so it has a limit per visitor and at most half of the day's budget.
+- The newsroom job installs from `scripts/newsroom/package-lock.json`: change a package there with `npm install`, commit both files.
+- Tests: `scripts/security-test.ts` (runs through `forms-test.ts`).
+
 ## Written from the source itself (26 Dec 2026)
 - Owner: "why do we keep taking news from sources like TechCrunch and The Decoder? Let's write our own; if there is no
   photo or video, make one that fits the subject." So the newsroom starts from what a company or a government published
