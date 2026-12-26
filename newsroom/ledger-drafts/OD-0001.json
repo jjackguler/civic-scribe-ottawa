@@ -76,9 +76,32 @@
       }
     ]
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "title": "Klarna says its AI agent is doing the work of 853 employees",
+      "url": "https://www.customerexperiencedive.com/news/klarna-says-ai-agent-work-853-employees/805987/",
+      "publisher": "CX Dive",
+      "stance": "supports",
+      "independent": false,
+      "note": {
+        "en": "November 20, 2025. The CEO raised the figure to more than 853 full-time agents and put the saving at $60 million. Both are Klarna's own numbers. The same report says customer service and operations cost $50 million in the quarter, up from $42 million a year earlier."
+      },
+      "addedAt": "2026-12-23"
+    },
+    {
+      "title": "Klarna changes its AI tune and again recruits humans for customer service",
+      "url": "https://www.customerexperiencedive.com/news/klarna-reinvests-human-talent-customer-service-AI-chatbot/747586/",
+      "publisher": "CX Dive",
+      "stance": "context",
+      "independent": false,
+      "note": {
+        "en": "May 9, 2025. Klarna said it was recruiting people for customer service again. The CEO said cost had been \"a too predominant evaluation factor\", which led to \"lower quality\"."
+      },
+      "addedAt": "2026-12-23"
+    }
+  ],
   "rightOfReply": {
-    "requestedAt": "2026-11-17T15:00:00Z",
+    "requestedAt": "2027-01-05T15:00:00Z",
     "to": "Press office, Klarna",
     "extensions": [],
     "response": null
@@ -86,7 +109,7 @@
   "history": [
     {
       "status": "attributed",
-      "at": "2026-11-17T14:00:00Z",
+      "at": "2027-01-05T14:00:00Z",
       "reason": {
         "en": "Recorded from Klarna's own press release. Nothing tested yet."
       },

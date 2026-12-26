@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "protocol": "1.0",
+  "id": "OD-0006",
+  "beat": "ai-and-work",
+  "headline": {
+    "en": "Ottawa's AI strategy aims to have 60% of Canadian businesses using AI by 2034.",
+    "fr": "La stratégie d'Ottawa vise à ce que 60 % des entreprises canadiennes utilisent l'IA d'ici 2034."
+  },
+  "actor": {
+    "name": "Government of Canada",
+    "kind": "institution"
+  },
+  "claim": {
+    "quote": "to increase AI adoption from just over 12% to 60% by 2034",
+    "lang": "en",
+    "context": "News release for AI for All, the national artificial intelligence strategy",
+    "madeAt": "2026-06-04",
+    "source": {
+      "title": "AI for All: Canada's new national artificial intelligence strategy (news release)",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/06/04/prime-minister-carney-launches-ai-all-canadas-new-national-artificial",
+      "publisher": "Prime Minister of Canada"
+    },
+    "archiveUrl": "https://web.archive.org/web/20260605/https://www.pm.gc.ca/en/news/news-releases/2026/06/04/prime-minister-carney-launches-ai-all-canadas-new-national-artificial"
+  },
+  "parts": [
+    {
+      "aspect": "event",
+      "text": {
+        "en": "More Canadian businesses will use AI."
+      },
+      "finding": "untested"
+    },
+    {
+      "aspect": "scale",
+      "text": {
+        "en": "From just over 12% of businesses to 60%."
+      },
+      "finding": "untested"
+    },
+    {
+      "aspect": "period",
+      "text": {
+        "en": "By 2034."
+      },
+      "finding": "untested"
+    },
+    {
+      "aspect": "cause",
+      "text": {
+        "en": "The strategy's financing, training and programs will bring the increase about."
+      },
+      "finding": "untested"
+    }
+  ],
+  "test": {
+    "measure": {
+      "en": "Share of businesses that report using AI to produce goods or deliver services in the past 12 months, in Statistics Canada's Canadian Survey on Business Conditions, second quarter of each year."
+    },
+    "baseline": {
+      "en": "19.2% in the second quarter of 2026. It was 12.2% in the second quarter of 2025, which matches the strategy's starting point, and 6.1% in 2024. Reaching 60% in 2034 needs an average of 5.1 points a year from 2026."
+    },
+    "scope": {
+      "en": "Businesses with employees in Canada, 2026 to 2034. If Statistics Canada changes the question or the survey, the record says so and does not join the two series."
+    },
+    "evidenceAccepted": {
+      "en": "Statistics Canada survey releases with the same question. Other surveys count as context only, because they define AI use differently. Government statements about progress show only that the government said it."
+    },
+    "checks": [
+      {
+        "document": "Statistics Canada, AI use by businesses, second quarter of 2027",
+        "expectedBy": "2027-06-30"
+      },
+      {
+        "document": "Statistics Canada, first business statistics from the TechStat program",
+        "expectedBy": "2027-12-31"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm",
+      "publisher": "Statistics Canada",
+      "stance": "context",
+      "independent": false,
+      "note": {
+        "en": "Released June 11, 2026, a week after the strategy: 19.2% of businesses used AI in the past 12 months, and 40.0% said AI is not relevant to their business. Marked not independent because Statistics Canada is a federal agency; the editor decides if that should change."
+      },
+      "addedAt": "2026-12-23"
+    }
+  ],
+  "rightOfReply": {
+    "requestedAt": "2027-01-05T15:00:00Z",
+    "to": "Media Relations, Innovation, Science and Economic Development Canada",
+    "extensions": [],
+    "response": null
+  },
+  "history": [
+    {
+      "status": "attributed",
+      "at": "2027-01-05T14:00:00Z",
+      "reason": {
+        "en": "Recorded from the government's own news release. The first yearly check comes with Statistics Canada's 2027 figures. Nothing tested yet."
+      },
+      "editor": "EDITOR SIGNS HERE",
+      "stage": "testing"
+    }
+  ],
+  "coverage": [],
+  "corrections": [],
+  "aiAssistance": {
+    "en": "AI found the statement, copied the quote from the source and drafted the four parts and the test plan. Before the record opens, the editor checks every quote, link and date, sends the reply request and signs the first entry."
+  }
+}
