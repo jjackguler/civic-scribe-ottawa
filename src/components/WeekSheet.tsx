@@ -54,7 +54,7 @@ export function WeekSheetBand({ className = "" }: { className?: string }) {
         id="week-sheet"
         title={fr ? "La semaine en IA, robotique et techno" : "The week in AI, robotics and tech"}
         sub={`${sheetRange(e, fr)} · ${e.intro[locale]}`}
-        action={<Link to="/week" className="shrink-0 inline-flex items-center gap-1 text-[0.9rem] font-semibold text-lake hover:underline">{fr ? "Les six nouvelles" : "All six stories"} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>}
+        action={<Link to="/week" className="shrink-0 inline-flex items-center gap-1 text-[0.9rem] font-semibold text-lake hover:underline">{fr ? "Toute l'édition" : "The full edition"} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>}
       />
       <ol className="grid gap-x-10 md:grid-cols-3 border-t border-ink/80">
         {e.items.slice(0, 3).map((it, i) => (
