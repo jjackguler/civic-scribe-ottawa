@@ -2,6 +2,7 @@ import { Fragment } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
 import { FilmLead } from "@/components/editions/FilmLead";
+import { OwnFilm } from "@/components/editions/OwnFilm";
 import { Films, Folio, Rail, Stage, Turn } from "@/components/editions/Section";
 import { asFilm, filmStage, playable } from "@/lib/panels";
 import { getOriginalsFast, useOriginals } from "@/lib/originals";
@@ -36,7 +37,7 @@ function OriginalsPage() {
   return (
     <PageShell>
       <Folio page="/originals" title={fr ? "À voir" : "Watch"} note={items.length ? undefined : fr ? "Les premiers films arrivent bientôt." : "The first films are on their way."}>
-        <ul className="dk">{shelves.map(({ s }) => <li key={s.id}><a href={`#${s.id}`}>{fr ? s.fr : s.en}</a></li>)}</ul>
+        <ul className="dk">{shelves.map(({ s }) => <li key={s.id}><a href={`#${s.id}`}>{fr ? s.fr : s.en}</a></li>)}<li><a href="#our-film">{fr ? "Le journal" : "About the paper"}</a></li></ul>
       </Folio>
       <Stage panels={filmStage(items, locale)} title="Films" />
       <Films films={films}>
@@ -52,6 +53,7 @@ function OriginalsPage() {
           );
         })}
       </Films>
+      <OwnFilm />
       <FilmLead />
       <div className="ed"><div className="w"><ol className="hds hds-1"><li className="hd is-full">
         <p className="hd-m"><b>{fr ? "Comment ils sont faits" : "How they're made"}</b></p>
