@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { PageShell, PageIntro } from "@/components/PageShell";
+import { PageShell } from "@/components/PageShell";
+import { Heads, PageHead } from "@/components/editions/Section";
+import { headOf } from "@/lib/panels";
 import { DispatchRail } from "@/components/Dispatch";
-import { NewsroomGrid } from "@/components/NewsroomLead";
 import { getDispatchesFast, useDispatches } from "@/lib/dispatch";
 import { getNewsroomFast, useNewsroom } from "@/lib/newsroom";
 import { useLocale } from "@/lib/locale-context";
@@ -38,23 +39,15 @@ function DispatchIndex() {
   const empty = articles.length === 0 && (data?.items.length ?? 0) === 0;
   return (
     <PageShell>
-      <PageIntro
-        title={fr ? "Résumés de la rédaction" : "Newsroom summaries"}
-        dek={fr
-          ? "Quand plusieurs médias rapportent le même événement, ou qu'une entreprise, un laboratoire ou un gouvernement annonce sa propre nouvelle, notre salle de rédaction en fait un résumé, avec l'IA, à partir de leurs reportages. Le reportage est le leur : ce qui est confirmé, ce qui est affirmé, ce qu'on ignore encore. Chaque source est en lien."
-          : "When several outlets report the same event, or a company, lab or government announces its own news, our newsroom summarizes it, with AI, from their reporting. The reporting is theirs; we lay out what's confirmed, what's claimed, what's still unknown. Every source is linked."}
-      >
-        <p className="mt-4"><Link to="/standards" hash="newsroom" className="text-lake font-semibold hover:underline">{fr ? "Comment sont faits les résumés de la rédaction" : "How newsroom summaries are made"}</Link></p>
-      </PageIntro>
-      <div className="container-mw mt-10">
-        {empty ? (
-          <p className="font-serif text-[1.15rem] max-w-xl">{fr ? "Les premiers résumés arrivent bientôt." : "The first summaries are on their way."}</p>
-        ) : articles.length > 0 ? (
-          <NewsroomGrid items={articles} />
-        ) : (
-          <DispatchRail initial={initial.dispatches} variant="grid" limit={24} title={false} />
-        )}
-      </div>
+      <div className="ed"><div className="w">
+        <PageHead title={fr ? "Résumés de la rédaction" : "Newsroom summaries"} note={<>
+          {fr ? "Rédigés avec l'IA. La nouvelle appartient à ceux qui l'ont annoncée ou rapportée; chaque source est en lien dans le résumé. " : "Written with AI. The news belongs to those who announced or reported it; every source is linked inside the summary. "}
+          <Link to="/standards" hash="newsroom">{fr ? "Comment ils sont faits" : "How they are made"}</Link>
+        </>} />
+        {empty && <p className="hd-t">{fr ? "Les premiers résumés arrivent bientôt." : "The first summaries are on their way."}</p>}
+        <Heads rows={articles.map(a => headOf(a, locale))} first={12} />
+      </div></div>
+      {!empty && articles.length === 0 && <div className="container-mw mt-10"><DispatchRail initial={initial.dispatches} variant="grid" limit={24} title={false} /></div>}
     </PageShell>
   );
 }

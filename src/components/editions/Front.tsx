@@ -6,8 +6,6 @@ import { COVER_ART, type Lead, halfOf } from "@/lib/cover-art";
 import { calmCover, COVER_ANSWERS, coverOf } from "@/lib/cover-specs";
 import { HEADS, passageCredit, passageFor, passageText } from "@/lib/new-cave";
 import { coverHtml, rowsHtml } from "@/editions/covers";
-import { lampsHtml, mountLamps } from "@/editions/lamps";
-import { filmsFor } from "@/lib/films";
 import type { Original } from "@/lib/originals-types";
 import { localePath } from "@/lib/seo";
 import { BYLINE, creditWord, TOPIC_KICKER, type LeadText, type NewsroomSummary, type OpenQuestion } from "@/lib/newsroom";
@@ -81,21 +79,6 @@ export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }
   }, [s.id, locale, html]);
   // coverHtml escapes every word it is given; the drawing around them is ours.
   return <section ref={ref} className={`ed cv is-${cover.tone} is-${cover.kind}${cover.kind === "object" ? ` is-${cover.shape}` : ""}`} dangerouslySetInnerHTML={markup} />;
-}
-
-/** The films as lamps: lit until you have seen them. src/editions/lamps.ts. */
-export function LampBand({ items }: { items: Original[] }) {
-  const { locale } = useLocale();
-  const ref = useRef<HTMLElement>(null);
-  const films = filmsFor(items, locale);
-  const key = films.map(f => f.id).join();
-  const markup = useMemo(() => ({ __html: lampsHtml(films, locale, true) }), [key, locale]); // eslint-disable-line react-hooks/exhaustive-deps
-  useEffect(() => {
-    const el = ref.current;
-    return el && films.length > 2 ? mountLamps(el, films, { locale }) : undefined;
-  }, [key, locale]); // eslint-disable-line react-hooks/exhaustive-deps
-  if (films.length < 3) return null;
-  return <section ref={ref} key={`${key}${locale}`} className="ed lmb" aria-label={locale === "fr" ? "Films" : "Films"} dangerouslySetInnerHTML={markup} />;
 }
 
 const picture = { bar: "barrier", gap: "gap", door: "door", kite: "kite" } as const;

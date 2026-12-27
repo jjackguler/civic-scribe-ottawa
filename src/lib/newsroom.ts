@@ -13,6 +13,7 @@ import { useQuery } from "@tanstack/react-query";
 import { z } from "zod";
 import { NEWSROOM_RAW, stripAllMarkers, type NewsroomArticle, type NewsroomSummary } from "./newsroom-types";
 
+import { DESK_IDS, deskOfSummary, type DeskId } from "./desks";
 import { ogImageFor } from "./og/url";
 import type { Locale } from "./i18n";
 export * from "./newsroom-types";
@@ -35,6 +36,18 @@ export const getNewsroom = createServerFn({ method: "GET" }).handler(async (): P
     return EMPTY;
   }
 });
+
+/** One desk's summaries, newest first: the front list alone holds only a few of the smaller desks. */
+export const getDeskNewsroom = createServerFn({ method: "GET" })
+  .inputValidator((d) => z.object({ desk: z.enum(DESK_IDS as [DeskId, ...DeskId[]]) }).parse(d))
+  .handler(async ({ data }): Promise<NewsroomList> => {
+    try {
+      const { newsroomState } = await import("./newsroom.server");
+      return { items: (await newsroomState()).items.filter(i => deskOfSummary(i) === data.desk).slice(0, 30) };
+    } catch {
+      return EMPTY;
+    }
+  });
 
 export const getArticlePage = createServerFn({ method: "GET" })
   .inputValidator((d) => z.object({ slug: z.string().min(1).max(160) }).parse(d))
@@ -122,8 +135,8 @@ export async function getLeadTextFast(ms = 500): Promise<LeadText[] | null> {
 }
 
 /** For route loaders: never hold the page for long. */
-export async function getNewsroomFast(ms = 1500): Promise<NewsroomList | null> {
-  return Promise.race([getNewsroom().catch(() => null), new Promise<null>(r => setTimeout(() => r(null), ms))]);
+export async function getNewsroomFast(ms = 1500, desk?: DeskId): Promise<NewsroomList | null> {
+  return Promise.race([(desk ? getDeskNewsroom({ data: { desk } }) : getNewsroom()).catch(() => null), new Promise<null>(r => setTimeout(() => r(null), ms))]);
 }
 
 /** Dev only: `?fixture=1` shows the dry run's sample articles (feeds and model APIs are unreachable locally). */
@@ -144,16 +157,16 @@ export async function fixtureArticlePage(slug: string): Promise<ArticlePage> {
  * The latest articles. Pass the loader's copy as `initial` when there is one.
  * Returns an empty list (and NewsroomLead renders nothing) until the newsroom publishes.
  */
-export function useNewsroom(initial?: NewsroomList | null) {
+export function useNewsroom(initial?: NewsroomList | null, desk?: DeskId) {
   const fixture = newsroomFixtureRequested();
   return useQuery({
-    queryKey: ["newsroom", fixture],
+    queryKey: ["newsroom", fixture, desk ?? "all"],
     queryFn: async (): Promise<NewsroomList> => {
       if (import.meta.env.DEV && fixture) {
         const { FIXTURE_INDEX } = await import("./newsroom-fixture");
         return { items: FIXTURE_INDEX };
       }
-      return getNewsroom();
+      return desk ? getDeskNewsroom({ data: { desk } }) : getNewsroom();
     },
     initialData: !fixture && initial ? initial : undefined,
     staleTime: 5 * 60_000,

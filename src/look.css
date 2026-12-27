@@ -20,7 +20,7 @@
 }
 
 /* Colour fields keep ink text in both themes. */
-.lk-foot, .lk-stk, .lk-open, .lk-nl, .lk-box, .lk-art:not(.is-sky) { --ink: #14171a; --paper: #ffffff; --lake: #0b5c8f; }
+.lk-stk, .lk-open, .lk-nl, .lk-box, .lk-art:not(.is-sky) { --ink: #14171a; --paper: #ffffff; --lake: #0b5c8f; }
 
 /* Masthead: white, a thin black line above and below the section bar, coral under the current one. */
 .section-bar { background: var(--paper); color: var(--ink); border-block: 1px solid var(--ink); box-shadow: none; }
@@ -260,8 +260,6 @@
 .lk-reel .bg-brass { background-color: var(--coral); }
 
 /* Footer: sun, under a heavy black rule */
-.lk-foot { background: var(--sun); color: var(--on); border-top: 12px solid #14171a; }
-.lk-foot .text-brand-ink { color: #14171a !important; }
 
 @media (max-width: 899px) {
   .lk-stk .lk-wrap { grid-template-columns: minmax(0, 1fr); padding-block: 26px 40px; gap: 16px; }

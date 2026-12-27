@@ -4,9 +4,8 @@
  *   <EightyEight initialNews={loader.news} initialNewsroom={loader.newsroom} />
  *
  * Up to eight slides that share 88 seconds (11 s each when there are eight). Our own
- * newsroom summaries come first; a "Breaking" slide (3+ outlets within 2 h) or a
- * "Developing" one (3+ within 6 h) jumps the queue. Other outlets' stories only fill
- * the reel when the newsroom has fewer than eight fresh pieces, and are labelled so.
+ * newsroom summaries only (owner, 26 Dec 2026): one on a "Breaking" event (3+ outlets
+ * within 2 h) or a "Developing" one (3+ within 6 h) jumps the queue.
  *
  * The page's own Breaking strip sits above it; here breaking slides are flagged in red.
  * It plays only while on screen and the tab is visible, pauses on hover or focus,
@@ -26,17 +25,16 @@ import {
   clusterStories,
   isBreaking,
   isDeveloping,
-  display,
   timeAgo,
   useNow,
   type NewsPayload,
   type Story,
 } from "@/lib/news";
 import type { Locale } from "@/lib/i18n";
-import { deskOf, deskOfSummary, deskLabel, type DeskId } from "@/lib/desks";
+import { deskOfSummary, deskLabel, type DeskId } from "@/lib/desks";
 import { NewsroomCover } from "./NewsroomCover";
 import { artImage, imageAlt, photoCaption, photoOf, topicPhotoUrl, type TopicImage } from "@/lib/topic-images";
-import type { Cover, CoverColor, CoverMotif } from "@/lib/newsroom-types";
+import type { Cover } from "@/lib/newsroom-types";
 import {
   originalPublishable,
   videoSlug,
@@ -58,14 +56,11 @@ type Flag = "breaking" | "developing" | null;
  */
 export type Visual =
   | { kind: "video"; original: Original }
-  | { kind: "cover"; cover: Cover; label?: string }
-  | { kind: "photo"; url: string; outlet: string }
+  | { kind: "cover"; cover: Cover }
   | { kind: "topic"; image: TopicImage };
 
 export type Slide = {
   id: string;
-  /** "ours": our newsroom's summary. "watch": another outlet's story, headline and link only. */
-  source: "ours" | "watch";
   /** The site desk (Canada, AI, Robotics, Tech, Human stakes), shown as the slide kicker. */
   desk: DeskId;
   flag: Flag;
@@ -75,24 +70,21 @@ export type Slide = {
   outlets: string[];
   at: string;
   visual: Visual;
-  /** Article slug (ours) or story id (watch). */
-  target: { to: "/article/$slug"; slug: string } | { to: "/story/$id"; id: string };
+  /** Article slug. */
+  slug: string;
 };
 
 const COPY = {
   en: {
     title: "88 seconds",
-    sub: "All of AI today, in 88 seconds. Our newsroom first, updated around the clock.",
+    sub: "All of AI today, in 88 seconds. Newsroom summaries, written with AI.",
     breaking: "Breaking",
     developing: "Developing",
     ours: "Newsroom summary",
-    watch: "On our watch",
     what: "What happened",
     matters: "Why it matters",
     read: "Read it",
-    source: "Go to the story",
     from: "Reported by",
-    outlets: (n: number) => `${n} outlets`,
     left: (s: number) => `${s} s left`,
     pause: "Pause",
     play: "Play",
@@ -100,27 +92,22 @@ const COPY = {
     next: "Next",
     replay: "Watch the 88 seconds again",
     done: "You're up to date.",
-    doneSub: (n: number, o: number) =>
-      `${n} stories in 88 seconds, ${o} of them from our newsroom.`,
+    doneSub: (n: number) => `${n} newsroom summaries in 88 seconds.`,
     all: "All the latest",
     reduced: "Auto-play is off because your device asks for less motion.",
-    mix: (o: number, n: number) => `${o} of ${n} from our newsroom`,
     empty: "The 88 seconds are being put together. Check back in a few minutes.",
     list: "In this reel",
   },
   fr: {
     title: "88 secondes",
-    sub: "Toute l'IA du jour en 88 secondes. Notre rédaction d'abord, mis à jour en continu.",
+    sub: "Toute l'IA du jour en 88 secondes. Résumés de la rédaction, rédigés avec l'IA.",
     breaking: "Dernière heure",
     developing: "En développement",
     ours: "Résumé de la rédaction",
-    watch: "Sous surveillance",
     what: "Ce qui s'est passé",
     matters: "Pourquoi c'est important",
     read: "Lire",
-    source: "Voir la nouvelle",
     from: "D'après",
-    outlets: (n: number) => `${n} médias`,
     left: (s: number) => `${s} s restantes`,
     pause: "Pause",
     play: "Lecture",
@@ -128,12 +115,10 @@ const COPY = {
     next: "Suivant",
     replay: "Revoir les 88 secondes",
     done: "Vous êtes à jour.",
-    doneSub: (n: number, o: number) =>
-      `${n} nouvelles en 88 secondes, dont ${o} de notre rédaction.`,
+    doneSub: (n: number) => `${n} résumés de la rédaction en 88 secondes.`,
     all: "Toutes les nouvelles",
     reduced:
       "La lecture automatique est désactivée, car votre appareil demande moins de mouvement.",
-    mix: (o: number, n: number) => `${o} sur ${n} de notre rédaction`,
     empty: "Les 88 secondes se préparent. Revenez dans quelques minutes.",
     list: "Au programme",
   },
@@ -183,55 +168,7 @@ function videoFor(
   });
 }
 
-const DESK_LOOK: Record<DeskId, { color: CoverColor; motif: CoverMotif }> = {
-  canada: { color: "signal", motif: "rules" },
-  ai: { color: "night", motif: "grid" },
-  robotics: { color: "spruce", motif: "bars" },
-  tech: { color: "lake", motif: "dots" },
-  people: { color: "brass", motif: "rings" },
-};
-const BIG_SKIP = new Set(
-  "a an the how why what who when where new after as at by for from in into of on over to with and but or is are was were it its this that these those le la les un une des du de et en au aux pour par sur dans".split(
-    " ",
-  ),
-);
-
-/** The one number or name in a headline worth setting huge: "$700M", "80%", "1 million", "Nvidia". */
-function bigWord(headline: string): string {
-  const num = headline.match(
-    /\$?\d[\d,.]*(?:\s?(?:%|percent|per cent|pour cent|million|billion|milliards?|millions?|[MBK]\b))?/i,
-  );
-  if (num) {
-    return num[0]
-      .replace(/\s?(percent|per cent|pour cent)/i, "%")
-      .replace(/\s?millions?/i, "M")
-      .replace(/\s?(billion|milliards?)/i, "B")
-      .replace(/[.,]+$/, "")
-      .trim();
-  }
-  const words = headline.match(/[\p{L}\p{N}][\p{L}\p{N}&'’.-]*/gu) ?? [];
-  const cap = (w?: string) => !!w && /^\p{Lu}/u.test(w) && !BIG_SKIP.has(w.toLowerCase());
-  const at = words.findIndex((w) => cap(w));
-  if (at < 0) return "AI";
-  const one = words[at].replace(/['’]s$/i, "");
-  // Two-word names ("Hugging Face", "Google DeepMind") when they still fit.
-  const two = cap(words[at + 1]) ? `${one} ${words[at + 1].replace(/['’]s$/i, "")}` : "";
-  return (two && two.length <= 14 ? two : one).slice(0, 14);
-}
-
-/** A designed card for a story we have no picture for: desk colours, one big word, the outlets. */
-function deskCover(desk: DeskId, headline: string, outlets: string[], locale: Locale): Cover {
-  const look = DESK_LOOK[desk] ?? DESK_LOOK.ai;
-  const big = bigWord(headline);
-  const small = outlets.slice(0, 2).join(" · ");
-  return {
-    ...look,
-    en: { kicker: deskLabel(desk, "en"), big, small },
-    fr: { kicker: deskLabel(desk, "fr"), big, small },
-  };
-}
-
-/** Pick the reel: breaking first, then our newsroom, then other outlets only to fill. */
+/** Pick the reel: ours on a breaking event first, then the newest. */
 function buildSlides(
   summaries: NewsroomSummary[],
   stories: Story[],
@@ -244,46 +181,17 @@ function buildSlides(
     const video = videoFor(a.en.headline, a.slug.en, originals, now);
     return {
       id: a.id,
-      source: "ours",
       desk: deskOfSummary(a),
       flag,
       headline: a[locale].headline,
       what: firstSentence(a[locale].dek || a[locale].news),
       matters: firstSentence(a[locale].matters ?? ""),
-      outlets: a.outlets,
+        outlets: a.outlets,
       at: a.createdAt,
       visual: video ? { kind: "video", original: video } : a.cover.art ? { kind: "topic", image: artImage(a.id, a.cover.art) } : { kind: "cover", cover: a.cover },
-      target: { to: "/article/$slug", slug: a.slug[locale] },
+      slug: a.slug[locale],
     };
   };
-  const fromStory = (s: Story, outlets: string[], at: string, flag: Flag): Slide => {
-    const d = display(s, locale);
-    const desk = deskOf(s);
-    const video = videoFor(s.title, null, originals, now);
-    const visual: Visual = video
-      ? { kind: "video", original: video }
-      : s.image
-        ? { kind: "photo", url: s.image, outlet: s.source }
-        : {
-            kind: "cover",
-            cover: deskCover(desk, d.title, outlets, locale),
-            label: `AI Broadsheet · ${COPY[locale].watch}`,
-          };
-    return {
-      id: s.id,
-      source: "watch",
-      desk,
-      flag,
-      headline: d.title,
-      what: d.summary ? firstSentence(d.summary) : "",
-      matters: "",
-      outlets,
-      at,
-      visual,
-      target: { to: "/story/$id", id: s.id },
-    };
-  };
-
   const fresh = summaries
     .filter((a) => ageH(a.createdAt) < 48)
     .sort((x, y) => y.createdAt.localeCompare(x.createdAt));
@@ -308,11 +216,8 @@ function buildSlides(
     if (ours) {
       used.add(ours.id);
       out.push(fromSummary(ours, flag));
-    } else {
-      const lead = c.stories.find((s) => s.lang === locale) ?? c.lead;
-      out.push(fromStory(lead, [...new Set(c.stories.map((s) => s.source))], c.latest, flag));
+      c.stories.forEach((s) => used.add(s.id));
     }
-    c.stories.forEach((s) => used.add(s.id));
   }
 
   // 2. Our newsroom, newest first.
@@ -324,14 +229,6 @@ function buildSlides(
     out.push(fromSummary(a, null));
   }
 
-  // 3. Only on a thin day: the events several outlets are covering.
-  for (const c of clusters) {
-    if (out.length >= MAX_SLIDES) break;
-    if (c.sources < 2 || c.stories.some((s) => used.has(s.id))) continue;
-    c.stories.forEach((s) => used.add(s.id));
-    const lead = c.stories.find((s) => s.lang === locale) ?? c.lead;
-    out.push(fromStory(lead, [...new Set(c.stories.map((s) => s.source))], c.latest, null));
-  }
   return out;
 }
 
@@ -395,7 +292,6 @@ export function EightyEight({
   );
   const n = slides.length;
   const per = n > 0 ? TOTAL_MS / n : TOTAL_MS;
-  const oursCount = slides.filter((s) => s.source === "ours").length;
 
   const root = useRef<HTMLElement>(null);
   const onScreen = useOnScreen(root);
@@ -561,7 +457,7 @@ export function EightyEight({
                   {done ? (
                     <div className="eighty-in">
                       <p className="hl text-[2rem] sm:text-[2.4rem] leading-tight">{c.done}</p>
-                      <p className="mt-2 text-white/80">{c.doneSub(n, oursCount)}</p>
+                      <p className="mt-2 text-white/80">{c.doneSub(n)}</p>
                       <ul className="mt-5 grid grid-cols-4 gap-2 max-w-[34rem]" aria-label={c.list}>
                         {slides.slice(0, 8).map((x, k) => (
                           <li key={x.id}>
@@ -620,7 +516,6 @@ export function EightyEight({
                       </button>
                     </li>
                   ))}
-                  <li className="mt-3 text-[0.8rem] text-white/55">{c.mix(oursCount, n)}</li>
                 </ol>
               </div>
               {reduced && <p className="mt-4 text-[0.82rem] text-white/60">{c.reduced}</p>}
@@ -665,10 +560,8 @@ function SlideView({
             </span>
           )}
           <span className="text-white">{deskLabel(s.desk, locale)}</span>
-          <span className={s.source === "ours" ? "text-brass" : "text-white/70"}>
-            {s.source === "ours" ? c.ours : c.watch}
-          </span>
-          {s.source === "ours" && <AiBadge kind="summary" dark />}
+          <span className="text-brass">{c.ours}</span>
+          <AiBadge kind="summary" dark />
           <span className="text-white/50 font-semibold normal-case tracking-normal">
             ·{" "}
             <time dateTime={s.at} suppressHydrationWarning>
@@ -702,7 +595,7 @@ function SlideView({
             s={s}
             className="inline-flex items-center gap-1 font-semibold text-brass hover:underline"
           >
-            {s.source === "ours" ? c.read : c.source}{" "}
+            {c.read}{" "}
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </SlideLink>
         </p>
@@ -809,24 +702,6 @@ function SlideVisual({
     );
   }
 
-  if (v.kind === "photo") {
-    return (
-      <figure className={box}>
-        <img
-          src={v.url}
-          alt=""
-          loading="lazy"
-          className={`h-full w-full object-cover ${active ? "eighty-drift" : ""}`}
-        />
-        {!compact && (
-          <figcaption className="absolute bottom-0 right-0 bg-black/70 px-2 py-1 text-[0.7rem] text-white/80">
-            Photo: {v.outlet}
-          </figcaption>
-        )}
-      </figure>
-    );
-  }
-
   if (v.kind === "topic") {
     const im = v.image, photo = photoOf(im);
     return (
@@ -859,7 +734,6 @@ function SlideVisual({
         cover={v.cover}
         locale={locale}
         size={compact ? "thumb" : "hero"}
-        label={v.label}
         className={`h-full w-full ${compact ? "!aspect-video" : ""} ${active ? "eighty-drift" : ""}`}
       />
     </div>
@@ -875,21 +749,9 @@ function SlideLink({
   className?: string;
   children: React.ReactNode;
 }) {
-  if (s.target.to === "/article/$slug") {
-    const fixture = newsroomFixtureRequested() ? ({ fixture: "1" } as never) : undefined;
-    return (
-      <Link
-        to="/article/$slug"
-        params={{ slug: s.target.slug }}
-        search={fixture}
-        className={className}
-      >
-        {children}
-      </Link>
-    );
-  }
+  const fixture = newsroomFixtureRequested() ? ({ fixture: "1" } as never) : undefined;
   return (
-    <Link to="/story/$id" params={{ id: s.target.id }} className={className}>
+    <Link to="/article/$slug" params={{ slug: s.slug }} search={fixture} className={className}>
       {children}
     </Link>
   );
