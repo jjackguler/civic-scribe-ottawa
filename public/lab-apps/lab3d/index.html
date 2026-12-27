@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Laboratory | AI Broadsheet Labs</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="lab.css">
+</head>
+<body class="intro">
+<img id="still" src="still.jpg" alt="">
+<canvas id="c" tabindex="0" aria-label="3D laboratory"></canvas>
+<div id="tags" aria-hidden="true"></div>
+<header id="top">
+  <a class="brand" target="_top" href="https://aibroadsheet.com/labs/laboratory"><b>AI Broadsheet</b> <span id="brandlab">Young Lab</span></a>
+  <div class="opts">
+    <button id="snd" type="button"></button>
+    <button id="lite" type="button"></button>
+    <span class="langs" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="fr">FR</button><button type="button" data-l="tr">TR</button></span>
+  </div>
+</header>
+<main id="intro">
+  <h1 id="h1">Ten benches. Ten ideas behind AI.</h1>
+  <p id="dek">Walk around the lab and work the machines with your own hands. No account, no chat with an AI, nothing you do is sent anywhere.</p>
+  <div class="row"><button id="play" class="big sun" type="button">Play the bead machine</button><button id="enter" class="big" type="button">Walk in</button></div>
+  <p id="load" role="status"><span id="loadt">Opening the lab</span> <i><s id="bar"></s></i></p>
+</main>
+<nav id="strip" aria-label="Benches"><p id="hint"></p><ol id="list"></ol></nav>
+<aside id="panel" hidden tabindex="-1"></aside>
+<script type="module" src="main.js"></script>
+</body>
+</html>

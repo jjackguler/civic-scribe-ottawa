@@ -6,6 +6,17 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Labs: the Laboratory, one 3D room with ten games (27 Dec 2026)
+- Owner: "the labs should be like a real laboratory and work in beautiful 3D". `/labs/laboratory` (EN and FR), first card on `/labs`.
+- The room is a self-contained page: `public/lab-apps/lab3d/` (plain modules, three.js r170, about 6 MB, English, French and
+  Turkish). `?bench=wind` opens one bench, `?enter=1` the room, `?light=1` the version without 3D. No network calls beyond its
+  own files, no account; progress stays in the browser (`aib-lab...` keys). No live lights: the light is baked into `lmA.webp` and `lmF.webp`.
+- Each bench is `g/<id>.js` (panel), `g/<id>.logic.js` (the machine, no browser needed) and `g/<id>3d.js` (its moving parts); the first
+  bench is `bead.js`, `brain.js` and the fifth `wind.js`, `seeds.js`. The words are in `text.js`, `stations.js` and each bench.
+- The page around it: `src/routes/labs.laboratory.tsx` and `src/lib/laboratory.ts`. Pictures of the benches: `public/labs/laboratory/`.
+- Serious and beautiful, never toys, mascots or cartoon icons. Each bench names the game that inspired it; nothing of theirs is copied.
+- Test: `scripts/laboratory-test.ts` (texts match, every file is there, the machines do what the benches say).
+
 ## Security basics (26 Dec 2026)
 - `src/lib/request-guard.ts` runs around every server answer: size limit, content, framing and permissions headers. Only the
   paths in `FRAMEABLE` may be shown inside another site (teachers open them in Nearpod). A new page for class use goes there.

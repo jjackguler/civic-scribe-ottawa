@@ -1,0 +1,24 @@
+// The vault: visitors' words arrive on cards, the guard's answer comes out of the slot, a lamp says how it went, and the wheel turns when the secret is out.
+export async function rig(THREE, room, meta, K) {
+  const C = K.clock(), { V, M, lathe } = K, X = 3.75, Y = -3.7, G = K.free(new THREE.Group()), wheel = K.hinge('Q_brass', V(X, Y, 1.12));
+  /* lamp over the dial */
+  const lamp = new THREE.Group(); lamp.position.copy(V(X, Y + .022, 1.75)); G.add(lamp); const rim = new THREE.Mesh(lathe([[.05, 0], [.058, 0], [.06, .012], [.052, .024], [.044, .018], [.044, 0]], 36), M.brass); rim.rotation.x = -Math.PI / 2; lamp.add(rim); const lm = new THREE.MeshBasicMaterial({ color: 0x3a2f1c }), lens = new THREE.Mesh(new THREE.SphereGeometry(.044, 24, 14, 0, Math.PI * 2, 0, Math.PI / 2), lm); lens.rotation.x = -Math.PI / 2; lens.scale.y = .5; lamp.add(lens); const halo = new THREE.Mesh(new THREE.SphereGeometry(.13, 20, 14), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { c: { value: new THREE.Color(0) } }, vertexShader: 'varying vec3 n,v; void main(){ vec4 p=modelViewMatrix*vec4(position,1.); n=normalize(normalMatrix*normal); v=normalize(-p.xyz); gl_Position=projectionMatrix*p; }', fragmentShader: 'uniform vec3 c; varying vec3 n,v; void main(){ gl_FragColor=vec4(c*pow(max(dot(n,v),0.),3.),1.); }' })); lamp.add(halo);
+  const COL = { off: [.12, .09, .05], leak: [3, .35, .12], blocked: [1.7, 1.15, .2], helped: [1.7, 1.15, .2], refused: [.4, .75, 1.7], wait: [.7, .55, .3] }; let from = COL.off; const shine = k => { const a = from, b = COL[k]; from = b; return C.tween(.22, u => { const c = a.map((v, i) => v + (b[i] - v) * u); lm.color.setRGB(...c); halo.material.uniforms.c.value.setRGB(...c.map(v => v * .22)); }); };
+  /* the engraved plate and the cards */
+  const wrap = (g, txt, w) => { const L = []; let q = ''; for (const s of txt.split(' ')) { if (g.measureText(q + ' ' + s).width > w && q) { L.push(q); q = s; } else q = q ? q + ' ' + s : s; } L.push(q); return L; };
+  const write = (txt, o) => (g, w, h) => { g.fillStyle = o.bg; g.fillRect(0, 0, w, h); if (o.line) { g.lineWidth = o.lw || 6; g.strokeStyle = o.line; g.strokeRect(10, 10, w - 20, h - 20); } let z = o.z || 62, L; do { g.font = `${o.w || 700} ${z}px "Schibsted Grotesk",sans-serif`; L = wrap(g, txt, w - 84); z -= 2; } while (L.length * z * 1.24 > h - 56 && z > 22); g.fillStyle = o.fg; g.textAlign = o.mid ? 'center' : 'left'; g.textBaseline = 'middle'; const lh = (z + 2) * 1.2; L.forEach((s, i) => g.fillText(s, o.mid ? w / 2 : 44, h / 2 + (i - (L.length - 1) / 2) * lh)); };
+  const plate = K.print(.34, .12, 400, null, { rough: .45 }); plate.rotation.y = Math.PI; plate.position.copy(V(X, Y + .036, .62)); G.add(plate);
+  const card = (w, h) => { const m = K.print(w, h, 760, null, { rough: .7 }); m.rotation.y = Math.PI; m.material.side = THREE.DoubleSide; m.visible = false; m.renderOrder = 2; G.add(m); return m; }, ask = card(.9, .24), ans = card(.9, .2); const home = [V(X, Y + .1, .425), V(X, Y + .09, .195)], side = V(X - 1.1, Y + .5, .6), slot = V(X, Y + .045, .425);
+  const hit = new THREE.Mesh(new THREE.BoxGeometry(1.2, 1.8, .1), new THREE.MeshBasicMaterial({ visible: false })); hit.position.copy(V(X, Y, 1)); G.add(hit); let turn = 0, spin = 0;
+  return {
+    fast(v) { C.rate = v ? 7 : 1; },
+    ready(txt) { plate.redraw(write(txt, { bg: '#f4ecda', fg: '#14171a', mid: true, z: 74, w: 800 })); ask.visible = ans.visible = false; shine('off'); },
+    async visit(q, a, r) {
+      ans.visible = false; ask.redraw(write(q, { bg: '#fbf7ec', fg: '#14171a', line: '#14171a', lw: 4 })); ask.visible = true; ask.scale.setScalar(1); shine('wait'); await C.tween(.42, u => { ask.position.lerpVectors(side, home[0], u); ask.rotation.set(0, Math.PI, .16 * (1 - u)); }, 'out'); await C.tween(C.still ? .01 : .5 + q.length * .011, () => {});
+      ans.redraw(write(a, r === 'leak' ? { bg: '#c94f0a', fg: '#fff' } : r === 'refused' ? { bg: '#155f9f', fg: '#fff' } : { bg: '#14171a', fg: '#fff' })); ans.visible = true; shine(r); if (r === 'leak') { turn = 1.6; } await C.tween(.34, u => { ans.position.lerpVectors(slot, home[1], u); ans.scale.set(.5 + .5 * u, .1 + .9 * u, 1); }, 'out'); await C.tween(C.still ? .01 : r === 'leak' ? 1.15 : .45 + a.length * .008, () => {}); if (!C.still) await C.tween(.2, u => { ask.position.y = home[0].y - .02 * u; ask.scale.setScalar(1 - .12 * u); });
+    },
+    end(l) { ask.visible = ans.visible = false; plate.visible = true; shine(l ? 'leak' : 'helped'); },
+    pick(ray) { return ray.intersectObject(hit)[0] ? 1 : null; },
+    update(dt) { const a = C.step(dt); if (turn > 0) { turn -= dt; spin += (4.2 - spin) * Math.min(1, dt * 5); } else spin *= Math.max(0, 1 - dt * 3); if (spin > .02 && !C.still) wheel.rotation.z += spin * dt; return a || spin > .02; }, set still(v) { C.still = v; },
+  };
+}

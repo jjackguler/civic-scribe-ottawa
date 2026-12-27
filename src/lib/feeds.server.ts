@@ -137,7 +137,7 @@ export async function buildSitemap(): Promise<string> {
   for (const path of ["/labs/young", "/labs/young/explorers", "/labs/young/makers", "/labs/young/classroom", "/labs/young/grown-ups"]) entries.push({ path, changefreq: "monthly", priority: "0.6" });
   for (const a of YOUNG_ACTIVITIES) entries.push({ path: `/labs/young/${a.id}`, changefreq: "monthly", priority: "0.5" });
   entries.push({ path: "/labs/canada-field-guide", changefreq: "monthly", priority: "0.6" });
-  for (const path of ["/labs/world-model", "/labs/teach-the-machine", "/labs/field-trips"]) entries.push({ path, changefreq: "monthly", priority: "0.6" });
+  for (const path of ["/labs/laboratory", "/labs/world-model", "/labs/teach-the-machine", "/labs/field-trips"]) entries.push({ path, changefreq: "monthly", priority: "0.6" });
   for (const t of TRIPS) entries.push({ path: `/labs/field-trips/${t.slug}`, changefreq: "monthly", priority: "0.6" });
   entries.push({ path: "/labs/body", changefreq: "monthly", priority: "0.6" });
   for (const o of ORGANS) entries.push({ path: `/labs/body/${o.slug}`, changefreq: "monthly", priority: "0.6" });
@@ -311,6 +311,7 @@ export async function buildLlmsTxt(): Promise<string> {
     ["/funding", "AI funding and grants in Canada"],
     ["/government", "Government and public-sector AI"],
     ["/labs", "Interactive AI Labs"],
+    ["/labs/laboratory", "The Laboratory: ten hands-on AI games in 3D"],
     ["/labs/young", "Young Lab: AI literacy for classrooms"],
     ["/glossary", "AI glossary A-Z"],
     ["/podcast", "Podcast"],

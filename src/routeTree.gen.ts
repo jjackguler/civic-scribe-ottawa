@@ -81,6 +81,7 @@ import { Route as ImmersiveSlugRouteImport } from './routes/immersive.$slug'
 import { Route as LabsIndexRouteImport } from './routes/labs.index'
 import { Route as LabsPathRouteImport } from './routes/labs.$path'
 import { Route as LabsCanadaFieldGuideRouteImport } from './routes/labs.canada-field-guide'
+import { Route as LabsLaboratoryRouteImport } from './routes/labs.laboratory'
 import { Route as LabsTeachTheMachineRouteImport } from './routes/labs.teach-the-machine'
 import { Route as LabsWorldModelRouteImport } from './routes/labs.world-model'
 import { Route as LearnIndexRouteImport } from './routes/learn.index'
@@ -467,6 +468,11 @@ const LabsCanadaFieldGuideRoute = LabsCanadaFieldGuideRouteImport.update({
   path: '/labs/canada-field-guide',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LabsLaboratoryRoute = LabsLaboratoryRouteImport.update({
+  id: '/labs/laboratory',
+  path: '/labs/laboratory',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LabsTeachTheMachineRoute = LabsTeachTheMachineRouteImport.update({
   id: '/labs/teach-the-machine',
   path: '/labs/teach-the-machine',
@@ -657,6 +663,7 @@ export interface FileRoutesByFullPath {
   '/immersive/$slug': typeof ImmersiveSlugRoute
   '/labs/$path': typeof LabsPathRoute
   '/labs/canada-field-guide': typeof LabsCanadaFieldGuideRoute
+  '/labs/laboratory': typeof LabsLaboratoryRoute
   '/labs/teach-the-machine': typeof LabsTeachTheMachineRoute
   '/labs/world-model': typeof LabsWorldModelRoute
   '/learn/$slug': typeof LearnSlugRoute
@@ -756,6 +763,7 @@ export interface FileRoutesByTo {
   '/immersive/$slug': typeof ImmersiveSlugRoute
   '/labs/$path': typeof LabsPathRoute
   '/labs/canada-field-guide': typeof LabsCanadaFieldGuideRoute
+  '/labs/laboratory': typeof LabsLaboratoryRoute
   '/labs/teach-the-machine': typeof LabsTeachTheMachineRoute
   '/labs/world-model': typeof LabsWorldModelRoute
   '/learn/$slug': typeof LearnSlugRoute
@@ -856,6 +864,7 @@ export interface FileRoutesById {
   '/immersive/$slug': typeof ImmersiveSlugRoute
   '/labs/$path': typeof LabsPathRoute
   '/labs/canada-field-guide': typeof LabsCanadaFieldGuideRoute
+  '/labs/laboratory': typeof LabsLaboratoryRoute
   '/labs/teach-the-machine': typeof LabsTeachTheMachineRoute
   '/labs/world-model': typeof LabsWorldModelRoute
   '/learn/$slug': typeof LearnSlugRoute
@@ -957,6 +966,7 @@ export interface FileRouteTypes {
     | '/immersive/$slug'
     | '/labs/$path'
     | '/labs/canada-field-guide'
+    | '/labs/laboratory'
     | '/labs/teach-the-machine'
     | '/labs/world-model'
     | '/learn/$slug'
@@ -1056,6 +1066,7 @@ export interface FileRouteTypes {
     | '/immersive/$slug'
     | '/labs/$path'
     | '/labs/canada-field-guide'
+    | '/labs/laboratory'
     | '/labs/teach-the-machine'
     | '/labs/world-model'
     | '/learn/$slug'
@@ -1155,6 +1166,7 @@ export interface FileRouteTypes {
     | '/immersive/$slug'
     | '/labs/$path'
     | '/labs/canada-field-guide'
+    | '/labs/laboratory'
     | '/labs/teach-the-machine'
     | '/labs/world-model'
     | '/learn/$slug'
@@ -1255,6 +1267,7 @@ export interface RootRouteChildren {
   ImmersiveSlugRoute: typeof ImmersiveSlugRoute
   LabsPathRoute: typeof LabsPathRoute
   LabsCanadaFieldGuideRoute: typeof LabsCanadaFieldGuideRoute
+  LabsLaboratoryRoute: typeof LabsLaboratoryRoute
   LabsTeachTheMachineRoute: typeof LabsTeachTheMachineRoute
   LabsWorldModelRoute: typeof LabsWorldModelRoute
   LearnSlugRoute: typeof LearnSlugRoute
@@ -1797,6 +1810,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LabsCanadaFieldGuideRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/labs/laboratory': {
+      id: '/labs/laboratory'
+      path: '/labs/laboratory'
+      fullPath: '/labs/laboratory'
+      preLoaderRoute: typeof LabsLaboratoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/labs/teach-the-machine': {
       id: '/labs/teach-the-machine'
       path: '/labs/teach-the-machine'
@@ -2039,6 +2059,7 @@ const rootRouteChildren: RootRouteChildren = {
   ImmersiveSlugRoute: ImmersiveSlugRoute,
   LabsPathRoute: LabsPathRoute,
   LabsCanadaFieldGuideRoute: LabsCanadaFieldGuideRoute,
+  LabsLaboratoryRoute: LabsLaboratoryRoute,
   LabsTeachTheMachineRoute: LabsTeachTheMachineRoute,
   LabsWorldModelRoute: LabsWorldModelRoute,
   LearnSlugRoute: LearnSlugRoute,
