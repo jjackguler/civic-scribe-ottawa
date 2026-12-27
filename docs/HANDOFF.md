@@ -17,6 +17,11 @@ directives file, morning Canadian AI Brief, Output watch issue).
 - Serious and beautiful, never toys, mascots or cartoon icons. Each bench names the game that inspired it; nothing of theirs is copied.
 - Test: `scripts/laboratory-test.ts` (texts match, every file is there, the machines do what the benches say).
 
+## The mark (26 Dec 2026)
+- Owner: "the b logo next to AI looks meaningless". The gold b no longer stands beside the name. The browser tab, the touch
+  icon and the publisher logo are now AI in the nameplate's cells, drawn by `scripts/render-favicon.mjs`.
+- The installed app and the iOS and Android apps still wear the gold b. The owner has not decided about those.
+
 ## Security basics (26 Dec 2026)
 - `src/lib/request-guard.ts` runs around every server answer: size limit, content, framing and permissions headers. Only the
   paths in `FRAMEABLE` may be shown inside another site (teachers open them in Nearpod). A new page for class use goes there.
