@@ -1,5 +1,18 @@
 [
   {
+    "id": "90gud9",
+    "at": "2026-12-27T15:08:44.100Z",
+    "stage": "copy",
+    "headline": "Dedicated cryptanalysis safeguards for Gemini",
+    "reasons": [
+      "Not in the sources (names or numbers): CISA.",
+      "Remove the hype word \"breaking\".",
+      "Too close to Google DeepMind's wording (\"after extensive discussions with defenders and engagement with the u s government…\") in \"article.details\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Remove the hype word \"breaking\"."
+    ]
+  },
+  {
     "id": "li6awj",
     "at": "2026-12-26T15:07:15.438Z",
     "stage": "copy",
