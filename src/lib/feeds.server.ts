@@ -304,7 +304,7 @@ export async function buildLlmsTxt(): Promise<string> {
   for (const [p, t] of [
     ["/news", "Live AI news from named outlets"],
     ["/canada", "Canada: AI news, policy and funding"],
-    ["/week", "The week in six stories"],
+    ["/week", "The week in AI, robotics and tech"],
     ["/dispatch", "All newsroom summaries"],
     ["/originals", "Original videos and explainers"],
     ["/sir-jack", "The Sir Jack Files"],

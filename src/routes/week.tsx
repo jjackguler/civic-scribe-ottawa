@@ -54,12 +54,12 @@ function Week() {
             )}
             <p className="meta mt-8">
               {fr
-                ? "Choix et rédaction : le rédacteur en chef. Les faits viennent des sources liées; les chiffres d'entreprises sont présentés comme des affirmations. "
-                : "Picked and written by the editor. Every fact is on the linked page; company figures are shown as claims. "}
+                ? "Choix du rédacteur en chef, rédaction avec l'aide de l'IA. Les faits viennent des sources liées; les chiffres d'entreprises sont présentés comme des affirmations. "
+                : "Picked by the editor, written with AI help. Every fact is on the linked page; company figures are shown as claims. "}
               <Link to="/how-we-use-ai" className="text-lake hover:underline">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link>
             </p>
           </div>
-          <aside className="min-w-0"><NewsletterBox /></aside>
+          <aside className="min-w-0"><NewsletterBox variant="inline" /></aside>
         </div>
       </div>
     </PageShell>
