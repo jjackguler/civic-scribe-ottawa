@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useRef, type ReactNode } from "react";
 import { PageShell } from "@/components/PageShell";
+import { Turn } from "@/components/editions/Section";
 import { usePens } from "@/components/editions/Islands";
 import { BOOKS } from "@/lib/books";
 import { EDITORIALS, formatDate } from "@/lib/editorials";
@@ -94,6 +95,7 @@ function IdeasPage() {
           <p>{fr ? `Les passages de cette page viennent de The New Cave, écrit par l'éditeur d'${SITE.name} et présenté parce qu'il est de lui, pas comme une publicité.` : `The passages on this page come from The New Cave, written by the editor of ${SITE.name} and shown here because it is his, not as advertising.`} {pick(book.aiNote)} <Link to="/books/$slug" params={{ slug: book.slug }}>{fr ? "À propos du livre" : "About the book"}</Link></p>
         </div>
       </div>
+      <Turn page="/ideas" />
     </PageShell>
   );
 }

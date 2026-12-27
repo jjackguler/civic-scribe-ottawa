@@ -1,10 +1,8 @@
 /**
- * The film that opens the Watch page. Drawn in code from cut paper, 32 seconds, English on-screen text.
+ * A film of our own on the Watch page. Drawn in code from cut paper, 32 seconds, English on-screen text.
  * Facts and sources: docs/look.md, "Films". To feature another film, change FILM; the shelves below keep every video.
  */
-import { Link } from "@tanstack/react-router";
 import { useLocale } from "@/lib/locale-context";
-import { videoSlug, type Original } from "@/lib/originals-types";
 
 const STILLS = [
   { file: "s-79", en: "Film frame: the number 79 in orange with a burned roll across it", fr: "Image du film : le nombre 79 en orange, barré d'un rouleau brûlé" },
@@ -35,7 +33,7 @@ export function FilmLead() {
   const L = COPY[locale];
   return (
     <div className="ed"><div className="w">
-      <h1 className="vh">{L.title}</h1>
+      <h2 className="vh">{L.title}</h2>
       <div className="cine">
         <div className="c1"><span className="tag b">{L.know}</span><p className="big1">{L.big}</p>{L.facts.map(f => <p key={f}>{f}</p>)}</div>
         <div className="scr">
@@ -47,34 +45,5 @@ export function FilmLead() {
       <div className="stills">{STILLS.map(s => <img key={s.file} src={`/img/editions/${s.file}.webp`} width={480} height={853} loading="lazy" decoding="async" alt={s[locale]} />)}</div>
       <p className="cred">{L.sources}</p>
     </div></div>
-  );
-}
-
-/** Cut-paper pictures for films already on the shelves, by video id: each gets a panel under the lead film. */
-const PANELS: Record<string, { img: string; n: { en: string; fr: string }; en: [string, string, string]; fr: [string, string, string] }> = {
-  "202612231201-open-seconds-01-bell-regina": {
-    img: "regina", n: { en: "300,000", fr: "300 000" },
-    en: ["homes use about as much power as this building will", "Bell's AI data centre beside Regina. Residents have protested over water, power and noise.", "Cut-paper picture: a long black data centre with lit windows above a small snowy town"],
-    fr: ["foyers consomment à peu près autant que ce bâtiment", "Le centre de données d'IA de Bell, près de Regina. Des résidents ont protesté contre le bruit et la demande en eau et en électricité.", "Image en papier découpé : un long centre de données noir aux fenêtres éclairées au-dessus d'une petite ville enneigée"],
-  },
-};
-
-export function FilmPanels({ items }: { items: Original[] }) {
-  const { locale } = useLocale();
-  const fr = locale === "fr";
-  const list = items.filter(o => PANELS[o.id]);
-  if (!list.length) return null;
-  return (
-    <div className="ed">
-      {list.map(o => {
-        const p = PANELS[o.id], [line, text, alt] = p[locale];
-        return (
-          <article key={o.id} className="nf sk is-row">
-            <div className="art"><p className="n">{p.n[locale]}</p><img src={`/img/editions/${p.img}.webp`} width={900} height={1000} loading="lazy" decoding="async" alt={alt} /></div>
-            <div className="tx"><h2>{line}</h2><p>{text}</p><Link className="ed-btn is-full" to={`/video/${videoSlug(o)}` as never}>{fr ? "Voir" : "Watch"}, {Math.round(o.durationSec)} {fr ? "secondes" : "seconds"}</Link></div>
-          </article>
-        );
-      })}
-    </div>
   );
 }

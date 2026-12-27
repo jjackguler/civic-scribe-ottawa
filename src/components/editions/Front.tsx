@@ -5,9 +5,7 @@ import { useLocale } from "@/lib/locale-context";
 import { COVER_ART, type Lead, halfOf } from "@/lib/cover-art";
 import { calmCover, COVER_ANSWERS, coverOf } from "@/lib/cover-specs";
 import { HEADS, passageCredit, passageFor, passageText } from "@/lib/new-cave";
-import { coverHtml, rowsHtml } from "@/editions/covers";
-import { lampsHtml, mountLamps } from "@/editions/lamps";
-import { filmsFor } from "@/lib/films";
+import { coverHtml } from "@/editions/covers";
 import type { Original } from "@/lib/originals-types";
 import { localePath } from "@/lib/seo";
 import { BYLINE, creditWord, TOPIC_KICKER, type LeadText, type NewsroomSummary, type OpenQuestion } from "@/lib/newsroom";
@@ -17,6 +15,7 @@ import { ledgerDate } from "@/lib/ledger";
 import { photoFor } from "@/components/look/Photo";
 import { DailyThree } from "@/components/look/DailyThree";
 import { OpenQuestionsList } from "@/components/look/OpenQuestions";
+import { useOpenQuestions } from "@/lib/newsroom";
 import type { DailyQuiz } from "@/lib/youth-core";
 import { creditLine, imageAlt, topicPhotoUrl } from "@/lib/topic-images";
 import { placesIn } from "@/lib/places";
@@ -83,21 +82,6 @@ export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }
   return <section ref={ref} className={`ed cv is-${cover.tone} is-${cover.kind}${cover.kind === "object" ? ` is-${cover.shape}` : ""}`} dangerouslySetInnerHTML={markup} />;
 }
 
-/** The films as lamps: lit until you have seen them. src/editions/lamps.ts. */
-export function LampBand({ items }: { items: Original[] }) {
-  const { locale } = useLocale();
-  const ref = useRef<HTMLElement>(null);
-  const films = filmsFor(items, locale);
-  const key = films.map(f => f.id).join();
-  const markup = useMemo(() => ({ __html: lampsHtml(films, locale, true) }), [key, locale]); // eslint-disable-line react-hooks/exhaustive-deps
-  useEffect(() => {
-    const el = ref.current;
-    return el && films.length > 2 ? mountLamps(el, films, { locale }) : undefined;
-  }, [key, locale]); // eslint-disable-line react-hooks/exhaustive-deps
-  if (films.length < 3) return null;
-  return <section ref={ref} key={`${key}${locale}`} className="ed lmb" aria-label={locale === "fr" ? "Films" : "Films"} dangerouslySetInnerHTML={markup} />;
-}
-
 const picture = { bar: "barrier", gap: "gap", door: "door", kite: "kite" } as const;
 /** An article from Ideas beside the news. The passage changes with the day. */
 export function IdeaBox({ day }: { day: string }) {
@@ -135,33 +119,13 @@ export function StoryPassage({ id }: { id: string }) {
   );
 }
 
-/** The day's other stories in quiet rows (src/editions/covers.ts, rowsHtml). */
-export function TheBrief({ items }: { items: NewsroomSummary[] }) {
-  const { locale } = useLocale();
-  const fr = locale === "fr";
-  const html = rowsHtml(items.slice(0, 5).map(s => {
-    const image = photoFor(s);
-    return {
-      headline: s[locale].headline, line: s[locale].news || s[locale].dek, credit: `${creditWord(s, locale)} ${s.outlets.slice(0, 2).join(", ")}`, href: localePath(`/article/${s.slug[locale]}`, locale),
-      image: image && { src: topicPhotoUrl(image, 480), alt: imageAlt(image, locale) }, photo: image ? creditLine(image, locale) : "",
-    };
-  }));
-  const markup = useMarkup(html);
-  if (!items.length) return null;
-  return (
-    <section className="qrs w" aria-labelledby="brief-h">
-      <h2 id="brief-h">{fr ? "Le Brief" : "The Brief"}</h2>
-      {/* rowsHtml escapes every word it is given. */}
-      <div dangerouslySetInnerHTML={markup} />
-    </section>
-  );
-}
-
 /** Three narrow columns: the quiz, the newest viral check, and what nobody knows yet. */
 export function Desks({ quiz, questions }: { quiz: DailyQuiz | null; questions: OpenQuestion[] | null }) {
   const { locale, pick } = useLocale();
   const fr = locale === "fr";
   const e = REALITY_CHECK[0];
+  // A desk with nothing in it is left out, heading and all.
+  const open = useOpenQuestions(questions).data ?? [];
   return (
     <div className="desks w">
       <section><DailyThree initial={quiz} /></section>
@@ -175,10 +139,12 @@ export function Desks({ quiz, questions }: { quiz: DailyQuiz | null; questions: 
           <Link className="go" to="/reality-check">{fr ? "Toutes les vérifications" : "All checks"}</Link>
         </section>
       )}
-      <section aria-labelledby="unknown-h">
-        <h2 className="t" id="unknown-h">{fr ? "On ne le sait pas encore" : "We don't know yet"}</h2>
-        <OpenQuestionsList initial={questions} max={3} />
-      </section>
+      {open.length > 0 && (
+        <section aria-labelledby="unknown-h">
+          <h2 className="t" id="unknown-h">{fr ? "On ne le sait pas encore" : "We don't know yet"}</h2>
+          <OpenQuestionsList initial={questions} max={3} />
+        </section>
+      )}
     </div>
   );
 }

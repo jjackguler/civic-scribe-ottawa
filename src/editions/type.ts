@@ -114,6 +114,8 @@ const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 const row = (l: Line) => `<span style="font-size:${l.size}cqw;height:${r3(l.top + l.bottom + GAP)}em;line-height:${r3(2 * l.top - 0.6)};font-stretch:${l.wdth}%">${l.runs.map(r => `<${r.grid ? "i" : "b"} data-t="${esc(r.text)}"></${r.grid ? "i" : "b"}>`).join("")}</span>`;
 /** A heading that keeps its own size: the same two hands, inside ordinary text. */
 export const handsHtml = (text: string) => joined(hands(text)).map(r => (r.grid ? `<span class="mh">${esc(r.text)}</span>` : esc(r.text))).join("");
+/** How tall the two settings come out, in parts of the column's width: for a page of a fixed height (stage.css). */
+export const typeHeight = (text: string, fit: Fit = {}) => ({ wide: r3(height(setType(text, fit.wide ?? 32, 20, fit.plain)) / 100), narrow: r3(height(setType(text, fit.narrow ?? 74, 30, fit.plain)) / 100) });
 /** `plain`: all in ink. For the calm page (covers.ts), where a second hand in the headline is one voice too many. */
 export type Fit = { wide?: number; narrow?: number; plain?: boolean };
 /** The inside of a heading: the sentence itself, and its two settings for the eye. */

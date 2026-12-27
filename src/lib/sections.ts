@@ -27,8 +27,7 @@ export const SECTIONS: Section[] = [
     id: "canada", to: "/canada", label: { en: "Canada", fr: "Canada" },
     items: [
       { label: { en: "AI in Canada", fr: "L'IA au Canada" }, to: "/canada" },
-      { label: { en: "AI Ministry tracker", fr: "Suivi du ministère de l'IA" }, to: "/ministry" },
-      { label: { en: "Government", fr: "Gouvernement" }, to: "/government" },
+      { label: { en: "Government and the AI minister", fr: "Gouvernement et ministre de l'IA" }, to: "/government" },
       { label: { en: "AI funding in Canada", fr: "Financement de l'IA au Canada" }, to: "/funding" },
     ],
   },

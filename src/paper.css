@@ -17,20 +17,26 @@
 @font-face { font-family: "AIB Poster"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/poster.woff2") format("woff2"); }
 @font-face { font-family: "AIB Grid"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("./fonts/grid.woff2") format("woff2"); }
 
+/* The display voice of the composed pages (27 Dec 2026): Bodoni Moda, Open Font License (src/fonts/OFL-BodoniModa.txt), cut down
+   to Latin. Only large: the lead, a number, a first letter, a pull quote. */
+@font-face { font-family: "Bodoni Moda"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("./fonts/display.woff2") format("woff2"); }
+@font-face { font-family: "Bodoni Moda"; font-style: italic; font-weight: 400 800; font-display: swap; src: url("./fonts/display-italic.woff2") format("woff2"); }
+
 /* 2. Day */
 :root {
+  --font-display-serif: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
   --font-ink: "AIB Ink", "Arial Black", Arial, sans-serif; --font-masthead: "AIB Head", "Arial Black", Arial, sans-serif; --font-grid: "AIB Grid", var(--font-ink); --font-brand: var(--font-masthead);
   --font-poster: "AIB Poster", Impact, "Arial Narrow Bold", sans-serif;
   --paper: #eae7de; --surface: #f4f2eb; --sheet: #f6f4ed; --sheet-t: #14171a; --ice: #dedbd0; --line: #cac6b9; --muted-ink: #4b5158; --lake: #0a4f7c;
   --sky: #bcd8ee; --sun-f: #fbcb35; --sun-t: #14171a; --sky-f: #bcd8ee; --sky-t: #14171a; --coral-f: #ff7a5e; --coral-t: #14171a;
 }
 :root .lab { --paper: #eae7de; --lab-bg: #eae7de; --lab-sky: #bcd8ee; --surface: #f4f2eb; --line: #cac6b9; --ice: #dedbd0; --muted-ink: #4b5158; --lake: #0a4f7c; }
-.lk-foot, .lk-stk, .lk-open, .lk-nl, .lk-box, .lk-art:not(.is-sky) { --paper: #f6f4ed; }
+.lk-stk, .lk-open, .lk-nl, .lk-box, .lk-art:not(.is-sky) { --paper: #f6f4ed; }
 .lk-sc, .lk-clips li, .lk-case, .lk-art .lk-ph.is-drawn, .ed .pt span, .ed .step, .ed .tell, .ed .cine video, .cv-say:not(.is-1, .is-2, .is-3), .cv-say:not(.is-1, .is-2, .is-3)::after, .ed-cw-g span { background: var(--sheet); }
 .ed-cw-clue.is-on span { background: var(--sheet); box-shadow: 0 0 0 4px var(--sheet); }
 .ed-tray { background: linear-gradient(var(--sheet), var(--ice)); }
 .tone-1 .lk-tx, .cv-say.is-3, .cv-say.is-3::after, .ed-cw-g input.is-word, .ed .bk2, .ed .i3 { background: var(--sky-f); }
-.lk-stk, .lk-open, .lk-art, .lk-box, .lk-foot, .ed .how, .ed .nf, .ed .bk1, .cv.is-sun { background: var(--sun-f); }
+.lk-stk, .lk-open, .lk-art, .lk-box, .ed .how, .ed .nf, .ed .bk1, .cv.is-sun { background: var(--sun-f); }
 .lk-art.is-sky, .cv.is-sky { background: var(--sky-f); }
 .lk-nl, .lk-art.is-coral, .ed .i1, .cv.is-coral, .cv-hang figcaption { background: var(--coral-f); }
 .cv.is-white { background: var(--sheet); }
@@ -44,7 +50,7 @@
   --sky: #122c40; --sky-ink: #c9e3f8; --sun-f: #2a2210; --sun-t: #ffd966; --sky-f: #122c40; --sky-t: #c9e3f8; --coral-f: #3b1a12; --coral-t: #ffab95; --black: #0b0d0e;
 }
 :root[data-theme="dark"] .lab { --paper: #15181a; --lab-bg: #15181a; --lab-sky: #122c40; --lab-on-sky: #c9e3f8; --surface: #1f2427; --ink: #e7e3d8; --line: #3a4145; --ice: #2a3034; --muted-ink: #a8adab; --lake: #93c9ee; }
-:root[data-theme="dark"] :is(.lk-stk, .lk-open, .lk-art:not(.is-sky, .is-coral), .lk-box, .lk-foot, .ed .how, .ed .bk1, .cv.is-sun) { --ink: var(--sun-t); --on: var(--sun-t); --muted-ink: #cdb878; --lake: var(--sun-t); --line: #574823; --paper: #15181a; --surface: #362c16; color: var(--sun-t); }
+:root[data-theme="dark"] :is(.lk-stk, .lk-open, .lk-art:not(.is-sky, .is-coral), .lk-box, .ed .how, .ed .bk1, .cv.is-sun) { --ink: var(--sun-t); --on: var(--sun-t); --muted-ink: #cdb878; --lake: var(--sun-t); --line: #574823; --paper: #15181a; --surface: #362c16; color: var(--sun-t); }
 :root[data-theme="dark"] :is(.lk-art.is-sky, .cv.is-sky, .ed .bk2, .ed .i3, .lk-daily, .lk-vir) { --ink: var(--sky-t); --on: var(--sky-t); --muted-ink: #9dbdd6; --line: #2c4e68; --paper: #15181a; color: var(--sky-t); }
 :root[data-theme="dark"] :is(.lk-nl, .lk-art.is-coral, .ed .i1, .cv.is-coral) { --ink: var(--coral-t); --on: var(--coral-t); --muted-ink: #d99a89; --lake: var(--coral-t); --line: #6b3527; --paper: #15181a; color: var(--coral-t); }
 :root[data-theme="dark"] :is(.cv.is-white, .cv.is-black) { color: var(--ink); }
@@ -56,7 +62,6 @@
 :root[data-theme="dark"] .lk-tag { background: #15181a; } :root[data-theme="dark"] .lk-tag.is-yes { color: #5fd6a1; } :root[data-theme="dark"] .lk-tag.is-no { color: #ff9a82; }
 :root[data-theme="dark"] :is(.lk-stk, .lk-nl, .lk-box, .lk-open) .lk-btn.is-full { color: #15181a; }
 :root[data-theme="dark"] :is(.lk-fol, .lk-btn)[aria-pressed="true"] { color: #15181a; }
-:root[data-theme="dark"] .lk-foot { border-top-color: var(--sun-t); } :root[data-theme="dark"] .lk-foot .text-brand-ink { color: var(--sun-t) !important; }
 :root[data-theme="dark"] .lk-pen[aria-pressed="true"] span { color: #14171a; }
 :root[data-theme="dark"] .lk-bar::after { background: var(--sun-t); }
 :root[data-theme="dark"] .ed .desks .lk-bar::after { background: var(--ink); }

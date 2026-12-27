@@ -238,8 +238,9 @@
 .ed .lead .h1 a { text-decoration: none; } .ed .lead .h1 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; }
 .ed .lead .cols { columns: 2; column-gap: 34px; font-size: 20px; line-height: 1.46; margin-top: 24px; }
 .ed .lead figure { margin-top: 26px; } .ed .lead figure img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
-.ed .desks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-block: 62px 60px; }
-.ed .desks > section { padding: 0 28px; border-left: 1px solid var(--line); } .ed .desks > section:first-child { padding-left: 0; border: 0; } .ed .desks > section:last-child { padding-right: 0; }
+/* One, two or three desks: a desk with nothing in it takes no room. */
+.ed .desks { display: flex; padding-block: 62px 60px; } .ed .desks > section { flex: 1 1 0; min-width: 0; } .ed .desks > section:empty { display: none; }
+.ed .desks > section { padding: 0 28px; border-left: 1px solid var(--line); } .ed .desks > section:first-child { padding-left: 0; border: 0; } .ed .desks > section:last-child { padding-right: 0; } .ed .desks > section:empty + section { padding-left: 0; border-left: 0; }
 .ed .desks h2.t { font: 400 46px/.95 var(--font-poster); margin-bottom: 12px; }
 .ed .desks .q { font: 600 22px/1.2 var(--font-serif); margin-bottom: 12px; }
 .ed .desks .lk-daily { background: none; padding: 0; color: inherit; margin: 0; max-width: none; }
@@ -254,7 +255,7 @@
 .ed .nf.is-row { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); margin-top: 56px; } .ed .nf.is-row .art { height: min(56vw, 760px); } .ed .nf.is-row .tx { border-top: 0; border-left: 7px solid var(--ink); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; } .ed .nf.is-row .n { font-size: min(15vw, 210px); }
 .ed .ed-btn { text-decoration: none; }
 .ed .lead .h1.is-long { font-size: clamp(36px, 4.5vw, 64px); max-width: 15em; line-height: 1.02; }
-.ed .stamp.is-long { font-size: 44px; border-width: 5px; }
+.ed .stamp.is-long { font-size: 40px; line-height: 1; border-width: 5px; max-width: 8em; rotate: -2.5deg; margin: 12px 0 30px 4px; }
 .ed .lk-cred { font: 12.5px/1.35 var(--font-sans); color: var(--muted-ink); margin-top: 6px; }
 /* until the map's code runs, or without it, the steps are plain boxes under each other */
 .ed .fly:not(.is-on) { height: auto; } .ed .fly:not(.is-on) .stage { position: static; height: auto; padding: 24px var(--pad); } .ed .fly:not(.is-on) canvas { display: none; } .ed .fly:not(.is-on) .steps, .ed .fly:not(.is-on) .step { position: static; margin-bottom: 16px; }
@@ -262,7 +263,7 @@
 .ed .how a, .ed .go { min-height: 44px; }
 @media (max-width: 760px) {
   .ed .front.is-plain { grid-template-columns: minmax(0, 1fr); } .ed .lead .cols { columns: 1; }
-  .ed .desks { grid-template-columns: minmax(0, 1fr); padding-block: 34px 30px; } .ed .desks > section { border-left: 0; padding: 22px 0 26px; border-top: 1px solid var(--line); } .ed .desks > section:first-child { border-top: 0; }
+  .ed .desks { display: block; padding-block: 34px 30px; } .ed .desks > section { border-left: 0; padding: 22px 0 26px; border-top: 1px solid var(--line); } .ed .desks > section:first-child { border-top: 0; }
   .ed .nf.is-row { grid-template-columns: minmax(0, 1fr); } .ed .nf.is-row .art { height: 104vw; } .ed .nf.is-row .n { font-size: 27vw; } .ed .nf.is-row .tx { border-left: 0; border-top: 7px solid var(--ink); }
   .ed .opin li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
 }

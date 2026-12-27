@@ -1,7 +1,9 @@
+import { Fragment } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
-import { FilmLead, FilmPanels } from "@/components/editions/FilmLead";
-import { OriginalCard } from "@/components/Originals";
+import { FilmLead } from "@/components/editions/FilmLead";
+import { Films, Folio, Rail, Stage, Turn } from "@/components/editions/Section";
+import { asFilm, filmStage, playable } from "@/lib/panels";
 import { getOriginalsFast, useOriginals } from "@/lib/originals";
 import { useLocale } from "@/lib/locale-context";
 import { SITE } from "@/lib/site";
@@ -28,43 +30,46 @@ const SHELVES = [...ORIGINAL_SECTIONS.filter(s => s.id === "news"), ...ORIGINAL_
 function OriginalsPage() {
   const initial = Route.useLoaderData();
   const { data } = useOriginals(initial);
-  const { locale } = useLocale();
-  const fr = locale === "fr";
-  const items = data?.items ?? [];
+  const { locale } = useLocale(), fr = locale === "fr", items = data?.items ?? [], own = playable(items, locale);
+  // One order for the player: a reader who goes on to the next film stays on the shelf they opened.
+  const shelves = SHELVES.map(s => ({ s, films: own.filter(o => originalSection(o) === s.id).map(o => asFilm(o, locale)) })).filter(x => x.films.length), films = shelves.flatMap(x => x.films);
   return (
     <PageShell>
+      <Folio page="/originals" title={fr ? "À voir" : "Watch"} note={items.length ? undefined : fr ? "Les premiers films arrivent bientôt." : "The first films are on their way."}>
+        <ul className="dk">{shelves.map(({ s }) => <li key={s.id}><a href={`#${s.id}`}>{fr ? s.fr : s.en}</a></li>)}</ul>
+      </Folio>
+      <Stage panels={filmStage(items, locale)} title="Films" />
+      <Films films={films}>
+        {shelves.map(({ s, films: row }, i) => {
+          const from = films.indexOf(row[0]), name = fr ? s.fr : s.en, wall = i === 0 && row.length >= 9;
+          return (
+            <Fragment key={s.id}>
+              {/* The newest films as one composed page: one large, eight small. The others of that shelf follow in a row. */}
+              {wall && <Rail id={s.id} wall films={row.slice(0, 9)} title={name} from={from} />}
+              {row.length > (wall ? 9 : 0) && <Rail id={wall ? undefined : s.id} films={wall ? row.slice(9) : row} title={wall ? (fr ? "Plus tôt" : "Earlier") : name} from={from + (wall ? 9 : 0)}
+                all={s.id === "noir" ? { href: fr ? "/fr/sir-jack" : "/sir-jack", label: fr ? "Ouvrir les dossiers" : "Open the case files" } : null} />}
+            </Fragment>
+          );
+        })}
+      </Films>
       <FilmLead />
-      <FilmPanels items={items} />
-      <section className="container-mw mt-10">
-        {items.length === 0 ? (
-          <p className="font-serif text-[1.15rem] max-w-xl">{fr ? "Les premiers explicatifs arrivent bientôt." : "The first explainers are on their way."}</p>
-        ) : (
-          SHELVES.map(s => {
-            const shelf = items.filter(o => originalSection(o) === s.id);
-            if (!shelf.length) return null;
-            return (
-              <div key={s.id} id={s.id} className="mb-14 scroll-mt-24">
-                <h2 className="masthead-serif text-[2.2rem] sm:text-[3rem] leading-none pt-3 border-t-[7px] border-ink">{s.id === "noir" && <span className="font-sans text-[0.9rem] font-bold tracking-normal align-middle mr-3">{fr ? "Archives" : "Archive"}</span>}{fr ? s.fr : s.en}</h2>
-                <p className="font-serif text-[1.05rem] text-muted-foreground mb-5">{fr ? s.dekFr : s.dekEn}
-                  {s.id === "noir" && <> <Link to="/sir-jack" className="text-lake font-semibold hover:underline whitespace-nowrap">{fr ? "Ouvrir les dossiers →" : "Open the case files →"}</Link></>}
-                </p>
-                <div className="grid gap-x-6 gap-y-10 grid-cols-2 md:grid-cols-3 xl:grid-cols-4">
-                  {shelf.map(o => <OriginalCard key={o.id} o={o} />)}
-                </div>
-              </div>
-            );
-          })
-        )}
-      </section>
-      <section className="container-mw mt-14 max-w-3xl">
-        <h2 className="masthead-serif text-[1.6rem] mb-2">{fr ? "Comment ils sont faits" : "How they're made"}</h2>
-        <p className="font-serif text-[1.1rem] leading-relaxed">
-          {fr
-            ? "Nos choix éditoriaux passent en premier, puis les résumés de notre rédaction, puis les sujets rapportés par plusieurs médias. Les textes sont rédigés avec l'aide de l'IA à partir des sources citées. Des contrôles automatiques comparent les noms, les chiffres et les citations aux textes sources; ils ne remplacent pas la vérification humaine. Les voix sont synthétiques et les crédits de chaque vidéo précisent les outils et les médias utilisés. Les images d'archives du collage sont décoratives : elles ne représentent pas les personnes de la nouvelle."
-            : "Our editorial selections come first, followed by our newsroom summaries and stories reported by multiple outlets. Scripts are written with AI assistance from the cited sources. Automated checks compare names, numbers and quotations with those texts; they do not replace human verification. Voices are synthetic, and each video's credits identify the tools and media used. Archive images in the collage are decoration, not depictions of the people in the story."}
-        </p>
-        <p className="mt-3"><Link to="/standards" hash="ai-desk" className="text-lake font-semibold hover:underline">{fr ? "Nos normes" : "Our standards"}</Link></p>
-      </section>
+      <div className="ed"><div className="w"><ol className="hds hds-1"><li className="hd is-full">
+        <p className="hd-m"><b>{fr ? "Comment ils sont faits" : "How they're made"}</b></p>
+        <div>
+          <p className="hd-t" style={{ marginTop: 0 }}>
+            {fr
+              ? "Les textes sont rédigés avec l'aide de l'IA à partir des sources citées. Les voix sont synthétiques. Des contrôles automatiques comparent les noms, les chiffres et les citations aux textes sources; ils ne remplacent pas la vérification humaine."
+              : "Scripts are written with AI assistance from the cited sources. Voices are synthetic. Automated checks compare names, numbers and quotations with those texts; they do not replace human verification."}
+          </p>
+          <details><summary>{fr ? "Le choix des sujets et les images" : "How stories are picked, and the pictures"}</summary><p>
+            {fr
+              ? "Nos choix éditoriaux passent en premier, puis les résumés de notre rédaction, puis les sujets rapportés par plusieurs médias. Les crédits de chaque vidéo précisent les outils et les médias utilisés. Les images d'archives du collage sont décoratives : elles ne représentent pas les personnes de la nouvelle. "
+              : "Our editorial selections come first, followed by our newsroom summaries and stories reported by multiple outlets. Each video's credits identify the tools and media used. Archive images in the collage are decoration, not depictions of the people in the story. "}
+            <Link to="/standards" hash="ai-desk">{fr ? "Nos normes" : "Our standards"}</Link>
+          </p></details>
+        </div>
+      </li></ol></div></div>
+      <Turn page="/originals" />
     </PageShell>
   );
 }

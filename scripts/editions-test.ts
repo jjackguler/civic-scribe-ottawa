@@ -4,6 +4,8 @@
  *
  *   npx tsx scripts/editions-test.ts
  */
+import { openNow } from "../src/lib/funding";
+import { releaseParts, TENDERS } from "../src/lib/releases";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
@@ -11,7 +13,7 @@ import { fileURLToPath } from "node:url";
 import { COVER_ART, halfOf, pickLead, pickLeads, readsRight } from "../src/lib/cover-art";
 import { calmCover, COVERS, coverOf, pencilFor } from "../src/lib/cover-specs";
 import { filmsFor } from "../src/lib/films";
-import { coverHtml, rowsHtml } from "../src/editions/covers";
+import { coverHtml } from "../src/editions/covers";
 import { sizes } from "../src/editions/pencil";
 import { clockSvg, handRing, lampsHtml } from "../src/editions/lamps";
 import { placesIn } from "../src/lib/places";
@@ -26,6 +28,11 @@ import { PLATE } from "../src/editions/nameplate";
 import { board, cellOf, COLS, isLetter, LIGHTS, ROWS, SECONDS, SHOWS } from "../src/editions/led";
 import { artImage, creditLine, imageAlt, photoFor, photoOf, topicPhotoUrl } from "../src/lib/topic-images";
 import { creditWord, type NewsroomSummary } from "../src/lib/newsroom-types";
+import { firstLetter, lamps, sheetHtml } from "../src/editions/sheet";
+import { claimPanels, CLAIM_FILMS, filmStage, figureOf, sectionStage, sheetOf } from "../src/lib/panels";
+import { headsHtml, railHtml, stageHtml } from "../src/editions/stage";
+import type { Original } from "../src/lib/originals-types";
+import type { RealityCheckEntry } from "../src/lib/reality-check-schema";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const read = (p: string) => readFileSync(join(ROOT, p), "utf8");
@@ -73,7 +80,7 @@ for (const a of Object.values(COVER_ART)) {
 const words5 = { paras: ["One <b>paragraph</b>."], by: "By", credit: "Reported by A & B.", href: "/article/x", more: "More" };
 for (const [id, spec] of Object.entries(COVERS)) for (const l of ["en", "fr"] as const) {
   const html = coverHtml(coverOf(id, l, words5)!);
-  assert(html.includes("One &lt;b&gt;paragraph&lt;/b&gt;.") && !/undefined|NaN/.test(html), `${id} ${l}`);
+  assert(html.includes("&lt;b&gt;paragraph&lt;/b&gt;.") && !/undefined|NaN/.test(html), `${id} ${l}`);
   assert(spec.headline[l].length <= 64 && spec.dek[l].length > 20, `${id} ${l}: headline fits a poster`);
 }
 const doors = coverHtml(coverOf("1qsgg1r", "en", words5)!);
@@ -127,7 +134,7 @@ assert(x > 0 && x < 1200 && y > 0 && y < 800);
 const sections = read("src/lib/sections.ts"), routes = new Set(readdirSync(join(ROOT, "src/routes")).filter(f => f.endsWith(".tsx")).map(f => "/" + f.replace(/\.tsx$/, "").replace(/\.index$/, "").replace(/\./g, "/")));
 const menu = [...sections.matchAll(/to: "(\/[^"]*)"/g)].map(m => m[1]);
 for (const to of menu) assert(routes.has(to) || to === "/immersive/challenger-1986", `menu points to a page that is not there: ${to}`);
-for (const to of ["/news", "/dispatch", "/week", "/canada", "/ministry", "/government", "/funding", "/reality-check", "/ledger", "/open-desk", "/manifesto", "/standards", "/corrections", "/editor", "/desk", "/interviews", "/listen", "/immersive", "/originals", "/sir-jack", "/labs", "/labs/young", "/learn", "/glossary", "/tools", "/showcase", "/app", "/ask", "/how-we-use-ai", "/about", "/newsletter", "/tips", "/advertise", "/ideas", "/authors", "/back-page"]) assert(menu.includes(to), `missing from the menu: ${to}`);
+for (const to of ["/news", "/dispatch", "/week", "/canada", "/government", "/funding", "/reality-check", "/ledger", "/open-desk", "/manifesto", "/standards", "/corrections", "/editor", "/desk", "/interviews", "/listen", "/immersive", "/originals", "/sir-jack", "/labs", "/labs/young", "/learn", "/glossary", "/tools", "/showcase", "/app", "/ask", "/how-we-use-ai", "/about", "/newsletter", "/tips", "/advertise", "/ideas", "/authors", "/back-page"]) assert(menu.includes(to), `missing from the menu: ${to}`);
 assert.equal((sections.match(/^    id: "/gm) ?? []).length, 7, "seven sections");
 
 // Pictures named in the new pages exist, and none is heavy.
@@ -206,7 +213,6 @@ assert(!/<img|cv-ph/.test(bare) && !french.includes('class="pq"'), "no picture, 
 for (const h of [large, shown, bare, french]) assert.equal(big(h), 1, "one large thing");
 for (let d = 0; d < 5; d++) assert.equal(calmCover({ ...spoke, createdAt: new Date(Date.UTC(2026, 11, 24 + d)).toISOString() }, "en", null, "", words5).tone, "white", "no colour unless the page asks for it");
 assert(!/<i data-t/.test(coverHtml(calmCover({ ...plain[0], en: { ...plain[0].en, headline: "AI wrote 72% of it" } }, "en", null, "", words5))) && /<i data-t/.test(typeHtml("AI wrote 72% of it")), "the calm page speaks in one hand");
-assert(rowsHtml([{ headline: "<b>A</b>", line: "x", credit: "Announced by A & B", href: "/a" }]).includes("&lt;b&gt;A&lt;/b&gt;</a></h3>"));
 assert.equal(pencilFor(spoke, "en"), null, "on the story's own page the headline is the large thing");
 assert(pencilFor({ ...spoke, id: "abguard26" }, "fr")!.fix && Object.entries(COVERS).filter(([, c]) => c.kind === "pencil").length === 1, "words are struck out only on a page made by a person");
 for (const t of ["x".repeat(20), "a ".repeat(80)]) for (const v of Object.values(sizes({ text: t, mark: "m".repeat(24) }))) assert(v > 2 && v * 24 * 0.53 <= 92.01, "the marked phrase fits on one line");
@@ -214,5 +220,44 @@ for (const f of ["ring", "line", "strike", "two-en", "two-fr"]) assert(existsSyn
 for (const c of Object.values(COVERS)) if (c.kind === "object") for (const src of [c.image.src, c.shadow].filter(Boolean)) assert(existsSync(new URL(`../public${src}`, import.meta.url)), src);
 assert(pickLead([plain[0], { ...spoke, id: "own" }, ...plain.slice(1)])!.story.id === "own", "a story with its own words goes before a plain one");
 assert.deepEqual([creditWord({ official: true }, "en"), creditWord({}, "en"), creditWord({ official: true }, "fr")], ["Announced by", "Reported by", "Annoncé par"]);
+
+// The section pages (26 Dec 2026): a stage, headlines, a rail. Everything on them is ours; without code every film and story is a link.
+const reel = [film("20", "Who checked the Mars rover route?"), film("21", "The Sir Jack Files #17: The Case"), film("22", "Toronto hospital tests robot nurses"), film("23", "What is new in the lab"), { ...film("19", "Robots at home"), aspect: "16:9" }] as unknown as Original[];
+const { panels, used } = sectionStage(plain, reel, "en"), stage = stageHtml(panels, "en", "News"), under = sheetOf(plain, reel, used, "en"), sheet = sheetHtml(under.sheet!, "en");
+assert.equal(panels[0].kind, "film", "a film opens the stage");
+assert(!/Sir Jack|Robots at home/.test(stage), "the archive and wide films stay off the stage");
+assert.equal((stage.match(/data-go=/g) ?? []).length, panels.length);
+assert(!/NaN|undefined/.test(stage) && (stage.match(/href="[^"]*"/g) ?? []).every(h => /^href="\/(video|article)\//.test(h)), "only our own pages");
+// The composed page (27 Dec 2026): everything that is not on the stage is on the page or behind its button, once.
+assert(under.rows.every(r => r.href.startsWith("/article/")) && under.rows.length + under.ids.size === plain.length - [...used].filter(id => plain.some(x => x.id === id)).length, "nothing said twice, nothing lost");
+assert(!/NaN|undefined/.test(sheet) && (sheet.match(/href="[^"]*"/g) ?? []).every(h => /^href="\/(video|article)\//.test(h)), "the composed page holds only our own pages");
+assert((sheet.match(/class="sh-g"/g) ?? []).length <= 1 && (sheet.match(/<h2/g) ?? []).length === 1, "one outsized number, one lead");
+for (const m of sheet.matchAll(/data-rail="(\d+)"/g)) assert(under.films[Number(m[1])], "a film on the page is in the player");
+const counted = (big: string, small: string) => figureOf({ ...plain[0], cover: { ...plain[0].cover, en: { kicker: "", big, small }, fr: { kicker: "", big, small } } }, "en");
+assert.equal(counted("72%", "of Americans say so")!.share, 72);
+assert.equal(counted("40%", "more films than last year")!.share, null, "growth is never drawn as a share");
+assert.equal(counted("GPT-6", "a model"), null, "a name is not a number");
+assert.equal((lamps(72, "x").match(/<circle/g) ?? []).length, 100); assert.equal((lamps(72, "x").match(/is-off/g) ?? []).length, 28);
+assert(firstLetter("Élan <b>").includes('<span class="sr-only">Élan</span>') && !firstLetter("a <b>").includes("<b> "), "a first letter is read as part of its word");
+assert(existsSync(join(ROOT, "src/fonts/OFL-BodoniModa.txt")));
+assert(!/Sir Jack/.test(railHtml(under.rail, "fr", "Films")) && headsHtml([{ headline: "<b>", href: "/a", day: "x", credit: "y" }], "en").includes("&lt;b&gt;"));
+const nurses = filmStage(reel, "en", 5, [plain.find(x => x.en.headline.startsWith("Toronto hospital"))!].map(x => ({ ...x, createdAt: "2026-12-22T00:00:00Z" })));
+assert(!JSON.stringify(nurses).includes("robot nurses"), "a story that is large on the page does not get its film above it too");
+const bothLangs = (t: string) => ({ en: t, fr: t }), check = (id: string, status: string) => ({ id, status, claim: bothLangs(`Claim ${id}`), title: bothLangs(id), checkedAt: "2026-12-19", approvedBy: "A Person", sources: [] }) as unknown as RealityCheckEntry;
+const marks = stageHtml(claimPanels([check("a", "attributed"), check("b", "refuted")], "en"), "en", "Checked");
+assert.equal((marks.match(/is-ring/g) ?? []).length, 1, "only a signed false gets the ring");
+assert(marks.indexOf("Claim b") < marks.indexOf("Claim a") && CLAIM_FILMS.length > 3);
+for (const f of ["news", "canada", "index"]) assert(!/StoryLink|StoryCard|LatestRail|AdSlot|clusterStories/.test(read(`src/routes/${f}.tsx`)), `${f}: no other outlet's headline, no advertisement`);
+
+// One page for official releases (27 Dec 2026): the minister once, in the reader's language, and a level with nothing is left out and said.
+const rel = (id: string, o: object) => ({ id, title: id, link: `https://www.canada.ca/${id}.html`, lang: "en", gov: true, level: "federal", minister: false, sourceId: "gc-en", publishedAt: "2026-12-20T00:00:00Z", ...o }) as unknown as Parameters<typeof releaseParts>[0][number];
+const some = [rel("a", { minister: true }), rel("a-fr", { minister: true, lang: "fr" }), rel("b", {}), rel("t", { sourceId: TENDERS }), rel("a2", { link: "https://www.canada.ca/a.html?x=1" })];
+const shape = (l: "en" | "fr", x = some) => releaseParts(x, l).parts.map(p => `${p.id}:${p.items.map(s => s.id)}`).join(" ");
+assert.equal(shape("en"), "minister:a federal:b tenders:t"); assert.equal(shape("fr").split(" ")[0], "minister:a-fr");
+assert(releaseParts(some, "en").federalOnly && !releaseParts([...some, rel("o", { level: "provincial" })], "en").federalOnly && !releaseParts([], "en").federalOnly);
+assert(/to: "\/government", statusCode: 301/.test(read("src/routes/ministry.tsx")) && !read("src/components/editions/Section.tsx").includes("/ministry"));
+// The large number on Canada counts only programs a reader can ask today; the floating Keeper stays off the pages, its own page in the menu.
+assert(openNow().every(p => p.url.startsWith("https://") && p.checked >= "2026-12-01") && !openNow().some(p => ["compute-access", "cifar"].includes(p.id)));
+assert(!/^import .*KeeperLauncher/m.test(read("src/components/PageShell.tsx")) && menu.includes("/ask"));
 
 console.log("Editions checks passed.");
