@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import { SiteHeader } from "./SiteHeader";
 import { SiteFooter } from "./SiteFooter";
-import { KeeperLauncher } from "./Keeper";
 import { MobileNav } from "./MobileApp";
 import { ReadingProgress, RevealObserver, RouteProgress } from "./Motion";
 
@@ -15,8 +14,8 @@ export function PageShell({ children }: { children: ReactNode }) {
       <MobileNav />
       <RevealObserver />
       <RouteProgress />
-      {/* On phones the floating Keeper competed with the story; it lives in the menu there. */}
-      <div className="hidden md:block"><KeeperLauncher /></div>
+      {/* The floating Keeper button left the pages (owner, 27 Dec 2026): it covered the text. The Keeper is at /ask, in the menu and
+          under "All pages". To bring the button back: <div className="hidden md:block"><KeeperLauncher /></div> from ./Keeper. */}
     </div>
   );
 }

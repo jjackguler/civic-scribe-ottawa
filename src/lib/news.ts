@@ -3,7 +3,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useMemo, useState } from "react";
 import type { NewsPayload, Story } from "./news-engine";
-import type { Topic, Level } from "./news-sources";
+import type { Topic } from "./news-sources";
 import { deskFor } from "./desk";
 import { DESKS, DESK_IDS, deskOf, deskOfTopic, deskOfSummary, deskOfOriginal, deskLabel, inDesk, isDeskId, legacySectionDesk, type DeskId } from "./desks";
 import type { Bi, Locale } from "./i18n";
@@ -94,12 +94,6 @@ export const SECTIONS: { id: SectionId; label: Bi }[] = DESKS.map(({ id, label }
 export function inSection(s: Story, id: SectionId): boolean {
   return inDesk(s, id);
 }
-
-export const LEVEL_LABEL: Record<Level, Bi> = {
-  federal: { en: "Federal", fr: "Fédéral" },
-  provincial: { en: "Provincial", fr: "Provincial" },
-  municipal: { en: "Municipal", fr: "Municipal" },
-};
 
 export function topicLabel(topic: Topic, locale: Locale) {
   return TOPICS.find(t => t.id === topic)?.label[locale] ?? topic;

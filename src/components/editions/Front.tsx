@@ -15,6 +15,7 @@ import { ledgerDate } from "@/lib/ledger";
 import { photoFor } from "@/components/look/Photo";
 import { DailyThree } from "@/components/look/DailyThree";
 import { OpenQuestionsList } from "@/components/look/OpenQuestions";
+import { useOpenQuestions } from "@/lib/newsroom";
 import type { DailyQuiz } from "@/lib/youth-core";
 import { creditLine, imageAlt, topicPhotoUrl } from "@/lib/topic-images";
 import { placesIn } from "@/lib/places";
@@ -123,6 +124,8 @@ export function Desks({ quiz, questions }: { quiz: DailyQuiz | null; questions: 
   const { locale, pick } = useLocale();
   const fr = locale === "fr";
   const e = REALITY_CHECK[0];
+  // A desk with nothing in it is left out, heading and all.
+  const open = useOpenQuestions(questions).data ?? [];
   return (
     <div className="desks w">
       <section><DailyThree initial={quiz} /></section>
@@ -136,10 +139,12 @@ export function Desks({ quiz, questions }: { quiz: DailyQuiz | null; questions: 
           <Link className="go" to="/reality-check">{fr ? "Toutes les vérifications" : "All checks"}</Link>
         </section>
       )}
-      <section aria-labelledby="unknown-h">
-        <h2 className="t" id="unknown-h">{fr ? "On ne le sait pas encore" : "We don't know yet"}</h2>
-        <OpenQuestionsList initial={questions} max={3} />
-      </section>
+      {open.length > 0 && (
+        <section aria-labelledby="unknown-h">
+          <h2 className="t" id="unknown-h">{fr ? "On ne le sait pas encore" : "We don't know yet"}</h2>
+          <OpenQuestionsList initial={questions} max={3} />
+        </section>
+      )}
     </div>
   );
 }

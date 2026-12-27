@@ -35,7 +35,7 @@ export function Rail({ films, title, all, from = 0, id, wall = false }: { wall?:
 export const PAGES = [
   { to: "/", en: "Front page", fr: "La une" }, { to: "/news", en: "News", fr: "Actualités" }, { to: "/canada", en: "Canada", fr: "Canada" }, { to: "/reality-check", en: "Checked", fr: "Vérifié" },
   { to: "/ideas", en: "Ideas", fr: "Idées" }, { to: "/immersive", en: "Places", fr: "Lieux" }, { to: "/originals", en: "Watch", fr: "À voir" }, { to: "/labs", en: "Try it", fr: "À essayer" },
-  { to: "/week", en: "The week", fr: "La semaine" }, { to: "/funding", en: "Funding", fr: "Financement" }, { to: "/government", en: "Governments", fr: "Gouvernements" }, { to: "/ministry", en: "AI Ministry", fr: "Ministère de l'IA" },
+  { to: "/week", en: "The week", fr: "La semaine" }, { to: "/funding", en: "Funding", fr: "Financement" }, { to: "/government", en: "Government", fr: "Gouvernement" },
 ] as const;
 type PagePath = (typeof PAGES)[number]["to"];
 

@@ -160,7 +160,7 @@ the sideways turning were beautiful." "Keep one design language." One order on e
 
 - What stands where is decided in `src/lib/panels.ts`, one pure module for the server, the browser and the tests.
 - No other outlet's headline and no advertisement on the front page, News or Canada. The outlets we summarize are named beside each headline, and linked inside
-  the summary. Links that leave the site: official releases on /ministry and /government, official pages on /funding, evidence on /reality-check, sources on /week.
+  the summary. Links that leave the site: official releases on /government, official pages on /funding, evidence on /reality-check, sources on /week.
 - Checked: only a claim signed as false gets the red ring.
 - One number on yellow, as big as the page: the open funding programs on Canada.
 - Three layouts: computer, tablet (1040 px and down), phone (760 px and down). The stage's height leaves room for its own arrows on the first screen.
@@ -184,7 +184,8 @@ Principles only, nothing copied. Code: `src/editions/sheet.ts`, `src/sheet.css`,
 - **One thing on a page is outsized.** Everything else keeps to twelve columns, 40 px apart.
 - **Four voices, one job each:** Bodoni Moda (`--font-display-serif`, OFL) for the lead, a number, a first letter; AIB Ink for the second
   story and poster words; Literata for text and the quiet story; Schibsted Grotesk for the standfirst and small print.
-- Bodoni is always set with `"opsz"` 7 to 15, the cut for small print: no thin strokes.
+- Bodoni is always set with `"opsz"` 7 to 11, the cut for small print: no thin strokes. The largest single figures take 7.
+- An outsized figure is always whole, with air around it (owner, 27 Dec 2026, about a 6 that ran under the band above). Never crop one for effect.
 - **A share is drawn only when the cover line says "of …"** (`figureOf`). Growth, prices and names are never drawn as lamps.
 - The verdict is that large only for a check the editor signed as false.
 - The lead's columns come from the story (`getSheetText`), at most about 130 words. Without it the page uses the summary.

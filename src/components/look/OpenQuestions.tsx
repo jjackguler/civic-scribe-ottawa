@@ -47,7 +47,7 @@ export function OpenQuestionsList({ initial, max = 4 }: { initial?: OpenQuestion
   const fr = locale === "fr";
   const { data } = useOpenQuestions(initial);
   const list = (data ?? []).slice(0, max);
-  if (!list.length) return <p>{fr ? "Rien d'ouvert pour l'instant." : "Nothing is open right now."}</p>;
+  if (!list.length) return null;
   return (
     <ul className="lk-qs">
       {list.map((q, i) => (

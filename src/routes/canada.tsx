@@ -5,7 +5,7 @@ import { getNewsroomFast, getSheetTextFast, useNewsroom } from "@/lib/newsroom";
 import { getOriginalsFast, useOriginals } from "@/lib/originals";
 import { slimOriginals } from "@/lib/originals-types";
 import { dayOf } from "@/lib/panels";
-import { PROGRAMS } from "@/lib/funding";
+import { oldestCheck, openNow } from "@/lib/funding";
 import { HUBS } from "@/lib/hubs";
 import { useLocale } from "@/lib/locale-context";
 import { SITE } from "@/lib/site";
@@ -14,7 +14,7 @@ import { setPageStatus } from "@/lib/http-status";
 
 /**
  * AI in Canada: our summaries and films on Canada, one number (the open funding programs in
- * funding.ts) and three guides (hubs.ts). Official releases are on /ministry and /government.
+ * funding.ts) and three guides (hubs.ts). Official releases are on /government.
  */
 const CANADA_GUIDES = ["ai-and-jobs-in-canada", "ai-and-privacy", "ai-for-small-business"];
 
@@ -57,8 +57,8 @@ export const Route = createFileRoute("/canada")({
             },
             {
               "@type": "WebPage",
-              name: locale === "fr" ? "Suivi du ministère de l'IA" : "AI Ministry tracker",
-              url: absUrl("/ministry", locale),
+              name: locale === "fr" ? "Le gouvernement et le ministre de l'IA" : "Government and the AI minister",
+              url: absUrl("/government", locale),
             },
           ],
         },
@@ -67,7 +67,7 @@ export const Route = createFileRoute("/canada")({
   component: CanadaHub,
 });
 
-const OPEN = PROGRAMS.filter(p => p.status === "open" || p.status === "ongoing");
+const OPEN = openNow();
 
 function CanadaHub() {
   const initial = Route.useLoaderData();
@@ -79,8 +79,7 @@ function CanadaHub() {
         page="/canada" figure={false} title="Canada" desk="canada" stories={data?.items ?? []} originals={originals?.items ?? []} text={initial.text} loading={isPending}
         nav={(
           <nav aria-label={fr ? "Au Canada" : "In Canada"}><ul className="dk">
-            <li id="ministry"><Link to="/ministry">{fr ? "Le ministère de l'IA" : "AI Ministry"}</Link></li>
-            <li id="governments"><Link to="/government">{fr ? "Gouvernements" : "Governments"}</Link></li>
+            <li id="governments"><Link to="/government">{fr ? "Gouvernement et ministre de l'IA" : "Government and the AI minister"}</Link></li>
             <li><Link to="/funding">{fr ? "Financement" : "Funding"}</Link></li>
           </ul></nav>
         )}
@@ -89,9 +88,9 @@ function CanadaHub() {
             <section id="funding" className="ed n6" aria-labelledby="ca-fund"><div className="w">
               <b aria-hidden="true">{OPEN.length}</b>
               <div>
-                <h2 id="ca-fund">{fr ? `${OPEN.length} programmes financent des projets d'IA au Canada et acceptent des demandes ou sont continus` : `${OPEN.length} programs that fund AI projects in Canada are open or ongoing`}</h2>
+                <h2 id="ca-fund">{fr ? `${OPEN.length} programmes qui financent des projets d'IA au Canada sont ouverts en ce moment` : `${OPEN.length} programs that fund AI projects in Canada are open right now`}</h2>
                 <ul>{OPEN.map(p => <li key={p.id}><Link to="/funding" hash={p.id}>{pick(p.name)}</Link></li>)}</ul>
-                <p>{fr ? "Vérifié sur les pages officielles le" : "Checked on the official pages,"} {dayOf(OPEN[0].checked, locale, true)}. <Link to="/funding">{fr ? "Voir les programmes" : "See the programs"}</Link></p>
+                <p>{fr ? "Vérifié sur les pages officielles le" : "Checked on the official pages,"} {dayOf(oldestCheck(OPEN), locale, true)}. <Link to="/funding">{fr ? "Voir les programmes" : "See the programs"}</Link></p>
               </div>
             </div></section>
             <section id="guides" className="ed" aria-labelledby="ca-guides"><div className="w thr">

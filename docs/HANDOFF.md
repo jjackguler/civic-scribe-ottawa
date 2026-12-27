@@ -8,12 +8,19 @@ directives file, morning Canadian AI Brief, Output watch issue).
 
 ## Section pages: stage, headlines, films (26 Dec 2026)
 - Owner: News, Canada and Checked "bombard" the reader; bring back the sideways hero and the films; one design language; a simpler footer; tablet and phone.
-- Rebuilt: /news, /canada, /reality-check, /originals, /dispatch, /week, /funding, /government, /ministry, the front page's first screen and the footer. See "Section pages" in `docs/look.md`.
+- Rebuilt: /news, /canada, /reality-check, /originals, /dispatch, /week, /funding, /government, the front page's first screen and the footer. See "Section pages" in `docs/look.md`.
 - /news and /canada no longer read the outside feed: they read the newsroom store (`getDeskNewsroom` for one desk) and answer 503 when it is empty.
 - Checks: the end of `scripts/editions-test.ts`.
 - **Composed pages (27 Dec 2026).** Owner: "design it like the SND award papers I gave you." Under the stage each section now has one
   composed newspaper page instead of rows (`src/editions/sheet.ts`, `src/sheet.css`), every page has a folio and a page turn, and the
   lead voice is Bodoni Moda in its sturdy cut. Rules and sources: "Composed pages" in `docs/look.md`.
+- **One government page (27 Dec 2026).** Owner: "AI Ministry and Government are the same thing, merge them." `/government` holds the minister's
+  releases, the rest of Ottawa, provinces, cities and tenders (`src/lib/releases.ts`); a part with nothing in it is left out, and the page says so when
+  everything is federal. `/ministry` answers 301 to it, in French too.
+- **The floating Keeper button is off the pages (27 Dec 2026).** The owner did not see what it was for, and it covered the text. `/ask`, its code and its menu line stay.
+  `KeeperLauncher` is still in `src/components/Keeper.tsx`; `PageShell.tsx` says how to bring it back.
+- **Funding (27 Dec 2026).** The large number counts only programs a reader can ask today (`openNow` in `src/lib/funding.ts`). Each program has its own
+  `checked` day: change the day only after reading the official page. The regional fund's southern Ontario intake ends 19 January 2027.
 
 ## Labs: the Laboratory, one 3D room with ten games (27 Dec 2026)
 - Owner: "the labs should be like a real laboratory and work in beautiful 3D". `/labs/laboratory` (EN and FR), first card on `/labs`.

@@ -3,7 +3,7 @@ import { useState } from "react";
 import { PageShell } from "@/components/PageShell";
 import { Folio, Turn } from "@/components/editions/Section";
 import { dayOf } from "@/lib/panels";
-import { PROGRAMS, AUDIENCE_LABEL, STATUS_LABEL, type Program } from "@/lib/funding";
+import { openNow, PROGRAMS, AUDIENCE_LABEL, STATUS_LABEL, type Program } from "@/lib/funding";
 import { useLocale } from "@/lib/locale-context";
 import { t } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
@@ -26,6 +26,7 @@ function FundingPage() {
   const { locale, pick } = useLocale(), fr = locale === "fr";
   const [aud, setAud] = useState<Aud>("all");
   const list = PROGRAMS.filter(p => aud === "all" || p.audience.includes(aud)).sort((a, b) => ORDER[a.status] - ORDER[b.status]);
+  const open = openNow(list).length, one = open === 1;
   return (
     <PageShell>
       <Folio page="/funding" title={t("moneyForAi", locale)} note={fr ? "Chaque programme a été vérifié sur sa page officielle, qui fait toujours foi." : "Each program was checked against its official page, and that page always wins."}>
@@ -35,7 +36,7 @@ function FundingPage() {
         </ul>
       </Folio>
       <div className="ed"><div className="w">
-        <p className="fu-n"><b>{list.filter(p => p.status === "open" || p.status === "ongoing").length}</b><span>{fr ? "programmes acceptent des demandes ou sont continus" : "programs are open or ongoing"}</span></p>
+        <p className="fu-n"><b>{open}</b><span>{fr ? (open < 2 ? "programme ouvert en ce moment" : "programmes ouverts en ce moment") : one ? "program is open right now" : "programs are open right now"}</span></p>
         <ol className="fu">
           {list.map(p => (
             <li key={p.id} id={p.id}>

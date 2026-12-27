@@ -4,6 +4,8 @@
  *
  *   npx tsx scripts/editions-test.ts
  */
+import { openNow } from "../src/lib/funding";
+import { releaseParts, TENDERS } from "../src/lib/releases";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
@@ -132,7 +134,7 @@ assert(x > 0 && x < 1200 && y > 0 && y < 800);
 const sections = read("src/lib/sections.ts"), routes = new Set(readdirSync(join(ROOT, "src/routes")).filter(f => f.endsWith(".tsx")).map(f => "/" + f.replace(/\.tsx$/, "").replace(/\.index$/, "").replace(/\./g, "/")));
 const menu = [...sections.matchAll(/to: "(\/[^"]*)"/g)].map(m => m[1]);
 for (const to of menu) assert(routes.has(to) || to === "/immersive/challenger-1986", `menu points to a page that is not there: ${to}`);
-for (const to of ["/news", "/dispatch", "/week", "/canada", "/ministry", "/government", "/funding", "/reality-check", "/ledger", "/open-desk", "/manifesto", "/standards", "/corrections", "/editor", "/desk", "/interviews", "/listen", "/immersive", "/originals", "/sir-jack", "/labs", "/labs/young", "/learn", "/glossary", "/tools", "/showcase", "/app", "/ask", "/how-we-use-ai", "/about", "/newsletter", "/tips", "/advertise", "/ideas", "/authors", "/back-page"]) assert(menu.includes(to), `missing from the menu: ${to}`);
+for (const to of ["/news", "/dispatch", "/week", "/canada", "/government", "/funding", "/reality-check", "/ledger", "/open-desk", "/manifesto", "/standards", "/corrections", "/editor", "/desk", "/interviews", "/listen", "/immersive", "/originals", "/sir-jack", "/labs", "/labs/young", "/learn", "/glossary", "/tools", "/showcase", "/app", "/ask", "/how-we-use-ai", "/about", "/newsletter", "/tips", "/advertise", "/ideas", "/authors", "/back-page"]) assert(menu.includes(to), `missing from the menu: ${to}`);
 assert.equal((sections.match(/^    id: "/gm) ?? []).length, 7, "seven sections");
 
 // Pictures named in the new pages exist, and none is heavy.
@@ -246,5 +248,16 @@ const marks = stageHtml(claimPanels([check("a", "attributed"), check("b", "refut
 assert.equal((marks.match(/is-ring/g) ?? []).length, 1, "only a signed false gets the ring");
 assert(marks.indexOf("Claim b") < marks.indexOf("Claim a") && CLAIM_FILMS.length > 3);
 for (const f of ["news", "canada", "index"]) assert(!/StoryLink|StoryCard|LatestRail|AdSlot|clusterStories/.test(read(`src/routes/${f}.tsx`)), `${f}: no other outlet's headline, no advertisement`);
+
+// One page for official releases (27 Dec 2026): the minister once, in the reader's language, and a level with nothing is left out and said.
+const rel = (id: string, o: object) => ({ id, title: id, link: `https://www.canada.ca/${id}.html`, lang: "en", gov: true, level: "federal", minister: false, sourceId: "gc-en", publishedAt: "2026-12-20T00:00:00Z", ...o }) as unknown as Parameters<typeof releaseParts>[0][number];
+const some = [rel("a", { minister: true }), rel("a-fr", { minister: true, lang: "fr" }), rel("b", {}), rel("t", { sourceId: TENDERS }), rel("a2", { link: "https://www.canada.ca/a.html?x=1" })];
+const shape = (l: "en" | "fr", x = some) => releaseParts(x, l).parts.map(p => `${p.id}:${p.items.map(s => s.id)}`).join(" ");
+assert.equal(shape("en"), "minister:a federal:b tenders:t"); assert.equal(shape("fr").split(" ")[0], "minister:a-fr");
+assert(releaseParts(some, "en").federalOnly && !releaseParts([...some, rel("o", { level: "provincial" })], "en").federalOnly && !releaseParts([], "en").federalOnly);
+assert(/to: "\/government", statusCode: 301/.test(read("src/routes/ministry.tsx")) && !read("src/components/editions/Section.tsx").includes("/ministry"));
+// The large number on Canada counts only programs a reader can ask today; the floating Keeper stays off the pages, its own page in the menu.
+assert(openNow().every(p => p.url.startsWith("https://") && p.checked >= "2026-12-01") && !openNow().some(p => ["compute-access", "cifar"].includes(p.id)));
+assert(!/^import .*KeeperLauncher/m.test(read("src/components/PageShell.tsx")) && menu.includes("/ask"));
 
 console.log("Editions checks passed.");

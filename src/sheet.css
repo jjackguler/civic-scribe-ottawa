@@ -58,16 +58,16 @@
   .tu .w { padding-inline: var(--pad); } .tu a { padding: 24px 0; gap: 12px; flex-direction: column !important; align-items: flex-start; } .tu .is-on { align-items: flex-end; } .tu b { font-size: 104px; } .tu span { font-size: 25px; } .tu small { font-size: 13px; }
 }
 /* No thin strokes (owner, 24 Dec 2026), on a letter that lives by them: the cut made for small print, whose thin parts are sturdy, at every
-   size. 7 for small headings, 10 for headlines, 15 for the numbers. */
+   size. 7 for small headings, page numbers and the figure on Canada, 10 for headlines, 11 for the other numbers. */
 :is(.sh-h, .sg-h, .cv-dsp, .fo h1, .tu span, .wk > li:first-child h2, .fu-n span, .is-wall li:first-child b, .rail-h h2, .thr > h2, .hds-h, .sh-d b) { font-variation-settings: "opsz" 10; }
 :is(.sh-fc b, .sh-bh, .vc-r, .fo-d) { font-variation-settings: "opsz" 7; }
-:is(.sh-g, .n6 .w > b, .wk-n, .fu-n b, .tu b, .vc-v) { font-variation-settings: "opsz" 15; }
+:is(.sh-g, .vc-v) { font-variation-settings: "opsz" 11; } :is(.n6 .w > b, .tu b, .wk-n, .fu-n b) { font-variation-settings: "opsz" 7; }
 .fp :is(.lk-head .lk-h, .lk-side > .lk-h, .desks h2.t, .container-mw h2.hl) { font-variation-settings: "opsz" 10; }
 .sg-h.is-under { font-variation-settings: normal; }
 
-/* Canada: a figure larger than its band, and what it counts beside it. */
-.n6 { background: var(--sun-f); color: var(--sun-t); overflow: hidden; scroll-margin-top: 60px; } .n6 .w { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: 40px; min-height: 600px; }
-.n6 .w > b { font: 700 clamp(620px, 66vw, 940px)/.7 var(--font-display-serif); letter-spacing: -.06em; margin: -40px 0 0 -.06em; height: 600px; font-variant-numeric: lining-nums; } .n6 .w > div { align-self: center; padding-block: 64px; }
+/* Canada: one figure, whole, with air above and below it (owner, 27 Dec 2026: "the 6 is cut off"), and what it counts beside it. */
+.n6 { background: var(--sun-f); color: var(--sun-t); scroll-margin-top: 60px; } .n6 .w { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: 40px; align-items: center; padding-block: 84px; }
+.n6 .w > b { font: 700 clamp(460px, 50vw, 720px)/.76 var(--font-display-serif); letter-spacing: -.06em; margin-left: -.04em; font-variant-numeric: lining-nums; }
 .n6 h2 { font: 330 clamp(27px, 2.7vw, 37px)/1.14 var(--font-serif); letter-spacing: -.018em; margin: 0; } .n6 ul { list-style: none; margin: 30px 0 22px; padding: 0; } .n6 li { border-top: 1px solid color-mix(in srgb, currentColor 34%, transparent); font: 680 19px/1.25 var(--font-ink); font-stretch: 84%; } .n6 li a { display: block; padding: 12px 0; text-decoration: none; } .n6 a { color: inherit; } .n6 li a:hover { text-decoration: underline; text-underline-offset: 4px; } .n6 p { margin: 0; font: 500 15px/1.5 var(--font-sans); } .n6 p a { font-weight: 700; text-underline-offset: 4px; }
 
 /* Stories beside each other, a hairline between them. */
@@ -99,13 +99,13 @@
 .hds-1 .hd { border: 0; }
 
 @media (max-width: 1040px) {
-  .n6 .w { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .n6 .w > b { font-size: 560px; }
+  .n6 .w { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .n6 .w > b { font-size: 54vw; }
   .thr > ul, .thr-g, .fu, .vc-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } :is(.thr > ul, .thr-g, .fu, .vc-3) > li:nth-child(3n + 1)::before { display: block; } :is(.thr > ul, .thr-g, .fu, .vc-3) > li:nth-child(odd)::before { display: none; }
   .vc-t { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; } .vc-t .sh-s { grid-column: 1 / -1; }
   .is-wall .rail-t { grid-template-columns: repeat(4, minmax(0, 1fr)); } .wk { gap: 56px 56px; }
 }
 @media (max-width: 760px) {
-  .n6 .w { display: block; } .n6 .w > b { display: block; font-size: 128vw; height: 92vw; margin-top: -6vw; } .n6 .w > div { padding-block: 26px 44px; }
+  .n6 .w { display: block; padding-block: 48px 44px; } .n6 .w > b { display: block; font-size: 104vw; margin-bottom: 40px; }
   .thr > ul, .thr-g, .fu, .vc-3, .vc-t { grid-template-columns: minmax(0, 1fr); gap: 34px; } :is(.thr > ul, .thr-g, .fu, .vc-3) > li::before { display: none !important; } :is(.thr > ul, .thr-g, .fu, .vc-3) > li + li { border-top: 1px solid var(--line); padding-top: 24px; } .w.thr { padding-block: 50px 20px; }
   .vc-1 { padding-block: 40px 56px; } .ed .vc-v { font-size: 36cqw; } .vc-t { margin-top: 30px; } .vc-t > div { border-left: 0; border-top: 1px solid var(--line); padding: 18px 0 0; margin: 0; }
   .rls { padding: 36px 0 34px; margin-bottom: 34px; }
