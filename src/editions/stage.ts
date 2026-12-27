@@ -14,8 +14,8 @@ export type Locale = "en" | "fr";
 /** The small print: who made it or announced it, and the way in. */
 type Small = { by: string; credit: string; href: string; more: string };
 export type FilmPanel = Small & { kind: "film"; film: Film };
-export type WordsPanel = Small & { kind: "words"; tone: "white" | "sun"; headline: string; quote?: Pencil | null };
-export type PicturePanel = Small & { kind: "picture"; shape: "tall" | "wide" | "photo"; headline: string; image: { src: string; alt: string }; caption: string };
+export type WordsPanel = Small & { kind: "words"; tone: "white" | "sun"; headline: string; dek: string; quote?: Pencil | null };
+export type PicturePanel = Small & { kind: "picture"; shape: "tall" | "wide" | "photo"; headline: string; dek: string; image: { src: string; alt: string }; caption: string };
 /** A claim we checked. `out`: the editor signed it as false. */
 export type ClaimPanel = Small & { kind: "claim"; tone: "white" | "sun" | "black"; claim: string; verdict: string; out: boolean };
 export type Panel = FilmPanel | WordsPanel | PicturePanel | ClaimPanel;
@@ -34,17 +34,16 @@ export const titleOf = (p: Panel) => (p.kind === "film" ? p.film.title : p.kind 
 
 function panel(p: Panel, i: number, locale: Locale): string {
   const L = COPY[locale], open = (cls: string) => `<li class="sg-p ${cls}" data-i="${i}">`, first = i === 0;
-  if (p.kind === "film") return `${open("is-film is-black")}<div class="sg-w"><p class="sg-k">${L.film}, ${esc(length(p.film.seconds))}</p><h2 class="sg-h"><a href="${esc(p.film.href)}">${esc(p.film.title)}</a></h2>${small(p)}<a class="sg-go" href="${esc(p.film.href)}" data-film="${i}">${PLAY}<span>${L.watch}</span></a></div><a class="sg-f" href="${esc(p.film.href)}" data-film="${i}" tabindex="-1" aria-hidden="true"><img src="${esc(p.film.poster)}" alt="" width="1080" height="1920" ${first ? `fetchpriority="high"` : `loading="lazy"`} decoding="async" referrerpolicy="no-referrer"><i>${PLAY}</i></a></li>`;
+  if (p.kind === "film") return `${open("is-film is-black")}<div class="sg-w"><p class="sg-e">${L.film}, ${esc(length(p.film.seconds))}</p><h2 class="sg-h${p.film.title.length > 34 ? " is-long" : ""}"><a href="${esc(p.film.href)}">${esc(p.film.title)}</a></h2>${small(p)}<a class="sg-go" href="${esc(p.film.href)}" data-film="${i}">${PLAY}<span>${L.watch}</span></a></div><a class="sg-f" href="${esc(p.film.href)}" data-film="${i}" tabindex="-1" aria-hidden="true"><img src="${esc(p.film.poster)}" alt="" width="1080" height="1920" ${first ? `fetchpriority="high"` : `loading="lazy"`} decoding="async" referrerpolicy="no-referrer"><i>${PLAY}</i></a></li>`;
   if (p.kind === "claim") return `${open(`is-claim is-${p.tone}`)}<div class="sg-w"><p class="sg-c">${esc(p.claim)}</p><p class="sg-v"><span class="pk ${p.out ? "is-ring" : "is-line"}">${esc(p.verdict)}</span></p>${small(p)}</div></li>`;
   const link = (inside: string, cls = "cv-h", style = "") => `<h2 class="${cls}"${style}><a href="${esc(p.href)}">${inside}</a></h2>`;
   // A headline that fills the column, but never more than the page's height.
   const big = (text: string, fit: Fit) => { const t = typeHeight(text, fit); return link(typeHtml(text, fit), "cv-h", ` style="--tw:${t.wide};--tn:${t.narrow}"`); };
   if (p.kind === "picture") {
     const img = `<div class="sg-i"><img src="${esc(p.image.src)}" alt="${esc(p.image.alt)}" ${first ? `fetchpriority="high"` : `loading="lazy"`} decoding="async"></div>`;
-    const head = p.shape === "tall" ? big(p.headline, { wide: 40, narrow: 96, plain: true }) : link(esc(p.headline), "sg-h");
-    return `${open(`is-white is-${p.shape}${p.shape === "photo" ? "" : " is-object"}`)}${img}<div class="sg-w">${head}${p.caption ? `<p class="sg-n">${esc(p.caption)}</p>` : ""}${small(p)}</div></li>`;
+    return `${open(`is-white is-${p.shape}${p.shape === "photo" ? "" : " is-object"}`)}${img}<div class="sg-w">${link(esc(p.headline), `sg-h${p.headline.length > 58 ? " is-long" : ""}`)}<div class="sg-k">${p.caption ? `<p class="sg-n">${esc(p.caption)}</p>` : ""}${p.shape === "wide" ? "" : `<p class="sg-d">${esc(p.dek)}</p>`}</div>${small(p)}</div></li>`;
   }
-  return `${open(`is-words is-${p.tone}`)}<div class="sg-w">${p.quote ? `${pencilHtml(p.quote)}${link(esc(p.headline), "sg-h is-under")}` : big(p.headline, { wide: 46, narrow: 104, plain: true })}${small(p)}</div></li>`;
+  return `${open(`is-words is-${p.tone}`)}<div class="sg-w">${p.quote ? `${pencilHtml(p.quote)}${link(esc(p.headline), "sg-h is-under")}` : big(p.headline, { wide: 40, narrow: 96, plain: true })}${small(p)}</div></li>`;
 }
 
 /** `title`: what the row is, for a reader who cannot see it. */

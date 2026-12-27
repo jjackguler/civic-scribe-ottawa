@@ -70,8 +70,7 @@ with a white page and a yellow one under it. Yellow goes on words, a headline or
 already, so it keeps the plain sheet and the next words story takes the second place. If the first page is a hand-made coloured
 one, the second is white. In a longer run of pages every second one may be yellow; two never touch.
 
-**After those two** (`rowsHtml`, The Brief): quiet rows on the paper: source in the margin,
-headline at 30 px, one sentence, a hairline and air. No numbers as pictures, no coloured cards.
+**After those two**: one composed page (`src/editions/sheet.ts`, see "Composed pages" below).
 On the story's own page the headline is the large thing, so the quotation stays on the front page.
 
 Tried on 26 Dec and turned down ("too cluttered"): a large quotation over a large headline, a dek and three columns, on a new
@@ -89,7 +88,7 @@ the text running around it, numbers as pictures, a different layout for each kin
 
 **Voices.** Ink (`--font-masthead`, `--font-ink`, `--font-poster`) for names and headlines, cells (`--font-grid`) for
 what machines say and count, Literata to read, Schibsted Grotesk for the small print. See "Two hands" below. Fonts are
-self-hosted (OFL). No thin strokes anywhere (owner, 24 Dec 2026).
+self-hosted (OFL). No thin strokes anywhere (owner, 24 Dec 2026). The display serif of the composed pages is set in its sturdiest cut for that reason (see "Composed pages").
 
 **Code.** `src/editions.css` (loaded after `look.css`; short class names only under `.ed`),
 `src/components/editions/` (React), `src/editions/` (framework-free: map, pen, crossword, cartoon; each
@@ -156,7 +155,7 @@ the sideways turning were beautiful." "Keep one design language." One order on e
 1. **The stage** (`src/editions/stage.ts`): pages side by side, one large thing on each. Black for a film, white and yellow for our summaries. It
    is the front page's first hero (until 24 Dec) in today's type. A native row that scrolls and snaps; arrows, keys, one line for each page. It turns by itself once
    through, only on a wide screen with a mouse, and stops for good at the first touch. A film plays where it stands.
-2. **Headlines**: 8, then "Older stories". The day and the source in the margin, a hairline between them, our film beside its story when there is one.
+2. **The composed page** (since 27 Dec, below), and behind "Older stories" the rest as headlines: the day and the source in the margin, a hairline between them.
 3. **A rail of films** on black. The full-screen player is `src/editions/player.ts` (the lamps use it too).
 
 - What stands where is decided in `src/lib/panels.ts`, one pure module for the server, the browser and the tests.
@@ -167,3 +166,26 @@ the sideways turning were beautiful." "Keep one design language." One order on e
 - Three layouts: computer, tablet (1040 px and down), phone (760 px and down). The stage's height leaves room for its own arrows on the first screen.
 - The footer (`.ft`): the name, seven sections, five links; every other page is folded under "All pages".
 - The lamps left the front page; `lamps.ts` and `films.ts` stay for now, tested and unused.
+
+# Composed pages (27 Dec 2026)
+
+Owner: "design this paper like the SND award papers I gave you: page structure, fonts, outsize, use of image and graphic, spacing."
+Principles only, nothing copied. Code: `src/editions/sheet.ts`, `src/sheet.css`, `sheetOf` and `figureOf` in `src/lib/panels.ts`.
+
+| What we do | Where the principle was seen |
+|---|---|
+| Folio: the name of the page, its sections, its number; at the foot, the pages before and after it with large numerals (`Folio`, `Turn`) | de Volkskrant's folio lines, Weekendavisen's index strip |
+| A white page set into the black; one film at its side | Politico Europe's white pages held by one strong picture; the owner's "words on black are a good language" |
+| A short thick bar over the standfirst, hairlines between columns, a first letter over three lines | Politico Europe, de Volkskrant |
+| One number as wide as the page; "n % of …" also as a hundred lamps | de Volkskrant's 170 and its rows of lamps |
+| The stack of chairs leaves the page at the top | the owner's own page; Weekendavisen's dragon, de Volkskrant's cat |
+| "False." and the 6 of the funding programs, as large as their page | the same |
+
+- **One thing on a page is outsized.** Everything else keeps to twelve columns, 40 px apart.
+- **Four voices, one job each:** Bodoni Moda (`--font-display-serif`, OFL) for the lead, a number, a first letter; AIB Ink for the second
+  story and poster words; Literata for text and the quiet story; Schibsted Grotesk for the standfirst and small print.
+- Bodoni is always set with `"opsz"` 7 to 15, the cut for small print: no thin strokes.
+- **A share is drawn only when the cover line says "of …"** (`figureOf`). Growth, prices and names are never drawn as lamps.
+- The verdict is that large only for a check the editor signed as false.
+- The lead's columns come from the story (`getSheetText`), at most about 130 words. Without it the page uses the summary.
+- Tablet keeps the white and black sides; the phone is one column with the film running off the right edge.

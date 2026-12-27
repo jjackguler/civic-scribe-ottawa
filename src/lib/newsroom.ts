@@ -130,6 +130,21 @@ export const getLeadText = createServerFn({ method: "GET" }).handler(async (): P
   }
 });
 
+/** Opening paragraphs for a section's composed page. Its lead comes after the three stories on the stage; a story that
+ *  is left out of one language (readsRight) moves the next one up, so the three that can be the lead are read. */
+export const getSheetText = createServerFn({ method: "GET" })
+  .inputValidator((d) => z.object({ desk: z.enum(DESK_IDS as [DeskId, ...DeskId[]]).optional() }).parse(d))
+  .handler(async ({ data }): Promise<LeadText[]> => {
+    try {
+      const { articleById, newsroomState } = await import("./newsroom.server");
+      const next = (await newsroomState()).items.filter(i => !data.desk || deskOfSummary(i) === data.desk).slice(3, 6);
+      return (await Promise.all(next.map(s => articleById(s.id).catch(() => null)))).flatMap(a => (a ? [leadTextOf(a)] : []));
+    } catch {
+      return [];
+    }
+  });
+export const getSheetTextFast = async (ms: number, desk?: DeskId): Promise<LeadText[]> => Promise.race([getSheetText({ data: { desk } }).catch(() => []), new Promise<LeadText[]>(r => setTimeout(() => r([]), ms))]);
+
 export async function getLeadTextFast(ms = 500): Promise<LeadText[] | null> {
   return Promise.race([getLeadText().catch(() => null), new Promise<null>(r => setTimeout(() => r(null), ms))]);
 }

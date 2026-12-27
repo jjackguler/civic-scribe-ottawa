@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
-import { PageHead } from "@/components/editions/Section";
+import { Folio, Turn } from "@/components/editions/Section";
 import { sheetRange } from "@/components/WeekSheet";
 import { useLocale } from "@/lib/locale-context";
 import { deskLabel } from "@/lib/desks";
@@ -26,16 +26,17 @@ function Week() {
   const source = (x: { name: string; url: string }) => <a href={x.url} target="_blank" rel="noopener">{x.name}</a>;
   return (
     <PageShell>
+      <Folio page="/week" title={fr ? "La semaine" : "The week"} note={`${sheetRange(e, fr)}. ${e.intro[locale]}`} />
       <div className="ed"><div className="w">
-        <PageHead title={fr ? "La semaine" : "The week"} note={`${sheetRange(e, fr)}. ${e.intro[locale]}`} />
-        <ol className="hds">
+        <ol className="wk">
           {e.items.map((it, i) => (
-            <li key={i} id={`s${i + 1}`} className="hd is-full">
-              <p className="hd-m"><b>{deskLabel(it.desk, locale)}</b> {fr ? "Source :" : "Source:"} {it.source.name}</p>
+            <li key={i} id={`s${i + 1}`}>
+              <b className="wk-n" aria-hidden="true">{i + 1}</b>
               <div>
                 <h2>{it.headline[locale]}</h2>
-                <p className="hd-t">{it.stakes[locale]}</p>
-                <details>
+                <p className="sh-p">{it.stakes[locale]}</p>
+                <p className="sh-c">{deskLabel(it.desk, locale)}. {fr ? "Source :" : "Source:"} {it.source.name}</p>
+                <details className="vc-s">
                   <summary>{fr ? "Ce qui s'est passé" : "What happened"}</summary>
                   <p>{it.what[locale]}</p>
                   <ul>{it.facts.map((f, k) => <li key={k}>{f[locale]}</li>)}</ul>
@@ -44,12 +45,12 @@ function Week() {
               </div>
             </li>
           ))}
-          {e.quick.length > 0 && (
-            <li className="hd is-full" id="quick"><p className="hd-m"><b>{fr ? "En bref" : "Quick hits"}</b></p><div>
-              {e.quick.map((q, i) => <p key={i} className="hd-t" style={i ? undefined : { marginTop: 0 }}><b>{deskLabel(q.desk, locale)}</b>{q.text[locale]} {source(q.source)}</p>)}
-            </div></li>
-          )}
         </ol>
+        {e.quick.length > 0 && (
+          <section id="quick" className="thr" aria-labelledby="wk-q"><h2 id="wk-q">{fr ? "En bref" : "Quick hits"}</h2>
+            <ul>{e.quick.map((q, i) => <li key={i}><p className="sh-p"><b>{deskLabel(q.desk, locale)}</b> {q.text[locale]} {source(q.source)}</p></li>)}</ul>
+          </section>
+        )}
         <p className="by-line">
           {fr
             ? "Choix du rédacteur en chef, rédaction avec l'aide de l'IA. Les faits viennent des sources liées; les chiffres d'entreprises sont présentés comme des affirmations. "
@@ -57,6 +58,7 @@ function Week() {
           <Link to="/how-we-use-ai">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link>
         </p>
       </div></div>
+      <Turn page="/week" />
     </PageShell>
   );
 }

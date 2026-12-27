@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
-import { Heads, PageHead } from "@/components/editions/Section";
+import { Folio, Heads } from "@/components/editions/Section";
 import { headOf } from "@/lib/panels";
 import { DispatchRail } from "@/components/Dispatch";
 import { getDispatchesFast, useDispatches } from "@/lib/dispatch";
@@ -39,11 +39,11 @@ function DispatchIndex() {
   const empty = articles.length === 0 && (data?.items.length ?? 0) === 0;
   return (
     <PageShell>
+      <Folio title={fr ? "Résumés de la rédaction" : "Newsroom summaries"} note={<>
+        {fr ? "Rédigés avec l'IA. La nouvelle appartient à ceux qui l'ont annoncée ou rapportée; chaque source est en lien dans le résumé. " : "Written with AI. The news belongs to those who announced or reported it; every source is linked inside the summary. "}
+        <Link to="/standards" hash="newsroom">{fr ? "Comment ils sont faits" : "How they are made"}</Link>
+      </>} />
       <div className="ed"><div className="w">
-        <PageHead title={fr ? "Résumés de la rédaction" : "Newsroom summaries"} note={<>
-          {fr ? "Rédigés avec l'IA. La nouvelle appartient à ceux qui l'ont annoncée ou rapportée; chaque source est en lien dans le résumé. " : "Written with AI. The news belongs to those who announced or reported it; every source is linked inside the summary. "}
-          <Link to="/standards" hash="newsroom">{fr ? "Comment ils sont faits" : "How they are made"}</Link>
-        </>} />
         {empty && <p className="hd-t">{fr ? "Les premiers résumés arrivent bientôt." : "The first summaries are on their way."}</p>}
         <Heads rows={articles.map(a => headOf(a, locale))} first={12} />
       </div></div>

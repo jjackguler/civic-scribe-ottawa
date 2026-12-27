@@ -11,11 +11,10 @@ import { WeekSheetBand } from "@/components/WeekSheet";
 import { EightyEight } from "@/components/EightyEight";
 import { StoryStack } from "@/components/look/StoryStack";
 import { YourPage } from "@/components/look/YourPage";
-import { BigNumber } from "@/components/look/BigNumber";
 import { CanadaToday, LabAndLetter } from "@/components/look/Bands";
-import { BackStrip, CoverFront, Desks, FrontLead, IdeaBox, MapTease, TheBrief } from "@/components/editions/Front";
-import { Stage } from "@/components/editions/Section";
-import { filmStage } from "@/lib/panels";
+import { BackStrip, CoverFront, Desks, FrontLead, IdeaBox, MapTease } from "@/components/editions/Front";
+import { Films, Sheet, Stage, Turn } from "@/components/editions/Section";
+import { filmStage, sheetOf } from "@/lib/panels";
 import { pickLeads, readsRight } from "@/lib/cover-art";
 import { useOriginals, getOriginalsFast } from "@/lib/originals";
 import { getDispatchesFast } from "@/lib/dispatch";
@@ -60,23 +59,24 @@ function Home() {
 
   const articles = (nrData?.items ?? []).filter(a => readsRight(a, locale));
 
-  // Our summaries: a white page and a yellow one, five quiet rows under them, eight in the stack, one on Canada further down.
+  // Our summaries: a white page and a yellow one, the composed page under them (src/editions/sheet.ts), eight in the stack, one on Canada further down.
   const { lead: top1, second } = pickLeads(articles);
   const cover = top1?.dress === "cover" ? top1 : null, lead = cover ? null : top1;
   const rest = articles.filter(a => a.id !== top1?.story.id && a.id !== second?.story.id);
   const textOf = (id: string) => leadText?.find(x => x.id === id) ?? null;
-  const brief = rest.slice(0, 5);
-  const deck = rest.slice(5, 13);
-  const later = rest.slice(13);
-  const canadaLead = later.find(a => deskOfSummary(a) === "canada") ?? deck.find(a => deskOfSummary(a) === "canada");
   const ownAll = [...(originals?.items ?? [])].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  const stage = filmStage(ownAll, locale, 4, [top1, second].flatMap(x => (x ? [x.story] : [])));
+  const page = sheetOf(rest, ownAll, new Set(stage.flatMap(p => (p.kind === "film" ? [p.film.id] : []))), locale, { figure: "number" });
+  const after = rest.filter(a => !page.ids.has(a.id)), deck = after.slice(0, 8), later = after.slice(8);
+  const canadaLead = later.find(a => deskOfSummary(a) === "canada") ?? deck.find(a => deskOfSummary(a) === "canada");
 
   return (
     <PageShell>
+      <div className="fp">
       <h1 className="sr-only">{SITE.name} — {SITE.openDesk.subtitle[locale]}</h1>
 
       {/* The first hero is back, in today's type (owner, 26 Dec 2026): our films side by side on black. Then our summaries. No other outlet's headline on the page. */}
-      <Stage panels={filmStage(ownAll, locale, 4, [top1, second].flatMap(x => (x ? [x.story] : [])))} title="Films" front />
+      <Stage panels={stage} title="Films" front />
 
       {/* The editions design (owner, 24 Dec 2026: "Taslağı kur"). docs/look.md. */}
       {cover && <CoverFront lead={cover} text={textOf(cover.story.id)} />}
@@ -87,11 +87,8 @@ function Home() {
           <IdeaBox day={lead.story.createdAt} />
         </div></div></div>
       )}
-      <div className="ed">
-        <TheBrief items={brief} />
-        {cover && <div className="w ibx"><IdeaBox day={cover.story.createdAt} /></div>}
-      </div>
-      <div className="mt-10"><BigNumber items={rest} /></div>
+      <Films films={page.films}><Sheet sheet={page.sheet} /></Films>
+      {cover && <div className="ed"><div className="w ibx"><IdeaBox day={cover.story.createdAt} /></div></div>}
       {deck.length > 0 ? (
         <StoryStack items={deck} />
       ) : (
@@ -120,6 +117,8 @@ function Home() {
       <FromOurDesk className="container-mw pb-12" />
       {articles.length === 0 && <DispatchRail initial={dispatches} className="container-mw pb-12" />}
       <div className="container-mw"><TrustBar /></div>
+      <Turn page="/" />
+      </div>
     </PageShell>
   );
 }

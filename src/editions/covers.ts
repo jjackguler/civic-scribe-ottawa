@@ -10,6 +10,7 @@
  * Every word comes from the summary or from the cover's own entry in cover-specs.ts.
  */
 import { pencilHtml, type Pencil } from "./pencil";
+import { firstLetter } from "./sheet";
 import { typeHtml } from "./type";
 
 export type Tone = "sky" | "sun" | "coral" | "black" | "white";
@@ -29,6 +30,9 @@ export type Cover = QuoteCover | ObjectCover | CalmCover | HangCover | Interrupt
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const paras = (p: string[]) => p.map(x => `<p>${esc(x)}</p>`).join("");
 const foot = (c: Base) => `<p class="cv-by"><b>${esc(c.by)}</b> ${esc(c.credit)} <a href="${esc(c.href)}">${esc(c.more)}</a></p>`;
+/** The lead voice of the composed pages (src/sheet.css), for the pages a person made. */
+const lead = (c: Base) => `<h2 class="cv-h cv-dsp"><a href="${esc(c.href)}">${esc(c.headline)}</a></h2>`;
+const opening = (p: string[]) => p.map((x, i) => (i ? `<p>${esc(x)}</p>` : firstLetter(x))).join("");
 const title = (c: Base) => `<h2 class="cv-h"><a href="${esc(c.href)}">${typeHtml(c.headline)}</a></h2>`;
 
 /** A round pendant with a face, `d` pixels wide in a 100-unit drawing. The mood goes with the price. */
@@ -71,18 +75,14 @@ function calm(c: CalmCover): string {
   return `<div class="w cm">${pic}${c.photo ? `<p class="cv-ph">${esc(c.photo)}</p>` : ""}<h2 class="cv-h"><a href="${esc(c.href)}">${typeHtml(c.headline, { wide: c.image ? 13 : 38, narrow: c.image ? 54 : 74, plain: true })}</a></h2>${foot(c)}${body}</div>`;
 }
 
-export type Row = { headline: string; line: string; credit: string; href: string; image?: { src: string; alt: string } | null; photo?: string };
-/** Stories under the day's page, one after another: nothing large, no colour, a hairline and air between them. */
-export const rowsHtml = (rows: Row[]): string => rows.map(r => `<article class="qr"><div class="qr-m">${r.image ? `<img src="${esc(r.image.src)}" alt="${esc(r.image.alt)}" width="480" height="270" loading="lazy" decoding="async">` : ""}<small>${esc(r.credit)}${r.photo ? `<br>${esc(r.photo)}` : ""}</small></div><h3><a href="${esc(r.href)}">${esc(r.headline)}</a></h3><p>${esc(r.line)}</p></article>`).join("");
-
 function quote(c: QuoteCover): string {
-  return `<div class="w">${pencilHtml(c.quote)}<div class="cv-qh">${title(c)}<p class="cv-dek">${esc(c.dek)}</p></div><div class="cv-t">${paras(c.paras)}</div>${foot(c)}</div>`;
+  return `<div class="w">${pencilHtml(c.quote)}<div class="cv-qh">${lead(c)}<p class="cv-dek">${esc(c.dek)}</p></div><div class="cv-t">${opening(c.paras)}</div>${foot(c)}</div>`;
 }
 
 function object(c: ObjectCover): string {
   const pic = `<div class="cv-oi"><img src="${esc(c.image.src)}" alt="${esc(c.image.alt)}" width="${c.image.width}" height="${c.image.height}" fetchpriority="high">${c.shadow ? `<img class="cv-os" src="${esc(c.shadow)}" alt="">` : ""}</div>`;
   const note = c.note ? `<p class="cv-note"><b>${esc(c.note.lead)}</b> ${esc(c.note.text)}</p>` : "";
-  return `<div class="w cv-ob">${pic}<div>${title(c)}<p class="cv-dek">${esc(c.dek)}</p>${note}</div><div class="cv-t">${paras(c.paras)}</div>${foot(c)}</div>`;
+  return `<div class="w cv-ob">${pic}<div>${lead(c)}<p class="cv-dek">${esc(c.dek)}</p>${note}</div><div class="cv-t">${opening(c.paras)}</div>${foot(c)}</div>`;
 }
 
 export function coverHtml(c: Cover): string {

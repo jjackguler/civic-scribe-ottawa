@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
-import { PageHead } from "@/components/editions/Section";
+import { Folio, Turn } from "@/components/editions/Section";
 import { Releases } from "@/components/editions/Releases";
 import { getAiNewsFast, useAiNews, byLocale } from "@/lib/news";
 import { useLocale } from "@/lib/locale-context";
@@ -25,13 +25,14 @@ function MinistryPage() {
   const mine = all.filter(s => s.minister), own = mine.filter(s => s.lang === locale), official = own.length ? own : mine, others = all.filter(s => !s.minister);
   return (
     <PageShell>
+      <Folio page="/ministry" title={fr ? "Le ministère de l'IA" : "AI Ministry"} note={fr ? "Communiqués du ministre Evan Solomon sur Canada.ca, sans rien y changer. Chaque titre ouvre la page officielle." : "Minister Evan Solomon's releases on Canada.ca, with nothing changed. Each headline opens the official page."}>
+        <ul className="dk"><li><Link to="/canada">Canada</Link></li><li><Link to="/government">{fr ? "Gouvernements" : "Governments"}</Link></li></ul>
+      </Folio>
       <div className="ed"><div className="w">
-        <PageHead title={fr ? "Le ministère de l'IA" : "AI Ministry"} note={fr ? "Communiqués du ministre Evan Solomon sur Canada.ca, sans rien y changer. Chaque titre ouvre la page officielle." : "Minister Evan Solomon's releases on Canada.ca, with nothing changed. Each headline opens the official page."}>
-          <ul className="dk"><li><Link to="/canada">Canada</Link></li><li><Link to="/government">{fr ? "Gouvernements" : "Governments"}</Link></li></ul>
-        </PageHead>
-        {official.length ? <Releases items={official} first={8} /> : <p className="hds-0">{data ? t("noItems", locale) : t("loading", locale)}</p>}
-        {others.length > 0 && <section aria-labelledby="m-more"><h2 id="m-more" className="hds-h">{fr ? "Autres annonces fédérales sur l'IA" : "Other federal AI announcements"}</h2><Releases items={others} first={4} /></section>}
+        {official.length ? <Releases items={official} first={7} /> : <p className="hds-0">{data ? t("noItems", locale) : t("loading", locale)}</p>}
+        {others.length > 0 && <section aria-labelledby="m-more"><h2 id="m-more" className="hds-h">{fr ? "Autres annonces fédérales sur l'IA" : "Other federal AI announcements"}</h2><Releases items={others} first={3} large={false} /></section>}
       </div></div>
+      <Turn page="/ministry" />
     </PageShell>
   );
 }

@@ -3,10 +3,11 @@
  * Only our own things: newsroom summaries, films, signed checks. No other outlet's headline (owner, 26 Dec 2026).
  * Pure module: the server, the browser, the tests and the example pages use the same code.
  */
+import type { Figure, Item, Sheet } from "@/editions/sheet";
 import type { Film, FilmPanel, Head, Panel } from "@/editions/stage";
 import { calmCover, coverOf } from "./cover-specs";
 import { deskOfOriginal, type DeskId } from "./desks";
-import { BYLINE, creditWord, type NewsroomSummary } from "./newsroom-types";
+import { BYLINE, creditWord, stripAllMarkers, type NewsroomSummary } from "./newsroom-types";
 import { isSirJack, originalLang, videoSlug, type Original } from "./originals-types";
 import { STAMP_SHORT, type RealityCheckEntry } from "./reality-check-schema";
 import { localePath } from "./seo";
@@ -50,10 +51,10 @@ export function storyPanel(s: NewsroomSummary, l: L, sun = false): Panel {
   const x = { paras: [], by: BYLINE[l], credit: `${creditWord(s, l)} ${s.outlets.slice(0, 3).join(", ")}.`, href: localePath(`/article/${s.slug[l]}`, l), more: MORE[l] };
   const base = { by: x.by, credit: x.credit, href: x.href, more: x.more }, image = photoFor(s);
   const c = coverOf(s.id, l, x) ?? calmCover(s, l, image && { src: topicPhotoUrl(image, 960), alt: imageAlt(image, l) }, image ? creditLine(image, l) : "", x);
-  if (c.kind === "object") return { ...base, kind: "picture", shape: c.shape, headline: c.headline, image: c.image, caption: c.note ? `${c.note.lead} ${c.note.text}` : "" };
-  if (c.kind === "calm" && c.image) return { ...base, kind: "picture", shape: "photo", headline: c.headline, image: c.image, caption: c.photo };
+  if (c.kind === "object") return { ...base, kind: "picture", shape: c.shape, headline: c.headline, dek: c.dek, image: c.image, caption: c.note ? `${c.note.lead} ${c.note.text}` : "" };
+  if (c.kind === "calm" && c.image) return { ...base, kind: "picture", shape: "photo", headline: c.headline, dek: s[l].dek, image: c.image, caption: c.photo };
   const quote = c.kind === "quote" || c.kind === "calm" ? c.quote : null;
-  return { ...base, kind: "words", tone: sun ? "sun" : "white", headline: c.headline, quote };
+  return { ...base, kind: "words", tone: sun ? "sun" : "white", headline: c.headline, dek: s[l].dek, quote };
 }
 
 /** Black, white, yellow, black, white: a film first, never two fields of one colour side by side when it can be helped. */
@@ -91,9 +92,31 @@ export function claimPanels(entries: RealityCheckEntry[], l: L): Panel[] {
 export const CLAIM_FILMS = ["202612250234-open-seconds-03-wildfire-map", "202612231203-open-seconds-02-burnt-scroll", "202612231201-open-seconds-01-bell-regina", "202612211135-mars-route", "202612231200-ai-agent-skill-traps", "202611240501-first-jobs-explainer"];
 export { day as dayOf };
 
-/** Everything under a section's stage: the headlines that are left, and the films for the rail. `films` is the player's order. */
-export function underStage(stories: NewsroomSummary[], originals: Original[], used: Set<string>, l: L, desk?: DeskId) {
-  const ours = playable(originals, l).filter(o => !isSirJack(o)), free = ours.filter(o => !used.has(o.id)), near = desk ? free.filter(o => deskOfOriginal(o) === desk) : [];
-  const rail = [...near, ...free.filter(o => !near.includes(o))].slice(0, 12), films = [...rail, ...ours.filter(o => !rail.includes(o))].map(o => asFilm(o, l));
-  return { rows: stories.filter(s => !used.has(s.id)).map(s => headOf(s, l, ours, films)), rail: films.slice(0, rail.length), films };
+export const itemOf = (s: NewsroomSummary, l: L): Item => ({ headline: s[l].headline, href: localePath(`/article/${s.slug[l]}`, l), dek: stripAllMarkers(s[l].dek).trim(), paras: [stripAllMarkers(s[l].matters || s[l].news).trim()].filter(Boolean), credit: `${creditWord(s, l)} ${s.outlets.slice(0, 2).join(", ")}` });
+
+/** Two columns of a story, never more: whole paragraphs, up to about 130 words. */
+const opening = (paras: string[]) => { let n = 0; return paras.filter(p => (n += p.split(/\s+/).length) <= 130); };
+
+const NUMBER = /^[$€]?\d[\d.,\s]*\s?(?:%|\$|€|[x×]|million|millions)?$/i;
+/** The story's own number, when it has one. Its hundred lamps are lit only for "n % of …": any other percentage is growth, not a share. */
+export function figureOf(s: NewsroomSummary, l: L): Figure | null {
+  const { big, small } = s.cover?.[l] ?? { big: "" }, en = s.cover?.en;
+  if (!small || !NUMBER.test(big.trim()) || big.length > 10) return null;
+  const n = en?.big.match(/^(\d{1,2}) ?%$/);
+  return { big: big.trim(), small, share: n && /^of /i.test(en?.small ?? "") ? Number(n[1]) : null, item: itemOf(s, l) };
+}
+
+/**
+ * The composed page under a section's stage (src/editions/sheet.ts), and what stays behind the button below it.
+ * `films` is the player's order: the rail first, so its places are 0, 1, 2 and on; the film on the page comes from the same list.
+ */
+export function sheetOf(stories: NewsroomSummary[], originals: Original[], used: Set<string>, l: L, o: { desk?: DeskId; figure?: "share" | "number" | false; text?: { id: string; en: string[]; fr: string[] }[] } = {}) {
+  const ours = playable(originals, l).filter(x => !isSirJack(x)), free = ours.filter(x => !used.has(x.id)), near = o.desk ? free.filter(x => deskOfOriginal(x) === o.desk) : [];
+  const left = stories.filter(s => !used.has(s.id)), lead = left[0], tall = [...near, ...free].filter(x => x.aspect !== "16:9");
+  const film = (lead && filmOn(lead, tall)) || tall.find(x => !collage(x)) || tall[0], second = tall.find(x => x !== film && !collage(x));
+  const rail = [...near, ...free.filter(x => !near.includes(x))].filter(x => x !== film && x !== second).slice(0, 12), order = [...rail, ...[film, second].flatMap(x => (x ? [x] : [])), ...ours.filter(x => x !== film && x !== second && !rail.includes(x))].map(x => asFilm(x, l));
+  // A share can be drawn, so on a section page it goes before any other number. The front page asks for one of the others.
+  const numbers = o.figure === false ? [] : left.slice(1, 24).flatMap(s => { const f = figureOf(s, l); return f ? [{ s, f }] : []; }), pick = numbers.find(x => (x.f.share === null) === (o.figure === "number")) ?? numbers[0];
+  const rest = left.slice(1).filter(s => s !== pick?.s), own = opening(o.text?.find(t => t.id === lead?.id)?.[l] ?? []), sheet: Sheet | null = lead ? { lead: { ...itemOf(lead, l), ...(own.length ? { paras: own } : {}) }, film: film ? { film: asFilm(film, l), index: rail.length } : null, second: film && second ? { film: asFilm(second, l), index: rail.length + 1 } : null, figure: pick?.f ?? null, pair: rest.slice(0, 2).map(s => itemOf(s, l)), brief: rest.slice(2, 5).map(s => itemOf(s, l)) } : null;
+  return { sheet, ids: new Set([lead, pick?.s, ...rest.slice(0, 5)].flatMap(s => (s ? [s.id] : []))), rows: rest.slice(5).map(s => headOf(s, l)), rail: order.slice(0, rail.length), films: order };
 }

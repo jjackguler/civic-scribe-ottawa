@@ -11,6 +11,9 @@ directives file, morning Canadian AI Brief, Output watch issue).
 - Rebuilt: /news, /canada, /reality-check, /originals, /dispatch, /week, /funding, /government, /ministry, the front page's first screen and the footer. See "Section pages" in `docs/look.md`.
 - /news and /canada no longer read the outside feed: they read the newsroom store (`getDeskNewsroom` for one desk) and answer 503 when it is empty.
 - Checks: the end of `scripts/editions-test.ts`.
+- **Composed pages (27 Dec 2026).** Owner: "design it like the SND award papers I gave you." Under the stage each section now has one
+  composed newspaper page instead of rows (`src/editions/sheet.ts`, `src/sheet.css`), every page has a folio and a page turn, and the
+  lead voice is Bodoni Moda in its sturdy cut. Rules and sources: "Composed pages" in `docs/look.md`.
 
 ## Labs: the Laboratory, one 3D room with ten games (27 Dec 2026)
 - Owner: "the labs should be like a real laboratory and work in beautiful 3D". `/labs/laboratory` (EN and FR), first card on `/labs`.

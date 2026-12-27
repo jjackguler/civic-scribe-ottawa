@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { FlyMap } from "@/components/editions/FlyMap";
 import { PageShell } from "@/components/PageShell";
+import { Turn } from "@/components/editions/Section";
 import { getNewsroomFast, useNewsroom } from "@/lib/newsroom";
 import { useLocale } from "@/lib/locale-context";
 import { SITE } from "@/lib/site";
@@ -92,6 +93,7 @@ function ImmersiveHub() {
           <p className="mt-3">{fr ? "Une erreur dans un dossier?" : "Spotted an error in a case?"} <Link to="/corrections" className="font-semibold underline underline-offset-4">{fr ? "Dites-le-nous" : "Tell us"}</Link>{fr ? ", nous la corrigerons publiquement." : ", and we correct it in public."}</p>
         </div>
       </section>
+      <Turn page="/immersive" />
     </PageShell>
   );
 }

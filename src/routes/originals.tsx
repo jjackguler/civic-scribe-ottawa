@@ -1,7 +1,8 @@
+import { Fragment } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
 import { FilmLead } from "@/components/editions/FilmLead";
-import { Films, PageHead, Rail, Stage } from "@/components/editions/Section";
+import { Films, Folio, Rail, Stage, Turn } from "@/components/editions/Section";
 import { asFilm, filmStage, playable } from "@/lib/panels";
 import { getOriginalsFast, useOriginals } from "@/lib/originals";
 import { useLocale } from "@/lib/locale-context";
@@ -34,20 +35,25 @@ function OriginalsPage() {
   const shelves = SHELVES.map(s => ({ s, films: own.filter(o => originalSection(o) === s.id).map(o => asFilm(o, locale)) })).filter(x => x.films.length), films = shelves.flatMap(x => x.films);
   return (
     <PageShell>
+      <Folio page="/originals" title={fr ? "À voir" : "Watch"} note={items.length ? undefined : fr ? "Les premiers films arrivent bientôt." : "The first films are on their way."}>
+        <ul className="dk">{shelves.map(({ s }) => <li key={s.id}><a href={`#${s.id}`}>{fr ? s.fr : s.en}</a></li>)}</ul>
+      </Folio>
       <Stage panels={filmStage(items, locale)} title="Films" />
-      <div className="ed"><div className="w">
-        <PageHead title={fr ? "À voir" : "Watch"} note={items.length ? undefined : fr ? "Les premiers films arrivent bientôt." : "The first films are on their way."}>
-          <ul className="dk">{shelves.map(({ s }) => <li key={s.id}><a href={`#${s.id}`}>{fr ? s.fr : s.en}</a></li>)}</ul>
-        </PageHead>
-      </div></div>
       <Films films={films}>
-        {shelves.map(({ s, films: row }) => (
-          <Rail key={s.id} id={s.id} films={row} title={fr ? s.fr : s.en} from={films.indexOf(row[0])}
-            all={s.id === "noir" ? { href: fr ? "/fr/sir-jack" : "/sir-jack", label: fr ? "Ouvrir les dossiers" : "Open the case files" } : null} />
-        ))}
+        {shelves.map(({ s, films: row }, i) => {
+          const from = films.indexOf(row[0]), name = fr ? s.fr : s.en, wall = i === 0 && row.length >= 9;
+          return (
+            <Fragment key={s.id}>
+              {/* The newest films as one composed page: one large, eight small. The others of that shelf follow in a row. */}
+              {wall && <Rail id={s.id} wall films={row.slice(0, 9)} title={name} from={from} />}
+              {row.length > (wall ? 9 : 0) && <Rail id={wall ? undefined : s.id} films={wall ? row.slice(9) : row} title={wall ? (fr ? "Plus tôt" : "Earlier") : name} from={from + (wall ? 9 : 0)}
+                all={s.id === "noir" ? { href: fr ? "/fr/sir-jack" : "/sir-jack", label: fr ? "Ouvrir les dossiers" : "Open the case files" } : null} />}
+            </Fragment>
+          );
+        })}
       </Films>
       <FilmLead />
-      <div className="ed"><div className="w"><ol className="hds"><li className="hd is-full">
+      <div className="ed"><div className="w"><ol className="hds hds-1"><li className="hd is-full">
         <p className="hd-m"><b>{fr ? "Comment ils sont faits" : "How they're made"}</b></p>
         <div>
           <p className="hd-t" style={{ marginTop: 0 }}>
@@ -63,6 +69,7 @@ function OriginalsPage() {
           </p></details>
         </div>
       </li></ol></div></div>
+      <Turn page="/originals" />
     </PageShell>
   );
 }

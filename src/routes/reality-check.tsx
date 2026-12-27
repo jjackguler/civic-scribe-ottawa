@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
-import { Films, PageHead, Rail, Stage } from "@/components/editions/Section";
+import { Films, FirstLetter, Folio, Rail, Stage, Turn } from "@/components/editions/Section";
 import { asFilm, CLAIM_FILMS, claimPanels } from "@/lib/panels";
 import { getOriginalsFast, useOriginals } from "@/lib/originals";
 import { slimOriginals } from "@/lib/originals-types";
@@ -34,23 +34,45 @@ function seenDate(d: string, locale: "en" | "fr") {
   return new Date(`${d}-15T12:00:00Z`).toLocaleDateString(locale === "fr" ? "fr-CA" : "en-CA", { year: "numeric", month: "long", timeZone: "America/Toronto" });
 }
 
-function Entry({ e }: { e: RealityCheckEntry }) {
+function Proof({ e }: { e: RealityCheckEntry }) {
   const { locale, pick } = useLocale(), fr = locale === "fr";
   return (
-    <li id={e.id} className="hd is-full">
-      <p className="hd-m" title={pick(STATUS_HELP[e.status])}><b>{pick(e.stamp ?? STAMP_SHORT[e.status])}</b> {fr ? "Vu sur" : "First seen on"} {e.firstSeen.platform}, {seenDate(e.firstSeen.date, locale)}</p>
-      <div>
-        <h2>{pick(e.title)}</h2>
-        <div className="hd-two">
-          <p className="hd-t"><b>{fr ? "Ce qui est vrai" : "What's real"}</b>{pick(e.real)}</p>
-          <p className="hd-t"><b>{fr ? "Ce qui cloche ou manque" : "What's wrong or missing"}</b>{pick(e.wrong)}</p>
-        </div>
-        <details>
-          <summary>{fr ? "Sources et signature" : "Sources and signature"}</summary>
-          <ul>{e.sources.map(x => <li key={x.url}><a href={x.url} rel="noopener nofollow" target="_blank">{x.name}</a></li>)}</ul>
-          <p>{fr ? "Vérifié le" : "Checked"} {ledgerDate(e.checkedAt, locale)} {fr ? "par" : "by"} {e.approvedBy}</p>
-        </details>
+    <>
+      <p className="sh-c" title={pick(STATUS_HELP[e.status])}>{fr ? "Vu sur" : "First seen on"} {e.firstSeen.platform}, {seenDate(e.firstSeen.date, locale)}</p>
+      <details className="vc-s">
+        <summary>{fr ? "Sources et signature" : "Sources and signature"}</summary>
+        <ul>{e.sources.map(x => <li key={x.url}><a href={x.url} rel="noopener nofollow" target="_blank">{x.name}</a></li>)}</ul>
+        <p>{fr ? "Vérifié le" : "Checked"} {ledgerDate(e.checkedAt, locale)} {fr ? "par" : "by"} {e.approvedBy}</p>
+      </details>
+    </>
+  );
+}
+
+/** The result as large as the page, only when the editor signed it as false. The rest stand in columns beside each other. */
+function Large({ e }: { e: RealityCheckEntry }) {
+  const { locale, pick } = useLocale(), fr = locale === "fr";
+  return (
+    <article id={e.id} className="vc-1 w">
+      <p className="vc-v">{pick(e.stamp ?? STAMP_SHORT[e.status])}<i aria-hidden="true">.</i></p>
+      <h2 className="sh-h is-long">{pick(e.title)}</h2>
+      <div className="vc-t">
+        <p className="sh-s">{pick(e.claim)}</p>
+        <div><h3>{fr ? "Ce qui est vrai" : "What's real"}</h3><FirstLetter text={pick(e.real)} /></div>
+        <div><h3>{fr ? "Ce qui cloche ou manque" : "What's wrong or missing"}</h3><p>{pick(e.wrong)}</p></div>
       </div>
+      <Proof e={e} />
+    </article>
+  );
+}
+function Small({ e }: { e: RealityCheckEntry }) {
+  const { locale, pick } = useLocale(), fr = locale === "fr";
+  return (
+    <li id={e.id}>
+      <p className="vc-r">{pick(e.stamp ?? STAMP_SHORT[e.status])}</p>
+      <h2>{pick(e.title)}</h2>
+      <p><b>{fr ? "Ce qui est vrai" : "What's real"}</b> {pick(e.real)}</p>
+      <p><b>{fr ? "Ce qui cloche ou manque" : "What's wrong or missing"}</b> {pick(e.wrong)}</p>
+      <Proof e={e} />
     </li>
   );
 }
@@ -59,14 +81,17 @@ function RealityCheckPage() {
   const { locale, pick } = useLocale(), fr = locale === "fr", initial = Route.useLoaderData();
   const { data } = useOriginals(initial.originals);
   const films = CLAIM_FILMS.flatMap(id => { const o = data?.items.find(x => x.id === id && x.fileUrl && x.posterUrl); return o ? [asFilm(o, locale)] : []; });
+  const large = REALITY_CHECK.find(e => e.status === "refuted"), rest = REALITY_CHECK.filter(e => e !== large);
   return (
     <PageShell>
+      <Folio title={fr ? "Vérifié" : "Checked"} page="/reality-check" note={fr ? "Nous jugeons l'affirmation, jamais la personne : aucun compte n'est nommé." : "We judge the claim, never the person: no account is named."} />
       <Stage panels={claimPanels(REALITY_CHECK, locale)} title={pick(TITLE)} />
       <Films films={films}>
-        <div className="ed"><div className="w">
-          <PageHead title={fr ? "Vérifié" : "Checked"} note={fr ? "Nous jugeons l'affirmation, jamais la personne : aucun compte n'est nommé." : "We judge the claim, never the person: no account is named."} />
-          {REALITY_CHECK.length ? <ol className="hds">{REALITY_CHECK.map(e => <Entry key={e.id} e={e} />)}</ol> : <p className="hd-t">{fr ? "Les premières vérifications arrivent bientôt." : "The first checks are on their way."}</p>}
-        </div></div>
+        <div className="ed vc">
+          {large && <Large e={large} />}
+          {rest.length > 0 && <ol className="vc-3 w">{rest.map(e => <Small key={e.id} e={e} />)}</ol>}
+          {!REALITY_CHECK.length && <p className="w hd-t">{fr ? "Les premières vérifications arrivent bientôt." : "The first checks are on their way."}</p>}
+        </div>
         <Rail films={films} title={fr ? "Affirmé, ou démontré?" : "Claimed, or shown?"} />
       </Films>
       <div className="ed"><nav className="w side" aria-label={fr ? "À propos de ces vérifications" : "About these checks"}>
@@ -74,6 +99,7 @@ function RealityCheckPage() {
         <Link to="/tips">{fr ? "Envoyer une publication virale" : "Send us a viral post"}</Link>
         <Link to="/corrections">Corrections</Link>
       </nav></div>
+      <Turn page="/reality-check" />
     </PageShell>
   );
 }

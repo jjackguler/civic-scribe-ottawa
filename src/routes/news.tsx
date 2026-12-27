@@ -2,7 +2,7 @@ import { createFileRoute, Link, redirect } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
 import { SectionPage } from "@/components/editions/SectionPage";
 import { SECTIONS, SECTION_ABOUT, isDeskId, legacySectionDesk, type SectionId } from "@/lib/news";
-import { getNewsroomFast, useNewsroom } from "@/lib/newsroom";
+import { getNewsroomFast, getSheetTextFast, useNewsroom } from "@/lib/newsroom";
 import { getOriginalsFast, useOriginals } from "@/lib/originals";
 import { slimOriginals } from "@/lib/originals-types";
 import { setPageStatus } from "@/lib/http-status";
@@ -33,9 +33,9 @@ export const Route = createFileRoute("/news")({
   },
   loaderDeps: ({ search }) => ({ desk: isDeskId(search.section) ? search.section : undefined }),
   loader: async ({ deps }) => {
-    const [newsroom, originals] = await Promise.all([getNewsroomFast(1500, deps.desk), getOriginalsFast(700)]);
+    const [newsroom, originals, text] = await Promise.all([getNewsroomFast(1500, deps.desk), getOriginalsFast(700), getSheetTextFast(700, deps.desk)]);
     if (!newsroom?.items.length) setPageStatus(503, 120);
-    return { newsroom, originals: slimOriginals(originals) };
+    return { newsroom, originals: slimOriginals(originals), text };
   },
   head: ({ match }) => {
     const section = SECTIONS.find(x => x.id === (match.search as { section?: string }).section);
@@ -70,7 +70,7 @@ function NewsPage() {
   return (
     <PageShell>
       <SectionPage
-        title={current ? pick(current.label) : fr ? "Actualités" : "News"} desk={desk} stories={data?.items ?? []} originals={originals?.items ?? []} loading={isPending}
+        page="/news" title={current ? pick(current.label) : fr ? "Actualités" : "News"} desk={desk} stories={data?.items ?? []} originals={originals?.items ?? []} text={initial.text} loading={isPending}
         nav={(
           <nav aria-label={fr ? "Sections" : "Desks"}><ul className="dk">
             <li><Link to="/news" search={{}} aria-current={desk ? undefined : "page"}>{fr ? "Tout" : "All"}</Link></li>

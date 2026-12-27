@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { PageShell } from "@/components/PageShell";
-import { PageHead } from "@/components/editions/Section";
+import { Folio, Turn } from "@/components/editions/Section";
 import { dayOf } from "@/lib/panels";
 import { PROGRAMS, AUDIENCE_LABEL, STATUS_LABEL, type Program } from "@/lib/funding";
 import { useLocale } from "@/lib/locale-context";
@@ -28,31 +28,32 @@ function FundingPage() {
   const list = PROGRAMS.filter(p => aud === "all" || p.audience.includes(aud)).sort((a, b) => ORDER[a.status] - ORDER[b.status]);
   return (
     <PageShell>
+      <Folio page="/funding" title={t("moneyForAi", locale)} note={fr ? "Chaque programme a été vérifié sur sa page officielle, qui fait toujours foi." : "Each program was checked against its official page, and that page always wins."}>
+        <ul className="dk" role="group" aria-label={fr ? "Filtrer par public" : "Filter by audience"}>
+          <li><button type="button" aria-pressed={aud === "all"} onClick={() => setAud("all")}>{t("all", locale)}</button></li>
+          {(["business", "nonprofits", "students", "researchers"] as const).map(a => <li key={a}><button type="button" aria-pressed={aud === a} onClick={() => setAud(a)}>{pick(AUDIENCE_LABEL[a])}</button></li>)}
+        </ul>
+      </Folio>
       <div className="ed"><div className="w">
-        <PageHead title={t("moneyForAi", locale)} note={fr ? "Chaque programme a été vérifié sur sa page officielle, qui fait toujours foi." : "Each program was checked against its official page, and that page always wins."}>
-          <ul className="dk" role="group" aria-label={fr ? "Filtrer par public" : "Filter by audience"}>
-            <li><button type="button" aria-pressed={aud === "all"} onClick={() => setAud("all")}>{t("all", locale)}</button></li>
-            {(["business", "nonprofits", "students", "researchers"] as const).map(a => <li key={a}><button type="button" aria-pressed={aud === a} onClick={() => setAud(a)}>{pick(AUDIENCE_LABEL[a])}</button></li>)}
-          </ul>
-        </PageHead>
-        <ol className="hds">
+        <p className="fu-n"><b>{list.filter(p => p.status === "open" || p.status === "ongoing").length}</b><span>{fr ? "programmes acceptent des demandes ou sont continus" : "programs are open or ongoing"}</span></p>
+        <ol className="fu">
           {list.map(p => (
-            <li key={p.id} id={p.id} className="hd is-full">
-              <p className="hd-m"><b>{pick(STATUS_LABEL[p.status])}</b> {p.org}</p>
-              <div>
-                <h2>{pick(p.name)}</h2>
-                <p className="hd-t">{pick(p.whatYouGet)}</p>
-                <details>
-                  <summary>{fr ? "Pour qui, et comment commencer" : "Who it is for, and how to start"}</summary>
-                  <p>{pick(p.forWhom)}</p><p>{pick(p.howToStart)}</p>
-                </details>
-                <a className="hd-a" href={p.url} target="_blank" rel="noopener">{t("officialPage", locale)}</a> <small className="hd-c">{fr ? "vérifiée le" : "checked"} {dayOf(p.checked, locale, true)}</small>
-              </div>
+            <li key={p.id} id={p.id}>
+              <p className="vc-r">{pick(STATUS_LABEL[p.status])}</p>
+              <h2>{pick(p.name)}</h2>
+              <p className="sh-c">{p.org}</p>
+              <p className="sh-p">{pick(p.whatYouGet)}</p>
+              <details className="vc-s">
+                <summary>{fr ? "Pour qui, et comment commencer" : "Who it is for, and how to start"}</summary>
+                <p>{pick(p.forWhom)}</p><p>{pick(p.howToStart)}</p>
+              </details>
+              <p className="sh-c"><a href={p.url} target="_blank" rel="noopener">{t("officialPage", locale)}</a> {fr ? "vérifiée le" : "checked"} {dayOf(p.checked, locale, true)}</p>
             </li>
           ))}
         </ol>
         <nav className="side" aria-label={fr ? "Avant de faire une demande" : "Before you apply"}><Link to="/learn/$slug" params={{ slug: "find-ai-funding" }}>{fr ? "Guide : trouver du financement en IA au Canada" : "Guide: how to find AI funding in Canada"}</Link></nav>
       </div></div>
+      <Turn page="/funding" />
     </PageShell>
   );
 }
