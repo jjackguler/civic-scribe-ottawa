@@ -53,7 +53,8 @@ directives file, morning Canadian AI Brief, Output watch issue).
 - `/authors`: the invitation to academics, published under their own names. It opened without the editor's book, because
   the owner confirmed The New Cave is in KDP Select, which forbids publishing its text digitally elsewhere.
 - The invitation has no form of its own: it opens the reader's email to the editor or goes to `/tips`. The sheet that
-  prints the visitor's name works in the browser only.
+  prints the visitor's name works in the browser only. Since 27 Dec 2026 five drawn people carry it by its edges
+  (`scripts/authors/carriers.py`), chosen by the owner; arms straight up read as "hands up", so keep the grip.
 - This repository is public: never push book text here, not on a branch either. The finished book pages are kept in the
   project's shared folder.
 
