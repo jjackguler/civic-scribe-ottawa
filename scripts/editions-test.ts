@@ -139,7 +139,7 @@ assert.equal((sections.match(/^    id: "/gm) ?? []).length, 7, "seven sections")
 
 // Pictures named in the new pages exist, and none is heavy.
 for (const f of readdirSync(join(ROOT, "public/img/editions"))) assert(readFileSync(join(ROOT, "public/img/editions", f)).length < 110_000, `${f} is over 110 KB`);
-for (const p of ["src/components/editions/Front.tsx", "src/components/editions/FilmLead.tsx", "src/components/SiteHeader.tsx", "src/routes/ideas.tsx", "src/editions.css"]) {
+for (const p of ["src/components/editions/Front.tsx", "src/components/editions/FilmLead.tsx", "src/components/editions/OwnFilm.tsx", "src/components/SiteHeader.tsx", "src/routes/ideas.tsx", "src/editions.css"]) {
   for (const m of read(p).matchAll(/\/img\/editions\/([\w-]+\.webp)/g)) assert(existsSync(join(ROOT, "public/img/editions", m[1])), `${p}: ${m[1]}`);
 }
 // The book is quoted, never rewritten: the longest passage as printed.

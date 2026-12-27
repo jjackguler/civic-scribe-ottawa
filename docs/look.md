@@ -122,6 +122,10 @@ A new drawn cover is a picture in `public/img/editions` (under 110 KB) plus one 
 `public/films/vesuvius-scroll.mp4` opens Watch (32 s, drawn in code). Sources: Vesuvius Challenge, arXiv 2606.29085,
 Smithsonian Magazine; facts checked 22 Dec 2026. `PANELS` in `FilmLead.tsx` gives a film on the shelves a cut-paper panel.
 
+The film about the paper itself (2 min 2 s, 27 Dec 2026) is `OwnFilm.tsx`, under the shelves of Watch at `/originals#our-film`, with a link in the page's head. The MP4 is on the
+`media` branch in `films/`, pinned by commit (under 20 MB, jsDelivr's limit). It is not in `originals/manifest.json`, so it stays off the
+front page's lamps, the feeds and the app. It shows the author's page as it looked that day: change the film when that page changes.
+
 ## The day's own front page (24 Dec 2026)
 
 `src/editions/covers.ts` draws the pages. By hand: an object, the pencil, things that hang to scale (a price), speech that

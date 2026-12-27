@@ -187,6 +187,12 @@
 .ed .c2 .unk li:first-child { border:0 }
 .ed .stills { display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:46px 0 10px }
 .ed .stills img { border:1px solid var(--line);width:100% }
+.ownf { scroll-margin-top:60px;padding-block:64px 72px }
+.ownf-t { display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:10px 40px;align-items:end;margin-bottom:22px }
+.ed.ownf h2 { font:700 clamp(44px,5.4vw,76px)/.98 var(--font-display-serif);letter-spacing:-.025em;margin:0 }
+.ownf-t p { font:500 clamp(18px,1.6vw,21px)/1.4 var(--font-serif) }
+.ownf video { display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0c0e10 }
+@media (max-width:760px) { .ownf { padding-block:44px 50px } .ownf-t { grid-template-columns:minmax(0,1fr) } }
 .ed .next2 { display:grid;grid-template-columns:1fr 1fr;margin-top:60px }
 .ed .nf { background:var(--sun);display:flex;flex-direction:column;overflow:hidden }
 .ed .nf.sk { background:var(--sky) }
