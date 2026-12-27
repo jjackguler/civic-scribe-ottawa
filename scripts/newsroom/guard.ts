@@ -351,7 +351,11 @@ export function overlapProblems(d: Draft, sources: { outlet: string; text: strin
   return problems;
 }
 
-export const HYPE = /\b(breaking|shock\w*|stunning|game[- ]?chang\w*|revolution\w*|unprecedented|bombshell|mind[- ]?blowing|insane|terrifying|apocalyp\w*|doom\w*|jaw[- ]?dropping|explosive|choc|boulevers\w*|révolution\w*|incroyable\w*|stupéfiant\w*|terrifiant\w*|sans précédent)\b/i;
+/**
+ * "Breaking" is hype as a label ("breaking news", "Breaking: …", "record-breaking"), not as a verb: the only official
+ * announcement of 27 Dec 2026, Google DeepMind on AI that could break encryption, was turned down for "breaking".
+ */
+export const HYPE = /\b(breaking(?= (?:news|story|development|update|exclusive)\b|\s?[:|])|(?:ground|record|path|heart)[- ]breaking|shock\w*|stunning|game[- ]?chang\w*|revolution\w*|unprecedented|bombshell|mind[- ]?blowing|insane|terrifying|apocalyp\w*|doom\w*|jaw[- ]?dropping|explosive|choc|boulevers\w*|révolution\w*|incroyable\w*|stupéfiant\w*|terrifiant\w*|sans précédent)\b/i;
 
 /**
  * A summary claiming the reporting as ours ("we learned", "our reporting" [label-ok: names the ban], "AI Broadsheet has

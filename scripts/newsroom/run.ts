@@ -30,7 +30,7 @@ import { cannedModels, illustrate, liveModels, type Models } from "./models";
 import { findPhoto } from "./photo";
 import { LINKS, loadGlossary } from "./library";
 import { pickBrief, pickEvents, researchable, type Skip } from "./pick";
-import { loadResearchLog, NOT_AN_EVENT, primaryPages, researchEvent, saveResearchLog } from "./research";
+import { hasPaperTrail, loadResearchLog, NOT_AN_EVENT, primaryPages, researchEvent, saveResearchLog } from "./research";
 import { writeDraftsPreview } from "./preview";
 import type { Story } from "../../src/lib/news-engine";
 import { copyEditor, pageDesigner, reporter, seoEditor, standardsEditor, standardsRewrite, translator, useDirectives, type Event, type Seo, type SeoCopy } from "./roles";
@@ -286,7 +286,7 @@ async function main() {
     log(`${directives.brief.title.en}: ${brief.event ? `picked (${brief.why})` : `not this run, ${brief.why}`}`);
     if (brief.event && !store.has(brief.event.id)) events.unshift(brief.event);
   }
-  for (const s of skipped.slice(0, 12)) log(`skip ${s.id}: ${s.why} — ${s.title}`);
+  for (const s of skipped.slice(0, 30)) log(`skip ${s.id}: ${s.why} — ${s.title}`);
   if (events.length === 0) {
     const thin = skipped.filter(s => s.why.startsWith("too little reporting")).length, waiting = skipped.filter(s => s.why.startsWith("waiting")).length;
     log(`No new events to write.${thin ? ` ${thin} event(s) had too little reporting even after gathering other outlets.` : ""}${waiting ? ` ${waiting} reported only by other newsrooms, no official source yet.` : ""}`);
@@ -336,7 +336,7 @@ async function researchThin(m: Models, skipped: Skip[], d: Directives, today: st
   const paced = researchPace(daily, new Date());
   const room = Math.min(perRun, want, daily - book.count, paced - book.count);
   if (room <= 0) { log(`Web research: paced (${book.count} of ${daily} used; ${paced} allowed by this hour UTC).`); return out; }
-  const score = (s: Story) => (s.region === "canada" ? 2 : 0) + (focusHits(`${s.title} ${s.summary ?? ""}`, d).length ? 1 : 0);
+  const score = (s: Story) => (hasPaperTrail(s.title) ? 2 : 0) + (s.region === "canada" ? 2 : 0) + (focusHits(`${s.title} ${s.summary ?? ""}`, d).length ? 1 : 0);
   const thin = skipped
     .filter(s => researchable(s) && !book.at[s.id] && !NOT_AN_EVENT.test(s.title))
     .map((s, i) => ({ s, i, score: score(s.lead!) }))
@@ -354,7 +354,7 @@ async function researchThin(m: Models, skipped: Skip[], d: Directives, today: st
     if (m.usage.usd != null) m.usage.usd += r.usd;
     log(`Web research ▸ ${s.id}: ${s.title} — ${r.note} (≈$${r.usd.toFixed(3)})`);
     const pages = d.newsrooms === "check" ? primaryPages(r.stories, s.lead!) : r.stories;
-    if (r.stories.length && !pages.length) log(`  no official page among them: still waiting`);
+    if (r.stories.length && !pages.length) log(`  no official page among them (${[...new Set(r.stories.map(p => p.source))].slice(0, 6).join(", ")}): still waiting`);
     if (pages.length) out.set(s.id, pages);
   }
   return out;
