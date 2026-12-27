@@ -1,6 +1,6 @@
 // English, French, Turkish. Order matters.
 const X = {
-  title: ['Young Lab', 'Jeune Labo', 'Genç Laboratuvar'],
+  title: ['The Laboratory', 'Le Laboratoire', 'Laboratuvar'],
   head: ['Ten benches. Ten ideas behind AI.', 'Dix paillasses. Dix idées derrière l\'IA.', 'On deney masası. Yapay zekânın ardındaki on fikir.'],
   dek: ['Walk around the lab and work the machines with your own hands. No account, no chat with an AI, nothing you do is sent anywhere.', 'Promène-toi dans le labo et fais marcher les machines toi-même. Pas de compte, pas de clavardage avec une IA, rien n\'est envoyé.', 'Laboratuvarda gez, makineleri kendi elinle çalıştır. Hesap yok, yapay zekâyla sohbet yok, yaptığın hiçbir şey bir yere gönderilmez.'],
   enter: ['Walk in', 'Entrer', 'İçeri gir'], straight: ['Play the bead machine', 'Jouer à la machine à perles', 'Boncuk makinesini oyna'], light: ['Lighter version', 'Version légère', 'Hafif sürüm'], full: ['3D version', 'Version 3D', '3D sürüm'],

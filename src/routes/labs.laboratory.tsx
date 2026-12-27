@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState, type MouseEvent } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { PageShell } from "@/components/PageShell";
@@ -6,7 +6,7 @@ import { SectionHead, SourceList } from "@/components/LabBits";
 import { useLocale } from "@/lib/locale-context";
 import { SITE } from "@/lib/site";
 import { absUrl, seoHead, publisherRef } from "@/lib/seo";
-import { BENCHES, LABORATORY, laboratoryUrl } from "@/lib/laboratory";
+import { BENCHES, LABORATORY, benchPicture, laboratoryUrl } from "@/lib/laboratory";
 
 export const Route = createFileRoute("/labs/laboratory")({
   head: ({ match }) =>
@@ -40,7 +40,12 @@ function LaboratoryPage() {
   const fr = locale === "fr";
   // The room is about 6 MB, so nothing loads before someone asks for it. Wide screens open it here, small ones on the whole screen.
   const [open, setOpen] = useState(false);
-  const url = laboratoryUrl(locale);
+  const url = laboratoryUrl(locale), room = useRef<HTMLElement>(null);
+  const enter = (e: MouseEvent<HTMLAnchorElement>) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || window.innerWidth < 900) return;
+    e.preventDefault(); setOpen(true);
+    requestAnimationFrame(() => room.current?.scrollIntoView({ block: "start" }));
+  };
 
   return (
     <PageShell>
@@ -51,13 +56,13 @@ function LaboratoryPage() {
           <p className="mt-3 max-w-[44rem] text-[1.14rem] leading-relaxed">{pick(LABORATORY.dek)}</p>
         </section>
 
-        <section className="lab-window mt-6" aria-label={fr ? "Le laboratoire en 3D" : "The 3D laboratory"}>
+        <section ref={room} className="lab-window mt-6" aria-label={fr ? "Le laboratoire en 3D" : "The 3D laboratory"}>
           {open ? (
             <iframe key={locale} src={url} title={fr ? "Le laboratoire en 3D" : "The 3D laboratory"} allow="autoplay; fullscreen" />
           ) : (
             <>
               <img src={LABORATORY.picture} alt={fr ? "La salle du laboratoire, avec ses paillasses de bois et ses machines de laiton" : "The laboratory room, with wooden benches and brass machines"} width="1600" height="900" fetchPriority="high" decoding="async" />
-              <a href={url} className="lab-pill is-full" onClick={e => { if (e.metaKey || e.ctrlKey || e.shiftKey || window.innerWidth < 900) return; e.preventDefault(); setOpen(true); }}>
+              <a href={url} className="lab-pill is-full" onClick={enter}>
                 {fr ? "Entrer dans le laboratoire" : "Enter the laboratory"} <ArrowRight className="h-5 w-5" aria-hidden="true" />
               </a>
             </>
@@ -79,7 +84,7 @@ function LaboratoryPage() {
             <ol className="lab-grid">
               {BENCHES.map((b, i) => (
                 <li key={b.id} className={`lab-card ${i < 4 ? "is-half" : "is-third"}`}>
-                  <div className="lab-art is-bench"><img src={`/labs/laboratory/${b.id}.webp`} alt="" width="800" height="500" loading="lazy" decoding="async" /></div>
+                  <div className="lab-art is-bench"><img src={benchPicture(b.id, locale)} alt="" width="800" height="500" loading="lazy" decoding="async" /></div>
                   <div className="lab-card-tx">
                     <p className="text-[0.9rem] font-bold">{pick(b.idea)} · {fr ? `dès ${parseInt(b.ages)} ans` : `ages ${b.ages}`}</p>
                     <h3 className="lab-h mt-1"><a href={laboratoryUrl(locale, b.id)} className="lab-cover">{pick(b.name)}</a></h3>

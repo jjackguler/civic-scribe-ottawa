@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { BENCHES, LABORATORY, laboratoryUrl } from "../src/lib/laboratory.ts";
+import { BENCHES, LABORATORY, benchPicture, laboratoryUrl } from "../src/lib/laboratory.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), ".."), LAB = join(ROOT, "public/lab-apps/lab3d");
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -28,7 +28,7 @@ const dice = (seed: number) => () => { seed = (seed + 0x6d2b79f5) | 0; let t = M
       assert.deepEqual([b[k].en, b[k].fr], [s[k][en], s[k][fr]], `${b.id} ${k}`);
       assert.equal((s[k] as string[]).filter(Boolean).length, 3, `${b.id} ${k}: English, French and Turkish`);
     }
-    assert.ok(existsSync(join(ROOT, `public/labs/laboratory/${b.id}.webp`)), `picture of ${b.id}`);
+    for (const l of ["en", "fr"]) assert.ok(existsSync(join(ROOT, "public", benchPicture(b.id, l))), `picture of ${b.id}, ${l}`);
   });
   for (const p of [LABORATORY.picture, LABORATORY.card, laboratoryUrl("en").split("?")[0]]) assert.ok(existsSync(join(ROOT, "public", p)), p);
 }
