@@ -7,7 +7,7 @@
  */
 import { filmPlayer, type Film } from "./player";
 import { pencilHtml, type Pencil } from "./pencil";
-import { typeHtml } from "./type";
+import { typeHeight, typeHtml, type Fit } from "./type";
 
 export type { Film };
 export type Locale = "en" | "fr";
@@ -36,20 +36,22 @@ function panel(p: Panel, i: number, locale: Locale): string {
   const L = COPY[locale], open = (cls: string) => `<li class="sg-p ${cls}" data-i="${i}">`, first = i === 0;
   if (p.kind === "film") return `${open("is-film is-black")}<div class="sg-w"><p class="sg-k">${L.film}, ${esc(length(p.film.seconds))}</p><h2 class="sg-h"><a href="${esc(p.film.href)}">${esc(p.film.title)}</a></h2>${small(p)}<a class="sg-go" href="${esc(p.film.href)}" data-film="${i}">${PLAY}<span>${L.watch}</span></a></div><a class="sg-f" href="${esc(p.film.href)}" data-film="${i}" tabindex="-1" aria-hidden="true"><img src="${esc(p.film.poster)}" alt="" width="1080" height="1920" ${first ? `fetchpriority="high"` : `loading="lazy"`} decoding="async" referrerpolicy="no-referrer"><i>${PLAY}</i></a></li>`;
   if (p.kind === "claim") return `${open(`is-claim is-${p.tone}`)}<div class="sg-w"><p class="sg-c">${esc(p.claim)}</p><p class="sg-v"><span class="pk ${p.out ? "is-ring" : "is-line"}">${esc(p.verdict)}</span></p>${small(p)}</div></li>`;
-  const link = (inside: string, cls = "cv-h") => `<h2 class="${cls}"><a href="${esc(p.href)}">${inside}</a></h2>`;
+  const link = (inside: string, cls = "cv-h", style = "") => `<h2 class="${cls}"${style}><a href="${esc(p.href)}">${inside}</a></h2>`;
+  // A headline that fills the column, but never more than the page's height.
+  const big = (text: string, fit: Fit) => { const t = typeHeight(text, fit); return link(typeHtml(text, fit), "cv-h", ` style="--tw:${t.wide};--tn:${t.narrow}"`); };
   if (p.kind === "picture") {
     const img = `<div class="sg-i"><img src="${esc(p.image.src)}" alt="${esc(p.image.alt)}" ${first ? `fetchpriority="high"` : `loading="lazy"`} decoding="async"></div>`;
-    const head = p.shape === "tall" ? link(typeHtml(p.headline, { wide: 44, narrow: 96, plain: true })) : link(esc(p.headline), "sg-h");
+    const head = p.shape === "tall" ? big(p.headline, { wide: 40, narrow: 96, plain: true }) : link(esc(p.headline), "sg-h");
     return `${open(`is-white is-${p.shape}${p.shape === "photo" ? "" : " is-object"}`)}${img}<div class="sg-w">${head}${p.caption ? `<p class="sg-n">${esc(p.caption)}</p>` : ""}${small(p)}</div></li>`;
   }
-  return `${open(`is-words is-${p.tone}`)}<div class="sg-w">${p.quote ? `${pencilHtml(p.quote)}${link(esc(p.headline), "sg-h is-under")}` : link(typeHtml(p.headline, { wide: 50, narrow: 104, plain: true }))}${small(p)}</div></li>`;
+  return `${open(`is-words is-${p.tone}`)}<div class="sg-w">${p.quote ? `${pencilHtml(p.quote)}${link(esc(p.headline), "sg-h is-under")}` : big(p.headline, { wide: 46, narrow: 104, plain: true })}${small(p)}</div></li>`;
 }
 
 /** `title`: what the row is, for a reader who cannot see it. */
 export function stageHtml(panels: Panel[], locale: Locale, title: string): string {
   const L = COPY[locale], n = panels.length;
   return `<div class="sg" role="group" aria-roledescription="carousel" aria-label="${esc(title)}"><ol class="sg-t" tabindex="0" aria-label="${esc(L.stage)}">${panels.map((p, i) => panel(p, i, locale)).join("")}</ol>
-<div class="w sg-b"><div class="sg-l">${panels.map((p, i) => `<button type="button" data-go="${i}" aria-label="${esc(L.go(titleOf(p)))}"${i ? "" : ` aria-current="true"`}><i></i></button>`).join("")}</div><p class="sg-at" aria-live="off">${L.at(1, n)}</p><button type="button" class="sg-x is-hold" data-hold aria-pressed="false" aria-label="${esc(L.pause)}" hidden><svg viewBox="0 0 40 40" aria-hidden="true"><path class="p" d="M14 10v20M26 10v20" stroke="currentColor" stroke-width="4"/><path class="r" d="M13 9l19 11-19 11z" fill="currentColor"/></svg></button><button type="button" class="sg-x" data-step="-1" aria-label="${esc(L.prev)}">${chevron(true)}</button><button type="button" class="sg-x" data-step="1" aria-label="${esc(L.next)}">${chevron(false)}</button></div></div>`;
+<div class="w sg-b"><button type="button" class="sg-x" data-step="-1" aria-label="${esc(L.prev)}">${chevron(true)}</button><button type="button" class="sg-x" data-step="1" aria-label="${esc(L.next)}">${chevron(false)}</button><button type="button" class="sg-x is-hold" data-hold aria-pressed="false" aria-label="${esc(L.pause)}" hidden><svg viewBox="0 0 40 40" aria-hidden="true"><path class="p" d="M14 10v20M26 10v20" stroke="currentColor" stroke-width="4"/><path class="r" d="M13 9l19 11-19 11z" fill="currentColor"/></svg></button><p class="sg-at" aria-live="off">${L.at(1, n)}</p><div class="sg-l">${panels.map((p, i) => `<button type="button" data-go="${i}" aria-label="${esc(L.go(titleOf(p)))}"${i ? "" : ` aria-current="true"`}><i></i></button>`).join("")}</div></div></div>`;
 }
 
 export type Head = { headline: string; href: string; day: string; credit: string; film?: { index: number; poster: string; title: string; href: string } | null; out?: boolean };
@@ -60,7 +62,7 @@ export const headsHtml = (rows: Head[], locale: Locale): string => rows.map(r =>
 export function railHtml(films: Film[], locale: Locale, title: string, all?: { href: string; label: string } | null, from = 0): string {
   const L = COPY[locale];
   return `<div class="w rail-h"><h2>${esc(title)}</h2>${all ? `<a href="${esc(all.href)}">${esc(all.label)}</a>` : ""}<div><button type="button" class="sg-x" data-roll="-1" aria-label="${esc(L.prev)}">${chevron(true)}</button><button type="button" class="sg-x" data-roll="1" aria-label="${esc(L.next)}">${chevron(false)}</button></div></div>
-<ul class="rail-t">${films.map((f, i) => `<li><a href="${esc(f.href)}" data-rail="${i + from}"><span class="rail-i"><img src="${esc(f.poster)}" alt="" width="540" height="960" loading="lazy" decoding="async" referrerpolicy="no-referrer"><i>${PLAY}</i></span><b>${esc(f.title)}</b><small>${esc(length(f.seconds))}</small></a></li>`).join("")}</ul>`;
+<ul class="rail-t">${films.map((f, i) => `<li><a href="${esc(f.href)}" data-rail="${i + from}"><span class="rail-i${f.wide ? " is-wide" : ""}"><img src="${esc(f.poster)}" alt="" width="540" height="960" loading="lazy" decoding="async" referrerpolicy="no-referrer"><i>${PLAY}</i></span><b>${esc(f.title)}</b><small>${esc(length(f.seconds))}</small></a></li>`).join("")}</ul>`;
 }
 
 const TURN_MS = 9000;

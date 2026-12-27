@@ -26,6 +26,10 @@ import { PLATE } from "../src/editions/nameplate";
 import { board, cellOf, COLS, isLetter, LIGHTS, ROWS, SECONDS, SHOWS } from "../src/editions/led";
 import { artImage, creditLine, imageAlt, photoFor, photoOf, topicPhotoUrl } from "../src/lib/topic-images";
 import { creditWord, type NewsroomSummary } from "../src/lib/newsroom-types";
+import { claimPanels, CLAIM_FILMS, filmStage, sectionStage, underStage } from "../src/lib/panels";
+import { headsHtml, railHtml, stageHtml } from "../src/editions/stage";
+import type { Original } from "../src/lib/originals-types";
+import type { RealityCheckEntry } from "../src/lib/reality-check-schema";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const read = (p: string) => readFileSync(join(ROOT, p), "utf8");
@@ -214,5 +218,22 @@ for (const f of ["ring", "line", "strike", "two-en", "two-fr"]) assert(existsSyn
 for (const c of Object.values(COVERS)) if (c.kind === "object") for (const src of [c.image.src, c.shadow].filter(Boolean)) assert(existsSync(new URL(`../public${src}`, import.meta.url)), src);
 assert(pickLead([plain[0], { ...spoke, id: "own" }, ...plain.slice(1)])!.story.id === "own", "a story with its own words goes before a plain one");
 assert.deepEqual([creditWord({ official: true }, "en"), creditWord({}, "en"), creditWord({ official: true }, "fr")], ["Announced by", "Reported by", "Annoncé par"]);
+
+// The section pages (26 Dec 2026): a stage, headlines, a rail. Everything on them is ours; without code every film and story is a link.
+const reel = [film("20", "Who checked the Mars rover route?"), film("21", "The Sir Jack Files #17: The Case"), film("22", "Toronto hospital tests robot nurses"), film("23", "What is new in the lab"), { ...film("19", "Robots at home"), aspect: "16:9" }] as unknown as Original[];
+const { panels, used } = sectionStage(plain, reel, "en"), stage = stageHtml(panels, "en", "News"), under = underStage(plain, reel, used, "en");
+assert.equal(panels[0].kind, "film", "a film opens the stage");
+assert(!/Sir Jack|Robots at home/.test(stage), "the archive and wide films stay off the stage");
+assert.equal((stage.match(/data-go=/g) ?? []).length, panels.length);
+assert(!/NaN|undefined/.test(stage) && (stage.match(/href="[^"]*"/g) ?? []).every(h => /^href="\/(video|article)\//.test(h)), "only our own pages");
+assert(under.rows.every(r => r.href.startsWith("/article/")) && under.rows.length === plain.length - [...used].filter(id => plain.some(x => x.id === id)).length, "nothing said twice, nothing lost");
+assert(!/Sir Jack/.test(railHtml(under.rail, "fr", "Films")) && headsHtml([{ headline: "<b>", href: "/a", day: "x", credit: "y" }], "en").includes("&lt;b&gt;"));
+const nurses = filmStage(reel, "en", 5, [plain.find(x => x.en.headline.startsWith("Toronto hospital"))!].map(x => ({ ...x, createdAt: "2026-12-22T00:00:00Z" })));
+assert(!JSON.stringify(nurses).includes("robot nurses"), "a story that is large on the page does not get its film above it too");
+const bothLangs = (t: string) => ({ en: t, fr: t }), check = (id: string, status: string) => ({ id, status, claim: bothLangs(`Claim ${id}`), title: bothLangs(id), checkedAt: "2026-12-19", approvedBy: "A Person", sources: [] }) as unknown as RealityCheckEntry;
+const marks = stageHtml(claimPanels([check("a", "attributed"), check("b", "refuted")], "en"), "en", "Checked");
+assert.equal((marks.match(/is-ring/g) ?? []).length, 1, "only a signed false gets the ring");
+assert(marks.indexOf("Claim b") < marks.indexOf("Claim a") && CLAIM_FILMS.length > 3);
+for (const f of ["news", "canada", "index"]) assert(!/StoryLink|StoryCard|LatestRail|AdSlot|clusterStories/.test(read(`src/routes/${f}.tsx`)), `${f}: no other outlet's headline, no advertisement`);
 
 console.log("Editions checks passed.");

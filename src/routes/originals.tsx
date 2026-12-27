@@ -42,7 +42,7 @@ function OriginalsPage() {
       </div></div>
       <Films films={films}>
         {shelves.map(({ s, films: row }) => (
-          <Rail key={s.id} id={s.id} films={row} title={fr ? s.fr : s.en} from={films.indexOf(row[0])} note={fr ? s.dekFr : s.dekEn}
+          <Rail key={s.id} id={s.id} films={row} title={fr ? s.fr : s.en} from={films.indexOf(row[0])}
             all={s.id === "noir" ? { href: fr ? "/fr/sir-jack" : "/sir-jack", label: fr ? "Ouvrir les dossiers" : "Open the case files" } : null} />
         ))}
       </Films>

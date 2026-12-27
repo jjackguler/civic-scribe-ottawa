@@ -21,7 +21,7 @@ export function playable(items: Original[], l: L): Original[] {
   const own = items.filter(o => o.fileUrl && o.posterUrl && o.kind !== "titles").sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   return own.filter(o => (originalLang(o) === "fr" ? l === "fr" : true));
 }
-export const asFilm = (o: Original, l: L): Film => ({ id: o.id, title: o.title, seconds: o.durationSec, poster: o.posterUrl!, video: o.fileUrl!, href: localePath(`/video/${videoSlug(o)}`, l) });
+export const asFilm = (o: Original, l: L): Film => ({ id: o.id, title: o.title, seconds: o.durationSec, poster: o.posterUrl!, video: o.fileUrl!, href: localePath(`/video/${videoSlug(o)}`, l), wide: o.aspect === "16:9" });
 /** The daily newspaper collages read well small and look alike large: the stage takes films with a picture of their own first. */
 const collage = (o: Original) => /newspaper pages/i.test(o.credits ?? "");
 /** Upright films for a stage, best pictures first. The Sir Jack archive stays in its archive. */
@@ -68,7 +68,8 @@ export function sectionStage(stories: NewsroomSummary[], originals: Original[], 
   const all = forStage(originals, l), here = desk ? all.filter(o => deskOfOriginal(o) === desk) : all.filter(o => deskOfOriginal(o) !== "canada");
   return weave(stories, here.length > 1 ? here : desk ? here : all, l);
 }
-export const filmStage = (originals: Original[], l: L, n = 5): Panel[] => forStage(originals, l).slice(0, n).map(o => filmPanel(o, l));
+/** Films only. `told`: summaries already large on the same page, whose own film would say it twice. */
+export const filmStage = (originals: Original[], l: L, n = 5, told: NewsroomSummary[] = []): Panel[] => forStage(originals, l).filter(o => !told.some(s => filmOn(s, [o]))).slice(0, n).map(o => filmPanel(o, l));
 
 export function headOf(s: NewsroomSummary, l: L, films: Original[] = [], rail: Film[] = []): Head {
   const o = filmOn(s, films), index = o ? rail.findIndex(f => f.id === o.id) : -1;

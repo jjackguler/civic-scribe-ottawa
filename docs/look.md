@@ -148,3 +148,22 @@ it (`cover-art.ts`). New ones follow "How a story looks" above.
 - **The lights in the name** (owner, 24 Dec 2026: "now and then the AI should be LED, colourful"). In the header, "AI" becomes a small LED board for about five seconds, then waits in ink. Six shows in `src/editions/led.ts`, one of them a face that winks. By night the letters stay lit. Off for readers who ask for less motion, off screen and in a hidden tab.
 - **One family.** Martian Grotesk for the ink, and our own drawing of the same letters on a grid, 15 cells to the em (`src/fonts/grid.woff2`). Running text stays Literata, small print Schibsted Grotesk. Cells are for large sizes only, 24px and up.
 - The licence is in `src/fonts/OFL-MartianGrotesk.txt`. `type-metrics.ts` and `nameplate.ts` are read from the same files.
+
+## Section pages (26 Dec 2026)
+Owner: the front page is good, but News, Canada, Checked and the rest drowned in text and links, felt fake, and lost the films. "The hero and
+the sideways turning were beautiful." "Keep one design language." One order on every section page, in `src/stage.css`:
+
+1. **The stage** (`src/editions/stage.ts`): pages side by side, one large thing on each. Black for a film, white and yellow for our summaries. It
+   is the front page's first hero (until 24 Dec) in today's type. A native row that scrolls and snaps; arrows, keys, one line for each page. It turns by itself once
+   through, only on a wide screen with a mouse, and stops for good at the first touch. A film plays where it stands.
+2. **Headlines**: 8, then "Older stories". The day and the source in the margin, a hairline between them, our film beside its story when there is one.
+3. **A rail of films** on black. The full-screen player is `src/editions/player.ts` (the lamps use it too).
+
+- What stands where is decided in `src/lib/panels.ts`, one pure module for the server, the browser and the tests.
+- No other outlet's headline and no advertisement on the front page, News or Canada. The outlets we summarize are named beside each headline, and linked inside
+  the summary. Links that leave the site: official releases on /ministry and /government, official pages on /funding, evidence on /reality-check, sources on /week.
+- Checked: only a claim signed as false gets the red ring.
+- One number on yellow, as big as the page: the open funding programs on Canada.
+- Three layouts: computer, tablet (1040 px and down), phone (760 px and down). The stage's height leaves room for its own arrows on the first screen.
+- The footer (`.ft`): the name, seven sections, five links; every other page is folded under "All pages".
+- The lamps left the front page; `lamps.ts` and `films.ts` stay for now, tested and unused.

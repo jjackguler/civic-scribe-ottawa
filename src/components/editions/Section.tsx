@@ -6,13 +6,14 @@ import { headsHtml, mountRails, mountStage, railHtml, stageHtml, type Film, type
 /** React writes innerHTML again for every new object, even with the same words in it, and that wipes the listeners. One object per text. */
 const useMarkup = (html: string) => useMemo(() => ({ __html: html }), [html]);
 
-export function Stage({ panels, title }: { panels: Panel[]; title: string }) {
+/** `front`: under the tall name of the front page, so a little lower. */
+export function Stage({ panels, title, front = false }: { panels: Panel[]; title: string; front?: boolean }) {
   const { locale } = useLocale(), ref = useRef<HTMLElement>(null);
   const html = panels.length ? stageHtml(panels, locale, title) : "", markup = useMarkup(html);
   // The markup holds everything the panels say, so it also tells when they have changed.
   useEffect(() => (ref.current && html ? mountStage(ref.current, panels, locale) : undefined), [html, locale]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!html) return null;
-  return <section ref={ref} key={html.length} className="ed sg-box" aria-label={title} dangerouslySetInnerHTML={markup} />;
+  return <section ref={ref} key={html.length} className={`ed sg-box${front ? " is-front" : ""}`} aria-label={title} dangerouslySetInnerHTML={markup} />;
 }
 
 /** Everything on a page that opens the player: `films` is the order a reader swipes through them. */
@@ -22,15 +23,10 @@ export function Films({ films, children }: { films: Film[]; children: ReactNode 
   return <div ref={ref}>{children}</div>;
 }
 
-export function Rail({ films, title, note, all, from = 0, id }: { films: Film[]; title: string; note?: string; all?: { href: string; label: string } | null; from?: number; id?: string }) {
+export function Rail({ films, title, all, from = 0, id }: { films: Film[]; title: string; all?: { href: string; label: string } | null; from?: number; id?: string }) {
   const { locale } = useLocale(), markup = useMarkup(railHtml(films, locale, title, all, from));
   if (!films.length) return null;
-  return (
-    <section id={id} className="ed rail" aria-label={title}>
-      <div dangerouslySetInnerHTML={markup} />
-      {note && <div className="w"><p className="rail-n">{note}</p></div>}
-    </section>
-  );
+  return <section id={id} className="ed rail" aria-label={title} dangerouslySetInnerHTML={markup} />;
 }
 
 /** Headlines, `first` of them; the rest wait behind one button. */

@@ -6,6 +6,12 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## Section pages: stage, headlines, films (26 Dec 2026)
+- Owner: News, Canada and Checked "bombard" the reader; bring back the sideways hero and the films; one design language; a simpler footer; tablet and phone.
+- Rebuilt: /news, /canada, /reality-check, /originals, /dispatch, /week, /funding, /government, /ministry, the front page's first screen and the footer. See "Section pages" in `docs/look.md`.
+- /news and /canada no longer read the outside feed: they read the newsroom store (`getDeskNewsroom` for one desk) and answer 503 when it is empty.
+- Checks: the end of `scripts/editions-test.ts`.
+
 ## Labs: the Laboratory, one 3D room with ten games (27 Dec 2026)
 - Owner: "the labs should be like a real laboratory and work in beautiful 3D". `/labs/laboratory` (EN and FR), first card on `/labs`.
 - The room is a self-contained page: `public/lab-apps/lab3d/` (plain modules, three.js r170, about 6 MB, English, French and

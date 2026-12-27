@@ -76,7 +76,7 @@ function Home() {
       <h1 className="sr-only">{SITE.name} — {SITE.openDesk.subtitle[locale]}</h1>
 
       {/* The first hero is back, in today's type (owner, 26 Dec 2026): our films side by side on black. Then our summaries. No other outlet's headline on the page. */}
-      <Stage panels={filmStage(ownAll, locale, 4)} title="Films" />
+      <Stage panels={filmStage(ownAll, locale, 4, [top1, second].flatMap(x => (x ? [x.story] : [])))} title="Films" front />
 
       {/* The editions design (owner, 24 Dec 2026: "Taslağı kur"). docs/look.md. */}
       {cover && <CoverFront lead={cover} text={textOf(cover.story.id)} />}

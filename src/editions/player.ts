@@ -2,7 +2,7 @@
  * The films full screen, one above the other: swipe up for the next. Opened by the lamps (lamps.ts) and by the
  * film rails (stage.ts). Styles: "the player" in src/day.css.
  */
-export type Film = { id: string; title: string; seconds: number; poster: string; video: string; href: string };
+export type Film = { id: string; title: string; seconds: number; poster: string; video: string; href: string; /** Shot wide, not upright. */ wide?: boolean };
 export type PlayerOptions = { locale?: "en" | "fr"; isSeen?: (i: number) => boolean; onSeen?: (i: number) => void; onShut?: () => void };
 const COPY = {
   en: { close: "Close", sound: "Sound", muted: "Muted", more: "Text and sources", next: "Next film", player: "Films, one after another", broken: "This film did not load. Try the next one." },
