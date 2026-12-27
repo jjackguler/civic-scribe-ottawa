@@ -24,7 +24,8 @@ export function OwnFilm() {
   return (
     <section className="ed ownf" id="our-film" aria-labelledby="our-film-h"><div className="w">
       <div className="ownf-t"><h2 id="our-film-h">{L.title}</h2><p>{L.dek}</p></div>
-      <video controls playsInline preload="none" poster="/img/editions/own-film.webp" width={1920} height={1080} aria-label={L.title}>
+      {/* "metadata", so that a click anywhere on the picture starts the film, not only the small button. */}
+      <video controls playsInline preload="metadata" poster="/img/editions/own-film.webp" width={1920} height={1080} aria-label={L.title}>
         {SOURCES.map(src => <source key={src} src={src} type="video/mp4" />)}
         <track kind="captions" src="/films/ai-broadsheet-en.vtt" srcLang="en" label={L.captions} />
       </video>
