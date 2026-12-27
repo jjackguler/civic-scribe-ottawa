@@ -7,6 +7,7 @@ import { BODY_LAB, ORGANS } from "@/lib/body-lab";
 import { FIELD_GUIDE } from "@/lib/canada-field-guide";
 import { FIELD_TRIPS } from "@/lib/field-trips";
 import { EPISODES, SERIES } from "@/lib/history-series";
+import { BENCHES, LABORATORY } from "@/lib/laboratory";
 import { ACTIVITIES, GROUP } from "@/lib/young-lab";
 
 /**
@@ -21,6 +22,7 @@ export function LabBubbles() {
   const { locale } = useLocale();
   const fr = locale === "fr";
   const items: { to: string; img?: string; mark?: ReactNode; name: string }[] = [
+    { to: "/labs/laboratory", img: "/labs/laboratory/words.webp", name: LABORATORY.title[locale] },
     { to: "/labs/young", mark: ACTIVITIES.length, name: fr ? "Jeune Labo" : "Young Lab" },
     ...["heart", "eye", "ear", "tongue"].map(slug => ORGANS.find(o => o.slug === slug)!).map(o => ({ to: `/labs/body/${o.slug}`, img: o.thumb, name: o.title[locale] })),
     { to: "/labs/history", img: EPISODES[0].poster, name: "Toronto, 1921" },
@@ -131,6 +133,12 @@ export function Playground() {
             <p>{fr ? "Rien à installer, rien à remplir. Survolez, touchez, tournez." : "Nothing to install, nothing to fill in. Point, poke, turn it over."}</p>
           </div>
           <ul className="lab-grid">
+            <Card
+              to="/labs/laboratory" className="lab-room" go={fr ? "Entrer" : "Walk in"}
+              kicker={fr ? `Nouveau · ${BENCHES.length} jeux en 3D, dès 8 ans` : `New · ${BENCHES.length} games in 3D, ages 8 and up`}
+              title={LABORATORY.title[locale]} body={LABORATORY.dek[locale]}
+              art={<img src={LABORATORY.picture} alt="" width="1600" height="900" decoding="async" />}
+            />
             <BodyCard />
             <Card
               to="/labs/history" className="is-half lab-history" go={fr ? "Voir la série" : "See the series"}
