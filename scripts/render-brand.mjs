@@ -26,15 +26,5 @@ for (const size of [192, 512]) {
 }
 await sharp(svg).resize(256, 256).webp({ lossless: true }).toFile(fileURLToPath(new URL('brief/mark.webp', root)));
 await sharp(svg).resize(1024, 1024).flatten({ background: ink }).png().toFile(fileURLToPath(new URL('../ios/TheBrief/Assets.xcassets/AppIcon.appiconset/icon.png', root)));
-for (const [name, size] of [['favicon-96.png', 96], ['apple-touch-icon.png', 180], ['logo-192.png', 192], ['logo-512.png', 512]]) {
-  await sharp(svg).resize(size, size).png().toFile(fileURLToPath(new URL(name, root)));
-}
-// ICO container with a PNG image, supported by modern browsers and crawlers.
-const png = await sharp(svg).resize(48, 48).png().toBuffer();
-const header = Buffer.alloc(22);
-header.writeUInt16LE(1, 2); header.writeUInt16LE(1, 4);
-header[6] = 48; header[7] = 48;
-header.writeUInt16LE(1, 10); header.writeUInt16LE(32, 12);
-header.writeUInt32LE(png.length, 14); header.writeUInt32LE(22, 18);
-await writeFile(new URL('favicon.ico', root), Buffer.concat([header, png]));
-console.log('Rendered editorial-b favicon, touch icon and profile marks.');
+// The browser tab, the touch icon and the publisher logo are drawn by scripts/render-favicon.mjs.
+console.log('Rendered the gold b for the installed app and iOS.');
