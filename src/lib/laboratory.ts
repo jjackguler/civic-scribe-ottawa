@@ -20,6 +20,10 @@ const APP = "/lab-apps/lab3d/index.html";
 /** The room itself; with a bench, it opens at that bench. */
 export const laboratoryUrl = (locale: string, bench?: string) => `${APP}?lang=${locale === "fr" ? "fr" : "en"}&${bench ? `bench=${bench}` : "enter=1"}`;
 
+/** These show words in the picture, so French has its own. */
+const WORDED = ["samples", "network", "words", "tree", "vault", "scale", "records"];
+export const benchPicture = (id: string, locale: string) => `/labs/laboratory/${id}${locale === "fr" && WORDED.includes(id) ? "-fr" : ""}.webp`;
+
 export type Bench = { id: string; ages: string; name: Bi; idea: Bi; what: Bi; after: { name: string; by: string; url: string } };
 export const BENCHES: Bench[] = [
   { id: "beads", ages: "8+", name: { en: "The bead machine", fr: "La machine à perles" }, idea: { en: "Learning from winning and losing", fr: "Apprendre en gagnant et en perdant" }, what: { en: "Play the marble game against nine boxes of beads. At first you win. Then you don't.", fr: "Joue aux billes contre neuf boîtes de perles. Au début, tu gagnes. Ensuite, non." }, after: {"name":"MENACE","by":"Donald Michie","url":"https://mscroggs.co.uk/menace"} },

@@ -986,10 +986,10 @@ a:active > .yl-stamp svg { transform: rotate(-6deg) scale(0.9); }
 .lab-room .lab-art > img, .lab-art.is-bench > img { transition: transform 900ms cubic-bezier(.2,.7,.2,1); }
 .lab-room:hover .lab-art > img, .lab-card:hover .lab-art.is-bench > img { transform: scale(1.03); }
 .lab-room h3 { font-size: clamp(2.2rem, 4.6vw, 3.6rem); }
-.lab-window { position: relative; background: #14171a; }
+.lab-window { position: relative; scroll-margin-top: 48px; background: #14171a; }
 .lab-window > img { display: block; width: 100%; height: auto; max-height: 82svh; aspect-ratio: 16 / 9; object-fit: cover; }
-.lab-window > iframe { display: block; width: 100%; height: min(86svh, 1000px); border: 0; }
-.lab .lab-window > .lab-pill { position: absolute; left: 50%; bottom: clamp(16px, 5vw, 56px); translate: -50% 0; white-space: nowrap; background: var(--lab-sun); border-color: var(--lab-sun); color: var(--lab-on); }
+.lab-window > iframe { display: block; width: 100%; height: clamp(480px, 100svh - 124px, 1000px); border: 0; }
+.lab .lab-window > .lab-pill { position: absolute; left: 50%; top: clamp(16px, 9vw, 168px); translate: -50% 0; min-height: 56px; padding-inline: 28px; font-size: 1.15rem; white-space: nowrap; background: var(--lab-sun); border-color: var(--lab-sun); color: var(--lab-on); }
 .lab-body { background: #000; color: #fff; }
 .lab-body .lab-art { aspect-ratio: 4 / 3; }
 .lab-body .lab-card-tx { padding: clamp(18px, 3vw, 36px); }
