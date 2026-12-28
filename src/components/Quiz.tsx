@@ -363,7 +363,7 @@ function ScoreCard({ quiz, answers, score, total, streak, grew, headRef }: {
 
       <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
         <p className="font-semibold">{L.tomorrow}</p>
-        <Link to="/today" className="inline-flex min-h-11 items-center gap-1 font-semibold text-lake hover:underline">{L.today60} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+        <Link to="/app" search={{ sixty: 1 }} className="inline-flex min-h-11 items-center gap-1 font-semibold text-lake hover:underline">{L.today60} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
       </div>
     </div>
   );

@@ -239,7 +239,7 @@ export function NewsroomArticleView({ a, related }: { a: NewsroomArticle; relate
             <h1 className="lk-h" dangerouslySetInnerHTML={heading} />
             {c.dek && <p className="lk-intro">{c.dek}</p>}
             <p className="lk-meta">
-              <Link to="/how-we-use-ai"><AiBadge kind="summary" /></Link>{" "}
+              <Link to="/standards" hash="ai"><AiBadge kind="summary" /></Link>{" "}
               <time dateTime={a.createdAt} suppressHydrationWarning>{longDate(a.createdAt, locale)}</time>
               {a.updatedAt.slice(0, 16) !== a.createdAt.slice(0, 16) && <> · {L.updated} <time dateTime={a.updatedAt} suppressHydrationWarning>{longDate(a.updatedAt, locale)}</time></>}
               {" · "}{L.words(a.words[locale])}<br />

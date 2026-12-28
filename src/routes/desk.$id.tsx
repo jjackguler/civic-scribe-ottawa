@@ -76,7 +76,7 @@ export const Route = createFileRoute("/desk/$id")({
           author: { "@type": "Organization", name: SITE.name, url: absUrl("/", l) },
           editor: { "@type": "Person", name: p.approvedBy },
           publisher: publisherRef,
-          publishingPrinciples: absUrl("/how-we-use-ai", l),
+          publishingPrinciples: `${absUrl("/standards", l)}#ai`,
           creditText: p.aiDisclosure,
           isBasedOn: p.sources.map((s) => s.url),
           citation: p.sources.map((s) => ({
@@ -177,7 +177,7 @@ function StudioPiece() {
               )}
               <p className="text-muted-ink">
                 {p.aiDisclosure}{" "}
-                <Link to="/how-we-use-ai" className="text-lake font-semibold underline">
+                <Link to="/standards" hash="ai" className="text-lake font-semibold underline">
                   {T("How we use AI", "Comment nous utilisons l'IA")}
                 </Link>
               </p>

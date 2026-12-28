@@ -1,7 +1,7 @@
 /**
  * The editorial charter of AI Broadsheet, in one place.
  *
- * - VALUES is what readers see on /values and at the top of /standards.
+ * - VALUES is what readers see on /about#values.
  * - HOUSE_VOICE is added to every prompt our AI writers get (desk headlines,
  *   dispatches, explainer scripts, the Keeper, quiz questions), so they all
  *   write in the same voice.
@@ -130,7 +130,7 @@ export const notFamilySafe = (text: string): boolean => ADULT.test(text) || (EXP
 export const newsPictureOk = (text: string): boolean => !ADULT.test(text) && !EXPOSED.test(text) && !SEXUAL_HARM.test(text);
 const SEXUAL_HARM = /(?<![\p{L}\p{N}])(?:sexual\p{L}*|sexuel\p{L}*|rap(?:e[ds]?|ist)|viols?|csam|child abuse|grooming|deepfake (?:porn\p{L}*|images?)|hypertrucages? (?:porno\p{L}*|intimes?))(?![\p{L}\p{N}])/iu;
 
-/** Stories that fail never reach the site. Kept mechanical and published on /values. */
+/** Stories that fail never reach the site. Kept mechanical and published on /about#values. */
 export function editorialGate(s: { title: string; summary?: string }): GateResult {
   const text = `${s.title} ${s.summary ?? ""}`;
   if (SPONSORED.test(s.title) || /\bsponsored\b/i.test(s.title.slice(0, 40))) return { ok: false, reason: "sponsored" };

@@ -3,7 +3,7 @@
  *
  *   <NewsroomLead />                       a strong lead and four more, fetched by itself
  *   <NewsroomLead initial={loaderData} />  same, from a loader's copy (getNewsroomFast())
- *   <NewsroomGrid items={…} />             cards in a grid (the /dispatch page, "related")
+ *   <NewsroomGrid items={…} />             cards in a grid ("related")
  *   <NewsroomCard s={…} />                 one card
  *
  * Every item carries its house cover, our headline and dek, and the outlets
@@ -101,7 +101,7 @@ export function NewsroomLead({ initial, className = "", title = true, exclude }:
           title={<span id="nr-lead-h">{fr ? "Résumés de la rédaction" : "Newsroom summaries"}</span>}
           sub={<>{fr ? "Des résumés, rédigés avec l'IA, de ce que des entreprises et des gouvernements ont annoncé et de ce que d'autres médias ont rapporté, vérifiés contre chaque source citée." : "AI-assisted summaries of what companies and governments announced and what other outlets reported, checked against every source they cite."} <Link to="/standards" hash="newsroom" className="text-lake font-semibold hover:underline">{fr ? "Comment" : "How"}</Link></>}
           action={
-            <Link to="/dispatch" search={fixtureSearch()} className="shrink-0 inline-flex items-center gap-1 text-[0.92rem] font-semibold text-lake hover:underline">
+            <Link to="/news" search={fixtureSearch()} className="shrink-0 inline-flex items-center gap-1 text-[0.92rem] font-semibold text-lake hover:underline">
               {fr ? "Tous les résumés" : "All summaries"} <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           }

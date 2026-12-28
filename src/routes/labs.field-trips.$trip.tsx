@@ -135,7 +135,7 @@ function TripPage() {
           {fr
             ? "Le quiz tourne dans votre navigateur. Rien de ce que vous répondez n'est envoyé ailleurs."
             : "The quiz runs in your browser. Nothing you answer is sent anywhere."}
-          {" "}<Link to="/how-we-use-ai" className="text-lake font-semibold hover:underline">{fr ? "Notre utilisation de l'IA" : "How we use AI"}</Link>
+          {" "}<Link to="/standards" hash="ai" className="text-lake font-semibold hover:underline">{fr ? "Notre utilisation de l'IA" : "How we use AI"}</Link>
         </p>
         <Link to="/labs/field-trips/$trip" params={{ trip: next.slug }} className="mt-8 inline-flex items-center gap-2 rounded-[5px] bg-night text-white font-bold px-4 py-2.5">
           {fr ? "Sortie suivante : " : "Next trip: "}{pick(next.title)} <ArrowRight className="h-5 w-5" aria-hidden="true" />

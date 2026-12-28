@@ -221,8 +221,8 @@ export function LedgerFront({ className = "" }: { className?: string }) {
                 : "Our first beat: companies that say they are cutting jobs because of AI. Each record gets a permanent number (OD-0001, OD-0002 …), archived sources, the company's right of reply and the history of every change of result."}
             </p>
             <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[0.92rem] font-semibold">
-              <Link to="/open-desk" className="text-lake hover:underline">{fr ? "Qu'est-ce qu'Open Desk?" : "What is Open Desk?"}</Link>
-              <Link to="/standards" className="text-lake hover:underline">{fr ? "Le protocole Open Desk" : "The Open Desk protocol"}</Link>
+              <Link to="/standards" className="text-lake hover:underline">{fr ? "Qu'est-ce qu'Open Desk?" : "What is Open Desk?"}</Link>
+              <Link to="/standards" hash="protocol" className="text-lake hover:underline">{fr ? "Le protocole Open Desk" : "The Open Desk protocol"}</Link>
               <Link to="/tips" className="text-lake hover:underline">{fr ? "Signaler une déclaration" : "Flag a statement"}</Link>
             </p>
           </div>
@@ -257,8 +257,8 @@ export function OpenDeskBand({ className = "" }: { className?: string }) {
             ))}
           </ol>
           <p className="mt-6 flex flex-wrap gap-x-5 gap-y-2 font-semibold text-[0.95rem]">
-            <Link to="/open-desk" className="text-lake hover:underline inline-flex items-center gap-1">{fr ? "Qu'est-ce que le journalisme Open Desk?" : "What is Open Desk Journalism?"} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
-            <Link to="/open-desk" hash="desk" className="text-lake hover:underline">{fr ? "Le pupitre, étape par étape" : "The desk, step by step"}</Link>
+            <Link to="/standards" className="text-lake hover:underline inline-flex items-center gap-1">{fr ? "Qu'est-ce que le journalisme Open Desk?" : "What is Open Desk Journalism?"} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+            <Link to="/standards" hash="desk" className="text-lake hover:underline">{fr ? "Le pupitre, étape par étape" : "The desk, step by step"}</Link>
           </p>
         </div>
         <ExplainerVideo compact />

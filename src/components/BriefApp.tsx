@@ -50,16 +50,21 @@ import {
   type BriefPreferences,
 } from "@/lib/brief-preferences";
 
-type Tab = "today" | "watch" | "following" | "saved";
+const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+type Tab = "today" | "sixty" | "watch" | "following" | "saved";
+/** 60 seconds: this many of the newsroom's pieces, this long each. */
+const SIXTY = { stories: 7, ms: 8500 };
 type Panel = "sources" | "share" | "discover" | "menu" | null;
 type Props = {
   initial: { newsroom: NewsroomList | null; originals: OriginalsManifest | null };
   initialStory?: string;
+  /** Open on "60 seconds" (/app?sixty=1, and the old /today). */
+  sixty?: boolean;
 };
 const clip = (text: string, max = 200) =>
   text.length > max ? text.slice(0, max).replace(/\s+\S*$/, "") + "…" : text;
 
-export function BriefApp({ initial, initialStory }: Props) {
+export function BriefApp({ initial, initialStory, sixty = false }: Props) {
   const { locale, setLocale } = useLocale();
   const fr = locale === "fr";
   const t = (en: string, french: string) => (fr ? french : en);
@@ -72,7 +77,9 @@ export function BriefApp({ initial, initialStory }: Props) {
   const [edition, setEdition] = useState(() =>
     buildBriefFeed(initial.newsroom?.items ?? [], initial.originals?.items ?? [], locale),
   );
-  const [tab, setTab] = useState<Tab>("today");
+  const [tab, setTab] = useState<Tab>(sixty ? "sixty" : "today");
+  const [playing, setPlaying] = useState(false);
+  const [hidden, setHidden] = useState(false);
   const [saved, setSaved] = useState<Brief[]>([]);
   const [preferences, setPreferences] = useState<BriefPreferences>({ liked: [], following: [] });
   const [seen, setSeen] = useState<string[]>([]);
@@ -120,6 +127,8 @@ export function BriefApp({ initial, initialStory }: Props) {
   }, [notice]);
   const items = useMemo(() => {
     const all = tab === "saved" ? saved : edition;
+    if (tab === "sixty")
+      return edition.filter((s) => s.id.startsWith("article-")).slice(0, SIXTY.stories);
     return all
       .filter(
         (s) =>
@@ -201,6 +210,7 @@ export function BriefApp({ initial, initialStory }: Props) {
   }, [active, tab, panel]);
   useEffect(() => {
     const hide = () => {
+      setHidden(document.hidden);
       if (document.hidden && "speechSynthesis" in window) {
         speechSynthesis.cancel();
         setSpeaking("");
@@ -219,6 +229,7 @@ export function BriefApp({ initial, initialStory }: Props) {
   const changeTab = (next: Tab) => {
     interacted.current = true;
     setTab(next);
+    setPlaying(next === "sixty" && !reducedMotion());
     setQuery("");
     feedRef.current?.scrollTo({ top: 0 });
   };
@@ -316,6 +327,25 @@ export function BriefApp({ initial, initialStory }: Props) {
       block: "start",
     });
   };
+  // 60 seconds turns its own pages. It waits while a panel is open, while a story is read aloud and while the page is out of sight.
+  const turning = tab === "sixty" && playing && !panel && !hidden && !speaking && !!current;
+  const at = items.findIndex((s) => s.id === current?.id);
+  useEffect(() => {
+    if (sixty && !reducedMotion()) setPlaying(true);
+  }, [sixty]);
+  useEffect(() => {
+    if (!turning) return;
+    const timer = setTimeout(() => {
+      interacted.current = true;
+      if (at < items.length - 1) return move(1);
+      setPlaying(false);
+      feedRef.current?.querySelector(".brief-end")?.scrollIntoView({
+        behavior: reducedMotion() ? "instant" : "smooth",
+        block: "start",
+      });
+    }, SIXTY.ms);
+    return () => clearTimeout(timer);
+  }, [turning, at, items.length]); // eslint-disable-line react-hooks/exhaustive-deps
   const fresh = incoming.some((s) => !edition.some((e) => e.id === s.id));
   return (
     <div className="brief-shell">
@@ -402,6 +432,9 @@ export function BriefApp({ initial, initialStory }: Props) {
           >
             {t("All stories", "Tout")}
           </button>
+          <button onClick={() => changeTab("sixty")} className={tab === "sixty" ? "selected" : ""}>
+            {t("60 seconds", "60 secondes")}
+          </button>
           <button
             onClick={() => changeTab("following")}
             className={tab === "following" ? "selected" : ""}
@@ -433,6 +466,28 @@ export function BriefApp({ initial, initialStory }: Props) {
               <Play size={12} /> {t("Auto-play", "Lecture auto")} {autoPlay ? "ON" : "OFF"}
             </button>
           </div>
+        ) : tab === "sixty" ? (
+          items.length > 0 && (
+            <div className="brief-sixty">
+              <div className="brief-sixty-bars" aria-hidden="true">
+                {items.map((s, i) => (
+                  <i key={s.id} className={i < at ? "is-done" : i === at && turning ? "is-on" : ""}>
+                    <b style={{ animationDuration: `${SIXTY.ms}ms` }} />
+                  </i>
+                ))}
+              </div>
+              <button
+                onClick={() => {
+                  // Played to the end: start the minute again.
+                  if (!playing && at === items.length - 1) feedRef.current?.scrollTo({ top: 0 });
+                  setPlaying(!playing);
+                }}
+              >
+                {playing ? <Pause size={18} fill="currentColor" /> : <Play size={18} fill="currentColor" />}
+                {playing ? "Pause" : t("Play", "Lecture")}
+              </button>
+            </div>
+          )
         ) : (
           tab !== "saved" && (
             <nav className="brief-circles" aria-label={t("Story highlights", "À la une")}>
@@ -496,6 +551,9 @@ export function BriefApp({ initial, initialStory }: Props) {
           onWheel={() => {
             interacted.current = true;
           }}
+          onClick={() => {
+            if (tab === "sixty") setPlaying(false);
+          }}
           onKeyDown={(e) => {
             if (e.target !== e.currentTarget) return;
             if (e.key === "ArrowDown" || e.key === "ArrowUp") {
@@ -551,12 +609,17 @@ export function BriefApp({ initial, initialStory }: Props) {
                       "Follow a topic on any story to build your own edit. Your choices stay on this device.",
                       "Suivez un thème depuis un article. Vos choix restent sur cet appareil.",
                     )
-                  : query
+                  : tab === "sixty"
                     ? t(
-                        "Try another topic or explore all stories.",
-                        "Essayez un autre thème ou explorez tous les articles.",
+                        "That’s the day in a minute. The whole edition is one tap away.",
+                        "Voilà la journée en une minute. Toute l’édition est à une touche d’ici.",
                       )
-                    : t(
+                    : query
+                      ? t(
+                          "Try another topic or explore all stories.",
+                          "Essayez un autre thème ou explorez tous les articles.",
+                        )
+                      : t(
                         "That’s this edition. Take a breath, explore a topic or open the full newspaper.",
                         "C’est toute cette édition. Soufflez, explorez un thème ou ouvrez le journal.",
                       )}
@@ -577,7 +640,7 @@ export function BriefApp({ initial, initialStory }: Props) {
         </div>
         <nav className="brief-nav" aria-label={t("App navigation", "Navigation de l’application")}>
           <button
-            className={tab === "today" ? "active" : ""}
+            className={tab === "today" || tab === "sixty" ? "active" : ""}
             onClick={() => changeTab("today")}
             aria-pressed={tab === "today"}
           >
@@ -850,7 +913,7 @@ export function BriefApp({ initial, initialStory }: Props) {
                     {t("Install the app", "Installer l’application")}
                     <ArrowUpRight />
                   </a>
-                  <a href={localePath("/values", locale)}>
+                  <a href={localePath("/about", locale) + "#values"}>
                     <Check />
                     {t("Our values", "Nos valeurs")}
                     <ArrowUpRight />

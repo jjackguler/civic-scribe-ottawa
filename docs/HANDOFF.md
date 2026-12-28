@@ -21,6 +21,14 @@ directives file, morning Canadian AI Brief, Output watch issue).
   `KeeperLauncher` is still in `src/components/Keeper.tsx`; `PageShell.tsx` says how to bring it back.
 - **Funding (27 Dec 2026).** The large number counts only programs a reader can ask today (`openNow` in `src/lib/funding.ts`). Each program has its own
   `checked` day: change the day only after reading the official page. The regional fund's southern Ontario intake ends 19 January 2027.
+- **Fewer pages (28 Dec 2026).** The owner chose five merges. Every old address answers 301, in French too; the route files stay as redirects.
+  - `/dispatch` is `/news` (each summary keeps its own `/dispatch/<id>` or `/article/<slug>`).
+  - `/podcast` and `/interviews` are parts of `/listen`: our own show first, then interviews, then other podcasts. The feed stays at `/podcast.xml`.
+  - `/watch` (other channels' videos) is gone; it leads to `/originals`.
+  - `/values` and `/manifesto` are chapters of `/about`; `/open-desk` and `/how-we-use-ai` are chapters of `/standards` ("How we work").
+    The words live in `src/lib/about/` and `src/lib/editorial.ts`, the parts in `src/components/about/`. The signed manifesto (v1.0) was moved word for word.
+    An address with a `#name` opens the chapter that holds it: AI labels link to `/standards#ai`.
+  - `/today` is "60 seconds" in The Brief (`/app?sixty=1`): seven newsroom pieces, 8.5 seconds each, a pause button, no movement for readers who asked for less.
 
 ## Labs: the Laboratory, one 3D room with ten games (27 Dec 2026)
 - Owner: "the labs should be like a real laboratory and work in beautiful 3D". `/labs/laboratory` (EN and FR), first card on `/labs`.
@@ -179,7 +187,7 @@ directives file, morning Canadian AI Brief, Output watch issue).
   mocks a religion, no legal risk. Real people's faces are never shown; quoted lines come only
   from real records. AI use is always disclosed.
 - Tone: human-centred AI journalism, neither fear nor hype. Name people's worries plainly, then
-  end on what the sources show people can do. Full charter: `src/lib/editorial.ts` and /values.
+  end on what the sources show people can do. Full charter: `src/lib/editorial.ts` and /about#values.
 - Spend carefully: no Lovable credits (everything goes through GitHub), ElevenLabs is on the
   Creator plan (narration per episode, shared music and effects), no paid Gemini images, Suno only
   with a paid plan. No buying followers. Posting or archiving on social needs the owner's explicit yes.
@@ -201,7 +209,7 @@ directives file, morning Canadian AI Brief, Output watch issue).
   `docs/feed-terms.md`. Shared desk snapshot key is now `desk:v2`.
 - Editor named everywhere as **Cem (Jack) Guler** (`SITE.editor.name`). Publisher GEN:A Labs links
   to buildgena.ca (footer, /about#ownership, JSON-LD). `SITE.publisher.mailingAddress` is a TODO (CASL).
-- New pages: /how-we-use-ai, /canada (hub), /tips, /desk and /desk/<id> (Buildgena Studio pieces),
+- New pages: /how-we-use-ai (since 28 Dec 2026 a part of /standards), /canada (hub), /tips, /desk and /desk/<id> (Buildgena Studio pieces),
   rebuilt /about, /newsletter, /advertise ("Founding sponsors" of The Canadian AI Brief).
 - Newsletter: The Canadian AI Brief (weekly). First-party form → `/api/subscribe` → secret
   `SUBSCRIBE_WEBHOOK_URL`; until it is set the form says "opening soon" with an email fallback.

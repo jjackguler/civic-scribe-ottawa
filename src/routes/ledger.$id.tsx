@@ -352,7 +352,7 @@ function RecordPage() {
               <h2 className="kicker text-ink">{fr ? "Usage de l'IA" : "AI use"}</h2>
               <p><LT t={r.aiAssistance} /></p>
               <p className="text-muted-ink">{fr ? "L'IA n'attribue jamais de résultat : seul un responsable éditorial nommé le fait, après une deuxième lecture." : "AI never assigns a result: only a named editor does, after a second reading."}</p>
-              <Link to="/how-we-use-ai" className="text-lake font-semibold hover:underline">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link>
+              <Link to="/standards" hash="ai" className="text-lake font-semibold hover:underline">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link>
             </div>
             <div className="border-t-2 border-ink pt-3 grid gap-2 text-[0.92rem]">
               <h2 className="kicker text-ink">{fr ? "Citer ce dossier" : "Cite this record"}</h2>

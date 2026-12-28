@@ -55,7 +55,7 @@ function Week() {
           {fr
             ? "Choix du rédacteur en chef, rédaction avec l'aide de l'IA. Les faits viennent des sources liées; les chiffres d'entreprises sont présentés comme des affirmations. "
             : "Picked by the editor, written with AI help. Every fact is on the linked page; company figures are shown as claims. "}
-          <Link to="/how-we-use-ai">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link>
+          <Link to="/standards" hash="ai">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link>
         </p>
       </div></div>
       <Turn page="/week" />

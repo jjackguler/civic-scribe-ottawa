@@ -90,7 +90,7 @@ function Advertise() {
             <p className="mt-3 text-white/80">{fr ? "Ces règles font partie de chaque entente." : "These rules are part of every agreement."}</p>
             <p className="mt-4 flex flex-wrap gap-x-4 gap-y-1 font-semibold">
               <Link to="/standards" className="text-brass underline">{fr ? "Nos normes" : "Our standards"}</Link>
-              <Link to="/values" className="text-brass underline">{fr ? "Nos valeurs" : "Our values"}</Link>
+              <Link to="/about" hash="values" className="text-brass underline">{fr ? "Nos valeurs" : "Our values"}</Link>
             </p>
           </div>
           <ul className="grid gap-3">

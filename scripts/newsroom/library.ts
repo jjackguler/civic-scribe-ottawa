@@ -27,7 +27,7 @@ export const LINKS: LinkOption[] = [
   ...PATHS.map(p => ({ id: `labs/${p.id}`, path: `/labs/${p.id}`, title: p.title })),
   { id: "learn", path: "/learn", title: { en: "Guides to using AI", fr: "Guides pour utiliser l'IA" } },
   ...GUIDES.map(g => ({ id: `learn/${g.slug}`, path: `/learn/${g.slug}`, title: g.title })),
-  { id: "values", path: "/values", title: { en: "Our values", fr: "Nos valeurs" } },
+  { id: "values", path: "/about", title: { en: "Our values, and who we are", fr: "Nos valeurs, et qui nous sommes" } },
   { id: "standards", path: "/standards", title: { en: "How we write and check our newsroom summaries", fr: "Comment nous rédigeons et vérifions les résumés de notre rédaction" } },
 ];
 

@@ -17,10 +17,9 @@ export const SECTIONS: Section[] = [
     id: "news", to: "/news", label: { en: "News", fr: "Actualités" },
     items: [
       { label: { en: "Latest AI news", fr: "Dernières nouvelles" }, to: "/news" },
-      { label: { en: "Newsroom summaries", fr: "Résumés de la rédaction" }, to: "/dispatch" },
       { label: { en: "The week in AI, robotics and tech", fr: "La semaine en IA, robotique et techno" }, to: "/week" },
       ...DESKS.filter(d => d.id !== "canada").map(d => ({ label: d.label, to: "/news", section: d.id })),
-      { label: { en: "The Brief app", fr: "L'application Le Brief" }, to: "/app" },
+      { label: { en: "The Brief: the news in 60 seconds", fr: "Le Brief : l'actualité en 60 secondes" }, to: "/app" },
     ],
   },
   {
@@ -36,9 +35,7 @@ export const SECTIONS: Section[] = [
     items: [
       ...(REALITY_CHECK.length ? [{ label: { en: "Viral Check: what's true", fr: "Vérif virale : le vrai du faux" }, to: "/reality-check" }] : []),
       ...(LEDGER.length ? [{ label: SITE.openDesk.ledger, to: "/ledger" }] : []),
-      { label: { en: "What is Open Desk?", fr: "Qu'est-ce qu'Open Desk?" }, to: "/open-desk" },
-      { label: { en: "The Open Desk manifesto", fr: "Le manifeste Open Desk" }, to: "/manifesto" },
-      { label: { en: "Standards (Open Desk protocol)", fr: "Normes (protocole Open Desk)" }, to: "/standards" },
+      { label: { en: "How we work: the Open Desk method", fr: "Notre méthode : Open Desk" }, to: "/standards" },
       { label: { en: "Corrections", fr: "Corrections" }, to: "/corrections" },
     ],
   },
@@ -49,8 +46,7 @@ export const SECTIONS: Section[] = [
       { label: { en: "The author's page", fr: "La page de l'auteur" }, to: "/authors" },
       { label: { en: "Editor's desk", fr: "Mot de la rédaction" }, to: "/editor" },
       ...(STUDIO.length ? [{ label: { en: "From our desk", fr: "De notre pupitre" }, to: "/desk" }] : []),
-      { label: { en: "Interviews", fr: "Entrevues" }, to: "/interviews" },
-      { label: { en: "Podcasts", fr: "Balados" }, to: "/listen" },
+      { label: { en: "Podcasts and interviews", fr: "Balados et entrevues" }, to: "/listen" },
     ],
   },
   {
@@ -87,7 +83,7 @@ export const SECTIONS: Section[] = [
 export const ABOUT: Section = {
   id: "about", to: "/about", label: { en: "About us", fr: "À propos" },
   items: [
-    { label: { en: "How we use AI", fr: "Comment nous utilisons l'IA" }, to: "/how-we-use-ai" },
+    { label: { en: "How we use AI", fr: "Comment nous utilisons l'IA" }, to: "/standards", hash: "ai" },
     { label: { en: "About and ownership", fr: "À propos et propriété" }, to: "/about" },
     { label: { en: "Newsletter", fr: "Infolettre" }, to: "/newsletter" },
     { label: { en: "Send a tip", fr: "Envoyer un tuyau" }, to: "/tips" },
@@ -96,7 +92,7 @@ export const ABOUT: Section = {
 };
 
 /** Pages that belong to a section without a menu line of their own. */
-const ALSO: Record<string, string> = { "/article": "news", "/story": "news", "/today": "news", "/video": "watch", "/podcast": "ideas", "/books": "ideas", "/guides": "try", "/quiz": "try" };
+const ALSO: Record<string, string> = { "/article": "news", "/story": "news", "/video": "watch", "/books": "ideas", "/guides": "try", "/quiz": "try" };
 
 /** The section a page belongs to: the longest matching address wins. */
 export function sectionOf(path: string): string | null {

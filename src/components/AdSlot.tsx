@@ -119,9 +119,9 @@ const HOUSE = {
     to: "/newsletter",
   },
   watch: {
-    head: { en: "Watch the day in AI — newsroom video, lab demos and interviews.", fr: "Regardez la journée de l'IA — reportages, démos et entrevues." },
+    head: { en: "Watch our short films about what AI is changing.", fr: "Regardez nos courts films sur ce que l'IA change." },
     cta: { en: "Open the Watch desk", fr: "Ouvrir la section Vidéos" },
-    to: "/watch",
+    to: "/originals",
   },
   glossary: {
     head: { en: "Lost in AI jargon? 80+ terms explained in plain language.", fr: "Perdu dans le jargon de l'IA? Plus de 80 termes expliqués simplement." },

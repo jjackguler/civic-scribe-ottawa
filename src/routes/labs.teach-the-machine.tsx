@@ -310,7 +310,7 @@ function TeachPage() {
           {fr
             ? "Les masses et volumes sont des valeurs courantes, approximatives : les vrais objets varient. Le jeu tourne dans votre navigateur et n'envoie rien."
             : "Masses and volumes are typical, approximate values: real objects vary. The game runs in your browser and sends nothing anywhere."}
-          {" "}<Link to="/how-we-use-ai" className="text-lake font-semibold hover:underline">{fr ? "Notre utilisation de l'IA" : "How we use AI"}</Link>
+          {" "}<Link to="/standards" hash="ai" className="text-lake font-semibold hover:underline">{fr ? "Notre utilisation de l'IA" : "How we use AI"}</Link>
         </p>
       </section>
     </PageShell>

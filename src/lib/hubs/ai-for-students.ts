@@ -55,8 +55,8 @@ export const HUB: Hub = {
           { en: "**Steelman the other side:** \"I'm arguing that [thesis]. Give me the three strongest objections so I can answer them.\"", fr: "**L'avocat du diable :** « Je soutiens que [thèse]. Donne-moi les trois objections les plus fortes pour que je puisse y répondre. »" },
         ] },
         { k: "p", t: {
-          en: "Keep the habit going with real material: [Today in 60 seconds](/today) on the day's AI news, then the daily [Broadsheet 5 quiz](/quiz).",
-          fr: "Gardez l'habitude avec du vrai contenu : [L'actualité en 60 secondes](/today) sur l'IA du jour, puis le [quiz quotidien Les 5 du Broadsheet](/quiz).",
+          en: "Keep the habit going with real material: [Today in 60 seconds](/app?sixty=1) on the day's AI news, then the daily [Broadsheet 5 quiz](/quiz).",
+          fr: "Gardez l'habitude avec du vrai contenu : [L'actualité en 60 secondes](/app?sixty=1) sur l'IA du jour, puis le [quiz quotidien Les 5 du Broadsheet](/quiz).",
         } },
       ],
     },

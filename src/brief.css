@@ -1694,3 +1694,13 @@
 .brief-shell .brief-nav b { color: var(--brand-ink, #16181A); }
 .brief-shell :focus-visible,
 .brief-sheet :focus-visible { outline-color: var(--brand-gold, #D7B54A); }
+/* 60 seconds: one bar for each story, and the button that stops them. */
+.brief-sixty { display: flex; align-items: center; gap: 14px; padding: 0 14px 0 18px; flex-shrink: 0; background: var(--brand-ink, #16181A); }
+.brief-sixty-bars { flex: 1; display: flex; gap: 5px; }
+.brief-sixty-bars i { flex: 1; height: 5px; border-radius: 3px; background: #ffffff33; overflow: hidden; }
+.brief-sixty-bars b { display: block; width: 0; height: 100%; background: var(--brand-gold, #D7B54A); }
+.brief-sixty-bars .is-done b { width: 100%; }
+.brief-sixty-bars .is-on b { width: 100%; transform-origin: left; animation: brief-sixty linear both; }
+@keyframes brief-sixty { from { transform: scaleX(0); } to { transform: none; } }
+.brief-sixty button { display: inline-flex; align-items: center; justify-content: flex-end; gap: 7px; min-width: 92px; min-height: 48px; font-size: 14px; font-weight: 700; color: #f6f3e8; }
+@media (prefers-reduced-motion: reduce) { .brief-sixty-bars .is-on b { animation: none; } }

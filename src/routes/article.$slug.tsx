@@ -68,7 +68,7 @@ function articleLd(a: NewsroomArticle, l: Locale, url: string): unknown[] {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: SITE.name, item: absUrl("/", l) },
-      { "@type": "ListItem", position: 2, name: l === "fr" ? "Résumés de la rédaction" : "Newsroom summaries", item: absUrl("/dispatch", l) },
+      { "@type": "ListItem", position: 2, name: l === "fr" ? "Actualités" : "News", item: absUrl("/news", l) },
       { "@type": "ListItem", position: 3, name: c.headline.slice(0, 110), item: url },
     ],
   });
@@ -159,7 +159,7 @@ function ArticleRoute() {
               : (fr ? "Réessayez dans quelques minutes." : "Please try again in a few minutes.")}
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link to="/dispatch" className="inline-flex bg-night text-white px-5 py-2.5 rounded-[4px] font-semibold hover:bg-lake">{fr ? "Tous les résumés de la rédaction" : "All newsroom summaries"}</Link>
+            <Link to="/news" className="inline-flex bg-night text-white px-5 py-2.5 rounded-[4px] font-semibold hover:bg-lake">{fr ? "Toutes les actualités" : "All the news"}</Link>
             {killed && <Link to="/corrections" className="inline-flex border border-night px-5 py-2.5 rounded-[4px] font-semibold hover:bg-ice">{fr ? "Corrections" : "Corrections"}</Link>}
           </div>
         </div>

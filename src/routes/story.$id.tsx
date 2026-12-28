@@ -142,7 +142,7 @@ function StoryPage() {
                   ? (fr ? `Rédigé avec l'IA à partir du seul texte des éditeurs, vérifié automatiquement. Titre original de ${s.source} :` : `Written with AI from the publishers' own text, checked automatically. Original headline from ${s.source}:`)
                   : (fr ? `Titre original de ${s.source} :` : `Original headline from ${s.source}:`)}{" "}
                 <span className="italic">“{s.title}”</span>{" "}
-                <Link to="/how-we-use-ai" className="text-lake font-semibold hover:underline">{fr ? "Comment ça marche" : "How this works"}</Link>
+                <Link to="/standards" hash="ai" className="text-lake font-semibold hover:underline">{fr ? "Comment ça marche" : "How this works"}</Link>
               </p>
             )}
             <StoryMeta s={s} className="mt-4 text-[0.9rem]" />

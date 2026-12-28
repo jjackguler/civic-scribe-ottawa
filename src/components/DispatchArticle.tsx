@@ -544,8 +544,8 @@ export function DispatchArticle({ d, audio, more }: { d: Dispatch; audio: boolea
       <header className="bg-night text-white">
         <div className="container-mw pt-7 pb-8 sm:pt-10 sm:pb-11">
           <p className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[0.85rem] font-bold">
-            <Link to="/dispatch" className="bg-signal text-signal-ink px-2 py-0.5 hover:bg-white">{DISPATCH_WORD[locale]}</Link>
-            <Link to="/how-we-use-ai"><AiBadge kind="summary" dark /></Link>
+            <Link to="/news" className="bg-signal text-signal-ink px-2 py-0.5 hover:bg-white">{DISPATCH_WORD[locale]}</Link>
+            <Link to="/standards" hash="ai"><AiBadge kind="summary" dark /></Link>
             <span className="text-brass">{locale === "fr" ? `${new Set(d.sources.map(s => s.outlet)).size} médias` : `${new Set(d.sources.map(s => s.outlet)).size} outlets`}</span>
             <time dateTime={d.createdAt} className="font-semibold text-white/70" suppressHydrationWarning>{timeAgo(d.createdAt, now, locale)}</time>
           </p>

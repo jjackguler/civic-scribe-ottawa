@@ -74,7 +74,7 @@ export function SiteHeader() {
         <div className="container-mw flex items-center gap-4 h-9">
           <p className="truncate"><span className="inline-block first-letter:uppercase" suppressHydrationWarning>{dateLine}</span><span className="hidden sm:inline"> · Ottawa</span></p>
           <nav aria-label={fr ? "Liens utiles" : "Utility"} className="ml-auto flex items-center gap-4 shrink-0">
-            <Link to="/how-we-use-ai" className="hidden lg:inline hover:text-ink hover:underline">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link>
+            <Link to="/standards" hash="ai" className="hidden lg:inline hover:text-ink hover:underline">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link>
             <Link to="/tips" className="hidden md:inline hover:text-ink hover:underline">{fr ? "Envoyer un tuyau" : "Send a tip"}</Link>
             <Link to="/advertise" className="hidden md:inline hover:text-ink hover:underline">{fr ? "Commanditaires" : "Sponsor"}</Link>
             <ThemeToggle />
