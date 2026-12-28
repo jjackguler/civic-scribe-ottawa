@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-28T12:11:41.720Z",
+  "updatedAt": "2026-12-28T16:11:57.109Z",
   "items": [
+    {
+      "id": "nwa9aq",
+      "slug": {
+        "en": "google-ai-mode-resolutions",
+        "fr": "google-ai-mode-resolutions-personnelles"
+      },
+      "createdAt": "2026-12-28T16:11:57.106Z",
+      "updatedAt": "2026-12-28T16:11:57.106Z",
+      "topic": "applications",
+      "format": "standard",
+      "outlets": [
+        "Google AI"
+      ],
+      "times": [
+        "2026-12-28T16:00:00.000Z"
+      ],
+      "storyIds": [
+        "nwa9aq"
+      ],
+      "official": true,
+      "cover": {
+        "color": "spruce",
+        "motif": "orbit",
+        "en": {
+          "kicker": "Google Search",
+          "big": "six",
+          "small": "ways to use Search for resolutions"
+        },
+        "fr": {
+          "kicker": "Google Search",
+          "big": "six",
+          "small": "façons d'utiliser Search pour ses résolutions"
+        }
+      },
+      "words": 281,
+      "en": {
+        "headline": "Google lists six ways AI Mode in Search can help with 2027 resolutions",
+        "dek": "Google says users can use the tools for budgets, workout routines, meal plans and travel. The Wallet link is offered in the U.S. only, according to Google.",
+        "news": "Google says AI Mode in Search can now help users build budgets, workout schedules, meal plans and travel itineraries for their 2027 resolutions.",
+        "matters": "People can now try to use AI Mode in Search to organize budgets, exercise and meals in one place, according to Google. The finance link is opt-in and, Google says, offered in the U.S."
+      },
+      "fr": {
+        "headline": "Google présente six façons d'utiliser AI Mode dans Search pour tenir ses résolutions de 2027",
+        "dek": "Google affirme que ses outils peuvent servir à planifier budgets, entraînements, repas et voyages. Selon Google, le lien avec Wallet n'est offert qu'aux États-Unis.",
+        "news": "Google affirme qu'AI Mode dans Search peut maintenant aider à préparer budgets, horaires d'entraînement, menus et itinéraires de voyage pour les résolutions de 2027.",
+        "matters": "Selon Google, on peut maintenant essayer AI Mode dans Search pour organiser au même endroit budget, exercice et repas. Le lien financier est facultatif et, dit Google, offert aux États-Unis."
+      }
+    },
     {
       "id": "brief-2026-12-28",
       "slug": {

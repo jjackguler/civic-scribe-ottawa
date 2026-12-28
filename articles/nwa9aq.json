@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "id": "nwa9aq",
+  "slug": {
+    "en": "google-ai-mode-resolutions",
+    "fr": "google-ai-mode-resolutions-personnelles"
+  },
+  "createdAt": "2026-12-28T16:11:57.106Z",
+  "updatedAt": "2026-12-28T16:11:57.106Z",
+  "topic": "applications",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Google AI",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "storyId": "nwa9aq",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/learn/start-in-30-minutes",
+      "title": {
+        "en": "Start using AI in 30 minutes",
+        "fr": "Commencer avec l'IA en 30 minutes"
+      }
+    },
+    {
+      "key": "b3",
+      "path": "/learn/small-business-first-steps",
+      "title": {
+        "en": "AI for small business: five first steps",
+        "fr": "L'IA pour les petites entreprises : cinq premiers pas"
+      }
+    }
+  ],
+  "cover": {
+    "color": "spruce",
+    "motif": "orbit",
+    "en": {
+      "kicker": "Google Search",
+      "big": "six",
+      "small": "ways to use Search for resolutions"
+    },
+    "fr": {
+      "kicker": "Google Search",
+      "big": "six",
+      "small": "façons d'utiliser Search pour ses résolutions"
+    }
+  },
+  "en": {
+    "headline": "Google lists six ways AI Mode in Search can help with 2027 resolutions",
+    "news": "Google says AI Mode in Search can now help users build budgets, workout schedules, meal plans and travel itineraries for their 2027 resolutions.",
+    "thirty": [
+      "Google published six ways to use Search for New year goals.",
+      "It says users can link Google Wallet to Personal Intelligence in AI Mode.",
+      "The Wallet link is opt-in and, Google says, available in the U.S."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google says users in the U.S. can opt in to connect Google Wallet to Personal Intelligence in AI Mode, with optional account linking via Plaid, to map financial milestones and audit subscriptions.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google says its Canvas tool can draw up personal exercise timetables, and that AI Mode can also produce nutritious meal plans with matching shopping lists.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether the Google Wallet and Personal Intelligence features are available in Canada.",
+      "Whether any of the tools carry a fee or usage limits.",
+      "How Google protects the financial data users connect."
+    ],
+    "matters": "People can now try to use AI Mode in Search to organize budgets, exercise and meals in one place, according to Google. The finance link is opt-in and, Google says, offered in the U.S.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google says its search page has an AI mode that can help with New Year goals. It can plan a budget, a workout week or meals with a shopping list. [s1]",
+        "Some features work by linking your other Google apps, such as Wallet or Calendar. Google says the money link is optional and is offered in the U.S. [s1]"
+      ],
+      "standard": [
+        "Google says AI Mode in Search can help people stick to their 2027 resolutions by connecting everyday Google tools. [s1]",
+        "In a post on its own site, Google lists six uses: saving money, exercise, meals, local activities and travel, language practice and kitchen guidance. It tells readers to open AI Mode in Search to try them. [s1]",
+        "For people who want to use AI tools for personal goals, the post describes a way to plan a budget, a workout routine or a weekly meal plan in one place. [s1] The finance feature asks users to opt in, and Google says it is for the U.S. [s1]",
+        "On money, Google says U.S. users can connect Google Wallet to Personal Intelligence in AI Mode, with optional account linking via Plaid. It says this can map financial milestones, spot spending to trim, audit subscriptions and make the most of credit card rewards. [s1]",
+        "For exercise and food, Google says Canvas can set up personal workout timetables, and AI Mode can produce healthy meal plans with grocery lists. [s1]",
+        "It adds that Google Translate can be used to practise speaking new languages and Search Live can give real-time kitchen guidance. [s1]",
+        "The post gives a U.S. limit only for the Wallet feature and does not say which other tools are available outside the U.S. [s1] It does not state prices or usage limits. [s1]",
+        "One general guide on this site suggests asking an AI tool for a weekly meal plan with a grocery budget and a shopping list. [b1]",
+        "Another notes that Canada's privacy law already applies to personal information entered into AI tools. [b3]",
+        "Google says the tools can be tried now by opening AI Mode in Search. [s1] It gives no date for wider availability. [s1]"
+      ],
+      "expert": [
+        "Google describes AI Mode in Search using Personal Intelligence, with Google Wallet integration for U.S. users on an opt-in basis and optional Plaid account linking. [s1]",
+        "It also cites Canvas for workout schedules and meal plans, Google Calendar for class bookings, Google Translate for speaking practice and Search Live for real-time guidance. [s1]"
+      ]
+    },
+    "seoTitle": "Google's six AI Mode uses for 2027 resolutions",
+    "dek": "Google says users can use the tools for budgets, workout routines, meal plans and travel. The Wallet link is offered in the U.S. only, according to Google.",
+    "metaDescription": "Google lists six uses for AI Mode in Search, from budgets and workouts to meal plans and travel, and notes that the Wallet feature is limited to the U.S.",
+    "keywords": [
+      "ai mode in search",
+      "google ai mode",
+      "ai budget planning",
+      "ai meal plan",
+      "google wallet ai"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google says AI Mode in Search can help people stick to their 2027 resolutions by connecting everyday Google tools. [s1]",
+          "In a post on its own site, Google lists six uses: saving money, exercise, meals, local activities and travel, language practice and kitchen guidance. It tells readers to open AI Mode in Search to try them. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people who want to use AI tools for personal goals, the post describes a way to plan a budget, a workout routine or a weekly meal plan in one place. [s1] The finance feature asks users to opt in, and Google says it is for the U.S. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "On money, Google says U.S. users can connect Google Wallet to Personal Intelligence in AI Mode, with optional account linking via Plaid. It says this can map financial milestones, spot spending to trim, audit subscriptions and make the most of credit card rewards. [s1]",
+          "For exercise and food, Google says Canvas can set up personal workout timetables, and AI Mode can produce healthy meal plans with grocery lists. [s1]",
+          "It adds that Google Translate can be used to practise speaking new languages and Search Live can give real-time kitchen guidance. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "The post gives a U.S. limit only for the Wallet feature and does not say which other tools are available outside the U.S. [s1] It does not state prices or usage limits. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "One general guide on this site suggests asking an AI tool for a weekly meal plan with a grocery budget and a shopping list. [b1]",
+          "Another notes that Canada's privacy law already applies to personal information entered into AI tools. [b3]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Google says the tools can be tried now by opening AI Mode in Search. [s1] It gives no date for wider availability. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the Google Wallet money feature available outside the U.S.?",
+        "a": "The post gives a U.S. limit only for the Wallet feature and does not say which other tools are available outside the U.S."
+      },
+      {
+        "q": "Can people try these features now?",
+        "a": "Google says the tools can be tried now by opening AI Mode in Search, but it gives no date for wider availability."
+      },
+      {
+        "q": "Does Google give prices or usage limits?",
+        "a": "No. The post does not state prices or usage limits."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/learn/ai-in-everyday-life",
+        "label": "What AI can do for your everyday life"
+      },
+      {
+        "path": "/learn/start-in-30-minutes",
+        "label": "Start using AI in 30 minutes"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Google présente six façons d'utiliser AI Mode dans Search pour tenir ses résolutions de 2027",
+    "news": "Google affirme qu'AI Mode dans Search peut maintenant aider à préparer budgets, horaires d'entraînement, menus et itinéraires de voyage pour les résolutions de 2027.",
+    "thirty": [
+      "Google a publié six façons d'utiliser Search pour atteindre ses objectifs de début d'année.",
+      "Selon l'entreprise, on peut relier Google Wallet à Personal Intelligence dans AI Mode.",
+      "Ce lien avec Wallet est facultatif et, dit Google, offert aux états-Unis."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google affirme que les utilisateurs aux États-Unis peuvent choisir de relier Google Wallet à Personal Intelligence dans AI Mode, avec un lien facultatif de comptes par Plaid, afin de tracer des étapes financières et de passer leurs abonnements en revue.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google affirme que son outil Canvas peut établir des horaires d'exercice personnalisés et qu'AI Mode peut aussi produire des menus nutritifs accompagnés de listes d'épicerie.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Si les fonctions Google Wallet et Personal Intelligence sont offertes au Canada.",
+      "Si certains outils sont payants ou comportent des limites d'utilisation.",
+      "Comment Google protège les données financières que les utilisateurs y relient."
+    ],
+    "matters": "Selon Google, on peut maintenant essayer AI Mode dans Search pour organiser au même endroit budget, exercice et repas. Le lien financier est facultatif et, dit Google, offert aux États-Unis.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google affirme que Search offre un mode appelé AI Mode, qui peut aider à atteindre ses objectifs de début d'année. Il peut préparer un budget, une semaine d'entraînement ou des repas avec une liste d'épicerie. [s1]",
+        "Certaines fonctions passent par le lien avec d'autres applications Google, comme Wallet ou Calendar. Google dit que le lien financier est facultatif et offert aux États-Unis. [s1]"
+      ],
+      "standard": [
+        "Google affirme qu'AI Mode dans Search peut aider à tenir les résolutions de 2027 en reliant des outils Google du quotidien. [s1]",
+        "Dans un billet publié sur son propre site, Google énumère six usages: économiser, faire de l'exercice, planifier les repas, trouver des activités locales et préparer des voyages, pratiquer une langue et obtenir de l'aide en cuisine. Il invite les lecteurs à ouvrir AI Mode dans Search pour les essayer. [s1]",
+        "Pour qui veut se servir d'outils d'IA pour ses objectifs personnels, le billet décrit une façon de préparer un budget, une routine d'entraînement ou un menu de la semaine au même endroit. [s1] La fonction financière demande un choix explicite de l'utilisateur, et Google dit qu'elle vise les États-Unis. [s1]",
+        "Côté argent, Google affirme que les utilisateurs américains peuvent relier Google Wallet à Personal Intelligence dans AI Mode, avec un lien facultatif de comptes par Plaid. Selon l'entreprise, cela permet de tracer des étapes financières, de repérer des dépenses à réduire, de passer les abonnements en revue et de tirer parti des récompenses de cartes de crédit. [s1]",
+        "Pour l'exercice et l'alimentation, Google affirme que Canvas peut établir des horaires d'entraînement personnalisés et qu'AI Mode peut produire des menus santé avec listes d'épicerie. [s1]",
+        "Google ajoute que Google Translate peut servir à pratiquer l'oral dans une nouvelle langue et que Search Live peut offrir de l'aide en cuisine en temps réel. [s1]",
+        "Le billet n'indique une limite géographique, les États-Unis, que pour la fonction Wallet et ne précise pas quels autres outils sont offerts hors des États-Unis. [s1] Il ne mentionne ni prix ni limites d'utilisation. [s1]",
+        "Un guide général de notre site suggère de demander à un outil d'IA un menu de la semaine avec un budget d'épicerie et une liste d'achats. [b1]",
+        "Un autre rappelle que la loi canadienne sur la protection des renseignements personnels s'applique déjà aux données fournies aux outils d'IA. [b3]",
+        "Google affirme que les outils peuvent être essayés dès maintenant en ouvrant AI Mode dans Search. [s1] Il ne donne aucune date pour une offre plus large. [s1]"
+      ],
+      "expert": [
+        "Google décrit AI Mode dans Search avec Personal Intelligence, une intégration de Google Wallet pour les utilisateurs américains sur une base facultative et un lien de comptes par Plaid en option. [s1]",
+        "L'entreprise cite aussi Canvas pour les horaires d'entraînement et les menus, Google Calendar pour la réservation de cours, Google Translate pour la pratique orale et Search Live pour l'aide en temps réel. [s1]"
+      ]
+    },
+    "seoTitle": "Six usages d'AI Mode dans Search pour 2027",
+    "dek": "Google affirme que ses outils peuvent servir à planifier budgets, entraînements, repas et voyages. Selon Google, le lien avec Wallet n'est offert qu'aux États-Unis.",
+    "metaDescription": "Google énumère six usages d'AI Mode dans Search, du budget aux entraînements, repas et voyages…",
+    "keywords": [
+      "ai mode dans search",
+      "google ai mode",
+      "budget avec ia",
+      "menu de la semaine ia",
+      "google wallet ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google affirme qu'AI Mode dans Search peut aider à tenir les résolutions de 2027 en reliant des outils Google du quotidien. [s1]",
+          "Dans un billet publié sur son propre site, Google énumère six usages: économiser, faire de l'exercice, planifier les repas, trouver des activités locales et préparer des voyages, pratiquer une langue et obtenir de l'aide en cuisine. Il invite les lecteurs à ouvrir AI Mode dans Search pour les essayer. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour qui veut se servir d'outils d'IA pour ses objectifs personnels, le billet décrit une façon de préparer un budget, une routine d'entraînement ou un menu de la semaine au même endroit. [s1] La fonction financière demande un choix explicite de l'utilisateur, et Google dit qu'elle vise les États-Unis. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "Côté argent, Google affirme que les utilisateurs américains peuvent relier Google Wallet à Personal Intelligence dans AI Mode, avec un lien facultatif de comptes par Plaid. Selon l'entreprise, cela permet de tracer des étapes financières, de repérer des dépenses à réduire, de passer les abonnements en revue et de tirer parti des récompenses de cartes de crédit. [s1]",
+          "Pour l'exercice et l'alimentation, Google affirme que Canvas peut établir des horaires d'entraînement personnalisés et qu'AI Mode peut produire des menus santé avec listes d'épicerie. [s1]",
+          "Google ajoute que Google Translate peut servir à pratiquer l'oral dans une nouvelle langue et que Search Live peut offrir de l'aide en cuisine en temps réel. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "Le billet n'indique une limite géographique, les États-Unis, que pour la fonction Wallet et ne précise pas quels autres outils sont offerts hors des États-Unis. [s1] Il ne mentionne ni prix ni limites d'utilisation. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Un guide général de notre site suggère de demander à un outil d'IA un menu de la semaine avec un budget d'épicerie et une liste d'achats. [b1]",
+          "Un autre rappelle que la loi canadienne sur la protection des renseignements personnels s'applique déjà aux données fournies aux outils d'IA. [b3]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Google affirme que les outils peuvent être essayés dès maintenant en ouvrant AI Mode dans Search. [s1] Il ne donne aucune date pour une offre plus large. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "La fonction financière de Google Wallet est-elle offerte hors des États-Unis?",
+        "a": "Le billet n'indique une limite géographique, les États-Unis, que pour la fonction Wallet et ne précise pas quels autres outils sont offerts hors des États-Unis."
+      },
+      {
+        "q": "Google donne-t-il des prix ou des limites d'utilisation?",
+        "a": "Non. Le billet ne mentionne ni prix ni limites d'utilisation."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/learn/ai-in-everyday-life",
+        "label": "Ce que l'IA peut faire au quotidien"
+      },
+      {
+        "path": "/learn/start-in-30-minutes",
+        "label": "Commencer avec l'IA en 30 minutes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 281,
+    "fr": 333
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-28T16:10:58.604Z",
+      "verdict": "done",
+      "notes": [
+        "297 words",
+        "news → matters → details → limits → background → next"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-28T16:11:07.066Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to Google AI's wording (\"build custom workout schedules in canvas and generate healthy meal plans with…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to Google AI's wording (\"find local classes add them to google calendar and book travel itineraries…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"Google says users can find local classes, add them to Google Calendar and book travel itineraries inside AI Mode.\"",
+        "cut: \"Google says users can practise speaking new languages in Google Translate and ask Search Live for real-time kitchen guid\"",
+        "cut: \"Google also says users can find local classes, add them to Google Calendar and book travel itineraries inside AI Mode.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-28T16:11:12.824Z",
+      "verdict": "pass",
+      "notes": [
+        "The story rests almost entirely on Google's own promotional post. Keep the attributions to 'Google says' throughout and consider saying plainly that the claims have not been independently tested.",
+        "Since the Wallet feature links bank-related financial data, say that the article found no detail on how Google protects that data, as the unknowns section already notes, and point readers to Google's privacy terms.",
+        "The dek and 'matters' paragraph describe the tools as helping people organise budgets and workouts. Keep that wording tied to what Google describes, without implying the tools produce better results."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-28T16:11:45.226Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Recherche, Nouvel.",
+        "333 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-28T16:11:53.778Z",
+      "verdict": "done",
+      "notes": [
+        "en: Google's six AI Mode uses for 2027 resolutions (46)",
+        "fr: Six usages d'AI Mode dans Search pour 2027 (42)",
+        "fr faq dropped (not in the sources: denial not in the sources: \"Google affirme que les outils peuvent être essayés dès maintenant en ouvrant AI \")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-28T16:11:57.106Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: spruce/orbit \"six\""
+      ]
+    }
+  ]
+}
