@@ -1,5 +1,18 @@
 [
   {
+    "id": "vsj02a",
+    "at": "2026-12-28T19:12:04.708Z",
+    "stage": "copy",
+    "headline": "MOSS AI’s MOSS-TTS-2.0-Pro-Preview Ranks Second on Artificial Analysis’ Controlled Voice Arena",
+    "reasons": [
+      "Not in the sources (names or numbers): 5, 5th, denial not in the sources: \"These are the company's figures, not independent findings.\".",
+      "Too close to GlobeNewswire's wording (\"had the lowest listed api price among the top five models on…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Not in the sources (names or numbers): 5, 5th.",
+      "Too close to GlobeNewswire's wording (\"moss tts 2 0 pro preview placed second in the english language…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "90gud9",
     "at": "2026-12-27T15:08:44.100Z",
     "stage": "copy",
