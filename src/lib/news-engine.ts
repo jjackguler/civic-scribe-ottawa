@@ -2,6 +2,7 @@
  * Server-side AI news aggregator. Imported only from the server function in
  * news.ts, so none of this ships to the browser.
  */
+import { feedError } from "./feed-error";
 import { editorialGate, newsPictureOk, notFamilySafe } from "./editorial";
 import { NEWS_SOURCES, type NewsSource, type Region, type Topic, type Kind, type Level } from "./news-sources";
 import { AI_RE, tagsOf } from "./classify";
@@ -422,7 +423,7 @@ async function fetchSource(src: NewsSource): Promise<SourceCache> {
     if (!/<(rss|feed|rdf:RDF)[\s>]/i.test(xml)) throw new Error("Not a feed (blocked or HTML)");
     return { ts: Date.now(), ok: true, stories: parseFeed(xml, src) };
   } catch (e: any) {
-    return { ts: Date.now(), ok: false, stories: [], error: String(e?.message ?? e) };
+    return { ts: Date.now(), ok: false, stories: [], error: feedError(e) };
   }
 }
 
@@ -543,7 +544,7 @@ function rebuild(): Promise<NewsPayload> {
       return payload.stories.length > 0 || !cached ? payload : cached.payload;
     })
     .catch((e: unknown) => {
-      g.__mwDiag = { ...g.__mwDiag, finishedAt: new Date().toISOString(), error: String((e as Error)?.message ?? e) };
+      g.__mwDiag = { ...g.__mwDiag, finishedAt: new Date().toISOString(), error: feedError(e) };
       return cached?.payload ?? { stories: [], sources: [], fetchedAt: new Date().toISOString() };
     })
     .finally(() => { g.__mwNewsInflight = undefined; });

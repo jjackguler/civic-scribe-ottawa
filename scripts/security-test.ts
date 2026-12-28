@@ -3,6 +3,8 @@
  *   npx tsx scripts/forms-test.ts runs it, and so do the production checks (no network, no credentials).
  */
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { feedError } from "../src/lib/feed-error";
 import { takeDaily } from "../src/lib/daily-budget";
 import { contentPolicy, limitBody, mayBeFramed, withSecurityHeaders } from "../src/lib/request-guard";
 import { allowVisitor } from "../src/lib/visitor-limit";
@@ -97,5 +99,16 @@ export async function securityTest() {
   for (let i = 0; i < 20; i++) if (await takeBudget()) desk++;
   assert.equal(desk, 5);
   delete process.env["MAX_DAILY_CLAUDE_CALLS"];
+
+  // ── Errors ── What broke stays in our log; the browser gets one plain sentence.
+  const start = readFileSync(new URL("../src/start.ts", import.meta.url), "utf8");
+  assert.match(start, /functionMiddleware: \[quietErrors\]/, "every server function goes through the quiet error filter");
+  const root = readFileSync(new URL("../src/routes/__root.tsx", import.meta.url), "utf8");
+  assert.doesNotMatch(root.replace(/import\.meta\.env\.DEV \? \([^)]*\)\)?/g, ""), /error\.message|String\(error\)/, "the error screen shows no raw message");
+  const log = console.error;
+  console.error = () => {};
+  assert.equal(feedError(new Error("HTTP 403")), "HTTP 403");
+  assert.equal(feedError(new Error("connect ECONNREFUSED 10.0.0.1:443 at /src/x.ts")), "Unavailable");
+  console.error = log;
   console.log("Security checks passed.");
 }

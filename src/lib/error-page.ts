@@ -1,3 +1,6 @@
+/** The only thing a failed server function tells the browser (src/start.ts). */
+export const PUBLIC_ERROR = "This request could not be completed.";
+
 export function renderErrorPage(): string {
   return `<!doctype html>
 <html lang="en">
