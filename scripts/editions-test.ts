@@ -271,4 +271,7 @@ assert.equal((about.match(/check: \{ en:/g) ?? []).length, 12, "twelve theses, e
 for (const id of ["statuses", "desk", "ai", "labels", "qa", "ai-desk", "newsroom", "reply", "conflicts", "changes"]) assert(std.includes(`id="${id}"`) || std.includes(`id: "${id}"`), `/standards#${id}`);
 for (const id of ["who", "ownership", "values", "manifesto", "contact"]) assert(read("src/routes/about.tsx").includes(`id="${id}"`), `/about#${id}`);
 
+// One Bodoni on the paper: the October logo file, all hairlines, may not stand in for the sturdy cut (owner, 24 Dec 2026: no thin strokes).
+assert(!/new FontFace\("Bodoni Moda"/.test(read("src/routes/__root.tsx")), "a second Bodoni Moda would win over src/fonts/display.woff2");
+
 console.log("Editions checks passed.");

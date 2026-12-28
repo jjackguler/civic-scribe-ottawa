@@ -115,7 +115,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     scripts: [
       // Light/dark theme before first paint (the reader's choice is kept in this browser only).
       { children: THEME_BOOT },
-      { children: `document.fonts.add(new FontFace("Bodoni Moda", "url(/brand/bodoni-moda-brand.woff)", { weight: "700", style: "normal" }));` },
       // Cloudflare Web Analytics: cookieless, no personal data. Off until a token is set.
       ...(SITE.cloudflareAnalyticsToken
         ? [{ src: "https://static.cloudflareinsights.com/beacon.min.js", defer: true, "data-cf-beacon": JSON.stringify({ token: SITE.cloudflareAnalyticsToken }) }]
