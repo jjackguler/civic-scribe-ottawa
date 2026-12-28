@@ -53,7 +53,7 @@ function Invitation() {
         <div className="au-ask">
           <div>
             <p>{pick(CALL.text)}</p>
-            <p>{pick(CALL.critics)} <Link to="/how-we-use-ai">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link></p>
+            <p>{pick(CALL.critics)} <Link to="/standards" hash="ai">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link></p>
           </div>
           <div>
             <h2>{pick(CALL.sendHead)}</h2>

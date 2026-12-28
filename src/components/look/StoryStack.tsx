@@ -122,7 +122,7 @@ export function StoryStack({ items }: { items: NewsroomSummary[] }) {
               )}
               <p className="lk-ctl">
                 <a className="lk-btn is-full" href="#daily">{L.daily}</a>
-                {kept.length > 0 ? <Link className="lk-btn" to="/saved">{L.saved}</Link> : <Link className="lk-btn" to="/dispatch">{L.all}</Link>}
+                {kept.length > 0 ? <Link className="lk-btn" to="/saved">{L.saved}</Link> : <Link className="lk-btn" to="/news">{L.all}</Link>}
               </p>
               <button type="button" className="lk-link" onClick={again}>{L.again}</button>
             </div>

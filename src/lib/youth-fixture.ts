@@ -1,6 +1,6 @@
 /**
  * DEV ONLY. Sample desk stories about fictional companies and outlets, used by
- * /today, /quiz and the homepage launchers when a page is opened with
+ * /quiz when a page is opened with
  * ?fixture=1 under `vite dev` (feeds and model APIs are unreachable locally).
  * Story ids line up with the sample dispatches in dispatch-fixture.ts, so a
  * story finds its dispatch the way it would in production. Only ever imported

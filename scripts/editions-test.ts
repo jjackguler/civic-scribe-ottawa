@@ -134,7 +134,7 @@ assert(x > 0 && x < 1200 && y > 0 && y < 800);
 const sections = read("src/lib/sections.ts"), routes = new Set(readdirSync(join(ROOT, "src/routes")).filter(f => f.endsWith(".tsx")).map(f => "/" + f.replace(/\.tsx$/, "").replace(/\.index$/, "").replace(/\./g, "/")));
 const menu = [...sections.matchAll(/to: "(\/[^"]*)"/g)].map(m => m[1]);
 for (const to of menu) assert(routes.has(to) || to === "/immersive/challenger-1986", `menu points to a page that is not there: ${to}`);
-for (const to of ["/news", "/dispatch", "/week", "/canada", "/government", "/funding", "/reality-check", "/ledger", "/open-desk", "/manifesto", "/standards", "/corrections", "/editor", "/desk", "/interviews", "/listen", "/immersive", "/originals", "/sir-jack", "/labs", "/labs/young", "/learn", "/glossary", "/tools", "/showcase", "/app", "/ask", "/how-we-use-ai", "/about", "/newsletter", "/tips", "/advertise", "/ideas", "/authors", "/back-page"]) assert(menu.includes(to), `missing from the menu: ${to}`);
+for (const to of ["/news", "/week", "/canada", "/government", "/funding", "/reality-check", "/ledger", "/standards", "/corrections", "/editor", "/desk", "/listen", "/immersive", "/originals", "/sir-jack", "/labs", "/labs/young", "/learn", "/glossary", "/tools", "/showcase", "/app", "/ask", "/about", "/newsletter", "/tips", "/advertise", "/ideas", "/authors", "/back-page"]) assert(menu.includes(to), `missing from the menu: ${to}`);
 assert.equal((sections.match(/^    id: "/gm) ?? []).length, 7, "seven sections");
 
 // Pictures named in the new pages exist, and none is heavy.
@@ -194,7 +194,7 @@ const shot = artImage("x", art), made = artImage("y", { ...art, author: "", lice
 assert(topicPhotoUrl(shot, 480).endsWith("/images/x-500.jpg") && topicPhotoUrl(shot, 960).endsWith("/images/x.jpg") && imageAlt(shot, "fr") === "Une rue de Toronto");
 assert(photoOf(shot) && creditLine(shot, "en") === "Photo: A street in Toronto. A. Person, CC BY 4.0", "a photo's caption says what it shows");
 assert(!photoOf(made) && creditLine(made, "fr") === "");
-for (const f of ["components/look/Photo.tsx", "components/EightyEight.tsx", "lib/topic-images.ts", "routes/how-we-use-ai.tsx"]) assert(!/made in code with the help|r[ée]alis[ée]e en code avec l.aide de l.IA, et|Illustration ?:/.test(read(`src/${f}`)), f);
+for (const f of ["components/look/Photo.tsx", "components/EightyEight.tsx", "lib/topic-images.ts", "components/about/AiUse.tsx", "lib/about/ai-use.ts"]) assert(!/made in code with the help|r[ée]alis[ée]e en code avec l.aide de l.IA, et|Illustration ?:/.test(read(`src/${f}`)), f);
 // No stand-in stands beside a story (owner, 26 Dec 2026: no misleading photos, and no toy objects either): its own picture, or none.
 for (const d of ["topics", "scenes"]) assert(!existsSync(new URL(`../public/img/${d}`, import.meta.url)), d);
 const dressed = (cover: object) => ({ id: "x", cover: { color: "night", motif: "rules", en: { kicker: "", big: "" }, fr: { kicker: "", big: "" }, ...cover } }) as Parameters<typeof photoFor>[0];
@@ -259,5 +259,16 @@ assert(/to: "\/government", statusCode: 301/.test(read("src/routes/ministry.tsx"
 // The large number on Canada counts only programs a reader can ask today; the floating Keeper stays off the pages, its own page in the menu.
 assert(openNow().every(p => p.url.startsWith("https://") && p.checked >= "2026-12-01") && !openNow().some(p => ["compute-access", "cifar"].includes(p.id)));
 assert(!/^import .*KeeperLauncher/m.test(read("src/components/PageShell.tsx")) && menu.includes("/ask"));
+
+// Fewer pages (owner, 28 Dec 2026): each old address leads to its new place, nothing on the site points at the old ones, and the menu holds none of them.
+const MOVED: [string, string, string?][] = [["dispatch.index", "/news"], ["today", "/app"], ["podcast", "/listen"], ["interviews", "/listen", "interviews"], ["watch", "/originals"], ["open-desk", "/standards"], ["how-we-use-ai", "/standards", "ai"], ["manifesto", "/about", "manifesto"], ["values", "/about", "values"]];
+const GONE = MOVED.map(([f]) => `/${f.replace(".index", "")}`), files = (d: string): string[] => readdirSync(join(ROOT, d), { withFileTypes: true }).flatMap(e => (e.isDirectory() ? files(`${d}/${e.name}`) : [`${d}/${e.name}`]));
+for (const [f, to, hash] of MOVED) assert(new RegExp(`redirect\\(\\{ to: "${to}", ${hash ? `hash: "${hash}", ` : f === "today" ? "search: \\{ sixty: 1 \\}, " : ""}statusCode: 301`).test(read(`src/routes/${f}.tsx`)), `/${f} leads to ${to}`);
+for (const f of files("src").filter(f => /\.tsx?$/.test(f) && !/routeTree|fixture/.test(f))) for (const p of GONE) assert(!new RegExp(`(to=|to: |href=|path: |absUrl\\(|localePath\\(|\\["|\\]\\()"?${p}["#)]`).test(read(f)), `${f} still points at ${p}`);
+// The words moved whole: the signed manifesto, the protocol, the commitments, and every #name that older links use.
+const about = read("src/lib/about/manifesto.ts") + read("src/components/about/Manifesto.tsx"), rules = read("src/lib/about/standards.ts"), std = read("src/routes/standards.tsx") + read("src/components/about/AiUse.tsx") + read("src/components/about/OpenDesk.tsx") + rules;
+assert.equal((about.match(/check: \{ en:/g) ?? []).length, 12, "twelve theses, each with its way to catch us");
+for (const id of ["statuses", "desk", "ai", "labels", "qa", "ai-desk", "newsroom", "reply", "conflicts", "changes"]) assert(std.includes(`id="${id}"`) || std.includes(`id: "${id}"`), `/standards#${id}`);
+for (const id of ["who", "ownership", "values", "manifesto", "contact"]) assert(read("src/routes/about.tsx").includes(`id="${id}"`), `/about#${id}`);
 
 console.log("Editions checks passed.");

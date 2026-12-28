@@ -13,7 +13,7 @@
  * - Every ad is labelled "Advertisement" / "Publicité" and boxed apart from
  *   the news; space is reserved so nothing jumps when it loads.
  * - No ads, and no ad script, on children's pages (Young Lab), the Keeper
- *   (/ask), /values, internal tools, and error pages (AD_FREE below).
+ *   (/ask), /about (our values), internal tools, and error pages (AD_FREE below).
  * - Adding a publisher ID verifies ownership only. Serving stays disabled
  *   until the site is approved and certified CMP integration is validated.
  * - Non-personalised ads can still use cookies; our local preference banner
@@ -71,7 +71,7 @@ export function adsTxt(): string {
 export const AD_FREE: RegExp[] = [
   /^\/labs\/young(\/|$)/, // children's pages
   /^\/ask(\/|$)/, // the Keeper
-  /^\/values(\/|$)/,
+  /^\/about(\/|$)/, // who we are and what we stand for
   /^\/editor\/tools(\/|$)/,
   /^\/privacy(\/|$)/,
 ];

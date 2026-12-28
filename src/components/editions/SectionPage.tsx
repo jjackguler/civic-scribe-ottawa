@@ -31,7 +31,7 @@ export function SectionPage({ title, page, desk, stories: all, originals, text, 
         {fr
           ? `Résumés de la rédaction d'${SITE.name}, rédigés avec l'IA. Le reportage appartient aux médias nommés à côté de chaque titre; les liens sont dans le résumé. `
           : `${SITE.name} newsroom summaries, written with AI. The reporting belongs to the outlets named beside each headline; the links are inside the summary. `}
-        <Link to="/how-we-use-ai">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link>
+        <Link to="/standards" hash="ai">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link>
       </p></div>
     </>
   );

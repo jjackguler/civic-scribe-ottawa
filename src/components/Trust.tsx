@@ -94,7 +94,8 @@ const TRUST: { t: Bi; to: string; hash?: string }[] = [
   },
   {
     t: { en: "AI-assisted work is labelled", fr: "Le travail assisté par l'IA est signalé" },
-    to: "/how-we-use-ai",
+    to: "/standards",
+    hash: "ai",
   },
   { t: { en: "Corrections made in public", fr: "Corrections publiques" }, to: "/corrections" },
 ];
@@ -110,7 +111,7 @@ export function TrustBar({ className = "" }: { className?: string }) {
     >
       <ul className="flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-[0.86rem]">
         {TRUST.map((x) => (
-          <li key={x.to}>
+          <li key={x.t.en}>
             <Link
               to={x.to as never}
               hash={x.hash}

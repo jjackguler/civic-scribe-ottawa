@@ -21,7 +21,7 @@ export function SiteFooter() {
         <nav aria-label="Sections"><ul className="ft-s">{SECTIONS.map(s => <li key={s.id}><Link to={s.to as never}>{s.label[locale]}</Link></li>)}</ul></nav>
         <ul className="ft-t">
           <li><Link to="/about">{ABOUT.label[locale]}</Link></li>
-          <li><Link to="/how-we-use-ai">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link></li>
+          <li><Link to="/standards" hash="ai">{fr ? "Comment nous utilisons l'IA" : "How we use AI"}</Link></li>
           <li><Link to="/corrections">Corrections</Link></li>
           {mail && <li><a href={mail}>{fr ? "Écrire à la rédaction" : "Contact the editor"}</a></li>}
           <li><Link to="/privacy">{fr ? "Confidentialité" : "Privacy"}</Link></li>
@@ -32,7 +32,7 @@ export function SiteFooter() {
             {[...SECTIONS, ABOUT].map(g => <div key={g.id}><b>{g.label[locale]}</b>{g.items.map(to)}</div>)}
             <div>
               <b>{fr ? "Et aussi" : "Also"}</b>
-              <Link to="/values">{fr ? "Nos valeurs" : "What we stand for"}</Link>
+              <Link to="/about" hash="values">{fr ? "Nos valeurs" : "What we stand for"}</Link>
               <Link to="/books/$slug" params={{ slug: "the-new-cave" }}>{fr ? "Le livre de l'éditeur" : "The editor's book"}</Link>
               <Link to="/terms">{fr ? "Conditions d'utilisation" : "Terms of use"}</Link>
               <a href={fr ? "/fr/rss.xml" : "/rss.xml"}>RSS</a>

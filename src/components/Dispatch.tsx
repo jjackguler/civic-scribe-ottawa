@@ -3,7 +3,7 @@
  *
  *   <DispatchRail />                     latest dispatches, fetched by itself
  *   <DispatchRail initial={loaderData} /> same, starting from a loader's copy (getDispatchesFast)
- *   <DispatchRail variant="grid" />      every dispatch as a grid (the /dispatch page)
+ *   <DispatchRail variant="grid" />      every dispatch as a grid (a whole page of them)
  *
  * Renders nothing when the desk is off or has written nothing yet.
  */
@@ -113,8 +113,8 @@ export function DispatchRail({ initial, variant = "rail", limit = 8, title = tru
           title={<span id="dispatch-rail-h">{fr ? "Résumés de la rédaction" : "Newsroom summaries"}</span>}
           sub={<>{fr ? "Des résumés, rédigés avec l'IA, de ce que plusieurs médias rapportent." : "AI-assisted summaries of what several outlets are reporting."} <Link to="/standards" hash="newsroom" className="text-lake font-semibold hover:underline">{fr ? "Comment" : "How"}</Link></>}
           action={variant === "rail" ? (
-            <Link to="/dispatch" className="shrink-0 inline-flex items-center gap-1 text-[0.92rem] font-semibold text-lake hover:underline">
-              {fr ? "Toutes" : "All dispatches"} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            <Link to="/news" className="shrink-0 inline-flex items-center gap-1 text-[0.92rem] font-semibold text-lake hover:underline">
+              {fr ? "Toutes les actualités" : "All the news"} <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           ) : undefined}
         />

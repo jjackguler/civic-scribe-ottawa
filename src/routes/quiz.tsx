@@ -2,7 +2,6 @@ import { ogImageFor } from "@/lib/og/url";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { PageShell } from "@/components/PageShell";
-import { TodayLauncher } from "@/components/Today";
 import { QuizPlayer, QUIZ_NAME, QUIZ_UNAVAILABLE, StreakFlame } from "@/components/Quiz";
 import { dayLabel, getDailyQuizFast, useDailyQuiz, useQuizLocal, type DailyQuiz } from "@/lib/youth";
 import { useLocale } from "@/lib/locale-context";
@@ -50,7 +49,6 @@ function QuizPage() {
             {fr ? "Cinq questions sur les manchettes IA du jour. Chaque réponse mène à sa nouvelle." : "Five questions from today's AI headlines. Every answer leads to its story."}
           </p>
           {streak > 0 && <p className="mt-4"><StreakFlame count={streak} dark /></p>}
-          <TodayLauncher dark className="mt-6" />
         </div>
       </header>
 
@@ -63,7 +61,7 @@ function QuizPage() {
           ) : (
             <div className="border-t-[3px] border-night pt-5">
               <p className="font-serif text-[1.2rem]">{QUIZ_UNAVAILABLE[locale]}</p>
-              <Link to="/today" className="mt-4 inline-flex min-h-12 items-center gap-2 bg-night px-5 font-bold text-white hover:bg-lake">
+              <Link to="/app" search={{ sixty: 1 }} className="mt-4 inline-flex min-h-12 items-center gap-2 bg-night px-5 font-bold text-white hover:bg-lake">
                 {fr ? "L'actualité en 60 secondes" : "Today in 60 seconds"} <ArrowRight className="h-5 w-5" aria-hidden="true" />
               </Link>
             </div>
@@ -81,7 +79,7 @@ function QuizPage() {
             </ul>
             <Link to="/standards" className="mt-3 inline-flex min-h-11 items-center text-[0.92rem] font-semibold text-lake hover:underline">{fr ? "Nos normes" : "Our standards"}</Link>
           </section>
-          <Link to="/today" className="group block bg-signal p-4 text-signal-ink">
+          <Link to="/app" search={{ sixty: 1 }} className="group block bg-signal p-4 text-signal-ink">
             <span className="block text-[0.82rem] font-bold">{fr ? "Pas encore à jour?" : "Not caught up yet?"}</span>
             <span className="masthead-serif mt-1 block text-[1.5rem] leading-tight group-hover:underline">{fr ? "L'actualité en 60 secondes" : "Today in 60 seconds"}</span>
           </Link>

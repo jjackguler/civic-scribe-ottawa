@@ -480,7 +480,7 @@ async function buildPayload(fetchFeeds = true): Promise<NewsPayload> {
       // Never borrow another publisher's photo: the caption credits the story's own source.
     }
   }
-  // The editorial gate (see /values): sexually explicit stories never reach the site.
+  // The editorial gate (see /about#values): sexually explicit stories never reach the site.
   const all = [...byKey.values()].filter(mayShow).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
   // Government releases and the ministry record are kept in full; the rest is capped.

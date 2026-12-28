@@ -26,6 +26,7 @@ Until the first record is committed, `/ledger` is noindex and the front page sho
 
 ## Open Desk page, video, theme and motion (7 Nov 2026)
 
+- Since 28 Dec 2026 `/open-desk` is part of `/standards` ("How we work", chapters 2 and 3) and the manifesto is a chapter of `/about`; both old addresses redirect.
 - `/open-desk` (EN/FR): what Open Desk Journalism is, why, four aims, the interactive desk
   walkthrough (`src/components/DeskWalkthrough.tsx`, fictional Halvorsen case, labelled), who does
   what, the five statuses, six commitments (from the concept paper v2), first-season targets

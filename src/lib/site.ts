@@ -52,7 +52,7 @@ export const SITE = {
     url: "https://buildgena.ca/studio",
   },
   /**
-   * Who runs the site, shown on /about, /standards and /how-we-use-ai. One person:
+   * Who runs the site, shown on /about and /standards. One person:
    * Cem Guler, known as Jack, founder of AI Broadsheet and of its publisher GEN:A Labs.
    * Use `name` wherever the editor is named so the two spellings never drift apart again.
    */

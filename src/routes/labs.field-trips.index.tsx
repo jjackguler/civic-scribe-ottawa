@@ -108,7 +108,7 @@ function FieldTripsPage() {
         <p className="mt-8 flex flex-wrap gap-x-6 gap-y-2 font-bold">
           <Link to="/labs/world-model" className="text-lake hover:underline">{fr ? "Dans un modèle de monde : pourquoi il oublie" : "Inside a world model: why it forgets"}</Link>
           <Link to="/labs/teach-the-machine" className="text-lake hover:underline">{fr ? "Apprenez à la machine : flotte ou coule?" : "Teach the machine: float or sink?"}</Link>
-          <Link to="/how-we-use-ai" className="text-lake hover:underline">{fr ? "Notre utilisation de l'IA" : "How we use AI"}</Link>
+          <Link to="/standards" hash="ai" className="text-lake hover:underline">{fr ? "Notre utilisation de l'IA" : "How we use AI"}</Link>
         </p>
       </section>
     </PageShell>

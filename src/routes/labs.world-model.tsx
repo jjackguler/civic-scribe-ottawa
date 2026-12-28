@@ -388,7 +388,7 @@ function WorldModelPage() {
           {fr
             ? "Le monde-jouet tourne dans votre navigateur. Rien de ce que vous faites n'est envoyé ailleurs. Texte rédigé et vérifié par la rédaction."
             : "The toy world runs in your browser. Nothing you do is sent anywhere. Text written and checked by the newsroom."}
-          {" "}<Link to="/how-we-use-ai" className="text-lake font-semibold hover:underline">{fr ? "Notre utilisation de l'IA" : "How we use AI"}</Link>
+          {" "}<Link to="/standards" hash="ai" className="text-lake font-semibold hover:underline">{fr ? "Notre utilisation de l'IA" : "How we use AI"}</Link>
         </p>
       </section>
     </PageShell>

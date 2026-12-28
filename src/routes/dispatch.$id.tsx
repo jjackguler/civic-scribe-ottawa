@@ -84,7 +84,7 @@ function DispatchRoute() {
         <div className="container-mw py-20 max-w-2xl">
           <h1 className="masthead-serif text-[2.4rem] leading-tight">{fr ? "Ce résumé n'est pas disponible" : "This newsroom summary isn't available"}</h1>
           <p className="dek mt-3">{fr ? "Il a peut-être été retiré, ou il est encore en préparation." : "It may have been withdrawn, or it may still be in preparation."}</p>
-          <Link to="/dispatch" className="inline-flex mt-6 bg-night text-white px-5 py-2.5 rounded-[4px] font-semibold hover:bg-lake">{fr ? "Tous les résumés de la rédaction" : "All newsroom summaries"}</Link>
+          <Link to="/news" className="inline-flex mt-6 bg-night text-white px-5 py-2.5 rounded-[4px] font-semibold hover:bg-lake">{fr ? "Toutes les actualités" : "All the news"}</Link>
         </div>
       </PageShell>
     );

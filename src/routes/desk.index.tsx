@@ -46,7 +46,7 @@ function DeskIndex() {
             </p>
             <p className="mt-4 flex flex-wrap items-center gap-3 text-[0.9rem]">
               <AiBadge />
-              <Link to="/how-we-use-ai" className="text-lake font-semibold underline">
+              <Link to="/standards" hash="ai" className="text-lake font-semibold underline">
                 {fr ? "Comment nous utilisons l'IA" : "How we use AI"}
               </Link>
             </p>
@@ -62,7 +62,7 @@ function DeskIndex() {
             </p>
             <p className="font-serif text-[1.1rem] text-muted-ink mt-3">
               {fr ? "En attendant, lisez les " : "Meanwhile, read our "}
-              <Link to="/dispatch" className="text-lake font-semibold underline">
+              <Link to="/news" className="text-lake font-semibold underline">
                 {fr ? "résumés de la rédaction" : "newsroom summaries"}
               </Link>
               {fr ? " ou nos " : " or our "}

@@ -5,7 +5,7 @@ import { SITE } from "./site";
 /**
  * After the Headline, AI Broadsheet's own podcast. Episodes (MP3 + cover) live on the
  * repository's media branch, listed in originals/podcast/manifest.json; the site plays them at
- * /podcast and publishes an iTunes-compatible feed at /podcast.xml for Apple and Spotify.
+ * /listen and publishes an iTunes-compatible feed at /podcast.xml for Apple and Spotify.
  */
 export type PodcastEpisode = {
   id: string;
@@ -69,7 +69,7 @@ export async function buildPodcastRss(): Promise<string> {
     <item>
       <title>${esc(e.title)}</title>
       <description><![CDATA[<p>${esc(e.summary)}</p>${e.opinion ? "<p><strong>Opinion.</strong></p>" : ""}<p>Voices: ${esc(e.voices)}. Written with AI assistance by the AI Broadsheet newsroom, from the sources below.</p><p>Sources:</p><ul>${e.sources.map(s => `<li><a href="${esc(s.url)}">${esc(s.name)}</a></li>`).join("")}</ul>]]></description>
-      <link>${origin}/podcast#${esc(e.id)}</link>
+      <link>${origin}/listen#${esc(e.id)}</link>
       <guid isPermaLink="false">${esc(e.id)}</guid>
       <pubDate>${new Date(e.publishedAt).toUTCString()}</pubDate>
       <enclosure url="${esc(e.fileUrl)}" length="${e.fileSize}" type="audio/mpeg"/>
@@ -82,7 +82,7 @@ export async function buildPodcastRss(): Promise<string> {
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>${esc(m.title)}</title>
-    <link>${origin}/podcast</link>
+    <link>${origin}/listen</link>
     <atom:link href="${origin}/podcast.xml" rel="self" type="application/rss+xml"/>
     <language>en-ca</language>
     <copyright>© ${new Date().getFullYear()} ${esc(SITE.name)}</copyright>
@@ -90,7 +90,7 @@ export async function buildPodcastRss(): Promise<string> {
     <itunes:author>${esc(SITE.name)}</itunes:author>
     <itunes:owner><itunes:name>${esc(SITE.name)}</itunes:name><itunes:email>${esc(SITE.email.general)}</itunes:email></itunes:owner>
     <itunes:image href="${esc(m.imageUrl)}"/>
-    <image><url>${esc(m.imageUrl)}</url><title>${esc(m.title)}</title><link>${origin}/podcast</link></image>
+    <image><url>${esc(m.imageUrl)}</url><title>${esc(m.title)}</title><link>${origin}/listen</link></image>
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>

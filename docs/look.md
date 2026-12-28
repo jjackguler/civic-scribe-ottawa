@@ -77,8 +77,14 @@ Tried on 26 Dec and turned down ("too cluttered"): a large quotation over a larg
 colour every day. The photo cut into kites and stars, prices hanging as pendants and speech bubbles no longer come up by themselves.
 
 ## Off the front page
-The video stage (videos are at /originals), the story bubbles (/today), the newsletter form (/newsletter)
+The video stage (videos are at /originals), the 60 seconds (/app?sixty=1), the newsletter form (/newsletter)
 and the long Canada and "Elsewhere" lists (/canada, /news). Their components are still in the code.
+
+## The pages about the paper, and Listen (28 Dec 2026)
+`/about` and `/standards`: the folio, one large statement, a few columns, then numbered chapters (`src/components/about/Chapters.tsx`, `<details>`).
+Closed, a chapter is a red number, its name and one line. The whole text is in the page either way. The chapters are not under `.ed`, so the ledger's
+stamps and the desk walkthrough keep their own look inside them. `/listen`: our show large, interviews on black, other podcasts in two columns, the rest behind a button.
+Styles: the end of `src/sheet.css`. The large words use the sturdy cut like every other headline.
 
 # The editions design (24 Dec 2026)
 

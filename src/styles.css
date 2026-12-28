@@ -1096,27 +1096,6 @@ a:active > .yl-stamp svg { transform: rotate(-6deg) scale(0.9); }
 /* "Today in 60 seconds", "The Broadsheet 5", "Explain it like I'm 12" and "Your take".
    Motion answers what the reader did: a card follows the finger and springs on, an
    answer pops or shakes, the streak flame grows. Nothing loops to hold attention. */
-.today-glow { background: radial-gradient(60% 45% at 50% 0%, color-mix(in oklab, var(--signal) 14%, transparent), transparent 70%), radial-gradient(50% 40% at 85% 100%, color-mix(in oklab, var(--lake) 35%, transparent), transparent 70%); }
-.today-card { will-change: transform; -webkit-touch-callout: none; }
-/* Photos must not start a native image drag: that would cancel the swipe. */
-.today-card img { pointer-events: none; -webkit-user-drag: none; user-select: none; }
-.today-card.is-snapping { transition: transform 460ms cubic-bezier(.34, 1.56, .64, 1); }
-/* The card takes focus only so arrow keys and screen readers start there; its controls carry the focus rings. */
-.today-card:focus, .today-card:focus-visible { outline: none; }
-@keyframes today-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-.today-progress { transform-origin: left; animation: today-progress var(--today-ms, 8000ms) linear forwards; }
-.today-paused .today-progress { animation-play-state: paused; }
-@keyframes today-in-next { 0% { opacity: 0; transform: translateX(34%) scale(.96); } 62% { opacity: 1; transform: translateX(-2.5%) scale(1); } 100% { transform: none; } }
-@keyframes today-in-prev { 0% { opacity: 0; transform: translateX(-34%) scale(.96); } 62% { opacity: 1; transform: translateX(2.5%) scale(1); } 100% { transform: none; } }
-.today-in-next { animation: today-in-next 520ms cubic-bezier(.2, .8, .25, 1) both; }
-.today-in-prev { animation: today-in-prev 520ms cubic-bezier(.2, .8, .25, 1) both; }
-@keyframes today-photo { from { transform: scale(1.08); } to { transform: scale(1); } }
-.today-photo { animation: today-photo 8s ease-out both; }
-@keyframes today-pop { 0% { opacity: 0; transform: scale(.4) rotate(-12deg); } 65% { opacity: 1; transform: scale(1.12) rotate(4deg); } 100% { transform: none; } }
-.today-done { animation: today-pop 620ms cubic-bezier(.2, .8, .25, 1) both; }
-.today-hold { animation: labs-in 180ms ease-out both; }
-.today-ring { background: conic-gradient(from 200deg, var(--signal), var(--brass), var(--live), var(--signal)); }
-.today-nav { transition: opacity 160ms ease-out, background-color 160ms ease-out; }
 
 @keyframes quiz-q-in { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
 .quiz-q { animation: quiz-q-in 360ms cubic-bezier(.2, .8, .25, 1) both; }
@@ -1143,11 +1122,9 @@ a:active > .yl-stamp svg { transform: rotate(-6deg) scale(0.9); }
 .take-on { animation: take-on 440ms cubic-bezier(.2, .8, .25, 1) both; }
 
 @media (prefers-reduced-motion: reduce) {
-  .today-in-next, .today-in-prev, .today-photo, .today-done, .today-hold,
   .quiz-q, .quiz-pop, .quiz-reveal, .quiz-shake, .quiz-explain, .quiz-score, .score-in, .score-dot, .streak-grow,
   .eli-in, .take-on { animation: none !important; }
-  .today-progress { animation: none !important; transform: scaleX(1); }
-  .today-card.is-snapping, .today-nav, .streak-flame, .eli-knob, .quiz-opt { transition: none !important; }
+  .streak-flame, .eli-knob, .quiz-opt { transition: none !important; }
   .quiz-opt:hover { transform: none !important; }
 }
 
