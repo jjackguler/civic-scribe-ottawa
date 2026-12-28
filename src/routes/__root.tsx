@@ -67,7 +67,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
     <div className="flex min-h-screen items-center justify-center bg-paper px-4">
       <main className="max-w-md text-center">
         <h1 className="hl text-3xl">{fr ? "Cette page ne s'est pas chargée" : "This page didn't load"}</h1>
-        <p className="mt-2 text-sm text-muted-ink">{error instanceof Error ? error.message : String(error)}</p>
+        <p className="mt-2 text-sm text-muted-ink">{import.meta.env.DEV ? (error instanceof Error ? error.message : String(error)) : fr ? "Un problème est survenu de notre côté. Réessayez dans un instant." : "Something went wrong on our side. Please try again in a moment."}</p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button onClick={() => { router.invalidate(); reset(); }} className="bg-ink text-white px-4 py-2 rounded-[5px] font-semibold">{fr ? "Réessayer" : "Try again"}</button>
           <a href={fr ? "/fr" : "/"} className="border border-ink px-4 py-2 rounded-[5px] font-semibold">{fr ? "Accueil" : "Go home"}</a>

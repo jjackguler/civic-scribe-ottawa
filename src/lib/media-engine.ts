@@ -2,6 +2,7 @@
  * Server-side video and podcast desk. Imported only from the server function
  * in media.ts. Runs in its own request, so it has its own fetch budget.
  */
+import { feedError } from "./feed-error";
 import { MEDIA_SOURCES, type MediaSource } from "./media-sources";
 import { AI_RE, AI_TALK_RE, INTERVIEW_RE, tagsOf } from "./classify";
 import { readCapped, withTimeout } from "./news-engine";
@@ -183,7 +184,7 @@ async function fetchSource(src: MediaSource): Promise<Cache> {
     const { items, feedTitle } = src.type === "youtube" ? parseYouTube(xml, src) : parsePodcast(xml, src);
     return { ts: Date.now(), ok: true, items, feedTitle };
   } catch (e: any) {
-    return { ts: Date.now(), ok: false, items: [], error: String(e?.message ?? e) };
+    return { ts: Date.now(), ok: false, items: [], error: feedError(e) };
   }
 }
 
