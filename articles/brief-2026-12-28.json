@@ -1,0 +1,411 @@
+{
+  "version": 1,
+  "id": "brief-2026-12-28",
+  "slug": {
+    "en": "ottawa-cohere-investment-critics",
+    "fr": "ottawa-cohere-investissement-critiques"
+  },
+  "createdAt": "2026-12-28T12:11:41.717Z",
+  "updatedAt": "2026-12-28T12:11:41.717Z",
+  "topic": "applications",
+  "format": "numbers",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Global News",
+      "title": "Feds’ bet on AI company Cohere raises red flags among some critics",
+      "url": "https://globalnews.ca/news/12207628/canada-cohere-investment-concerns/",
+      "publishedAt": "2026-12-27T14:27:00.000Z",
+      "storyId": "f92uln",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "Radio-Canada",
+      "title": "Comment (et pourquoi) l’IA a développé son propre langage",
+      "url": "https://ici.radio-canada.ca/en-bref/90-18335/intelligence-artificielle-langage-neuralese-ia-communication",
+      "publishedAt": "2026-12-27T22:41:20.000Z",
+      "storyId": "1jpunam",
+      "official": false,
+      "lang": "fr"
+    },
+    {
+      "key": "s3",
+      "outlet": "Newswire.ca",
+      "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+      "url": "https://www.newswire.ca/news-releases/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027-883257711.html",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "storyId": "1h2ov6y",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "BetaKit",
+      "title": "The year of the data centre techlash",
+      "url": "https://betakit.com/the-year-of-the-data-centre-techlash/",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "storyId": "1ltal6l",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "brass",
+    "motif": "bars",
+    "en": {
+      "kicker": "Canadian AI brief",
+      "big": "$1.6",
+      "small": "billion in Cohere leaves questions open"
+    },
+    "fr": {
+      "kicker": "Point IA canadien",
+      "big": "1,6",
+      "small": "milliard de dollars pour Cohere, questions ouvertes"
+    }
+  },
+  "en": {
+    "headline": "Critics question Ottawa's up-to-$1.6 billion investment in Cohere",
+    "news": "Critics say Ottawa's investment of up to $1.6 billion in Cohere leaves questions open, while BetaKit reviews Canada's data centre growth and Samsung announces AI appliances.",
+    "thirty": [
+      "Global News: critics raise red flags over up to $1.6 billion for Cohere.",
+      "BetaKit: Alberta holds over 90 percent of canada's proposed data centre capacity.",
+      "Samsung says it will show Bespoke AI appliances at CES 2027."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Samsung says it will showcase a Bespoke AI refrigerator with 702-liter capacity, plus a laundry combo and built-in oven, at CES 2027.",
+        "by": "Samsung Electronics Co., Ltd.",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "Critics quoted by Global News say the government's investment of up to $1.6 billion in Cohere raises unanswered questions.",
+        "by": "Global News",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "BetaKit says Alberta holds more than 90 percent of Canada's proposed data centre capacity, with more than 145 applications in recent years.",
+        "by": "BetaKit",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "unknown": [
+      "What questions critics want answered about the Cohere investment.",
+      "Whether the proposed Canadian data centres will all be built.",
+      "When the new Samsung appliances will go on sale, and at what price."
+    ],
+    "matters": "The reports show public money and local infrastructure shaping Canadian AI, and some people are asking for more answers. Nothing in them says what a household or worker would see change.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Critics told Global News they have questions about the government's plan to invest up to $1.6 billion in Cohere, an AI company. [s1]",
+        "BetaKit says Canada is seeing many proposals for data centres, the large buildings that hold computers for AI. Samsung says it will show smart home appliances at a tech show in 2027. [s4] [s3]"
+      ],
+      "standard": [
+        "Global News reports that critics see red flags in the federal government's investment of up to $1.6 billion in the AI company Cohere. The outlet says they describe unanswered questions about the spending. [s1]",
+        "BetaKit's year-end look back calls the data centre the symbol of Canadians' mixed feelings about technology. It says supporters see the foundation of a coming industrial shift, while opponents see an industry more interested in profit than people. [s4] BetaKit reports that Alberta is home to most of the country's proposed capacity, over 90 percent, and had more than 145 applications in recent years. [s4]",
+        "Radio-Canada published a piece on how AI developed its own language. It asks whether people still control AI if they can no longer follow how it reaches its conclusions. [s2]",
+        "Samsung Electronics says in a news release dated Dec. 28, 2026 that it will show new Bespoke AI appliances at CES 2027. It lists a refrigerator with 702-liter capacity, a laundry combo and a built-in oven. [s3]",
+        "For people in Canada, the Cohere and data centre items concern public spending and local infrastructure. Critics in Global News want more answers on the first, and BetaKit reports that opinion on the second is split. [s1] [s4] The Samsung and Radio-Canada items say nothing about direct effects on Canadians.",
+        "Each item rests on one outlet, so none is confirmed by a second. Global News attributes the concerns about Cohere to critics and gives the figure of up to $1.6 billion. [s1]",
+        "BetaKit adds that Meta and Anthropic have come knocking, and that Bell and Telus also appear in its account. [s4] Samsung's description of its products is its own claim. [s3]",
+        "Samsung's release says nothing here about price or release dates. [s3]",
+        "The reporting does not say when the Cohere questions will be answered or when Samsung will start selling the appliances. CES 2027 is where Samsung says it will show them. [s1] [s3]"
+      ],
+      "expert": [
+        "Global News reports up to $1.6 billion in federal investment in Cohere, with critics citing unanswered questions. [s1]",
+        "BetaKit reports more than 145 data centre applications in Alberta, which has over 90 percent of proposed national capacity. [s4] Samsung lists a 702-liter Bespoke AI refrigerator, a 2027 Bespoke AI Laundry Combo and a Bespoke AI Built-in Oven. [s3]"
+      ]
+    },
+    "seoTitle": "Ottawa's $1.6 billion Cohere investment faces critics",
+    "dek": "Global News reports critics see unanswered questions about the federal government's investment. BetaKit describes Canada's data centre debate, and Samsung plans AI appliances for CES 2027.",
+    "metaDescription": "Global News reports critics see unanswered questions on Ottawa's investment of up to $1.6 billion in Cohere, alongside other AI news.",
+    "keywords": [
+      "cohere investment",
+      "federal government ai investment",
+      "canada data centres",
+      "samsung bespoke ai",
+      "ces 2027"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Global News reports that critics see red flags in the federal government's investment of up to $1.6 billion in the AI company Cohere. The outlet says they describe unanswered questions about the spending. [s1]",
+          "BetaKit's year-end look back calls the data centre the symbol of Canadians' mixed feelings about technology. It says supporters see the foundation of a coming industrial shift, while opponents see an industry more interested in profit than people. [s4] BetaKit reports that Alberta is home to most of the country's proposed capacity, over 90 percent, and had more than 145 applications in recent years. [s4]",
+          "Radio-Canada published a piece on how AI developed its own language. It asks whether people still control AI if they can no longer follow how it reaches its conclusions. [s2]",
+          "Samsung Electronics says in a news release dated Dec. 28, 2026 that it will show new Bespoke AI appliances at CES 2027. It lists a refrigerator with 702-liter capacity, a laundry combo and a built-in oven. [s3]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "For people in Canada, the Cohere and data centre items concern public spending and local infrastructure. Critics in Global News want more answers on the first, and BetaKit reports that opinion on the second is split. [s1] [s4] The Samsung and Radio-Canada items say nothing about direct effects on Canadians."
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "Each item rests on one outlet, so none is confirmed by a second. Global News attributes the concerns about Cohere to critics and gives the figure of up to $1.6 billion. [s1]",
+          "BetaKit adds that Meta and Anthropic have come knocking, and that Bell and Telus also appear in its account. [s4] Samsung's description of its products is its own claim. [s3]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "Samsung's release says nothing here about price or release dates. [s3]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "The reporting does not say when the Cohere questions will be answered or when Samsung will start selling the appliances. CES 2027 is where Samsung says it will show them. [s1] [s3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much is the federal investment in Cohere?",
+        "a": "Global News reports the federal government's investment is up to $1.6 billion, and says critics see unanswered questions about the spending."
+      },
+      {
+        "q": "What did BetaKit report about data centres?",
+        "a": "BetaKit reports that Alberta is home to most of the country's proposed capacity, over 90 percent, and had more than 145 applications in recent years."
+      },
+      {
+        "q": "What did Samsung announce?",
+        "a": "Samsung says it will show new Bespoke AI appliances at CES 2027, including a 702-liter refrigerator, a laundry combo and a built-in oven."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/find-ai-funding",
+        "label": "How to find AI funding in Canada"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Des critiques questionnent l'investissement d'Ottawa dans Cohere, jusqu'à 1,6 milliard",
+    "news": "Des critiques estiment que l'investissement d'Ottawa, pouvant atteindre 1,6 milliard de dollars, dans Cohere laisse des questions ouvertes. BetaKit passe en revue la croissance des centres de données au Canada, et Samsung annonce des électroménagers dotés d'IA.",
+    "thirty": [
+      "Global News : des critiques soulèvent des signaux d'alarme au sujet de jusqu'à 1,6 milliard de dollars pour Cohere.",
+      "BetaKit : l'Alberta détient plus de 90 pour cent de la capacité proposée de centres de données au Canada.",
+      "Samsung dit qu'elle présentera des appareils Bespoke AI au CES 2027."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Samsung affirme qu'elle présentera au CES 2027 un réfrigérateur Bespoke AI d'une capacité de 702 litres, ainsi qu'une combinaison laveuse-sécheuse et un four encastré.",
+        "by": "Samsung Electronics Co., Ltd.",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "Selon des critiques cités par Global News, l'investissement du gouvernement, pouvant atteindre 1,6 milliard de dollars, dans Cohere soulève des questions sans réponse.",
+        "by": "Global News",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Selon BetaKit, l'Alberta détient plus de 90 pour cent de la capacité proposée de centres de données au Canada, avec plus de 145 demandes ces dernières années.",
+        "by": "BetaKit",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quelles réponses les critiques attendent au sujet de l'investissement dans Cohere.",
+      "Si tous les centres de données proposés au Canada seront construits.",
+      "À quelle date les nouveaux électroménagers de Samsung seront en vente, et à quel prix."
+    ],
+    "matters": "Ces reportages montrent que l'argent public et les infrastructures locales façonnent l'IA canadienne, et que certaines personnes réclament plus de réponses. Rien n'y précise ce qui changerait pour un ménage ou un travailleur.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Des critiques ont dit à Global News avoir des questions sur le projet du gouvernement d'investir jusqu'à 1,6 milliard de dollars dans Cohere, une entreprise d'IA. [s1]",
+        "Selon BetaKit, le Canada voit se multiplier les projets de centres de données, de grands bâtiments qui abritent les ordinateurs servant à l'IA. Samsung dit qu'elle présentera des électroménagers intelligents à un salon de la technologie en 2027. [s4] [s3]"
+      ],
+      "standard": [
+        "Global News rapporte que des critiques voient des signaux d'alarme dans l'investissement du gouvernement fédéral, pouvant atteindre 1,6 milliard de dollars, dans l'entreprise d'IA Cohere. Selon le média, ils évoquent des questions sans réponse sur cette dépense. [s1]",
+        "Dans son bilan de fin d'année, BetaKit décrit le centre de données comme le symbole des sentiments partagés des Canadiens envers la technologie. Les partisans y voient le socle d'une transformation industrielle à venir, tandis que les opposants y voient une industrie plus soucieuse de profits que des gens. [s4] BetaKit indique que l'Alberta abrite l'essentiel de la capacité proposée au pays, soit plus de 90 pour cent, et qu'elle a reçu plus de 145 demandes ces dernières années. [s4]",
+        "Radio-Canada a publié un texte sur la façon dont l'IA a développé son propre langage. Il demande si l'humain en garde la maîtrise lorsqu'il ne peut plus suivre le chemin menant à ses conclusions. [s2]",
+        "Samsung Electronics indique dans un communiqué daté du 28 décembre 2026 qu'elle présentera de nouveaux appareils Bespoke AI au CES 2027. Elle mentionne un réfrigérateur de 702 litres, une combinaison laveuse-sécheuse et un four encastré. [s3]",
+        "Pour les gens au Canada, les dossiers de Cohere et des centres de données touchent les dépenses publiques et les infrastructures locales. Dans Global News, des critiques veulent plus de réponses sur le premier, et BetaKit rapporte que les avis sont partagés sur le second. [s1] [s4] Les textes de Samsung et de Radio-Canada ne disent rien des effets directs sur la population canadienne.",
+        "Chaque élément repose sur un seul média, donc aucun n'est confirmé par un second. Global News attribue les inquiétudes au sujet de Cohere à des critiques et donne le chiffre de jusqu'à 1,6 milliard de dollars. [s1]",
+        "BetaKit ajoute que Meta et Anthropic ont frappé à la porte, et que Bell et Telus figurent aussi dans son récit. [s4] La description que Samsung fait de ses produits est sa propre affirmation. [s3]",
+        "Le communiqué de Samsung ne dit rien ici du prix ni des dates de mise en marché. [s3]",
+        "Les articles ne disent pas quand les questions sur Cohere trouveront réponse ni quand Samsung commencera à vendre ses appareils. Le CES 2027 est l'événement où Samsung dit qu'elle les présentera. [s1] [s3]"
+      ],
+      "expert": [
+        "Global News fait état d'un investissement fédéral pouvant atteindre 1,6 milliard de dollars dans Cohere, des critiques évoquant des questions sans réponse. [s1]",
+        "BetaKit rapporte plus de 145 demandes de centres de données en Alberta, qui détient plus de 90 pour cent de la capacité nationale proposée. [s4] Samsung présente un réfrigérateur Bespoke AI de 702 litres, un Bespoke AI Laundry Combo 2027 et un Bespoke AI Built-in Oven. [s3]"
+      ]
+    },
+    "seoTitle": "Investissement d'Ottawa dans Cohere : des critiques",
+    "dek": "Selon Global News, des critiques voient des questions sans réponse dans l'investissement fédéral. BetaKit décrit le débat sur les centres de données au Canada, et Samsung prévoit des électroménagers dotés d'IA au CES 2027.",
+    "metaDescription": "Selon Global News, des critiques voient des questions sans réponse sur l'investissement d'Ottawa dans Cohere, jusqu'à 1,6 milliard de dollars.",
+    "keywords": [
+      "investissement cohere",
+      "ia gouvernement fédéral",
+      "centres de données canada",
+      "samsung bespoke ai",
+      "ces 2027"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Global News rapporte que des critiques voient des signaux d'alarme dans l'investissement du gouvernement fédéral, pouvant atteindre 1,6 milliard de dollars, dans l'entreprise d'IA Cohere. Selon le média, ils évoquent des questions sans réponse sur cette dépense. [s1]",
+          "Dans son bilan de fin d'année, BetaKit décrit le centre de données comme le symbole des sentiments partagés des Canadiens envers la technologie. Les partisans y voient le socle d'une transformation industrielle à venir, tandis que les opposants y voient une industrie plus soucieuse de profits que des gens. [s4] BetaKit indique que l'Alberta abrite l'essentiel de la capacité proposée au pays, soit plus de 90 pour cent, et qu'elle a reçu plus de 145 demandes ces dernières années. [s4]",
+          "Radio-Canada a publié un texte sur la façon dont l'IA a développé son propre langage. Il demande si l'humain en garde la maîtrise lorsqu'il ne peut plus suivre le chemin menant à ses conclusions. [s2]",
+          "Samsung Electronics indique dans un communiqué daté du 28 décembre 2026 qu'elle présentera de nouveaux appareils Bespoke AI au CES 2027. Elle mentionne un réfrigérateur de 702 litres, une combinaison laveuse-sécheuse et un four encastré. [s3]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les gens au Canada, les dossiers de Cohere et des centres de données touchent les dépenses publiques et les infrastructures locales. Dans Global News, des critiques veulent plus de réponses sur le premier, et BetaKit rapporte que les avis sont partagés sur le second. [s1] [s4] Les textes de Samsung et de Radio-Canada ne disent rien des effets directs sur la population canadienne."
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "Chaque élément repose sur un seul média, donc aucun n'est confirmé par un second. Global News attribue les inquiétudes au sujet de Cohere à des critiques et donne le chiffre de jusqu'à 1,6 milliard de dollars. [s1]",
+          "BetaKit ajoute que Meta et Anthropic ont frappé à la porte, et que Bell et Telus figurent aussi dans son récit. [s4] La description que Samsung fait de ses produits est sa propre affirmation. [s3]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "Le communiqué de Samsung ne dit rien ici du prix ni des dates de mise en marché. [s3]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Les articles ne disent pas quand les questions sur Cohere trouveront réponse ni quand Samsung commencera à vendre ses appareils. Le CES 2027 est l'événement où Samsung dit qu'elle les présentera. [s1] [s3]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quel est le montant de l'investissement fédéral dans Cohere ?",
+        "a": "Selon Global News, l'investissement du gouvernement fédéral peut atteindre 1,6 milliard de dollars, et des critiques voient des questions sans réponse sur cette dépense."
+      },
+      {
+        "q": "Que rapporte BetaKit sur les centres de données ?",
+        "a": "BetaKit indique que l'Alberta abrite l'essentiel de la capacité proposée au pays, soit plus de 90 pour cent, et qu'elle a reçu plus de 145 demandes ces dernières années."
+      },
+      {
+        "q": "Qu'annonce Samsung ?",
+        "a": "Samsung dit qu'elle présentera de nouveaux appareils Bespoke AI au CES 2027, dont un réfrigérateur de 702 litres, une combinaison laveuse-sécheuse et un four encastré."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/find-ai-funding",
+        "label": "Trouver du financement en IA au Canada"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 308,
+    "fr": 363
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-28T12:10:43.635Z",
+      "verdict": "done",
+      "notes": [
+        "314 words",
+        "news → matters → details → limits → next"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-28T12:10:51.733Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"Global News's summary does not list the critics' specific questions.\".",
+        "Remove the hype word \"revolution\".",
+        "Too close to BetaKit's wording (\"more than 90 percent of the country s proposed…\") in \"article.news\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-28T12:10:57.574Z",
+      "verdict": "pass",
+      "notes": [
+        "Headline and the 'thirty' list use lowercase 'ottawa' and 'canada's'; correct to 'Ottawa' and 'Canada's'.",
+        "The Cohere item presents only critics' views. If Global News or the government has responded, add the government's side so the named institution is treated fairly.",
+        "The Samsung section reproduces product names and specifications from a press release. It is attributed and flagged as Samsung's own claim, but keep it brief and avoid product-style description so it does not read as promotion.",
+        "Consider stating in the Radio-Canada item that the piece is French-language and summarised here, since the source excerpt is in French.",
+        "The 'plain' section's Samsung line cites [s4] alongside [s3], but the appliance claim comes only from [s3]; cite it accurately."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-28T12:11:27.323Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Remove the hype word \"révolution\".",
+        "363 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-28T12:11:36.846Z",
+      "verdict": "done",
+      "notes": [
+        "en: Ottawa's $1.6 billion Cohere investment faces critics (53)",
+        "fr: Investissement d'Ottawa dans Cohere : des critiques (51)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-28T12:11:41.717Z",
+      "verdict": "done",
+      "notes": [
+        "format: numbers",
+        "cover: brass/bars \"$1.6\""
+      ]
+    }
+  ]
+}

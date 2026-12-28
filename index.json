@@ -1,6 +1,63 @@
 {
-  "updatedAt": "2026-12-26T17:14:07.566Z",
+  "updatedAt": "2026-12-28T12:11:41.720Z",
   "items": [
+    {
+      "id": "brief-2026-12-28",
+      "slug": {
+        "en": "ottawa-cohere-investment-critics",
+        "fr": "ottawa-cohere-investissement-critiques"
+      },
+      "createdAt": "2026-12-28T12:11:41.717Z",
+      "updatedAt": "2026-12-28T12:11:41.717Z",
+      "topic": "applications",
+      "format": "numbers",
+      "outlets": [
+        "Global News",
+        "Radio-Canada",
+        "Newswire.ca",
+        "BetaKit"
+      ],
+      "times": [
+        "2026-12-27T14:27:00.000Z",
+        "2026-12-27T22:41:20.000Z",
+        "2026-12-28T12:00:00.000Z",
+        "2026-12-28T12:00:00.000Z"
+      ],
+      "storyIds": [
+        "f92uln",
+        "1jpunam",
+        "1h2ov6y",
+        "1ltal6l"
+      ],
+      "official": false,
+      "cover": {
+        "color": "brass",
+        "motif": "bars",
+        "en": {
+          "kicker": "Canadian AI brief",
+          "big": "$1.6",
+          "small": "billion in Cohere leaves questions open"
+        },
+        "fr": {
+          "kicker": "Point IA canadien",
+          "big": "1,6",
+          "small": "milliard de dollars pour Cohere, questions ouvertes"
+        }
+      },
+      "words": 308,
+      "en": {
+        "headline": "Critics question Ottawa's up-to-$1.6 billion investment in Cohere",
+        "dek": "Global News reports critics see unanswered questions about the federal government's investment. BetaKit describes Canada's data centre debate, and Samsung plans AI appliances for CES 2027.",
+        "news": "Critics say Ottawa's investment of up to $1.6 billion in Cohere leaves questions open, while BetaKit reviews Canada's data centre growth and Samsung announces AI appliances.",
+        "matters": "The reports show public money and local infrastructure shaping Canadian AI, and some people are asking for more answers. Nothing in them says what a household or worker would see change."
+      },
+      "fr": {
+        "headline": "Des critiques questionnent l'investissement d'Ottawa dans Cohere, jusqu'à 1,6 milliard",
+        "dek": "Selon Global News, des critiques voient des questions sans réponse dans l'investissement fédéral. BetaKit décrit le débat sur les centres de données au Canada, et Samsung prévoit des électroménagers dotés d'IA au CES 2027.",
+        "news": "Des critiques estiment que l'investissement d'Ottawa, pouvant atteindre 1,6 milliard de dollars, dans Cohere laisse des questions ouvertes. BetaKit passe en revue la croissance des centres de données au Canada, et Samsung annonce des électroménagers dotés d'IA.",
+        "matters": "Ces reportages montrent que l'argent public et les infrastructures locales façonnent l'IA canadienne, et que certaines personnes réclament plus de réponses. Rien n'y précise ce qui changerait pour un ménage ou un travailleur."
+      }
+    },
     {
       "id": "aboffice26",
       "slug": {
