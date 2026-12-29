@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "id": "brief-2026-12-29",
+  "slug": {
+    "en": "ottawa-cohere-concern-data-centres",
+    "fr": "ottawa-cohere-craintes-centres-donnees"
+  },
+  "createdAt": "2026-12-29T11:14:56.402Z",
+  "updatedAt": "2026-12-29T11:14:56.402Z",
+  "topic": "policy",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "BetaKit",
+      "title": "The year of the data centre techlash",
+      "url": "https://betakit.com/the-year-of-the-data-centre-techlash/",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "storyId": "1ltal6l",
+      "official": false,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "La Presse",
+      "title": "Le pari d’Ottawa sur Cohere suscite des inquiétudes",
+      "url": "https://www.lapresse.ca/affaires/techno/2026-12-28/le-pari-d-ottawa-sur-cohere-suscite-des-inquietudes.php?utm_source=rss&utm_medium=fil&utm_campaign=affaires&utm_content=techno",
+      "publishedAt": "2026-12-28T14:18:31.000Z",
+      "storyId": "w8yym4",
+      "official": false,
+      "lang": "fr"
+    },
+    {
+      "key": "s3",
+      "outlet": "Radio-Canada",
+      "title": "Paiement électronique et cyberattaque, quels sont les dangers?",
+      "url": "https://ici.radio-canada.ca/ohdio/premiere/emissions/phare-ouest/segments/rattrapage/2565292/pourquoi-a-t-on-abandonne-paiements-en-especes-vincent-gregoire",
+      "publishedAt": "2026-12-28T15:07:43.000Z",
+      "storyId": "18crcbs",
+      "official": false,
+      "lang": "fr"
+    },
+    {
+      "key": "s4",
+      "outlet": "Newswire.ca",
+      "title": "Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King",
+      "url": "https://www.newswire.ca/news-releases/physical-ai-s-great-re-rating-value-migrates-to-hardware-as-cash-flow-becomes-king-841409494.html",
+      "publishedAt": "2026-12-29T03:22:00.000Z",
+      "storyId": "1t4uvju",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s5",
+      "outlet": "Newswire.ca",
+      "title": "When Clear Calls Are No Longer a Flagship Privilege",
+      "url": "https://www.newswire.ca/news-releases/when-clear-calls-are-no-longer-a-flagship-privilege-842040665.html",
+      "publishedAt": "2026-12-29T07:02:00.000Z",
+      "storyId": "1tv6z7h",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b3",
+      "path": "/learn/use-ai-safely",
+      "title": {
+        "en": "Use AI safely: accuracy, privacy and scams",
+        "fr": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "lake",
+    "motif": "contours",
+    "en": {
+      "kicker": "Canadian AI brief",
+      "big": "Cohere",
+      "small": "Ottawa's bet draws concern in Canada"
+    },
+    "fr": {
+      "kicker": "Point IA canadien",
+      "big": "Cohere",
+      "small": "Le pari d'Ottawa suscite des craintes"
+    }
+  },
+  "en": {
+    "headline": "Ottawa's Cohere bet draws concern as Canada's data centre debate grows",
+    "news": "La Presse reports concern over Ottawa's Cohere bet, BetaKit describes a year of data centre backlash, and Radio-Canada examines electronic payment risks after federal cash advice.",
+    "thirty": [
+      "La Presse: Ottawa's Cohere bet raises concerns; Carney cites a say in global AI rules.",
+      "BetaKit: data centres became the symbol of canada's split feelings about tech in 2026.",
+      "Radio-Canada: Ottawa advised keeping cash in case of AI-based cyberattacks; a professor weighs the risks."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "BetaKit says Alberta holds more than 90 percent of Canada's proposed data centre capacity, with more than 145 applications in recent years.",
+        "by": "BetaKit",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Radio-Canada says the federal government recently advised Canadians to keep cash in case of AI-based cyberattacks.",
+        "by": "Radio-Canada",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether the concerns La Presse reports lead to any change in Ottawa's approach to Cohere.",
+      "How many of the proposed data centres in Canada will actually be built.",
+      "What Vincent Grégoire concludes about the risks of electronic payments."
+    ],
+    "matters": "For people in Canada, the items touch on who shapes AI rules, where AI infrastructure is built, and how to prepare for a possible cyberattack. The outlets' excerpts do not say what changes for individuals in practice.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Three Canadian stories today. One is about the government backing an AI company called Cohere, which the prime minister says gives Canada a voice in global AI rules. [s2]",
+        "Another looks at data centres, the large buildings full of computers that run AI, which many Canadians now either welcome or oppose. [s1] A third notes Ottawa's advice to keep some cash in case of AI-driven cyberattacks. [s3]"
+      ],
+      "standard": [
+        "BetaKit, in its year-end look back, calls 2026 the year of the data centre techlash. It says the facilities became a symbol of Canadians' split feelings about tech: supporters see the foundation of a coming industrial shift, while opponents see an industry more interested in profit than people. [s1]",
+        "Radio-Canada reports that the federal government recently recommended Canadians keep some cash in case of AI-based cyberattacks. It asks how consumers pay today and what dangers follow, with Vincent Grégoire, a finance professor at HEC Montréal, exploring the questions. [s3]",
+        "These items bear on how Canada takes part in setting AI rules, where AI infrastructure goes up, and how households protect themselves. [s3]",
+        "La Presse attributes the view on Cohere to Mark Carney. Its headline points to concerns, but the details are not given. [s2]",
+        "BetaKit says data centre growth in Canada has been very fast, with hundreds of proposals across the country. It says Alberta holds more than 90 percent of the proposed capacity, with more than 145 applications in recent years, and that Meta and Anthropic have shown interest. [s1]",
+        "Radio-Canada presents the cash advice as a federal recommendation tied to AI-based cyberattacks. The analysis of payment habits comes from Grégoire. [s3]",
+        "Scammers can copy a voice from a short clip and pose as a relative or bank, so hanging up and calling back on a known number is advised. [b3]",
+        "La Presse's report leaves open whether Ottawa will respond to the concerns over Cohere. BetaKit's report leaves open how many data centre proposals move ahead. [s2] [s1]"
+      ],
+      "expert": [
+        "La Presse frames Cohere as a digital-sovereignty and international-rule-making lever per Carney, with concerns noted in the headline. [s2]",
+        "BetaKit cites more than 145 Alberta data centre applications and over 90 percent of proposed national capacity there. [s1]"
+      ]
+    },
+    "seoTitle": "Ottawa's Cohere bet draws concern; data centres debated",
+    "dek": "La Presse reports concern over the federal government's reliance on Cohere. BetaKit says Alberta holds more than 90 percent of proposed data centre capacity.",
+    "metaDescription": "La Presse reports concern over Ottawa's Cohere bet, BetaKit looks at data centre pushback, and Radio-Canada explains cash and cyberattack advice.",
+    "keywords": [
+      "cohere ottawa",
+      "data centres canada",
+      "alberta data centre",
+      "ai cyberattack cash",
+      "canada ai policy"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "BetaKit, in its year-end look back, calls 2026 the year of the data centre techlash. It says the facilities became a symbol of Canadians' split feelings about tech: supporters see the foundation of a coming industrial shift, while opponents see an industry more interested in profit than people. [s1]",
+          "Radio-Canada reports that the federal government recently recommended Canadians keep some cash in case of AI-based cyberattacks. It asks how consumers pay today and what dangers follow, with Vincent Grégoire, a finance professor at HEC Montréal, exploring the questions. [s3]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "These items bear on how Canada takes part in setting AI rules, where AI infrastructure goes up, and how households protect themselves. [s3]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "La Presse attributes the view on Cohere to Mark Carney. Its headline points to concerns, but the details are not given. [s2]",
+          "BetaKit says data centre growth in Canada has been very fast, with hundreds of proposals across the country. It says Alberta holds more than 90 percent of the proposed capacity, with more than 145 applications in recent years, and that Meta and Anthropic have shown interest. [s1]",
+          "Radio-Canada presents the cash advice as a federal recommendation tied to AI-based cyberattacks. The analysis of payment habits comes from Grégoire. [s3]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Scammers can copy a voice from a short clip and pose as a relative or bank, so hanging up and calling back on a known number is advised. [b3]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "La Presse's report leaves open whether Ottawa will respond to the concerns over Cohere. BetaKit's report leaves open how many data centre proposals move ahead. [s2] [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What concern does La Presse report about Cohere?",
+        "a": "La Presse reports concern over Ottawa's bet on Cohere, but the article does not give the details of those concerns."
+      },
+      {
+        "q": "How much of proposed data centre capacity is in Alberta?",
+        "a": "BetaKit says Alberta holds more than 90 percent of the proposed capacity, with more than 145 applications in recent years."
+      },
+      {
+        "q": "Why did the federal government advise keeping cash?",
+        "a": "Radio-Canada reports the government recommended keeping some cash in case of AI-based cyberattacks."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Ottawa et Cohere suscitent des craintes, le débat sur les centres de données s'élargit",
+    "news": "La Presse fait état d'inquiétudes au sujet du choix d'Ottawa de s'appuyer sur Cohere, BetaKit décrit une année de grogne contre les centres de données et Radio-Canada examine les risques du paiement électronique après un conseil fédéral sur l'argent comptant.",
+    "thirty": [
+      "La Presse : des inquiétudes entourent le choix d'Ottawa de miser sur Cohere; Mark Carney y voit une façon de peser sur les règles mondiales de l'IA.",
+      "BetaKit : en 2026, les centres de données sont devenus le symbole des sentiments partagés des Canadiens envers la technologie.",
+      "Radio-Canada : Ottawa a conseillé de garder des billets en cas de cyberattaques liées à l'IA; un professeur en évalue les risques."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Selon BetaKit, l'Alberta abrite plus de 90 % de la capacité de centres de données proposée au pays, avec plus de 145 demandes déposées ces dernières années.",
+        "by": "BetaKit",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Selon Radio-Canada, le gouvernement fédéral a invité récemment la population à garder une réserve d'argent liquide au cas où surviendraient des cyberattaques fondées sur l'IA.",
+        "by": "Radio-Canada",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "unknown": [
+      "Les inquiétudes rapportées par La Presse amèneront-elles Ottawa à changer d'approche envers Cohere?",
+      "Combien des centres de données proposés au Canada seront réellement construits?",
+      "Quelles conclusions Vincent Grégoire tire-t-il des risques du paiement électronique?"
+    ],
+    "matters": "Pour les gens au Canada, ces sujets touchent à la définition des règles de l'IA, à l'emplacement des infrastructures d'IA et à la préparation à une éventuelle cyberattaque. Les textes des médias ne précisent pas ce que cela change concrètement pour les particuliers.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Voici trois nouvelles canadiennes. La première porte sur l'appui du gouvernement à Cohere, une entreprise d'IA, qui donnerait selon le premier ministre une voix au Canada dans les règles mondiales de l'IA. [s2]",
+        "La deuxième traite des centres de données, de grands bâtiments remplis d'ordinateurs qui font fonctionner l'IA, que bien des Canadiens accueillent ou rejettent. [s1] La troisième rappelle le conseil d'Ottawa de garder un peu d'argent comptant en cas de cyberattaques liées à l'IA. [s3]"
+      ],
+      "standard": [
+        "Dans son bilan de fin d'année, BetaKit qualifie 2026 d'année de la réaction hostile aux centres de données. Le média écrit que ces installations sont devenues le symbole des sentiments partagés des Canadiens envers la technologie: les partisans y voient le socle d'un grand virage industriel à venir, les opposants, une industrie plus soucieuse de profits que des gens. [s1]",
+        "Radio-Canada rapporte que le gouvernement fédéral a récemment conseillé aux Canadiens de garder un peu d'argent comptant en cas de cyberattaques fondées sur l'IA. Le diffuseur demande comment les consommateurs paient aujourd'hui et quels dangers en découlent. Vincent Grégoire, professeur de finance au HEC Montréal, explore ces questions. [s3]",
+        "Ces sujets concernent la place du Canada dans l'élaboration des règles de l'IA, l'endroit où s'érigent les infrastructures d'IA et la façon dont les ménages se protègent. [s3]",
+        "La Presse attribue à Mark Carney l'opinion sur Cohere. Son titre évoque des inquiétudes, mais n'en donne pas le détail. [s2]",
+        "BetaKit affirme que la croissance des centres de données au Canada a été très rapide, avec des centaines de projets d'un océan à l'autre. Le média précise que l'Alberta détient plus de 90 % de la capacité proposée, avec plus de 145 demandes ces dernières années, et que Meta et Anthropic ont manifesté de l'intérêt. [s1]",
+        "Radio-Canada présente le conseil sur l'argent comptant comme une recommandation fédérale liée aux cyberattaques fondées sur l'IA. L'analyse des habitudes de paiement vient de M. Grégoire. [s3]",
+        "Des fraudeurs peuvent copier une voix à partir d'un court extrait et se faire passer pour un proche ou la banque. Il est donc conseillé de raccrocher et de rappeler un numéro connu. [b3]",
+        "Le reportage de La Presse ne dit pas si Ottawa répondra aux inquiétudes entourant Cohere. Celui de BetaKit ne dit pas combien de projets de centres de données iront de l'avant. [s2] [s1]"
+      ],
+      "expert": [
+        "La Presse présente Cohere, selon Mark Carney, comme un levier de souveraineté numérique et d'influence sur les règles internationales, tout en signalant des inquiétudes dans son titre. [s2]",
+        "BetaKit cite plus de 145 demandes de centres de données en Alberta et plus de 90 % de la capacité proposée au pays dans cette province. [s1]"
+      ]
+    },
+    "seoTitle": "Ottawa et Cohere suscitent des craintes au Canada",
+    "dek": "La Presse fait état d'inquiétudes sur le choix d'Ottawa de s'appuyer sur Cohere. BetaKit indique que l'Alberta détient plus de 90 % de la capacité proposée.",
+    "metaDescription": "La Presse rapporte des craintes sur le choix de Cohere par Ottawa, BetaKit fait le bilan des centres de données, Radio-Canada parle d'argent comptant.",
+    "keywords": [
+      "cohere ottawa",
+      "centres de données canada",
+      "centres de données alberta",
+      "argent comptant cyberattaque ia",
+      "politique ia canada"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Dans son bilan de fin d'année, BetaKit qualifie 2026 d'année de la réaction hostile aux centres de données. Le média écrit que ces installations sont devenues le symbole des sentiments partagés des Canadiens envers la technologie: les partisans y voient le socle d'un grand virage industriel à venir, les opposants, une industrie plus soucieuse de profits que des gens. [s1]",
+          "Radio-Canada rapporte que le gouvernement fédéral a récemment conseillé aux Canadiens de garder un peu d'argent comptant en cas de cyberattaques fondées sur l'IA. Le diffuseur demande comment les consommateurs paient aujourd'hui et quels dangers en découlent. Vincent Grégoire, professeur de finance au HEC Montréal, explore ces questions. [s3]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Ces sujets concernent la place du Canada dans l'élaboration des règles de l'IA, l'endroit où s'érigent les infrastructures d'IA et la façon dont les ménages se protègent. [s3]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "La Presse attribue à Mark Carney l'opinion sur Cohere. Son titre évoque des inquiétudes, mais n'en donne pas le détail. [s2]",
+          "BetaKit affirme que la croissance des centres de données au Canada a été très rapide, avec des centaines de projets d'un océan à l'autre. Le média précise que l'Alberta détient plus de 90 % de la capacité proposée, avec plus de 145 demandes ces dernières années, et que Meta et Anthropic ont manifesté de l'intérêt. [s1]",
+          "Radio-Canada présente le conseil sur l'argent comptant comme une recommandation fédérale liée aux cyberattaques fondées sur l'IA. L'analyse des habitudes de paiement vient de M. Grégoire. [s3]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "Des fraudeurs peuvent copier une voix à partir d'un court extrait et se faire passer pour un proche ou la banque. Il est donc conseillé de raccrocher et de rappeler un numéro connu. [b3]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Le reportage de La Presse ne dit pas si Ottawa répondra aux inquiétudes entourant Cohere. Celui de BetaKit ne dit pas combien de projets de centres de données iront de l'avant. [s2] [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quelle part de la capacité proposée de centres de données se trouve en Alberta?",
+        "a": "BetaKit indique que l'Alberta détient plus de 90 % de la capacité proposée, avec plus de 145 demandes ces dernières années."
+      },
+      {
+        "q": "Pourquoi le gouvernement fédéral a-t-il conseillé de garder de l'argent comptant?",
+        "a": "Radio-Canada rapporte que le gouvernement a recommandé de garder un peu d'argent comptant en cas de cyberattaques fondées sur l'IA."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 250,
+    "fr": 298
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-29T11:13:26.503Z",
+      "verdict": "done",
+      "notes": [
+        "297 words",
+        "news → matters → details → background → next"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-29T11:13:51.772Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Minister.",
+        "Remove the hype word \"revolution\".",
+        "Paragraph 1 of \"next\" has no [sN] source marker.",
+        "after the rewrite:",
+        "Not in the sources (names or numbers): Minister.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"Prime Minister Mark Carney says, according to La Presse, that Cohere gives Canada a say in shaping international AI rule\"",
+        "cut: \"Prime Minister Mark Carney believes Cohere gives Canada a say when international AI rules are written and will help stre\"",
+        "cut: \"La Presse reports that Ottawa's bet on the AI company Cohere is raising concerns.\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-29T11:14:04.620Z",
+      "verdict": "fixed",
+      "notes": [
+        "The article attributes to Radio-Canada the claim that the federal cash advice is \"the most direct step for individuals.\" The Radio-Canada excerpt [s3] says nothing of the kind, so this is an invented attribution and an impact the sources do not support."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-29T11:14:09.773Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'matters' section says the items bear on how households protect themselves. The Radio-Canada excerpt only says it explores payment habits and dangers, so soften this to what the sources say.",
+        "The headline and 'Cohere concerns' line rely on La Presse's headline. The excerpt does not state what the concerns are, so say the concerns are reported in the headline and do not describe them further.",
+        "Attribute the Carney 'say in global AI rules' line to Carney and La Presse, as the article already does.",
+        "The cash advice is attributed to Radio-Canada's report of a federal recommendation. Keep that attribution rather than presenting the advice as independently verified."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-29T11:14:42.651Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Remove the hype word \"révolution\". Too close to La Presse's wording (\"le pari d ottawa sur cohere suscite des inquietudes…\") in \"thirty\": say it in our own words, or quote and attribute it. Too close to Radio-Canada's wording (\"recommande aux canadiens de conserver de l argent comptant…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "298 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-29T11:14:52.366Z",
+      "verdict": "done",
+      "notes": [
+        "en: Ottawa's Cohere bet draws concern; data centres debated (55)",
+        "fr: Ottawa et Cohere suscitent des craintes au Canada (49)",
+        "fr faq dropped (not in the sources: denial not in the sources: \"La Presse rapporte des inquiétudes sur le pari Ottawa avec Cohere, mais article \")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-29T11:14:56.402Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: lake/contours \"Cohere\""
+      ]
+    }
+  ]
+}

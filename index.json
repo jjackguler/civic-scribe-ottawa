@@ -1,6 +1,65 @@
 {
-  "updatedAt": "2026-12-29T00:13:37.902Z",
+  "updatedAt": "2026-12-29T11:14:56.405Z",
   "items": [
+    {
+      "id": "brief-2026-12-29",
+      "slug": {
+        "en": "ottawa-cohere-concern-data-centres",
+        "fr": "ottawa-cohere-craintes-centres-donnees"
+      },
+      "createdAt": "2026-12-29T11:14:56.402Z",
+      "updatedAt": "2026-12-29T11:14:56.402Z",
+      "topic": "policy",
+      "format": "standard",
+      "outlets": [
+        "BetaKit",
+        "La Presse",
+        "Radio-Canada",
+        "Newswire.ca"
+      ],
+      "times": [
+        "2026-12-28T12:00:00.000Z",
+        "2026-12-28T14:18:31.000Z",
+        "2026-12-28T15:07:43.000Z",
+        "2026-12-29T03:22:00.000Z",
+        "2026-12-29T07:02:00.000Z"
+      ],
+      "storyIds": [
+        "1ltal6l",
+        "w8yym4",
+        "18crcbs",
+        "1t4uvju",
+        "1tv6z7h"
+      ],
+      "official": false,
+      "cover": {
+        "color": "lake",
+        "motif": "contours",
+        "en": {
+          "kicker": "Canadian AI brief",
+          "big": "Cohere",
+          "small": "Ottawa's bet draws concern in Canada"
+        },
+        "fr": {
+          "kicker": "Point IA canadien",
+          "big": "Cohere",
+          "small": "Le pari d'Ottawa suscite des craintes"
+        }
+      },
+      "words": 250,
+      "en": {
+        "headline": "Ottawa's Cohere bet draws concern as Canada's data centre debate grows",
+        "dek": "La Presse reports concern over the federal government's reliance on Cohere. BetaKit says Alberta holds more than 90 percent of proposed data centre capacity.",
+        "news": "La Presse reports concern over Ottawa's Cohere bet, BetaKit describes a year of data centre backlash, and Radio-Canada examines electronic payment risks after federal cash advice.",
+        "matters": "For people in Canada, the items touch on who shapes AI rules, where AI infrastructure is built, and how to prepare for a possible cyberattack. The outlets' excerpts do not say what changes for individuals in practice."
+      },
+      "fr": {
+        "headline": "Ottawa et Cohere suscitent des craintes, le débat sur les centres de données s'élargit",
+        "dek": "La Presse fait état d'inquiétudes sur le choix d'Ottawa de s'appuyer sur Cohere. BetaKit indique que l'Alberta détient plus de 90 % de la capacité proposée.",
+        "news": "La Presse fait état d'inquiétudes au sujet du choix d'Ottawa de s'appuyer sur Cohere, BetaKit décrit une année de grogne contre les centres de données et Radio-Canada examine les risques du paiement électronique après un conseil fédéral sur l'argent comptant.",
+        "matters": "Pour les gens au Canada, ces sujets touchent à la définition des règles de l'IA, à l'emplacement des infrastructures d'IA et à la préparation à une éventuelle cyberattaque. Les textes des médias ne précisent pas ce que cela change concrètement pour les particuliers."
+      }
+    },
     {
       "id": "9a2j6s",
       "slug": {
