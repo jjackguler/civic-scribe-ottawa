@@ -1,5 +1,6 @@
 // Immersive Journalism: case files readers can walk through.
-// Every case is rendered in Unreal Engine: 360° stops, short films and a walkthrough.
+// The cases here are rendered in Unreal Engine: 360° stops, short films and a walkthrough.
+// Titanic 1912 is walked in the browser and has its own page: src/lib/immersive-titanic.ts.
 // Media is pinned on the `immersive-media` branch and served through jsDelivr.
 
 // Bump MEDIA_SHA after adding files to that branch; earlier files stay valid at the newer commit.

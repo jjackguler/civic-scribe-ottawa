@@ -53,6 +53,7 @@ export const SECTIONS: Section[] = [
     id: "places", to: "/immersive", label: { en: "Places", fr: "Lieux" },
     items: [
       { label: { en: "Fly into the story", fr: "Entrer dans la nouvelle" }, to: "/immersive" },
+      { label: { en: "Titanic, 1912", fr: "Titanic, 1912" }, to: "/immersive/titanic-1912" },
       { label: { en: "Challenger, 1986", fr: "Challenger, 1986" }, to: "/immersive/challenger-1986" },
       { label: { en: "Field trips", fr: "Sorties" }, to: "/labs/field-trips" },
     ],

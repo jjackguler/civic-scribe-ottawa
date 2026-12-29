@@ -78,6 +78,7 @@ import { Route as GuidesIndexRouteImport } from './routes/guides.index'
 import { Route as GuidesSlugRouteImport } from './routes/guides.$slug'
 import { Route as ImmersiveIndexRouteImport } from './routes/immersive.index'
 import { Route as ImmersiveSlugRouteImport } from './routes/immersive.$slug'
+import { Route as ImmersiveTitanic1912RouteImport } from './routes/immersive.titanic-1912'
 import { Route as LabsIndexRouteImport } from './routes/labs.index'
 import { Route as LabsPathRouteImport } from './routes/labs.$path'
 import { Route as LabsCanadaFieldGuideRouteImport } from './routes/labs.canada-field-guide'
@@ -453,6 +454,11 @@ const ImmersiveSlugRoute = ImmersiveSlugRouteImport.update({
   path: '/immersive/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ImmersiveTitanic1912Route = ImmersiveTitanic1912RouteImport.update({
+  id: '/immersive/titanic-1912',
+  path: '/immersive/titanic-1912',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LabsIndexRoute = LabsIndexRouteImport.update({
   id: '/labs/',
   path: '/labs/',
@@ -661,6 +667,7 @@ export interface FileRoutesByFullPath {
   '/glossary/$term': typeof GlossaryTermRoute
   '/guides/$slug': typeof GuidesSlugRoute
   '/immersive/$slug': typeof ImmersiveSlugRoute
+  '/immersive/titanic-1912': typeof ImmersiveTitanic1912Route
   '/labs/$path': typeof LabsPathRoute
   '/labs/canada-field-guide': typeof LabsCanadaFieldGuideRoute
   '/labs/laboratory': typeof LabsLaboratoryRoute
@@ -761,6 +768,7 @@ export interface FileRoutesByTo {
   '/glossary/$term': typeof GlossaryTermRoute
   '/guides/$slug': typeof GuidesSlugRoute
   '/immersive/$slug': typeof ImmersiveSlugRoute
+  '/immersive/titanic-1912': typeof ImmersiveTitanic1912Route
   '/labs/$path': typeof LabsPathRoute
   '/labs/canada-field-guide': typeof LabsCanadaFieldGuideRoute
   '/labs/laboratory': typeof LabsLaboratoryRoute
@@ -862,6 +870,7 @@ export interface FileRoutesById {
   '/glossary/$term': typeof GlossaryTermRoute
   '/guides/$slug': typeof GuidesSlugRoute
   '/immersive/$slug': typeof ImmersiveSlugRoute
+  '/immersive/titanic-1912': typeof ImmersiveTitanic1912Route
   '/labs/$path': typeof LabsPathRoute
   '/labs/canada-field-guide': typeof LabsCanadaFieldGuideRoute
   '/labs/laboratory': typeof LabsLaboratoryRoute
@@ -964,6 +973,7 @@ export interface FileRouteTypes {
     | '/glossary/$term'
     | '/guides/$slug'
     | '/immersive/$slug'
+    | '/immersive/titanic-1912'
     | '/labs/$path'
     | '/labs/canada-field-guide'
     | '/labs/laboratory'
@@ -1064,6 +1074,7 @@ export interface FileRouteTypes {
     | '/glossary/$term'
     | '/guides/$slug'
     | '/immersive/$slug'
+    | '/immersive/titanic-1912'
     | '/labs/$path'
     | '/labs/canada-field-guide'
     | '/labs/laboratory'
@@ -1164,6 +1175,7 @@ export interface FileRouteTypes {
     | '/glossary/$term'
     | '/guides/$slug'
     | '/immersive/$slug'
+    | '/immersive/titanic-1912'
     | '/labs/$path'
     | '/labs/canada-field-guide'
     | '/labs/laboratory'
@@ -1265,6 +1277,7 @@ export interface RootRouteChildren {
   GlossaryTermRoute: typeof GlossaryTermRoute
   GuidesSlugRoute: typeof GuidesSlugRoute
   ImmersiveSlugRoute: typeof ImmersiveSlugRoute
+  ImmersiveTitanic1912Route: typeof ImmersiveTitanic1912Route
   LabsPathRoute: typeof LabsPathRoute
   LabsCanadaFieldGuideRoute: typeof LabsCanadaFieldGuideRoute
   LabsLaboratoryRoute: typeof LabsLaboratoryRoute
@@ -1789,6 +1802,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ImmersiveSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/immersive/titanic-1912': {
+      id: '/immersive/titanic-1912'
+      path: '/immersive/titanic-1912'
+      fullPath: '/immersive/titanic-1912'
+      preLoaderRoute: typeof ImmersiveTitanic1912RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/labs/': {
       id: '/labs/'
       path: '/labs'
@@ -2057,6 +2077,7 @@ const rootRouteChildren: RootRouteChildren = {
   GlossaryTermRoute: GlossaryTermRoute,
   GuidesSlugRoute: GuidesSlugRoute,
   ImmersiveSlugRoute: ImmersiveSlugRoute,
+  ImmersiveTitanic1912Route: ImmersiveTitanic1912Route,
   LabsPathRoute: LabsPathRoute,
   LabsCanadaFieldGuideRoute: LabsCanadaFieldGuideRoute,
   LabsLaboratoryRoute: LabsLaboratoryRoute,
