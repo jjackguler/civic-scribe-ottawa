@@ -6,7 +6,7 @@ import type { Film, Still } from "@/lib/immersive";
 
 // The walk's own files name the same commit. After adding media, build the walk again with the new SHA and change it here;
 // scripts/editions-test.ts holds the two together.
-export const TITANIC_MEDIA = "b4ab8f0cc8ae38a8ef3d73c560e93e3ffaba17d9";
+export const TITANIC_MEDIA = "81b64e2362147cea7acd6ddcad9e85e055d26832";
 const media = (file: string) =>
   `https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@${TITANIC_MEDIA}/immersive/titanic-1912/${file}`;
 const picture = (name: string) => `/img/immersive/titanic-${name}`;
