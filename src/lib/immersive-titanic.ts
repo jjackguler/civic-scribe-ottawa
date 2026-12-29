@@ -6,7 +6,7 @@ import type { Film, Still } from "@/lib/immersive";
 
 // The walk's own files name the same commit. After adding media, build the walk again with the new SHA and change it here;
 // scripts/editions-test.ts holds the two together.
-export const TITANIC_MEDIA = "b70878a741ffeddcbc8a76bc0d0b70f4438ab58d";
+export const TITANIC_MEDIA = "b4ab8f0cc8ae38a8ef3d73c560e93e3ffaba17d9";
 const media = (file: string) =>
   `https://cdn.jsdelivr.net/gh/jjackguler/civic-scribe-ottawa@${TITANIC_MEDIA}/immersive/titanic-1912/${file}`;
 const picture = (name: string) => `/img/immersive/titanic-${name}`;
@@ -63,6 +63,8 @@ export const TITANIC = {
     "The Titanic under way at night on a calm sea under stars, lights on and smoke from her yellow and black funnels, in a computer-made reconstruction",
   og: picture("og.jpg"),
   deck: picture("deck.webp"),
+  purpose:
+    "This is a case study, not a drama. Films have shaped how most of us picture that night. We went back to the records of the 1912 inquiries and, with AI, a game engine and code, rebuilt the events in 3D, so it is easier to follow what happened and in what order.",
   contentNote:
     "This case is about the loss of the Titanic. The British inquiry counted 2,201 people aboard and 1,490 lives lost. You will see alarm on deck, water in the rooms, and the ship break and sink. Nobody is shown in the water, and no one's last moments are recreated. The people are generic figures, not portraits of anyone aboard.",
   status:

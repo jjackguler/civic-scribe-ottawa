@@ -85,6 +85,9 @@ function TitanicPage() {
           <p className="masthead-serif text-[1.7rem] sm:text-[2.1rem] leading-[1.15] text-ink mt-2">
             {c.question}
           </p>
+          <p className="font-serif text-[1.12rem] leading-relaxed text-ink mt-4 max-w-[62ch]">
+            {c.purpose}
+          </p>
           <div className="mt-6 border-l-[3px] border-[#D9412B] pl-4">
             <p className="font-bold text-[0.8rem] tracking-[0.12em] uppercase text-ink">
               Before you begin
