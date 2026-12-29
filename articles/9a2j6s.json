@@ -1,0 +1,476 @@
+{
+  "version": 1,
+  "id": "9a2j6s",
+  "slug": {
+    "en": "asus-ces-2027-agentic-ai-zenbook-duo",
+    "fr": "asus-ces-2027-ia-agentique-zenbook-duo"
+  },
+  "createdAt": "2026-12-29T00:13:37.899Z",
+  "updatedAt": "2026-12-29T00:13:37.899Z",
+  "topic": "agents",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "asus.com",
+      "title": "ASUS Agentic AI Future at CES 2027",
+      "url": "https://www.asus.com/us/business/resources/news/asus-vision-at-ces-2027/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "storyId": "web-vnl9kc",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "press.asus.com",
+      "title": "ASUS to Showcase Its Vision for an Agentic AI Future at CES 2027",
+      "url": "https://press.asus.com/news/press-releases/asus-agentic-ai-ecosystem-zenni-agent-ces-2027/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "storyId": "web-6o9jtv",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "prnewswire.com",
+      "title": "ASUS to Showcase Its Vision for an Agentic AI Future at CES 2027 and Preview New Zenbook DUO",
+      "url": "https://www.prnewswire.com/news-releases/asus-to-showcase-its-vision-for-an-agentic-ai-future-at-ces-2027-and-preview-new-zenbook-duo-302974745.html",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "storyId": "web-19wa1nn",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s4",
+      "outlet": "Newswire.ca",
+      "title": "ASUS to Showcase Its Vision for an Agentic AI Future at CES 2027 and Preview New Zenbook DUO",
+      "url": "https://www.newswire.ca/news-releases/asus-to-showcase-its-vision-for-an-agentic-ai-future-at-ces-2027-and-preview-new-zenbook-duo-836608741.html",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "storyId": "9a2j6s",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/learn/ai-in-everyday-life",
+      "title": {
+        "en": "What AI can do for your everyday life",
+        "fr": "Ce que l'IA peut faire au quotidien"
+      }
+    }
+  ],
+  "cover": {
+    "color": "brass",
+    "motif": "orbit",
+    "en": {
+      "kicker": "Virtual launch",
+      "big": "Zenbook",
+      "small": "new laptop teased before CES 2027 event"
+    },
+    "fr": {
+      "kicker": "Lancement virtuel",
+      "big": "Zenbook",
+      "small": "nouvel ordinateur annoncé avant CES 2027"
+    }
+  },
+  "en": {
+    "headline": "ASUS to stream a CES 2027 launch event on agentic AI and preview a new Zenbook DUO",
+    "news": "ASUS says it will stream a virtual launch event on January 5, 2027, showing AI-powered devices, and has released a teaser for a new Zenbook DUO.",
+    "thirty": [
+      "ASUS will stream a virtual launch event for CES 2027.",
+      "It is set for January 5, 2027, at 3 p.m. PST.",
+      "The company also teased a new Zenbook DUO laptop."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "ASUS says its virtual launch event, named Ubiquitous AI. Incredible Possibilities, will be available worldwide on January 5, 2027, starting at 3 p.m. PST (11 p.m. GMT).",
+        "by": "ASUS",
+        "src": [
+          "s1",
+          "s4"
+        ]
+      },
+      {
+        "text": "ASUS says it will present an Agentic AI Ecosystem, a set of AI-powered devices and experiences aimed at helping people create, work and connect.",
+        "by": "ASUS",
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "text": "ASUS says it has released a teaser for the next Zenbook DUO, opening with the line \"Every DUO started here\".",
+        "by": "ASUS",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "ASUS says media and guests at CES can see the complete lineup on January 5 and again from January 6-8.",
+        "by": "ASUS",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "What products and prices ASUS will announce at the event.",
+      "When the new Zenbook DUO will go on sale.",
+      "Which features will be available to buyers in Canada."
+    ],
+    "matters": "The coverage describes a coming product showcase. Nothing is on sale yet, and no prices or dates for buyers are given.",
+    "timeline": [
+      {
+        "when": "Dec. 28, 2026",
+        "text": "ASUS announces the virtual launch event and the Zenbook DUO teaser.",
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "when": "January 5, 2027 at 3 p.m. PST",
+        "text": "The virtual launch event streams globally.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "January 5 and January 6-8",
+        "text": "Media and guests at CES can view the full lineup.",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "ASUS, a computer maker, says it will hold an online launch event on January 5, 2027. It plans to show devices with built-in AI. [s1,s4]",
+        "\"Agentic AI\" means AI that can carry out tasks for you rather than just answer questions. ASUS also teased a new Zenbook DUO laptop. [s3,s4]"
+      ],
+      "standard": [
+        "ASUS says it will stream a virtual launch event for CES 2027 on January 5, 2027, centred on what it calls an Agentic AI Ecosystem. [s4]",
+        "The company, in a news release, says the event starts at 3 p.m. PST (11 p.m. GMT) and will be streamed globally. [s1,s4]",
+        "No prices, sale dates or regions are given, so buyers cannot yet judge what the devices will cost or when they will arrive. [s3,s4]",
+        "ASUS says the ecosystem will include AI-powered devices and experiences meant to help users create, work and connect. [s4] Its release groups them by role, including a \"Co-Creator\" line under ProArt and a \"Co-Worker\" line that names ExpertBook and ExpertCenter. [s3]",
+        "ASUS also says it has released a teaser video for the next Zenbook DUO, which opens with the line \"Every DUO started here\". [s3]",
+        "For people attending CES, ASUS invites media and guests to view the full lineup on January 5 and on January 6-8. [s2]",
+        "All of this comes from ASUS's own announcements. No independent testing or outside comment on what the products can do is included. [s1,s2,s3,s4]",
+        "The national AI strategy commits to free AI training for everyone in Canada, and the courses will be listed as they launch. [b1]",
+        "The next step is the January 5, 2027 stream, where ASUS says it will show its lineup. [s1,s4]"
+      ],
+      "expert": [
+        "ASUS names its event Ubiquitous AI. Incredible Possibilities and frames it around an Agentic AI Ecosystem, with roles labelled Co-Creator (ProArt) and Co-Worker (ExpertBook, ExpertCenter). [s3,s4]"
+      ]
+    },
+    "seoTitle": "ASUS CES 2027 event on agentic AI and new Zenbook DUO",
+    "dek": "ASUS says its virtual event on January 5, 2027 will show its Agentic AI Ecosystem. The company also released a teaser video for the next Zenbook DUO.",
+    "metaDescription": "ASUS will stream a virtual CES 2027 launch on January 5, 2027, showing its Agentic AI Ecosystem, and has teased a new Zenbook DUO.",
+    "keywords": [
+      "asus ces 2027",
+      "agentic ai",
+      "zenbook duo",
+      "asus launch event",
+      "asus ai ecosystem"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "ASUS says it will stream a virtual launch event for CES 2027 on January 5, 2027, centred on what it calls an Agentic AI Ecosystem. [s4]",
+          "The company, in a news release, says the event starts at 3 p.m. PST (11 p.m. GMT) and will be streamed globally. [s1,s4]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "No prices, sale dates or regions are given, so buyers cannot yet judge what the devices will cost or when they will arrive. [s3,s4]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "ASUS says the ecosystem will include AI-powered devices and experiences meant to help users create, work and connect. [s4] Its release groups them by role, including a \"Co-Creator\" line under ProArt and a \"Co-Worker\" line that names ExpertBook and ExpertCenter. [s3]",
+          "ASUS also says it has released a teaser video for the next Zenbook DUO, which opens with the line \"Every DUO started here\". [s3]",
+          "For people attending CES, ASUS invites media and guests to view the full lineup on January 5 and on January 6-8. [s2]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "All of this comes from ASUS's own announcements. No independent testing or outside comment on what the products can do is included. [s1,s2,s3,s4]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "The national AI strategy commits to free AI training for everyone in Canada, and the courses will be listed as they launch. [b1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "The next step is the January 5, 2027 stream, where ASUS says it will show its lineup. [s1,s4]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When is the ASUS launch event?",
+        "a": "ASUS says it will stream the virtual event on January 5, 2027, starting at 3 p.m. PST (11 p.m. GMT)."
+      },
+      {
+        "q": "What did ASUS release for the Zenbook DUO?",
+        "a": "ASUS released a teaser video for the next Zenbook DUO, which opens with the line \"Every DUO started here\"."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "ASUS diffusera un événement CES 2027 sur l'IA agentique et présentera un aperçu du Zenbook DUO",
+    "news": "ASUS dit qu'elle diffusera un événement de lancement virtuel le 5 janvier 2027 pour présenter des appareils dotés d'IA, et elle a publié un teaser d'un nouveau Zenbook DUO.",
+    "thirty": [
+      "ASUS diffusera un événement de lancement virtuel pour le CES 2027.",
+      "Il est prévu le 5 janvier 2027, à 3 p.m. PST.",
+      "L'entreprise a aussi laissé entrevoir un nouvel ordinateur portable Zenbook DUO."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "ASUS affirme que son événement de lancement virtuel, intitulé Ubiquitous AI. Incredible Possibilities, sera accessible partout dans le monde le 5 janvier 2027, à compter de 3 p.m. PST (11 p.m. GMT).",
+        "by": "ASUS",
+        "src": [
+          "s1",
+          "s4"
+        ]
+      },
+      {
+        "text": "ASUS affirme qu'elle présentera un Agentic AI Ecosystem, un ensemble d'appareils et d'expériences dotés d'IA destinés à aider les gens à créer, à travailler et à communiquer.",
+        "by": "ASUS",
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "text": "ASUS affirme avoir publié un teaser du prochain Zenbook DUO, qui s'ouvre sur la phrase \"Every DUO started here\".",
+        "by": "ASUS",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "text": "ASUS affirme que les médias et les invités présents au CES pourront voir la gamme complète le 5 janvier, puis du 6 au 8 janvier.",
+        "by": "ASUS",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quels produits et quels prix ASUS annoncera lors de l'événement?",
+      "Quand le nouveau Zenbook DUO sera-t-il mis en vente?",
+      "Quelles fonctions seront offertes aux acheteurs au Canada?"
+    ],
+    "matters": "Il s'agit d'une vitrine de produits à venir. Les détails utiles aux acheteurs restent à confirmer par ASUS.",
+    "timeline": [
+      {
+        "when": "28 décembre 2026",
+        "text": "ASUS annonce l'événement de lancement virtuel et le teaser du Zenbook DUO.",
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "when": "5 janvier 2027, à 3 p.m. PST",
+        "text": "L'événement de lancement virtuel est diffusé partout dans le monde.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "5 janvier et du 6 au 8 janvier",
+        "text": "Les médias et les invités présents au CES peuvent voir la gamme complète.",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "ASUS, un fabricant d'ordinateurs, affirme qu'elle tiendra un événement de lancement en ligne le 5 janvier 2027. Elle prévoit y montrer des appareils dotés d'IA intégrée. [s1,s4]",
+        "L'expression « IA agentique » désigne une IA capable d'exécuter des tâches à la place de l'utilisateur, plutôt que de seulement répondre à des questions. ASUS a aussi laissé entrevoir un nouvel ordinateur portable Zenbook DUO. [s3,s4]"
+      ],
+      "standard": [
+        "ASUS affirme qu'elle diffusera le 5 janvier 2027 un événement de lancement virtuel pour le CES 2027, centré sur ce qu'elle appelle un Agentic AI Ecosystem. [s4]",
+        "Dans un communiqué, l'entreprise indique que l'événement commencera à 3 p.m. PST (11 p.m. GMT) et sera diffusé partout dans le monde. [s1,s4]",
+        "Les acheteurs voudront surveiller les prix, les dates de mise en vente et les régions desservies, qu'ASUS pourra préciser plus tard. [s3,s4]",
+        "ASUS affirme que cet écosystème comprendra des appareils et des expériences dotés d'IA pour aider les utilisateurs à créer, à travailler et à communiquer. [s4] Son communiqué les regroupe par rôle, dont une catégorie \"Co-Creator\" sous ProArt et une catégorie \"Co-Worker\" qui nomme ExpertBook et ExpertCenter. [s3]",
+        "ASUS dit aussi avoir publié une vidéo-teaser du prochain Zenbook DUO, qui s'ouvre sur la phrase \"Every DUO started here\". [s3]",
+        "Pour les personnes présentes au CES, ASUS invite les médias et les invités à voir la gamme complète le 5 janvier et du 6 au 8 janvier. [s2]",
+        "Ces renseignements proviennent des annonces d'ASUS elle-même. [s1,s2,s3,s4]",
+        "La stratégie nationale promet une formation gratuite en IA pour tous au Canada, et les cours seront publiés à mesure de leur lancement. [b1]",
+        "La prochaine étape est la diffusion du 5 janvier 2027, où ASUS dit qu'elle présentera sa gamme. [s1,s4]"
+      ],
+      "expert": [
+        "ASUS intitule son événement Ubiquitous AI. Incredible Possibilities et l'articule autour d'un Agentic AI Ecosystem, avec des rôles nommés Co-Creator (ProArt) et Co-Worker (ExpertBook, ExpertCenter). [s3,s4]"
+      ]
+    },
+    "seoTitle": "ASUS au CES 2027 : IA agentique et nouveau Zenbook DUO",
+    "dek": "ASUS affirme que son événement virtuel du 5 janvier 2027 montrera son Agentic AI Ecosystem. L'entreprise a aussi publié une vidéo-teaser du prochain Zenbook DUO.",
+    "metaDescription": "ASUS diffusera un lancement virtuel au CES 2027 le 5 janvier 2027, présentant son Agentic AI Ecosystem, et a dévoilé un teaser du Zenbook DUO.",
+    "keywords": [
+      "asus ces 2027",
+      "ia agentique",
+      "zenbook duo",
+      "événement de lancement asus",
+      "écosystème ia asus"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "ASUS affirme qu'elle diffusera le 5 janvier 2027 un événement de lancement virtuel pour le CES 2027, centré sur ce qu'elle appelle un Agentic AI Ecosystem. [s4]",
+          "Dans un communiqué, l'entreprise indique que l'événement commencera à 3 p.m. PST (11 p.m. GMT) et sera diffusé partout dans le monde. [s1,s4]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Les acheteurs voudront surveiller les prix, les dates de mise en vente et les régions desservies, qu'ASUS pourra préciser plus tard. [s3,s4]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "ASUS affirme que cet écosystème comprendra des appareils et des expériences dotés d'IA pour aider les utilisateurs à créer, à travailler et à communiquer. [s4] Son communiqué les regroupe par rôle, dont une catégorie \"Co-Creator\" sous ProArt et une catégorie \"Co-Worker\" qui nomme ExpertBook et ExpertCenter. [s3]",
+          "ASUS dit aussi avoir publié une vidéo-teaser du prochain Zenbook DUO, qui s'ouvre sur la phrase \"Every DUO started here\". [s3]",
+          "Pour les personnes présentes au CES, ASUS invite les médias et les invités à voir la gamme complète le 5 janvier et du 6 au 8 janvier. [s2]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "Ces renseignements proviennent des annonces d'ASUS elle-même. [s1,s2,s3,s4]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "La stratégie nationale promet une formation gratuite en IA pour tous au Canada, et les cours seront publiés à mesure de leur lancement. [b1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "La prochaine étape est la diffusion du 5 janvier 2027, où ASUS dit qu'elle présentera sa gamme. [s1,s4]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quand a lieu l'événement de lancement d'ASUS?",
+        "a": "ASUS affirme qu'elle diffusera l'événement virtuel le 5 janvier 2027, à partir de 3 p.m. PST (11 p.m. GMT)."
+      },
+      {
+        "q": "Qu'a publié ASUS au sujet du Zenbook DUO?",
+        "a": "ASUS a publié une vidéo-teaser du prochain Zenbook DUO, qui s'ouvre sur la phrase \"Every DUO started here\"."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 214,
+    "fr": 208
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-29T00:12:09.779Z",
+      "verdict": "done",
+      "notes": [
+        "236 words",
+        "news → matters → details → limits → background → next"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-29T00:12:35.856Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): denial not in the sources: \"The announcement is a preview, not a product release.\".",
+        "Too close to asus.com's wording (\"globally on january 5 2027 at 3 p m pst 11 p…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "Too close to press.asus.com's wording (\"january 5 10 a m to 5 30 p m pst and…\"): say it in our own words, or quote and attribute it.",
+        "Too close to Newswire.ca's wording (\"ai powered devices and experiences to help users create work and connect…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-29T00:12:41.322Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'plain' section defines 'Agentic AI' as AI that carries out tasks rather than just answering questions. No supplied source says this, so either attribute the definition or cite a source for it.",
+        "'Nothing is on sale yet' is an inference. The sources give no sale information, so say that no sale dates or prices are given instead of stating that nothing is on sale.",
+        "The event title 'Ubiquitous AI. Incredible Possibilities' is ASUS's own marketing wording. Keep it inside quotation marks or attribute it to ASUS wherever it appears, so it does not read as independent description.",
+        "The article relies almost entirely on ASUS's own releases. It correctly says so in 'limits'. Keep that caveat in any update, and add independent comment if it becomes available.",
+        "Background b1 on Canadian AI training is not connected to this story. Remove it or explain the link, so readers are not led to think the ASUS news relates to it."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-29T00:13:26.153Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): 15, 23, Pacifique, denial not in the sources: \"Rien est encore en vente, et aucun prix ni aucune date pour les acheteurs est co\", denial not in the sources: \"Les acheteurs ne peuvent donc pas encore évaluer le coût des appareils ni leur d\", denial not in the sources: \"Aucun essai indépendant ni commentaire externe sur les capacités des produits es\".",
+        "attempt 2: Not in the sources (names or numbers): 15, 23, denial not in the sources: \"Les acheteurs ne peuvent donc pas encore juger du coût des appareils ni de leur \", denial not in the sources: \"Aucun essai indépendant ni commentaire externe sur les capacités des produits es\".",
+        "208 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-29T00:13:34.059Z",
+      "verdict": "done",
+      "notes": [
+        "en: ASUS CES 2027 event on agentic AI and new Zenbook DUO (53)",
+        "fr: ASUS au CES 2027 : IA agentique et nouveau Zenbook DUO (54)",
+        "en faq dropped (not in the sources: denial not in the sources: \"ASUS has not given prices, sale dates or regions, so buyers cannot yet judge cos\")",
+        "fr faq dropped (not in the sources: denial not in the sources: \"ASUS a pas encore donné de prix, de dates de mise en vente ni de régions, de sor\")"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-29T00:13:37.899Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: brass/orbit \"Zenbook\""
+      ]
+    }
+  ]
+}

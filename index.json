@@ -1,6 +1,63 @@
 {
-  "updatedAt": "2026-12-28T16:11:57.109Z",
+  "updatedAt": "2026-12-29T00:13:37.902Z",
   "items": [
+    {
+      "id": "9a2j6s",
+      "slug": {
+        "en": "asus-ces-2027-agentic-ai-zenbook-duo",
+        "fr": "asus-ces-2027-ia-agentique-zenbook-duo"
+      },
+      "createdAt": "2026-12-29T00:13:37.899Z",
+      "updatedAt": "2026-12-29T00:13:37.899Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "asus.com",
+        "press.asus.com",
+        "prnewswire.com",
+        "Newswire.ca"
+      ],
+      "times": [
+        "2026-12-28T16:00:00.000Z",
+        "2026-12-28T16:00:00.000Z",
+        "2026-12-28T16:00:00.000Z",
+        "2026-12-28T16:00:00.000Z"
+      ],
+      "storyIds": [
+        "web-vnl9kc",
+        "web-6o9jtv",
+        "web-19wa1nn",
+        "9a2j6s"
+      ],
+      "official": true,
+      "cover": {
+        "color": "brass",
+        "motif": "orbit",
+        "en": {
+          "kicker": "Virtual launch",
+          "big": "Zenbook",
+          "small": "new laptop teased before CES 2027 event"
+        },
+        "fr": {
+          "kicker": "Lancement virtuel",
+          "big": "Zenbook",
+          "small": "nouvel ordinateur annoncé avant CES 2027"
+        }
+      },
+      "words": 214,
+      "en": {
+        "headline": "ASUS to stream a CES 2027 launch event on agentic AI and preview a new Zenbook DUO",
+        "dek": "ASUS says its virtual event on January 5, 2027 will show its Agentic AI Ecosystem. The company also released a teaser video for the next Zenbook DUO.",
+        "news": "ASUS says it will stream a virtual launch event on January 5, 2027, showing AI-powered devices, and has released a teaser for a new Zenbook DUO.",
+        "matters": "The coverage describes a coming product showcase. Nothing is on sale yet, and no prices or dates for buyers are given."
+      },
+      "fr": {
+        "headline": "ASUS diffusera un événement CES 2027 sur l'IA agentique et présentera un aperçu du Zenbook DUO",
+        "dek": "ASUS affirme que son événement virtuel du 5 janvier 2027 montrera son Agentic AI Ecosystem. L'entreprise a aussi publié une vidéo-teaser du prochain Zenbook DUO.",
+        "news": "ASUS dit qu'elle diffusera un événement de lancement virtuel le 5 janvier 2027 pour présenter des appareils dotés d'IA, et elle a publié un teaser d'un nouveau Zenbook DUO.",
+        "matters": "Il s'agit d'une vitrine de produits à venir. Les détails utiles aux acheteurs restent à confirmer par ASUS."
+      }
+    },
     {
       "id": "nwa9aq",
       "slug": {
