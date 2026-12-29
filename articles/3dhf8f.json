@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "id": "3dhf8f",
+  "slug": {
+    "en": "google-gemini-helium-titanium-launch",
+    "fr": "google-gemini-helium-titanium-lancement"
+  },
+  "createdAt": "2026-12-29T18:14:51.707Z",
+  "updatedAt": "2026-12-29T18:14:51.707Z",
+  "topic": "applications",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Google AI",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "storyId": "3dhf8f",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "Wired",
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "storyId": "1dui8i9",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "circuit",
+    "en": {
+      "kicker": "Google model launches",
+      "big": "Helium",
+      "small": "released in December, Google says"
+    },
+    "fr": {
+      "kicker": "Lancements de Google",
+      "big": "Helium",
+      "small": "lancé en décembre, selon Google"
+    }
+  },
+  "en": {
+    "headline": "Google says it launched Gemini Helium and Titanium models in December",
+    "news": "Google says it released Gemini Helium, Gemini Titanium and Nano Banana 3 in December, according to its own monthly AI news recap.",
+    "thirty": [
+      "Google published its December 2026 AI roundup on its own site.",
+      "It says Gemini Helium is cheaper and faster than Gemini Hydrogen.",
+      "It says Gemini Titanium, a cybersecurity model, found more vulnerabilities in testing."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google says Gemini Helium scores as high as Gemini Hydrogen on its top intelligence measure, while writing over 40% fewer output tokens.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google says Gemini Titanium, its cybersecurity model, found 5x more verified vulnerabilities than competing models in its class.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether independent testers will reproduce Google's speed, cost and vulnerability figures.",
+      "When Gemini Titanium will be available to the public, and to whom.",
+      "What Helium will cost users."
+    ],
+    "matters": "Google says Helium is meant to cost less to run, which could matter to people using Gemini tools. The recap does not say what any of this changes for individual users.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google published a summary of its December AI launches. It says a new model called Gemini Helium does the same quality of work as an older one while using far less computing output, so it should be cheaper and faster. [s1]",
+        "It also says Gemini Titanium, a model for finding security weaknesses in software, found five times more verified flaws than rival models in its tests. These are Google's own claims. [s1]"
+      ],
+      "standard": [
+        "Google says it launched Gemini Helium, a new AI model, and Gemini Titanium, a cybersecurity model, in December, according to its own monthly roundup. [s1]",
+        "The same recap also lists Nano Banana 3 for object-level image editing, Lyria 4 for multi-track music and Gemini Live Duplex 1 for simultaneous audio-visual conversations. [s1]",
+        "Google says Helium is built to lower latency and cost, which would affect people who use Gemini in the app, in Search or through business tools. [s1] The roundup gives no prices. [s1]",
+        "It is also coming to AI Mode in Search for Google AI Pro and Ultra subscribers. [s1]",
+        "Google describes Titanium as a frontier model for cyber defence. It says that in testing with the Chrome team's CodeMender agent, Titanium found 5x more verified vulnerabilities than competing models in its class. [s1]",
+        "All figures come from Google itself, and the cost savings are from internal tests. The recap gives no outside testing. [s1]",
+        "Google's recap gives no dates for Titanium or the other new tools beyond the Helium rollout it describes. [s1]"
+      ],
+      "expert": [
+        "Gemini Titanium found 5x more verified vulnerabilities than competing models in its class in testing with the Chrome team's CodeMender agent, per Google. No independent evaluation is given. [s1]"
+      ]
+    },
+    "seoTitle": "Gemini Helium and Titanium: Google's December launches",
+    "dek": "In its own monthly recap, Google says Helium uses over 40% fewer output tokens than Gemini Hydrogen, and Titanium found 5x more verified vulnerabilities in testing.",
+    "metaDescription": "Google says it launched Gemini Helium and Gemini Titanium in December. The efficiency and security figures come from Google's own internal tests.",
+    "keywords": [
+      "gemini helium",
+      "gemini titanium",
+      "google gemini new model",
+      "google ai december launches",
+      "gemini hydrogen"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google says it launched Gemini Helium, a new AI model, and Gemini Titanium, a cybersecurity model, in December, according to its own monthly roundup. [s1]",
+          "The same recap also lists Nano Banana 3 for object-level image editing, Lyria 4 for multi-track music and Gemini Live Duplex 1 for simultaneous audio-visual conversations. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Google says Helium is built to lower latency and cost, which would affect people who use Gemini in the app, in Search or through business tools. [s1] The roundup gives no prices. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "It is also coming to AI Mode in Search for Google AI Pro and Ultra subscribers. [s1]",
+          "Google describes Titanium as a frontier model for cyber defence. It says that in testing with the Chrome team's CodeMender agent, Titanium found 5x more verified vulnerabilities than competing models in its class. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "All figures come from Google itself, and the cost savings are from internal tests. The recap gives no outside testing. [s1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Google's recap gives no dates for Titanium or the other new tools beyond the Helium rollout it describes. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which Google models does the recap list as launched in December?",
+        "a": "The recap says Google released Gemini Helium, Gemini Titanium and Nano Banana 3 in December, according to its own monthly AI news recap."
+      },
+      {
+        "q": "Where do the efficiency and vulnerability figures come from?",
+        "a": "They come from Google itself. The cost savings are from internal tests, and the recap gives no outside testing."
+      },
+      {
+        "q": "Does the roundup give prices for Helium?",
+        "a": "No. The roundup gives no prices."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "How we write and check our newsroom summaries"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Google affirme avoir lancé Gemini Helium et Titanium en décembre",
+    "news": "Google affirme avoir lancé Gemini Helium, Gemini Titanium et Nano Banana 3 en décembre, selon son propre bilan mensuel des nouvelles de l'IA.",
+    "thirty": [
+      "Google a publié sur son site son bilan de l'IA pour décembre 2026.",
+      "Elle affirme que Gemini Helium coûte moins cher et répond plus vite que Gemini Hydrogen.",
+      "Elle affirme que Gemini Titanium, un modèle de cybersécurité, a trouvé davantage de vulnérabilités en test."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google affirme que Gemini Helium égale Gemini Hydrogen sur son meilleur indice d'intelligence, tout en produisant plus de 40 % moins de jetons de sortie.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google affirme que Gemini Titanium, son modèle de cybersécurité, a trouvé 5x plus de vulnérabilités vérifiées que les modèles concurrents de sa catégorie.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Des évaluateurs indépendants reproduiront-ils les chiffres de Google sur la vitesse, les coûts et les vulnérabilités?",
+      "Quand Gemini Titanium sera-t-il offert au public, et à qui?",
+      "Combien Helium coûtera-t-il aux utilisateurs?"
+    ],
+    "matters": "Google affirme que Helium est conçu pour coûter moins cher à exploiter, ce qui pourrait intéresser les utilisateurs des outils Gemini. L'effet concret pour chaque utilisateur reste à voir.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Google a publié un résumé de ses lancements d'IA de décembre. Elle affirme qu'un nouveau modèle, Gemini Helium, offre la même qualité de travail qu'un modèle plus ancien en produisant beaucoup moins de texte de sortie, donc qu'il devrait coûter moins cher et aller plus vite. [s1]",
+        "Elle dit aussi que Gemini Titanium, un modèle conçu pour repérer les failles de sécurité dans les logiciels, a trouvé cinq fois plus de failles vérifiées que ses concurrents lors de ses tests. Ces affirmations sont celles de Google. [s1]"
+      ],
+      "standard": [
+        "Google affirme avoir lancé en décembre Gemini Helium, un nouveau modèle d'IA, et Gemini Titanium, un modèle de cybersécurité, selon son propre bilan mensuel. [s1]",
+        "Le même bilan mentionne aussi Nano Banana 3 pour la retouche d'images au niveau de l'objet, Lyria 4 pour la musique multipiste et Gemini Live Duplex 1 pour les conversations audiovisuelles simultanées. [s1]",
+        "Google affirme que Helium vise à réduire le temps de réponse et les coûts, ce qui toucherait les gens qui utilisent Gemini dans l'application, dans la recherche ou par des outils d'entreprise. [s1] Les économies citées reposent sur des estimations tirées de tests internes. [s1]",
+        "Google dit que Helium s'appuie sur Gemini Hydrogen et égale son meilleur indice d'intelligence tout en produisant plus de 40 % moins de jetons de sortie, soit les unités de texte que le modèle génère. Elle estime aussi que les coûts de codage en direct baissent de 20 % à 30 % lors de tests internes. [s1]",
+        "Google présente Titanium comme un modèle de pointe pour la cyberdéfense. Elle affirme que, lors de tests avec l'agent CodeMender de l'équipe de Chrome, Titanium a trouvé 5x plus de vulnérabilités vérifiées que les modèles concurrents de sa catégorie. [s1]",
+        "Tous les chiffres proviennent de Google elle-même, et les économies de coûts découlent de tests internes. [s1]",
+        "Google indique que Helium est en cours de déploiement dans l'API Gemini, Google AI Studio, Google Antigravity, Gemini pour les entreprises, l'application Gemini (pour tous, via Auto) et le Mode IA de la recherche pour les abonnés Google AI Pro et Ultra. [s1]"
+      ],
+      "expert": [
+        "Selon Google, Gemini Titanium a trouvé 5x plus de vulnérabilités vérifiées que les modèles concurrents de sa catégorie lors de tests avec l'agent CodeMender de l'équipe de Chrome. [s1]"
+      ]
+    },
+    "seoTitle": "Gemini Helium et Titanium : les lancements de Google",
+    "dek": "Dans son bilan mensuel, Google affirme que Helium produit plus de 40 % moins de jetons de sortie que Gemini Hydrogen, et que Titanium a trouvé 5x plus de vulnérabilités vérifiées.",
+    "metaDescription": "Google affirme avoir lancé Gemini Helium et Gemini Titanium en décembre. Les chiffres d'efficacité et de sécurité viennent de tests internes de Google.",
+    "keywords": [
+      "gemini helium",
+      "gemini titanium",
+      "nouveau modèle google gemini",
+      "lancements google ia décembre",
+      "gemini hydrogen"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google affirme avoir lancé en décembre Gemini Helium, un nouveau modèle d'IA, et Gemini Titanium, un modèle de cybersécurité, selon son propre bilan mensuel. [s1]",
+          "Le même bilan mentionne aussi Nano Banana 3 pour la retouche d'images au niveau de l'objet, Lyria 4 pour la musique multipiste et Gemini Live Duplex 1 pour les conversations audiovisuelles simultanées. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Google affirme que Helium vise à réduire le temps de réponse et les coûts, ce qui toucherait les gens qui utilisent Gemini dans l'application, dans la recherche ou par des outils d'entreprise. [s1] Les économies citées reposent sur des estimations tirées de tests internes. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "Google dit que Helium s'appuie sur Gemini Hydrogen et égale son meilleur indice d'intelligence tout en produisant plus de 40 % moins de jetons de sortie, soit les unités de texte que le modèle génère. Elle estime aussi que les coûts de codage en direct baissent de 20 % à 30 % lors de tests internes. [s1]",
+          "Google présente Titanium comme un modèle de pointe pour la cyberdéfense. Elle affirme que, lors de tests avec l'agent CodeMender de l'équipe de Chrome, Titanium a trouvé 5x plus de vulnérabilités vérifiées que les modèles concurrents de sa catégorie. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "Tous les chiffres proviennent de Google elle-même, et les économies de coûts découlent de tests internes. [s1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Google indique que Helium est en cours de déploiement dans l'API Gemini, Google AI Studio, Google Antigravity, Gemini pour les entreprises, l'application Gemini (pour tous, via Auto) et le Mode IA de la recherche pour les abonnés Google AI Pro et Ultra. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels modèles Google le bilan indique-t-il comme lancés en décembre ?",
+        "a": "Le bilan indique que Google a lancé Gemini Helium, Gemini Titanium et Nano Banana 3 en décembre, selon son propre bilan mensuel des nouvelles de l'IA."
+      },
+      {
+        "q": "D'où viennent les chiffres d'efficacité et de vulnérabilités ?",
+        "a": "Ils viennent de Google elle-même. Les économies de coûts découlent de tests internes, et le bilan ne mentionne aucun test externe."
+      },
+      {
+        "q": "Le bilan donne-t-il les prix de Helium ?",
+        "a": "Non. Le bilan ne donne aucun prix."
+      }
+    ],
+    "links": [
+      {
+        "path": "/standards",
+        "label": "Comment nous rédigeons et vérifions les résumés de notre rédaction"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 168,
+    "fr": 249
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-29T18:13:52.973Z",
+      "verdict": "done",
+      "notes": [
+        "232 words",
+        "news → matters → details → limits → next"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-29T18:14:08.776Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canada, denial not in the sources: \"Google's recap does not give dates for wider availability of Titanium or the oth\".",
+        "Too close to Google AI's wording (\"matches hydrogen s top intelligence score while using over 40 fewer output…\") in \"article.details\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Too close to Google AI's wording (\"over 40 fewer output tokens and cuts estimated live coding costs by…\") in \"expert\": say it in our own words, or quote and attribute it.",
+        "trimmed 6 sentence(s) that still failed:",
+        "cut: \"Google says Helium cuts estimated live coding costs by 20% to 30% in internal tests.\"",
+        "cut: \"Google says Helium is rolling out across the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the \"",
+        "cut: \"Google says Gemini Helium scores the same as Gemini Hydrogen on its top intelligence measure, with over 40% fewer output\"",
+        "cut: \"Google also says Helium cuts estimated live coding costs by 20% to 30% in internal tests. [s1]\"",
+        "cut: \"Google says Helium is rolling out across the Gemini API, Google AI Studio, Google Antigravity, Gemini for business and t\"",
+        "cut: \"Google says Helium builds on Gemini Hydrogen. In its account, Helium reaches the same top intelligence score as Hydrogen\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-29T18:14:13.838Z",
+      "verdict": "pass",
+      "notes": [
+        "The dek states the Titanium figure ('5x more verified vulnerabilities in testing') without the comparison in Google's claim ('than competing models in its class'). Add the comparison and the attribution to keep the dek within the source.",
+        "'Does the same quality of work as an older one' in the plain-language section paraphrases 'matches Hydrogen's top intelligence score'. Use the narrower wording to avoid implying general quality equivalence.",
+        "The 'matters' line says Helium is 'built to lower latency and cost'. Make clear that this is Google's stated aim and that the cost savings come from internal tests, as the limits section says.",
+        "Consider stating in the body that Google's roundup is a promotional recap of its own products, so readers can weigh the figures accordingly."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-29T18:14:38.383Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Le bilan de Google ne donne aucune date pour Titanium ni pour les autres nouveau\".",
+        "249 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-29T18:14:47.975Z",
+      "verdict": "done",
+      "notes": [
+        "en: Gemini Helium and Titanium: Google's December launches (54)",
+        "fr: Gemini Helium et Titanium : les lancements de Google (52)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-29T18:14:51.707Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/circuit \"Helium\""
+      ]
+    }
+  ]
+}

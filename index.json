@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-29T11:14:56.405Z",
+  "updatedAt": "2026-12-29T18:14:51.710Z",
   "items": [
+    {
+      "id": "3dhf8f",
+      "slug": {
+        "en": "google-gemini-helium-titanium-launch",
+        "fr": "google-gemini-helium-titanium-lancement"
+      },
+      "createdAt": "2026-12-29T18:14:51.707Z",
+      "updatedAt": "2026-12-29T18:14:51.707Z",
+      "topic": "applications",
+      "format": "standard",
+      "outlets": [
+        "Google AI",
+        "Wired"
+      ],
+      "times": [
+        "2026-12-28T10:00:00.000Z",
+        "2026-12-29T15:00:00.000Z"
+      ],
+      "storyIds": [
+        "3dhf8f",
+        "1dui8i9"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "circuit",
+        "en": {
+          "kicker": "Google model launches",
+          "big": "Helium",
+          "small": "released in December, Google says"
+        },
+        "fr": {
+          "kicker": "Lancements de Google",
+          "big": "Helium",
+          "small": "lancé en décembre, selon Google"
+        }
+      },
+      "words": 168,
+      "en": {
+        "headline": "Google says it launched Gemini Helium and Titanium models in December",
+        "dek": "In its own monthly recap, Google says Helium uses over 40% fewer output tokens than Gemini Hydrogen, and Titanium found 5x more verified vulnerabilities in testing.",
+        "news": "Google says it released Gemini Helium, Gemini Titanium and Nano Banana 3 in December, according to its own monthly AI news recap.",
+        "matters": "Google says Helium is meant to cost less to run, which could matter to people using Gemini tools. The recap does not say what any of this changes for individual users."
+      },
+      "fr": {
+        "headline": "Google affirme avoir lancé Gemini Helium et Titanium en décembre",
+        "dek": "Dans son bilan mensuel, Google affirme que Helium produit plus de 40 % moins de jetons de sortie que Gemini Hydrogen, et que Titanium a trouvé 5x plus de vulnérabilités vérifiées.",
+        "news": "Google affirme avoir lancé Gemini Helium, Gemini Titanium et Nano Banana 3 en décembre, selon son propre bilan mensuel des nouvelles de l'IA.",
+        "matters": "Google affirme que Helium est conçu pour coûter moins cher à exploiter, ce qui pourrait intéresser les utilisateurs des outils Gemini. L'effet concret pour chaque utilisateur reste à voir."
+      }
+    },
     {
       "id": "brief-2026-12-29",
       "slug": {
