@@ -375,12 +375,14 @@ directives file, morning Canadian AI Brief, Output watch issue).
 - **Titanic, 14 April 1912** (`/immersive/titanic-1912`, 29 Dec 2026): walked in the browser, with a two-minute film. Its page is
   `src/routes/immersive.titanic-1912.tsx`, words in `src/lib/immersive-titanic.ts`, shared parts in `src/components/CaseBits.tsx`.
   The walk is a built, self-contained page in `public/lab-apps/titanic/` (do not edit by hand). Its source is not in this
-  repository; the owner has it as `titanic-walk-source-v5.zip`, built with `VITE_ONLY=titanic-1912`, `VITE_MEDIA=<jsDelivr folder>`,
+  repository; the owner has it as `titanic-walk-source-v6.zip`, built with `VITE_ONLY=titanic-1912`, `VITE_MEDIA=<jsDelivr folder>`,
   `VITE_CASE_HOME` and `VITE_SERIES_HOME`. Models, people, sound and film are on branch `immersive-media-titanic`, pinned by
   `TITANIC_MEDIA`; a new commit there means building the walk again (a check holds the two together). After a new commit, fetch every file
   from jsDelivr once before merging: it refuses some files (429) the first time it is asked for many of them.
   Still open: a person compares the quotations with the original pages; a maritime historian reads it; the ElevenLabs plan is
   confirmed to allow this use.
+  `/immersive/titanic-1912?walk=1` opens the walk at once (for shared links). On 29 Dec 2026 the claims were checked against the 1912
+  reports: 65 of 69 quotations match by script, the other four were read by AI only, and no person has compared them yet.
 - **Chernobyl, 26 April 1986** (`/immersive/chernobyl-1986`, 30 Dec 2026): walked in the browser like Titanic, with a one-minute film shot in
   the same 3D. Page `src/routes/immersive.chernobyl-1986.tsx`, words in `src/lib/immersive-chernobyl.ts`, the built walk in
   `public/lab-apps/chernobyl/` (do not edit by hand), media on branch `immersive-media-chernobyl`, pinned by `CHERNOBYL_MEDIA`. The walk's
