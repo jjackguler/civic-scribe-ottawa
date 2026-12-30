@@ -1,5 +1,19 @@
 [
   {
+    "id": "1l430c",
+    "at": "2026-12-30T03:15:59.419Z",
+    "stage": "copy",
+    "headline": "Canada announces landmark investment in Cohere to scale secure, sovereign AI",
+    "reasons": [
+      "Remove the hype word \"shock\".",
+      "Too close to newswire.ca's wording (\"this is a commercial investment announced alongside private investors including nvidia bell…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "Too close to BetaKit's wording (\"a summit with the european union in montreal this…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to betakit.com's wording (\"a summit with the european union in montreal this…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to BetaKit's wording (\"jaxson khan munk school of global affairs public policy…\"): say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1nvmgwm",
     "at": "2026-12-30T01:14:50.809Z",
     "stage": "reporter",
