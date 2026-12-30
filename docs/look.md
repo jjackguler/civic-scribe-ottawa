@@ -100,7 +100,7 @@ self-hosted (OFL). No thin strokes anywhere (owner, 24 Dec 2026). The display se
 `src/components/editions/` (React), `src/editions/` (framework-free: map, pen, crossword, cartoon; each
 loads only in the browser, only on its page). `scripts/editions-test.ts` runs in the production checks.
 
-**Seven sections** (`src/lib/sections.ts`): News, Canada, Checked, Ideas, Places, Watch, Try it. Every page
+**Eight sections** (`src/lib/sections.ts`): News, Canada, Checked, Ideas, Lab, Immersive, Open Desk, Watch. Every page
 of the site stays in the full menu and the footer under one of them. The Sir Jack Files are an archive at the
 end of Watch, not on the front page.
 
@@ -175,7 +175,7 @@ the sideways turning were beautiful." "Keep one design language." One order on e
 - One number on yellow, as big as the page: the open funding programs on Canada.
 - Three layouts: computer, tablet (1040 px and down), phone (760 px and down). The stage's height leaves room for its own arrows on the first screen.
 - The footer (`.ft`): the name, seven sections, five links; every other page is folded under "All pages".
-- The lamps left the front page; `lamps.ts` and `films.ts` stay for now, tested and unused.
+- The lamps are back since 30 Dec 2026, as the first row of the front page (see "Moving collages").
 
 # Composed pages (27 Dec 2026)
 
@@ -200,3 +200,35 @@ Principles only, nothing copied. Code: `src/editions/sheet.ts`, `src/sheet.css`,
 - The verdict is that large only for a check the editor signed as false.
 - The lead's columns come from the story (`getSheetText`), at most about 130 words. Without it the page uses the summary.
 - Tablet keeps the white and black sides; the phone is one column with the film running off the right edge.
+
+# Moving collages (30 Dec 2026)
+Owner: "Why did we break this layout, it was beautiful, let's go back to it." "Don't remove the name Lab." "Immersive Journalism and Open Desk are what
+sets us apart." "Very creative collages, moving, on every page." "Not only our own films." "The films as lamps can stand at the very top, like stories."
+"I don't want an AI paper that is empty text."
+
+**The front page, top to bottom:** films as lamps (tap one, it plays) → the pages that turn sideways, now stories drawn as collages with two films
+between them (`frontStage`) → the white page → the yellow page → *Immersive Journalism* → The Brief → the number → the Stack → *Open Desk* → your page,
+desks, map, back page → *Lab* → Canada, guides, letter. The composed page of 27 Dec stays on News and Canada, not here.
+
+**A scene** (`src/editions/collage.ts`, `src/collage.css`): one word as large as the page, one old picture cut out with a white edge and printed in dots,
+torn newsprint, flat colours. Pieces settle a few times a second (`steps()`), like paper moved by hand. It plays while it is in view, again when tapped,
+and stands finished for a reader who wants no motion. The newsprint is our own past summaries.
+
+| Where | Picture | Rights |
+|---|---|---|
+| News | Newspaper press, R. Hoe & Co., old print | public domain |
+| Canada | *Shooting the Rapids*, Frances Anne Hopkins, 1879 | public domain |
+| Immersive | RMS Titanic, F. G. O. Stuart, 10 April 1912 | public domain |
+| Open Desk | Imperial 55 typewriter | CC0 |
+| Watch | *The Horse in Motion*, Eadweard Muybridge, 1878, all eleven strides | public domain |
+| 1 million satellites | Earth, Apollo 17, NASA, 1972 | public domain |
+| AI-written complaints | figure from *Lawyer Going to Court*, Thomas Couture, about 1860 | public domain |
+| Checked, Lab, legs and wheels | drawn in code: a lens, glass letters, letters that walk | ours |
+
+- **An old picture is never passed off as a photo of the news.** It is cut out, printed in dots, and named in a small line with its year. No face is changed.
+  Check the licence on the picture's own Wikimedia Commons page before using a new one; share-alike licences (CC BY-SA) stay out.
+- **Every new story moves without anyone drawing it:** its number rolls on paper strips (`paperNumber`), or its headline is cut out word by word
+  (`paperWords`). Names, prices and numbers are the coral pieces. A scene for one story: draw it, then name it in `src/lib/scenes.ts`.
+- A picture belongs to its place: the horse is Watch, the ship is Immersive. Don't lend them out.
+- Only `transform`, `opacity` and `clip-path` move. A scene out of view is paused.
+

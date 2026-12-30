@@ -85,7 +85,7 @@ function RealityCheckPage() {
   return (
     <PageShell>
       <Folio title={fr ? "Vérifié" : "Checked"} page="/reality-check" note={fr ? "Nous jugeons l'affirmation, jamais la personne : aucun compte n'est nommé." : "We judge the claim, never the person: no account is named."} />
-      <Stage panels={claimPanels(REALITY_CHECK, locale)} title={pick(TITLE)} />
+      <Stage panels={[...(REALITY_CHECK[0] ? [{ kind: "collage" as const, scene: "checked" as const, headline: pick(REALITY_CHECK[0].title), href: `#${REALITY_CHECK[0].id}`, extra: { claim: pick(REALITY_CHECK[0].claim), verdict: pick(REALITY_CHECK[0].stamp ?? STAMP_SHORT[REALITY_CHECK[0].status]) } }] : []), ...claimPanels(REALITY_CHECK, locale)]} title={pick(TITLE)} />
       <Films films={films}>
         <div className="ed vc">
           {large && <Large e={large} />}

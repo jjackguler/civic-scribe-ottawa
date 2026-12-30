@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
+import { CollageBand } from "@/components/editions/Collage";
 import { Folio } from "@/components/editions/Section";
 import { AiUse } from "@/components/about/AiUse";
 import { Chapter, Chapters, Rules } from "@/components/about/Chapters";
@@ -53,7 +54,8 @@ function Standards() {
   const fr = locale === "fr";
   return (
     <PageShell>
-      <Folio title={fr ? "Notre méthode" : "How we work"}>
+      <CollageBand id="desk" low />
+      <Folio title="Open Desk" page="/standards">
         <ul className="dk">
           <li><a href="#ai">{fr ? "Notre usage de l'IA" : "How we use AI"}</a></li>
           <li><a href="#statuses">{fr ? "Les cinq résultats" : "The five results"}</a></li>

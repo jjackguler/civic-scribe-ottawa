@@ -36,10 +36,10 @@ function OriginalsPage() {
   const shelves = SHELVES.map(s => ({ s, films: own.filter(o => originalSection(o) === s.id).map(o => asFilm(o, locale)) })).filter(x => x.films.length), films = shelves.flatMap(x => x.films);
   return (
     <PageShell>
-      <Folio page="/originals" title={fr ? "À voir" : "Watch"} note={items.length ? undefined : fr ? "Les premiers films arrivent bientôt." : "The first films are on their way."}>
+      <Folio quiet page="/originals" title={fr ? "Vidéos" : "Watch"} note={items.length ? undefined : fr ? "Les premiers films arrivent bientôt." : "The first films are on their way."}>
         <ul className="dk">{shelves.map(({ s }) => <li key={s.id}><a href={`#${s.id}`}>{fr ? s.fr : s.en}</a></li>)}<li><a href="#our-film">{fr ? "Le journal" : "About the paper"}</a></li></ul>
       </Folio>
-      <Stage panels={filmStage(items, locale)} title="Films" />
+      <Stage panels={[{ kind: "collage", scene: "watch", headline: fr ? "Vidéos" : "Watch", href: "#our-film", extra: { posters: films.slice(0, 9).map(f => f.poster) } }, ...filmStage(items, locale)]} title="Films" />
       <Films films={films}>
         {shelves.map(({ s, films: row }, i) => {
           const from = films.indexOf(row[0]), name = fr ? s.fr : s.en, wall = i === 0 && row.length >= 9;

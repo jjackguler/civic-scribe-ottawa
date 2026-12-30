@@ -8,17 +8,24 @@
 import { filmPlayer, type Film } from "./player";
 import { pencilHtml, type Pencil } from "./pencil";
 import { typeHeight, typeHtml, type Fit } from "./type";
+import { paperNumber, paperWords, sceneHtml, SCENES, type Extra, type SceneId } from "./collage";
 
 export type { Film };
 export type Locale = "en" | "fr";
 /** The small print: who made it or announced it, and the way in. */
 type Small = { by: string; credit: string; href: string; more: string };
 export type FilmPanel = Small & { kind: "film"; film: Film };
-export type WordsPanel = Small & { kind: "words"; tone: "white" | "sun"; headline: string; dek: string; quote?: Pencil | null };
+/** `cut`: the headline as words cut out of the paper. */
+export type WordsPanel = Small & { kind: "words"; tone: "white" | "sun" | "sky"; headline: string; dek: string; quote?: Pencil | null; cut?: boolean };
+/** A story with a scene drawn for it, and a section that opens with its own (src/editions/collage.ts). */
+export type ScenePanel = Small & { kind: "scene"; scene: SceneId; headline: string; dek: string };
+export type CollagePanel = { kind: "collage"; scene: SceneId; headline: string; href: string; extra?: Extra };
+/** The story's own number on paper strips. */
+export type CountPanel = Small & { kind: "count"; big: string; small: string; headline: string };
 export type PicturePanel = Small & { kind: "picture"; shape: "tall" | "wide" | "photo"; headline: string; dek: string; image: { src: string; alt: string }; caption: string };
 /** A claim we checked. `out`: the editor signed it as false. */
 export type ClaimPanel = Small & { kind: "claim"; tone: "white" | "sun" | "black"; claim: string; verdict: string; out: boolean };
-export type Panel = FilmPanel | WordsPanel | PicturePanel | ClaimPanel;
+export type Panel = FilmPanel | WordsPanel | PicturePanel | ClaimPanel | ScenePanel | CollagePanel | CountPanel;
 
 const COPY = {
   en: { prev: "Previous", next: "Next", pause: "Stop turning", play: "Turn by itself", at: (i: number, n: number) => `${i} of ${n}`, go: (t: string) => `Go to: ${t}`, watch: "Watch", film: "Film", stage: "Pages, side by side", text: "Text and sources", broken: "This film did not load.", retry: "Open its page" },
@@ -35,6 +42,9 @@ export const titleOf = (p: Panel) => (p.kind === "film" ? p.film.title : p.kind 
 function panel(p: Panel, i: number, locale: Locale): string {
   const L = COPY[locale], open = (cls: string) => `<li class="sg-p ${cls}" data-i="${i}">`, first = i === 0;
   if (p.kind === "film") return `${open("is-film is-black")}<div class="sg-w"><p class="sg-e">${L.film}, ${esc(length(p.film.seconds))}</p><h2 class="sg-h${p.film.title.length > 34 ? " is-long" : ""}"><a href="${esc(p.film.href)}">${esc(p.film.title)}</a></h2>${small(p)}<a class="sg-go" href="${esc(p.film.href)}" data-film="${i}">${PLAY}<span>${L.watch}</span></a></div><a class="sg-f" href="${esc(p.film.href)}" data-film="${i}" tabindex="-1" aria-hidden="true"><img src="${esc(p.film.poster)}" alt="" width="1080" height="1920" ${first ? `fetchpriority="high"` : `loading="lazy"`} decoding="async" referrerpolicy="no-referrer"><i>${PLAY}</i></a></li>`;
+  if (p.kind === "collage") { const c = SCENES[p.scene].credit?.[locale]; return `${open("is-collage")}${sceneHtml(p.scene, locale, p.extra)}<h2 class="sr-only"><a href="${esc(p.href)}">${esc(p.headline)}</a></h2>${c ? `<p class="sg-c1 is-on-${SCENES[p.scene].tone}">${esc(c)}</p>` : ""}</li>`; }
+  if (p.kind === "scene") { const t = SCENES[p.scene].tone, c = SCENES[p.scene].credit?.[locale]; return `${open(`is-scene is-${t === "ink" ? "black" : t === "paper" ? "white" : t}`)}<div class="sg-w"><h2 class="sg-h${p.headline.length > 58 ? " is-long" : ""}"><a href="${esc(p.href)}">${esc(p.headline)}</a></h2><p class="sg-d">${esc(p.dek)}</p><p class="sg-s"><b>${esc(p.by)}</b> <span>${esc(p.credit)}</span> <a href="${esc(p.href)}">${esc(p.more)}</a>${c ? `<i>${esc(c)}</i>` : ""}</p></div>${sceneHtml(p.scene, locale)}</li>`; }
+  if (p.kind === "count") return `${open("is-count is-sky")}<div class="sg-w">${paperNumber(p.big)}<div><p class="sg-m">${esc(p.small)}</p><h2 class="sg-h"><a href="${esc(p.href)}">${esc(p.headline)}</a></h2></div>${small(p)}</div></li>`;
   if (p.kind === "claim") return `${open(`is-claim is-${p.tone}`)}<div class="sg-w"><p class="sg-c">${esc(p.claim)}</p><p class="sg-v"><span class="pk ${p.out ? "is-ring" : "is-line"}">${esc(p.verdict)}</span></p>${small(p)}</div></li>`;
   const link = (inside: string, cls = "cv-h", style = "") => `<h2 class="${cls}"${style}><a href="${esc(p.href)}">${inside}</a></h2>`;
   // A headline that fills the column, but never more than the page's height.
@@ -43,7 +53,7 @@ function panel(p: Panel, i: number, locale: Locale): string {
     const img = `<div class="sg-i"><img src="${esc(p.image.src)}" alt="${esc(p.image.alt)}" ${first ? `fetchpriority="high"` : `loading="lazy"`} decoding="async"></div>`;
     return `${open(`is-white is-${p.shape}${p.shape === "photo" ? "" : " is-object"}`)}${img}<div class="sg-w">${link(esc(p.headline), `sg-h${p.headline.length > 58 ? " is-long" : ""}`)}<div class="sg-k">${p.caption ? `<p class="sg-n">${esc(p.caption)}</p>` : ""}${p.shape === "wide" ? "" : `<p class="sg-d">${esc(p.dek)}</p>`}</div>${small(p)}</div></li>`;
   }
-  return `${open(`is-words is-${p.tone}`)}<div class="sg-w">${p.quote ? `${pencilHtml(p.quote)}${link(esc(p.headline), "sg-h is-under")}` : big(p.headline, { wide: 40, narrow: 96, plain: true })}${small(p)}</div></li>`;
+  return `${open(`is-words is-${p.tone}${p.cut && !p.quote ? " is-cut" : ""}`)}<div class="sg-w">${p.quote ? `${pencilHtml(p.quote)}${link(esc(p.headline), "sg-h is-under")}` : p.cut ? `<h2 class="pw-h"><a href="${esc(p.href)}">${paperWords(p.headline)}</a></h2>` : big(p.headline, { wide: 40, narrow: 96, plain: true })}${small(p)}</div></li>`;
 }
 
 /** `title`: what the row is, for a reader who cannot see it. */

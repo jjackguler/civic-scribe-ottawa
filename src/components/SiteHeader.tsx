@@ -19,7 +19,7 @@ type Item = MenuItem;
 const EARS: { to: string; img: string; name: Bi; line: Bi }[] = [
   { to: "/ideas", img: "kite", name: { en: "Ideas", fr: "Idées" }, line: HEADS.kite },
   { to: "/back-page", img: "cat", name: { en: "The back page", fr: "La dernière page" }, line: { en: "Draw it, and it walks across the headline", fr: "Dessinez, et ça marche sur le titre" } },
-  { to: "/immersive", img: "pad-crawlerway-south", name: { en: "Places", fr: "Lieux" }, line: { en: "Fly from the whole world to one launch pad", fr: "Du monde entier jusqu'à un pas de tir" } },
+  { to: "/immersive", img: "pad-crawlerway-south", name: { en: "Immersive Journalism", fr: "Journalisme immersif" }, line: { en: "Walk the deck of the Titanic, stand on the launch pad", fr: "Marchez sur le pont du Titanic, montez sur le pas de tir" } },
 ];
 
 export function SiteHeader() {

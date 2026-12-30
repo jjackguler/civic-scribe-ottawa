@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useRef, type ReactNode } from "react";
 import { PageShell } from "@/components/PageShell";
+import { CollageBand } from "@/components/editions/Collage";
 import { Turn } from "@/components/editions/Section";
 import { usePens } from "@/components/editions/Islands";
 import { BOOKS } from "@/lib/books";
@@ -48,6 +49,7 @@ function IdeasPage() {
   usePens(ref, { id: "the-new-cave", title: fr ? "Idées" : "Ideas", select: "p.ex" });
   return (
     <PageShell>
+      <CollageBand id="ideas" low />
       <div className="ed" ref={ref}>
         <article className="i1">
           <div className="w"><div><Excerpt k="bar" h="h1" /></div></div>

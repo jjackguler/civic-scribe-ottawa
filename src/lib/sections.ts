@@ -1,5 +1,6 @@
 /**
- * The seven sections (chosen by the owner, 24 Dec 2026). One short name each on the bar; every
+ * The eight sections (the owner, 24 Dec 2026; Lab, Immersive and Open Desk under their own names since 30 Dec 2026:
+ * "they are what sets us apart"). One short name each on the bar; every
  * page of the site sits under one of them in the full menu. "About" is only in the menu.
  */
 import type { Bi } from "./i18n";
@@ -34,9 +35,6 @@ export const SECTIONS: Section[] = [
     id: "checked", to: "/reality-check", label: { en: "Checked", fr: "Vérifié" },
     items: [
       ...(REALITY_CHECK.length ? [{ label: { en: "Viral Check: what's true", fr: "Vérif virale : le vrai du faux" }, to: "/reality-check" }] : []),
-      ...(LEDGER.length ? [{ label: SITE.openDesk.ledger, to: "/ledger" }] : []),
-      { label: { en: "How we work: the Open Desk method", fr: "Notre méthode : Open Desk" }, to: "/standards" },
-      { label: { en: "Corrections", fr: "Corrections" }, to: "/corrections" },
     ],
   },
   {
@@ -50,7 +48,21 @@ export const SECTIONS: Section[] = [
     ],
   },
   {
-    id: "places", to: "/immersive", label: { en: "Places", fr: "Lieux" },
+    id: "lab", to: "/labs", label: { en: "Lab", fr: "Labo" },
+    items: [
+      { label: { en: "AI Labs", fr: "Les labos d'IA" }, to: "/labs" },
+      { label: { en: "The back page: crossword and cartoon", fr: "La dernière page : mots croisés et dessin" }, to: "/back-page" },
+      { label: { en: "Young Lab", fr: "Labo jeunesse" }, to: "/labs/young" },
+      { label: { en: "Today's quiz", fr: "Le quiz du jour" }, to: "/quiz" },
+      { label: { en: "Beginner guides", fr: "Guides pour débuter" }, to: "/learn" },
+      { label: { en: "Glossary", fr: "Glossaire" }, to: "/glossary" },
+      { label: { en: "Tools worth trying", fr: "Outils à essayer" }, to: "/tools" },
+      { label: { en: "Made with AI", fr: "Fait avec l'IA" }, to: "/showcase" },
+      { label: { en: "Ask the Keeper", fr: "Demandez au Gardien" }, to: "/ask" },
+    ],
+  },
+  {
+    id: "immersive", to: "/immersive", label: { en: "Immersive", fr: "Immersif" },
     items: [
       { label: { en: "Fly into the story", fr: "Entrer dans la nouvelle" }, to: "/immersive" },
       { label: { en: "Chernobyl, 1986", fr: "Tchernobyl, 1986" }, to: "/immersive/chernobyl-1986" },
@@ -60,24 +72,18 @@ export const SECTIONS: Section[] = [
     ],
   },
   {
-    id: "watch", to: "/originals", label: { en: "Watch", fr: "À voir" },
+    id: "desk", to: "/standards", label: { en: "Open Desk", fr: "Open Desk" },
     items: [
-      { label: { en: "Films and explainers", fr: "Films et explicatifs" }, to: "/originals" },
-      { label: { en: "Archive: The Sir Jack Files", fr: "Archives : The Sir Jack Files" }, to: "/sir-jack" },
+      { label: { en: "How a claim is checked, step by step", fr: "Comment une affirmation est vérifiée" }, to: "/standards" },
+      ...(LEDGER.length ? [{ label: SITE.openDesk.ledger, to: "/ledger" }] : []),
+      { label: { en: "Corrections", fr: "Corrections" }, to: "/corrections" },
     ],
   },
   {
-    id: "try", to: "/labs", label: { en: "Try it", fr: "À essayer" },
+    id: "watch", to: "/originals", label: { en: "Watch", fr: "Vidéos" },
     items: [
-      { label: { en: "The back page: crossword and cartoon", fr: "La dernière page : mots croisés et dessin" }, to: "/back-page" },
-      { label: { en: "AI Labs", fr: "Les labos d'IA" }, to: "/labs" },
-      { label: { en: "Young Lab", fr: "Labo jeunesse" }, to: "/labs/young" },
-      { label: { en: "Today's quiz", fr: "Le quiz du jour" }, to: "/quiz" },
-      { label: { en: "Beginner guides", fr: "Guides pour débuter" }, to: "/learn" },
-      { label: { en: "Glossary", fr: "Glossaire" }, to: "/glossary" },
-      { label: { en: "Tools worth trying", fr: "Outils à essayer" }, to: "/tools" },
-      { label: { en: "Made with AI", fr: "Fait avec l'IA" }, to: "/showcase" },
-      { label: { en: "Ask the Keeper", fr: "Demandez au Gardien" }, to: "/ask" },
+      { label: { en: "Films and explainers", fr: "Films et explicatifs" }, to: "/originals" },
+      { label: { en: "Archive: The Sir Jack Files", fr: "Archives : The Sir Jack Files" }, to: "/sir-jack" },
     ],
   },
 ];
@@ -94,7 +100,7 @@ export const ABOUT: Section = {
 };
 
 /** Pages that belong to a section without a menu line of their own. */
-const ALSO: Record<string, string> = { "/article": "news", "/story": "news", "/video": "watch", "/books": "ideas", "/guides": "try", "/quiz": "try" };
+const ALSO: Record<string, string> = { "/article": "news", "/story": "news", "/video": "watch", "/books": "ideas", "/guides": "lab", "/quiz": "lab" };
 
 /** The section a page belongs to: the longest matching address wins. */
 export function sectionOf(path: string): string | null {

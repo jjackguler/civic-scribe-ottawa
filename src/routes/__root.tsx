@@ -17,6 +17,7 @@ import paperCss from "../paper.css?url";
 import pencilCss from "../pencil.css?url";
 import stageCss from "../stage.css?url";
 import sheetCss from "../sheet.css?url";
+import collageCss from "../collage.css?url";
 import inkFont from "../fonts/ink.woff2?url";
 import { SITE } from "@/lib/site";
 import { ADSENSE_CLIENT } from "@/lib/ads";
@@ -37,7 +38,7 @@ function NotFoundComponent() {
     ["/news", "Latest AI news", "Dernières nouvelles en IA"],
     ["/glossary", "AI glossary", "Glossaire de l'IA"],
     ["/guides", "Guides", "Guides"],
-    ["/labs", "Try it: AI Labs", "À essayer : les labos d'IA"],
+    ["/labs", "Lab", "Labo"],
     ["/search", "Search", "Rechercher"],
   ];
   return (
@@ -106,6 +107,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: pencilCss },
       { rel: "stylesheet", href: stageCss },
       { rel: "stylesheet", href: sheetCss },
+      { rel: "stylesheet", href: collageCss },
       { rel: "manifest", href: "/manifest.webmanifest" },
       { rel: "icon", href: "/favicon.svg?v=ai-cells", type: "image/svg+xml" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png?v=ai-cells", sizes: "180x180" },
