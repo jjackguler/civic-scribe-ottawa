@@ -7,7 +7,7 @@
 import { linesFrom, markIn, quoteFrom } from "./quote";
 import assert from "node:assert/strict";
 import { killedIds, slugify, uniqueSlug, isKilled } from "../../src/lib/newsroom-types";
-import { factGuard, overlapProblems, OWN_REPORTING } from "./guard";
+import { HYPE, factGuard, overlapProblems, OWN_REPORTING } from "./guard";
 import { DESK_IDS, deskOf, deskOfOriginal, deskOfSummary, deskOfTopic, legacySectionDesk } from "../../src/lib/desks";
 import { originalSection } from "../../src/lib/originals-types";
 import { mergeRewrite, shapeDraft, unwrapDraft, type Draft } from "./shape";
@@ -24,7 +24,7 @@ import { toRaw } from "./shape";
 import { DEFAULT_DIRECTIVES, parseDirectives, directivesPrompt, matchesTopic, bannedBy, targetRoom, torontoClock, loadDirectives } from "./directives";
 import { ADVISORY, pickBrief, pickEvents, PROMO, researchable, sameRelease, splitForReporting } from "./pick";
 import { parseJson } from "./models";
-import { citedPassages, isPrimary, NOT_AN_EVENT, passagesToStories, primaryPages, researchEvent, SEARCH_USD } from "./research";
+import { citedPassages, hasPaperTrail, isPrimary, NOT_AN_EVENT, passagesToStories, primaryPages, researchEvent, SEARCH_USD } from "./research";
 import { enrichOfficial, extractText, officialCandidates, onOwnSite, robotsAllows } from "./fulltext";
 import type { DispatchSource } from "../../src/lib/dispatch-types";
 import type { Story } from "../../src/lib/news-engine";
@@ -68,6 +68,10 @@ test("sentence-initial connective adverbs pass, but new names and numbers still 
   assert.deepEqual(factGuard(["Alongside Toronto, Northwind cited 99 people."], SRC), ["99", "Toronto"]);
   assert.deepEqual(factGuard(["Northwind met Alongside."], SRC), ["Alongside"]);
   assert.deepEqual(factGuard(["Residents say Aurora-2 is open."], SRC), ["Residents"]);
+});
+test("\"breaking\" is hype as a label, not as a verb (27 Dec 2026: a story about breaking encryption was turned down)", () => {
+  for (const t of ["breaking encryption", "without breaking the site", "a tool for breaking codes", "jailbreaking"]) assert.ok(!HYPE.test(t), t);
+  for (const t of ["Breaking news from Ottawa", "Breaking: a new model", "a record-breaking round", "ground-breaking work", "a shocking result"]) assert.ok(HYPE.test(t), t);
 });
 test("ordinary openers, AI- compounds and country adjectives pass; spoken attributions still fail", () => {
   assert.deepEqual(factGuard(["Additionally, Aurora-2 runs on a laptop [s1]. Currently, the model is open [s1]. Developers can run it on one GPU [s1]."], SRC), []);
@@ -675,6 +679,11 @@ test("aggregators and social media are never named as sources; lists and reviews
   assert.ok(NOT_AN_EVENT.test("The AI graveyard: a running list of projects that didn't make it"));
   assert.ok(NOT_AN_EVENT.test("The Sony Aibo was a robot revolution dressed like a dog"));
   assert.ok(!NOT_AN_EVENT.test("Telus pulls out of two planned Vancouver AI data centres"));
+  // 27 Dec 2026: the six looks of the day went to these; the ones with a document behind them go first now.
+  for (const t of ["It’s Official. I’m a Widget Guy Now", "Vibe Printing Is the Future of Manufacturing", "2026 was the year AI pace-quitting became a thing"]) assert.ok(NOT_AN_EVENT.test(t), t);
+  for (const t of ["OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem", "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"]) assert.ok(!NOT_AN_EVENT.test(t), t);
+  for (const t of ["OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem", '"Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts', "Meta ordered by a court to stop selling smart glasses"]) assert.ok(hasPaperTrail(t), t);
+  for (const t of ["AI models think GPT-6.2 Astra is hilarious, humans don't", "« Neuralese », le langage d’IA qui inquiète les experts"]) assert.ok(!hasPaperTrail(t), t);
 });
 test("a thin event becomes writable with web research, and is marked as researched", () => {
   const lead = story({ id: "r1", region: "canada", source: "Lakeshore Tribune", title: "Northwind opens a Montreal research lab", summary: "Northwind opened a lab." });

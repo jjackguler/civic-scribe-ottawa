@@ -32,7 +32,15 @@ export const BLOCKED = ["news.google.com", "msn.com", "yahoo.com", "flipboard.co
   "factioz.com", "pivotnews.ai", "deniz.in", "whistlebuzz.com", "superpowerdaily.com", "jingletree.com", "opentools.ai", "letsdatascience.com", "cryptobriefing.com", "magica.com", "wisevoter.com",
   "blogspot.com", "headtopics.com", "newsbreak.com", "ground.news", "inkl.com", "biztoc.com"];
 /** Features, lists and reviews are not events: researching them finds nothing to report. */
-export const NOT_AN_EVENT = /\b(running list|list of|how to|hands-on|review|opinion|podcast|newsletter|explained|everything we know|what to know|deep dive|interview|was a|best \w+ of)\b/i;
+export const NOT_AN_EVENT = /\b(running list|list of|how to|hands-on|review|opinion|podcast|newsletter|explained|everything we know|what to know|deep dive|interview|was a|best \w+ of|i['’]?m (?:a|an|the|now|not)|i am|i['’]ve|why i|is the future of|was the year)\b/i;
+/**
+ * A headline that points to a document: a study or paper, a ruling or bill, or a lab we follow doing something. With six
+ * looks a day, these go first (on 27 Dec 2026 three of the six went to an essay on widgets, one on jokes and one on fears).
+ */
+const PAPER_TRAIL = /\b(study|studies|researchers?|paper|report|benchmark|regulator|court|ruling|bill|law|minister|étude|chercheurs?|rapport|tribunal|projet de loi|ministre)\b/i;
+const PARTY_ACTS = /\b(says|launch\w*|releases?|released|unveils?|announces?|introduces?|opens?|signs?|acquires?|buys?|publishes|claims|lance|annonce|dévoile|publie)\b/i;
+const LABS = new RegExp(`\\b(${[...new Set(NEWS_SOURCES.filter(s => s.kind === "lab" && !s.wire).map(s => s.name.split(" ")[0]))].filter(n => n.length >= 4).map(n => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})\\b`, "i");
+export const hasPaperTrail = (title: string): boolean => PAPER_TRAIL.test(title) || (LABS.test(title) && PARTY_ACTS.test(title));
 const RESEARCH_COOLDOWN_MS = 72 * 3600_000;
 
 export type Cited = { url: string; title: string; text: string };
