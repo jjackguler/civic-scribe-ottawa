@@ -1,6 +1,105 @@
 {
-  "updatedAt": "2026-12-29T18:14:51.710Z",
+  "updatedAt": "2026-12-30T00:16:43.178Z",
   "items": [
+    {
+      "id": "37yx00",
+      "slug": {
+        "en": "google-2026-year-end-ai-announcements",
+        "fr": "google-bilan-2026-annonces-ia"
+      },
+      "createdAt": "2026-12-30T00:16:43.177Z",
+      "updatedAt": "2026-12-30T00:16:43.177Z",
+      "topic": "agents",
+      "format": "timeline",
+      "outlets": [
+        "Google AI"
+      ],
+      "times": [
+        "2026-12-29T15:00:00.000Z"
+      ],
+      "storyIds": [
+        "37yx00"
+      ],
+      "official": true,
+      "cover": {
+        "color": "signal",
+        "motif": "dots",
+        "en": {
+          "kicker": "Year in review",
+          "big": "60",
+          "small": "announcements Google AI made in 2026"
+        },
+        "fr": {
+          "kicker": "Bilan de l'année",
+          "big": "60",
+          "small": "annonces de Google AI publiées en 2026"
+        }
+      },
+      "words": 275,
+      "en": {
+        "headline": "Google recaps 2026 with 60 announcements, from Gemini 3.1 Pro to new Titanium and Helium models",
+        "dek": "In a year-end post, Google says January brought Gemini features to Gmail and December closed with two new Gemini models, Titanium and Helium. The post lists items month by month.",
+        "news": "Google AI published a year-end roundup of 60 announcements from 2026, covering Gemini models, Gmail, Chrome, Maps and Workspace, and ending with the Titanium and Helium models.",
+        "matters": "The post is a summary of what Google says it released in 2026. It gives no details on how any product affects users, prices or availability in Canada."
+      },
+      "fr": {
+        "headline": "Google fait le bilan de 2026 en 60 annonces, de Gemini 3.1 Pro aux modèles Titanium et Helium",
+        "dek": "Dans un article de fin d'année, Google affirme que janvier a apporté des fonctions Gemini à Gmail et que décembre s'est conclu avec deux nouveaux modèles Gemini, Titanium et Helium. L'article présente les nouveautés mois par mois.",
+        "news": "Google AI a publié un bilan de 60 annonces de 2026, qui touchent les modèles Gemini, Gmail, Chrome, Maps et Workspace, et se termine avec les modèles Titanium et Helium.",
+        "matters": "L'article est un résumé de ce que Google dit avoir lancé en 2026. Il ne précise ni l'effet des produits sur les utilisateurs, ni les prix, ni la disponibilité au Canada."
+      }
+    },
+    {
+      "id": "nuhvic",
+      "slug": {
+        "en": "microsoft-ai-coding-agents-review-advice",
+        "fr": "microsoft-agents-ia-conseils-revision"
+      },
+      "createdAt": "2026-12-30T00:16:00.064Z",
+      "updatedAt": "2026-12-30T00:16:00.064Z",
+      "topic": "agents",
+      "format": "explainer",
+      "outlets": [
+        "Microsoft",
+        "The Decoder"
+      ],
+      "times": [
+        "2026-12-28T19:51:28.000Z",
+        "2026-12-29T10:16:13.000Z"
+      ],
+      "storyIds": [
+        "nuhvic",
+        "uakmqv"
+      ],
+      "official": false,
+      "cover": {
+        "color": "night",
+        "motif": "waves",
+        "en": {
+          "kicker": "Coding agents",
+          "big": "Two",
+          "small": "opposite review comments, both accepted by the agent"
+        },
+        "fr": {
+          "kicker": "Agents de programmation",
+          "big": "Deux",
+          "small": "commentaires opposés, tous deux acceptés par l'agent"
+        }
+      },
+      "words": 288,
+      "en": {
+        "headline": "Microsoft researchers test whether AI coding agents can reject needless review advice",
+        "dek": "Microsoft says it planted two conflicting review comments on a C# pull request and its coding agent accepted both. Microsoft says it ran two small experiments on the problem.",
+        "news": "Microsoft researchers say a coding agent accepted two opposite review comments, wasting effort, and they ran two experiments on whether agents can judge advice.",
+        "matters": "Microsoft's account says software built by teams of agents can look busy while improving nothing, so counting replies or commits may not show real progress. The sources do not describe any direct effect on users."
+      },
+      "fr": {
+        "headline": "Microsoft teste si ses agents de programmation par IA savent refuser des conseils inutiles",
+        "dek": "Microsoft dit avoir glissé deux commentaires de révision contradictoires dans une demande de fusion en C#, et son agent de programmation a accepté les deux. L'entreprise dit avoir mené deux petites expériences sur ce problème.",
+        "news": "Des chercheurs de Microsoft disent qu'un agent de programmation a accepté deux commentaires de révision opposés, ce qui a gaspillé des efforts, et qu'ils ont mené deux expériences pour savoir si les agents savent juger les conseils.",
+        "matters": "Microsoft affirme qu'un agent qui approuve tout peut produire des commentaires, des validations de code et des tableaux de bord au vert sans que le logiciel s'améliore. Compter les réponses ou les validations ne suffit donc peut-être pas à mesurer le vrai progrès."
+      }
+    },
     {
       "id": "3dhf8f",
       "slug": {

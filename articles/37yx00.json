@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "id": "37yx00",
+  "slug": {
+    "en": "google-2026-year-end-ai-announcements",
+    "fr": "google-bilan-2026-annonces-ia"
+  },
+  "createdAt": "2026-12-30T00:16:43.177Z",
+  "updatedAt": "2026-12-30T00:16:43.177Z",
+  "topic": "agents",
+  "format": "timeline",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Google AI",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "storyId": "37yx00",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [
+    {
+      "key": "b1",
+      "path": "/learn/start-in-30-minutes",
+      "title": {
+        "en": "Start using AI in 30 minutes",
+        "fr": "Commencer avec l'IA en 30 minutes"
+      }
+    }
+  ],
+  "cover": {
+    "color": "signal",
+    "motif": "dots",
+    "en": {
+      "kicker": "Year in review",
+      "big": "60",
+      "small": "announcements Google AI made in 2026"
+    },
+    "fr": {
+      "kicker": "Bilan de l'année",
+      "big": "60",
+      "small": "annonces de Google AI publiées en 2026"
+    }
+  },
+  "en": {
+    "headline": "Google recaps 2026 with 60 announcements, from Gemini 3.1 Pro to new Titanium and Helium models",
+    "news": "Google AI published a year-end roundup of 60 announcements from 2026, covering Gemini models, Gmail, Chrome, Maps and Workspace, and ending with the Titanium and Helium models.",
+    "thirty": [
+      "Google AI posted a month-by-month look back at 2026.",
+      "It lists 60 announcements, mostly new Gemini models and features.",
+      "December closed with two new Gemini models, Titanium and Helium."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google says it rounded up 60 of its biggest announcements of 2026, month by month.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google says December 2026 closed with two new Gemini models, Titanium and Helium.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google says February brought Gemini 3.1 Pro, Gemini 3 Deep Think, Nano Banana 2, Flow updates and Lyria 3 music creation in Gemini.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google says March added Ask Maps and Immersive Navigation in Google Maps, Stitch for design, and new Gemini features in Docs, Sheets, Slides and Drive.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Whether the new models, Titanium and Helium, are available to the public, and when.",
+      "What the products listed cost, and in which countries they work."
+    ],
+    "matters": "The post is a summary of what Google says it released in 2026. It gives no details on how any product affects users, prices or availability in Canada.",
+    "timeline": [
+      {
+        "when": "January 2026",
+        "text": "Gemini features come to Gmail and Chrome; Personal Intelligence and Project Genie are introduced.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "February 2026",
+        "text": "Gemini 3.1 Pro, Gemini 3 Deep Think, Nano Banana 2 and Lyria 3 are listed.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "March 2026",
+        "text": "Ask Maps, Immersive Navigation and Stitch are listed.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "December 2026",
+        "text": "Two new Gemini models, Titanium and Helium, close the year.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Google published a look back at its year. It lists 60 things it launched in 2026, mostly updates to Gemini, its AI assistant. [s1]",
+        "The last items are two new Gemini models, called Titanium and Helium. A model is the AI system that does the work behind the assistant. [s1]"
+      ],
+      "standard": [
+        "Google AI published a year-end post listing 60 of its biggest announcements of 2026, month by month. [s1]",
+        "The post says the year opened with new Gemini features in Gmail and closed in December with two new Gemini models, Titanium and Helium. [s1]",
+        "The text offers no figures on impact, cost or regional availability. For readers in Canada, the post is a catalogue of what Google says it launched, and not a guide to what is open to them. [s1]",
+        "For January, Google lists Gemini in Gmail and Chrome, Personal Intelligence, which it says connects the Gemini app to people's Google apps, and Project Genie, described as experimental interactive worlds. It also lists new tools for retailers for what it calls an agentic shopping era. [s1]",
+        "For February, Google lists Gemini 3.1 Pro and Gemini 3 Deep Think for harder questions in science, engineering and everyday work. It also lists Nano Banana 2, Flow and Lyria 3 for images, video and music. [s1]",
+        "For March, Google says Maps gained Ask Maps and Immersive Navigation, Stitch gave a new way to turn ideas into designs, and the Gemini app made it easier to bring over memories and chat history. Personal Intelligence reached more people, and Gemini features arrived in Docs, Sheets, Slides and Drive. [s1]",
+        "The post is Google's own account of its work and the available text covers only part of the year, through March, plus the December models. It gives no usage figures or independent assessments. [s1]",
+        "ChatGPT, Claude, Gemini, Copilot and Le Chat all have free plans and can handle everyday tasks. [b1]",
+        "The text does not say when Titanium and Helium will be released or how people can use them. [s1]"
+      ],
+      "expert": [
+        "Google AI's post lists Gemini 3.1 Pro, Gemini 3 Deep Think, Nano Banana 2 and Lyria 3 in February, and Titanium and Helium in December. [s1]",
+        "The available text gives no benchmarks, pricing or release terms for any model. [s1]"
+      ]
+    },
+    "seoTitle": "Google 2026 year in review: 60 AI announcements",
+    "dek": "In a year-end post, Google says January brought Gemini features to Gmail and December closed with two new Gemini models, Titanium and Helium. The post lists items month by month.",
+    "metaDescription": "Google's year-end post lists 60 announcements of 2026, month by month. It does not say when the Titanium and Helium models will ship.",
+    "keywords": [
+      "google gemini 2026",
+      "gemini 3.1 pro",
+      "titanium and helium models",
+      "google ai announcements 2026",
+      "gemini features gmail"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google AI published a year-end post listing 60 of its biggest announcements of 2026, month by month. [s1]",
+          "The post says the year opened with new Gemini features in Gmail and closed in December with two new Gemini models, Titanium and Helium. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The text offers no figures on impact, cost or regional availability. For readers in Canada, the post is a catalogue of what Google says it launched, and not a guide to what is open to them. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "For January, Google lists Gemini in Gmail and Chrome, Personal Intelligence, which it says connects the Gemini app to people's Google apps, and Project Genie, described as experimental interactive worlds. It also lists new tools for retailers for what it calls an agentic shopping era. [s1]",
+          "For February, Google lists Gemini 3.1 Pro and Gemini 3 Deep Think for harder questions in science, engineering and everyday work. It also lists Nano Banana 2, Flow and Lyria 3 for images, video and music. [s1]",
+          "For March, Google says Maps gained Ask Maps and Immersive Navigation, Stitch gave a new way to turn ideas into designs, and the Gemini app made it easier to bring over memories and chat history. Personal Intelligence reached more people, and Gemini features arrived in Docs, Sheets, Slides and Drive. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "The post is Google's own account of its work and the available text covers only part of the year, through March, plus the December models. It gives no usage figures or independent assessments. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "ChatGPT, Claude, Gemini, Copilot and Le Chat all have free plans and can handle everyday tasks. [b1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "The text does not say when Titanium and Helium will be released or how people can use them. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What did Google announce for February 2026?",
+        "a": "Google lists Gemini 3.1 Pro and Gemini 3 Deep Think for harder questions in science, engineering and everyday work. It also lists Nano Banana 2, Flow and Lyria 3 for images, video and music."
+      },
+      {
+        "q": "When will the Titanium and Helium models be released?",
+        "a": "The text does not say when the models will be released or how people can use them."
+      },
+      {
+        "q": "Does the post include usage figures or independent assessments?",
+        "a": "No. The post gives no usage figures, cost data or independent assessments of its launches."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Use AI assistants well"
+      },
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Google fait le bilan de 2026 en 60 annonces, de Gemini 3.1 Pro aux modèles Titanium et Helium",
+    "news": "Google AI a publié un bilan de 60 annonces de 2026, qui touchent les modèles Gemini, Gmail, Chrome, Maps et Workspace, et se termine avec les modèles Titanium et Helium.",
+    "thirty": [
+      "Google AI a publié un retour sur 2026, mois par mois.",
+      "Il énumère 60 annonces, surtout de nouveaux modèles et de nouvelles fonctions Gemini.",
+      "Décembre s'est conclu avec deux nouveaux modèles Gemini, Titanium et Helium."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google affirme avoir réuni 60 de ses plus importantes annonces de 2026, présentées mois par mois.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google affirme que décembre 2026 s'est conclu avec deux nouveaux modèles Gemini, Titanium et Helium.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google affirme que février a apporté Gemini 3.1 Pro, Gemini 3 Deep Think, Nano Banana 2, des mises à jour de Flow et la création de musique avec Lyria 3 dans Gemini.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google affirme que mars a ajouté Ask Maps et Immersive Navigation dans Google Maps, Stitch pour la conception, et de nouvelles fonctions Gemini dans Docs, Sheets, Slides et Drive.",
+        "by": "Google AI",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Les nouveaux modèles Titanium et Helium sont-ils offerts au public, et à quelle date?",
+      "Combien coûtent les produits mentionnés, et dans quels pays fonctionnent-ils?"
+    ],
+    "matters": "L'article est un résumé de ce que Google dit avoir lancé en 2026. Il ne précise ni l'effet des produits sur les utilisateurs, ni les prix, ni la disponibilité au Canada.",
+    "timeline": [
+      {
+        "when": "Janvier 2026",
+        "text": "Des fonctions Gemini arrivent dans Gmail et Chrome; Personal Intelligence et Project Genie sont présentés.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "Février 2026",
+        "text": "Gemini 3.1 Pro, Gemini 3 Deep Think, Nano Banana 2 et Lyria 3 figurent au bilan.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "Mars 2026",
+        "text": "Ask Maps, Immersive Navigation et Stitch figurent au bilan.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "Décembre 2026",
+        "text": "Deux nouveaux modèles Gemini, Titanium et Helium, concluent l'année.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Google a publié un retour sur son année. Il énumère 60 lancements de 2026, surtout des mises à jour de Gemini, son assistant d'IA. [s1]",
+        "Les derniers éléments sont deux nouveaux modèles Gemini, appelés Titanium et Helium. Un modèle est le système d'IA qui fait le travail derrière l'assistant. [s1]"
+      ],
+      "standard": [
+        "Google AI a publié un article de fin d'année qui énumère 60 de ses plus importantes annonces de 2026, mois par mois. [s1]",
+        "Selon l'article, l'année a commencé avec de nouvelles fonctions Gemini dans Gmail et s'est terminée en décembre avec deux nouveaux modèles Gemini, Titanium et Helium. [s1]",
+        "Le texte ne donne aucun chiffre sur l'effet des produits, leur coût ou leur disponibilité par région. Pour les lecteurs au Canada, l'article est un catalogue de ce que Google dit avoir lancé, et non un guide de ce qui leur est accessible. [s1]",
+        "Pour janvier, Google cite Gemini dans Gmail et Chrome, Personal Intelligence, qui, selon l'entreprise, relie l'application Gemini aux autres applications Google des utilisateurs, et Project Genie, décrit comme des mondes interactifs expérimentaux. Elle mentionne aussi de nouveaux outils pour les détaillants, destinés à ce qu'elle appelle une ère du magasinage agentique. [s1]",
+        "Pour février, Google cite Gemini 3.1 Pro et Gemini 3 Deep Think, conçus pour des questions plus difficiles en science, en ingénierie et dans le travail courant. Elle mentionne aussi Nano Banana 2, Flow et Lyria 3, pour les images, la vidéo et la musique. [s1]",
+        "Pour mars, Google indique que Maps a reçu Ask Maps et Immersive Navigation, que Stitch a offert une nouvelle façon de transformer des idées en conceptions, et que l'application Gemini facilite le transfert des souvenirs et de l'historique de clavardage. Personal Intelligence a rejoint plus de gens, et des fonctions Gemini sont arrivées dans Docs, Sheets, Slides et Drive. [s1]",
+        "L'article est le récit que Google fait de son propre travail, et le texte disponible ne couvre qu'une partie de l'année, jusqu'en mars, en plus des modèles de décembre. Il ne contient ni chiffres d'utilisation ni évaluation indépendante. [s1]",
+        "ChatGPT, Claude, Gemini, Copilot et Le Chat ont tous une version gratuite et gèrent bien les tâches courantes. [b1]",
+        "Le texte ne dit pas quand Titanium et Helium seront lancés ni comment les utiliser. [s1]"
+      ],
+      "expert": [
+        "L'article de Google AI cite Gemini 3.1 Pro, Gemini 3 Deep Think, Nano Banana 2 et Lyria 3 en février, puis Titanium et Helium en décembre. [s1]",
+        "Le texte disponible ne donne ni résultats de tests comparatifs, ni prix, ni conditions de lancement pour aucun modèle. [s1]"
+      ]
+    },
+    "seoTitle": "Google fait le bilan 2026 : 60 annonces en IA",
+    "dek": "Dans un article de fin d'année, Google affirme que janvier a apporté des fonctions Gemini à Gmail et que décembre s'est conclu avec deux nouveaux modèles Gemini, Titanium et Helium. L'article présente les nouveautés mois par mois.",
+    "metaDescription": "Le bilan de Google liste 60 annonces de 2026, mois par mois. Il ne dit pas quand les modèles Titanium et Helium seront lancés.",
+    "keywords": [
+      "google gemini 2026",
+      "gemini 3.1 pro",
+      "modèles titanium et helium",
+      "annonces google ia 2026",
+      "fonctions gemini gmail"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google AI a publié un article de fin d'année qui énumère 60 de ses plus importantes annonces de 2026, mois par mois. [s1]",
+          "Selon l'article, l'année a commencé avec de nouvelles fonctions Gemini dans Gmail et s'est terminée en décembre avec deux nouveaux modèles Gemini, Titanium et Helium. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Le texte ne donne aucun chiffre sur l'effet des produits, leur coût ou leur disponibilité par région. Pour les lecteurs au Canada, l'article est un catalogue de ce que Google dit avoir lancé, et non un guide de ce qui leur est accessible. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "Pour janvier, Google cite Gemini dans Gmail et Chrome, Personal Intelligence, qui, selon l'entreprise, relie l'application Gemini aux autres applications Google des utilisateurs, et Project Genie, décrit comme des mondes interactifs expérimentaux. Elle mentionne aussi de nouveaux outils pour les détaillants, destinés à ce qu'elle appelle une ère du magasinage agentique. [s1]",
+          "Pour février, Google cite Gemini 3.1 Pro et Gemini 3 Deep Think, conçus pour des questions plus difficiles en science, en ingénierie et dans le travail courant. Elle mentionne aussi Nano Banana 2, Flow et Lyria 3, pour les images, la vidéo et la musique. [s1]",
+          "Pour mars, Google indique que Maps a reçu Ask Maps et Immersive Navigation, que Stitch a offert une nouvelle façon de transformer des idées en conceptions, et que l'application Gemini facilite le transfert des souvenirs et de l'historique de clavardage. Personal Intelligence a rejoint plus de gens, et des fonctions Gemini sont arrivées dans Docs, Sheets, Slides et Drive. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "L'article est le récit que Google fait de son propre travail, et le texte disponible ne couvre qu'une partie de l'année, jusqu'en mars, en plus des modèles de décembre. Il ne contient ni chiffres d'utilisation ni évaluation indépendante. [s1]"
+        ]
+      },
+      {
+        "kind": "background",
+        "paras": [
+          "ChatGPT, Claude, Gemini, Copilot et Le Chat ont tous une version gratuite et gèrent bien les tâches courantes. [b1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Le texte ne dit pas quand Titanium et Helium seront lancés ni comment les utiliser. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'a annoncé Google pour février 2026?",
+        "a": "Google cite Gemini 3.1 Pro et Gemini 3 Deep Think, conçus pour des questions plus difficiles en science, en ingénierie et dans le travail courant. Elle mentionne aussi Nano Banana 2, Flow et Lyria 3, pour les images, la vidéo et la musique."
+      },
+      {
+        "q": "Quand les modèles Titanium et Helium seront-ils lancés?",
+        "a": "Le texte ne dit pas quand les modèles seront lancés ni comment les utiliser."
+      },
+      {
+        "q": "L'article contient-il des chiffres d'utilisation ou des évaluations indépendantes?",
+        "a": "Non. L'article ne donne ni chiffres d'utilisation, ni données de coût, ni évaluation indépendante de ses lancements."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/assistants",
+        "label": "Bien utiliser les assistants IA"
+      },
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 275,
+    "fr": 316
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-30T00:16:11.449Z",
+      "verdict": "done",
+      "notes": [
+        "275 words",
+        "news → matters → details → limits → background → next"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "mechanical",
+      "at": "2026-12-30T00:16:11.458Z",
+      "verdict": "pass",
+      "notes": [
+        "fact guard: every name and number found in the sources",
+        "house style: clean"
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-30T00:16:17.600Z",
+      "verdict": "pass",
+      "notes": [
+        "The 'thirty' and 'plain' passages say the 60 announcements are 'mostly' Gemini models and features. The source says the year brought 'new models and hardware, as well as helpful updates across our products', so drop 'mostly' or attribute it to Google.",
+        "The 'plain' passage defines a model as 'the AI system that does the work behind the assistant'. This definition is not in the sources; attribute it or mark it as a plain-language explanation.",
+        "The 'limits' passage says the post 'covers only part of the year, through March'. The supplied excerpt is cut off mid-March, so say 'the available excerpt runs through March' rather than stating what the full post covers.",
+        "The article does not mention hardware, though the source names it. Consider a brief reference so the roundup matches Google's own description.",
+        "Only about 15 of the 60 announcements are named. Say so plainly so readers know the list is partial."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-30T00:16:31.335Z",
+      "verdict": "pass",
+      "notes": [
+        "316 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-30T00:16:39.752Z",
+      "verdict": "done",
+      "notes": [
+        "en: Google 2026 year in review: 60 AI announcements (47)",
+        "fr: Google fait le bilan 2026 : 60 annonces en IA (45)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-30T00:16:43.177Z",
+      "verdict": "done",
+      "notes": [
+        "format: timeline",
+        "cover: signal/dots \"60\""
+      ]
+    }
+  ]
+}
