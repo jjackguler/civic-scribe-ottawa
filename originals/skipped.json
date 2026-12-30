@@ -1,5 +1,10 @@
 [
   {
+    "key": "article:90gud9",
+    "at": "2026-12-30T18:45:58.031Z",
+    "reason": "fact guard / layout check failed twice: title: no question or exclamation marks, no hype words; not in the sources: Unconfirmed, CLAIMED"
+  },
+  {
     "key": "article:9a2j6s",
     "at": "2026-12-29T03:58:18.076Z",
     "reason": "fact guard / layout check failed twice: narration must be 115-175 words in total (got 204); scene 2 (clippings): needs 1-3 clips; not in the sources: None"
