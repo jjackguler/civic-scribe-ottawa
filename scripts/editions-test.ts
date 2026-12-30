@@ -274,11 +274,13 @@ for (const id of ["who", "ownership", "values", "manifesto", "contact"]) assert(
 // One Bodoni on the paper: the October logo file, all hairlines, may not stand in for the sturdy cut (owner, 24 Dec 2026: no thin strokes).
 assert(!/new FontFace\("Bodoni Moda"/.test(read("src/routes/__root.tsx")), "a second Bodoni Moda would win over src/fonts/display.woff2");
 
-// Titanic 1912: the walk in public/lab-apps/titanic and the page load the same pinned media, and every file the walk's first page names is there.
-const walk = "public/lab-apps/titanic", first = read(`${walk}/index.html`), parts = readdirSync(join(ROOT, walk, "assets"));
-const sha = read("src/lib/immersive-titanic.ts").match(/TITANIC_MEDIA = "([0-9a-f]{40})"/)![1];
-assert(parts.filter(f => f.endsWith(".js")).some(f => read(`${walk}/assets/${f}`).includes(`civic-scribe-ottawa@${sha}/immersive/titanic-1912/`)), "the walk was built for other media: build it again");
-for (const m of first.matchAll(/\.\/assets\/([^"]+)/g)) assert(parts.includes(m[1]), `the walk misses ${m[1]}`);
-assert(/noindex/.test(first) && read(`${walk}/film/titanic-1912.en.vtt`).startsWith("WEBVTT"));
+// Titanic 1912 and Chernobyl 1986: the walk in public/lab-apps/ and the page load the same pinned media, and every file the walk's first page names is there.
+for (const [name, slug] of [["titanic", "titanic-1912"], ["chernobyl", "chernobyl-1986"]]) {
+  const walk = `public/lab-apps/${name}`, first = read(`${walk}/index.html`), parts = readdirSync(join(ROOT, walk, "assets"));
+  const sha = read(`src/lib/immersive-${name}.ts`).match(/_MEDIA = "([0-9a-f]{40})"/)![1];
+  assert(parts.filter(f => f.endsWith(".js")).some(f => read(`${walk}/assets/${f}`).includes(`civic-scribe-ottawa@${sha}/immersive/${slug}/`)), `the ${name} walk was built for other media: build it again`);
+  for (const m of first.matchAll(/\.\/assets\/([^"]+)/g)) assert(parts.includes(m[1]), `the ${name} walk misses ${m[1]}`);
+  assert(/noindex/.test(first) && read(`${walk}/film/${slug}.en.vtt`).startsWith("WEBVTT"));
+}
 
 console.log("Editions checks passed.");

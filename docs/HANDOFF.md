@@ -383,6 +383,14 @@ directives file, morning Canadian AI Brief, Output watch issue).
   confirmed to allow this use.
   `/immersive/titanic-1912?walk=1` opens the walk at once (for shared links). On 29 Dec 2026 the claims were checked against the 1912
   reports: 65 of 69 quotations match by script, the other four were read by AI only, and no person has compared them yet.
+- **Chernobyl, 26 April 1986** (`/immersive/chernobyl-1986`, 30 Dec 2026): walked in the browser like Titanic, with a one-minute film shot in
+  the same 3D. Page `src/routes/immersive.chernobyl-1986.tsx`, words in `src/lib/immersive-chernobyl.ts`, the built walk in
+  `public/lab-apps/chernobyl/` (do not edit by hand), media on branch `immersive-media-chernobyl`, pinned by `CHERNOBYL_MEDIA`. The walk's
+  source is not in this repository; the owner has it as `chernobyl-walk-source.zip`, built with `VITE_ONLY=chernobyl-1986` and the same
+  other settings as Titanic. `?walk=1` on the page's address opens the walk at once.
+  On 30 Dec 2026 AI compared the 60 claims with their sources and corrected about 30 passages. Still open: a person compares the quotations
+  with the original pages; a Russian speaker checks the translations; the Turkish papers and official records of 1986 are found; a
+  nuclear engineer or historian reads it; the ElevenLabs plan is confirmed to allow this use.
 - The Windows (Unreal) edition is on the owner's PC (`D:\Unreal Projects\AIB_Challenger1986\Build\Windows`,
   about 1.14 GB) and is not offered for download yet.
 

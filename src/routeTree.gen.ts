@@ -78,6 +78,7 @@ import { Route as GuidesIndexRouteImport } from './routes/guides.index'
 import { Route as GuidesSlugRouteImport } from './routes/guides.$slug'
 import { Route as ImmersiveIndexRouteImport } from './routes/immersive.index'
 import { Route as ImmersiveSlugRouteImport } from './routes/immersive.$slug'
+import { Route as ImmersiveChernobyl1986RouteImport } from './routes/immersive.chernobyl-1986'
 import { Route as ImmersiveTitanic1912RouteImport } from './routes/immersive.titanic-1912'
 import { Route as LabsIndexRouteImport } from './routes/labs.index'
 import { Route as LabsPathRouteImport } from './routes/labs.$path'
@@ -454,6 +455,11 @@ const ImmersiveSlugRoute = ImmersiveSlugRouteImport.update({
   path: '/immersive/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ImmersiveChernobyl1986Route = ImmersiveChernobyl1986RouteImport.update({
+  id: '/immersive/chernobyl-1986',
+  path: '/immersive/chernobyl-1986',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ImmersiveTitanic1912Route = ImmersiveTitanic1912RouteImport.update({
   id: '/immersive/titanic-1912',
   path: '/immersive/titanic-1912',
@@ -667,6 +673,7 @@ export interface FileRoutesByFullPath {
   '/glossary/$term': typeof GlossaryTermRoute
   '/guides/$slug': typeof GuidesSlugRoute
   '/immersive/$slug': typeof ImmersiveSlugRoute
+  '/immersive/chernobyl-1986': typeof ImmersiveChernobyl1986Route
   '/immersive/titanic-1912': typeof ImmersiveTitanic1912Route
   '/labs/$path': typeof LabsPathRoute
   '/labs/canada-field-guide': typeof LabsCanadaFieldGuideRoute
@@ -768,6 +775,7 @@ export interface FileRoutesByTo {
   '/glossary/$term': typeof GlossaryTermRoute
   '/guides/$slug': typeof GuidesSlugRoute
   '/immersive/$slug': typeof ImmersiveSlugRoute
+  '/immersive/chernobyl-1986': typeof ImmersiveChernobyl1986Route
   '/immersive/titanic-1912': typeof ImmersiveTitanic1912Route
   '/labs/$path': typeof LabsPathRoute
   '/labs/canada-field-guide': typeof LabsCanadaFieldGuideRoute
@@ -870,6 +878,7 @@ export interface FileRoutesById {
   '/glossary/$term': typeof GlossaryTermRoute
   '/guides/$slug': typeof GuidesSlugRoute
   '/immersive/$slug': typeof ImmersiveSlugRoute
+  '/immersive/chernobyl-1986': typeof ImmersiveChernobyl1986Route
   '/immersive/titanic-1912': typeof ImmersiveTitanic1912Route
   '/labs/$path': typeof LabsPathRoute
   '/labs/canada-field-guide': typeof LabsCanadaFieldGuideRoute
@@ -973,6 +982,7 @@ export interface FileRouteTypes {
     | '/glossary/$term'
     | '/guides/$slug'
     | '/immersive/$slug'
+    | '/immersive/chernobyl-1986'
     | '/immersive/titanic-1912'
     | '/labs/$path'
     | '/labs/canada-field-guide'
@@ -1074,6 +1084,7 @@ export interface FileRouteTypes {
     | '/glossary/$term'
     | '/guides/$slug'
     | '/immersive/$slug'
+    | '/immersive/chernobyl-1986'
     | '/immersive/titanic-1912'
     | '/labs/$path'
     | '/labs/canada-field-guide'
@@ -1175,6 +1186,7 @@ export interface FileRouteTypes {
     | '/glossary/$term'
     | '/guides/$slug'
     | '/immersive/$slug'
+    | '/immersive/chernobyl-1986'
     | '/immersive/titanic-1912'
     | '/labs/$path'
     | '/labs/canada-field-guide'
@@ -1277,6 +1289,7 @@ export interface RootRouteChildren {
   GlossaryTermRoute: typeof GlossaryTermRoute
   GuidesSlugRoute: typeof GuidesSlugRoute
   ImmersiveSlugRoute: typeof ImmersiveSlugRoute
+  ImmersiveChernobyl1986Route: typeof ImmersiveChernobyl1986Route
   ImmersiveTitanic1912Route: typeof ImmersiveTitanic1912Route
   LabsPathRoute: typeof LabsPathRoute
   LabsCanadaFieldGuideRoute: typeof LabsCanadaFieldGuideRoute
@@ -1802,6 +1815,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ImmersiveSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/immersive/chernobyl-1986': {
+      id: '/immersive/chernobyl-1986'
+      path: '/immersive/chernobyl-1986'
+      fullPath: '/immersive/chernobyl-1986'
+      preLoaderRoute: typeof ImmersiveChernobyl1986RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/immersive/titanic-1912': {
       id: '/immersive/titanic-1912'
       path: '/immersive/titanic-1912'
@@ -2077,6 +2097,7 @@ const rootRouteChildren: RootRouteChildren = {
   GlossaryTermRoute: GlossaryTermRoute,
   GuidesSlugRoute: GuidesSlugRoute,
   ImmersiveSlugRoute: ImmersiveSlugRoute,
+  ImmersiveChernobyl1986Route: ImmersiveChernobyl1986Route,
   ImmersiveTitanic1912Route: ImmersiveTitanic1912Route,
   LabsPathRoute: LabsPathRoute,
   LabsCanadaFieldGuideRoute: LabsCanadaFieldGuideRoute,
