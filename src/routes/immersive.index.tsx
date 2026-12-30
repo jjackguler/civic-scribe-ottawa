@@ -7,6 +7,7 @@ import { useLocale } from "@/lib/locale-context";
 import { SITE } from "@/lib/site";
 import { absUrl, seoHead } from "@/lib/seo";
 import { CASES } from "@/lib/immersive";
+import { CHERNOBYL } from "@/lib/immersive-chernobyl";
 import { TITANIC } from "@/lib/immersive-titanic";
 
 export const Route = createFileRoute("/immersive/")({
@@ -18,8 +19,8 @@ export const Route = createFileRoute("/immersive/")({
         fr: `Lieux : entrez dans la nouvelle — ${SITE.name}`,
       },
       description: {
-        en: "One map of the day's AI news, and historic cases you can walk through: reconstructed places, explained mechanisms and the records behind every claim. Titanic, 1912, and Challenger, 1986.",
-        fr: "Une carte des nouvelles du jour en IA, et des affaires historiques à parcourir : lieux reconstitués, mécanismes expliqués et les documents derrière chaque affirmation. Titanic, 1912, et Challenger, 1986.",
+        en: "One map of the day's AI news, and historic cases you can walk through: reconstructed places, explained mechanisms and the records behind every claim. Chernobyl, 1986, Titanic, 1912, and Challenger, 1986.",
+        fr: "Une carte des nouvelles du jour en IA, et des affaires historiques à parcourir : lieux reconstitués, mécanismes expliqués et les documents derrière chaque affirmation. Tchernobyl, 1986, Titanic, 1912, et Challenger, 1986.",
       },
       image: absUrl(TITANIC.og, "en"),
       imageWidth: 1200,
@@ -49,7 +50,7 @@ function ImmersiveHub() {
       </div>
 
       <section className="container-mw mt-14 grid gap-10">
-        {[TITANIC, ...CASES].map(lead => (
+        {[CHERNOBYL, TITANIC, ...CASES].map(lead => (
           <Link key={lead.slug} to="/immersive/$slug" params={{ slug: lead.slug }} className="group grid lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] border border-ink overflow-hidden">
             <div className="relative aspect-[16/9] lg:aspect-auto lg:min-h-[420px] bg-black overflow-hidden">
               <img src={lead.hero} alt={lead.heroAlt} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" />
