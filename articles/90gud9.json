@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "id": "90gud9",
+  "slug": {
+    "en": "gemini-safeguards-widely-used-encryption",
+    "fr": "garde-fous-gemini-chiffrement-courant"
+  },
+  "createdAt": "2026-12-30T04:48:31.918Z",
+  "updatedAt": "2026-12-30T04:48:31.918Z",
+  "topic": "agents",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "Google DeepMind",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "storyId": "90gud9",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "grid",
+    "en": {
+      "kicker": "AI and security",
+      "big": "Encryption",
+      "small": "Safeguards meant to stop attempts to break"
+    },
+    "fr": {
+      "kicker": "IA et sécurité",
+      "big": "Chiffrement",
+      "small": "Garde-fous visant à empêcher les tentatives de bris"
+    }
+  },
+  "en": {
+    "headline": "Google DeepMind says Gemini safeguards aim to block attempts to break common encryption",
+    "news": "Google DeepMind says it has begun rolling out safeguards on its latest Gemini models that are intended to stop users from breaking widely used cryptography, and says it is updating its prohibited use policy.",
+    "thirty": [
+      "Google DeepMind says it is adding safeguards to Gemini against breaking widely used encryption.",
+      "The company says the safeguards are rolling out on the Carbon and Neon models.",
+      "Google DeepMind says defenders can still port code to post-quantum cryptography."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google DeepMind says it will update its Generative AI Prohibited Use Policy to state more explicitly that using its models to reduce the security of widely used cryptography is prohibited.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google DeepMind says it has started rolling out safeguards on Gemini models, presently Carbon and Neon, intended to prevent use of Gemini to break widely used cryptographic schemes.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google DeepMind says it expects the guardrails to affect a limited number of very specific requests.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google DeepMind says defenders can still use Gemini to port code to post-quantum cryptography, secure software with cryptographic libraries and run security reviews.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "How the safeguards decide which requests count as attempts to break cryptography.",
+      "When the updated prohibited use policy takes effect.",
+      "Whether the safeguards will reach Gemini models beyond Carbon and Neon."
+    ],
+    "matters": "Google DeepMind says developers, researchers and security teams should keep access for defensive work, while a narrow set of requests aimed at weakening encryption is blocked. The company does not describe other effects for ordinary users.",
+    "timeline": [
+      {
+        "when": "December 2",
+        "text": "U.S. government cyber authorities issue an advisory urging faster migration to post-quantum encryption, according to Google DeepMind.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Google DeepMind, the lab behind Gemini, says it is adding limits that are meant to stop its AI chatbot being used to break the codes that keep internet traffic private. These codes are called encryption. [s1]",
+        "The company says people doing defensive security work, such as moving software to newer, stronger encryption, should still be able to use Gemini. [s1]"
+      ],
+      "standard": [
+        "Google DeepMind says it has begun rolling out safeguards on Gemini that are intended to prevent its use for breaking widely used encryption. [s1]",
+        "The company says the safeguards are on its latest models, presently Carbon and Neon, and that it will update its Generative AI Prohibited Use Policy to make the ban on weakening widely used cryptography explicit. [s1]",
+        "Encryption protects private messages, financial systems, software updates and cloud infrastructure, according to Google DeepMind. [s1] The company says it took care to limit the impact of the safeguards on defensive security, education and other science. [s1]",
+        "Google DeepMind says the safeguards are intended to stop Gemini from being used to break widely used cryptographic schemes. They also cover undermining the assumptions about hard problems that cryptography relies on, and narrowing the gap between classes of computational difficulty where that affects cryptography. [s1]",
+        "The company says defenders can still port code to post-quantum cryptography, secure software with cryptographic libraries, run security reviews, rewrite parts of a system for stronger security and carry out defensive operations. [s1]",
+        "Google DeepMind says the step follows a December 2 advisory from U.S. government cyber authorities, which urged faster migration to post-quantum encryption. It says it joined seven other AI labs and internet companies in pledging support for that transition. [s1]",
+        "This account comes only from Google DeepMind. The company says it expects the guardrails to affect a limited number of very specific requests, but gives no data on how often they will trigger. [s1]",
+        "Google DeepMind says the policy update is coming, but gives no date. [s1]"
+      ],
+      "expert": [
+        "Google DeepMind says the safeguards cover breaking widely used cryptographic schemes, weakening the hardness assumptions behind cryptography, and narrowing the gap between computational complexity classes where this affects cryptography. They are rolling out on Carbon and Neon. [s1]",
+        "The change is tied to an update of the Generative AI Prohibited Use Policy and to a December 2 advisory urging post-quantum migration. Permitted uses include porting code to post-quantum cryptography and using cryptographic libraries. [s1]"
+      ]
+    },
+    "seoTitle": "DeepMind adds Gemini safeguards against encryption breaking",
+    "dek": "Google DeepMind says it has begun rolling out the safeguards on its Carbon and Neon models and is updating its Generative AI Prohibited Use Policy. It says defenders can still carry out security work.",
+    "metaDescription": "Google DeepMind says new Gemini safeguards aim to stop attempts to break widely used encryption, while defensive security work stays allowed.",
+    "keywords": [
+      "gemini safeguards",
+      "google deepmind encryption",
+      "post-quantum cryptography",
+      "generative ai prohibited use policy",
+      "ai misuse cryptography"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google DeepMind says it has begun rolling out safeguards on Gemini that are intended to prevent its use for breaking widely used encryption. [s1]",
+          "The company says the safeguards are on its latest models, presently Carbon and Neon, and that it will update its Generative AI Prohibited Use Policy to make the ban on weakening widely used cryptography explicit. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Encryption protects private messages, financial systems, software updates and cloud infrastructure, according to Google DeepMind. [s1] The company says it took care to limit the impact of the safeguards on defensive security, education and other science. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "Google DeepMind says the safeguards are intended to stop Gemini from being used to break widely used cryptographic schemes. They also cover undermining the assumptions about hard problems that cryptography relies on, and narrowing the gap between classes of computational difficulty where that affects cryptography. [s1]",
+          "The company says defenders can still port code to post-quantum cryptography, secure software with cryptographic libraries, run security reviews, rewrite parts of a system for stronger security and carry out defensive operations. [s1]",
+          "Google DeepMind says the step follows a December 2 advisory from U.S. government cyber authorities, which urged faster migration to post-quantum encryption. It says it joined seven other AI labs and internet companies in pledging support for that transition. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "This account comes only from Google DeepMind. The company says it expects the guardrails to affect a limited number of very specific requests, but gives no data on how often they will trigger. [s1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Google DeepMind says the policy update is coming, but gives no date. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which Gemini models have the new safeguards?",
+        "a": "The company says the safeguards are on its latest models, presently Carbon and Neon."
+      },
+      {
+        "q": "Can defenders still do security work with Gemini?",
+        "a": "The company says defenders can still port code to post-quantum cryptography, secure software with cryptographic libraries, run security reviews and carry out defensive operations."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Google DeepMind ajoute des garde-fous à Gemini contre le bris du chiffrement courant",
+    "news": "Google DeepMind affirme avoir commencé à déployer, sur ses plus récents modèles Gemini, des garde-fous destinés à empêcher le bris de la cryptographie couramment utilisée. Elle dit aussi mettre à jour sa politique d'utilisation interdite.",
+    "thirty": [
+      "Google DeepMind dit ajouter à Gemini des garde-fous contre le bris du chiffrement couramment utilisé.",
+      "L'entreprise indique que ces mesures sont en cours de déploiement sur les modèles Carbon et Neon.",
+      "Google DeepMind affirme que les équipes de défense peuvent toujours adapter du code à la cryptographie post-quantique."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Google DeepMind dit qu'elle mettra à jour sa Generative AI Prohibited Use Policy pour indiquer plus explicitement qu'il est interdit d'utiliser ses modèles pour réduire la sécurité de la cryptographie couramment utilisée.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google DeepMind dit avoir commencé à déployer, sur des modèles Gemini, actuellement Carbon et Neon, des garde-fous destinés à empêcher l'utilisation de Gemini pour briser des schémas cryptographiques couramment utilisés.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google DeepMind dit s'attendre à ce que ces garde-fous touchent un nombre limité de requêtes très précises.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Google DeepMind dit que les équipes de défense peuvent toujours utiliser Gemini pour adapter du code à la cryptographie post-quantique, sécuriser des logiciels avec des bibliothèques cryptographiques et effectuer des revues de sécurité.",
+        "by": "Google DeepMind",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Comment les garde-fous déterminent quelles requêtes constituent des tentatives de bris de la cryptographie.",
+      "Quand la politique d'utilisation interdite mise à jour entrera en vigueur.",
+      "Si les garde-fous s'étendront à d'autres modèles Gemini que Carbon et Neon."
+    ],
+    "matters": "Google DeepMind affirme que les développeurs, les chercheurs et les équipes de sécurité devraient conserver leur accès pour le travail défensif, tandis qu'un ensemble étroit de requêtes visant à affaiblir le chiffrement serait bloqué. L'entreprise ne décrit pas d'autres effets pour les utilisateurs ordinaires.",
+    "timeline": [
+      {
+        "when": "2 décembre",
+        "text": "Des autorités américaines de cybersécurité publient un avis pressant d'accélérer la migration vers le chiffrement post-quantique, selon Google DeepMind.",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Google DeepMind, le laboratoire derrière Gemini, dit ajouter des limites destinées à empêcher que son agent conversationnel serve à briser les codes qui protègent la confidentialité du trafic sur Internet. Ces codes s'appellent le chiffrement. [s1]",
+        "L'entreprise affirme que les personnes qui font du travail de sécurité défensive, par exemple migrer des logiciels vers un chiffrement plus récent et plus robuste, devraient pouvoir continuer d'utiliser Gemini. [s1]"
+      ],
+      "standard": [
+        "Google DeepMind affirme avoir commencé à déployer sur Gemini des garde-fous destinés à empêcher son utilisation pour briser le chiffrement couramment utilisé. [s1]",
+        "L'entreprise indique que ces mesures visent ses plus récents modèles, actuellement Carbon et Neon, et qu'elle mettra à jour sa Generative AI Prohibited Use Policy pour rendre explicite l'interdiction d'affaiblir la cryptographie couramment utilisée. [s1]",
+        "Selon Google DeepMind, le chiffrement protège les messages privés, les systèmes financiers, les mises à jour de logiciels et l'infrastructure infonuagique. [s1] L'entreprise dit avoir pris soin de limiter l'effet des garde-fous sur la sécurité défensive, l'éducation et les autres domaines scientifiques. [s1]",
+        "Google DeepMind explique que ces garde-fous visent à empêcher l'utilisation de Gemini pour briser des schémas cryptographiques couramment utilisés. Ils couvrent aussi l'affaiblissement des hypothèses de difficulté sur lesquelles repose la cryptographie, ainsi que la réduction de l'écart entre des classes de complexité de calcul lorsque cela touche la cryptographie. [s1]",
+        "L'entreprise affirme que les équipes de défense peuvent toujours adapter du code à la cryptographie post-quantique, sécuriser des logiciels avec des bibliothèques cryptographiques, effectuer des revues de sécurité, réécrire des parties d'un système pour le rendre plus sûr et mener des opérations de sécurité défensive. [s1]",
+        "Google DeepMind dit que cette étape fait suite à un avis publié le 2 décembre par des autorités américaines de cybersécurité, qui pressait d'accélérer la migration vers le chiffrement post-quantique. Elle ajoute s'être jointe à sept autres laboratoires d'IA et entreprises d'Internet pour s'engager à soutenir cette transition. [s1]",
+        "Ce récit provient uniquement de Google DeepMind. L'entreprise dit s'attendre à ce que les garde-fous touchent un nombre limité de requêtes très précises, mais ne donne aucune donnée sur la fréquence de leur déclenchement. [s1]",
+        "Google DeepMind dit que la mise à jour de la politique s'en vient, mais n'indique aucune date. [s1]"
+      ],
+      "expert": [
+        "Google DeepMind indique que les garde-fous couvrent le bris de schémas cryptographiques couramment utilisés, l'affaiblissement des hypothèses de difficulté qui sous-tendent la cryptographie et la réduction de l'écart entre des classes de complexité de calcul lorsque cela touche la cryptographie. Ils sont déployés sur Carbon et Neon. [s1]",
+        "Le changement est lié à la mise à jour de la Generative AI Prohibited Use Policy et à un avis du 2 décembre qui presse d'accélérer la migration post-quantique. Parmi les usages permis figurent l'adaptation de code à la cryptographie post-quantique et l'emploi de bibliothèques cryptographiques. [s1]"
+      ]
+    },
+    "seoTitle": "Garde-fous de Gemini contre le bris du chiffrement",
+    "dek": "Google DeepMind affirme avoir commencé à déployer ces garde-fous sur ses modèles Carbon et Neon et met à jour sa politique d'utilisation interdite. L'entreprise dit que les équipes de défense peuvent poursuivre leur travail de sécurité.",
+    "metaDescription": "Google DeepMind dit que de nouveaux garde-fous de Gemini visent à empêcher le bris du chiffrement couramment utilisé…",
+    "keywords": [
+      "garde-fous gemini",
+      "google deepmind chiffrement",
+      "cryptographie post-quantique",
+      "politique d'utilisation interdite ia",
+      "usage abusif ia cryptographie"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Google DeepMind affirme avoir commencé à déployer sur Gemini des garde-fous destinés à empêcher son utilisation pour briser le chiffrement couramment utilisé. [s1]",
+          "L'entreprise indique que ces mesures visent ses plus récents modèles, actuellement Carbon et Neon, et qu'elle mettra à jour sa Generative AI Prohibited Use Policy pour rendre explicite l'interdiction d'affaiblir la cryptographie couramment utilisée. [s1]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Selon Google DeepMind, le chiffrement protège les messages privés, les systèmes financiers, les mises à jour de logiciels et l'infrastructure infonuagique. [s1] L'entreprise dit avoir pris soin de limiter l'effet des garde-fous sur la sécurité défensive, l'éducation et les autres domaines scientifiques. [s1]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "Google DeepMind explique que ces garde-fous visent à empêcher l'utilisation de Gemini pour briser des schémas cryptographiques couramment utilisés. Ils couvrent aussi l'affaiblissement des hypothèses de difficulté sur lesquelles repose la cryptographie, ainsi que la réduction de l'écart entre des classes de complexité de calcul lorsque cela touche la cryptographie. [s1]",
+          "L'entreprise affirme que les équipes de défense peuvent toujours adapter du code à la cryptographie post-quantique, sécuriser des logiciels avec des bibliothèques cryptographiques, effectuer des revues de sécurité, réécrire des parties d'un système pour le rendre plus sûr et mener des opérations de sécurité défensive. [s1]",
+          "Google DeepMind dit que cette étape fait suite à un avis publié le 2 décembre par des autorités américaines de cybersécurité, qui pressait d'accélérer la migration vers le chiffrement post-quantique. Elle ajoute s'être jointe à sept autres laboratoires d'IA et entreprises d'Internet pour s'engager à soutenir cette transition. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "Ce récit provient uniquement de Google DeepMind. L'entreprise dit s'attendre à ce que les garde-fous touchent un nombre limité de requêtes très précises, mais ne donne aucune donnée sur la fréquence de leur déclenchement. [s1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Google DeepMind dit que la mise à jour de la politique s'en vient, mais n'indique aucune date. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels modèles Gemini ont les nouveaux garde-fous?",
+        "a": "L'entreprise indique que ces mesures visent ses plus récents modèles, actuellement Carbon et Neon."
+      },
+      {
+        "q": "Les équipes de défense peuvent-elles encore faire du travail de sécurité avec Gemini?",
+        "a": "L'entreprise affirme que les équipes de défense peuvent toujours adapter du code à la cryptographie post-quantique, sécuriser des logiciels avec des bibliothèques cryptographiques, effectuer des revues de sécurité et mener des opérations de sécurité défensive."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      },
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 254,
+    "fr": 291
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-30T04:47:24.193Z",
+      "verdict": "done",
+      "notes": [
+        "251 words",
+        "news → matters → details → limits → next"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-30T04:47:41.186Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): NSA, CISA.",
+        "Too close to Google DeepMind's wording (\"a december 2 advisory from the national security agency cybersecurity and infrastructure…\") in \"article.details\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-30T04:47:59.824Z",
+      "verdict": "fixed",
+      "notes": [
+        "The headline states as fact that the safeguards \"block attempts to break widely used encryption\". The only source is Google DeepMind's own account, which says the safeguards are \"intended to prevent\" such use, and the article lists how they work as unknown. This presents one party's promise as certa",
+        "The plain-language summary says Gemini \"cannot be used to break the codes that keep internet traffic private\". That is a certainty the source does not support, and it is attributed to no one.",
+        "The 'news' line says the company has begun rolling out safeguards \"to prevent its use for breaking widely used encryption\". This is the company's stated aim, not a verified outcome."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-30T04:48:05.239Z",
+      "verdict": "pass",
+      "notes": [
+        "The story rests entirely on Google DeepMind's own announcement [s1]. It is attributed throughout, but it would be stronger with an independent cryptography or security expert on the limits of the safeguards.",
+        "The plain-language summary says the limits stop Gemini breaking 'the codes that keep internet traffic private'. The source says 'widely used cryptographic schemes'. Keep closer to the source wording.",
+        "The article states that the guardrails affect 'a limited number of very specific requests' as the company's expectation. Keep that framing, since no data on how often they trigger is given.",
+        "Consider stating the advisory's issuing bodies (NSA, CISA and the Office of the National Cyber Director) in the timeline, since the source names them."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-30T04:48:19.213Z",
+      "verdict": "pass",
+      "notes": [
+        "291 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-30T04:48:28.219Z",
+      "verdict": "done",
+      "notes": [
+        "en: DeepMind adds Gemini safeguards against encryption breaking (59)",
+        "fr: Garde-fous de Gemini contre le bris du chiffrement (50)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-30T04:48:31.918Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: lake/grid \"Encryption\""
+      ]
+    }
+  ]
+}

@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-30T00:16:43.178Z",
+  "updatedAt": "2026-12-30T04:48:31.921Z",
   "items": [
+    {
+      "id": "90gud9",
+      "slug": {
+        "en": "gemini-safeguards-widely-used-encryption",
+        "fr": "garde-fous-gemini-chiffrement-courant"
+      },
+      "createdAt": "2026-12-30T04:48:31.918Z",
+      "updatedAt": "2026-12-30T04:48:31.918Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "Google DeepMind"
+      ],
+      "times": [
+        "2026-12-27T14:50:31.000Z"
+      ],
+      "storyIds": [
+        "90gud9"
+      ],
+      "official": true,
+      "cover": {
+        "color": "lake",
+        "motif": "grid",
+        "en": {
+          "kicker": "AI and security",
+          "big": "Encryption",
+          "small": "Safeguards meant to stop attempts to break"
+        },
+        "fr": {
+          "kicker": "IA et sécurité",
+          "big": "Chiffrement",
+          "small": "Garde-fous visant à empêcher les tentatives de bris"
+        }
+      },
+      "words": 254,
+      "en": {
+        "headline": "Google DeepMind says Gemini safeguards aim to block attempts to break common encryption",
+        "dek": "Google DeepMind says it has begun rolling out the safeguards on its Carbon and Neon models and is updating its Generative AI Prohibited Use Policy. It says defenders can still carry out security work.",
+        "news": "Google DeepMind says it has begun rolling out safeguards on its latest Gemini models that are intended to stop users from breaking widely used cryptography, and says it is updating its prohibited use policy.",
+        "matters": "Google DeepMind says developers, researchers and security teams should keep access for defensive work, while a narrow set of requests aimed at weakening encryption is blocked. The company does not describe other effects for ordinary users."
+      },
+      "fr": {
+        "headline": "Google DeepMind ajoute des garde-fous à Gemini contre le bris du chiffrement courant",
+        "dek": "Google DeepMind affirme avoir commencé à déployer ces garde-fous sur ses modèles Carbon et Neon et met à jour sa politique d'utilisation interdite. L'entreprise dit que les équipes de défense peuvent poursuivre leur travail de sécurité.",
+        "news": "Google DeepMind affirme avoir commencé à déployer, sur ses plus récents modèles Gemini, des garde-fous destinés à empêcher le bris de la cryptographie couramment utilisée. Elle dit aussi mettre à jour sa politique d'utilisation interdite.",
+        "matters": "Google DeepMind affirme que les développeurs, les chercheurs et les équipes de sécurité devraient conserver leur accès pour le travail défensif, tandis qu'un ensemble étroit de requêtes visant à affaiblir le chiffrement serait bloqué. L'entreprise ne décrit pas d'autres effets pour les utilisateurs ordinaires."
+      }
+    },
     {
       "id": "37yx00",
       "slug": {
