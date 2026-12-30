@@ -1,4 +1,4 @@
-import { useRef, useState, type MouseEvent } from "react";
+import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Footprints, Play } from "lucide-react";
 import { CaseHero, FilmBlock, SectionTitle, StillGrid } from "@/components/CaseBits";
@@ -58,6 +58,16 @@ function TitanicPage() {
     setOpen(true);
     requestAnimationFrame(() => room.current?.scrollIntoView({ block: "start" }));
   };
+  // A shared link with ?walk=1 goes straight into the ship.
+  useEffect(() => {
+    if (!new URLSearchParams(window.location.search).has("walk")) return;
+    if (window.innerWidth < 900) {
+      window.location.replace(TITANIC_WALK);
+      return;
+    }
+    setOpen(true);
+    requestAnimationFrame(() => room.current?.scrollIntoView({ block: "start" }));
+  }, []);
 
   return (
     <PageShell>
@@ -177,7 +187,16 @@ function TitanicPage() {
           </h3>
           <ul className="mt-2 grid gap-1 text-[0.95rem] text-ink sm:grid-cols-2">
             {c.sources.map((s) => (
-              <li key={s}>{s}</li>
+              <li key={s.href}>
+                <a
+                  href={s.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-lake hover:underline"
+                >
+                  {s.label}
+                </a>
+              </li>
             ))}
           </ul>
           <p className="mt-4 text-[0.9rem] text-muted-ink">
