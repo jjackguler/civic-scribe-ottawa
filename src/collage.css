@@ -89,9 +89,9 @@
 .pw { display: block; font: 780 1em/1.02 var(--font-ink); font-stretch: 86%; letter-spacing: -.012em; } .pw > span { display: inline-block; padding: .06em .17em .1em; margin: .07em -.02em; rotate: var(--r); translate: 0 var(--y); clip-path: polygon(0 4%, 22% 0, 58% 3%, 100% 0, 99% 52%, 100% 97%, 64% 100%, 30% 97%, 1% 100%, 0 48%); }
 .pw .is-a { background: #fcfaf3; color: #14171a; } .pw .is-b { background: #14171a; color: #fcfaf3; } .pw .is-c { background: #a9cfea; color: #14171a; font-family: var(--font-display-serif); font-weight: 700; } .pw .is-d { background: #fcfaf3; color: #14171a; font-family: var(--font-display-serif); font-style: italic; font-weight: 640; } .pw .is-e { background: #dedbd0; color: #14171a; } .pw .is-told { background: #ff6f52; color: #14171a; }
 .pw .is-big { font-size: 1.16em; }
-@keyframes pw-in { from { transform: translateY(-70vh) rotate(calc(var(--r) * 14)); } 82% { transform: translateY(.06em); } } .pw.is-armed > span { animation: pw-in .62s steps(8) calc(var(--i) * .085s) both; }
+@keyframes pw-in { from { transform: translateY(var(--fall, -70vh)) rotate(calc(var(--r) * 14)); } 82% { transform: translateY(.06em); } } .pw.is-armed:not(.is-on) > span { visibility: hidden; } .pw.is-armed > span { animation: pw-in .62s steps(8) calc(var(--i) * .085s) both; }
 
-.qr-w { font-size: clamp(30px, 2.7vw, 40px); margin: 0 0 14px -4px; overflow-wrap: anywhere; } .qr-w .pw > span { margin: 0; }
+.qr-w { --fall: -1.7em; overflow: clip; overflow-clip-margin: 6px; font-size: clamp(30px, 2.7vw, 40px); margin: 0 0 14px -4px; overflow-wrap: anywhere; } .qr-w .pw > span { margin: 0; }
 
 /* A number on strips */
 .pn { --s: min(calc(var(--w, 40cqw) / var(--k)), var(--tall, 40cqh)); display: flex; align-items: flex-start; font: 850 var(--s)/1 var(--font-ink); font-stretch: 86%; letter-spacing: -.03em; } .pn i { font-style: normal; background: #fcfaf3; color: #14171a; height: .95em; overflow: hidden; text-align: center; } .pn .d { width: .72em; } .pn .d:nth-of-type(odd) { background: #14171a; color: #fcfaf3; margin-top: .06em; } .pn .m { padding: 0 .06em; background: #ff6f52; margin-top: .1em; } .pn .s { width: .3em; background: none; color: inherit; }
