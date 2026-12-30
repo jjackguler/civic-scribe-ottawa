@@ -372,6 +372,15 @@ directives file, morning Canadian AI Brief, Output watch issue).
   on the owner's PC: `Scripts\75_web_export.py`, `75_web_export.ps1`, `76_web_manifest.py`.
 - Films, stills and 360° views live on branch `immersive-media` and load through jsDelivr pinned to
   its commit (`MEDIA_SHA` in `src/lib/immersive.ts`). To add media, commit there and bump the SHA.
+- **Titanic, 14 April 1912** (`/immersive/titanic-1912`, 29 Dec 2026): walked in the browser, with a two-minute film. Its page is
+  `src/routes/immersive.titanic-1912.tsx`, words in `src/lib/immersive-titanic.ts`, shared parts in `src/components/CaseBits.tsx`.
+  The walk is a built, self-contained page in `public/lab-apps/titanic/` (do not edit by hand). Its source is not in this
+  repository; the owner has it as `titanic-walk-source-v5.zip`, built with `VITE_ONLY=titanic-1912`, `VITE_MEDIA=<jsDelivr folder>`,
+  `VITE_CASE_HOME` and `VITE_SERIES_HOME`. Models, people, sound and film are on branch `immersive-media-titanic`, pinned by
+  `TITANIC_MEDIA`; a new commit there means building the walk again (a check holds the two together). After a new commit, fetch every file
+  from jsDelivr once before merging: it refuses some files (429) the first time it is asked for many of them.
+  Still open: a person compares the quotations with the original pages; a maritime historian reads it; the ElevenLabs plan is
+  confirmed to allow this use.
 - The Windows (Unreal) edition is on the owner's PC (`D:\Unreal Projects\AIB_Challenger1986\Build\Windows`,
   about 1.14 GB) and is not offered for download yet.
 

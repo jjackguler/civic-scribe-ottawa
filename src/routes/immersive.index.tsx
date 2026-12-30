@@ -5,8 +5,9 @@ import { Turn } from "@/components/editions/Section";
 import { getNewsroomFast, useNewsroom } from "@/lib/newsroom";
 import { useLocale } from "@/lib/locale-context";
 import { SITE } from "@/lib/site";
-import { seoHead } from "@/lib/seo";
+import { absUrl, seoHead } from "@/lib/seo";
 import { CASES } from "@/lib/immersive";
+import { TITANIC } from "@/lib/immersive-titanic";
 
 export const Route = createFileRoute("/immersive/")({
   loader: () => getNewsroomFast(800),
@@ -17,10 +18,10 @@ export const Route = createFileRoute("/immersive/")({
         fr: `Lieux : entrez dans la nouvelle — ${SITE.name}`,
       },
       description: {
-        en: "One map of the day's AI news, and historic cases you can walk through: reconstructed places, explained mechanisms and the records behind every claim. First case: Challenger, 1986.",
-        fr: "Une carte des nouvelles du jour en IA, et des affaires historiques à parcourir : lieux reconstitués, mécanismes expliqués et les documents derrière chaque affirmation. Premier dossier : Challenger, 1986.",
+        en: "One map of the day's AI news, and historic cases you can walk through: reconstructed places, explained mechanisms and the records behind every claim. Titanic, 1912, and Challenger, 1986.",
+        fr: "Une carte des nouvelles du jour en IA, et des affaires historiques à parcourir : lieux reconstitués, mécanismes expliqués et les documents derrière chaque affirmation. Titanic, 1912, et Challenger, 1986.",
       },
-      image: CASES[0]?.og,
+      image: absUrl(TITANIC.og, "en"),
       imageWidth: 1200,
       imageHeight: 630,
     }),
@@ -30,7 +31,6 @@ export const Route = createFileRoute("/immersive/")({
 function ImmersiveHub() {
   const { locale } = useLocale();
   const fr = locale === "fr";
-  const lead = CASES[0];
   const { data } = useNewsroom(Route.useLoaderData());
 
   return (
@@ -48,9 +48,9 @@ function ImmersiveHub() {
         </div></section>
       </div>
 
-      {lead && (
-        <section className="container-mw mt-14">
-          <Link to="/immersive/$slug" params={{ slug: lead.slug }} className="group grid lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] border border-ink overflow-hidden">
+      <section className="container-mw mt-14 grid gap-10">
+        {[TITANIC, ...CASES].map(lead => (
+          <Link key={lead.slug} to="/immersive/$slug" params={{ slug: lead.slug }} className="group grid lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] border border-ink overflow-hidden">
             <div className="relative aspect-[16/9] lg:aspect-auto lg:min-h-[420px] bg-black overflow-hidden">
               <img src={lead.hero} alt={lead.heroAlt} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" />
             </div>
@@ -66,8 +66,8 @@ function ImmersiveHub() {
               <span className="mt-auto pt-6"><span className="ed-btn is-full" lang={fr ? "fr" : "en"}>{fr ? "Ouvrir le dossier (en anglais)" : "Open the case file"}</span></span>
             </div>
           </Link>
-        </section>
-      )}
+        ))}
+      </section>
 
       <section className="container-mw mt-16 mb-16 grid gap-10 md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
         <div>

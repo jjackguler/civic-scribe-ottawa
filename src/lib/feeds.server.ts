@@ -63,6 +63,7 @@ const STATIC: Entry[] = [
   { path: "/originals", changefreq: "daily", priority: "0.7" },
   { path: "/sir-jack", changefreq: "daily", priority: "0.8" },
   { path: "/immersive", changefreq: "weekly", priority: "0.7" },
+  { path: "/immersive/titanic-1912", changefreq: "monthly", priority: "0.8" },
   { path: "/immersive/challenger-1986", changefreq: "monthly", priority: "0.7" },
   { path: "/canada", changefreq: "daily", priority: "0.9" },
   { path: "/quiz", changefreq: "daily", priority: "0.7" },

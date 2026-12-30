@@ -4,6 +4,7 @@ import { useLocale } from "@/lib/locale-context";
 import { localePath } from "@/lib/seo";
 import { placesIn } from "@/lib/places";
 import { CHALLENGER } from "@/lib/immersive";
+import { TITANIC } from "@/lib/immersive-titanic";
 import { photoFor } from "@/components/look/Photo";
 import { creditLine, topicPhotoUrl } from "@/lib/topic-images";
 import type { NewsroomSummary } from "@/lib/newsroom-types";
@@ -49,6 +50,7 @@ export function FlyMap({ items }: { items: NewsroomSummary[] }) {
         const image = photoFor(s);
         return { name: p.name[locale], title: s[locale].headline, text: s[locale].dek, image: image ? topicPhotoUrl(image, 480) : undefined, credit: image ? creditLine(image, locale) : "", href: localePath(`/article/${s.slug[locale]}`, locale), link: fr ? "Lire la nouvelle" : "Read the story", at: { lon: p.lon, lat: p.lat } };
       }),
+      { name: fr ? "Atlantique Nord" : "North Atlantic", title: TITANIC.title, text: fr ? "Parcourez le navire lors de sa dernière nuit, puis voyez qui avait été averti de la glace. Le point est la position envoyée par radio." : "Walk the ship on her last night, then see who had been warned about the ice. The point is the position she sent by wireless.", image: "/img/immersive/titanic-hero-s.webp", credit: fr ? "Reconstitution par ordinateur" : "Computer-made reconstruction", href: localePath(`/immersive/${TITANIC.slug}`, locale), link: fr ? "Ouvrir le dossier (en anglais)" : "Open the case file", at: { lon: -50.2333, lat: 41.7667 } },
       { name: fr ? "Cap Canaveral" : "Cape Canaveral", title: CHALLENGER.title, text: fr ? "Notre dossier immersif reconstitue le pas de tir 39B tel qu'il était ce matin-là. Continuez à défiler pour y aller." : "Our immersive case rebuilds Pad 39B as it stood that morning. Keep scrolling to go there.", image: "/img/editions/pad-crawlerway-south.webp", credit: fr ? "Reconstitution Unreal Engine" : "Unreal Engine reconstruction", href: localePath(`/immersive/${CHALLENGER.slug}`, locale), link: fr ? "Ouvrir le dossier" : "Open the case file", at: { lon: -80.620833, lat: 28.627222 } },
       ...STOPS.flatMap(([id, east, north, from, img]): Point[] => {
         const stop = CHALLENGER.stops.find(x => x.id === id);
