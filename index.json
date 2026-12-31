@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-30T04:48:31.921Z",
+  "updatedAt": "2026-12-31T07:19:40.750Z",
   "items": [
+    {
+      "id": "1r733uf",
+      "slug": {
+        "en": "tencent-cube-sandbox-preview-ai-agents",
+        "fr": "tencent-cube-sandbox-apercu-agents-ia"
+      },
+      "createdAt": "2026-12-31T07:19:40.747Z",
+      "updatedAt": "2026-12-31T07:19:40.747Z",
+      "topic": "agents",
+      "format": "standard",
+      "outlets": [
+        "prnewswire.com",
+        "newswire.ca",
+        "Newswire.ca"
+      ],
+      "times": [
+        "2026-12-31T05:00:00.000Z",
+        "2026-12-31T05:00:00.000Z",
+        "2026-12-31T05:00:00.000Z"
+      ],
+      "storyIds": [
+        "web-1nthqi8",
+        "web-1r733uf",
+        "1r733uf"
+      ],
+      "official": true,
+      "cover": {
+        "color": "night",
+        "motif": "network",
+        "en": {
+          "kicker": "AI agents",
+          "big": "Sandbox",
+          "small": "an open-source platform for AI agents"
+        },
+        "fr": {
+          "kicker": "Agents d'IA",
+          "big": "Sandbox",
+          "small": "une plateforme libre pour agents d'IA"
+        }
+      },
+      "words": 233,
+      "en": {
+        "headline": "Tencent Cloud previews Cube Sandbox 1.0, an open-source workspace for AI agents",
+        "dek": "Tencent Cloud says the upcoming general availability release will combine persistent execution environments with tools to deploy, monitor and maintain them across a production cluster.",
+        "news": "Tencent Cloud previewed the general availability release of Cube Sandbox 1.0, its open-source sandbox platform for AI agents, according to its news releases.",
+        "matters": "The sources say nothing about effects on ordinary users. What is different now is that developers have a preview of an open-source tool for running AI agents in isolated environments."
+      },
+      "fr": {
+        "headline": "Tencent Cloud dévoile Cube Sandbox 1.0, un espace de travail libre pour agents d'IA",
+        "dek": "Tencent Cloud affirme que la prochaine version de disponibilité générale réunira des environnements d'exécution persistants et des outils pour les déployer, les surveiller et les entretenir dans une grappe en production.",
+        "news": "Tencent Cloud a présenté en avant-première la version de disponibilité générale de Cube Sandbox 1.0, sa plateforme libre de bacs à sable pour agents d'IA, selon ses communiqués.",
+        "matters": "Pour les développeurs, cet aperçu donne une idée de ce que peut offrir un outil libre pour faire tourner des agents d'IA dans des environnements isolés."
+      }
+    },
     {
       "id": "90gud9",
       "slug": {

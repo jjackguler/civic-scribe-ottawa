@@ -1,0 +1,431 @@
+{
+  "version": 1,
+  "id": "1r733uf",
+  "slug": {
+    "en": "tencent-cube-sandbox-preview-ai-agents",
+    "fr": "tencent-cube-sandbox-apercu-agents-ia"
+  },
+  "createdAt": "2026-12-31T07:19:40.747Z",
+  "updatedAt": "2026-12-31T07:19:40.747Z",
+  "topic": "agents",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "prnewswire.com",
+      "title": "Tencent Cloud Previews Cube Sandbox 1.0, an Open-Source Sandbox Platform for AI Agents at Scale",
+      "url": "https://www.prnewswire.com/news-releases/tencent-cloud-previews-cube-sandbox-1-0--an-open-source-sandbox-platform-for-ai-agents-at-scale-302975794.html",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "storyId": "web-1nthqi8",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "newswire.ca",
+      "title": "Tencent Cloud Previews Cube Sandbox 1.0, an Open-Source Sandbox Platform for AI Agents at Scale",
+      "url": "https://www.newswire.ca/news-releases/tencent-cloud-previews-cube-sandbox-1-0-an-open-source-sandbox-platform-for-ai-agents-at-scale-818521178.html",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "storyId": "web-1r733uf",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s3",
+      "outlet": "Newswire.ca",
+      "title": "Tencent Cloud Previews Cube Sandbox 1.0, an Open-Source Sandbox Platform for AI Agents at Scale",
+      "url": "https://www.newswire.ca/news-releases/tencent-cloud-previews-cube-sandbox-1-0-an-open-source-sandbox-platform-for-ai-agents-at-scale-818521178.html",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "storyId": "1r733uf",
+      "official": true,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "night",
+    "motif": "network",
+    "en": {
+      "kicker": "AI agents",
+      "big": "Sandbox",
+      "small": "an open-source platform for AI agents"
+    },
+    "fr": {
+      "kicker": "Agents d'IA",
+      "big": "Sandbox",
+      "small": "une plateforme libre pour agents d'IA"
+    }
+  },
+  "en": {
+    "headline": "Tencent Cloud previews Cube Sandbox 1.0, an open-source workspace for AI agents",
+    "news": "Tencent Cloud previewed the general availability release of Cube Sandbox 1.0, its open-source sandbox platform for AI agents, according to its news releases.",
+    "thirty": [
+      "Tencent Cloud previewed Cube Sandbox 1.0, an open-source platform for AI agents.",
+      "It says agents get isolated, persistent workspaces that can pause and resume.",
+      "The release notes will appear on the project's GitHub page."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Tencent Cloud says it gave a first look at Cube Sandbox 1.0, the coming general availability (GA) version of its open-source sandbox platform for AI agents.",
+        "by": "Tencent Cloud",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "text": "Tencent Cloud says the release will pair persistent workspaces for agents with tools to deploy, monitor and maintain highly available sandbox clusters in production.",
+        "by": "Tencent Cloud",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "text": "Tencent Cloud says it open-sourced Cube Sandbox in April 2026 to give agents an isolated environment to run in.",
+        "by": "Tencent Cloud",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "When Cube Sandbox 1.0 will be generally available.",
+      "How much it will cost to run, and what hardware it needs.",
+      "Whether any independent test has checked the platform's claims."
+    ],
+    "matters": "The sources say nothing about effects on ordinary users. What is different now is that developers have a preview of an open-source tool for running AI agents in isolated environments.",
+    "timeline": [
+      {
+        "when": "April 2026",
+        "text": "Tencent Cloud open-sourced Cube Sandbox.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "Dec. 31, 2026",
+        "text": "Tencent Cloud previewed the upcoming GA release of Cube Sandbox 1.0.",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Tencent Cloud, a Chinese cloud company, has shown a preview of an open-source tool called Cube Sandbox 1.0. It gives AI agents, programs that carry out tasks on their own, an isolated space to work in. [s2]",
+        "The company says agents can pause while they wait and pick up again later. Final release notes are due on GitHub. [s1] [s2]"
+      ],
+      "standard": [
+        "Tencent Cloud gave a first look at the upcoming general availability release of Cube Sandbox 1.0, its open-source sandbox platform for running AI agents at scale. [s2]",
+        "The company announced it in a news release dated Dec. 31, 2026, from Shenzhen, China. It says the release will combine persistent execution environments with tools to deploy, monitor and maintain them across a production cluster. [s2]",
+        "The sources do not describe any effect on the public. For developers, the preview shows what an open-source option for isolating agent work may offer. The company says the aim is to run highly available sandbox clusters in production. [s3]",
+        "A sandbox is an isolated space where an agent can run without touching other systems. Tencent Cloud says it open-sourced Cube Sandbox in April 2026 for this purpose. [s1]",
+        "The company describes real agent workloads as bursty: requests can arrive in waves, agents may wait for a model or a person between steps, and one task can run for hours. [s1]",
+        "For those cases, Tencent Cloud says the platform can keep the state of long-running agents, pause sandboxes that sit idle, and restart qualifying ones on compatible nodes once their state has been synchronized. [s1]",
+        "All of this comes from Tencent Cloud's own releases. They give no independent testing, performance figures, pricing or release date for general availability. [s1] [s2]",
+        "Tencent Cloud directs readers to the project's GitHub page for the 1.0 release announcement and release notes. [s2]"
+      ],
+      "expert": [
+        "Tencent Cloud previewed the GA release of Cube Sandbox 1.0, open-sourced in April 2026. It pairs persistent execution environments with deployment, monitoring and maintenance tooling for production clusters. [s1] [s2]",
+        "Stated features: state kept for long-running agents, pausing of idle sandboxes, and resuming of eligible ones on compatible nodes after state synchronization. No benchmarks are given. [s1]"
+      ]
+    },
+    "seoTitle": "Tencent Cloud previews Cube Sandbox 1.0 for AI agents",
+    "dek": "Tencent Cloud says the upcoming general availability release will combine persistent execution environments with tools to deploy, monitor and maintain them across a production cluster.",
+    "metaDescription": "Tencent Cloud previews Cube Sandbox 1.0, open-source sandboxes for AI agents with persistent environments, per its own releases.",
+    "keywords": [
+      "cube sandbox",
+      "tencent cloud",
+      "ai agent sandbox",
+      "open-source sandbox platform",
+      "ai agents"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Tencent Cloud gave a first look at the upcoming general availability release of Cube Sandbox 1.0, its open-source sandbox platform for running AI agents at scale. [s2]",
+          "The company announced it in a news release dated Dec. 31, 2026, from Shenzhen, China. It says the release will combine persistent execution environments with tools to deploy, monitor and maintain them across a production cluster. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The sources do not describe any effect on the public. For developers, the preview shows what an open-source option for isolating agent work may offer. The company says the aim is to run highly available sandbox clusters in production. [s3]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "A sandbox is an isolated space where an agent can run without touching other systems. Tencent Cloud says it open-sourced Cube Sandbox in April 2026 for this purpose. [s1]",
+          "The company describes real agent workloads as bursty: requests can arrive in waves, agents may wait for a model or a person between steps, and one task can run for hours. [s1]",
+          "For those cases, Tencent Cloud says the platform can keep the state of long-running agents, pause sandboxes that sit idle, and restart qualifying ones on compatible nodes once their state has been synchronized. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "All of this comes from Tencent Cloud's own releases. They give no independent testing, performance figures, pricing or release date for general availability. [s1] [s2]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Tencent Cloud directs readers to the project's GitHub page for the 1.0 release announcement and release notes. [s2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When did Tencent Cloud open-source Cube Sandbox?",
+        "a": "Tencent Cloud says it open-sourced Cube Sandbox in April 2026."
+      },
+      {
+        "q": "What will the 1.0 release combine?",
+        "a": "Tencent Cloud says the release will combine persistent execution environments with tools to deploy, monitor and maintain them across a production cluster."
+      },
+      {
+        "q": "Has the platform been independently tested?",
+        "a": "The sources give no independent testing, performance figures, pricing or release date for general availability."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Agents"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Build with AI APIs"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "Tencent Cloud dévoile Cube Sandbox 1.0, un espace de travail libre pour agents d'IA",
+    "news": "Tencent Cloud a présenté en avant-première la version de disponibilité générale de Cube Sandbox 1.0, sa plateforme libre de bacs à sable pour agents d'IA, selon ses communiqués.",
+    "thirty": [
+      "Tencent Cloud a présenté Cube Sandbox 1.0, une plateforme libre pour agents d'IA.",
+      "Selon l'entreprise, les agents disposent d'espaces de travail isolés et persistants, qui peuvent être mis en pause puis repris.",
+      "Les notes de version paraîtront sur la page GitHub du projet."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "Tencent Cloud affirme avoir présenté en avant-première Cube Sandbox 1.0, la prochaine version de disponibilité générale de sa plateforme libre de bacs à sable pour agents d'IA.",
+        "by": "Tencent Cloud",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "text": "Tencent Cloud affirme que cette version réunira des espaces de travail persistants pour les agents et des outils pour déployer, surveiller et entretenir des grappes de bacs à sable à haute disponibilité en production.",
+        "by": "Tencent Cloud",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "text": "Tencent Cloud affirme avoir publié Cube Sandbox en code source libre en avril 2026, afin de donner aux agents un environnement isolé où s'exécuter.",
+        "by": "Tencent Cloud",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "La date de disponibilité générale de Cube Sandbox 1.0.",
+      "Le coût d'exploitation et le matériel requis.",
+      "L'existence d'un test indépendant qui vérifierait les affirmations de l'entreprise sur la plateforme."
+    ],
+    "matters": "Pour les développeurs, cet aperçu donne une idée de ce que peut offrir un outil libre pour faire tourner des agents d'IA dans des environnements isolés.",
+    "timeline": [
+      {
+        "when": "Avril 2026",
+        "text": "Tencent Cloud a publié Cube Sandbox en code source libre.",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "when": "31 décembre 2026",
+        "text": "Tencent Cloud a présenté en avant-première la prochaine version de disponibilité générale de Cube Sandbox 1.0.",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "body": {
+      "plain": [
+        "Tencent Cloud, une entreprise chinoise d'infonuagique, a présenté en avant-première un outil libre appelé Cube Sandbox 1.0. Il offre aux agents d'IA, des programmes qui exécutent des tâches de façon autonome, un espace isolé où travailler. [s2]",
+        "L'entreprise affirme que les agents peuvent se mettre en pause pendant qu'ils attendent, puis reprendre plus tard. Les notes de version doivent paraître sur GitHub. [s1] [s2]"
+      ],
+      "standard": [
+        "Tencent Cloud a présenté en avant-première la prochaine version de disponibilité générale de Cube Sandbox 1.0, sa plateforme libre de bacs à sable pour exécuter des agents d'IA à grande échelle. [s2]",
+        "L'entreprise l'a annoncé dans un communiqué daté du 31 décembre 2026, à Shenzhen, en Chine. Elle dit que cette version réunira des environnements d'exécution persistants et des outils pour les déployer, les surveiller et les entretenir dans une grappe en production. [s2]",
+        "Pour les développeurs, l'aperçu donne une idée de ce que peut offrir une option libre pour isoler le travail des agents. Tencent Cloud dit viser l'exploitation de grappes de bacs à sable à haute disponibilité en production. [s3]",
+        "Un bac à sable est un espace isolé où un agent peut travailler sans toucher aux autres systèmes. Tencent Cloud affirme avoir publié Cube Sandbox en code source libre en avril 2026 dans ce but. [s1]",
+        "L'entreprise décrit les charges de travail réelles des agents comme irrégulières: les requêtes peuvent arriver par vagues, les agents peuvent attendre un modèle ou une personne entre deux étapes, et une seule tâche peut durer des heures. [s1]",
+        "Pour ces cas, Tencent Cloud affirme que la plateforme peut conserver l'état des agents de longue durée, mettre en pause les bacs à sable inactifs et relancer ceux qui sont admissibles sur des nœuds compatibles une fois leur état synchronisé. [s1]",
+        "Ces informations proviennent des communiqués de Tencent Cloud. Les tests indépendants, les mesures de performance, le prix et la date de disponibilité générale restent à connaître. [s1] [s2]",
+        "Tencent Cloud invite les lecteurs à consulter la page GitHub du projet pour l'annonce de la version 1.0 et les notes de version. [s2]"
+      ],
+      "expert": [
+        "Tencent Cloud a présenté la version de disponibilité générale de Cube Sandbox 1.0, publié en code source libre en avril 2026. Elle associe des environnements d'exécution persistants à des outils de déploiement, de surveillance et d'entretien pour les grappes en production. [s1] [s2]",
+        "Fonctions annoncées: conservation de l'état des agents de longue durée, mise en pause des bacs à sable inactifs et reprise des bacs admissibles sur des nœuds compatibles après synchronisation de l'état. [s1]"
+      ]
+    },
+    "seoTitle": "Tencent Cloud présente Cube Sandbox 1.0 pour agents d'IA",
+    "dek": "Tencent Cloud affirme que la prochaine version de disponibilité générale réunira des environnements d'exécution persistants et des outils pour les déployer, les surveiller et les entretenir dans une grappe en production.",
+    "metaDescription": "Tencent Cloud présente Cube Sandbox 1.0, des bacs à sable libres pour agents d'IA avec environnements persistants, selon ses propres communiqués.",
+    "keywords": [
+      "cube sandbox",
+      "tencent cloud",
+      "bac à sable agents ia",
+      "plateforme libre bac à sable",
+      "agents d'ia"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "Tencent Cloud a présenté en avant-première la prochaine version de disponibilité générale de Cube Sandbox 1.0, sa plateforme libre de bacs à sable pour exécuter des agents d'IA à grande échelle. [s2]",
+          "L'entreprise l'a annoncé dans un communiqué daté du 31 décembre 2026, à Shenzhen, en Chine. Elle dit que cette version réunira des environnements d'exécution persistants et des outils pour les déployer, les surveiller et les entretenir dans une grappe en production. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "Pour les développeurs, l'aperçu donne une idée de ce que peut offrir une option libre pour isoler le travail des agents. Tencent Cloud dit viser l'exploitation de grappes de bacs à sable à haute disponibilité en production. [s3]"
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "Un bac à sable est un espace isolé où un agent peut travailler sans toucher aux autres systèmes. Tencent Cloud affirme avoir publié Cube Sandbox en code source libre en avril 2026 dans ce but. [s1]",
+          "L'entreprise décrit les charges de travail réelles des agents comme irrégulières: les requêtes peuvent arriver par vagues, les agents peuvent attendre un modèle ou une personne entre deux étapes, et une seule tâche peut durer des heures. [s1]",
+          "Pour ces cas, Tencent Cloud affirme que la plateforme peut conserver l'état des agents de longue durée, mettre en pause les bacs à sable inactifs et relancer ceux qui sont admissibles sur des nœuds compatibles une fois leur état synchronisé. [s1]"
+        ]
+      },
+      {
+        "kind": "limits",
+        "paras": [
+          "Ces informations proviennent des communiqués de Tencent Cloud. Les tests indépendants, les mesures de performance, le prix et la date de disponibilité générale restent à connaître. [s1] [s2]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Tencent Cloud invite les lecteurs à consulter la page GitHub du projet pour l'annonce de la version 1.0 et les notes de version. [s2]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quand Tencent Cloud a-t-il publié Cube Sandbox en code source libre?",
+        "a": "Tencent Cloud affirme avoir publié Cube Sandbox en code source libre en avril 2026."
+      },
+      {
+        "q": "Que réunira la version 1.0?",
+        "a": "Tencent Cloud affirme que cette version réunira des environnements d'exécution persistants et des outils pour les déployer, les surveiller et les entretenir dans une grappe en production."
+      },
+      {
+        "q": "La plateforme a-t-elle fait l'objet de tests indépendants?",
+        "a": "Les sources ne donnent ni tests indépendants, ni mesures de performance, ni prix, ni date de disponibilité générale."
+      }
+    ],
+    "links": [
+      {
+        "path": "/labs/agents",
+        "label": "Les agents"
+      },
+      {
+        "path": "/labs/build",
+        "label": "Créer avec les API d'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 233,
+    "fr": 270
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-31T07:18:18.791Z",
+      "verdict": "done",
+      "notes": [
+        "224 words",
+        "news → matters → details → limits → next"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-31T07:18:30.225Z",
+      "verdict": "fixed",
+      "notes": [
+        "Too close to prnewswire.com's wording (\"preserve state for long running agents pause idle sandboxes and resume eligible…\") in \"article.details\": say it in our own words, or quote and attribute it.",
+        "Too close to newswire.ca's wording (\"previewed the upcoming general availability ga release of cube sandbox 1 0…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "Too close to Newswire.ca's wording (\"previewed the upcoming general availability ga release of cube sandbox 1 0…\") in \"claimed\": say it in our own words, or quote and attribute it."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-31T07:18:46.486Z",
+      "verdict": "fixed",
+      "notes": [
+        "The 'plain' section calls Cube Sandbox a 'free tool' and the 'matters' text calls it a 'free, open-source tool', citing [s2]. No source says it is free of cost; s2 only mentions the GA release and GitHub. The article's own 'unknown' list says cost is unknown, so this contradicts itself and invents a",
+        "The plain section describes the tool as giving agents a 'safe, walled-off space'. The sources say 'isolated', not 'safe'. Presenting safety as a settled property is a promotional claim the sources do not support."
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-31T07:18:51.127Z",
+      "verdict": "pass",
+      "notes": [
+        "The plain-language section says final release notes are 'due on GitHub'. The source only directs readers to GitHub for the release notes and does not give a date, so 'due' overstates it. Say 'available on GitHub' or 'the company points readers to GitHub'.",
+        "The headline calls Cube Sandbox an 'open-source workspace', which echoes the company's own framing. Consider 'open-source sandbox platform' to match the body, and keep the attribution clear in the dek.",
+        "The 'Matters' paragraph says the company 'says the aim is' to run highly available clusters. Keep this attribution in any reuse so the company's claims are not restated as fact."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2026-12-31T07:19:27.598Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Les textes ne décrivent aucun effet sur le public.\", denial not in the sources: \"Aucun test comparatif est fourni.\".",
+        "270 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-31T07:19:36.262Z",
+      "verdict": "done",
+      "notes": [
+        "en: Tencent Cloud previews Cube Sandbox 1.0 for AI agents (53)",
+        "fr: Tencent Cloud présente Cube Sandbox 1.0 pour agents d'IA (56)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-31T07:19:40.747Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: night/network \"Sandbox\""
+      ]
+    }
+  ]
+}
