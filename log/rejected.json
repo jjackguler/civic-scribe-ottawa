@@ -1,5 +1,18 @@
 [
   {
+    "id": "brief-2026-12-31",
+    "at": "2026-12-31T11:19:00.043Z",
+    "stage": "copy",
+    "headline": "Canadian AI Brief",
+    "reasons": [
+      "Too close to Global News's wording (\"of start up founders that ai would make entrepreneurs…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to Global News's wording (\"a rogue actor exploited a vulnerability involving an employee…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+      "after the rewrite:",
+      "Too close to Global News's wording (\"of start up founders that ai would make entrepreneurs…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "Too close to Global News's wording (\"copies of code for gemini 4 hydrogen and gemini…\") in \"claimed\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "1l430c",
     "at": "2026-12-30T03:15:59.419Z",
     "stage": "copy",
