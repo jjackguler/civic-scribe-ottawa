@@ -4,8 +4,9 @@
   .kg.is-armed    the pieces are at their start; .is-on: in view, so they move. Without either the scene stands finished.
   Movement goes a few steps a second (steps()), like paper under a camera. Only transform, opacity and clip-path move.
 */
-.kg { position: relative; width: 100%; height: 100%; container-type: size; overflow: hidden; --coral-k: #ff6f52; background: var(--kg); color: var(--kt); cursor: pointer; }
-.kg.is-sun { --kg: #fbcb35; --kt: #14171a; } .kg.is-sky { --kg: #a9cfea; --kt: #14171a; } .kg.is-coral { --kg: #ff6f52; --kt: #fcfaf3; } .kg.is-ink { --kg: #14171a; --kt: #f3efe4; } .kg.is-paper { --kg: #f6f4ed; --kt: #14171a; }
+/* clip-path as well as overflow: Safari can let a moving canvas or a layer with its own movement out of a hidden overflow. */
+.kg { position: relative; width: 100%; height: 100%; container-type: size; overflow: hidden; clip-path: inset(0); isolation: isolate; --coral-k: #ff6f52; background: var(--kg); color: var(--kt); cursor: pointer; }
+.kg.is-sun { --kg: #fbcb35; --kt: #14171a; } .kg.is-sky { --kg: #a9cfea; --kt: #14171a; } .kg.is-coral { --kg: #ff6f52; --kt: #fcfaf3; } .kg.is-ink { --kg: #14171a; --kt: #f3efe4; } .kg.is-paper { --kg: #f6f4ed; --kt: #14171a; } :root[data-theme="dark"] .is-black > .kg.is-ink { --kg: #0b0d0e; }
 .kg-s { position: absolute; inset: 0; } .kg-s > * { position: absolute; } .kg img { display: block; max-width: none; } .kg-s :is(em, i) { font-style: normal; }
 .kg-b { left: 2.5cqw; top: 1cqh; font: 780 min(calc(var(--of) * 1cqw / var(--k)), calc(var(--tall) * 1.2cqh))/1 var(--font-ink); font-stretch: 86%; white-space: nowrap; }
 
@@ -67,7 +68,7 @@
 .kg-kite { right: 6cqw; bottom: 6cqh; height: 88cqh; width: auto; transform-origin: 50% 100%; } @keyframes kg-sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(4deg) translateY(-1cqh); } } .is-armed .kg-kite { animation: kg-sway 5s steps(24) infinite; } [data-kg="ideas"] .w3 { height: 16cqh; }
 
 /* A million satellites */
-.kg-globe { left: 50%; top: 50%; width: min(100cqw, 104cqh); aspect-ratio: 1; transform: translate(-50%, -50%); } .kg-globe > * { position: absolute; } .kg-globe canvas { inset: 0; width: 100%; height: 100%; } .kg-globe img { left: 17.75%; top: 17.75%; width: 64.5%; height: 64.5%; }
+.kg-globe { left: 50%; top: 50%; width: min(96cqw, 92cqh); max-width: 96%; aspect-ratio: 1; transform: translate(-50%, -50%); } .kg-globe > * { position: absolute; } .kg-globe canvas { inset: 0; width: 100%; height: 100%; } .kg-globe img { left: 17.75%; top: 17.75%; width: 64.5%; height: 64.5%; }
 
 /* Letters that walk, and letters that roll */
 .kg-walk { left: 0; width: 100%; bottom: 5cqh; display: flex; justify-content: center; align-items: flex-end; font: 780 min(calc(88cqw / var(--k)), 66cqh)/.8 var(--font-ink); font-stretch: 86%; } .kg-walk span { display: grid; justify-items: center; } .kg-walk b { font-weight: inherit; z-index: 1; }
@@ -112,7 +113,9 @@
 .is-cut .sg-w > .pw-h { font-size: clamp(34px, min(6.3cqw, calc(var(--h) * .118)), 92px); margin: 0; } .pw-h a { color: inherit; text-decoration: none; }
 
 /* Films as lamps, first thing on the page: a row of stories to tap. */
-.lmb.is-row { padding: 0 0 12px; } .is-row .lm-wire { margin-top: 0; } .is-row .lm-top, .is-row .lm-again { display: none; } .is-row .lm { grid-template-columns: repeat(var(--n), 116px); justify-content: space-between; width: max(100%, calc(var(--n) * 130px)); padding-bottom: 0; } .is-row .lm li { min-width: 0; padding-top: calc(var(--y) * .42); } .is-row .lm li::before { height: calc(var(--y) * .42 + 6px); }
+.lmb.is-row { position: relative; z-index: 1; padding: 0 0 42px; } .sg-box.is-front { position: relative; z-index: 0; isolation: isolate; overflow: hidden; }
+/* A torn strip of newsprint ends the row: whatever turns or flies on the pages below stays below. */
+.is-row::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30px; background: url("/img/collage/wave-news.webp") 0 0 / auto 96px repeat-x; } .is-row .lm-wire { margin-top: 0; } .is-row .lm-top, .is-row .lm-again { display: none; } .is-row .lm { grid-template-columns: repeat(var(--n), 116px); justify-content: space-between; width: max(100%, calc(var(--n) * 130px)); padding-bottom: 0; } .is-row .lm li { min-width: 0; padding-top: calc(var(--y) * .42); } .is-row .lm li::before { height: calc(var(--y) * .42 + 6px); }
 .is-row .lm-lamp { width: 82px; height: auto; margin-inline: auto; } .is-row .lm-t { font-size: 14.5px; line-height: 1.18; margin-top: 6px; text-align: center; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } .is-row .lm-s { font-size: 12.5px; text-align: center; margin-top: 3px; } .is-row .lm-s i { display: none; }
 
 /* The foot of every page is torn, and its edge moves a little. */

@@ -293,6 +293,10 @@ for (const [name, slug] of [["titanic", "titanic-1912"], ["chernobyl", "chernoby
     for (const [, file] of html.matchAll(/src="(\/img\/[^"]+)"/g)) assert(existsSync(join(ROOT, "public", file)), `${id}: no picture ${file}`);
     if (/titanic|canoe|press\.webp|typewriter|lawyer|earth/.test(html) || id === "watch") assert(SCENES[id].credit?.[l], `${id}: the old picture has no credit`);
   }
+  // The globe stays on its own page: it once stood 4 % taller than its scene and touched the lamps above (owner, 31 Dec 2026).
+  const css = read("src/collage.css"), globe = css.match(/\.kg-globe \{[^}]*?width: min\((\d+)cqw, (\d+)cqh\)/);
+  assert(globe && Number(globe[1]) <= 96 && Number(globe[2]) <= 94, "the globe is larger than its scene");
+  assert(/\.kg \{[^}]*overflow: hidden;[^}]*clip-path: inset\(0\)/.test(css), "a scene keeps its pieces inside");
   for (const s of Object.values(STORY_SCENES)) assert(s in SCENES, `no such scene: ${s}`);
   assert.equal(paperWords("OpenAI plans <2 offices").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(), "OpenAI plans &lt;2 offices", "a cut-out headline still reads as one sentence");
   assert(paperNumber("69 %").includes('<span class="sr-only">69 %</span>'), "a number is read aloud once");
