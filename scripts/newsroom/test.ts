@@ -21,7 +21,7 @@ import { clip, publishedWords, sourceText, briefPrompt, trimDraft, copyProblems,
 import { cannedModels, type CallCtx, type Models } from "./models";
 import { findPhoto, licenseOk, readOrder, usable } from "./photo";
 import { toRaw } from "./shape";
-import { DEFAULT_DIRECTIVES, parseDirectives, directivesPrompt, matchesTopic, bannedBy, targetRoom, torontoClock, loadDirectives } from "./directives";
+import { DEFAULT_DIRECTIVES, parseDirectives, directivesPrompt, matchesTopic, bannedBy, targetRoom, torontoClock, loadDirectives, publishedOnTorontoDay } from "./directives";
 import { ADVISORY, pickBrief, pickEvents, PROMO, researchable, sameRelease, splitForReporting } from "./pick";
 import { parseJson } from "./models";
 import { citedPassages, hasPaperTrail, isPrimary, NOT_AN_EVENT, passagesToStories, primaryPages, researchEvent, SEARCH_USD } from "./research";
@@ -484,6 +484,16 @@ test("the daily target only ever stops work early", () => {
   assert.equal(targetRoom(4, d), 1);
   assert.equal(targetRoom(7, d), 0);
   assert.equal(targetRoom(0, DIR), DIR.target.max);
+});
+test("the daily target counts the Toronto day, so evening pieces don't use up the next morning", () => {
+  // 30 Dec 2026: three pieces out on the evening of the 29th (Toronto) filled the 30th's UTC target, and the 30th got nothing.
+  const evening = ["2026-12-30T00:16:43Z", "2026-12-30T00:16:43Z", "2026-12-30T04:48:31Z"]; // 19:16 and 23:48 on 29 Dec, Toronto
+  const morning = Date.parse("2026-12-30T13:00:00Z"); // 08:00 on 30 Dec, Toronto
+  assert.equal(publishedOnTorontoDay(evening, morning), 0);
+  assert.equal(publishedOnTorontoDay(evening, Date.parse("2026-12-30T04:59:00Z")), 3); // still 29 Dec in Toronto
+  assert.equal(publishedOnTorontoDay([...evening, "2026-12-30T12:11:00Z"], morning), 1);
+  // Summer time: 03:30 UTC is still the previous day in Toronto (UTC-4).
+  assert.equal(publishedOnTorontoDay(["2026-07-02T03:30:00Z"], Date.parse("2026-07-01T20:00:00Z")), 1);
 });
 
 console.log("picking events (directives, gathering, the morning brief)");

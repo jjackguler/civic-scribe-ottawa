@@ -156,6 +156,16 @@ export function targetRoom(publishedToday: number, d: Pick<Directives, "target">
   return Math.max(0, d.target.max - publishedToday);
 }
 
+/**
+ * How many pieces count against today's target: those published on the current Toronto day.
+ * The site runs on Toronto time; counting by UTC let pieces published after 19:00 Toronto
+ * fill the next day's target, so the next morning (and its brief) got nothing (30 Dec 2026).
+ */
+export function publishedOnTorontoDay(createdAt: string[], now = Date.now()): number {
+  const today = torontoClock(now).date;
+  return createdAt.filter(t => torontoClock(Date.parse(t)).date === today).length;
+}
+
 /** The local hour and date in Toronto, the site's clock. */
 export function torontoClock(now = Date.now()): { hour: number; date: string } {
   const p = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Toronto", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hourCycle: "h23" }).formatToParts(new Date(now));

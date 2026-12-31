@@ -34,7 +34,7 @@ import { hasPaperTrail, loadResearchLog, NOT_AN_EVENT, primaryPages, researchEve
 import { writeDraftsPreview } from "./preview";
 import type { Story } from "../../src/lib/news-engine";
 import { copyEditor, pageDesigner, reporter, seoEditor, standardsEditor, standardsRewrite, translator, useDirectives, type Event, type Seo, type SeoCopy } from "./roles";
-import { focusHits, loadDirectives, targetRoom, type Directives } from "./directives";
+import { focusHits, loadDirectives, publishedOnTorontoDay, targetRoom, torontoClock, type Directives } from "./directives";
 import type { Draft } from "./shape";
 import { openStore, type Store } from "./store";
 
@@ -257,9 +257,10 @@ async function main() {
   const budget = Math.min(MAX, Math.max(0, DAILY - attemptedToday));
   if (budget === 0) { log(`Caps reached (${attemptedToday} attempted today, cap ${DAILY}; ${MAX} per run). Nothing to do.`); return finish(models); }
   // The owner's daily target: once `max` pieces are out today, stop (no more paid calls). It never raises the caps above.
-  const publishedToday = store.index.items.filter(i => i.createdAt.startsWith(today)).length;
+  // Counted on the Toronto day, the site's clock; the cost caps above stay on the UTC day.
+  const publishedToday = publishedOnTorontoDay(store.index.items.map(i => i.createdAt));
   const room = targetRoom(publishedToday, directives);
-  log(`Today (UTC ${today}): ${publishedToday} published, target ${directives.target.min}-${directives.target.max}.`);
+  log(`Today (Toronto ${torontoClock().date}): ${publishedToday} published, target ${directives.target.min}-${directives.target.max}.`);
   if (room === 0) { log(`Daily target reached (${publishedToday} of ${directives.target.max}). Nothing more today.`); return finish(models); }
 
   const seen = {
