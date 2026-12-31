@@ -13,6 +13,7 @@ export function SiteFooter() {
   const to = (i: MenuItem) => <Link key={`${i.to}${i.section ?? ""}`} to={i.to as never} search={(i.section ? { section: i.section } : undefined) as never}>{i.label[locale]}</Link>;
   return (
     <footer className="ft">
+      <i className="ft-tear" aria-hidden="true" />
       <div className="w">
         <div className="ft-a">
           <Link to="/" className="ft-n" aria-label={SITE.name}><Nameplate /></Link>

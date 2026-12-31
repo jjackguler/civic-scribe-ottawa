@@ -4,7 +4,8 @@
  * Pure module: the server, the browser, the tests and the example pages use the same code.
  */
 import type { Figure, Item, Sheet } from "@/editions/sheet";
-import type { Film, FilmPanel, Head, Panel } from "@/editions/stage";
+import type { CollagePanel, Film, FilmPanel, Head, Panel } from "@/editions/stage";
+import { STORY_SCENES } from "./scenes";
 import { calmCover, coverOf } from "./cover-specs";
 import { deskOfOriginal, type DeskId } from "./desks";
 import { BYLINE, creditWord, stripAllMarkers, type NewsroomSummary } from "./newsroom-types";
@@ -49,12 +50,22 @@ export function filmOn(s: NewsroomSummary, films: Original[]): Original | undefi
 
 export function storyPanel(s: NewsroomSummary, l: L, sun = false): Panel {
   const x = { paras: [], by: BYLINE[l], credit: `${creditWord(s, l)} ${s.outlets.slice(0, 3).join(", ")}.`, href: localePath(`/article/${s.slug[l]}`, l), more: MORE[l] };
-  const base = { by: x.by, credit: x.credit, href: x.href, more: x.more }, image = photoFor(s);
+  const base = { by: x.by, credit: x.credit, href: x.href, more: x.more }, image = photoFor(s), scene = STORY_SCENES[s.id];
+  if (scene) return { ...base, kind: "scene", scene, headline: s[l].headline, dek: s[l].dek };
   const c = coverOf(s.id, l, x) ?? calmCover(s, l, image && { src: topicPhotoUrl(image, 960), alt: imageAlt(image, l) }, image ? creditLine(image, l) : "", x);
   if (c.kind === "object") return { ...base, kind: "picture", shape: c.shape, headline: c.headline, dek: c.dek, image: c.image, caption: c.note ? `${c.note.lead} ${c.note.text}` : "" };
   if (c.kind === "calm" && c.image) return { ...base, kind: "picture", shape: "photo", headline: c.headline, dek: s[l].dek, image: c.image, caption: c.photo };
-  const quote = c.kind === "quote" || c.kind === "calm" ? c.quote : null;
-  return { ...base, kind: "words", tone: sun ? "sun" : "white", headline: c.headline, dek: s[l].dek, quote };
+  const quote = c.kind === "quote" || c.kind === "calm" ? c.quote : null, figure = quote ? null : figureOf(s, l);
+  if (figure) return { ...base, kind: "count", big: figure.big, small: figure.small, headline: c.headline };
+  return { ...base, kind: "words", tone: sun ? "sun" : "sky", headline: c.headline, dek: s[l].dek, quote, cut: !quote };
+}
+
+/** The front page's stage (owner, 30 Dec 2026: "not only our own films"): stories drawn as collages, and films between them. */
+export function frontStage(stories: NewsroomSummary[], originals: Original[], l: L, told: NewsroomSummary[] = []): { panels: Panel[]; stories: string[]; films: string[] } {
+  const pool = stories.filter(s => !told.includes(s)).slice(0, 16), rank = (s: NewsroomSummary) => (STORY_SCENES[s.id] ? 0 : figureOf(s, l) ? 1 : 2);
+  const tell = pool.map((s, i) => ({ s, i, r: rank(s) })).sort((a, b) => a.r - b.r || a.i - b.i).slice(0, 3).map(x => x.s);
+  const show = forStage(originals, l).filter(o => ![...told, ...tell].some(s => filmOn(s, [o]))).slice(0, 2), t = tell.map((s, i) => storyPanel(s, l, i === 1)), f = show.map(o => filmPanel(o, l));
+  return { panels: [t[0], f[0], t[1], f[1], t[2]].filter((p): p is Panel => !!p), stories: tell.map(s => s.id), films: show.map(o => o.id) };
 }
 
 /** Black, white, yellow, black, white: a film first, never two fields of one colour side by side when it can be helped. */
@@ -65,9 +76,12 @@ export function weave(stories: NewsroomSummary[], films: Original[], l: L): { pa
 }
 
 /** A section's stage. On News the films about Canada are left to the Canada page while there are others. */
-export function sectionStage(stories: NewsroomSummary[], originals: Original[], l: L, desk?: DeskId) {
+export function sectionStage(stories: NewsroomSummary[], originals: Original[], l: L, desk?: DeskId, opener?: "news" | "canada") {
   const all = forStage(originals, l), here = desk ? all.filter(o => deskOfOriginal(o) === desk) : all.filter(o => deskOfOriginal(o) !== "canada");
-  return weave(stories, here.length > 1 ? here : desk ? here : all, l);
+  const out = weave(stories, here.length > 1 ? here : desk ? here : all, l);
+  if (!opener) return out;
+  const first: CollagePanel = { kind: "collage", scene: opener, headline: opener === "news" ? (l === "fr" ? "Actualités" : "News") : "Canada", href: localePath(opener === "news" ? "/news" : "/canada", l), extra: opener === "news" ? { lines: stories.slice(0, 6).map(s => ({ text: s[l].headline, href: localePath(`/article/${s.slug[l]}`, l) })) } : undefined };
+  return { ...out, panels: [first, ...out.panels] };
 }
 /** Films only. `told`: summaries already large on the same page, whose own film would say it twice. */
 export const filmStage = (originals: Original[], l: L, n = 5, told: NewsroomSummary[] = []): Panel[] => forStage(originals, l).filter(o => !told.some(s => filmOn(s, [o]))).slice(0, n).map(o => filmPanel(o, l));

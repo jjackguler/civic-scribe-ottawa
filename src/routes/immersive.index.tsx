@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { FlyMap } from "@/components/editions/FlyMap";
 import { PageShell } from "@/components/PageShell";
+import { CollageBand } from "@/components/editions/Collage";
 import { Turn } from "@/components/editions/Section";
 import { getNewsroomFast, useNewsroom } from "@/lib/newsroom";
 import { useLocale } from "@/lib/locale-context";
@@ -15,8 +16,8 @@ export const Route = createFileRoute("/immersive/")({
   head: ({ match }) =>
     seoHead(match, {
       title: {
-        en: `Places: fly into the story — ${SITE.name}`,
-        fr: `Lieux : entrez dans la nouvelle — ${SITE.name}`,
+        en: `Immersive Journalism: walk into the story — ${SITE.name}`,
+        fr: `Journalisme immersif : entrez dans la nouvelle — ${SITE.name}`,
       },
       description: {
         en: "One map of the day's AI news, and historic cases you can walk through: reconstructed places, explained mechanisms and the records behind every claim. Chernobyl, 1986, Titanic, 1912, and Challenger, 1986.",
@@ -36,7 +37,8 @@ function ImmersiveHub() {
 
   return (
     <PageShell>
-      <h1 className="sr-only">{fr ? "Lieux : le journalisme immersif d'AI Broadsheet" : "Places: immersive journalism from AI Broadsheet"}</h1>
+      <h1 className="sr-only">{fr ? "Le journalisme immersif d'AI Broadsheet" : "Immersive Journalism from AI Broadsheet"}</h1>
+      <CollageBand id="immersive" low />
       <FlyMap items={data?.items ?? []} />
       <div className="ed">
         <section className="how"><div className="w">

@@ -135,7 +135,7 @@ const sections = read("src/lib/sections.ts"), routes = new Set(readdirSync(join(
 const menu = [...sections.matchAll(/to: "(\/[^"]*)"/g)].map(m => m[1]);
 for (const to of menu) assert(routes.has(to) || to === "/immersive/challenger-1986", `menu points to a page that is not there: ${to}`);
 for (const to of ["/news", "/week", "/canada", "/government", "/funding", "/reality-check", "/ledger", "/standards", "/corrections", "/editor", "/desk", "/listen", "/immersive", "/originals", "/sir-jack", "/labs", "/labs/young", "/learn", "/glossary", "/tools", "/showcase", "/app", "/ask", "/about", "/newsletter", "/tips", "/advertise", "/ideas", "/authors", "/back-page"]) assert(menu.includes(to), `missing from the menu: ${to}`);
-assert.equal((sections.match(/^    id: "/gm) ?? []).length, 7, "seven sections");
+assert.equal((sections.match(/^    id: "/gm) ?? []).length, 8, "eight sections");
 
 // Pictures named in the new pages exist, and none is heavy.
 for (const f of readdirSync(join(ROOT, "public/img/editions"))) assert(readFileSync(join(ROOT, "public/img/editions", f)).length < 110_000, `${f} is over 110 KB`);
@@ -281,6 +281,25 @@ for (const [name, slug] of [["titanic", "titanic-1912"], ["chernobyl", "chernoby
   assert(parts.filter(f => f.endsWith(".js")).some(f => read(`${walk}/assets/${f}`).includes(`civic-scribe-ottawa@${sha}/immersive/${slug}/`)), `the ${name} walk was built for other media: build it again`);
   for (const m of first.matchAll(/\.\/assets\/([^"]+)/g)) assert(parts.includes(m[1]), `the ${name} walk misses ${m[1]}`);
   assert(/noindex/.test(first) && read(`${walk}/film/${slug}.en.vtt`).startsWith("WEBVTT"));
+}
+
+// Moving collages (30 Dec 2026): every scene draws in both languages, its pictures are there, and old pictures are named.
+{
+  const { sceneHtml, SCENES, paperWords, paperNumber } = await import("../src/editions/collage"), { STORY_SCENES } = await import("../src/lib/scenes");
+  for (const id of Object.keys(SCENES) as (keyof typeof SCENES)[]) for (const l of ["en", "fr"] as const) {
+    const html = sceneHtml(id, l, { claim: `A "claim" <b>`, verdict: "False", lines: [{ text: "One <i>", href: "/a" }] });
+    assert(!/undefined|NaN/.test(html), `scene ${id} ${l}`);
+    assert(!html.includes("<b>\"") && !html.includes("One <i>"), `scene ${id} escapes its words`);
+    for (const [, file] of html.matchAll(/src="(\/img\/[^"]+)"/g)) assert(existsSync(join(ROOT, "public", file)), `${id}: no picture ${file}`);
+    if (/titanic|canoe|press\.webp|typewriter|lawyer|earth/.test(html) || id === "watch") assert(SCENES[id].credit?.[l], `${id}: the old picture has no credit`);
+  }
+  // The globe stays on its own page: it once stood 4 % taller than its scene and touched the lamps above (owner, 31 Dec 2026).
+  const css = read("src/collage.css"), globe = css.match(/\.kg-globe \{[^}]*?width: min\((\d+)cqw, (\d+)cqh\)/);
+  assert(globe && Number(globe[1]) <= 96 && Number(globe[2]) <= 94, "the globe is larger than its scene");
+  assert(/\.kg \{[^}]*overflow: hidden;[^}]*clip-path: inset\(0\)/.test(css), "a scene keeps its pieces inside");
+  for (const s of Object.values(STORY_SCENES)) assert(s in SCENES, `no such scene: ${s}`);
+  assert.equal(paperWords("OpenAI plans <2 offices").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(), "OpenAI plans &lt;2 offices", "a cut-out headline still reads as one sentence");
+  assert(paperNumber("69 %").includes('<span class="sr-only">69 %</span>'), "a number is read aloud once");
 }
 
 console.log("Editions checks passed.");

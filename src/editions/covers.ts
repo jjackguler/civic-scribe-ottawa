@@ -9,6 +9,7 @@
  * Plain HTML strings: the same code draws them on the server, in React and in the example pages.
  * Every word comes from the summary or from the cover's own entry in cover-specs.ts.
  */
+import { paperWords } from "./collage";
 import { pencilHtml, type Pencil } from "./pencil";
 import { firstLetter } from "./sheet";
 import { typeHtml } from "./type";
@@ -84,6 +85,10 @@ function object(c: ObjectCover): string {
   const note = c.note ? `<p class="cv-note"><b>${esc(c.note.lead)}</b> ${esc(c.note.text)}</p>` : "";
   return `<div class="w cv-ob">${pic}<div>${lead(c)}<p class="cv-dek">${esc(c.dek)}</p>${note}</div><div class="cv-t">${opening(c.paras)}</div>${foot(c)}</div>`;
 }
+
+export type Row = { headline: string; line: string; credit: string; href: string; image?: { src: string; alt: string } | null; photo?: string; /** No picture: the story's own word or number, cut out of paper. */ word?: string };
+/** Stories under the day's page, one after another: nothing large, no colour, a hairline and air between them. */
+export const rowsHtml = (rows: Row[]): string => rows.map(r => `<article class="qr"><div class="qr-m">${r.image ? `<img src="${esc(r.image.src)}" alt="${esc(r.image.alt)}" width="480" height="270" loading="lazy" decoding="async">` : r.word ? `<div class="qr-w" aria-hidden="true">${paperWords(r.word)}</div>` : ""}<small>${esc(r.credit)}${r.photo ? `<br>${esc(r.photo)}` : ""}</small></div><h3><a href="${esc(r.href)}">${esc(r.headline)}</a></h3><p>${esc(r.line)}</p></article>`).join("");
 
 export function coverHtml(c: Cover): string {
   return c.kind === "quote" ? quote(c) : c.kind === "object" ? object(c) : c.kind === "calm" ? calm(c) : c.kind === "hang" ? hang(c) : c.kind === "interrupt" ? interrupt(c) : c.kind === "doors" ? doors(c) : ledger(c);

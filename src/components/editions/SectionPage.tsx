@@ -14,10 +14,10 @@ import { t } from "@/lib/i18n";
 
 export function SectionPage({ title, page, desk, stories: all, originals, text, loading, nav, middle, figure = "share" }: { title: string; page: "/news" | "/canada"; desk?: DeskId; stories: NewsroomSummary[]; originals: Original[]; text?: LeadText[]; loading?: boolean; nav?: ReactNode; middle?: ReactNode; figure?: "share" | false }) {
   const { locale } = useLocale(), fr = locale === "fr", stories = all.filter(s => readsRight(s, locale));
-  const { panels, used } = sectionStage(stories, originals, locale, desk), { sheet, rows, rail, films } = sheetOf(stories, originals, used, locale, { desk, figure, text });
+  const { panels, used } = sectionStage(stories, originals, locale, desk, page === "/canada" ? "canada" : desk ? undefined : "news"), { sheet, rows, rail, films } = sheetOf(stories, originals, used, locale, { desk, figure, text });
   return (
     <>
-      <Folio title={title} page={page}>{nav}</Folio>
+      <Folio title={title} page={page} quiet={!desk || page === "/canada"}>{nav}</Folio>
       <Stage panels={panels} title={title} />
       <Films films={films}>
         {!stories.length && <div className="ed"><p className="w hd-t">{loading ? t("loading", locale) : fr ? "Aucun résumé pour le moment." : "No summaries right now."}</p></div>}
