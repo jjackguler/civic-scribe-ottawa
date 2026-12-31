@@ -1,5 +1,16 @@
 [
   {
+    "id": "h6q4ic",
+    "at": "2026-12-31T19:21:43.528Z",
+    "stage": "translator",
+    "headline": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): denial not in the sources: \"Hugging Face affirme que Banyan, bâti sur les deux, couvre plus de 125 000 varia\".",
+      "attempt 2: Not in the sources (names or numbers): denial not in the sources: \"Selon entreprise, aucune clé API n\".",
+      "attempt 3: Not in the sources (names or numbers): denial not in the sources: \"Hugging Face affirme que Banyan, construit sur les deux, couvre plus de 125 000 \"."
+    ]
+  },
+  {
     "id": "brief-2026-12-31",
     "at": "2026-12-31T11:19:00.043Z",
     "stage": "copy",
