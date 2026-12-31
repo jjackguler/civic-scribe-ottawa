@@ -1,5 +1,10 @@
 [
   {
+    "key": "article:37yx00",
+    "at": "2026-12-31T01:53:19.600Z",
+    "reason": "fact guard / layout check failed twice: scene 9 (outro): \"lines[0]\" must be at most 24 characters (got \"Google lists 60 launches.\"); not in the sources: 60. 60"
+  },
+  {
     "key": "article:90gud9",
     "at": "2026-12-30T18:45:58.031Z",
     "reason": "fact guard / layout check failed twice: title: no question or exclamation marks, no hype words; not in the sources: Unconfirmed, CLAIMED"
