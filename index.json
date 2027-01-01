@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-31T07:19:40.750Z",
+  "updatedAt": "2027-01-01T19:22:26.098Z",
   "items": [
+    {
+      "id": "131b7n2",
+      "slug": {
+        "en": "nsa-post-quantum-encryption-algorithms",
+        "fr": "nsa-algorithmes-chiffrement-post-quantique"
+      },
+      "createdAt": "2027-01-01T19:22:26.094Z",
+      "updatedAt": "2027-01-01T19:22:26.094Z",
+      "topic": "applications",
+      "format": "standard",
+      "outlets": [
+        "nsa.gov",
+        "The Globe and Mail"
+      ],
+      "times": [
+        "2026-12-31T14:52:34.000Z",
+        "2026-12-31T14:52:34.000Z"
+      ],
+      "storyIds": [
+        "web-ky5ng2",
+        "131b7n2"
+      ],
+      "official": false,
+      "cover": {
+        "color": "lake",
+        "motif": "grid",
+        "en": {
+          "kicker": "NSA guidance",
+          "big": "DSA",
+          "small": "should be mitigated immediately"
+        },
+        "fr": {
+          "kicker": "Conseils de la NSA",
+          "big": "DSA",
+          "small": "doivent être corrigés immédiatement"
+        }
+      },
+      "words": 182,
+      "en": {
+        "headline": "NSA names the encryption algorithms it wants moved to post-quantum protection fast",
+        "dek": "In a follow-up joint statement, the U.S. National Security Agency lists algorithms to shift to post-quantum cryptography on an accelerated timeline. It calls DSA and two other types the most vulnerable.",
+        "news": "The NSA says DSA, deprecated Diffie-Hellman groups and pairing-based cryptography should be mitigated immediately, and elliptic curve cryptography moved quickly to post-quantum cryptography.",
+        "matters": "The NSA's list tells organizations which kinds of encryption it wants replaced first. The sources do not say what this changes for ordinary people."
+      },
+      "fr": {
+        "headline": "La NSA nomme les algorithmes de chiffrement à migrer rapidement vers une protection post-quantique",
+        "dek": "Dans une déclaration conjointe, la NSA américaine liste les algorithmes à migrer vers la cryptographie post-quantique, selon un calendrier accéléré. Elle juge DSA et deux autres types les plus vulnérables.",
+        "news": "La NSA affirme que DSA, les groupes Diffie-Hellman désuets et la cryptographie fondée sur les couplages doivent être corrigés immédiatement, et que la cryptographie sur courbes elliptiques doit migrer rapidement vers la cryptographie post-quantique.",
+        "matters": "La liste de la NSA indique aux organisations quels types de chiffrement elle veut voir remplacés en premier. Les textes consultés ne précisent pas ce que cela change pour la population."
+      }
+    },
     {
       "id": "1r733uf",
       "slug": {

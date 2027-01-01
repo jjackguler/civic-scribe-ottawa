@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "id": "131b7n2",
+  "slug": {
+    "en": "nsa-post-quantum-encryption-algorithms",
+    "fr": "nsa-algorithmes-chiffrement-post-quantique"
+  },
+  "createdAt": "2027-01-01T19:22:26.094Z",
+  "updatedAt": "2027-01-01T19:22:26.094Z",
+  "topic": "applications",
+  "format": "standard",
+  "sources": [
+    {
+      "key": "s1",
+      "outlet": "nsa.gov",
+      "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography > National Security Agency/Central Security Service > Press Release View",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "publishedAt": "2026-12-31T14:52:34.000Z",
+      "storyId": "web-ky5ng2",
+      "official": true,
+      "lang": "en"
+    },
+    {
+      "key": "s2",
+      "outlet": "The Globe and Mail",
+      "title": "NSA identifies cryptographic algorithms it earlier flagged as vulnerable to AI",
+      "url": "https://www.theglobeandmail.com/business/technology/article-nsa-identifies-cryptographic-algorithms-vulnerable-to-ai/",
+      "publishedAt": "2026-12-31T14:52:34.000Z",
+      "storyId": "131b7n2",
+      "official": false,
+      "lang": "en"
+    }
+  ],
+  "background": [],
+  "cover": {
+    "color": "lake",
+    "motif": "grid",
+    "en": {
+      "kicker": "NSA guidance",
+      "big": "DSA",
+      "small": "should be mitigated immediately"
+    },
+    "fr": {
+      "kicker": "Conseils de la NSA",
+      "big": "DSA",
+      "small": "doivent être corrigés immédiatement"
+    }
+  },
+  "en": {
+    "headline": "NSA names the encryption algorithms it wants moved to post-quantum protection fast",
+    "news": "The NSA says DSA, deprecated Diffie-Hellman groups and pairing-based cryptography should be mitigated immediately, and elliptic curve cryptography moved quickly to post-quantum cryptography.",
+    "thirty": [
+      "The NSA has named the encryption algorithms it wants migrated to post-quantum protection.",
+      "DSA, old diffie-Hellman groups and pairing-based cryptography are called most vulnerable.",
+      "Elliptic curve cryptography should follow quickly, the agency says."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "The NSA says its assessment has not changed and that its call for accelerated migration to post-quantum cryptography (PQC) should be treated with an increased sense of urgency.",
+        "by": "nsa.gov",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "The NSA says elliptic curve cryptography should be transitioned quickly, in line with its own guidance and guidance from NIST and CISA.",
+        "by": "nsa.gov",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "What deadline the accelerated timeline sets.",
+      "What exactly the earlier warning was based on."
+    ],
+    "matters": "The NSA's list tells organizations which kinds of encryption it wants replaced first. The sources do not say what this changes for ordinary people.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "A U.S. security agency, the NSA, has said which kinds of digital locks used to protect data should be replaced soon. The new locks are built to resist future powerful computers, known as post-quantum cryptography. [s1]",
+        "It says three older types are the most at risk and need fixing right away. A fourth, elliptic curve cryptography, should be replaced quickly. [s1]"
+      ],
+      "standard": [
+        "The U.S. National Security Agency has named the cryptographic algorithms it wants moved to post-quantum cryptography on an accelerated timeline, in a follow-up joint statement. [s1]",
+        "The Globe and Mail reports that the agency had earlier issued a cryptic warning about a \"significant threat\" to encryption, which caused widespread speculation. [s2]",
+        "The statement is aimed at protecting sensitive information, and it sets an order of priority for which encryption to replace first. [s1] The reporting gives no detail on direct effects for individuals.",
+        "The NSA says its assessment has not changed and that the call for accelerated migration should be treated with increased urgency. [s1]",
+        "It names DSA, the deprecated Diffie-Hellman groups and pairing-based cryptography as the most vulnerable, and says they should be mitigated immediately. [s1]",
+        "Elliptic curve cryptography should be transitioned quickly, following the NSA's guidance and that of NIST and CISA, the statement says. [s1] The agency also asks organizations to keep up basic security habits, such as rechecking credentials and installing patches as flaws come to light. [s1]",
+        "The reporting gives no specific deadline for the migration. The NSA describes the timeline only as accelerated. [s1]"
+      ],
+      "expert": [
+        "The NSA follow-up joint statement says DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are most vulnerable and call for immediate mitigation. Elliptic curve cryptography should move quickly, per the NSA's CSA and NIST and CISA guidance. [s1]",
+        "The Globe and Mail frames the algorithms as vulnerable to AI, while the NSA text describes a PQC migration. [s1] [s2]"
+      ]
+    },
+    "seoTitle": "NSA names encryption algorithms to move to post-quantum",
+    "dek": "In a follow-up joint statement, the U.S. National Security Agency lists algorithms to shift to post-quantum cryptography on an accelerated timeline. It calls DSA and two other types the most vulnerable.",
+    "metaDescription": "The U.S. NSA names encryption algorithms it wants moved to post-quantum protection sooner, and says DSA is among the most vulnerable.",
+    "keywords": [
+      "post-quantum cryptography",
+      "nsa encryption algorithms",
+      "dsa vulnerability",
+      "elliptic curve cryptography",
+      "cryptographic migration"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "The U.S. National Security Agency has named the cryptographic algorithms it wants moved to post-quantum cryptography on an accelerated timeline, in a follow-up joint statement. [s1]",
+          "The Globe and Mail reports that the agency had earlier issued a cryptic warning about a \"significant threat\" to encryption, which caused widespread speculation. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "The statement is aimed at protecting sensitive information, and it sets an order of priority for which encryption to replace first. [s1] The reporting gives no detail on direct effects for individuals."
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "The NSA says its assessment has not changed and that the call for accelerated migration should be treated with increased urgency. [s1]",
+          "It names DSA, the deprecated Diffie-Hellman groups and pairing-based cryptography as the most vulnerable, and says they should be mitigated immediately. [s1]",
+          "Elliptic curve cryptography should be transitioned quickly, following the NSA's guidance and that of NIST and CISA, the statement says. [s1] The agency also asks organizations to keep up basic security habits, such as rechecking credentials and installing patches as flaws come to light. [s1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "The reporting gives no specific deadline for the migration. The NSA describes the timeline only as accelerated. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which algorithms does the NSA say are most vulnerable?",
+        "a": "The NSA names DSA, deprecated Diffie-Hellman groups and pairing-based cryptography as the most vulnerable, and says they should be mitigated immediately."
+      },
+      {
+        "q": "Is there a deadline for the migration?",
+        "a": "The reporting gives no specific deadline. The NSA describes the timeline only as accelerated."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Use AI safely: accuracy, privacy and scams"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "AI safety and responsible use"
+      }
+    ]
+  },
+  "fr": {
+    "headline": "La NSA nomme les algorithmes de chiffrement à migrer rapidement vers une protection post-quantique",
+    "news": "La NSA affirme que DSA, les groupes Diffie-Hellman désuets et la cryptographie fondée sur les couplages doivent être corrigés immédiatement, et que la cryptographie sur courbes elliptiques doit migrer rapidement vers la cryptographie post-quantique.",
+    "thirty": [
+      "La NSA a nommé les algorithmes de chiffrement qu'elle veut voir migrer vers une protection post-quantique.",
+      "DSA, les anciens groupes diffie-Hellman et la cryptographie fondée sur les couplages sont jugés les plus vulnérables.",
+      "La cryptographie sur courbes elliptiques doit suivre rapidement, selon la NSA."
+    ],
+    "confirmed": [],
+    "claimed": [
+      {
+        "text": "La NSA affirme que son évaluation n'a pas changé et que son appel à une migration accélérée vers la cryptographie post-quantique (PQC) doit être traité avec une urgence accrue.",
+        "by": "nsa.gov",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "La NSA affirme que la cryptographie sur courbes elliptiques doit être migrée rapidement, conformément à ses propres directives et à celles du NIST et de la CISA.",
+        "by": "nsa.gov",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "unknown": [
+      "Quelle échéance le calendrier accéléré fixe-t-il?",
+      "Sur quoi reposait exactement l'avertissement précédent?"
+    ],
+    "matters": "La liste de la NSA indique aux organisations quels types de chiffrement elle veut voir remplacés en premier. Les textes consultés ne précisent pas ce que cela change pour la population.",
+    "timeline": [],
+    "body": {
+      "plain": [
+        "Un organisme américain de sécurité, la NSA, a indiqué quels types de verrous numériques protégeant les données devraient être remplacés bientôt. Les nouveaux verrous sont conçus pour résister aux futurs ordinateurs très puissants; on parle de cryptographie post-quantique. [s1]",
+        "Elle affirme que trois types plus anciens sont les plus à risque et doivent être corrigés sans tarder. Un quatrième, la cryptographie sur courbes elliptiques, doit être remplacé rapidement. [s1]"
+      ],
+      "standard": [
+        "La National Security Agency des États-Unis a nommé, dans une déclaration conjointe de suivi, les algorithmes cryptographiques qui doivent passer à la cryptographie post-quantique selon un calendrier accéléré. [s1]",
+        "Le Globe and Mail rapporte que la NSA avait auparavant émis un avertissement énigmatique au sujet d'une « menace importante » pour le chiffrement, ce qui avait suscité de nombreuses spéculations. [s2]",
+        "La déclaration vise à protéger des renseignements sensibles et établit un ordre de priorité quant au chiffrement à remplacer en premier. [s1] Les articles consultés ne donnent aucun détail sur les effets directs pour les particuliers.",
+        "La NSA affirme que son évaluation n'a pas changé et que l'appel à une migration accélérée doit être traité avec une urgence accrue. [s1]",
+        "Elle désigne DSA, les groupes Diffie-Hellman désuets et la cryptographie fondée sur les couplages comme les plus vulnérables, et demande de les corriger immédiatement. [s1]",
+        "Selon la déclaration, la cryptographie sur courbes elliptiques doit être migrée rapidement, conformément aux directives de la NSA ainsi qu'à celles du NIST et de la CISA. [s1] L'organisme demande aussi de maintenir de bonnes pratiques de base, comme revérifier les identifiants et installer les correctifs à mesure que des failles sont repérées. [s1]",
+        "Aucune échéance précise n'est donnée pour la migration. La NSA parle seulement d'un calendrier accéléré. [s1]"
+      ],
+      "expert": [
+        "La déclaration conjointe de suivi de la NSA range DSA, les groupes Diffie-Hellman désuets et la cryptographie fondée sur les couplages parmi les plus vulnérables, à atténuer immédiatement. La cryptographie sur courbes elliptiques doit migrer rapidement, selon le CSA de la NSA et les directives du NIST et de la CISA. [s1]",
+        "Le Globe and Mail présente ces algorithmes comme vulnérables à l'IA, alors que le texte de la NSA décrit une migration vers la PQC. [s1] [s2]"
+      ]
+    },
+    "seoTitle": "La NSA cite les algorithmes à migrer vers le post-quantique",
+    "dek": "Dans une déclaration conjointe, la NSA américaine liste les algorithmes à migrer vers la cryptographie post-quantique, selon un calendrier accéléré. Elle juge DSA et deux autres types les plus vulnérables.",
+    "metaDescription": "La NSA américaine désigne les algorithmes de chiffrement à migrer plus vite vers la protection post-quantique, dont DSA, jugé parmi les plus vulnérables.",
+    "keywords": [
+      "cryptographie post-quantique",
+      "algorithmes de chiffrement nsa",
+      "vulnérabilité dsa",
+      "cryptographie courbes elliptiques",
+      "migration cryptographique"
+    ],
+    "sections": [
+      {
+        "kind": "news",
+        "paras": [
+          "La National Security Agency des États-Unis a nommé, dans une déclaration conjointe de suivi, les algorithmes cryptographiques qui doivent passer à la cryptographie post-quantique selon un calendrier accéléré. [s1]",
+          "Le Globe and Mail rapporte que la NSA avait auparavant émis un avertissement énigmatique au sujet d'une « menace importante » pour le chiffrement, ce qui avait suscité de nombreuses spéculations. [s2]"
+        ]
+      },
+      {
+        "kind": "matters",
+        "paras": [
+          "La déclaration vise à protéger des renseignements sensibles et établit un ordre de priorité quant au chiffrement à remplacer en premier. [s1] Les articles consultés ne donnent aucun détail sur les effets directs pour les particuliers."
+        ]
+      },
+      {
+        "kind": "details",
+        "paras": [
+          "La NSA affirme que son évaluation n'a pas changé et que l'appel à une migration accélérée doit être traité avec une urgence accrue. [s1]",
+          "Elle désigne DSA, les groupes Diffie-Hellman désuets et la cryptographie fondée sur les couplages comme les plus vulnérables, et demande de les corriger immédiatement. [s1]",
+          "Selon la déclaration, la cryptographie sur courbes elliptiques doit être migrée rapidement, conformément aux directives de la NSA ainsi qu'à celles du NIST et de la CISA. [s1] L'organisme demande aussi de maintenir de bonnes pratiques de base, comme revérifier les identifiants et installer les correctifs à mesure que des failles sont repérées. [s1]"
+        ]
+      },
+      {
+        "kind": "next",
+        "paras": [
+          "Aucune échéance précise n'est donnée pour la migration. La NSA parle seulement d'un calendrier accéléré. [s1]"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels algorithmes la NSA juge-t-elle les plus vulnérables?",
+        "a": "La NSA désigne DSA, les groupes Diffie-Hellman désuets et la cryptographie fondée sur les couplages comme les plus vulnérables, à corriger immédiatement."
+      }
+    ],
+    "links": [
+      {
+        "path": "/learn/use-ai-safely",
+        "label": "Utiliser l'IA en toute sécurité : exactitude, vie privée et fraudes"
+      },
+      {
+        "path": "/labs/safety",
+        "label": "Sécurité et usage responsable de l'IA"
+      }
+    ]
+  },
+  "model": "claude",
+  "words": {
+    "en": 182,
+    "fr": 206
+  },
+  "lens": [],
+  "roles": [
+    {
+      "role": "reporter",
+      "model": "claude-sonnet-5-5",
+      "at": "2027-01-01T19:21:32.233Z",
+      "verdict": "done",
+      "notes": [
+        "210 words",
+        "news → matters → details → limits → next"
+      ]
+    },
+    {
+      "role": "copy",
+      "model": "claude-sonnet-5-5",
+      "at": "2027-01-01T19:21:43.678Z",
+      "verdict": "fixed",
+      "notes": [
+        "Not in the sources (names or numbers): Canadian, denial not in the sources: \"The NSA text available here speaks of post-quantum migration and does not explai\".",
+        "Too close to nsa.gov's wording (\"good cyber hygiene including continuously reaffirming credentials and updating patches as vulnerabilities…\") in \"article.details\": say it in our own words, or quote and attribute it.",
+        "after the rewrite:",
+        "Not in the sources (names or numbers): Canada, denial not in the sources: \"The NSA statement speaks of post-quantum migration and does not explain that lin\".",
+        "Too close to nsa.gov's wording (\"dsa the deprecated diffie hellman groups and pairing based cryptography are the…\") in \"claimed\": say it in our own words, or quote and attribute it.",
+        "trimmed 3 sentence(s) that still failed:",
+        "cut: \"Whether agencies or organizations in Canada will issue matching guidance.\"",
+        "cut: \"The NSA says DSA, the deprecated Diffie-Hellman groups and pairing-based cryptography are the most vulnerable and should\"",
+        "cut: \"The Globe and Mail's headline says the algorithms were earlier flagged as vulnerable to AI. [s2] The NSA statement speak\""
+      ]
+    },
+    {
+      "role": "standards",
+      "model": "claude-haiku-5-5",
+      "at": "2027-01-01T19:21:48.874Z",
+      "verdict": "pass",
+      "notes": [
+        "The plain-language summary says the new locks resist 'future powerful computers' without naming quantum computers. Saying 'quantum computers' would be clearer, since the sources use the term post-quantum.",
+        "The Globe and Mail's 'vulnerable to AI' framing appears only in the source headline and the internal expert notes. Keep that framing attributed to the Globe and Mail, and do not carry it into the body as the NSA's view.",
+        "The 'widespread speculation' about the earlier warning is the Globe and Mail's characterisation. Keep it attributed to that outlet."
+      ]
+    },
+    {
+      "role": "translator",
+      "model": "claude-sonnet-5-5",
+      "at": "2027-01-01T19:22:13.626Z",
+      "verdict": "fixed",
+      "notes": [
+        "attempt 1: Not in the sources (names or numbers): Agence.",
+        "206 mots"
+      ]
+    },
+    {
+      "role": "seo",
+      "model": "claude-haiku-5-5",
+      "at": "2027-01-01T19:22:23.235Z",
+      "verdict": "done",
+      "notes": [
+        "en: NSA names encryption algorithms to move to post-quantum (55)",
+        "fr: La NSA cite les algorithmes à migrer vers le post-quantique (59)",
+        "fr faq dropped (not in the sources: Existe-t-il)"
+      ]
+    },
+    {
+      "role": "designer",
+      "model": "claude-haiku-5-5",
+      "at": "2027-01-01T19:22:26.094Z",
+      "verdict": "done",
+      "notes": [
+        "format: standard",
+        "cover: lake/grid \"DSA\""
+      ]
+    }
+  ]
+}
