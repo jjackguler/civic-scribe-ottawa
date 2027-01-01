@@ -69,6 +69,7 @@ function Home() {
   const told = [top1, second].flatMap(x => (x ? [x.story] : [])), stage = frontStage(articles, ownAll, locale, told);
   const rest = articles.filter(a => !told.includes(a) && !stage.stories.includes(a.id));
   const brief = rest.slice(0, 5), deck = rest.slice(5, 13), later = rest.slice(13);
+  const toBrief = brief.length ? { page: 3, label: fr ? "Le Brief" : "The Brief", href: "#page-3" } : null;
   const canadaLead = later.find(a => deskOfSummary(a) === "canada") ?? deck.find(a => deskOfSummary(a) === "canada");
 
   return (
@@ -81,8 +82,9 @@ function Home() {
       <LampBand items={ownAll} />
       <Stage panels={stage.panels} title={fr ? "À la une" : "Top stories"} front />
 
-      {cover && <CoverFront lead={cover} text={textOf(cover.story.id)} />}
-      {second && <CoverFront lead={second} text={textOf(second.story.id)} />}
+      {/* Newspaper pages (1 Jan 2027): each ends with the way to the next one. */}
+      {cover && <CoverFront lead={cover} text={textOf(cover.story.id)} next={second ? { page: 2, label: second.story[locale].headline, href: "#page-2" } : toBrief} />}
+      {second && <CoverFront page={2} lead={second} text={textOf(second.story.id)} next={toBrief} />}
       {lead && (
         <div className="ed"><div className="w"><div className="front">
           <FrontLead lead={lead} text={textOf(lead.story.id)} />

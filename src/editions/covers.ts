@@ -1,15 +1,13 @@
 /**
- * The front page as a poster: six ways to compose a day, each built from the shape of its story.
+ * The front page as a poster: five ways to compose a day, each built from the shape of its story.
  *   hang      a price or a size that changed: objects hang from the name of the paper, drawn to scale
  *   interrupt a story with a voice in it: spoken words push the text out of the way
  *   doors     "N of N" of something shut or missing: N doors, and the reader can knock
  *   ledger    a list with an outcome each (promises, deadlines): the numbers wear the outcome
- *   calm      any other day, with no hand on it: one large thing on the plain sheet, everything else small
  *   round     one drawn picture with the text running around it (cover-art.ts)
  * Plain HTML strings: the same code draws them on the server, in React and in the example pages.
  * Every word comes from the summary or from the cover's own entry in cover-specs.ts.
  */
-import { paperWords } from "./collage";
 import { pencilHtml, type Pencil } from "./pencil";
 import { firstLetter } from "./sheet";
 import { typeHtml } from "./type";
@@ -20,7 +18,7 @@ export type HangCover = Base & { kind: "hang"; moods?: boolean; items: { value: 
 export type InterruptCover = Base & { kind: "interrupt"; says: string[]; sayLabel: string };
 export type DoorsCover = Base & { kind: "doors"; count: number; knock: string; each: string };
 export type LedgerCover = Base & { kind: "ledger"; rows: { state: "done" | "moving" | "changed" | "none"; tag: string; what: string; note: string }[] };
-/** A page no person composed: a real photo of the story's subject, else the announcement's own words, else the headline. Never two of them. */
+/** What a story without a hand-made page has to show: a real photo of its subject, or the announcement's own words, or neither. Never both. The stage uses it (src/lib/panels.ts). */
 export type CalmCover = Base & { kind: "calm"; quote: Pencil | null; image: { src: string; alt: string } | null; photo: string };
 /** Words under the pencil and our headline below them. Made by hand for one story. */
 export type QuoteCover = Base & { kind: "quote"; quote: Pencil };
@@ -67,15 +65,6 @@ function ledger(c: LedgerCover): string {
   return `<div class="w">${title(c)}<p class="cv-dek">${esc(c.dek)}</p><ol class="cv-led">${c.rows.map((r, i) => `<li class="is-${r.state}"><b aria-hidden="true">${i + 1}</b><div><small>${esc(r.tag)}</small><h3>${esc(r.what)}</h3><p>${esc(r.note)}</p></div></li>`).join("")}</ol>${foot(c)}</div>`;
 }
 
-/** The quiet page every story gets by itself. One thing is large: the photo, else the announcement's words, else our headline.
- *  The rest is small and keeps to one column, with an empty margin beside it that only carries the small print. */
-function calm(c: CalmCover): string {
-  const body = `<div class="cv-t">${paras(c.paras)}</div>`;
-  if (c.quote) return `<div class="w cm">${pencilHtml(c.quote)}<h2 class="cm-h"><a href="${esc(c.href)}">${esc(c.headline)}</a></h2>${foot(c)}${body}</div>`;
-  const pic = c.image ? `<img class="cm-i" src="${esc(c.image.src)}" alt="${esc(c.image.alt)}" fetchpriority="high">` : "";
-  return `<div class="w cm">${pic}${c.photo ? `<p class="cv-ph">${esc(c.photo)}</p>` : ""}<h2 class="cv-h"><a href="${esc(c.href)}">${typeHtml(c.headline, { wide: c.image ? 13 : 38, narrow: c.image ? 54 : 74, plain: true })}</a></h2>${foot(c)}${body}</div>`;
-}
-
 function quote(c: QuoteCover): string {
   return `<div class="w">${pencilHtml(c.quote)}<div class="cv-qh">${lead(c)}<p class="cv-dek">${esc(c.dek)}</p></div><div class="cv-t">${opening(c.paras)}</div>${foot(c)}</div>`;
 }
@@ -86,12 +75,9 @@ function object(c: ObjectCover): string {
   return `<div class="w cv-ob">${pic}<div>${lead(c)}<p class="cv-dek">${esc(c.dek)}</p>${note}</div><div class="cv-t">${opening(c.paras)}</div>${foot(c)}</div>`;
 }
 
-export type Row = { headline: string; line: string; credit: string; href: string; image?: { src: string; alt: string } | null; photo?: string; /** No picture: the story's own word or number, cut out of paper. */ word?: string };
-/** Stories under the day's page, one after another: nothing large, no colour, a hairline and air between them. */
-export const rowsHtml = (rows: Row[]): string => rows.map(r => `<article class="qr"><div class="qr-m">${r.image ? `<img src="${esc(r.image.src)}" alt="${esc(r.image.alt)}" width="480" height="270" loading="lazy" decoding="async">` : r.word ? `<div class="qr-w" aria-hidden="true">${paperWords(r.word)}</div>` : ""}<small>${esc(r.credit)}${r.photo ? `<br>${esc(r.photo)}` : ""}</small></div><h3><a href="${esc(r.href)}">${esc(r.headline)}</a></h3><p>${esc(r.line)}</p></article>`).join("");
-
-export function coverHtml(c: Cover): string {
-  return c.kind === "quote" ? quote(c) : c.kind === "object" ? object(c) : c.kind === "calm" ? calm(c) : c.kind === "hang" ? hang(c) : c.kind === "interrupt" ? interrupt(c) : c.kind === "doors" ? doors(c) : ledger(c);
+/** The pages a person composed. Every other story gets a newspaper page (front.ts). */
+export function coverHtml(c: Exclude<Cover, CalmCover>): string {
+  return c.kind === "quote" ? quote(c) : c.kind === "object" ? object(c) : c.kind === "hang" ? hang(c) : c.kind === "interrupt" ? interrupt(c) : c.kind === "doors" ? doors(c) : ledger(c);
 }
 
 /** The small life of a cover: eyes that follow the pointer, words that hum, doors that rattle. All of it optional. */

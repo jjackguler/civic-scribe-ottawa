@@ -55,7 +55,9 @@ By hand, for the few stories that earn it (`cover-specs.ts`):
 2. **The editor's pencil** (kind `pencil`): somebody's words, struck out and corrected after a person has read both sources.
    A test holds the count. Other colour fields (sky, coral, black) are for hand-made pages only.
 
-By itself, for every other story (`calmCover`, kind `calm`; styles in `src/pencil.css`). The plain sheet or the yellow one, black ink,
+**Since 1 Jan 2027 the front page no longer uses the calm page: see "Newspaper pages" at the end of this file.** The order of what is large (photo, words, headline) still holds.
+
+Until then, by itself, for every other story. The plain sheet or the yellow one, black ink,
 the same column as the page with the chairs, an empty margin that only holds the small print, text in two columns, no dek,
 no cells in the headline (`plain` in `type.ts`). What is large, in this order:
 1. A real photo of the story's own subject (`photo.ts`), wide and in black and white; the story page shows it as it was taken.
@@ -141,7 +143,7 @@ it (`cover-art.ts`). New ones follow "How a story looks" above.
 - **By hand:** read the story, find its shape, add its id to `COVERS` in `src/lib/cover-specs.ts` in both
   languages. Only the headline, one line and labels are written there; the text comes from the summary, and
   every figure must be in it. It leads for a day and a half.
-- **On its own:** always the calm page (`calmCover`), nothing else (owner, 26 Dec 2026).
+- **On its own:** a newspaper page (see "Newspaper pages", 1 Jan 2027).
 - **Lamps:** `src/editions/lamps.ts`. Newest films as lit lamps; watched ones go out. The reader picks lamp,
   drawn circle or cut square. Posters load only when the band is near. Clock: Ottawa time.
 - **Sound:** `src/editions/sound.ts`, made in the browser, only after the reader does something, one switch
@@ -232,3 +234,33 @@ and stands finished for a reader who wants no motion. The newsprint is our own p
 - A picture belongs to its place: the horse is Watch, the ship is Immersive. Don't lend them out.
 - Only `transform`, `opacity` and `clip-path` move. A scene out of view is paused.
 
+# Newspaper pages (1 Jan 2027)
+Owner, about the white page, the yellow page and The Brief: "These parts have no newspaper identity. The top is good. We have to build one here, one that
+holds whoever comes in. Moving collages, for example. Like the news sites that won SND awards." The lamps, the sliding screen and everything above stay as they are.
+Code: `src/editions/front.ts` (the pages), `src/editions/cuts.ts` (the collages), `src/front.css`.
+
+**Seen where** (Society for News Design, digital winners of 2025 and 2026; principles only, nothing copied):
+
+| Principle | Where it was praised or seen |
+|---|---|
+| Design and reporting made together; a small moment that stays in the memory | The New York Times, World's Best-Designed Digital 2026 (judges) |
+| Type, drawing and moving pictures as one voice, with restraint | The Washington Post, 2025 (judges) |
+| Every story has its own colour field and its own picture; pieces are numbered | The Pudding, 2025 (judges, and its front page) |
+
+**Three pages, each composed in its own way, never one template three times:**
+1. **Page 1, white.** The serif headline over the full measure, a collage that runs off the left edge, two columns of text, and what we don't know yet in the side column.
+2. **Page 2, yellow.** A collage as wide as the window, the headline in ink, the story as three numbered facts (`thirty` of the article), then the open questions.
+3. **Page 3, The Brief.** Five stories built like an apartment block: one large flat, one tall, three small; picture on top in one and at the foot in the next; every floor ends level.
+
+Each page has a folio (subject, day, page number between a thick and a thin rule) and ends with the way to the next page. The names of the pages are ours, not a reader's task: everything also works as one long scroll.
+
+**What this changes from 26 Dec:** these three parts are no longer quiet rows with an empty margin, and something moves on each of them. Still true: no photo but the story's
+own subject, the picture never covers the article's text, white then yellow and never two yellow, no thin strokes (the serif keeps `"opsz"` 7 to 10), a reader who wants no motion sees finished pictures.
+
+**The collages make themselves.** Every new story gets one from its own word or number (`cutFor`), so no picture can mislead:
+- *By subject*, when the headline says so: a strip cipher that rolls into the word (encryption, passwords), open boxes whose contents hop and never get out (sandboxes),
+  exactly as many slips as the story counts (10 to 100), a number on rolling strips with its line under it.
+- *By its word*: letters on their own papers, rows running against each other, three printing plates sliding into register, the word cut in seven strips. Neighbours never move alike.
+- *By hand* (`BY_HAND`), for a story a person has read: two opposite papers that both get the stamp, letters that rise.
+- A subject cut is for its subject only. Add one when a subject comes back often, not for a single day.
+- Only `transform`, `opacity` and `clip-path` move, a few steps a second, and only while in view.

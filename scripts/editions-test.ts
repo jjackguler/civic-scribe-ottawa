@@ -11,6 +11,8 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { COVER_ART, halfOf, pickLead, pickLeads, readsRight } from "../src/lib/cover-art";
+import { briefHtml, pageHtml, type Page } from "../src/editions/front";
+import { cutFor, cutHtml, lines as cutLines } from "../src/editions/cuts";
 import { calmCover, COVERS, coverOf, pencilFor } from "../src/lib/cover-specs";
 import { filmsFor } from "../src/lib/films";
 import { coverHtml } from "../src/editions/covers";
@@ -199,20 +201,42 @@ for (const f of ["components/look/Photo.tsx", "components/EightyEight.tsx", "lib
 for (const d of ["topics", "scenes"]) assert(!existsSync(new URL(`../public/img/${d}`, import.meta.url)), d);
 const dressed = (cover: object) => ({ id: "x", cover: { color: "night", motif: "rules", en: { kicker: "", big: "" }, fr: { kicker: "", big: "" }, ...cover } }) as Parameters<typeof photoFor>[0];
 assert(photoFor(dressed({})) === null && photoFor(dressed({ art }))?.art === art);
-// The page nobody composed (26 Dec 2026): the plain sheet, one large thing, one hand in the headline.
-const pic = { src: "/x.webp", alt: "a \"photo\"" }, big = (h: string) => [/class="cm-i"/, /class="pq"/, /class="cm"><h2 class="cv-h"|class="w cm"><h2 class="cv-h"/].filter(r => r.test(h)).length;
+// The newspaper pages (1 Jan 2027): every story without a hand-made page. One picture, photo, words or collage, never two of them.
+const pic = { src: "/x.webp", alt: "a \"photo\"" };
+const paper = (c: ReturnType<typeof calmCover>, page: 1 | 2 = 1, x: Partial<Page> = {}) => { const k = c as Extract<typeof c, { kind: "calm" }>; return pageHtml({ page, headline: k.headline, dek: "dek", paras: k.paras, facts: [], unknown: [], kicker: "k", date: "d", by: k.by, credit: k.credit, href: k.href, more: k.more, art: k.image ? { kind: "photo", ...k.image, caption: k.photo } : k.quote ? { kind: "quote", quote: k.quote } : { kind: "cut", html: cutHtml(cutFor(plain[0], "en"), "wide") }, next: null, ...x }, "en"); };
+const big = (h: string) => [/class="np-a"[^>]*><img/, /class="pq"/, /class="kg /].filter(r => r.test(h)).length;
 // The announcement's own words (26 Dec 2026): letter for letter, only in their own language, escaped, one mark, and no correction without a person.
 const said = { text: "The error rate was 19.9% lower with the <b>Arabic</b> instruction.", mark: "19.9% lower", outlet: "A & B", url: "https://example.org/a", at: "2026-12-18T00:00:00.000Z" };
 const spoke = { ...plain[0], cover: { ...plain[0].cover, quote: { en: said } } };
-const large = coverHtml(calmCover(spoke, "en", null, "", words5));
+const large = paper(calmCover(spoke, "en", null, "", words5));
 assert(large.includes(`<span class="pk is-ring">19.9% lower</span> with the &lt;b&gt;Arabic&lt;/b&gt; instruction.`) && large.includes("From the announcement, A &amp; B, December 18") && !/is-out|<del|<ins/.test(large), large);
-assert(coverHtml(calmCover({ ...spoke, cover: { ...spoke.cover, quote: { en: { ...said, mark: "instruction" } } } }, "en", null, "", words5)).includes('pk is-line'), "no number, no ring");
-const shown = coverHtml(calmCover(spoke, "en", pic, "Photo: A, CC BY 4.0", words5)), bare = coverHtml(calmCover(plain[0], "en", null, "", words5)), french = coverHtml(calmCover(spoke, "fr", null, "", words5));
+assert(paper(calmCover({ ...spoke, cover: { ...spoke.cover, quote: { en: { ...said, mark: "instruction" } } } }, "en", null, "", words5)).includes('pk is-line'), "no number, no ring");
+const shown = paper(calmCover(spoke, "en", pic, "Photo: A, CC BY 4.0", words5)), bare = paper(calmCover(plain[0], "en", null, "", words5)), french = paper(calmCover(spoke, "fr", null, "", words5));
 assert(shown.includes("CC BY 4.0") && !shown.includes('class="pq"'), "a photo and a quotation never share the page");
-assert(!/<img|cv-ph/.test(bare) && !french.includes('class="pq"'), "no picture, no gap; and we never set our own translation as a quotation");
+assert(bare.includes('class="kg ') && !/np-c/.test(bare) && !french.includes('class="pq"'), "no picture, no gap: a collage of its own word; and we never set our own translation as a quotation");
 for (const h of [large, shown, bare, french]) assert.equal(big(h), 1, "one large thing");
 for (let d = 0; d < 5; d++) assert.equal(calmCover({ ...spoke, createdAt: new Date(Date.UTC(2026, 11, 24 + d)).toISOString() }, "en", null, "", words5).tone, "white", "no colour unless the page asks for it");
-assert(!/<i data-t/.test(coverHtml(calmCover({ ...plain[0], en: { ...plain[0].en, headline: "AI wrote 72% of it" } }, "en", null, "", words5))) && /<i data-t/.test(typeHtml("AI wrote 72% of it")), "the calm page speaks in one hand");
+assert(!/<i data-t/.test(paper(calmCover({ ...plain[0], en: { ...plain[0].en, headline: "AI wrote 72% of it" } }, "en", null, "", words5))) && /<i data-t/.test(typeHtml("AI wrote 72% of it")), "the calm page speaks in one hand");
+{
+  // Escaped, numbered, and with a way on. Facts stand on page 2, or its paragraphs when there are none.
+  const page = paper(calmCover(plain[0], "en", null, "", words5), 2, { facts: ["One <b>", "Two", "Three", "Four"], unknown: ["When?"], next: { page: 3, label: "The <Brief>", href: "#page-3" } });
+  assert(page.includes("One &lt;b&gt;") && !page.includes("Four") && page.includes("The &lt;Brief&gt;") && page.includes('href="#page-3"') && page.includes("What we don't know yet"), page);
+  assert(paper(calmCover(plain[0], "en", null, "", words5), 2).includes('<ol class="np-f'), "a page without facts still has its text");
+  // Each collage says the story's own word and nothing else; the same picture in both languages.
+  const say = (id: string, headline: string, en: string, fr = en, small = "things") => ({ id, en: { headline, dek: "" }, cover: { en: { big: en, small }, fr: { big: fr, small } } });
+  const kinds: [ReturnType<typeof say>, string][] = [[say("a", "Safeguards for common encryption", "Encryption", "Chiffrement"), "cipher"], [say("b", "An open-source sandbox for agents", "Sandbox"), "boxes"], [say("c", "60 announcements", "60"), "leaves"], [say("d", "A bill of $1.6 billion", "$1.6", "1,6"), "number"], [say("e", "Seven things", "7"), "number"], [say("f", "Ottawa and Cohere", "Cohere"), "jostle"]];
+  for (const [x, kind] of kinds) for (const l of ["en", "fr"] as const) assert.equal(cutFor(x, l).kind, kind, x.en.headline);
+  assert.equal((cutHtml(cutFor(kinds[2][0], "en"), "square").match(/<i class="is-[abc]"/g) ?? []).length, 60, "as many slips as the story counts");
+  assert(cutHtml(cutFor(kinds[3][0], "en"), "square").includes("things"), "a figure never stands alone");
+  assert.equal(new Set([0, 1, 2, 3].map(t => cutFor(kinds[5][0], "en", t).kind)).size, 4, "two neighbours never move in the same way");
+  for (const w of ["Omni-CoWork", "Zenbook", "Œuvre", "a<b", "", "Jobs in Canada"]) for (const shape of ["banner", "wide", "square"] as const) for (let t = 0; t < 4; t++) { const h = cutHtml(cutFor(say("z", "x", w), "en", t), shape, t); assert(!/NaN|undefined|a<b/.test(h), `${w} ${shape}`); assert.equal(cutLines(w, shape).join("").replace(/\s/g, ""), w.replace(/\s/g, "")); }
+  // Every moving part stands still for a reader who wants no motion, and while it is out of view.
+  const css = read("src/front.css");
+  for (const m of css.matchAll(/([^{}]*)\{[^{}]*animation: (?:ct|kg)-/g)) assert(/\.is-armed/.test(m[1]), m[1]);
+  assert(/\.ct\.is-armed:not\(\.is-on\) \* \{ animation-play-state: paused/.test(css));
+  const flats = Array.from({ length: 6 }, (_, i) => ({ headline: `H${i}`, line: "l", kicker: "k", credit: "c", href: "/a", minutes: 1, art: { kind: "cut" as const, html: cutHtml(cutFor(plain[i % plain.length], "en", i), "square", i) } }));
+  assert.equal((briefHtml(flats, "en", 3).match(/<article/g) ?? []).length, 5);
+}
 assert.equal(pencilFor(spoke, "en"), null, "on the story's own page the headline is the large thing");
 assert(pencilFor({ ...spoke, id: "abguard26" }, "fr")!.fix && Object.entries(COVERS).filter(([, c]) => c.kind === "pencil").length === 1, "words are struck out only on a page made by a person");
 for (const t of ["x".repeat(20), "a ".repeat(80)]) for (const v of Object.values(sizes({ text: t, mark: "m".repeat(24) }))) assert(v > 2 && v * 24 * 0.53 <= 92.01, "the marked phrase fits on one line");
