@@ -47,7 +47,13 @@ export function aboutAi(group: Story[]): boolean {
  */
 export type Seen = { ids: Set<string>; storyIds: Set<string>; killed: Set<string>; rejectedAt: Map<string, string>; loneOutlets?: Map<string, string>;
   /** The outlets of our newest pieces built only from official sources, newest first (one entry per piece): no party may fill the page. */
-  recentOfficial?: string[][] };
+  recentOfficial?: string[][];
+  /** Stages at which today's briefs were turned down (one entry per rejection). Without it, any rejection ends the day's brief. */
+  briefDowns?: { id: string; stage: string }[] };
+
+/** Desks whose refusal a fresh write can fix (wording too close to a source, a slip in the French): the brief gets one more try that day. */
+export const BRIEF_REWRITABLE = new Set(["copy", "translator"]);
+export const BRIEF_TRIES = 2;
 /**
  * One lone-source announcement per outlet in this many hours: at most one a day from the same lab or company.
  * Hugging Face's blog and the press-release wires rest 72 hours (`restHours` in news-sources.ts).
@@ -324,7 +330,12 @@ export function pickBrief(stories: Story[], seen: Seen, now = Date.now(), d: Dir
   if (hour < d.brief.fromHour || hour >= d.brief.toHour) return { event: null, why: `outside its window (${window})` };
   const id = briefId(date);
   if (seen.ids.has(id) || seen.killed.has(id)) return { event: null, why: "already published today" };
-  if (seen.rejectedAt.has(id)) return { event: null, why: "turned down earlier today (see log/rejected.json)" };
+  if (seen.rejectedAt.has(id)) {
+    // A wording refusal killed the whole day's brief (31 Dec 2026 and 1 Jan 2027): a later run in the window writes it once more.
+    const downs = seen.briefDowns?.filter(r => r.id === id);
+    const again = !!downs?.length && downs.length < BRIEF_TRIES && downs.every(r => BRIEF_REWRITABLE.has(r.stage));
+    if (!again) return { event: null, why: "turned down earlier today (see log/rejected.json)" };
+  }
   const text = (s: Story) => `${s.title} ${s.summary ?? ""}`;
   const pool = stories
     .filter(s => s.region === "canada" && s.kind !== "trending" && now - new Date(s.publishedAt).getTime() < HOURS * 3600_000)

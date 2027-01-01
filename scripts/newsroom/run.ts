@@ -269,6 +269,7 @@ async function main() {
     storyIds: new Set(store.index.items.filter(i => !i.id.startsWith("brief-")).flatMap(i => i.storyIds)),
     killed: store.killed,
     rejectedAt: new Map(store.rejected.map(r => [r.id, r.at] as const)),
+    briefDowns: store.rejected.filter(r => r.id.startsWith("brief-")).map(r => ({ id: r.id, stage: r.stage })),
     // Newest first wins: the latest lone-source article per outlet (pick.ts caps one per outlet in 72 h).
     loneOutlets: new Map([...store.index.items].filter(i => !i.id.startsWith("brief-") && i.outlets.length === 1)
       .sort((a, b) => a.createdAt.localeCompare(b.createdAt)).map(i => [i.outlets[0], i.createdAt] as const)),
