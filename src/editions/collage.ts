@@ -79,23 +79,27 @@ function vessel(text: string): string {
 export function sceneHtml(id: SceneId, l: Locale, x: Extra = {}): string {
   const W = <K extends keyof typeof WORDS>(k: K) => WORDS[k][l] as (typeof WORDS)[K][Locale];
   const scrap = (n: number, cls: string, i: number) => { const s = [[420, 560], [520, 360], [360, 480], [560, 420]][n - 1]; return `<span class="${cls}" style="--i:${i};--r:${between(i + 3, -14, 14)}deg;--x:${between(i + 40, -1, 1)};--y:${between(i + 80, -1, 1)}">${pic(`scrap-${n}`, s[0], s[1], "")}</span>`; };
-  let inside = "";
+  // Words and pictures never share a place (owner, 1 Jan 2027): the word has its own band, the picture its own, and a strip may run under both.
+  const set = (head: string, pic: string, foot = "") => `<div class="kg-hd">${head}</div><div class="kg-pc">${pic}</div>${foot ? `<div class="kg-ft">${foot}</div>` : ""}`;
+  let inside = "", side = false;
   if (id === "news") {
     const lines = x.lines ?? [], run = lines.map(h => `<a href="${esc(h.href)}" tabindex="-1">${esc(h.text)}</a>`).join("<i></i>");
-    inside = `${word(W("news"), l === "fr" ? 95 : 56, 74)}${press()}<div class="kg-web"><p>${run}<i></i>${run}<i></i></p></div>`;
-  } else if (id === "canada") inside = `${word(W("canada"), 95, 64)}${wave("news", "w1")}${pic("canoe", 999, 882, "kg-canoe")}${wave("sky", "w2")}${wave("coral", "w3")}`;
-  else if (id === "immersive") inside = `${word(W("immersive"), 95, 52)}${wave("news2", "w1")}${pic("titanic", 1632, 951, "kg-ship")}${wave("sky", "w2")}${wave("ink", "w3")}${word(W("journalism"), 62, 24, "is-2")}`;
-  else if (id === "desk") inside = `${word(W("desk"), 95, 60)}${[[1, 0], [2, 1], [3, 2], [4, 3], [2, 4]].map(([n, i]) => scrap(n, "kg-fly", i)).join("")}<div class="kg-page"><p>${W("typed").map((t, i) => `<span style="--i:${i};--n:${t.length}">${esc(t)}</span>`).join("")}</p></div>${pic("typewriter", 1337, 736, "kg-type")}`;
-  else if (id === "watch") inside = `${word(W("watch"), 95, 86)}${x.posters?.length ? `<i class="kg-reel">${[...x.posters, ...x.posters].map(p => `<img src="${esc(p)}" alt="" width="270" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer">`).join("")}</i>` : ""}<i class="kg-horse"></i>`;
+    side = true;
+    inside = set(word(W("news"), 95, 34), press(), `<div class="kg-web"><p>${run}<i></i>${run}<i></i></p></div>`);
+  } else if (id === "canada") inside = set(word(W("canada"), 95, 34), `${pic("canoe", 999, 882, "kg-canoe")}${wave("sky", "w2")}${wave("coral", "w3")}`);
+  else if (id === "immersive") inside = set((l === "fr" ? [W("journalism"), W("immersive")] : [W("immersive"), W("journalism")]).map(t => word(t, 95, 24)).join(""), `${pic("titanic", 1632, 951, "kg-ship")}${wave("sky", "w2")}${wave("coral", "w3")}`);
+  else if (id === "desk") inside = set(word(W("desk"), 95, 32), `${[[1, 0], [2, 1], [3, 2], [4, 3]].map(([n, i]) => scrap(n, "kg-fly", i)).join("")}<div class="kg-page"><p>${W("typed").map((t, i) => `<span style="--i:${i};--n:${t.length}">${esc(t)}</span>`).join("")}</p></div>${pic("typewriter", 1337, 736, "kg-type")}`);
+  else if (id === "watch") { side = true; inside = set(word(W("watch"), 95, 34), `<i class="kg-horse"></i>`, x.posters?.length ? `<i class="kg-reel">${[...x.posters, ...x.posters].map(p => `<img src="${esc(p)}" alt="" width="270" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer">`).join("")}</i>` : ""); }
   else if (id === "checked") {
-    const claim = x.claim ?? "", size = `style="--len:${Math.max(40, claim.length)}"`;
-    inside = `<p class="kg-claim" ${size}>${esc(claim)}</p><div class="kg-lens"><p class="kg-claim" ${size}>${esc(claim)}</p></div><i class="kg-ring"></i><em class="kg-stamp">${esc(x.verdict ?? "")}</em>`;
+    const claim = x.claim ?? "";
+    side = true;
+    inside = set(`<p class="kg-claim" style="--len:${Math.max(40, claim.length)}">${esc(claim)}</p>`, `<i class="kg-glass"><b>?</b></i>`, `<em class="kg-stamp">${esc(x.verdict ?? "")}</em>`);
   } else if (id === "lab") inside = vessel(W("lab"));
-  else if (id === "ideas") inside = `${word(W("ideas"), 95, 78)}<img class="kg-kite" src="/img/editions/kite.webp" alt="" loading="lazy" decoding="async">${wave("ink", "w3")}`;
+  else if (id === "ideas") { side = true; inside = set(word(W("ideas"), 95, 34), `<img class="kg-kite" src="/img/editions/kite.webp" alt="" loading="lazy" decoding="async">`, wave("ink", "w3")); }
   else if (id === "satellites") inside = `<span class="kg-globe">${pic("earth", 769, 767, "")}<canvas></canvas></span>`;
   else if (id === "wheels") inside = `<div class="kg-walk" style="--k:${(advance(W("legs"), false, 86) + 0.1).toFixed(2)}">${walker(W("legs"), false)}</div><div class="kg-walk is-on-wheels" style="--k:${(advance(W("wheels"), false, 86) + 0.1).toFixed(2)}">${walker(W("wheels"), true)}</div>`;
-  else if (id === "lawyer") inside = `<em class="kg-tag is-few">${esc(W("few"))}</em>${pic("lawyer", 528, 768, "kg-law")}${Array.from({ length: 22 }, (_, i) => `<span class="kg-pile" style="--i:${i};--r:${between(i + 3, -14, 14)}deg;--x:${between(i + 40, -1, 1)};--y:${between(i + 80, -1, 1)}">${pic(`form-${1 + (i % 2)}`, i % 2 ? 500 : 420, i % 2 ? 380 : 560, "")}</span>`).join("")}<em class="kg-tag is-many">${esc(W("many"))}</em>`;
-  return `<div class="kg is-${SCENES[id].tone}" data-kg="${id}"><div class="kg-s" aria-hidden="true">${inside}</div></div>`;
+  else if (id === "lawyer") inside = set(`<em class="kg-tag is-few">${esc(W("few"))}</em><em class="kg-tag is-many">${esc(W("many"))}</em>`, `${pic("lawyer", 528, 768, "kg-law")}${Array.from({ length: 22 }, (_, i) => `<span class="kg-pile" style="--i:${i};--r:${between(i + 3, -4, 4)}deg;--x:${between(i + 40, -1, 1)}">${pic("form-2", 500, 380, "")}</span>`).join("")}`);
+  return `<div class="kg is-${SCENES[id].tone}${side ? " is-side" : ""}" data-kg="${id}"><div class="kg-s${inside.startsWith('<div class="kg-hd">') ? " is-set" : ""}" aria-hidden="true">${inside}</div></div>`;
 }
 
 const PAPERS = ["a", "b", "c", "d", "e"] as const;
@@ -110,7 +114,7 @@ export function paperWords(text: string): string {
 }
 /** A number on paper strips: each figure rolls to its place. */
 export function paperNumber(big: string): string {
-  const marks = [...big], k = marks.reduce((a, c) => a + (/\d/.test(c) ? 0.74 : /[.,\s\u00a0]/.test(c) ? 0.34 : 0.86), 0);
+  const marks = [...big], k = marks.reduce((a, c) => a + (/\d/.test(c) ? 0.785 : /[.,\s\u00a0]/.test(c) ? 0.385 : 0.905), 0);
   return `<span class="pn" style="--k:${k.toFixed(2)}"><span class="sr-only">${esc(big)}</span>${marks.map((c, i) => (/\d/.test(c) ? `<i class="d" aria-hidden="true" style="--i:${i};--to:${Number(c)}"><u>${"0123456789".split("").join("<br>")}</u></i>` : `<i class="${/[.,\s\u00a0]/.test(c) ? "s" : "m"}" aria-hidden="true">${esc(c)}</i>`)).join("")}</span>`;
 }
 
@@ -144,22 +148,6 @@ function swarm(canvas: HTMLCanvasElement, still: boolean): (on: boolean) => void
   return on => { cancelAnimationFrame(frame); if (on) frame = requestAnimationFrame(loop); };
 }
 
-/** The lens goes along the claim by itself, then follows the reader's finger or mouse. */
-function lens(root: HTMLElement): (on: boolean) => void {
-  const box = root.querySelector<HTMLElement>(".kg-s")!, text = root.querySelector<HTMLElement>(".kg-claim")!;
-  let frame = 0, from = 0, mine = false;
-  const line = (row: number) => { const pad = parseFloat(getComputedStyle(text).paddingTop), h = text.offsetHeight - pad; return ((pad + (h * (row + 0.5)) / 3) / box.clientHeight) * 100; };
-  const put = (x: number, y: number) => { box.style.setProperty("--lx", `${x.toFixed(2)}%`); box.style.setProperty("--ly", `${y.toFixed(2)}%`); };
-  const loop = (now: number) => {
-    from ||= now;
-    const t = (now - from) / 1000, p = Math.min(1, t / 6), row = Math.floor(p * 3), q = p * 3 - row;
-    if (!mine && p < 1) { put(row % 2 ? 84 - q * 66 : 18 + q * 66, line(row)); frame = requestAnimationFrame(loop); }
-    else if (!mine) { put(66, line(1)); box.classList.add("is-done"); }
-  };
-  root.addEventListener("pointermove", e => { const b = box.getBoundingClientRect(); mine = true; box.classList.add("is-done"); put(((e.clientX - b.left) / b.width) * 100, ((e.clientY - b.top) / b.height) * 100); });
-  return on => { cancelAnimationFrame(frame); if (on && !mine && !box.classList.contains("is-done")) frame = requestAnimationFrame(loop); };
-}
-
 /** Wakes every scene, paper headline and paper number in `root`: each plays while it is in view, and again when it is tapped. */
 export function mountCollages(root: HTMLElement): () => void {
   const still = calm(), off: (() => void)[] = [], parts = [...root.querySelectorAll<HTMLElement>(".kg, .pw, .pn")];
@@ -167,7 +155,6 @@ export function mountCollages(root: HTMLElement): () => void {
   for (const el of parts) {
     const cv = el.querySelector("canvas");
     if (cv) runs.set(el, swarm(cv, still));
-    if (el.dataset.kg === "checked" && !still) runs.set(el, lens(el));
     if (!still) el.classList.add("is-armed");
   }
   if (still || typeof IntersectionObserver === "undefined") { parts.forEach(p => p.classList.remove("is-armed")); return () => {}; }

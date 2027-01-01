@@ -263,7 +263,6 @@ assert.equal(counted("40%", "more films than last year")!.share, null, "growth i
 assert.equal(counted("GPT-6", "a model"), null, "a name is not a number");
 assert.equal((lamps(72, "x").match(/<circle/g) ?? []).length, 100); assert.equal((lamps(72, "x").match(/is-off/g) ?? []).length, 28);
 assert(firstLetter("Élan <b>").includes('<span class="sr-only">Élan</span>') && !firstLetter("a <b>").includes("<b> "), "a first letter is read as part of its word");
-assert(existsSync(join(ROOT, "src/fonts/OFL-BodoniModa.txt")));
 assert(!/Sir Jack/.test(railHtml(under.rail, "fr", "Films")) && headsHtml([{ headline: "<b>", href: "/a", day: "x", credit: "y" }], "en").includes("&lt;b&gt;"));
 const nurses = filmStage(reel, "en", 5, [plain.find(x => x.en.headline.startsWith("Toronto hospital"))!].map(x => ({ ...x, createdAt: "2026-12-22T00:00:00Z" })));
 assert(!JSON.stringify(nurses).includes("robot nurses"), "a story that is large on the page does not get its film above it too");
@@ -295,8 +294,9 @@ assert.equal((about.match(/check: \{ en:/g) ?? []).length, 12, "twelve theses, e
 for (const id of ["statuses", "desk", "ai", "labels", "qa", "ai-desk", "newsroom", "reply", "conflicts", "changes"]) assert(std.includes(`id="${id}"`) || std.includes(`id: "${id}"`), `/standards#${id}`);
 for (const id of ["who", "ownership", "values", "manifesto", "contact"]) assert(read("src/routes/about.tsx").includes(`id="${id}"`), `/about#${id}`);
 
-// One Bodoni on the paper: the October logo file, all hairlines, may not stand in for the sturdy cut (owner, 24 Dec 2026: no thin strokes).
-assert(!/new FontFace\("Bodoni Moda"/.test(read("src/routes/__root.tsx")), "a second Bodoni Moda would win over src/fonts/display.woff2");
+// The owner turned Bodoni Moda down on 1 Jan 2027: no page loads it or names it, and no thin cut of another serif comes in its place.
+for (const f of files("src").filter(f => /\.(css|tsx?)$/.test(f) && f !== "src/paper.css")) assert(!/["'](Bodoni|Playfair|Didot)|display(-italic)?\.woff2|"opsz"/.test(read(f)), `${f} sets a headline in hairlines`);
+assert(/--font-display-serif: "Literata"/.test(read("src/paper.css")) && !/@font-face[^}]*Bodoni/.test(read("src/paper.css")));
 
 // Titanic 1912 and Chernobyl 1986: the walk in public/lab-apps/ and the page load the same pinned media, and every file the walk's first page names is there.
 for (const [name, slug] of [["titanic", "titanic-1912"], ["chernobyl", "chernobyl-1986"]]) {
@@ -321,6 +321,13 @@ for (const [name, slug] of [["titanic", "titanic-1912"], ["chernobyl", "chernoby
   const css = read("src/collage.css"), globe = css.match(/\.kg-globe \{[^}]*?width: min\((\d+)cqw, (\d+)cqh\)/);
   assert(globe && Number(globe[1]) <= 96 && Number(globe[2]) <= 94, "the globe is larger than its scene");
   assert(/\.kg \{[^}]*overflow: hidden;[^}]*clip-path: inset\(0\)/.test(css), "a scene keeps its pieces inside");
+  // A word, a claim and a tag stand in a band of their own; no picture is ever put into it (owner, 1 Jan 2027: pictures and titles ran into each other).
+  for (const id of ["news", "canada", "immersive", "desk", "watch", "checked", "ideas", "lawyer"] as const) {
+    const [, head] = sceneHtml(id, "en", { claim: "A claim", verdict: "False" }).match(/<div class="kg-hd">([\s\S]*?)<\/div><div class="kg-pc">/)!;
+    assert(head && !/<img|kg-glass|kg-horse|kg-press/.test(head), `${id}: a picture in the word's band`);
+  }
+  assert(/\.kg-s\.is-set > \* \{[^}]*overflow: hidden/.test(css), "a picture stays in its own part");
+  assert(/--peek: 0px/.test(read("src/stage.css")), "on a phone the next page stood at the edge as a dark strip");
   for (const s of Object.values(STORY_SCENES)) assert(s in SCENES, `no such scene: ${s}`);
   assert.equal(paperWords("OpenAI plans <2 offices").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(), "OpenAI plans &lt;2 offices", "a cut-out headline still reads as one sentence");
   assert(paperNumber("69 %").includes('<span class="sr-only">69 %</span>'), "a number is read aloud once");

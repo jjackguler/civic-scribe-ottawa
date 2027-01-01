@@ -183,8 +183,9 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
     });
   };
 
-  /* the tray at the bottom of the screen */
-  const tray = document.createElement("div"), label = document.createElement("p"), pots = document.createElement("div"), more = document.createElement("div"), held = document.createElement("div");
+  /* The pens lie in a rack after the last paragraph, where they cover nothing. Only a pen in the hand brings the tray to the edge of the screen (owner, 1 Jan 2027: nothing lies on a title). */
+  const tray = document.createElement("div"), label = document.createElement("p"), pots = document.createElement("div"), more = document.createElement("div"), held = document.createElement("div"), rack = document.createElement("div");
+  rack.className = "ed-rack";
   tray.className = "ed-tray"; tray.setAttribute("role", "toolbar"); tray.setAttribute("aria-label", L.tray);
   pots.className = "ed-pots"; more.className = "ed-tray-m"; label.setAttribute("role", "status");
   held.className = "ed-held"; held.setAttribute("aria-hidden", "true");
@@ -220,7 +221,7 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
   const sayLoud = () => { loud.textContent = soundOn() ? L.loud : L.mute; loud.setAttribute("aria-pressed", String(soundOn())); };
   sayLoud();
   tray.append(label, pots, more);
-  document.body.append(tray, held);
+  rack.append(tray); root.after(rack); document.body.append(held);
 
   const addMark = (p: Element, a: number, b: number) => {
     const text = p.textContent ?? "", [s, e] = words(text, a, b), k = keyOf(p);
@@ -372,8 +373,8 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
   document.addEventListener("keydown", esc);
   const size = new ResizeObserver(() => draw());
   size.observe(root);
-  const seen = typeof IntersectionObserver === "undefined" ? null : new IntersectionObserver(([e]) => { tray.classList.toggle("is-in", e.isIntersecting); if (!e.isIntersecting && tool) choose(null); }, { rootMargin: "-25% 0px -30% 0px" });
-  if (seen) seen.observe(root); else tray.classList.add("is-in");
+  const seen = typeof IntersectionObserver === "undefined" ? null : new IntersectionObserver(([e]) => { if (!e.isIntersecting && tool) choose(null); });
+  seen?.observe(root);
   choose(null); count(); draw();
   document.fonts?.ready.then(draw).catch(() => {});
   return () => {
@@ -381,7 +382,7 @@ export function attachPen(root: HTMLElement, o: { id: string; locale?: Locale; t
     root.removeEventListener("pointerdown", start); root.removeEventListener("pointermove", move); root.removeEventListener("pointerup", end);
     root.removeEventListener("pointercancel", end); root.removeEventListener("pointerleave", leave); root.removeEventListener("click", click, true);
     document.removeEventListener("keydown", esc);
-    sheet.remove(); notes.remove(); tray.remove(); held.remove();
+    sheet.remove(); notes.remove(); rack.remove(); held.remove();
     root.classList.remove("ed-penned"); delete root.dataset.pen;
   };
 }

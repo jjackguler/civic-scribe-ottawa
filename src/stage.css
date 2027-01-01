@@ -55,8 +55,8 @@
 :root[data-theme="dark"] .sg-p.is-object { background: #cfcabc; color: #14171a; }
 
 /* A claim, and what we can say about it. */
-.sg-c { font: 560 clamp(34px, min(5.3cqw, calc(var(--h) * .118)), 82px)/1.1 var(--font-serif); letter-spacing: -.02em; text-wrap: balance; }
-.sg-v { grid-row: 3; font: 760 clamp(27px, 3.6cqw, 52px)/1.2 var(--font-ink); font-stretch: 88%; padding: 0 0 8px 12px; }
+.sg-c { font: 680 clamp(34px, min(5.3cqw, calc(var(--h) * .118)), 82px)/1.1 var(--font-serif); letter-spacing: -.02em; text-wrap: balance; }
+.sg-v { grid-row: 3; font: 760 clamp(27px, 3.6cqw, 52px)/1.2 var(--font-ink); font-stretch: 88%; padding: 0 0 22px 12px; }
 .sg-v .pk.is-ring::after { inset: -.34em -.52em -.38em -.46em; } .is-claim .sg-v .pk { white-space: normal; }
 
 /* Turning: a line for each page, and arrows a thumb can hit. */
@@ -68,8 +68,8 @@
 .sg-box :is(.sg-x, .sg-l button):focus-visible, .rail :focus-visible { outline: 3px solid #ffd23e; outline-offset: 2px; }
 @media (prefers-reduced-motion: no-preference) {
   .sg.is-run .sg-l [aria-current] i::after { animation: sg-run 9s linear both; } @keyframes sg-run { from { transform: scaleX(0); } to { transform: none; } }
-  /* The words and the picture arrive a little after their page. */
-  .sg-p :is(.cv-h, .sg-h, .pq, .sg-c) { transform: translateX(calc(var(--p, 0) * 70px)); } .sg-f, .sg-i { transform: translateX(calc(var(--p, 0) * -46px)); } .is-playing .sg-f { transform: none; }
+  /* The words arrive a little after their page, by less than the gap to the picture beside them. */
+  .sg-p :is(.cv-h, .sg-h, .pq, .sg-c) { transform: translateX(calc(var(--p, 0) * 22px)); }
 }
 
 /* Under the stage */
@@ -110,7 +110,7 @@
 }
 /* Phone: one column, the film first, the small print last. */
 @media (max-width: 760px) {
-  .sg { --peek: 26px; --h: clamp(500px, calc(100vh - 262px), 680px); } @supports (height: 1svh) { .sg { --h: clamp(500px, calc(100svh - 262px), 680px); } }
+  .sg { --peek: 0px; --h: clamp(500px, calc(100vh - 262px), 680px); } @supports (height: 1svh) { .sg { --h: clamp(500px, calc(100svh - 262px), 680px); } }
   .sg-p { padding: 26px 18px 24px var(--pad); } .sg-p:last-child { padding-right: var(--pad); }
   .sg { --rest: 170px; } .is-tall { --rest: 230px; } .sg-p .wt { max-width: calc((var(--h) - var(--rest)) / var(--tn)); }
   .sg-w, .is-film .sg-w { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; } .sg-w > * { grid-column: 1; } .sg-w > .sg-s { grid-row: 3; font-size: 13.5px; } .sg-s b, .sg-s a { display: inline; margin: 0; }
