@@ -13,7 +13,7 @@ directives file, morning Canadian AI Brief, Output watch issue).
 - Checks: the end of `scripts/editions-test.ts`.
 - **Composed pages (27 Dec 2026).** Owner: "design it like the SND award papers I gave you." Under the stage each section now has one
   composed newspaper page instead of rows (`src/editions/sheet.ts`, `src/sheet.css`), every page has a folio and a page turn, and the
-  lead voice is Bodoni Moda in its sturdy cut. Rules and sources: "Composed pages" in `docs/look.md`.
+  lead voice was Bodoni Moda; since 1 Jan 2027 it is Literata bold, because the owner turned Bodoni down. Rules and sources: "Composed pages" in `docs/look.md`.
 - **One government page (27 Dec 2026).** Owner: "AI Ministry and Government are the same thing, merge them." `/government` holds the minister's
   releases, the rest of Ottawa, provinces, cities and tenders (`src/lib/releases.ts`); a part with nothing in it is left out, and the page says so when
   everything is federal. `/ministry` answers 301 to it, in French too.

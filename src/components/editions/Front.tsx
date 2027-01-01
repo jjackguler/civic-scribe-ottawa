@@ -3,9 +3,12 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef } from "react";
 import { useLocale } from "@/lib/locale-context";
 import { COVER_ART, type Lead, halfOf } from "@/lib/cover-art";
-import { calmCover, COVER_ANSWERS, coverOf } from "@/lib/cover-specs";
+import { COVER_ANSWERS, coverOf } from "@/lib/cover-specs";
+import { announced } from "@/editions/pencil";
+import { briefHtml, folio, jump, pageHtml, type Art, type Next } from "@/editions/front";
+import { cutFor, cutHtml, type Shape } from "@/editions/cuts";
 import { HEADS, passageCredit, passageFor, passageText } from "@/lib/new-cave";
-import { coverHtml, rowsHtml } from "@/editions/covers";
+import { coverHtml } from "@/editions/covers";
 import { mountCollages } from "@/editions/collage";
 import { lampsHtml, mountLamps } from "@/editions/lamps";
 import { filmsFor } from "@/lib/films";
@@ -61,28 +64,44 @@ export function FrontLead({ lead, text }: { lead: Lead; text: LeadText | null })
 /** React writes innerHTML again for every new object, even with the same words in it, and that wipes the listeners. One object per text. */
 const useMarkup = (html: string) => useMemo(() => ({ __html: html }), [html]);
 
-/** The day's own page: composed around its story, in src/editions/covers.ts. */
-export function CoverFront({ lead, text }: { lead: Lead; text: LeadText | null }) {
+/** One name for each outlet, however often or in whatever letters a feed wrote it. */
+const outlets = (s: NewsroomSummary) => s.outlets.filter((o, i, all) => all.findIndex(x => x.toLowerCase() === o.toLowerCase()) === i);
+/** What stands in the picture's place: the story's own photo, else the announcement's own words, else a collage of its word. */
+function artOf(s: NewsroomSummary, l: "en" | "fr", shape: Shape, turn: number, width: number, quotes = true): Art {
+  const image = photoFor(s), said = s.cover?.quote?.[l];
+  if (image) return { kind: "photo", src: topicPhotoUrl(image, width), alt: imageAlt(image, l), caption: creditLine(image, l) };
+  if (said && quotes) return { kind: "quote", quote: announced(said, l) };
+  return { kind: "cut", html: cutHtml(cutFor(s, l, turn), shape, turn) };
+}
+const dayOf = (iso: string, l: "en" | "fr") => new Intl.DateTimeFormat(l === "fr" ? "fr-CA" : "en-CA", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "America/Toronto" }).format(new Date(iso));
+const kickerOf = (s: NewsroomSummary, l: "en" | "fr") => s.cover?.[l]?.kicker || TOPIC_KICKER[s.topic]?.[l] || deskLabel(deskOfSummary(s), l);
+
+/** A newspaper page for the day's lead (1) and its second story (2): src/editions/front.ts, or the page a person composed for it (covers.ts). */
+export function CoverFront({ lead, text, page = 1, next = null }: { lead: Lead; text: LeadText | null; page?: 1 | 2; next?: Next | null }) {
   const { locale } = useLocale();
   const fr = locale === "fr", s = lead.story, c = s[locale], ref = useRef<HTMLElement>(null);
+  const own = text?.id === s.id ? text : null;
   const words = {
-    paras: (text?.id === s.id && text[locale].length ? text[locale] : [c.news, c.matters].filter(Boolean)).slice(0, 5),
-    by: BYLINE[locale], credit: `${creditWord(s, locale)} ${s.outlets.join(", ")}.`,
+    paras: (own?.[locale].length ? own[locale] : [c.news, c.matters].filter(Boolean)).slice(0, 5),
+    by: BYLINE[locale], credit: `${creditWord(s, locale)} ${outlets(s).join(", ")}.`,
     href: localePath(`/article/${s.slug[locale]}`, locale), more: fr ? "Le résumé complet et ses sources" : "The full summary and its sources",
   };
-  const image = photoFor(s);
-  const cover = coverOf(s.id, locale, words)
-    ?? calmCover(s, locale, image && { src: topicPhotoUrl(image, 960), alt: imageAlt(image, locale) }, image ? creditLine(image, locale) : "", words, lead.tone === "sun" ? "sun" : "white");
-  const html = coverHtml(cover), markup = useMarkup(html);
+  const made = coverOf(s.id, locale, words) as Parameters<typeof coverHtml>[0] | null, kicker = kickerOf(s, locale), date = dayOf(s.createdAt, locale);
+  const html = made ? `<div class="w">${folio(locale, page, kicker, date)}</div>${coverHtml(made)}<div class="w">${jump(locale, next)}</div>` : pageHtml({
+    ...words, page, headline: c.headline, dek: c.dek, facts: own?.facts?.[locale] ?? [], unknown: own?.unknown?.[locale] ?? [], kicker, date, art: artOf(s, locale, page === 1 ? "wide" : "banner", page - 1, 960), next,
+  }, locale);
+  const markup = useMarkup(html);
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+    const rest = mountCollages(el);
     let stop = () => {}, gone = false;
-    void Promise.all([import("@/editions/covers"), import("@/editions/sound")]).then(([m, snd]) => { if (!gone) stop = m.wakeCover(el, { play: snd.hit, answers: COVER_ANSWERS(s.id, locale) }); }).catch(() => { /* the page reads the same without it */ });
-    return () => { gone = true; stop(); };
-  }, [s.id, locale, html]);
-  // coverHtml escapes every word it is given; the drawing around them is ours.
-  return <section ref={ref} className={`ed cv is-${cover.tone} is-${cover.kind}${cover.kind === "object" ? ` is-${cover.shape}` : ""}`} dangerouslySetInnerHTML={markup} />;
+    if (made) void Promise.all([import("@/editions/covers"), import("@/editions/sound")]).then(([m, snd]) => { if (!gone) stop = m.wakeCover(el, { play: snd.hit, answers: COVER_ANSWERS(s.id, locale) }); }).catch(() => { /* the page reads the same without it */ });
+    return () => { gone = true; stop(); rest(); };
+  }, [s.id, locale, html]); // eslint-disable-line react-hooks/exhaustive-deps
+  const tone = made ? `cv is-${made.tone} is-${made.kind}${made.kind === "object" ? ` is-${made.shape}` : ""}` : `is-${lead.tone === "sun" ? "sun" : "white"}`;
+  // pageHtml and coverHtml escape every word they are given; the drawing around them is ours.
+  return <section ref={ref} id={`page-${page}`} className={`ed nwp ${tone} ${page === 2 ? "is-second" : "is-first"}`} aria-label={fr ? `Page ${page}` : `Page ${page}`} dangerouslySetInnerHTML={markup} />;
 }
 
 /** The films as lamps, lit until you have seen them (src/editions/lamps.ts). Since 30 Dec 2026 they are the first row of the page, like stories. */
@@ -137,25 +156,21 @@ export function StoryPassage({ id }: { id: string }) {
   );
 }
 
-/** The day's other stories in quiet rows (src/editions/covers.ts, rowsHtml). */
-export function TheBrief({ items }: { items: NewsroomSummary[] }) {
+/** The Brief, page 3: five stories built like an apartment block, each with its own moving collage (src/editions/front.ts). */
+export function TheBrief({ items, page = 3 }: { items: NewsroomSummary[]; page?: number }) {
   const { locale } = useLocale();
-  const fr = locale === "fr";
-  const html = rowsHtml(items.slice(0, 5).map(s => {
-    const image = photoFor(s);
-    return {
-      headline: s[locale].headline, line: s[locale].news || s[locale].dek, credit: `${creditWord(s, locale)} ${s.outlets.slice(0, 2).join(", ")}`, href: localePath(`/article/${s.slug[locale]}`, locale),
-      image: image && { src: topicPhotoUrl(image, 480), alt: imageAlt(image, locale) }, photo: image ? creditLine(image, locale) : "", word: s.cover?.[locale]?.big,
-    };
+  const flats = items.slice(0, 5).map((s, i) => ({
+    headline: s[locale].headline, line: s[locale].news || s[locale].dek, kicker: kickerOf(s, locale), credit: `${creditWord(s, locale)} ${outlets(s).slice(0, 2).join(", ")}`,
+    href: localePath(`/article/${s.slug[locale]}`, locale), art: artOf(s, locale, i ? "square" : "wide", i, 960, false), minutes: (s.words || 200) / 220,
   }));
+  const html = flats.length ? briefHtml(flats, locale, page) : "";
   const markup = useMarkup(html), ref = useRef<HTMLDivElement>(null);
   useEffect(() => (ref.current ? mountCollages(ref.current) : undefined), [html]);
   if (!items.length) return null;
   return (
-    <section className="qrs w" aria-labelledby="brief-h">
-      <h2 id="brief-h">{fr ? "Le Brief" : "The Brief"}</h2>
-      {/* rowsHtml escapes every word it is given. */}
-      <div ref={ref} dangerouslySetInnerHTML={markup} />
+    <section className="nwp is-brief" id="page-3" aria-labelledby="brief-h">
+      {/* briefHtml escapes every word it is given. */}
+      <div ref={ref} className="w" dangerouslySetInnerHTML={markup} />
     </section>
   );
 }

@@ -4,15 +4,15 @@
 html,body{margin:0;background:var(--ink);color:var(--paper);font-family:"Schibsted Grotesk",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .bl-head{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--line)}
 .bl-brand{display:flex;align-items:center;gap:12px}
-.bl-mark{width:40px;height:40px;border-radius:6px;background:var(--gold);color:var(--ink);display:grid;place-items:center;font:700 30px/1 "Bodoni Moda",Didot,Georgia,serif}
-.bl-wm{font:700 22px/1.1 "Bodoni Moda",Didot,Georgia,serif;letter-spacing:.2px}
+.bl-mark{width:40px;height:40px;border-radius:6px;background:var(--gold);color:var(--ink);display:grid;place-items:center;font:700 30px/1 "Literata",Georgia,serif}
+.bl-wm{font:700 22px/1.1 "Literata",Georgia,serif;letter-spacing:.2px}
 .bl-brand small{display:block;color:var(--mute);font:600 11.5px ui-monospace,Menlo,Consolas,monospace;letter-spacing:1.4px;margin-top:3px}
 .bl-sp{flex:1}
 .bl-lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
 .bl-lang button{background:none;border:0;color:var(--mute);padding:8px 12px;min-height:36px;font:600 12px ui-monospace,Menlo,Consolas,monospace;cursor:pointer}
 .bl-lang button.on{background:var(--gold);color:var(--ink)}
 .bl-main{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px;padding:16px 20px 20px;max-width:1500px;margin:0 auto}
-.bl-title{font:700 clamp(26px,3vw,40px)/1.08 "Bodoni Moda",Didot,Georgia,serif;margin:2px 0 12px;text-wrap:balance}
+.bl-title{font:700 clamp(26px,3vw,40px)/1.08 "Literata",Georgia,serif;margin:2px 0 12px;text-wrap:balance}
 .bl-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .bl-tabs button{background:var(--ink2);border:1px solid var(--line);color:var(--mute);padding:10px 15px;min-height:42px;border-radius:999px;font:600 14px inherit;font-family:inherit;cursor:pointer}
 .bl-tabs button.on{border-color:var(--gold);color:var(--gold);background:rgba(215,181,74,.08)}
@@ -25,7 +25,7 @@ aside{display:flex;flex-direction:column;gap:12px}
 .bl-card{background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .bl-card h3{margin:14px 0 10px;font:600 12px ui-monospace,Menlo,Consolas,monospace;letter-spacing:1.6px;color:var(--gold)}
 .bl-card h3:first-child{margin-top:0}
-.bl-info h2{margin:2px 0 4px;font:700 24px/1.15 "Bodoni Moda",Didot,Georgia,serif}
+.bl-info h2{margin:2px 0 4px;font:700 24px/1.15 "Literata",Georgia,serif}
 .bl-sub{color:var(--gold);font:12.5px ui-monospace,Menlo,Consolas,monospace}
 .bl-info p{color:#d6cfbf;line-height:1.55;font-size:15px;margin:10px 0 0}
 .bl-fact{margin-top:10px;padding:9px 11px;border-left:3px solid var(--gold);background:rgba(215,181,74,.07);font-size:14px;color:#eee6d6}

@@ -100,7 +100,8 @@ export function useOpenQuestions(initial?: OpenQuestion[] | null) {
 }
 
 /** The front page's lead: its opening paragraphs, without the source markers (the story page has them). */
-export type LeadText = { id: string; en: string[]; fr: string[] };
+/** `facts`: the story in up to three sentences. `unknown`: what none of its sources says. */
+export type LeadText = { id: string; en: string[]; fr: string[]; facts?: { en: string[]; fr: string[] }; unknown?: { en: string[]; fr: string[] } };
 
 export function leadTextOf(a: Pick<NewsroomArticle, "id" | "en" | "fr">): LeadText {
   const take = (c: NewsroomArticle["en"]) => {
@@ -115,7 +116,8 @@ export function leadTextOf(a: Pick<NewsroomArticle, "id" | "en" | "fr">): LeadTe
     }
     return out;
   };
-  return { id: a.id, en: take(a.en), fr: take(a.fr) };
+  const clean = (xs: string[] | undefined) => (xs ?? []).map(x => stripAllMarkers(x).trim()).filter(Boolean).slice(0, 3);
+  return { id: a.id, en: take(a.en), fr: take(a.fr), facts: { en: clean(a.en.thirty), fr: clean(a.fr.thirty) }, unknown: { en: clean(a.en.unknown), fr: clean(a.fr.unknown) } };
 }
 
 export const getLeadText = createServerFn({ method: "GET" }).handler(async (): Promise<LeadText[] | null> => {

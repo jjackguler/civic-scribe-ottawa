@@ -3,7 +3,7 @@
 (function(){
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), lerp=(a,b,t)=>a+(b-a)*t, sm=t=>{t=clamp(t);return t*t*(3-2*t)}, eo=t=>{t=clamp(t);return 1-Math.pow(1-t,3)};
 const SANS='"Schibsted Grotesk", Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
-const SERIF='"Bodoni Moda", "Didot", "Bodoni 72", Georgia, "DejaVu Serif", serif';
+const SERIF='"Literata", Georgia, "DejaVu Serif", serif';
 const MONO='ui-monospace, "SFMono-Regular", Menlo, Consolas, "DejaVu Sans Mono", monospace';
 const K={ink:'#16181A',paper:'#EFE8DA',gold:'#D7B54A',red:'#D9412B',mute:'#9a978f',dim:'#5f5d58',line:'#2a2c2f',cyan:'#5fe3ff',mag:'#ff5fa8',lime:'#a6f26b',amber:'#ffb547'};
 function hexA(h,a){const n=parseInt(h.slice(1),16);return `rgba(${n>>16&255},${n>>8&255},${n&255},${a})`;}
