@@ -101,7 +101,7 @@ export function CoverFront({ lead, text, page = 1, next = null }: { lead: Lead; 
   }, [s.id, locale, html]); // eslint-disable-line react-hooks/exhaustive-deps
   const tone = made ? `cv is-${made.tone} is-${made.kind}${made.kind === "object" ? ` is-${made.shape}` : ""}` : `is-${lead.tone === "sun" ? "sun" : "white"}`;
   // pageHtml and coverHtml escape every word they are given; the drawing around them is ours.
-  return <section ref={ref} id={`page-${page}`} className={`ed np ${tone} ${page === 2 ? "is-second" : "is-first"}`} aria-label={fr ? `Page ${page}` : `Page ${page}`} dangerouslySetInnerHTML={markup} />;
+  return <section ref={ref} id={`page-${page}`} className={`ed nwp ${tone} ${page === 2 ? "is-second" : "is-first"}`} aria-label={fr ? `Page ${page}` : `Page ${page}`} dangerouslySetInnerHTML={markup} />;
 }
 
 /** The films as lamps, lit until you have seen them (src/editions/lamps.ts). Since 30 Dec 2026 they are the first row of the page, like stories. */
@@ -168,7 +168,7 @@ export function TheBrief({ items, page = 3 }: { items: NewsroomSummary[]; page?:
   useEffect(() => (ref.current ? mountCollages(ref.current) : undefined), [html]);
   if (!items.length) return null;
   return (
-    <section className="np is-brief" id="page-3" aria-labelledby="brief-h">
+    <section className="nwp is-brief" id="page-3" aria-labelledby="brief-h">
       {/* briefHtml escapes every word it is given. */}
       <div ref={ref} className="w" dangerouslySetInnerHTML={markup} />
     </section>

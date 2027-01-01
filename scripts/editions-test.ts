@@ -204,7 +204,7 @@ assert(photoFor(dressed({})) === null && photoFor(dressed({ art }))?.art === art
 // The newspaper pages (1 Jan 2027): every story without a hand-made page. One picture, photo, words or collage, never two of them.
 const pic = { src: "/x.webp", alt: "a \"photo\"" };
 const paper = (c: ReturnType<typeof calmCover>, page: 1 | 2 = 1, x: Partial<Page> = {}) => { const k = c as Extract<typeof c, { kind: "calm" }>; return pageHtml({ page, headline: k.headline, dek: "dek", paras: k.paras, facts: [], unknown: [], kicker: "k", date: "d", by: k.by, credit: k.credit, href: k.href, more: k.more, art: k.image ? { kind: "photo", ...k.image, caption: k.photo } : k.quote ? { kind: "quote", quote: k.quote } : { kind: "cut", html: cutHtml(cutFor(plain[0], "en"), "wide") }, next: null, ...x }, "en"); };
-const big = (h: string) => [/class="np-a"[^>]*><img/, /class="pq"/, /class="kg /].filter(r => r.test(h)).length;
+const big = (h: string) => [/class="nwp-a"[^>]*><img/, /class="pq"/, /class="kg /].filter(r => r.test(h)).length;
 // The announcement's own words (26 Dec 2026): letter for letter, only in their own language, escaped, one mark, and no correction without a person.
 const said = { text: "The error rate was 19.9% lower with the <b>Arabic</b> instruction.", mark: "19.9% lower", outlet: "A & B", url: "https://example.org/a", at: "2026-12-18T00:00:00.000Z" };
 const spoke = { ...plain[0], cover: { ...plain[0].cover, quote: { en: said } } };
@@ -213,7 +213,7 @@ assert(large.includes(`<span class="pk is-ring">19.9% lower</span> with the &lt;
 assert(paper(calmCover({ ...spoke, cover: { ...spoke.cover, quote: { en: { ...said, mark: "instruction" } } } }, "en", null, "", words5)).includes('pk is-line'), "no number, no ring");
 const shown = paper(calmCover(spoke, "en", pic, "Photo: A, CC BY 4.0", words5)), bare = paper(calmCover(plain[0], "en", null, "", words5)), french = paper(calmCover(spoke, "fr", null, "", words5));
 assert(shown.includes("CC BY 4.0") && !shown.includes('class="pq"'), "a photo and a quotation never share the page");
-assert(bare.includes('class="kg ') && !/np-c/.test(bare) && !french.includes('class="pq"'), "no picture, no gap: a collage of its own word; and we never set our own translation as a quotation");
+assert(bare.includes('class="kg ') && !/nwp-c/.test(bare) && !french.includes('class="pq"'), "no picture, no gap: a collage of its own word; and we never set our own translation as a quotation");
 for (const h of [large, shown, bare, french]) assert.equal(big(h), 1, "one large thing");
 for (let d = 0; d < 5; d++) assert.equal(calmCover({ ...spoke, createdAt: new Date(Date.UTC(2026, 11, 24 + d)).toISOString() }, "en", null, "", words5).tone, "white", "no colour unless the page asks for it");
 assert(!/<i data-t/.test(paper(calmCover({ ...plain[0], en: { ...plain[0].en, headline: "AI wrote 72% of it" } }, "en", null, "", words5))) && /<i data-t/.test(typeHtml("AI wrote 72% of it")), "the calm page speaks in one hand");
@@ -221,7 +221,7 @@ assert(!/<i data-t/.test(paper(calmCover({ ...plain[0], en: { ...plain[0].en, he
   // Escaped, numbered, and with a way on. Facts stand on page 2, or its paragraphs when there are none.
   const page = paper(calmCover(plain[0], "en", null, "", words5), 2, { facts: ["One <b>", "Two", "Three", "Four"], unknown: ["When?"], next: { page: 3, label: "The <Brief>", href: "#page-3" } });
   assert(page.includes("One &lt;b&gt;") && !page.includes("Four") && page.includes("The &lt;Brief&gt;") && page.includes('href="#page-3"') && page.includes("What we don't know yet"), page);
-  assert(paper(calmCover(plain[0], "en", null, "", words5), 2).includes('<ol class="np-f'), "a page without facts still has its text");
+  assert(paper(calmCover(plain[0], "en", null, "", words5), 2).includes('<ol class="nwp-f'), "a page without facts still has its text");
   // Each collage says the story's own word and nothing else; the same picture in both languages.
   const say = (id: string, headline: string, en: string, fr = en, small = "things") => ({ id, en: { headline, dek: "" }, cover: { en: { big: en, small }, fr: { big: fr, small } } });
   const kinds: [ReturnType<typeof say>, string][] = [[say("a", "Safeguards for common encryption", "Encryption", "Chiffrement"), "cipher"], [say("b", "An open-source sandbox for agents", "Sandbox"), "boxes"], [say("c", "60 announcements", "60"), "leaves"], [say("d", "A bill of $1.6 billion", "$1.6", "1,6"), "number"], [say("e", "Seven things", "7"), "number"], [say("f", "Ottawa and Cohere", "Cohere"), "jostle"]];
@@ -331,6 +331,13 @@ for (const [name, slug] of [["titanic", "titanic-1912"], ["chernobyl", "chernoby
   for (const s of Object.values(STORY_SCENES)) assert(s in SCENES, `no such scene: ${s}`);
   assert.equal(paperWords("OpenAI plans <2 offices").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(), "OpenAI plans &lt;2 offices", "a cut-out headline still reads as one sentence");
   assert(paperNumber("69 %").includes('<span class="sr-only">69 %</span>'), "a number is read aloud once");
+}
+
+// Two style sheets may not use one short class name for two things: the newspaper pages once took .np from the name in the header and shrank it.
+{
+  const own = (f: string) => new Set([...read(f).matchAll(/\.(nwp|ct|np)(-[a-z0-9]+)?(?![\w-])/g)].map(m => m[0]));
+  const front = own("src/front.css"), rest = new Set(files("src").filter(f => f.endsWith(".css") && f !== "src/front.css").flatMap(f => [...own(f)]));
+  for (const c of front) assert(!rest.has(c), `front.css and another sheet both use ${c}`);
 }
 
 console.log("Editions checks passed.");
