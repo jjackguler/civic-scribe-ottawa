@@ -1,5 +1,16 @@
 [
   {
+    "id": "brief-2027-01-01",
+    "at": "2027-01-01T11:22:45.213Z",
+    "stage": "translator",
+    "headline": "Canadian AI Brief",
+    "reasons": [
+      "attempt 1: Not in the sources (names or numbers): Cambodge. Too close to La Presse's wording (\"au lendemain de l annonce par google du vol…\") in \"article.news\": say it in our own words, or quote and attribute it. Too close to La Presse's wording (\"algorithmes de chiffrement menaces par l intelligence artificielle sont…\") in \"article.news\": say it in our own words, or quote and attribute it. Too close to Radio-Canada's wording (\"consacrent un episode aux ideologies techno utopistes qui sous…\") in \"article.news\": say it in our own words, or quote and attribute it.",
+      "attempt 2: Too close to La Presse's wording (\"l annonce par google du vol de code de…\") in \"expert\": say it in our own words, or quote and attribute it.",
+      "attempt 3: Not in the sources (names or numbers): Cambodge. Too close to La Presse's wording (\"algorithmes de chiffrement menaces par l intelligence artificielle sont…\") in \"article.news\": say it in our own words, or quote and attribute it. Too close to Radio-Canada's wording (\"un episode aux ideologies techno utopistes qui sous tendent…\") in \"article.news\": say it in our own words, or quote and attribute it."
+    ]
+  },
+  {
     "id": "h6q4ic",
     "at": "2026-12-31T19:21:43.528Z",
     "stage": "translator",
