@@ -1,5 +1,10 @@
 [
   {
+    "key": "article:131b7n2",
+    "at": "2027-01-02T02:11:56.554Z",
+    "reason": "fact guard / layout check failed twice: scene 2 (clippings): needs 1-3 clips; not in the sources: Quantum-ready"
+  },
+  {
     "key": "article:nuhvic",
     "at": "2027-01-01T02:03:09.208Z",
     "reason": "fact guard / layout check failed twice: not in the sources: 0, 4"
