@@ -6,21 +6,22 @@ import { FromOurDesk } from "@/components/StudioCards";
 import { TrustBar } from "@/components/Trust";
 import { LedgerFront } from "@/components/Ledger";
 import { LEDGER } from "@/lib/ledger";
-import { GuidesBand } from "@/components/GuidesBand";
 import { WeekSheetBand } from "@/components/WeekSheet";
 import { EightyEight } from "@/components/EightyEight";
 import { BigNumber } from "@/components/look/BigNumber";
 import { StoryStack } from "@/components/look/StoryStack";
 import { YourPage } from "@/components/look/YourPage";
-import { CanadaToday, LabAndLetter } from "@/components/look/Bands";
-import { BackStrip, CoverFront, Desks, FrontLead, IdeaBox, LampBand, MapTease, TheBrief } from "@/components/editions/Front";
+import { LabAndLetter } from "@/components/look/Bands";
+import { BackStrip, CanadaPage, CoverFront, Desks, FrontLead, GuideIndex, IdeaBox, LampBand, leadPicture, MapTease, PicturePage, TheBrief } from "@/components/editions/Front";
 import { CollageBand } from "@/components/editions/Collage";
 import { Stage, Turn } from "@/components/editions/Section";
 import { frontStage } from "@/lib/panels";
+import { pairsFor } from "@/lib/archive";
 import { pickLeads, readsRight } from "@/lib/cover-art";
+import { COVERS } from "@/lib/cover-specs";
 import { useOriginals, getOriginalsFast } from "@/lib/originals";
 import { getDispatchesFast } from "@/lib/dispatch";
-import { getLeadTextFast, getNewsroomFast, getOpenQuestionsFast, useNewsroom } from "@/lib/newsroom";
+import { getLeadTextFast, getNewsroomFast, getOpenQuestionsFast, useNewsroom, type NewsroomSummary } from "@/lib/newsroom";
 import { getDailyQuizFast } from "@/lib/youth";
 import { getFrontPageNews } from "@/lib/news";
 import { deskOfSummary } from "@/lib/desks";
@@ -68,9 +69,17 @@ function Home() {
   const ownAll = [...(originals?.items ?? [])].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   const told = [top1, second].flatMap(x => (x ? [x.story] : [])), stage = frontStage(articles, ownAll, locale, told);
   const rest = articles.filter(a => !told.includes(a) && !stage.stories.includes(a.id));
-  const brief = rest.slice(0, 5), deck = rest.slice(5, 13), later = rest.slice(13);
-  const toBrief = brief.length ? { page: 3, label: fr ? "Le Brief" : "The Brief", href: "#page-3" } : null;
-  const canadaLead = later.find(a => deskOfSummary(a) === "canada") ?? deck.find(a => deskOfSummary(a) === "canada");
+  // A second story that a person composed a page for keeps its own page; any other one is the yellow field on page 1.
+  const own = second && COVERS[second.story.id] ? second : null, half = cover && !own && !COVERS[cover.story.id] ? second : null;
+  const old = cover && leadPicture(cover.story), pairs = pairsFor<NewsroomSummary>(rest, old ? [old.id] : []), shown = new Set(pairs.map(p => p.story.id));
+  // Canada has a page of its own, so its stories are kept for it.
+  const words = rest.filter(a => !shown.has(a.id)), canada = words.filter(a => deskOfSummary(a) === "canada").slice(0, 4), left = words.filter(a => !canada.includes(a));
+  const shorts = half ? left.slice(0, 3) : [], brief = left.slice(shorts.length, shorts.length + 5), deck = left.slice(shorts.length + 5, shorts.length + 13);
+  // The pages in the order they are turned. One that has nothing to show is left out, and the rest close up.
+  const names = fr ? { own: second?.story.fr.headline, pictures: "Hier et aujourd'hui", brief: "Le Brief", mix: "Idées, vérifications et un chat", canada: "Le Canada" } : { own: second?.story.en.headline, pictures: "Then and now", brief: "The Brief", mix: "Ideas, checks and a cat", canada: "Canada" };
+  const order = (["own", "pictures", "brief", "mix", "canada"] as const).filter(k => (k === "own" ? second && !half : k === "pictures" ? pairs.length : k === "brief" ? brief.length : k === "canada" ? canada.length : true));
+  const at = (k: (typeof order)[number]) => order.indexOf(k) + 2;
+  const next = (i: number) => (order[i] ? { page: i + 2, label: names[order[i]] ?? "", href: `#page-${i + 2}` } : null), after = (k: (typeof order)[number]) => next(order.indexOf(k) + 1);
 
   return (
     <PageShell>
@@ -82,9 +91,9 @@ function Home() {
       <LampBand items={ownAll} />
       <Stage panels={stage.panels} title={fr ? "À la une" : "Top stories"} front />
 
-      {/* Newspaper pages (1 Jan 2027): each ends with the way to the next one. */}
-      {cover && <CoverFront lead={cover} text={textOf(cover.story.id)} next={second ? { page: 2, label: second.story[locale].headline, href: "#page-2" } : toBrief} />}
-      {second && <CoverFront page={2} lead={second} text={textOf(second.story.id)} next={toBrief} />}
+      {/* Newspaper pages (1 and 2 Jan 2027): several stories and pictures to a page, and each ends with the way to the next one. */}
+      {cover && <CoverFront lead={cover} text={textOf(cover.story.id)} second={half && { story: half.story, text: textOf(half.story.id) }} shorts={shorts} next={next(0)} />}
+      {second && !half && <CoverFront page={2} lead={second} text={textOf(second.story.id)} next={after("own")} />}
       {lead && (
         <div className="ed"><div className="w"><div className="front">
           <FrontLead lead={lead} text={textOf(lead.story.id)} />
@@ -92,10 +101,8 @@ function Home() {
         </div></div></div>
       )}
       <CollageBand id="immersive" />
-      <div className="ed">
-        <TheBrief items={brief} />
-        {cover && <div className="w ibx"><IdeaBox day={cover.story.createdAt} /></div>}
-      </div>
+      <PicturePage pairs={pairs} page={at("pictures")} next={after("pictures")} />
+      <TheBrief items={brief} page={at("brief")} next={after("brief")} />
       <BigNumber items={rest} />
       {deck.length > 0 ? (
         <StoryStack items={deck} />
@@ -106,19 +113,23 @@ function Home() {
       )}
       <CollageBand id="desk" />
       <YourPage />
-      <div className="ed">
-        <Desks quiz={quiz} questions={questions} />
-        <MapTease items={articles} />
-        <BackStrip />
-      </div>
-      <CollageBand id="lab" />
-      <CanadaToday lead={canadaLead} />
+      <section className="ed nwp is-mix" id={`page-${at("mix")}`} aria-label={`Page ${at("mix")}`}>
+        <div className="w"><p className="nwp-fo"><span>AI Broadsheet</span><span>{names.mix}</span><b>Page {at("mix")}</b></p></div>
+        <div className="ed nwp-mx">
+          <IdeaBox day={(top1?.story ?? articles[0])?.createdAt ?? "2026-12-26"} />
+          <BackStrip />
+          <Desks quiz={quiz} questions={questions} />
+        </div>
+      </section>
+      <CanadaPage items={canada} page={at("canada")} />
+      <div className="ed"><MapTease items={articles} /></div>
 
       {/* 88 seconds (owner request, 10 Nov 2026): the AI day in 88 s, our newsroom first. */}
       <div className="lk-reel"><EightyEight initialNews={initial} initialNewsroom={newsroom} originals={ownAll} className="container-mw" /></div>
+      <CollageBand id="lab" />
 
       {/* Explained: the evergreen guides people search for (Search Console, Dec 2026), newest first. */}
-      <GuidesBand className="container-mw pt-12" />
+      <GuideIndex />
       <LabAndLetter />
 
       {/* The editor's own parts: each is hidden while it has nothing fresh to show. */}

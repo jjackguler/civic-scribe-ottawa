@@ -150,7 +150,7 @@ function swarm(canvas: HTMLCanvasElement, still: boolean): (on: boolean) => void
 
 /** Wakes every scene, paper headline and paper number in `root`: each plays while it is in view, and again when it is tapped. */
 export function mountCollages(root: HTMLElement): () => void {
-  const still = calm(), off: (() => void)[] = [], parts = [...root.querySelectorAll<HTMLElement>(".kg, .pw, .pn")];
+  const still = calm(), off: (() => void)[] = [], parts = [...root.querySelectorAll<HTMLElement>(".kg, .pw, .pn, .nwp-ti")];
   const runs = new Map<Element, (on: boolean) => void>();
   for (const el of parts) {
     const cv = el.querySelector("canvas");

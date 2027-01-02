@@ -268,3 +268,47 @@ own subject, the picture never covers the article's text, white then yellow and 
 - *By hand* (`BY_HAND`), for a story a person has read: two opposite papers that both get the stamp, letters that rise.
 - A subject cut is for its subject only. Add one when a subject comes back often, not for a single day.
 - Only `transform`, `opacity` and `clip-path` move, a few steps a second, and only while in view.
+
+## Colour and pictures on the front page (2 Jan 2027)
+Owner, 1 Jan 2027: "the front page should have a bit more colour and more pictures, fun, not like a blog, this is a newspaper." The top
+(ears, name, lamps, sliding screen) stays. What read as a blog was below it: one story to a band, band after band, and almost no photo,
+because 0 of 123 stories came with a picture we may use. So:
+
+- **Page 1 holds five stories**, not one: the lead with a large picture, the second story on a yellow field inside the page, three short ones at the foot.
+- **Page 2, "Then and now"** (`PicturePage`): three to seven recent stories on a wall of fields, each beside a thing from the archive.
+- **Page 3** is The Brief, **page 4** the idea, the cat and the desks on three fields, **page 5** Canada with a picture of a thing Canada made. A page
+  with nothing to show is left out and the numbers close up. Canada's stories are kept for its page.
+- **The guides** are an index, like the last page of an almanac, not six cards.
+- **Eight fields** in `src/front.css`: ink, pine, plum, lake, rose, mint, sky, sun. Coral stays for small things; no orange field. The deep ones keep their colour
+  at night, the light ones go dark and hand it to their letters. Two neighbours never share a field.
+- Words stand under a picture, never on it. Fields touch without a gap and without a frame: no cards, no shadows, no round corners.
+
+### The picture archive
+`src/lib/archive.ts`. An old thing that once did a similar job, chosen by a narrow word test on the English headline; no match, no picture. Every one
+says "From the archive" first, then what it is. Only `own` may say "Photo": it shows the story's own subject, with the date. This does not
+loosen "Its own picture, or none": an archive picture is never captioned as the story's photo, never shows a person who can be recognised from
+today, and never stands on the story's own page. To add one: a file in `public/img/archive`, its entry, its licence here.
+
+| File | What | From (Wikimedia Commons) | Licence |
+| --- | --- | --- | --- |
+| rotor | Enigma rotor, taken apart | ENIGMA Wired Rotor - National Cryptologic Museum - DSC07768.JPG, Daderot | CC0 |
+| enigma | Enigma machine | T ENIGMA - National Cryptologic Museum - DSC07756.JPG, Daderot | CC0 |
+| launch | Falcon 9 with Starlink satellites, 19 May 2023 | SpaceX, Falcon 9 Starlink 6-3, May 19 2023 (52911023850).jpg, Charles & Maggie Boyer | CC0 |
+| dial | British telephone dial | GPO 10H47 rotary dial, Britain - Telephone Museum - DSC08170.jpg, Daderot | CC0 |
+| cards | Copyright card drawer, Library of Congress | Copyright Card Catalog Drawer.jpg, Michael Holley | Public domain |
+| waltz | Muybridge's picture disc, 1893 | Phenakistoscope 3g07690u.jpg, Library of Congress | Public domain |
+| balloon | Montgolfier balloon, 1783 | Montgolfier 1783 LA2-Blitz-0246 blank.jpg | Public domain |
+| core | Core memory, 1960s | Primitive Magnetic Memory.jpg, Steve Jurvetson | CC BY 2.0 |
+| ticker | Edison's stock ticker, 1873 | Thomas Edison stock ticker NMAH-JN2014-3625.jpg, Jaclyn Nash | Public domain |
+| canadarm | Canadarm2, 16 February 2022 | ISS-66 The International Space Station's Canadarm2 robotic arm.jpg, NASA | Public domain |
+
+What moves: the disc is spun thirteen stops to a turn, so the couple really waltzes; the dial is dialled and runs back; the balloon rides; the rocket draws its arc once.
+
+### Copyright first (2 Jan 2027)
+Owner: "never, ever take a work from somewhere exactly as it is and use it. Copyright first."
+- Anything drawn for the paper is drawn by us, from nothing. No tracing, no work copied with a few changes, no look-alike of a known work or character.
+  Keep the file that drew it in the repository, so that its origin can be shown.
+- The cat on the front and back page had its outline from a player of Google's Quick, Draw! (CC BY 4.0), without a credit beside it. It was replaced on
+  2 Jan 2027 by a cat of our own (`scripts/assets/cat.py`).
+- The back page still lends Quick, Draw! drawings to readers who can't draw; `DrawingCredit` names the source beside them.
+- Freely licensed archive pictures stay, always with their source beside them (owner, 2 Jan 2027: "Kaynağıyla kalsın").
