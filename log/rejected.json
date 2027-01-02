@@ -1,5 +1,14 @@
 [
   {
+    "id": "3q2gix",
+    "at": "2027-01-02T00:22:30.093Z",
+    "stage": "standards",
+    "headline": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "reasons": [
+      "The headline states as fact that AI agents let one attacker run cyberattacks for about $30. Only The Decoder reports that figure [s2, s3]. Microsoft's excerpt [s1] does not mention $30, and The Decoder says \"as little as $30\", not \"about\"."
+    ]
+  },
+  {
     "id": "brief-2027-01-01",
     "at": "2027-01-01T11:22:45.213Z",
     "stage": "translator",
