@@ -750,6 +750,17 @@ test("the morning brief picks one story per event, in its window, once a day", (
   assert.match(pickBrief(CANADA.slice(0, 2), SEEN(), MORNING, DIR).why, /only 2 separate Canadian stories/);
   assert.equal(pickBrief(CANADA, SEEN(), MORNING, parseDirectives("## Morning brief\n- on: no\n")).event, null);
 });
+test("a brief turned down for its wording gets one more try that day, and only one", () => {
+  const { date } = torontoClock(MORNING);
+  const id = `brief-${date}`;
+  const downs = (...stages: string[]) => { const s = { ...SEEN(), briefDowns: stages.map(stage => ({ id, stage })) }; s.rejectedAt.set(id, new Date(MORNING).toISOString()); return s; };
+  assert.ok(pickBrief(CANADA, downs("copy"), MORNING, DIR).event, "copy desk: too close to a source's wording");
+  assert.ok(pickBrief(CANADA, downs("translator"), MORNING, DIR).event, "translator: a slip in the French");
+  assert.match(pickBrief(CANADA, downs("translator", "copy"), MORNING, DIR).why, /turned down earlier today/, "second refusal ends the day");
+  assert.match(pickBrief(CANADA, downs("standards"), MORNING, DIR).why, /turned down earlier today/, "standards refusals are not retried");
+  const old = SEEN(); old.rejectedAt.set(id, new Date(MORNING).toISOString());
+  assert.match(pickBrief(CANADA, old, MORNING, DIR).why, /turned down earlier today/, "no stages known: as before");
+});
 test("the brief's own name passes the fact guard; invented facts in it still fail", () => {
   const e = pickBrief(CANADA, SEEN(), MORNING, DIR).event as Event;
   assert.deepEqual(factGuard(["Canadian AI Brief: Mila opens a public AI course for Quebec nurses [s1]."], sourceText(e)), []);
