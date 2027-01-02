@@ -1,5 +1,14 @@
 [
   {
+    "id": "brief-2027-01-02",
+    "at": "2027-01-02T11:22:58.039Z",
+    "stage": "reporter",
+    "headline": "Canadian AI Brief",
+    "reasons": [
+      "skip: Fewer than three items have enough reporting for two sentences each. The Global News, Radio-Canada and La Presse items are one-line teasers. The Sykka release is a digital-asset payments product, whic"
+    ]
+  },
+  {
     "id": "3q2gix",
     "at": "2027-01-02T00:22:30.093Z",
     "stage": "standards",
