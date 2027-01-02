@@ -69,7 +69,7 @@ const useMarkup = (html: string) => useMemo(() => ({ __html: html }), [html]);
 /** One name for each outlet, however often or in whatever letters a feed wrote it. */
 const outlets = (s: NewsroomSummary) => s.outlets.filter((o, i, all) => all.findIndex(x => x.toLowerCase() === o.toLowerCase()) === i);
 /** What stands in the picture's place: the story's own photo, else the announcement's own words, else a collage of its word. */
-function artOf(s: NewsroomSummary, l: "en" | "fr", shape: Shape, turn: number, width: number, quotes = true): Art {
+function artOf(s: NewsroomSummary, l: "en" | "fr", shape: Shape, turn: number, width: 480 | 960, quotes = true): Art {
   const image = photoFor(s), said = s.cover?.quote?.[l];
   if (image) return { kind: "photo", src: topicPhotoUrl(image, width), alt: imageAlt(image, l), caption: creditLine(image, l) };
   if (said && quotes) return { kind: "quote", quote: announced(said, l) };

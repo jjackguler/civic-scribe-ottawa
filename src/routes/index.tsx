@@ -21,7 +21,7 @@ import { pickLeads, readsRight } from "@/lib/cover-art";
 import { COVERS } from "@/lib/cover-specs";
 import { useOriginals, getOriginalsFast } from "@/lib/originals";
 import { getDispatchesFast } from "@/lib/dispatch";
-import { getLeadTextFast, getNewsroomFast, getOpenQuestionsFast, useNewsroom } from "@/lib/newsroom";
+import { getLeadTextFast, getNewsroomFast, getOpenQuestionsFast, useNewsroom, type NewsroomSummary } from "@/lib/newsroom";
 import { getDailyQuizFast } from "@/lib/youth";
 import { getFrontPageNews } from "@/lib/news";
 import { deskOfSummary } from "@/lib/desks";
@@ -71,7 +71,7 @@ function Home() {
   const rest = articles.filter(a => !told.includes(a) && !stage.stories.includes(a.id));
   // A second story that a person composed a page for keeps its own page; any other one is the yellow field on page 1.
   const own = second && COVERS[second.story.id] ? second : null, half = cover && !own && !COVERS[cover.story.id] ? second : null;
-  const old = cover && leadPicture(cover.story), pairs = pairsFor(rest, old ? [old.id] : []), shown = new Set(pairs.map(p => p.story.id));
+  const old = cover && leadPicture(cover.story), pairs = pairsFor<NewsroomSummary>(rest, old ? [old.id] : []), shown = new Set(pairs.map(p => p.story.id));
   // Canada has a page of its own, so its stories are kept for it.
   const words = rest.filter(a => !shown.has(a.id)), canada = words.filter(a => deskOfSummary(a) === "canada").slice(0, 4), left = words.filter(a => !canada.includes(a));
   const shorts = half ? left.slice(0, 3) : [], brief = left.slice(shorts.length, shorts.length + 5), deck = left.slice(shorts.length + 5, shorts.length + 13);

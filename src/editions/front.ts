@@ -64,7 +64,7 @@ const PICTURES = {
 /** The picture page: each story on a field of its own colour, with the picture above the words and never under them. */
 export function picturesHtml(tiles: Tile[], l: L, page: number, next: Next | null): string {
   const c = PICTURES[l];
-  return `<div class="w"><p class="nwp-fo"><span>${COPY[l].name}</span><span>${c.line}</span><b>${COPY[l].page} ${page}</b></p><h2 class="nwp-n" id="pictures-h">${c.title}</h2></div><div class="nwp-ms is-${tiles.length}">${tiles.map(t => `<article class="nwp-ti is-${esc(t.art.tone)} ${t.art.full ? "is-full" : "is-cut"} is-${esc(t.art.id)}"><a class="nwp-tp" href="${esc(t.href)}" tabindex="-1">${img(t.art)}</a><div class="nwp-tx"><p class="nwp-k">${esc(t.kicker)}</p><h3><a href="${esc(t.href)}">${esc(t.headline)}</a></h3>${said(t.art)}</div></article>`).join("")}</div><div class="w">${jump(l, next)}</div>`;
+  return `<div class="w"><p class="nwp-fo"><span>${COPY[l].name}</span><span>${c.line}</span><b>${COPY[l].page} ${page}</b></p><h2 class="nwp-n${c.title.length > 14 ? " is-long" : ""}" id="pictures-h">${c.title}</h2></div><div class="nwp-ms is-${tiles.length}">${tiles.map(t => `<article class="nwp-ti is-${esc(t.art.tone)} ${t.art.full ? "is-full" : "is-cut"} is-${esc(t.art.id)}"><a class="nwp-tp" href="${esc(t.href)}" tabindex="-1">${img(t.art)}</a><div class="nwp-tx"><p class="nwp-k">${esc(t.kicker)}</p><h3><a href="${esc(t.href)}">${esc(t.headline)}</a></h3>${said(t.art)}</div></article>`).join("")}</div><div class="w">${jump(l, next)}</div>`;
 }
 
 /** `date`: the day of the newest story in it. */
