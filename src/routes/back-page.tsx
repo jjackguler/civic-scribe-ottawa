@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
+import { DrawingCredit } from "@/components/editions/Front";
 import { DailyCrossword, Funnies } from "@/components/editions/Islands";
 import { getNewsroomFast, useNewsroom } from "@/lib/newsroom";
 import { pickLead } from "@/lib/cover-art";
@@ -40,6 +41,7 @@ function BackPage() {
         <section className="bk2" aria-labelledby="funnies-h"><div className="w">
           <div className="bkh"><h2 id="funnies-h">{fr ? "Le coin des drôles" : "The Funnies"}</h2><p>{fr ? "Dessinez n'importe quoi. Ça reçoit des yeux, des jambes et un emploi, puis ça traverse le titre du jour. Votre dessin ne quitte jamais cette page." : "Draw anything. It gets eyes, legs and a job, and walks across today's headline. Your drawing never leaves this page."}</p></div>
           <Funnies headline={lead} />
+          <DrawingCredit />
         </div></section>
       </div>
     </PageShell>

@@ -300,6 +300,14 @@ export function MapTease({ items }: { items: NewsroomSummary[] }) {
   );
 }
 
+/** The cat and the drawings we lend are by players of Google's Quick, Draw!. Their licence asks for the source, the licence and what we changed. */
+export function DrawingCredit({ cat = false }: { cat?: boolean }) {
+  const fr = useLocale().locale === "fr", by = <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>;
+  return <p className="nwp-dc">{fr
+    ? <>{cat ? "Le trait du chat" : "Les dessins prêtés"} : {cat ? "une personne qui jouait" : "des personnes qui jouaient"} à Quick, Draw!, Google, {by}. Couleur, yeux et jambes : AI Broadsheet.</>
+    : <>{cat ? "The cat's outline" : "The drawings we lend"}: {cat ? "a player" : "players"} of Quick, Draw!, Google, {by}. Colour, eyes and legs: AI Broadsheet.</>}</p>;
+}
+
 export function BackStrip() {
   const { locale } = useLocale();
   const fr = locale === "fr";
@@ -309,6 +317,7 @@ export function BackStrip() {
         <img src="/img/editions/cat.webp" width={300} height={300} loading="lazy" decoding="async" alt={fr ? "Un chat dessiné à la main, découpé en papier corail, avec de gros yeux et des jambes" : "A cat drawn by hand, cut out in coral, with big eyes and legs"} />
         <div><h2 id="back-h">{fr ? "Dessinez, et ça marche" : "Draw it, and it walks"}</h2><p>{fr ? "La dernière page : un personnage que vous dessinez, et des mots croisés tirés des nouvelles du jour." : "The back page: a cartoon you draw yourself, and a crossword made from the day's headlines."}</p></div>
         <Link className="ed-btn is-full" to="/back-page">{fr ? "Aller à la dernière page" : "Turn to the back page"}</Link>
+        <DrawingCredit cat />
       </div>
     </section>
   );
