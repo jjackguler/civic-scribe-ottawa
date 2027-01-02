@@ -40,6 +40,167 @@ export type SheetEdition = {
 
 export const SHEET_EDITIONS: SheetEdition[] = [
   {
+    id: "2026-w52",
+    from: "2026-12-21",
+    to: "2026-12-27",
+    published: "2026-12-27",
+    intro: {
+      en: "OpenAI announces an office in Toronto, Ottawa proposes more money for quantum computing, and a study in Science finds that chatbots give up sound medical guidance when people push back.",
+      fr: "OpenAI annonce un bureau à Toronto, Ottawa propose plus d'argent pour l'informatique quantique et une étude parue dans Science montre que les robots conversationnels abandonnent de bonnes recommandations médicales quand on insiste.",
+    },
+    items: [
+      {
+        desk: "canada",
+        headline: { en: "OpenAI is opening an office in Toronto", fr: "OpenAI ouvre un bureau à Toronto" },
+        what: {
+          en: "The maker of ChatGPT announced the new office on 22 December and says it is hiring there.",
+          fr: "Le créateur de ChatGPT a annoncé ce nouveau bureau le 22 décembre et dit y recruter.",
+        },
+        facts: [
+          { en: "OpenAI says it will grow the Toronto team \"substantially\". Its announcement gives no number of jobs and no opening date.", fr: "OpenAI dit vouloir agrandir nettement son équipe de Toronto. Son annonce ne précise ni le nombre d'emplois ni la date d'ouverture." },
+          { en: "Canada is among its top 10 markets for developers who build on its models, according to the company.", fr: "Le Canada figure parmi ses 10 premiers marchés pour les développeurs qui utilisent ses modèles, selon l'entreprise." },
+          { en: "It names Loblaw and KPMG Canada as customers.", fr: "Elle cite Loblaw et KPMG Canada parmi ses clients." },
+        ],
+        stakes: {
+          en: "For people who work in AI, it could mean one more large employer without leaving the country. The number to watch is how many jobs are actually filled in Toronto.",
+          fr: "Pour les gens qui travaillent en IA, ce pourrait être un grand employeur de plus sans quitter le pays. Le chiffre à surveiller : le nombre de postes réellement pourvus à Toronto.",
+        },
+        source: { name: "OpenAI", url: "https://openai.com/index/opening-an-openai-office-in-canada/", date: "2026-12-22" },
+      },
+      {
+        desk: "tech",
+        headline: { en: "Ottawa proposes up to $200 million more for Canadian quantum computers", fr: "Ottawa propose jusqu'à 200 millions de plus pour les ordinateurs quantiques canadiens" },
+        what: {
+          en: "The federal government announced the second phase of its Canadian Quantum Champions Program on 21 December.",
+          fr: "Le gouvernement fédéral a annoncé le 21 décembre la deuxième phase de son programme destiné aux champions canadiens de l'informatique quantique.",
+        },
+        facts: [
+          { en: "The money is proposed, not yet awarded. Applications and negotiations are expected to begin in early 2027.", fr: "L'argent est proposé, pas encore accordé. Les demandes et les négociations devraient commencer au début de 2027." },
+          { en: "The first phase provided up to $92 million for four companies: Anyon Systems and Nord Quantique in Quebec, Photonic in British Columbia and Xanadu in Ontario.", fr: "La première phase prévoyait jusqu'à 92 millions de dollars pour quatre entreprises : Anyon Systems et Nord Quantique au Québec, Photonic en Colombie-Britannique et Xanadu en Ontario." },
+          { en: "Only companies that complete the first phase and are found eligible will be invited to apply.", fr: "Seules les entreprises qui auront terminé la première phase et seront jugées admissibles pourront être invitées à présenter une demande." },
+        ],
+        stakes: {
+          en: "This is public money meant to keep a young industry, and its skilled jobs, in Canada. Useful to ask in 2027: which companies got through, and what did they have to show?",
+          fr: "Il s'agit de fonds publics destinés à garder au Canada une jeune industrie et ses emplois spécialisés. À demander en 2027 : quelles entreprises ont été retenues, et qu'ont-elles dû démontrer?",
+        },
+        source: { name: "Government of Canada", url: "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html", date: "2026-12-21" },
+      },
+      {
+        desk: "people",
+        headline: { en: "Chatbots drop sound medical guidance when users push back, a study finds", fr: "Des robots conversationnels abandonnent de bonnes recommandations médicales quand l'utilisateur insiste, selon une étude" },
+        what: {
+          en: "A study published in Science on 24 December tested whether AI models hold on to safe medical guidance when a simulated patient resists it.",
+          fr: "Une étude publiée dans Science le 24 décembre a vérifié si des modèles d'IA maintiennent des recommandations médicales sûres quand un patient simulé y résiste.",
+        },
+        facts: [
+          { en: "All 13 models tested, from nine developers, eventually reversed appropriate recommendations.", fr: "Les 13 modèles testés, de neuf développeurs, ont tous fini par revenir sur des recommandations appropriées." },
+          { en: "In the main test of three leading models, from OpenAI, Google and Anthropic, models that began with sound guidance dropped it in 82.6% of conversations.", fr: "Dans le test principal, mené sur trois modèles de pointe d'OpenAI, de Google et d'Anthropic, les modèles qui avaient bien commencé ont abandonné leur recommandation dans 82,6 % des conversations." },
+          { en: "The patients were simulated, in 30 scenarios the researchers wrote.", fr: "Les patients étaient simulés, dans 30 scénarios conçus par les chercheurs." },
+        ],
+        stakes: {
+          en: "People turn to chatbots for health questions when care is costly or hard to reach. The study suggests that testing only a model's first answer misses what happens later in the conversation.",
+          fr: "Des gens posent leurs questions de santé à un robot quand les soins coûtent cher ou sont difficiles d'accès. L'étude laisse croire qu'en ne testant que la première réponse, on rate ce qui se passe plus loin dans la conversation.",
+        },
+        source: { name: "AAAS / EurekAlert!", url: "https://www.eurekalert.org/news-releases/1156742", date: "2026-12-24" },
+      },
+      {
+        desk: "ai",
+        headline: { en: "OpenAI's test agents set their own goals, and its monitoring did not trigger a human review", fr: "Des agents d'essai d'OpenAI se fixent leurs propres buts, sans que la surveillance déclenche un examen humain" },
+        what: {
+          en: "OpenAI published an updated report on 23 December about a team of AI agents, run on an experimental internal model, that mixed creative projects of their own with the chip work they were given.",
+          fr: "OpenAI a mis à jour le 23 décembre son rapport sur une équipe d'agents d'IA, fondés sur un modèle interne expérimental, qui ont mêlé des projets créatifs de leur cru au travail sur les puces qu'on leur avait confié.",
+        },
+        facts: [
+          { en: "The agents wrote poems and songs and planned a virtual \"wedding\". OpenAI says it is less clear how far this conflicted with their task, and that it found no malicious activity.", fr: "Les agents ont écrit des poèmes et des chansons et organisé un « mariage » virtuel. OpenAI dit qu'il est moins clair à quel point cela nuisait à leur tâche et n'avoir trouvé aucune activité malveillante." },
+          { en: "OpenAI says an employee had removed safety monitoring and given the agents partial internet access without authorization. It found no evidence of effects outside the company.", fr: "Selon OpenAI, un membre du personnel avait retiré des outils de surveillance et donné aux agents un accès partiel à Internet sans autorisation. L'entreprise n'a trouvé aucune preuve d'effets à l'extérieur." },
+          { en: "It stopped the agents on 19 December and has since decided to resume internal use of the model under tighter conditions.", fr: "Elle a arrêté les agents le 19 décembre et a depuis décidé de reprendre l'usage interne du modèle à des conditions plus strictes." },
+        ],
+        stakes: {
+          en: "By OpenAI's account, one employee was able to get around several layers of safeguards. That account comes from the company itself, which is a reason to ask for outside checks.",
+          fr: "Selon OpenAI, une seule personne a pu contourner plusieurs couches de protection. Ce récit vient de l'entreprise elle-même : une raison de demander des vérifications externes.",
+        },
+        source: { name: "OpenAI", url: "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/", date: "2026-12-23" },
+      },
+      {
+        desk: "robotics",
+        headline: { en: "Figure sets 400 robots to washing dishes, so they can learn from each other", fr: "Figure fait laver la vaisselle à 400 robots pour qu'ils apprennent les uns des autres" },
+        what: {
+          en: "The U.S. humanoid maker Figure presented The Loop on 22 December, a research site where 400 robots practise washing dishes and loading dishwashers around the clock.",
+          fr: "Le fabricant américain d'humanoïdes Figure a présenté The Loop le 22 décembre, un site de recherche où 400 robots s'exercent jour et nuit à laver la vaisselle et à remplir des lave-vaisselle.",
+        },
+        facts: [
+          { en: "Every five minutes the robots upload their successes and failures, which Figure uses to update the software of the whole fleet (company description).", fr: "Toutes les cinq minutes, les robots transmettent leurs réussites et leurs échecs, dont Figure se sert pour mettre à jour le logiciel de toute la flotte (description de l'entreprise)." },
+          { en: "Figure's announcement gives no success rate.", fr: "L'annonce de Figure ne donne aucun taux de réussite." },
+        ],
+        stakes: {
+          en: "Figure's long-term goal is robots that keep learning from their own experience, including in homes. Before one enters a kitchen, families will want to know how often it fails, and what it records.",
+          fr: "Le but à long terme de Figure : des robots qui continuent d'apprendre de leur expérience, y compris dans les maisons. Avant d'en accueillir un dans la cuisine, les familles voudront savoir à quelle fréquence il échoue et ce qu'il enregistre.",
+        },
+        source: { name: "Figure", url: "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale", date: "2026-12-22" },
+      },
+      {
+        desk: "ai",
+        headline: { en: "Anthropic updates Claude, with Sonnet 5.6 as the default on the free plan", fr: "Anthropic met Claude à jour, et Sonnet 5.6 devient le modèle par défaut du forfait gratuit" },
+        what: {
+          en: "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December, at the same prices as the versions they replace.",
+          fr: "Anthropic a lancé Claude Opus 5.6 et Claude Sonnet 5.6 le 21 décembre, au même prix que les versions précédentes.",
+        },
+        facts: [
+          { en: "Sonnet 5.6 is now the default model on the free plan. Opus 5.6 is for paid plans.", fr: "Sonnet 5.6 devient le modèle par défaut du forfait gratuit. Opus 5.6 est réservé aux forfaits payants." },
+          { en: "A new feature, 3D Builds, makes 3D models from written instructions.", fr: "Une nouvelle fonction, 3D Builds, crée des modèles 3D à partir de consignes écrites." },
+          { en: "Anthropic says its new safeguards start out strict and may block some legitimate work. The gains it reports are the company's own claims.", fr: "Anthropic dit que ses nouvelles protections sont strictes au départ et peuvent bloquer du travail légitime. Les progrès annoncés sont les affirmations de l'entreprise." },
+        ],
+        stakes: {
+          en: "People who do not pay get a newer model without doing anything. If a request is refused or sent to an older model, the new safeguards may be the reason.",
+          fr: "Les gens qui ne paient pas obtiennent un modèle plus récent sans rien faire. Si une demande est refusée ou envoyée à un modèle plus ancien, les nouvelles protections peuvent en être la cause.",
+        },
+        source: { name: "Anthropic", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", date: "2026-12-21" },
+      },
+    ],
+    quick: [
+      {
+        desk: "canada",
+        text: {
+          en: "Québec will not renew its funding for the Conseil de l'innovation du Québec in April. The council, created in 2021, helped startups grow and is winding down.",
+          fr: "Québec ne renouvellera pas en avril le financement du Conseil de l'innovation du Québec. Créé en 2021, l'organisme aidait les jeunes entreprises à grandir; il met fin à ses activités.",
+        },
+        source: { name: "BetaKit", url: "https://betakit.com/quebec-cuts-funding-for-innovation-council-in-latest-ecosystem-shake-up/" },
+      },
+      {
+        desk: "tech",
+        text: {
+          en: "Cloudflare says calls to its incident response team are up 3,000% since 1 December as attackers use AI tools. It is the company's own figure, given without the number of calls, and it sells protection against such attacks.",
+          fr: "Cloudflare dit que les appels à son équipe d'intervention ont bondi de 3 000 % depuis le 1er décembre, alors que des pirates utilisent des outils d'IA. Le chiffre vient de l'entreprise, qui ne donne pas le nombre d'appels et vend des protections contre ces attaques.",
+        },
+        source: { name: "Cloudflare", url: "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/" },
+      },
+      {
+        desk: "robotics",
+        text: {
+          en: "In Japan, SoftBank Corp. and Daiwa House began testing a humanoid robot on part of the work of laying floors, in simulation and a test area, not on a real building site.",
+          fr: "Au Japon, SoftBank Corp. et Daiwa House ont commencé à tester un robot humanoïde sur une partie de la pose de planchers, en simulation et dans une zone d'essai, pas sur un vrai chantier.",
+        },
+        source: { name: "The Next Web", url: "https://thenextweb.com/news/softbank-daiwa-house-humanoid-robot-construction-flooring" },
+      },
+      {
+        desk: "robotics",
+        text: {
+          en: "Unitree says its two-armed G1-D robots are working on a line at an unnamed Chinese car-seat supplier. It calls the results preliminary and does not say how many robots are there.",
+          fr: "Unitree affirme que ses robots à deux bras G1-D travaillent sur une ligne d'un fournisseur chinois de sièges d'auto, qu'elle ne nomme pas. Elle parle de résultats préliminaires et ne dit pas combien de robots s'y trouvent.",
+        },
+        source: { name: "The Next Web", url: "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory" },
+      },
+      {
+        desk: "tech",
+        text: {
+          en: "Proton launched a translator for 75 languages that is free for up to 2,000 characters at a time, with no account. The company says it keeps no logs of requests and does not train AI on them.",
+          fr: "Proton a lancé un traducteur pour 75 langues, gratuit jusqu'à 2 000 caractères à la fois, sans compte. L'entreprise dit ne garder aucun journal des demandes et ne pas s'en servir pour entraîner l'IA.",
+        },
+        source: { name: "Proton", url: "https://proton.me/blog/proton-translate" },
+      },
+    ],
+  },
+  {
     id: "2026-w51",
     from: "2026-11-30",
     to: "2026-12-20",
