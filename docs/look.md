@@ -304,5 +304,11 @@ today, and never stands on the story's own page. To add one: a file in `public/i
 
 What moves: the disc is spun thirteen stops to a turn, so the couple really waltzes; the dial is dialled and runs back; the balloon rides; the rocket draws its arc once.
 
-**The cat on the back page** (found 2 Jan 2027): its outline is the first cat in our Quick, Draw! samples (`src/lib/young/data/doodles.ts`), by an unnamed player,
-Google, CC BY 4.0. Ours are the colour, eyes, arms and legs. The credit stood only in Young Lab; `DrawingCredit` now stands wherever the cat or a lent drawing does.
+### Copyright first (2 Jan 2027)
+Owner: "never, ever take a work from somewhere exactly as it is and use it. Copyright first."
+- Anything drawn for the paper is drawn by us, from nothing. No tracing, no work copied with a few changes, no look-alike of a known work or character.
+  Keep the file that drew it in the repository, so that its origin can be shown.
+- The cat on the front and back page had its outline from a player of Google's Quick, Draw! (CC BY 4.0), without a credit beside it. It was replaced on
+  2 Jan 2027 by a cat of our own (`scripts/assets/cat.py`).
+- The back page still lends Quick, Draw! drawings to readers who can't draw; `DrawingCredit` names the source beside them.
+- Whether freely licensed archive pictures may stay, with their source, is the owner's open question of 2 Jan 2027.
