@@ -11,7 +11,8 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { COVER_ART, halfOf, pickLead, pickLeads, readsRight } from "../src/lib/cover-art";
-import { briefHtml, pageHtml, type Page } from "../src/editions/front";
+import { briefHtml, pageHtml, picturesHtml, type Page } from "../src/editions/front";
+import { ARCHIVE, archiveFor, archiveLabel, archiveSrc, pairsFor } from "../src/lib/archive";
 import { cutFor, cutHtml, lines as cutLines } from "../src/editions/cuts";
 import { calmCover, COVERS, coverOf, pencilFor } from "../src/lib/cover-specs";
 import { filmsFor } from "../src/lib/films";
@@ -341,3 +342,24 @@ for (const [name, slug] of [["titanic", "titanic-1912"], ["chernobyl", "chernoby
 }
 
 console.log("Editions checks passed.");
+
+// The picture archive (2 Jan 2027): every picture exists, is labelled and credited, and no story or picture comes twice.
+{
+  const say = (id: string, headline: string, day = "30") => ({ id, createdAt: `2026-12-${day}T10:00:00Z`, en: { headline } });
+  for (const p of ARCHIVE) {
+    assert(existsSync(new URL(`../public${archiveSrc(p)}`, import.meta.url)), p.id);
+    for (const l of ["en", "fr"] as const) assert(p.what[l] && p.alt[l] && archiveLabel(p, l) && !/[–—]/.test(p.what[l]), p.id);
+    assert(/CC0|CC BY \d|public domain/.test(p.credit), `${p.id}: a picture without a free licence`);
+    assert.equal(!!p.own, archiveLabel(p, "en") === "Photo", "only a photo of the story's own subject is called a photo");
+  }
+  assert.equal(archiveFor(say("a", "Researchers publish a new paper")), null, "research is not search, and no match means no picture");
+  assert.equal(archiveFor(say("a", "Google shares tips for the new year")), null);
+  const list = [say("1", "Plain news"), say("2", "A $99 phone"), say("3", "AI Mode in Search"), say("4", "SpaceX satellites"), say("5", "Another phone"), say("6", "A new chip", "02")];
+  const pairs = pairsFor(list);
+  assert.deepEqual(pairs.map(p => p.story.id), ["4", "2", "3"], "the photo of the subject first, then newest first, nothing older than sixteen days");
+  assert.equal(pairsFor(list.slice(0, 3)).length, 0, "two make no page");
+  const tile = (p: (typeof ARCHIVE)[number]) => ({ headline: "H <b>", kicker: "k", href: "/a", art: { kind: "old" as const, id: p.id, src: archiveSrc(p), width: p.width, height: p.height, full: p.full, tone: p.tone, alt: p.alt.en, label: archiveLabel(p, "en"), caption: p.what.en, credit: p.credit } });
+  const html = picturesHtml(ARCHIVE.slice(0, 7).map(tile), "en", 2, null);
+  assert.equal((html.match(/From the archive\./g) ?? []).length, 6);
+  assert(!/H <b>|undefined/.test(html));
+}

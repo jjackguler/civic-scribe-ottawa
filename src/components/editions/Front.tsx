@@ -5,7 +5,9 @@ import { useLocale } from "@/lib/locale-context";
 import { COVER_ART, type Lead, halfOf } from "@/lib/cover-art";
 import { COVER_ANSWERS, coverOf } from "@/lib/cover-specs";
 import { announced } from "@/editions/pencil";
-import { briefHtml, folio, jump, pageHtml, type Art, type Next } from "@/editions/front";
+import { briefHtml, folio, jump, pageHtml, picturesHtml, type Art, type Block, type Next } from "@/editions/front";
+import { archiveFor, archiveLabel, archiveSrc, type ArchivePicture, type Pair } from "@/lib/archive";
+import { HUBS } from "@/lib/hubs";
 import { cutFor, cutHtml, type Shape } from "@/editions/cuts";
 import { HEADS, passageCredit, passageFor, passageText } from "@/lib/new-cave";
 import { coverHtml } from "@/editions/covers";
@@ -73,11 +75,20 @@ function artOf(s: NewsroomSummary, l: "en" | "fr", shape: Shape, turn: number, w
   if (said && quotes) return { kind: "quote", quote: announced(said, l) };
   return { kind: "cut", html: cutHtml(cutFor(s, l, turn), shape, turn) };
 }
+const oldArt = (p: ArchivePicture, l: "en" | "fr"): Extract<Art, { kind: "old" }> => ({ kind: "old", id: p.id, src: archiveSrc(p), width: p.width, height: p.height, full: p.full, tone: p.tone, alt: p.alt[l], label: archiveLabel(p, l), caption: p.what[l], credit: p.credit });
+/** The lead's archive picture, when it has neither a photo nor words of its own. */
+export const leadPicture = (s: NewsroomSummary) => (photoFor(s) || s.cover?.quote || coverOf(s.id, "en", { paras: [], by: "", credit: "", href: "", more: "" }) ? null : archiveFor(s));
 const dayOf = (iso: string, l: "en" | "fr") => new Intl.DateTimeFormat(l === "fr" ? "fr-CA" : "en-CA", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "America/Toronto" }).format(new Date(iso));
 const kickerOf = (s: NewsroomSummary, l: "en" | "fr") => s.cover?.[l]?.kicker || TOPIC_KICKER[s.topic]?.[l] || deskLabel(deskOfSummary(s), l);
 
+/** A short story: its picture, its headline and one line. */
+const flatOf = (s: NewsroomSummary, locale: "en" | "fr", i: number, shape: Shape = "square") => ({
+  headline: s[locale].headline, line: s[locale].news || s[locale].dek, kicker: kickerOf(s, locale), credit: `${creditWord(s, locale)} ${outlets(s).slice(0, 2).join(", ")}`,
+  href: localePath(`/article/${s.slug[locale]}`, locale), art: artOf(s, locale, shape, i, 960, false), minutes: (s.words || 200) / 220,
+});
+
 /** A newspaper page for the day's lead (1) and its second story (2): src/editions/front.ts, or the page a person composed for it (covers.ts). */
-export function CoverFront({ lead, text, page = 1, next = null }: { lead: Lead; text: LeadText | null; page?: 1 | 2; next?: Next | null }) {
+export function CoverFront({ lead, text, page = 1, next = null, second = null, shorts = [] }: { lead: Lead; text: LeadText | null; page?: 1 | 2; next?: Next | null; second?: { story: NewsroomSummary; text: LeadText | null } | null; shorts?: NewsroomSummary[] }) {
   const { locale } = useLocale();
   const fr = locale === "fr", s = lead.story, c = s[locale], ref = useRef<HTMLElement>(null);
   const own = text?.id === s.id ? text : null;
@@ -86,9 +97,15 @@ export function CoverFront({ lead, text, page = 1, next = null }: { lead: Lead; 
     by: BYLINE[locale], credit: `${creditWord(s, locale)} ${outlets(s).join(", ")}.`,
     href: localePath(`/article/${s.slug[locale]}`, locale), more: fr ? "Le résumé complet et ses sources" : "The full summary and its sources",
   };
+  const old = leadPicture(s), two = second?.story;
+  const block: Block | undefined = two && {
+    headline: two[locale].headline, dek: two[locale].dek, facts: second.text?.id === two.id ? second.text.facts?.[locale] ?? [] : [], kicker: kickerOf(two, locale), credit: `${creditWord(two, locale)} ${outlets(two).join(", ")}.`,
+    href: localePath(`/article/${two.slug[locale]}`, locale), more: words.more, art: artOf(two, locale, "wide", 1, 960),
+  };
   const made = coverOf(s.id, locale, words) as Parameters<typeof coverHtml>[0] | null, kicker = kickerOf(s, locale), date = dayOf(s.createdAt, locale);
   const html = made ? `<div class="w">${folio(locale, page, kicker, date)}</div>${coverHtml(made)}<div class="w">${jump(locale, next)}</div>` : pageHtml({
-    ...words, page, headline: c.headline, dek: c.dek, facts: own?.facts?.[locale] ?? [], unknown: own?.unknown?.[locale] ?? [], kicker, date, art: artOf(s, locale, page === 1 ? "wide" : "banner", page - 1, 960), next,
+    ...words, page, headline: c.headline, dek: c.dek, facts: own?.facts?.[locale] ?? [], unknown: own?.unknown?.[locale] ?? [], kicker, date, next,
+    art: page === 1 && old ? oldArt(old, locale) : artOf(s, locale, page === 1 ? "wide" : "banner", page - 1, 960), second: block, shorts: shorts.map((x, i) => flatOf(x, locale, i + 2)),
   }, locale);
   const markup = useMarkup(html);
   useEffect(() => {
@@ -125,7 +142,7 @@ export function IdeaBox({ day }: { day: string }) {
   const { locale, pick } = useLocale();
   const fr = locale === "fr", keys = Object.keys(picture) as (keyof typeof picture)[], k = keys[Math.floor(Date.parse(day) / 86_400_000) % keys.length] ?? "bar";
   return (
-    <aside className="box" aria-label={fr ? "Idées" : "Ideas"}>
+    <aside className="box nwp-io" aria-label={fr ? "Idées" : "Ideas"}>
       <header><span>{fr ? "Idées" : "Ideas"}</span><b>Opinion</b></header>
       <Link to="/ideas" hash={k} aria-hidden="true" tabIndex={-1}><img src={`/img/editions/${picture[k]}.webp`} loading="lazy" decoding="async" alt="" /></Link>
       <div>
@@ -157,20 +174,72 @@ export function StoryPassage({ id }: { id: string }) {
 }
 
 /** The Brief, page 3: five stories built like an apartment block, each with its own moving collage (src/editions/front.ts). */
-export function TheBrief({ items, page = 3 }: { items: NewsroomSummary[]; page?: number }) {
+export function TheBrief({ items, page = 3, next = null }: { items: NewsroomSummary[]; page?: number; next?: Next | null }) {
   const { locale } = useLocale();
-  const flats = items.slice(0, 5).map((s, i) => ({
-    headline: s[locale].headline, line: s[locale].news || s[locale].dek, kicker: kickerOf(s, locale), credit: `${creditWord(s, locale)} ${outlets(s).slice(0, 2).join(", ")}`,
-    href: localePath(`/article/${s.slug[locale]}`, locale), art: artOf(s, locale, i ? "square" : "wide", i, 960, false), minutes: (s.words || 200) / 220,
-  }));
-  const html = flats.length ? briefHtml(flats, locale, page) : "";
+  const flats = items.slice(0, 5).map((s, i) => flatOf(s, locale, i, i ? "square" : "wide"));
+  const html = flats.length ? briefHtml(flats, locale, page, next) : "";
   const markup = useMarkup(html), ref = useRef<HTMLDivElement>(null);
   useEffect(() => (ref.current ? mountCollages(ref.current) : undefined), [html]);
   if (!items.length) return null;
   return (
-    <section className="nwp is-brief" id="page-3" aria-labelledby="brief-h">
+    <section className="ed nwp is-brief" id={`page-${page}`} aria-labelledby="brief-h">
       {/* briefHtml escapes every word it is given. */}
       <div ref={ref} className="w" dangerouslySetInnerHTML={markup} />
+    </section>
+  );
+}
+
+/** The picture page: recent stories, each beside a thing from the archive (src/lib/archive.ts). */
+export function PicturePage({ pairs, page = 2, next = null }: { pairs: Pair<NewsroomSummary>[]; page?: number; next?: Next | null }) {
+  const { locale } = useLocale(), ref = useRef<HTMLElement>(null);
+  const html = pairs.length ? picturesHtml(pairs.map(p => ({ headline: p.story[locale].headline, kicker: kickerOf(p.story, locale), href: localePath(`/article/${p.story.slug[locale]}`, locale), art: oldArt(p.picture, locale) })), locale, page, next) : "";
+  const markup = useMarkup(html);
+  useEffect(() => (ref.current ? mountCollages(ref.current) : undefined), [html]);
+  // picturesHtml escapes every word it is given.
+  return html ? <section ref={ref} className="ed nwp is-pictures" id={`page-${page}`} aria-labelledby="pictures-h" dangerouslySetInnerHTML={markup} /> : null;
+}
+
+const ARM = { en: "Canadarm2, the robot arm Canada built for the space station, above the Earth on 16 February 2022.", fr: "Canadarm2, le bras robotisé que le Canada a construit pour la station spatiale, au-dessus de la Terre le 16 février 2022." };
+/** The Canada page: the newest story from here and up to three more, under a picture of a thing Canada made. */
+export function CanadaPage({ items, page }: { items: NewsroomSummary[]; page: number }) {
+  const { locale } = useLocale(), fr = locale === "fr", [first, ...more] = items;
+  if (!first) return null;
+  return (
+    <section className="ed nwp is-canada" id={`page-${page}`} aria-labelledby="canada-h">
+      <div className="w">
+        <p className="nwp-fo"><span>AI Broadsheet</span><span>{fr ? "L'IA au Canada" : "AI in Canada"}</span><b>Page {page}</b></p>
+        <h2 className="nwp-n" id="canada-h">Canada</h2>
+      </div>
+      <figure className="nwp-cp"><img src="/img/archive/canadarm.webp" width={1335} height={889} loading="lazy" decoding="async" alt={fr ? "Un long bras robotisé blanc, marqué Canada, au-dessus des nuages et de la Terre" : "A long white robot arm marked Canada, above the clouds and the curve of the Earth"} />
+        <figcaption className="nwp-c"><b>Photo.</b> {ARM[locale]} <span>NASA.</span></figcaption></figure>
+      <div className="w">
+        <div className={`nwp-cs is-${Math.min(items.length, 4)}`}>
+          {[first, ...more.slice(0, 3)].map(s => (
+            <article key={s.id}>
+              <p className="nwp-k">{kickerOf(s, locale)}</p>
+              <h3><Link to="/article/$slug" params={{ slug: s.slug[locale] }}>{s[locale].headline}</Link></h3>
+              <p className="nwp-l">{s[locale].dek}</p>
+              <p className="nwp-s">{creditWord(s, locale)} {outlets(s).slice(0, 2).join(", ")}</p>
+            </article>
+          ))}
+        </div>
+        <p className="nwp-ju"><Link to="/canada"><span>{fr ? "Toute la section" : "The whole section"}</span> <b>{fr ? "Le Canada" : "All of Canada"}</b></Link></p>
+      </div>
+    </section>
+  );
+}
+
+/** The guides people search for, as an index like the one at the back of a printed almanac. */
+export function GuideIndex({ limit = 8 }: { limit?: number }) {
+  const { locale, pick } = useLocale(), fr = locale === "fr";
+  return (
+    <section className="ed nwp is-guides" aria-labelledby="guides-h">
+      <div className="w nwp-gi">
+        <div><h2 className="nwp-gh" id="guides-h">{fr ? "L'IA, expliquée" : "AI, explained"}</h2>
+          <p className="nwp-l">{fr ? "Des guides courts, avec schémas animés et sources officielles." : "Short guides with moving diagrams and official sources."}</p>
+          <p><Link className="ed-btn is-full" to="/guides">{fr ? "Tous les guides" : "All guides"}</Link></p></div>
+        <ol>{HUBS.slice(0, limit).map(h => <li key={h.slug}><Link to="/guides/$slug" params={{ slug: h.slug }}><b>{pick(h.short)}</b><span>{h.minutes} min</span></Link></li>)}</ol>
+      </div>
     </section>
   );
 }
@@ -186,7 +255,7 @@ export function Desks({ quiz, questions }: { quiz: DailyQuiz | null; questions: 
     <div className="desks w">
       <section><DailyThree initial={quiz} /></section>
       {e && (
-        <section aria-labelledby="viral-h">
+        <section className="nwp-vi" aria-labelledby="viral-h">
           <h2 className="t" id="viral-h">{fr ? "Vérif virale" : "Viral check"}</h2>
           <span className={`stamp ${pick(e.stamp ?? STAMP_SHORT[e.status]).length > 9 ? "is-long" : ""}`}>{pick(e.stamp ?? STAMP_SHORT[e.status])}</span>
           <p className="q"><Link to="/reality-check" hash={e.id}>{pick(e.title)}</Link></p>
@@ -235,7 +304,7 @@ export function BackStrip() {
   const { locale } = useLocale();
   const fr = locale === "fr";
   return (
-    <section className="bkstrip" aria-labelledby="back-h">
+    <section className="bkstrip nwp-bk" aria-labelledby="back-h">
       <div className="w">
         <img src="/img/editions/cat.webp" width={300} height={300} loading="lazy" decoding="async" alt={fr ? "Un chat dessiné à la main, découpé en papier corail, avec de gros yeux et des jambes" : "A cat drawn by hand, cut out in coral, with big eyes and legs"} />
         <div><h2 id="back-h">{fr ? "Dessinez, et ça marche" : "Draw it, and it walks"}</h2><p>{fr ? "La dernière page : un personnage que vous dessinez, et des mots croisés tirés des nouvelles du jour." : "The back page: a cartoon you draw yourself, and a crossword made from the day's headlines."}</p></div>

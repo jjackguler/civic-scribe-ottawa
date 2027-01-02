@@ -31,8 +31,6 @@
 
 
 /* Ideas, under the rows: beside its picture, not in a tower. */
-.ibx { padding-block: 10px 64px; } .ed .ibx .box { display: grid; grid-template-columns: 200px minmax(0, 1fr); column-gap: 64px; } .ed .ibx .box header { grid-column: 1 / -1; }
-@media (max-width: 760px) { .ed .ibx .box { display: block; } }
 
 /* One object, as big as the page lets it be. It keeps its paper at night: black on black says nothing. */
 .cv.is-object { padding-top: 34px; } :root[data-theme="dark"] .cv.is-object { background: #cfcabc; color: #14171a; --pencil: #c9321a; }
