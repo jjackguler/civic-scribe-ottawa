@@ -22,6 +22,7 @@ import { ORIGINALS_MANIFEST_URL, originalPublishable, videoSlug, type OriginalsM
 import { STUDIO, studioRecent, type StudioDispatch } from "./studio";
 import { LEDGER, lastChange } from "./ledger";
 import { REALITY_CHECK } from "./reality-check";
+import { RESEARCH_WATCH } from "./research-watch";
 
 // XML 1.0 forbids most control characters; one in a feed item would break the whole file.
 const esc = (s: string) =>
@@ -142,6 +143,9 @@ export async function buildSitemap(): Promise<string> {
 
   // The Open Desk Ledger: the list once the first record is signed, and every record.
   if (LEDGER.length) entries.push({ path: "/ledger", changefreq: "daily", priority: "0.9", lastmod: lastChange(LEDGER[0]).slice(0, 10) });
+  // AI Research Watch: the series once the first article is signed, and every article.
+  if (RESEARCH_WATCH.length) entries.push({ path: "/research-watch", changefreq: "weekly", priority: "0.7", lastmod: RESEARCH_WATCH[0].publishedAt! });
+  for (const e of RESEARCH_WATCH) entries.push({ path: `/research-watch/${e.slug}`, changefreq: "monthly", priority: "0.7", lastmod: e.updatedAt ?? e.publishedAt! });
   if (REALITY_CHECK.length) entries.push({ path: "/reality-check", changefreq: "daily", priority: "0.8", lastmod: REALITY_CHECK[0].checkedAt });
   for (const r of LEDGER) entries.push({ path: `/ledger/${r.id}`, changefreq: "weekly", priority: "0.8", lastmod: lastChange(r).slice(0, 10) });
 
@@ -283,6 +287,12 @@ export async function buildLlmsTxt(): Promise<string> {
   for (const h of HUBS) out.push(`- [${line(h.title.en)}](${en(`/guides/${h.slug}`)}): ${line(h.description.en)} (updated ${h.updated})`);
   for (const g of GUIDES) out.push(`- [${line(g.title.en)}](${en(`/learn/${g.slug}`)}): ${first(g.dek.en)}`);
   out.push("");
+
+  if (RESEARCH_WATCH.length) {
+    out.push("## AI Research Watch (studies and field accounts, with our own analysis kept apart)", "");
+    for (const e of RESEARCH_WATCH) out.push(`- [${line(e.en.title)}](${en(`/research-watch/${e.slug}`)}): ${line(e.en.description)} (${e.publishedAt}; reads ${line(e.source.author)}, ${line(e.source.publisher)})`);
+    out.push("");
+  }
 
   if (articles.length) {
     out.push("## Latest newsroom summaries", "");

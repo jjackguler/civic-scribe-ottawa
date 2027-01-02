@@ -39,6 +39,8 @@ import { Route as PodcastDotxmlRouteImport } from './routes/podcast[.]xml'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as QuizRouteImport } from './routes/quiz'
 import { Route as RealityCheckRouteImport } from './routes/reality-check'
+import { Route as ResearchWatchIndexRouteImport } from './routes/research-watch.index'
+import { Route as ResearchWatchSlugRouteImport } from './routes/research-watch.$slug'
 import { Route as RssDotxmlRouteImport } from './routes/rss[.]xml'
 import { Route as SavedRouteImport } from './routes/saved'
 import { Route as SearchRouteImport } from './routes/search'
@@ -253,6 +255,16 @@ const PrivacyRoute = PrivacyRouteImport.update({
 const QuizRoute = QuizRouteImport.update({
   id: '/quiz',
   path: '/quiz',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResearchWatchIndexRoute = ResearchWatchIndexRouteImport.update({
+  id: '/research-watch/',
+  path: '/research-watch/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResearchWatchSlugRoute = ResearchWatchSlugRouteImport.update({
+  id: '/research-watch/$slug',
+  path: '/research-watch/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RealityCheckRoute = RealityCheckRouteImport.update({
@@ -642,6 +654,8 @@ export interface FileRoutesByFullPath {
   '/privacy': typeof PrivacyRoute
   '/quiz': typeof QuizRoute
   '/reality-check': typeof RealityCheckRoute
+  '/research-watch/$slug': typeof ResearchWatchSlugRoute
+  '/research-watch/': typeof ResearchWatchIndexRoute
   '/rss.xml': typeof RssDotxmlRoute
   '/saved': typeof SavedRoute
   '/search': typeof SearchRoute
@@ -744,6 +758,8 @@ export interface FileRoutesByTo {
   '/privacy': typeof PrivacyRoute
   '/quiz': typeof QuizRoute
   '/reality-check': typeof RealityCheckRoute
+  '/research-watch/$slug': typeof ResearchWatchSlugRoute
+  '/research-watch': typeof ResearchWatchIndexRoute
   '/rss.xml': typeof RssDotxmlRoute
   '/saved': typeof SavedRoute
   '/search': typeof SearchRoute
@@ -847,6 +863,8 @@ export interface FileRoutesById {
   '/privacy': typeof PrivacyRoute
   '/quiz': typeof QuizRoute
   '/reality-check': typeof RealityCheckRoute
+  '/research-watch/$slug': typeof ResearchWatchSlugRoute
+  '/research-watch/': typeof ResearchWatchIndexRoute
   '/rss.xml': typeof RssDotxmlRoute
   '/saved': typeof SavedRoute
   '/search': typeof SearchRoute
@@ -951,6 +969,8 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/quiz'
     | '/reality-check'
+    | '/research-watch/$slug'
+    | '/research-watch/'
     | '/rss.xml'
     | '/saved'
     | '/search'
@@ -1053,6 +1073,8 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/quiz'
     | '/reality-check'
+    | '/research-watch/$slug'
+    | '/research-watch'
     | '/rss.xml'
     | '/saved'
     | '/search'
@@ -1155,6 +1177,8 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/quiz'
     | '/reality-check'
+    | '/research-watch/$slug'
+    | '/research-watch/'
     | '/rss.xml'
     | '/saved'
     | '/search'
@@ -1258,6 +1282,8 @@ export interface RootRouteChildren {
   PrivacyRoute: typeof PrivacyRoute
   QuizRoute: typeof QuizRoute
   RealityCheckRoute: typeof RealityCheckRoute
+  ResearchWatchSlugRoute: typeof ResearchWatchSlugRoute
+  ResearchWatchIndexRoute: typeof ResearchWatchIndexRoute
   RssDotxmlRoute: typeof RssDotxmlRoute
   SavedRoute: typeof SavedRoute
   SearchRoute: typeof SearchRoute
@@ -1533,6 +1559,20 @@ declare module '@tanstack/react-router' {
       path: '/quiz'
       fullPath: '/quiz'
       preLoaderRoute: typeof QuizRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/research-watch/': {
+      id: '/research-watch/'
+      path: '/research-watch'
+      fullPath: '/research-watch/'
+      preLoaderRoute: typeof ResearchWatchIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/research-watch/$slug': {
+      id: '/research-watch/$slug'
+      path: '/research-watch/$slug'
+      fullPath: '/research-watch/$slug'
+      preLoaderRoute: typeof ResearchWatchSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/reality-check': {
@@ -2066,6 +2106,8 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyRoute: PrivacyRoute,
   QuizRoute: QuizRoute,
   RealityCheckRoute: RealityCheckRoute,
+  ResearchWatchSlugRoute: ResearchWatchSlugRoute,
+  ResearchWatchIndexRoute: ResearchWatchIndexRoute,
   RssDotxmlRoute: RssDotxmlRoute,
   SavedRoute: SavedRoute,
   SearchRoute: SearchRoute,

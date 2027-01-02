@@ -8,6 +8,7 @@ import { BOOKS } from "@/lib/books";
 import { EDITORIALS, formatDate } from "@/lib/editorials";
 import { CAVE, HEADS, passageCredit, passageText, type Passage } from "@/lib/new-cave";
 import { useLocale } from "@/lib/locale-context";
+import { copyOf, RESEARCH_WATCH } from "@/lib/research-watch";
 import { SITE } from "@/lib/site";
 import { STUDIO } from "@/lib/studio";
 import { seoHead } from "@/lib/seo";
@@ -70,6 +71,21 @@ function IdeasPage() {
           <img src="/img/editions/kite.webp" loading="lazy" decoding="async" alt={fr ? "Image en papier découpé : une personne tient une grande bulle jaune au bout d'une longue ficelle, comme un cerf-volant" : "Cut-paper picture: a person holds a large yellow speech bubble on a long string, like a kite"} />
           <div><Excerpt k="kite" /></div>
         </div></article>
+
+        {RESEARCH_WATCH.length > 0 && (
+          <section className="opin w" aria-labelledby="research-h">
+            <h2 id="research-h" lang="en">AI Research Watch</h2>
+            <p>{fr ? "Une étude ou un récit de terrain à la fois, et notre analyse à part." : "One study or one field account at a time, with our analysis kept apart."} <Link to="/research-watch">{fr ? "Toute la série" : "The whole series"}</Link></p>
+            <ul>
+              {RESEARCH_WATCH.slice(0, 3).map(e => (
+                <li key={e.slug} lang={fr && !e.fr ? "en" : undefined}>
+                  <span className="cred">{formatDate(e.publishedAt!, locale)}</span>
+                  <Link to="/research-watch/$slug" params={{ slug: e.slug }}><b>{copyOf(e, locale).title}</b>{copyOf(e, locale).dek}</Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <section className="opin w" aria-labelledby="opinion-h">
           <h2 id="opinion-h">Opinion</h2>

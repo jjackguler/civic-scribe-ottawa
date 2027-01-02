@@ -6,6 +6,10 @@ Last updated: 31 Oct 2026 (Broadsheet v2 redesign on branch `broadsheet-v2`, PR 
 Last updated: 30 Nov 2026 (Body Lab added under /labs/body). Earlier: 3 Nov 2026 (fixed five desks, truthful summary labels, editor's book page; before that: newsroom
 directives file, morning Canadian AI Brief, Output watch issue).
 
+## AI Research Watch (1 Jan 2027)
+- Owner: a recurring series that reads one study or one field account at a time. `/research-watch`, hidden until the first article is signed.
+  How to add one: `docs/research-watch.md`. Drafts stay out of this public repository until the editor approves them.
+
 ## Section pages: stage, headlines, films (26 Dec 2026)
 - Owner: News, Canada and Checked "bombard" the reader; bring back the sideways hero and the films; one design language; a simpler footer; tablet and phone.
 - Rebuilt: /news, /canada, /reality-check, /originals, /dispatch, /week, /funding, /government, the front page's first screen and the footer. See "Section pages" in `docs/look.md`.
