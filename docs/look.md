@@ -311,4 +311,4 @@ Owner: "never, ever take a work from somewhere exactly as it is and use it. Copy
 - The cat on the front and back page had its outline from a player of Google's Quick, Draw! (CC BY 4.0), without a credit beside it. It was replaced on
   2 Jan 2027 by a cat of our own (`scripts/assets/cat.py`).
 - The back page still lends Quick, Draw! drawings to readers who can't draw; `DrawingCredit` names the source beside them.
-- Whether freely licensed archive pictures may stay, with their source, is the owner's open question of 2 Jan 2027.
+- Freely licensed archive pictures stay, always with their source beside them (owner, 2 Jan 2027: "Kaynağıyla kalsın").
