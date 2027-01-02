@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "slug": "example-study",
+  "kind": "academic",
+  "voice": { "en": "The example paper", "fr": "L'article d'exemple" },
+  "source": {
+    "author": "Example Author",
+    "title": "A fictional paper that only exists for the tests",
+    "publisher": "Journal of Examples",
+    "type": { "en": "Fictional study", "fr": "Étude fictive" },
+    "institution": "Example University",
+    "date": "2026-01-02",
+    "dateIs": "accepted",
+    "doi": "10.0000/example.1",
+    "url": "https://example.org/paper"
+  },
+  "en": {
+    "title": "A fictional headline <for the tests>",
+    "seoTitle": "A fictional headline for the tests",
+    "description": "A fictional description, long enough to pass the schema and short enough for a search result.",
+    "dek": "A fictional standfirst.",
+    "tags": ["Tests"],
+    "sections": [
+      { "runs": [{ "voice": "source", "p": ["What the fictional paper says."] }, { "voice": "ours", "p": ["What we make of it."] }] },
+      { "h": "Our view", "perspective": true, "runs": [{ "voice": "ours", "list": ["One", "Two"] }] }
+    ],
+    "note": "This is a fictional fixture."
+  },
+  "fr": null,
+  "publishedAt": "2026-01-05",
+  "approvedBy": "Example Editor",
+  "aiAssisted": false
+}

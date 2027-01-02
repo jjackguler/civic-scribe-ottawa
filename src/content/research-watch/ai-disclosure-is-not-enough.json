@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "slug": "ai-disclosure-is-not-enough",
+  "kind": "academic",
+  "voice": {
+    "en": "Yamabe’s paper",
+    "fr": "L’article de Yamabe"
+  },
+  "source": {
+    "author": "Akinori Yamabe",
+    "title": "From Disclosure to Diligence: Proportionate Verification as a Framework for Epistemic Responsibility in AI-Assisted Journalism",
+    "publisher": "Frontiers in Communication",
+    "type": {
+      "en": "Conceptual analysis, not an experiment",
+      "fr": "Analyse conceptuelle, pas une expérience"
+    },
+    "institution": "Jichi Medical University, Japan",
+    "date": "2026-12-21",
+    "dateIs": "accepted",
+    "doi": "10.3389/fcomm.2026.2016909",
+    "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2016909/abstract"
+  },
+  "en": {
+    "title": "AI disclosure is not enough: rethinking verification in journalism",
+    "seoTitle": "AI disclosure is not enough: rethinking verification",
+    "description": "A new academic framework examines why AI disclosure alone is insufficient and proposes proportionate verification for responsible AI-assisted journalism.",
+    "dek": "A new academic paper proposes proportionate verification for AI-assisted journalism, arguing that disclosing AI use does not settle how carefully each claim should be checked.",
+    "tags": [
+      "Responsible AI",
+      "Journalism Ethics",
+      "AI Governance",
+      "Editorial Standards",
+      "Information Verification"
+    ],
+    "sections": [
+      {
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "As artificial intelligence becomes increasingly integrated into journalism, news organizations face a fundamental challenge: how can they ensure the reliability of information produced with AI assistance?"
+            ]
+          },
+          {
+            "voice": "source",
+            "p": [
+              "A new conceptual analysis by Akinori Yamabe of Jichi Medical University in Japan offers a framework for addressing this challenge.",
+              "The paper, accepted by Frontiers in Communication on December 21, 2026, examines the concept of proportionate verification in AI-assisted journalism."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Moving beyond disclosure",
+        "runs": [
+          {
+            "voice": "source",
+            "p": [
+              "Many discussions about responsible AI in journalism focus on transparency and human oversight.",
+              "However, Yamabe argues that these principles alone do not adequately answer a practical editorial question: how thoroughly should journalists verify individual claims before publication?",
+              "The proposed framework suggests that the level of verification should depend on the claim itself, including the potential consequences of publishing inaccurate information.",
+              "Claims that are central to an article, supported by limited evidence or potentially harmful if wrong require greater scrutiny. So do claims that are likely to influence public action, depend on specialist knowledge or are difficult to correct after they spread."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Different claims require different levels of verification",
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "A minor descriptive detail in an entertainment article does not necessarily carry the same consequences as an inaccurate claim about public health, elections or an international conflict."
+            ],
+            "tag": "Our example, not the paper’s"
+          },
+          {
+            "voice": "ours",
+            "p": [
+              "A proportionate verification approach would allow newsrooms to allocate editorial resources according to the significance and potential impact of each claim."
+            ]
+          },
+          {
+            "voice": "source",
+            "p": [
+              "When sufficient evidence cannot be obtained, journalists should qualify, attribute, narrow or delay the claim, report it provisionally or withhold endorsement of it, rather than presenting uncertain claims as established facts."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "The implications for AI-powered newsrooms",
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "AI can help news organizations increase the volume of content they produce. However, increasing production capacity without maintaining adequate verification capacity introduces editorial risks."
+            ]
+          },
+          {
+            "voice": "source",
+            "p": [
+              "The paper links increases in newsroom output made possible by AI to a corresponding duty to maintain verification capacity.",
+              "The framework also has implications beyond individual sentences, including headlines, images, editorial framing, repetition and decisions about which information to include or exclude."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "The AI Broadsheet perspective",
+        "perspective": true,
+        "runs": [
+          {
+            "voice": "ours",
+            "tag": "Our proposed model",
+            "p": [
+              "AI Broadsheet proposes a three-tier verification model inspired by the paper:"
+            ],
+            "levels": [
+              {
+                "name": "Routine verification",
+                "text": "Basic factual checks and reliable source attribution for low-risk information."
+              },
+              {
+                "name": "Enhanced verification",
+                "text": "Additional primary-source checks and independent corroboration for consequential or disputed claims."
+              },
+              {
+                "name": "High-risk verification",
+                "text": "Specialist review, multiple credible sources where available and documented editorial approval for sensitive or potentially harmful claims."
+              }
+            ]
+          },
+          {
+            "voice": "ours",
+            "p": [
+              "This is a proposed editorial model, not a validated scientific protocol.",
+              "The future of trustworthy AI-assisted journalism may depend less on how prominently publishers disclose their use of artificial intelligence and more on how rigorously they verify the information they publish."
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "This paper presents a conceptual framework rather than an experimental evaluation. This article is based on the publicly available abstract; the final formatted paper was not yet available at the time of review, January 1, 2027."
+  },
+  "fr": {
+    "title": "Signaler l’IA ne suffit pas : repenser la vérification en journalisme",
+    "seoTitle": "Signaler l’IA ne suffit pas : repenser la vérification",
+    "description": "Un nouveau cadre universitaire explique pourquoi signaler l’usage de l’IA ne suffit pas et propose une vérification proportionnée en journalisme.",
+    "dek": "Un nouvel article universitaire propose une vérification proportionnée pour le journalisme assisté par l’IA. Il soutient que signaler l’usage de l’IA ne dit pas avec quel soin chaque affirmation doit être vérifiée.",
+    "tags": [
+      "IA responsable",
+      "Éthique journalistique",
+      "Gouvernance de l’IA",
+      "Normes éditoriales",
+      "Vérification de l’information"
+    ],
+    "sections": [
+      {
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "À mesure que l’intelligence artificielle s’intègre au journalisme, les organisations de presse font face à un défi fondamental : comment garantir la fiabilité de l’information produite avec l’aide de l’IA?"
+            ]
+          },
+          {
+            "voice": "source",
+            "p": [
+              "Une nouvelle analyse conceptuelle d’Akinori Yamabe, de la Jichi Medical University au Japon, propose un cadre pour relever ce défi.",
+              "L’article, accepté par Frontiers in Communication le 21 décembre 2026, examine le concept de vérification proportionnée dans le journalisme assisté par l’IA."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Au-delà de la divulgation",
+        "runs": [
+          {
+            "voice": "source",
+            "p": [
+              "De nombreuses discussions sur l’IA responsable en journalisme portent sur la transparence et la supervision humaine.",
+              "Yamabe soutient toutefois que ces principes, à eux seuls, ne répondent pas bien à une question éditoriale pratique : avec quel soin les journalistes devraient-ils vérifier chaque affirmation avant de la publier?",
+              "Selon le cadre proposé, le niveau de vérification devrait dépendre de l’affirmation elle-même, y compris des conséquences possibles de la publication d’une information inexacte.",
+              "Les affirmations qui sont au cœur d’un article, qui reposent sur peu d’éléments de preuve ou qui pourraient causer du tort si elles étaient fausses exigent un examen plus poussé. Il en va de même de celles qui risquent d’influencer l’action du public, qui dépendent de connaissances spécialisées ou qui sont difficiles à corriger une fois répandues."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "À chaque affirmation son niveau de vérification",
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "Un détail descriptif mineur dans un article de divertissement n’a pas forcément les mêmes conséquences qu’une affirmation inexacte sur la santé publique, des élections ou un conflit international."
+            ],
+            "tag": "Notre exemple, pas celui de l’article"
+          },
+          {
+            "voice": "ours",
+            "p": [
+              "Une approche de vérification proportionnée permettrait aux salles de rédaction de répartir leurs ressources éditoriales selon l’importance et l’effet possible de chaque affirmation."
+            ]
+          },
+          {
+            "voice": "source",
+            "p": [
+              "Lorsqu’il est impossible d’obtenir des éléments de preuve suffisants, les journalistes devraient nuancer l’affirmation, l’attribuer, la restreindre, la reporter, la présenter comme provisoire ou s’abstenir de la reprendre à leur compte, plutôt que de présenter des affirmations incertaines comme des faits établis."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Ce que cela implique pour les rédactions qui utilisent l’IA",
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "L’IA peut aider les organisations de presse à produire davantage de contenu. Mais augmenter la capacité de production sans maintenir une capacité de vérification suffisante crée des risques éditoriaux."
+            ]
+          },
+          {
+            "voice": "source",
+            "p": [
+              "L’article associe la hausse de la production que permet l’IA à un devoir correspondant de maintenir la capacité de vérification.",
+              "Le cadre ne se limite pas aux phrases prises isolément : il touche aussi les titres, les images, le cadrage éditorial, la répétition et les choix de ce qu’on inclut ou qu’on exclut."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Le point de vue d’AI Broadsheet",
+        "perspective": true,
+        "runs": [
+          {
+            "voice": "ours",
+            "tag": "Notre modèle proposé",
+            "p": [
+              "AI Broadsheet propose un modèle de vérification à trois niveaux, inspiré de l’article :"
+            ],
+            "levels": [
+              {
+                "name": "Vérification courante",
+                "text": "Vérifications factuelles de base et attribution à des sources fiables pour l’information à faible risque."
+              },
+              {
+                "name": "Vérification renforcée",
+                "text": "Vérifications supplémentaires auprès de sources primaires et corroboration indépendante pour les affirmations importantes ou contestées."
+              },
+              {
+                "name": "Vérification à haut risque",
+                "text": "Examen par des spécialistes, plusieurs sources crédibles lorsqu’elles existent et approbation éditoriale documentée pour les affirmations sensibles ou potentiellement préjudiciables."
+              }
+            ]
+          },
+          {
+            "voice": "ours",
+            "p": [
+              "Il s’agit d’un modèle éditorial proposé, et non d’un protocole scientifique validé.",
+              "L’avenir d’un journalisme assisté par l’IA digne de confiance dépendra peut-être moins de la visibilité avec laquelle les éditeurs signalent leur usage de l’intelligence artificielle que de la rigueur avec laquelle ils vérifient l’information qu’ils publient."
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "Cet article universitaire présente un cadre conceptuel plutôt qu’une évaluation expérimentale. Notre article repose sur le résumé accessible au public; la version finale mise en page n’était pas encore disponible au moment de notre lecture, le 1er janvier 2027."
+  },
+  "publishedAt": "2027-01-01",
+  "approvedBy": "Cem (Jack) Guler",
+  "aiAssisted": true
+}

@@ -7,6 +7,7 @@ import type { Bi } from "./i18n";
 import { DESKS, type SectionId } from "./news";
 import { LEDGER } from "./ledger";
 import { REALITY_CHECK } from "./reality-check";
+import { RESEARCH_WATCH } from "./research-watch";
 import { SITE } from "./site";
 import { STUDIO } from "./studio";
 
@@ -41,6 +42,7 @@ export const SECTIONS: Section[] = [
     id: "ideas", to: "/ideas", label: { en: "Ideas", fr: "Idées" },
     items: [
       { label: { en: "Ideas and culture", fr: "Idées et culture" }, to: "/ideas" },
+      ...(RESEARCH_WATCH.length ? [{ label: { en: "AI Research Watch", fr: "AI Research Watch" }, to: "/research-watch" }] : []),
       { label: { en: "The author's page", fr: "La page de l'auteur" }, to: "/authors" },
       { label: { en: "Editor's desk", fr: "Mot de la rédaction" }, to: "/editor" },
       ...(STUDIO.length ? [{ label: { en: "From our desk", fr: "De notre pupitre" }, to: "/desk" }] : []),

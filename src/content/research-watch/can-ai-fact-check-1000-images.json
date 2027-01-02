@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "slug": "can-ai-fact-check-1000-images",
+  "kind": "practitioner",
+  "voice": {
+    "en": "Caulfield’s account",
+    "fr": "Le récit de Caulfield"
+  },
+  "source": {
+    "author": "Mike Caulfield",
+    "title": "Fact-checkers get the AI programmer treatment",
+    "publisher": "Nieman Journalism Lab",
+    "series": "Predictions for Journalism 2027",
+    "type": {
+      "en": "Commentary by a practitioner, not a study",
+      "fr": "Commentaire d’une personne de terrain, pas une étude"
+    },
+    "date": "2026-12-17",
+    "dateIs": "published",
+    "url": "https://www.niemanlab.org/2026/12/fact-checkers-get-the-ai-programmer-treatment/"
+  },
+  "en": {
+    "title": "Can AI fact-check 1,000 images without sacrificing accuracy?",
+    "seoTitle": "Can AI fact-check 1,000 images without sacrificing accuracy?",
+    "description": "An AI-assisted workflow processes 1,000 images, raising important questions about the accuracy, reliability and future of automated fact-checking.",
+    "dek": "A practitioner’s account of AI-assisted image verification raises new questions about the future of fact-checking, editorial oversight and the role of human judgment.",
+    "tags": [
+      "Artificial Intelligence",
+      "Fact-Checking",
+      "Image Verification",
+      "Journalism",
+      "Media Ethics"
+    ],
+    "sections": [
+      {
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "Artificial intelligence could significantly change how journalists investigate and verify digital images. But the ability to process information at scale does not necessarily guarantee accuracy."
+            ]
+          },
+          {
+            "voice": "source",
+            "p": [
+              "In a commentary published on December 17, 2026, by Harvard’s Nieman Journalism Lab, Mike Caulfield, who builds AI-based fact-checking tools, described his experience with an AI-powered image verification workflow.",
+              "Caulfield initially submitted 82 images from X to his system before expanding the experiment to 1,000 images. He reports the same results from both, and does not say where the 1,000 images came from.",
+              "In the examples he gives, the system examined visual details, compared them against external information and identified potential inconsistencies in the claims associated with photographs.",
+              "He predicts that by the end of 2027 fact-checkers will mostly manage large batches of checks, with machines handling almost all of the execution and research."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Looking beyond the image",
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "One particularly interesting aspect of Caulfield’s approach is its use of contextual evidence rather than relying exclusively on visual detection."
+            ]
+          },
+          {
+            "voice": "source",
+            "p": [
+              "In one example, the system challenged the claimed date of a picture by identifying a video game visible in the background and comparing its release history with the purported date."
+            ]
+          },
+          {
+            "voice": "ours",
+            "p": [
+              "This approach illustrates how AI could assist journalists with investigative tasks that traditionally require extensive manual research."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Scale is not the same as reliability",
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "Although Caulfield’s observations are promising, his published account does not establish an independently measured accuracy rate.",
+              "It remains unclear how frequently the system overlooks misleading information, generates incorrect conclusions or recommends unreliable evidence.",
+              "Newsrooms considering similar technology must therefore distinguish between AI-generated investigative leads and independently verified findings."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "The AI Broadsheet perspective",
+        "perspective": true,
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "The most significant opportunity may not be replacing fact-checkers, but extending their investigative capacity.",
+              "AI Broadsheet proposes that automated verification workflows should be evaluated against four criteria:"
+            ],
+            "tag": "Our proposal"
+          },
+          {
+            "voice": "ours",
+            "tag": "Our four criteria",
+            "list": [
+              "Factual accuracy",
+              "Quality and traceability of sources",
+              "False positives and missed inaccuracies",
+              "Time saved compared with manual verification"
+            ]
+          },
+          {
+            "voice": "ours",
+            "p": [
+              "Human editors should remain responsible for reviewing the evidence and making final publication decisions.",
+              "A future independent experiment comparing manual and AI-assisted verification could help establish whether such systems genuinely improve journalistic accuracy.",
+              "The question is no longer simply whether AI can analyze thousands of images. It is whether newsrooms can scale verification without weakening their editorial standards."
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "This article analyzes a published practitioner account, not a peer-reviewed scientific experiment. AI Broadsheet has not independently replicated the reported results."
+  },
+  "fr": {
+    "title": "L’IA peut-elle vérifier 1000 images sans sacrifier l’exactitude?",
+    "seoTitle": "L’IA peut-elle vérifier 1000 images avec exactitude?",
+    "description": "Un système assisté par l’IA traite 1000 images et soulève des questions sur l’exactitude, la fiabilité et l’avenir de la vérification automatisée.",
+    "dek": "Un récit de terrain sur la vérification d’images assistée par l’IA soulève de nouvelles questions sur l’avenir de la vérification des faits, la supervision éditoriale et le rôle du jugement humain.",
+    "tags": [
+      "Intelligence artificielle",
+      "Vérification des faits",
+      "Vérification d’images",
+      "Journalisme",
+      "Éthique des médias"
+    ],
+    "sections": [
+      {
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "L’intelligence artificielle pourrait changer profondément la façon dont les journalistes examinent et vérifient les images numériques. Mais la capacité de traiter l’information à grande échelle ne garantit pas forcément l’exactitude."
+            ]
+          },
+          {
+            "voice": "source",
+            "p": [
+              "Dans un commentaire publié le 17 décembre 2026 par le Nieman Journalism Lab de Harvard, Mike Caulfield, qui conçoit des outils de vérification des faits fondés sur l’IA, a décrit son expérience d’un processus de vérification d’images alimenté par l’IA.",
+              "Caulfield a d’abord soumis 82 images provenant de X à son système, avant d’étendre l’expérience à 1000 images. Il rapporte les mêmes résultats dans les deux cas et ne précise pas d’où viennent les 1000 images.",
+              "Dans les exemples qu’il donne, le système a examiné des détails visuels, les a comparés à des informations externes et a relevé des incohérences possibles dans les affirmations associées aux photos.",
+              "Il prédit que, d’ici la fin de 2027, les vérificateurs de faits géreront surtout de grands lots de vérifications, les machines se chargeant de presque toute l’exécution et la recherche."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Regarder au-delà de l’image",
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "L’un des aspects les plus intéressants de l’approche de Caulfield est son recours aux éléments de contexte, plutôt qu’à la seule détection visuelle."
+            ]
+          },
+          {
+            "voice": "source",
+            "p": [
+              "Dans un exemple, le système a contesté la date attribuée à une image en reconnaissant un jeu vidéo visible à l’arrière-plan et en comparant l’historique de sa sortie avec la date avancée."
+            ]
+          },
+          {
+            "voice": "ours",
+            "p": [
+              "Cette approche montre comment l’IA pourrait aider les journalistes dans des tâches d’enquête qui exigent d’ordinaire de longues recherches manuelles."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "L’échelle n’est pas la fiabilité",
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "Les observations de Caulfield sont prometteuses, mais son récit publié n’établit pas de taux d’exactitude mesuré de façon indépendante.",
+              "On ne sait toujours pas à quelle fréquence le système laisse passer des informations trompeuses, tire des conclusions erronées ou recommande des éléments peu fiables.",
+              "Les salles de rédaction qui envisagent une technologie semblable doivent donc distinguer les pistes d’enquête générées par l’IA des constats vérifiés de façon indépendante."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Le point de vue d’AI Broadsheet",
+        "perspective": true,
+        "runs": [
+          {
+            "voice": "ours",
+            "p": [
+              "La plus grande possibilité n’est peut-être pas de remplacer les vérificateurs de faits, mais d’élargir leur capacité d’enquête.",
+              "AI Broadsheet propose d’évaluer les processus de vérification automatisés selon quatre critères :"
+            ],
+            "tag": "Notre proposition"
+          },
+          {
+            "voice": "ours",
+            "tag": "Nos quatre critères",
+            "list": [
+              "Exactitude des faits",
+              "Qualité et traçabilité des sources",
+              "Faux positifs et inexactitudes non repérées",
+              "Temps gagné par rapport à la vérification manuelle"
+            ]
+          },
+          {
+            "voice": "ours",
+            "p": [
+              "Les responsables éditoriaux devraient continuer d’examiner les éléments de preuve et de prendre les décisions finales de publication.",
+              "Une future expérience indépendante, comparant la vérification manuelle et la vérification assistée par l’IA, pourrait aider à établir si de tels systèmes améliorent réellement l’exactitude journalistique.",
+              "La question n’est plus simplement de savoir si l’IA peut analyser des milliers d’images. Elle est de savoir si les salles de rédaction peuvent vérifier à grande échelle sans affaiblir leurs normes éditoriales."
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "Cet article analyse le récit publié d’une personne de terrain, et non une expérience scientifique évaluée par les pairs. AI Broadsheet n’a pas reproduit de façon indépendante les résultats rapportés."
+  },
+  "publishedAt": "2027-01-01",
+  "approvedBy": "Cem (Jack) Guler",
+  "aiAssisted": true
+}
